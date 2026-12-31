@@ -2,9 +2,9 @@
 
 - **Document ID:** EU5VH-LDM-003
 - **Version:** 0.1
-- **Status:** DRAFT
+- **Status:** APPROVED
 - **Owner:** Project Owner
-- **Depends on:** EU5VH-LDM-001 v0.1 and EU5VH-LDM-002 v0.1 (DRAFT); EU5VH-GOV-001 v0.1 (APPROVED)
+- **Depends on:** EU5VH-LDM-001 v0.1 and EU5VH-LDM-002 v0.1 (APPROVED); EU5VH-GOV-001 v0.1 (APPROVED)
 - **Last updated:** 2026-12-31
 
 > This document defines proposed lifecycle semantics. It does not authorize workflow automation, database implementation, validation tooling, or release operations.
@@ -283,6 +283,7 @@ These terms are not synonyms. A successful lexical test is not technical-validat
 
 | Version | Date | Status | Change |
 |---|---|---|---|
+| 0.1 | 2026-12-31 | APPROVED | Project Owner approved Foundation v0.1. |
 | 0.1 | 2026-12-31 | DRAFT | Initial lifecycle and governance specification. |
 | 0.1 | 2026-12-31 | DRAFT | Added separate manifest lifecycle, scoped ReviewDecision and QARun/QAResult subjects, EvidenceLink traceability, N01–N15 rules, and shared terminology. |
 | 0.1 | 2026-12-31 | DRAFT | Final semantic correction: removed the undefined TermRevision reference and specified the current Term/TermBinding decision boundary. |
