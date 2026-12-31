@@ -207,7 +207,7 @@ The following terms are related but not interchangeable:
 - **QA** means the complete quality-assessment record, including scope, profile/rule, tool, result, severity, findings, and disposition;
 - **evidence status** describes the strength or conflict of evidence for a specific claim or observation, not approval or validity;
 - **release eligibility** means whether an exact candidate satisfies a versioned release policy;
-- **manifest lifecycle** describes processing of a specific `ExportManifest`: `Generated`, `Validated`, `Released`, or `Rejected`;
+- **manifest lifecycle** describes processing of a specific `ExportManifest`: `Generated`, `Validated`, `Released`, `Rejected`, or `Withdrawn`;
 - **Unknown** means the model cannot safely classify or verify the syntax/content;
 - **Review Required** means the result cannot safely be decided and requires explicit disposition.
 
@@ -236,4 +236,5 @@ The complete terminology list is normative across all Foundation documents.
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial storage-neutral architecture foundation. |
+| 0.1 | 2026-12-31 | DRAFT | Final editorial correction: aligned the shared manifest-lifecycle vocabulary with the governed Withdrawn state. |
 | 0.1 | 2026-12-31 | DRAFT | Clarified Project/Dataset scope, evidence relationships, independent lifecycle boundaries, shared terminology, negative-test coverage, and acceptance criteria. |
