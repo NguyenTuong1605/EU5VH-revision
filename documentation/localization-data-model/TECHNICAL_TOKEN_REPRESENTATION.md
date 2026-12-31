@@ -2,9 +2,9 @@
 
 - **Document ID:** EU5VH-LDM-004
 - **Version:** 0.1
-- **Status:** DRAFT
+- **Status:** APPROVED
 - **Owner:** Project Owner
-- **Depends on:** EU5VH-LDM-001 v0.1 and EU5VH-LDM-002 v0.1 (DRAFT); EU5VH-TECH-001 v0.1 (APPROVED)
+- **Depends on:** EU5VH-LDM-001 v0.1 and EU5VH-LDM-002 v0.1 (APPROVED); EU5VH-TECH-001 v0.1 (APPROVED)
 - **Evidence input:** EU5VH-GRAMMAR-EVIDENCE-001 (DRAFT); Technical Integrity Corpus v0.2 (APPROVED with limitations)
 - **Last updated:** 2026-12-31
 
@@ -191,5 +191,6 @@ Those require separate evidence, specification, and commission. The approved Tec
 
 | Version | Date | Status | Change |
 |---|---|---|---|
+| 0.1 | 2026-12-31 | APPROVED | Project Owner approved Foundation v0.1. |
 | 0.1 | 2026-12-31 | DRAFT | Initial technical-token representation specification. |
 | 0.1 | 2026-12-31 | DRAFT | Added exact source/translation owner invariants, parser/schema provenance, append-oriented reprocessing, and strengthened acceptance criteria. |
