@@ -1,0 +1,1129 @@
+{
+  "command": "python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json",
+  "result_categories": {
+    "CORPUS_VALIDATION": {
+      "test_result": "PASS",
+      "exit_code": 0,
+      "report": {
+        "result_categories": {
+          "CORPUS_VALIDATION": {
+            "test_result": "PASS",
+            "fixture_count": 49,
+            "executable_fixture_count": 41,
+            "evidence_only_fixture_count": 8
+          },
+          "TOOL_BEHAVIOR_TEST": {
+            "test_result": "NOT_RUN",
+            "reason": "Corpus schema and fixture checks do not execute a game/parser tool."
+          }
+        },
+        "fixture_coverage": {
+          "by_test_level": {
+            "STRING_LEVEL": {
+              "fixture_count": 34,
+              "executable_count": 29,
+              "evidence_only_count": 5
+            },
+            "TOKEN_LEVEL": {
+              "fixture_count": 15,
+              "executable_count": 12,
+              "evidence_only_count": 3
+            }
+          },
+          "by_test_purpose_and_level": {
+            "CORPUS_VALIDATION": {
+              "STRING_LEVEL": 5,
+              "TOKEN_LEVEL": 3
+            },
+            "TOOL_BEHAVIOR_TEST": {
+              "STRING_LEVEL": 29,
+              "TOKEN_LEVEL": 12
+            }
+          },
+          "evidence_status_counts": {
+            "INHERITED_V0_1": 21,
+            "SOURCE_DERIVED": 22,
+            "SOURCE_DERIVED_SYNTHETIC_TARGET": 2,
+            "SOURCE_SCAN_NEGATIVE_UNVERIFIED": 3,
+            "SYNTHETIC_VALIDATOR_CASE": 1
+          },
+          "evidence_only_excluded_from_executable_pass_rates": 8
+        },
+        "fixture_assessments": [
+          {
+            "fixture_id": "SCOPE-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "SCOPE-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "SCOPE-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "QUOTE-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "QUOTE-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "QUOTE-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "DOLLAR-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "DOLLAR-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "DOLLAR-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "FORMAT-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "FORMAT-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "FORMAT-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "NEWLINE-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "NEWLINE-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "NEWLINE-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "ICON-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "ICON-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "ICON-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "ESCQUOTE-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "ESCQUOTE-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "ESCQUOTE-003",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "INHERITED_V0_1"
+          },
+          {
+            "fixture_id": "KEY-001",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "KEY-002",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "KEY-003",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED"
+          },
+          {
+            "fixture_id": "ENC-001",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "ENC-002",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED"
+          },
+          {
+            "fixture_id": "DUP-001",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "DUP-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SYNTHETIC_VALIDATOR_CASE"
+          },
+          {
+            "fixture_id": "QUOTE-004",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "QUOTE-005",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "QUOTE-006",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED"
+          },
+          {
+            "fixture_id": "NL-001",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "NL-002",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "SCOPE-004",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "SCOPE-005",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "SCOPE-006",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED_SYNTHETIC_TARGET"
+          },
+          {
+            "fixture_id": "SCOPE-007",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "SCOPE-008",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "DOLLAR-004",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "DOLLAR-005",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "DOLLAR-006",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "FORMAT-004",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "FORMAT-005",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED_SYNTHETIC_TARGET"
+          },
+          {
+            "fixture_id": "FORMAT-006",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "FORMAT-007",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "STRING_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "FORMAT-008",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "ICON-004",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "ICON-005",
+            "test_purpose": "TOOL_BEHAVIOR_TEST",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EXECUTABLE",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          },
+          {
+            "fixture_id": "ICON-006",
+            "test_purpose": "CORPUS_VALIDATION",
+            "test_level": "TOKEN_LEVEL",
+            "fixture_classification": "EVIDENCE_ONLY",
+            "test_result": "NOT_RUN",
+            "evidence_status": "SOURCE_DERIVED"
+          }
+        ],
+        "source_reference_validation": {
+          "manifest_id": "EU5VH-SOURCE-MANIFEST-001",
+          "source_commit": "f00d85d3c54c3f138d0034020319c7b53dc58815",
+          "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
+          "manifest_file_count": 584,
+          "reference_status_counts": {
+            "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT": 28
+          },
+          "references": [
+            {
+              "fixture_id": "KEY-001",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_debug_l_english.yml",
+              "line_start": 27,
+              "line_end": 27,
+              "retrieved_line_count": 1,
+              "retrieved_content": " debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] is my [ROOT.GetCharacter.Custom2('relation_to_me' , SCOPE.etC('recipient')) ]\\n\\nI am [SCOPE.etCharacter('recipient').GetTitledFirstNamePossessive] [SCOPE.etC('recipient').Custom2('relation_to_me' , ROOT.GetCharacter) ]\"",
+              "retrieved_content_sha256": "82bc5e712224267ad441ff26c2febb565d4cd75ce7f60139d7e86d6cdd81dc3b",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "KEY-002",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/character_names_l_english.yml",
+              "line_start": 7482,
+              "line_end": 7482,
+              "retrieved_line_count": 1,
+              "retrieved_content": " Abul'l-Hassan: \"Abul'l-Hassan\"",
+              "retrieved_content_sha256": "17b57508fe5037401ed4c4d5b3ca1bb15d0ec5f59355634c82e5122daa31c78d",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "KEY-003",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "detail": "aggregate scan claim has no individual source line; semantic support is unverified"
+            },
+            {
+              "fixture_id": "ENC-001",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "detail": "aggregate scan claim has no individual source line; semantic support is unverified"
+            },
+            {
+              "fixture_id": "ENC-002",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "detail": "aggregate scan claim has no individual source line; semantic support is unverified"
+            },
+            {
+              "fixture_id": "DUP-001",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "detail": "aggregate scan claim has no individual source line; semantic support is unverified"
+            },
+            {
+              "fixture_id": "DUP-002",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "detail": "aggregate scan claim has no individual source line; semantic support is unverified"
+            },
+            {
+              "fixture_id": "QUOTE-004",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_achievements_l_english.yml",
+              "line_start": 290,
+              "line_end": 290,
+              "retrieved_line_count": 1,
+              "retrieved_content": " ACHIEVEMENT_DESC_crossing_the_pillars: \"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\"",
+              "retrieved_content_sha256": "4879d7a9cf0855242c50ebaf2e417af30732ad5108da04451ccfaf67df27fa23",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "QUOTE-005",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_achievements_l_english.yml",
+              "line_start": 280,
+              "line_end": 280,
+              "retrieved_line_count": 1,
+              "retrieved_content": " ACHIEVEMENT_if_you_cant_beat_em_join_em: \"If You Can't Beat 'Em, Join 'Em\"",
+              "retrieved_content_sha256": "68d60f932035443dd839f0f2cf53021d290e324c375765a00bcbaa0ca05b9cfc",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "QUOTE-006",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "detail": "aggregate scan claim has no individual source line; semantic support is unverified"
+            },
+            {
+              "fixture_id": "NL-001",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_debug_l_english.yml",
+              "line_start": 27,
+              "line_end": 27,
+              "retrieved_line_count": 1,
+              "retrieved_content": " debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] is my [ROOT.GetCharacter.Custom2('relation_to_me' , SCOPE.etC('recipient')) ]\\n\\nI am [SCOPE.etCharacter('recipient').GetTitledFirstNamePossessive] [SCOPE.etC('recipient').Custom2('relation_to_me' , ROOT.GetCharacter) ]\"",
+              "retrieved_content_sha256": "82bc5e712224267ad441ff26c2febb565d4cd75ce7f60139d7e86d6cdd81dc3b",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "NL-002",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/map_markers_l_english.yml",
+              "line_start": 18,
+              "line_end": 18,
+              "retrieved_line_count": 1,
+              "retrieved_content": " ONMAP_UNIT_TOOLTIP: \"$NAME$ ($CONTROLLER$)\\n($MORALE|Y$%)(morale)\\nReinforcements/month: $REINFORCEMENTS|Y$\\nRegiments: $REGIMENTS|Y$\\nMaintenance: $MAINTENANCE$\"",
+              "retrieved_content_sha256": "209118a7e4979892caeb51fb769cec7cc94e8f2f2c0b33803c35097c59463e5c",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "SCOPE-004",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_achievements_l_english.yml",
+              "line_start": 141,
+              "line_end": 141,
+              "retrieved_line_count": 1,
+              "retrieved_content": " lion_of_the_north_tt: \"We have been an active war participant during the [ShowSituationName('war_of_religions')] [situation|e], we have sided with the [GetInternationalOrganizationType('protestant_union').GetName] and the [GetInternationalOrganizationType('protestant_union').GetNameWithNoTooltip] has won\"",
+              "retrieved_content_sha256": "247b5dae80410ff3db04f0f7c2f297b38f59c7d9c98d53bfcd9b5abe1d44640e",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "SCOPE-005",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_debug_l_english.yml",
+              "line_start": 27,
+              "line_end": 27,
+              "retrieved_line_count": 1,
+              "retrieved_content": " debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] is my [ROOT.GetCharacter.Custom2('relation_to_me' , SCOPE.etC('recipient')) ]\\n\\nI am [SCOPE.etCharacter('recipient').GetTitledFirstNamePossessive] [SCOPE.etC('recipient').Custom2('relation_to_me' , ROOT.GetCharacter) ]\"",
+              "retrieved_content_sha256": "82bc5e712224267ad441ff26c2febb565d4cd75ce7f60139d7e86d6cdd81dc3b",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "SCOPE-006",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/trade_orders_l_english.yml",
+              "line_start": 306,
+              "line_end": 306,
+              "retrieved_line_count": 1,
+              "retrieved_content": " TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT: \"[import_tariff_with_icon] are currently set to [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] by the [market_owner|e].\"",
+              "retrieved_content_sha256": "d2f79eae0dcb8457e0a5ab1ea8c602f4590c803d26f2306e85fdf4c6d42f2b6d",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "SCOPE-007",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/diplomacy_l_english.yml",
+              "line_start": 869,
+              "line_end": 869,
+              "retrieved_line_count": 1,
+              "retrieved_content": " DIPLOREASON_NEGATIVE_TRUST_IN_ACTOR: \"[TARGET_COUNTRY.GetName] [trust|e] towards [COUNTRY.GetName] below [GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]\"",
+              "retrieved_content_sha256": "eec42c594ddfbadea554dbe01c04d37a1847f6389fe7ec9bec4ca1e6569116c5",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "SCOPE-008",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/interfaces_l_english.yml",
+              "line_start": 1251,
+              "line_end": 1251,
+              "retrieved_line_count": 1,
+              "retrieved_content": " EXPENSE_TITLE: \"#V Expenses:#! [EconomyView.GetAllExpense|2+=]@expense!\"",
+              "retrieved_content_sha256": "f7efa70fca5ad90583aa8390e6a1649b113a6a651c4c4d439e0a8201838020b1",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "DOLLAR-004",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/economy_l_english.yml",
+              "line_start": 109,
+              "line_end": 109,
+              "retrieved_line_count": 1,
+              "retrieved_content": " INCOME_FROM_DIPLOMACY: \"[diplomatic_income|e]: $VAL|<+=2$\"",
+              "retrieved_content_sha256": "79ec77d040763e58214e658a2f08c2d2edecdc4d2d8f9a4c44651d66079f4dc7",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "DOLLAR-005",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/government_l_english.yml",
+              "line_start": 514,
+              "line_end": 514,
+              "retrieved_line_count": 1,
+              "retrieved_content": " EFFECTIVE_SKILL_GOV: \"$VAL|0Y$$ICON$ from $NAME$: $IMPACT|+=2%$\"",
+              "retrieved_content_sha256": "3e34f1e16ce28a208d1c7fe7e6dfedac35985a212119f8bc7539e44201520736",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "DOLLAR-006",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/effects_l_english.yml",
+              "line_start": 2135,
+              "line_end": 2135,
+              "retrieved_line_count": 1,
+              "retrieved_content": " FIRST_CHANGE_MODIFIER_SIZE_EFFECT: \"We change the strength of $MODIFIER$ by $VALUE|+=2$, resulting in replacing it with $NEW_MODIFIER$\"",
+              "retrieved_content_sha256": "119cde4e9b4b37be36103ad0f1bdb5735ec0303cde4380a6566fd860556d52f0",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "FORMAT-004",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/actions_l_english.yml",
+              "line_start": 9,
+              "line_end": 9,
+              "retrieved_line_count": 1,
+              "retrieved_content": " preach_the_crusade_zeal_tt: \"Raises the [crusade|e]'s religious zeal by #G 5#! (maximum 100)\"",
+              "retrieved_content_sha256": "502bc298b3083a7ae7e2861c740fc9e213d74d1aee20644c2b93aa519159f925",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "FORMAT-005",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/_achievements_l_english.yml",
+              "line_start": 27,
+              "line_end": 27,
+              "retrieved_line_count": 1,
+              "retrieved_content": " ACHIEVEMENTS_EXPLANATION: \"#indent_newline:2 Achievements are only unlockable if:\\n$EFFECT_LIST_BULLET$No achievement-blocking game rules are enabled\\n$EFFECT_LIST_BULLET$You play Single Player\\n$EFFECT_LIST_BULLET$You are not in Observer Mode\\n$EFFECT_LIST_BULLET$You have never played this save in Multiplayer\\n$EFFECT_LIST_BULLET$The game has not reached the endgame date\\n$EFFECT_LIST_BULLET$You are not using another player's save game\\n$EFFECT_LIST_BULLET$You are not using any special launch options\"",
+              "retrieved_content_sha256": "634361e1d66059c2a5e89b516fe121f4d046651b98e4e7ef05ebcc34cad1f283",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "FORMAT-006",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/economy_l_english.yml",
+              "line_start": 113,
+              "line_end": 113,
+              "retrieved_line_count": 1,
+              "retrieved_content": " TARIFF_INCOME_GOODS_ENTRY: \"$AMOUNT|2Y$ [GOODS.GetIcon] [GOODS.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!\"",
+              "retrieved_content_sha256": "343f95f36d9a5fe7a76e01139df56e6ff96af56cd041a88c787f9f281d721ebc",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "FORMAT-007",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/economy_l_english.yml",
+              "line_start": 479,
+              "line_end": 479,
+              "retrieved_line_count": 1,
+              "retrieved_content": " BUILDING_CONSTRUCTION_RISK_LABEL_NONE: \"#G #italic No Risk[SelectLocalization(LocationToBuildItem.HasGoodsImpactedByConstruction, 'BUILDING_CONSTRUCTION_IMPACT_MARKER', '')]#!#!\"",
+              "retrieved_content_sha256": "0e0e557cc22fecd4044caf40b0d733ffda87361ff5e13217c48a9840657af960",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "FORMAT-008",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/actions_l_english.yml",
+              "line_start": 9,
+              "line_end": 9,
+              "retrieved_line_count": 1,
+              "retrieved_content": " preach_the_crusade_zeal_tt: \"Raises the [crusade|e]'s religious zeal by #G 5#! (maximum 100)\"",
+              "retrieved_content_sha256": "502bc298b3083a7ae7e2861c740fc9e213d74d1aee20644c2b93aa519159f925",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "ICON-004",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/actions_l_english.yml",
+              "line_start": 92,
+              "line_end": 92,
+              "retrieved_line_count": 1,
+              "retrieved_content": " PILGRIMAGE_HOLY_SITE_GOLD_COST: \"$GOLD|0$@gold!\"",
+              "retrieved_content_sha256": "dc5c30a611ee54955122e6382b9f8d825cad341b9578176a264cb7b180d3e8c9",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "ICON-005",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/actions_l_english.yml",
+              "line_start": 92,
+              "line_end": 92,
+              "retrieved_line_count": 1,
+              "retrieved_content": " PILGRIMAGE_HOLY_SITE_GOLD_COST: \"$GOLD|0$@gold!\"",
+              "retrieved_content_sha256": "dc5c30a611ee54955122e6382b9f8d825cad341b9578176a264cb7b180d3e8c9",
+              "detail": "content retrieved; semantic support requires manual review"
+            },
+            {
+              "fixture_id": "ICON-006",
+              "status": "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+              "path": "source/economy_l_english.yml",
+              "line_start": 156,
+              "line_end": 156,
+              "retrieved_line_count": 1,
+              "retrieved_content": " SPECIFIC_BUREAUCRACY_MAINTENANCE_COST: \"[BUREAUCRACY_TYPE.GetName] at $MAINTENANCE|2%$ [bureaucracy_maintenance|e]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|<+=2$[$ICON$_i]#!\"",
+              "retrieved_content_sha256": "6a9a604de24a94c23f43d1d18a2f72b66842162e3afdbd16ef371d698c9fd381",
+              "detail": "content retrieved; semantic support requires manual review"
+            }
+          ]
+        },
+        "baseline": {
+          "object_count": 21,
+          "sha256": "3611385672faffadb50df25a96b5bc4f762baba53fb377477b058340a5c70153",
+          "result": "PASS"
+        }
+      },
+      "stdout": null,
+      "stderr": null
+    },
+    "TOOL_BEHAVIOR_TEST": {
+      "test_result": "PASS",
+      "tests_run": 53,
+      "passed": 53,
+      "failed": 0,
+      "errors": 0,
+      "positive_test_count": 12,
+      "negative_test_count": 41
+    }
+  },
+  "test_results": [
+    {
+      "id": "DUPLICATE_DETECTOR_DIFFERENT_VALUES_ARE_NOT_MERGED",
+      "test": "test_duplicate_detector_different_values_are_not_merged",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "DUPLICATE_DETECTOR_IGNORES_COMMENT_KEY_LOOKALIKES",
+      "test": "test_duplicate_detector_ignores_comment_key_lookalikes",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "DUPLICATE_DETECTOR_NORMALIZES_WHITESPACE_AND_VERSION_MARKER",
+      "test": "test_duplicate_detector_normalizes_whitespace_and_version_marker",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "DUPLICATE_DETECTOR_REPORTS_COLLISIONS_WITHOUT_PRECEDENCE",
+      "test": "test_duplicate_detector_reports_collisions_without_precedence",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "DUPLICATE_DETECTOR_REPORTS_CROSS_FILE_DUPLICATE",
+      "test": "test_duplicate_detector_reports_cross_file_duplicate",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "DUPLICATE_DETECTOR_REPORTS_WITHIN_FILE_DUPLICATE",
+      "test": "test_duplicate_detector_reports_within_file_duplicate",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "EVIDENCE_ONLY_FIXTURES_ARE_EXCLUDED_FROM_EXECUTABLE_COUNTS",
+      "test": "test_evidence_only_fixtures_are_excluded_from_executable_counts",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "FORMAT_EXCESS_CLOSING_MARKER_REJECTED",
+      "test": "test_format_excess_closing_marker_rejected",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "FORMAT_FIXTURE_REJECTS_EQUAL_COUNTS_WRONG_ORDER",
+      "test": "test_format_fixture_rejects_equal_counts_wrong_order",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "FORMAT_INCORRECT_CLOSING_ORDER_REJECTED",
+      "test": "test_format_incorrect_closing_order_rejected",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "FORMAT_MISSING_CLOSING_MARKER_REJECTED",
+      "test": "test_format_missing_closing_marker_rejected",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "FORMAT_SAME_TOKEN_COUNTS_INVALID_ORDER_REJECTED",
+      "test": "test_format_same_token_counts_invalid_order_rejected",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "FORMAT_VALID_NESTED_TAGS_ACCEPTED",
+      "test": "test_format_valid_nested_tags_accepted",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-001",
+      "test": "test_neg_001_version_marker",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-002",
+      "test": "test_neg_002_extra_manifest_file",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-003",
+      "test": "test_neg_003_deleted_manifest_file",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-004",
+      "test": "test_neg_004_sha1_change_same_size",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-005",
+      "test": "test_neg_005_byte_size_change",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-006",
+      "test": "test_neg_006_cross_file_duplicate",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-007",
+      "test": "test_neg_007_intra_file_duplicate",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-008",
+      "test": "test_neg_008_nested_unbalanced",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-009",
+      "test": "test_neg_009_unmatched_close",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-010",
+      "test": "test_neg_010_unmatched_open",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-011",
+      "test": "test_neg_011_missing_protected_tokens",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-012",
+      "test": "test_neg_012_empty_protected_tokens",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-013",
+      "test": "test_neg_013_mutated_protected_token",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-014",
+      "test": "test_neg_014_removed_protected_token",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-015",
+      "test": "test_neg_015_executable_no_assertion",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-016",
+      "test": "test_neg_016_source_root_mismatch",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-017",
+      "test": "test_neg_017_extra_unescaped_pair_in_middle",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-018",
+      "test": "test_neg_018_missing_closing_quote",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-019",
+      "test": "test_neg_019_extra_quote_after_close",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-020",
+      "test": "test_neg_020_multiple_quoted_values",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "NEG-021",
+      "test": "test_neg_021_prefix_before_opening_quote",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "POSITIVE_ESCAPED_INNER_QUOTES",
+      "test": "test_positive_escaped_inner_quotes",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "POSITIVE_EXACT_OUTER_QUOTED_VALUE",
+      "test": "test_positive_exact_outer_quoted_value",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "QUOTE_BACKSLASH_PARITY",
+      "test": "test_quote_backslash_parity",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "RAW_TEXT_AND_ACTIVE_VALUE_SCOPE_ARE_REPORTED_SEPARATELY",
+      "test": "test_raw_text_and_active_value_scope_are_reported_separately",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "REPORT_SEPARATES_CORPUS_VALIDATION_FROM_TOOL_BEHAVIOR",
+      "test": "test_report_separates_corpus_validation_from_tool_behavior",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_COMMIT_IDENTITY_MISMATCH_IS_SPECIFIC_FAILURE",
+      "test": "test_source_commit_identity_mismatch_is_specific_failure",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_MANIFEST_IDENTITY_MISMATCH_IS_SPECIFIC_FAILURE",
+      "test": "test_source_manifest_identity_mismatch_is_specific_failure",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_BAD_PATH_IS_SPECIFIC_FAILURE",
+      "test": "test_source_reference_bad_path_is_specific_failure",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_BAD_RANGE_IS_SPECIFIC_FAILURE",
+      "test": "test_source_reference_bad_range_is_specific_failure",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_CAN_BE_EXPLICITLY_MANUALLY_REVIEWED",
+      "test": "test_source_reference_can_be_explicitly_manually_reviewed",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_CONTENT_MISMATCH_IS_CLASSIFIED",
+      "test": "test_source_reference_content_mismatch_is_classified",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_INVALID_LINE_RANGE_IS_CLASSIFIED",
+      "test": "test_source_reference_invalid_line_range_is_classified",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_INVALID_PATH_IS_CLASSIFIED",
+      "test": "test_source_reference_invalid_path_is_classified",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_MANUAL_FLAG_WITHOUT_REVIEW_EVIDENCE_IS_INSUFFICIENT",
+      "test": "test_source_reference_manual_flag_without_review_evidence_is_insufficient",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_MISSING_FROM_CORPUS_IS_SPECIFIC_FAILURE",
+      "test": "test_source_reference_missing_from_corpus_is_specific_failure",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_MISSING_IS_CLASSIFIED",
+      "test": "test_source_reference_missing_is_classified",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_RETRIEVES_CONTENT_BUT_REQUIRES_SEMANTIC_REVIEW",
+      "test": "test_source_reference_retrieves_content_but_requires_semantic_review",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    },
+    {
+      "id": "SOURCE_REFERENCE_UNSUPPORTED_KIND_IS_CLASSIFIED",
+      "test": "test_source_reference_unsupported_kind_is_classified",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "NEGATIVE_INPUT",
+      "test_result": "PASS"
+    },
+    {
+      "id": "TOKEN_AND_STRING_LEVEL_COVERAGE_REMAIN_SEPARATE",
+      "test": "test_token_and_string_level_coverage_remain_separate",
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_polarity": "POSITIVE_OR_CONTROL",
+      "test_result": "PASS"
+    }
+  ],
+  "evidence_status": {
+    "INHERITED_V0_1": 21,
+    "SOURCE_DERIVED": 22,
+    "SOURCE_DERIVED_SYNTHETIC_TARGET": 2,
+    "SOURCE_SCAN_NEGATIVE_UNVERIFIED": 3,
+    "SYNTHETIC_VALIDATOR_CASE": 1
+  },
+  "evidence_only_fixtures_excluded_from_tool_behavior_pass_rate": 8
+}

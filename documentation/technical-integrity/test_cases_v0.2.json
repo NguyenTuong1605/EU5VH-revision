@@ -1,0 +1,1276 @@
+{
+  "corpus_id": "EU5VH-TECH-CORPUS-001",
+  "version": "0.2",
+  "status": "DRAFT — PROPOSED",
+  "specification": "EU5VH-TECH-001 v0.1",
+  "note": "Preserves all v0.1 fixture IDs and expectations. New cases are source-derived or explicitly labeled source-scan ambiguities.",
+  "expected_results": [
+    "PASS",
+    "DETECT",
+    "REVIEW_REQUIRED",
+    "FAIL"
+  ],
+  "categories": [
+    "SCOPE_OR_VARIABLE",
+    "QUOTE_STRUCTURE",
+    "DOLLAR_PLACEHOLDER",
+    "FORMAT_TAG",
+    "FORMAT_DIRECTIVE",
+    "NEWLINE",
+    "ICON",
+    "ESCAPED_QUOTE",
+    "KEY_STRUCTURE",
+    "ENCODING",
+    "DUPLICATE_KEY"
+  ],
+  "fixture_classifications": [
+    "EXECUTABLE",
+    "EVIDENCE_ONLY"
+  ],
+  "executable_category_exceptions": {
+    "DUPLICATE_KEY": "Corpus validation checks repeated-key sample shape only; detector behavior is covered by separate tool behavior tests and no loading precedence is inferred."
+  },
+  "required_fields_v0_1": [
+    "id",
+    "category",
+    "scenario",
+    "source",
+    "target",
+    "expected",
+    "assertion"
+  ],
+  "required_fields_v0_2": [
+    "id",
+    "category",
+    "scenario",
+    "source",
+    "expected",
+    "assertion",
+    "source_evidence_reference",
+    "evidence_status",
+    "fixture_classification"
+  ],
+  "optional_fields_v0_2": [
+    "target",
+    "source_sample",
+    "input_pair",
+    "input_sample",
+    "protected_tokens",
+    "expected_token_differences",
+    "parsed_assertion",
+    "reason_not_executable"
+  ],
+  "cases": [
+    {
+      "id": "SCOPE-001",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "exact_token_preserved",
+      "source": "\"The [ROOT.GetCountry.GetName] army.\"",
+      "target": "\"Đạo quân của [ROOT.GetCountry.GetName].\"",
+      "expected": "PASS",
+      "assertion": "The complete bracketed token is present exactly once in both values."
+    },
+    {
+      "id": "SCOPE-002",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "token_reordered",
+      "source": "\"The [ROOT.GetCountry.GetName] army.\"",
+      "target": "\"Đạo quân [ROOT.GetCountry.GetName].\"",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "Token identity is unchanged but position differs; semantic association requires review."
+    },
+    {
+      "id": "SCOPE-003",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "token_mutated",
+      "source": "\"The [ROOT.GetCountry.GetName] army.\"",
+      "target": "\"Đạo quân [ROOT.GetCountry.GetTitle].\"",
+      "expected": "FAIL",
+      "assertion": "A method name changed; exact token invariant is violated."
+    },
+    {
+      "id": "QUOTE-001",
+      "category": "QUOTE_STRUCTURE",
+      "scenario": "valid_outer_quotes",
+      "source": "KEY:0 \"A valid value.\"",
+      "target": "KEY:0 \"Một giá trị hợp lệ.\"",
+      "expected": "PASS",
+      "assertion": "One valid quoted value with intact outer delimiters."
+    },
+    {
+      "id": "QUOTE-002",
+      "category": "QUOTE_STRUCTURE",
+      "scenario": "valid_escaped_quote",
+      "source": "KEY:0 \"He said \\\\\"Yes\\\\\".\"",
+      "target": "KEY:0 \"Ông nói \\\\\"Phải\\\\\".\"",
+      "expected": "PASS",
+      "assertion": "Escaped internal quotes remain escaped; full string remains bounded."
+    },
+    {
+      "id": "QUOTE-003",
+      "category": "QUOTE_STRUCTURE",
+      "scenario": "missing_closing_quote",
+      "source": "KEY:0 \"A valid value.\"",
+      "target": "KEY:0 \"Một giá trị hợp lệ.",
+      "expected": "FAIL",
+      "assertion": "Target value has no closing string delimiter."
+    },
+    {
+      "id": "DOLLAR-001",
+      "category": "DOLLAR_PLACEHOLDER",
+      "scenario": "placeholder_preserved",
+      "source": "\"Gain $AMOUNT|Y$ gold.\"",
+      "target": "\"Thu được $AMOUNT|Y$ vàng.\"",
+      "expected": "PASS",
+      "assertion": "Placeholder identifier and modifier are byte-for-byte preserved."
+    },
+    {
+      "id": "DOLLAR-002",
+      "category": "DOLLAR_PLACEHOLDER",
+      "scenario": "placeholder_reordered",
+      "source": "\"Gain $AMOUNT|Y$ gold.\"",
+      "target": "\"Vàng: $AMOUNT|Y$.\"",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "Placeholder is preserved but moved; verify grammatical and runtime association."
+    },
+    {
+      "id": "DOLLAR-003",
+      "category": "DOLLAR_PLACEHOLDER",
+      "scenario": "placeholder_identifier_changed",
+      "source": "\"Gain $AMOUNT|Y$ gold.\"",
+      "target": "\"Thu được $VALUE|Y$ vàng.\"",
+      "expected": "FAIL",
+      "assertion": "Placeholder identifier changed from AMOUNT to VALUE."
+    },
+    {
+      "id": "FORMAT-001",
+      "category": "FORMAT_TAG",
+      "scenario": "balanced_format_tag",
+      "source": "\" #G +10%#!\"",
+      "target": "\" #G +10%#!\"",
+      "expected": "PASS",
+      "assertion": "Illustrative opening and closing formatting markers are preserved."
+    },
+    {
+      "id": "FORMAT-002",
+      "category": "FORMAT_TAG",
+      "scenario": "translated_text_inside_tag",
+      "source": "\"#Y Unrest#!\"",
+      "target": "\"#Y Bất ổn#!\"",
+      "expected": "PASS",
+      "assertion": "Tag markers and tag identifier remain unchanged; visible text is translated."
+    },
+    {
+      "id": "FORMAT-003",
+      "category": "FORMAT_TAG",
+      "scenario": "missing_closing_marker",
+      "source": "\"#Y Unrest#!\"",
+      "target": "\"#Y Bất ổn\"",
+      "expected": "FAIL",
+      "assertion": "Closing marker is missing under the illustrative fixture rule."
+    },
+    {
+      "id": "NEWLINE-001",
+      "category": "NEWLINE",
+      "scenario": "newline_preserved",
+      "source": "\"First line.\\\\nSecond line.\"",
+      "target": "\"Dòng thứ nhất.\\\\nDòng thứ hai.\"",
+      "expected": "PASS",
+      "assertion": "Escaped newline count and sequence are preserved."
+    },
+    {
+      "id": "NEWLINE-002",
+      "category": "NEWLINE",
+      "scenario": "newline_removed",
+      "source": "\"First line.\\\\nSecond line.\"",
+      "target": "\"Dòng thứ nhất. Dòng thứ hai.\"",
+      "expected": "DETECT",
+      "assertion": "A newline was removed; determine whether the target UI permits this layout change."
+    },
+    {
+      "id": "NEWLINE-003",
+      "category": "NEWLINE",
+      "scenario": "newline_position_changed",
+      "source": "\"A\\\\nB\\\\nC\"",
+      "target": "\"A B\\\\nC\"",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "Newline count and placement differ; layout and semantic grouping require context."
+    },
+    {
+      "id": "ICON-001",
+      "category": "ICON",
+      "scenario": "icon_preserved",
+      "source": "\"Gain @gold!.\"",
+      "target": "\"Thu được @gold!.\"",
+      "expected": "PASS",
+      "assertion": "Icon token is preserved exactly."
+    },
+    {
+      "id": "ICON-002",
+      "category": "ICON",
+      "scenario": "translated_surrounding_text",
+      "source": "\"@manpower! Manpower\"",
+      "target": "\"@manpower! Nhân lực\"",
+      "expected": "PASS",
+      "assertion": "Icon token remains intact while visible text is translated."
+    },
+    {
+      "id": "ICON-003",
+      "category": "ICON",
+      "scenario": "icon_identifier_changed",
+      "source": "\"Gain @gold!.\"",
+      "target": "\"Thu được @prestige!.\"",
+      "expected": "FAIL",
+      "assertion": "Icon identifier changed; the displayed concept may be wrong."
+    },
+    {
+      "id": "ESCQUOTE-001",
+      "category": "ESCAPED_QUOTE",
+      "scenario": "escape_preserved",
+      "source": "KEY:0 \"He said \\\\\"Yes\\\\\".\"",
+      "target": "KEY:0 \"Ông nói \\\\\"Phải\\\\\".\"",
+      "expected": "PASS",
+      "assertion": "Backslash-quote escape sequences are preserved."
+    },
+    {
+      "id": "ESCQUOTE-002",
+      "category": "ESCAPED_QUOTE",
+      "scenario": "surrounding_text_translated",
+      "source": "KEY:0 \"Open \\\\\"the gate\\\\\" now.\"",
+      "target": "KEY:0 \"Hãy mở \\\\\"cổng thành\\\\\" ngay.\"",
+      "expected": "PASS",
+      "assertion": "Text is translated while both escaped quote sequences remain intact."
+    },
+    {
+      "id": "ESCQUOTE-003",
+      "category": "ESCAPED_QUOTE",
+      "scenario": "escape_marker_removed",
+      "source": "KEY:0 \"He said \\\\\"Yes\\\\\".\"",
+      "target": "KEY:0 \"Ông nói \"Phải\".\"",
+      "expected": "FAIL",
+      "assertion": "Escape markers were removed, potentially terminating the string early."
+    },
+    {
+      "id": "KEY-001",
+      "category": "KEY_STRUCTURE",
+      "scenario": "standard_key_without_numeric_marker",
+      "source": "source/_debug_l_english.yml:27 debug.0001.desc",
+      "expected": "PASS",
+      "assertion": "The key has an identifier followed by a colon and a quoted value; no numeric marker is synthesized.",
+      "source_evidence_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
+      "evidence_status": "SOURCE_DERIVED",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "source_sample": "debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] is my [ROOT.GetCharacter.Custom2('relation_to_me' , SCOPE.etC('recipient')) ]\\n\\nI am [SCOPE.etCharacter('recipient').GetTitledFirstNamePossessive] [SCOPE.etC('recipient').Custom2('relation_to_me' , ROOT.GetCharacter) ]\"",
+      "reason_not_executable": "No concrete Vietnamese target pair is supplied; this fixture documents a structural invariant only."
+    },
+    {
+      "id": "KEY-002",
+      "category": "KEY_STRUCTURE",
+      "scenario": "apostrophe_in_key",
+      "source": "source/character_names_l_english.yml:7482 Abul'l-Hassan",
+      "target": "Abul'l-Hassan: \"...\"",
+      "expected": "PASS",
+      "assertion": "An apostrophe is part of the key character set and must not be split or escaped.",
+      "source_evidence_reference": "source/character_names_l_english.yml:7482; Abul'l-Hassan",
+      "evidence_status": "SOURCE_DERIVED",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "source_sample": "Abul'l-Hassan: \"Abul'l-Hassan\"",
+      "reason_not_executable": "No defensive Vietnamese target pair is included; this fixture records key-character evidence only."
+    },
+    {
+      "id": "KEY-003",
+      "category": "KEY_STRUCTURE",
+      "scenario": "numeric_marker_unobserved",
+      "source": "No observed v1.4.10 key declaration using :0",
+      "target": "KEY:0 \"value\"",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "Source evidence does not justify accepting or rejecting numeric key markers as parser grammar.",
+      "source_evidence_reference": "Full source scan; no key declaration matching key:0",
+      "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
+      "input_sample": "KEY:0 \"value\"",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "No source observation supports parser validity or invalidity."
+    },
+    {
+      "id": "ENC-001",
+      "category": "ENCODING",
+      "scenario": "utf8_bom_preserved",
+      "source": "All 584 source files begin with UTF-8 BOM",
+      "target": "UTF-8 BOM handling is explicit",
+      "expected": "PASS",
+      "assertion": "A parser must accept a BOM and may preserve or hash it explicitly without emitting a phantom key.",
+      "source_evidence_reference": "All source .yml files; no single-file exception observed",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "source file bytes: EF BB BF + l_english:",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "Encoding bytes are evidence; no source/target localization pair."
+    },
+    {
+      "id": "ENC-002",
+      "category": "ENCODING",
+      "scenario": "crlf_input",
+      "source": "No CRLF source file observed",
+      "target": "CRLF translation file",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "CRLF compatibility is not established by source inspection and requires parser/runtime confirmation.",
+      "source_evidence_reference": "Source scan found LF; 0 CRLF files",
+      "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
+      "input_pair": "CRLF text vs source LF text",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "CRLF behavior is unverified by source evidence."
+    },
+    {
+      "id": "DUP-001",
+      "category": "DUPLICATE_KEY",
+      "scenario": "no_duplicate_in_source",
+      "source": "253404 source entries; no same-file duplicates",
+      "target": "Unique key set",
+      "expected": "PASS",
+      "assertion": "Each source key occurs once in its file and no source key name is reused across files.",
+      "source_evidence_reference": "Source-wide parser scan",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_sample": "one key declaration per unique identifier",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "Source-scan aggregate evidence has no source/target pair."
+    },
+    {
+      "id": "DUP-002",
+      "category": "DUPLICATE_KEY",
+      "scenario": "duplicate_key_definition",
+      "source": "Synthetic duplicate-key fixture input",
+      "target": "KEY: \"first\"\nKEY: \"second\"",
+      "expected": "FAIL",
+      "assertion": "The fixture input contains the same key twice; the duplicate-key detector must report the duplicate.",
+      "source_evidence_reference": "No observed duplicate; duplicate finding is conservative",
+      "evidence_status": "SYNTHETIC_VALIDATOR_CASE",
+      "input_pair": "KEY: \"first\"\nKEY: \"second\"",
+      "fixture_classification": "EXECUTABLE",
+      "input_sample": "KEY: \"first\"\nKEY: \"second\""
+    },
+    {
+      "id": "QUOTE-004",
+      "category": "QUOTE_STRUCTURE",
+      "scenario": "escaped_quote_preserved",
+      "source": "source/_achievements_l_english.yml:290",
+      "target": "\"Bắt đầu với Castile, Morocco hoặc Granada, hãy giành chiến thắng trong cả hai tình huống \\\"Trận chiến eo biển\\\" và \\\"Thế kỷ Vàng\\\".\"",
+      "expected": "PASS",
+      "assertion": "Escaped internal double quotes remain separate from outer string delimiters.",
+      "source_evidence_reference": "source/_achievements_l_english.yml:290",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "\"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\" -> \"Bắt đầu với Castile, Morocco hoặc Granada, hãy giành chiến thắng trong cả hai tình huống \\\"Trận chiến eo biển\\\" và \\\"Thế kỷ Vàng\\\".\"",
+      "source_sample": "\"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\\\""
+      ]
+    },
+    {
+      "id": "QUOTE-005",
+      "category": "QUOTE_STRUCTURE",
+      "scenario": "apostrophe_is_not_escape",
+      "source": "source/_achievements_l_english.yml:280",
+      "target": "\"Nếu không thể đánh bại họ, hãy tham gia cùng họ.\"",
+      "expected": "PASS",
+      "assertion": "Ordinary apostrophes do not escape or terminate a double-quoted EU5 value.",
+      "source_evidence_reference": "source/_achievements_l_english.yml:280",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "\"If You Can't Beat 'Em, Join 'Em\" -> \"Nếu không thể đánh bại họ, hãy tham gia cùng họ.\"",
+      "source_sample": "\"If You Can't Beat 'Em, Join 'Em\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\""
+      ]
+    },
+    {
+      "id": "QUOTE-006",
+      "category": "QUOTE_STRUCTURE",
+      "scenario": "escaped_literal_backslash_n_not_physical_multiline",
+      "source": "No source key value spans a physical line",
+      "target": "No target pair; input sample documents the escaped sequence only",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "After JSON parsing, input_sample contains the literal backslash+n characters and no U+000A line-feed character.",
+      "source_evidence_reference": "Source-wide split-line scan; 0 unterminated key-value quote lines",
+      "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
+      "input_sample": "KEY: \"first\\nsecond\"",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "parsed_assertion": {
+        "contains_real_line_feed": false,
+        "contains_backslash_n": true
+      },
+      "reason_not_executable": "Source scan found no physical multiline value; this record only verifies the distinction between literal backslash+n and U+000A after JSON decoding."
+    },
+    {
+      "id": "NL-001",
+      "category": "NEWLINE",
+      "scenario": "literal_n_sequence_preserved",
+      "source": "source/_debug_l_english.yml:27",
+      "target": "\"Dòng thứ nhất.\\nDòng thứ hai.\"",
+      "expected": "PASS",
+      "assertion": "The escaped two-character sequence \n is preserved exactly and not converted to physical newline text.",
+      "source_evidence_reference": "source/_debug_l_english.yml:27",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "\"text\\n\\nnext\" vs \"văn bản\\n\\ntiếp\"",
+      "source_sample": "\"...Possessive] [SCOPE... ]\\n\\nI am ...\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\\n\\n"
+      ]
+    },
+    {
+      "id": "NL-002",
+      "category": "NEWLINE",
+      "scenario": "literal_n_removed",
+      "source": "source/map_markers_l_english.yml:18",
+      "target": "\"Đơn vị $NAME$ do $CONTROLLER$ chỉ huy, sĩ khí $MORALE|Y$%; tiếp viện mỗi tháng: $REINFORCEMENTS|Y$; trung đoàn: $REGIMENTS|Y$; bảo trì: $MAINTENANCE$.\"",
+      "expected": "DETECT",
+      "assertion": "Removing literal \\n changes layout evidence and requires UI/context review.",
+      "source_evidence_reference": "source/map_markers_l_english.yml:18",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "\"$NAME$ ($CONTROLLER$)\\n($MORALE|Y$%)(morale)\\nReinforcements/month: $REINFORCEMENTS|Y$\\nRegiments: $REGIMENTS|Y$\\nMaintenance: $MAINTENANCE$\" -> \"Đơn vị $NAME$ do $CONTROLLER$ chỉ huy, sĩ khí $MORALE|Y$%; tiếp viện mỗi tháng: $REINFORCEMENTS|Y$; trung đoàn: $REGIMENTS|Y$; bảo trì: $MAINTENANCE$.\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\\n",
+        "$NAME$",
+        "$CONTROLLER$",
+        "$MORALE|Y$",
+        "$REINFORCEMENTS|Y$",
+        "$REGIMENTS|Y$",
+        "$MAINTENANCE$"
+      ],
+      "expected_token_differences": [
+        "\\n"
+      ]
+    },
+    {
+      "id": "SCOPE-004",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "single_quoted_function_argument",
+      "source": "source/_achievements_l_english.yml:141",
+      "target": "[ShowSituationName('war_of_religions')]",
+      "expected": "PASS",
+      "assertion": "A bracketed function call and its exact single-quoted argument are preserved.",
+      "source_evidence_reference": "source/_achievements_l_english.yml:141; lion_of_the_north_tt",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "[ShowSituationName('war_of_religions')]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[ShowSituationName('war_of_religions')]"
+      ]
+    },
+    {
+      "id": "SCOPE-005",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "nested_scope_and_single_quoted_argument",
+      "source": "source/_debug_l_english.yml:27",
+      "target": "[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]",
+      "expected": "PASS",
+      "assertion": "Nested scope chains and all quoted arguments must be extracted as exact bracket content.",
+      "source_evidence_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]"
+      ]
+    },
+    {
+      "id": "SCOPE-006",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "multiple_arguments_with_parenthesized_value",
+      "source": "source/trade_orders_l_english.yml:306 TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT",
+      "target": "[import_tariff_with_icon] hiện được đặt ở mức [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] bởi [market_owner|e].",
+      "expected": "PASS",
+      "assertion": "The complete bracket expression, including Goods.Self, Market.Self, the parenthesized argument and modifier, is preserved byte-for-byte in a concrete Vietnamese target sample.",
+      "source_evidence_reference": "source/trade_orders_l_english.yml:306; TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT",
+      "evidence_status": "SOURCE_DERIVED_SYNTHETIC_TARGET",
+      "input_pair": "\"[import_tariff_with_icon] are currently set to [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] by the [market_owner|e].\" -> \"[import_tariff_with_icon] hiện được đặt ở mức [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] bởi [market_owner|e].\"",
+      "source_sample": "\"[import_tariff_with_icon] are currently set to [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] by the [market_owner|e].\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W]"
+      ]
+    },
+    {
+      "id": "SCOPE-007",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "nested_function_argument_mutated",
+      "source": "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]",
+      "target": "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM_CHANGED')]",
+      "expected": "FAIL",
+      "assertion": "Any argument or define key mutation is an exact bracket-token violation.",
+      "source_evidence_reference": "source/diplomacy_l_english.yml:869",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')] -> [GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM_CHANGED')]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]"
+      ],
+      "expected_token_differences": [
+        "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]"
+      ]
+    },
+    {
+      "id": "SCOPE-008",
+      "category": "SCOPE_OR_VARIABLE",
+      "scenario": "bracket_modifier_preserved",
+      "source": "source/interfaces_l_english.yml:1251",
+      "target": "[EconomyView.GetAllExpense|2+=]",
+      "expected": "PASS",
+      "assertion": "Bracket scope/function name and trailing modifier are preserved byte-for-byte.",
+      "source_evidence_reference": "source/interfaces_l_english.yml:1251",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "[EconomyView.GetAllExpense|2+=]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[EconomyView.GetAllExpense|2+=]"
+      ]
+    },
+    {
+      "id": "DOLLAR-004",
+      "category": "DOLLAR_PLACEHOLDER",
+      "scenario": "complex_modifier_preserved",
+      "source": "source/economy_l_english.yml:109",
+      "target": "$VAL|<+=2$",
+      "expected": "PASS",
+      "assertion": "The full modifier string, including angle and arithmetic characters, is preserved exactly.",
+      "source_evidence_reference": "source/economy_l_english.yml:109",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "$VAL|<+=2$ vs $VAL|<+=2$",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "$VAL|<+=2$"
+      ]
+    },
+    {
+      "id": "DOLLAR-005",
+      "category": "DOLLAR_PLACEHOLDER",
+      "scenario": "adjacent_placeholder_and_icon",
+      "source": "source/government_l_english.yml:514",
+      "target": "$VAL|0Y$$ICON$",
+      "expected": "PASS",
+      "assertion": "Adjacent dollar placeholders remain separate tokens and both identifiers are preserved.",
+      "source_evidence_reference": "source/government_l_english.yml:514",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "$VAL|0Y$$ICON$ vs $VAL|0Y$$ICON$",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "$VAL|0Y$",
+        "$ICON$"
+      ]
+    },
+    {
+      "id": "DOLLAR-006",
+      "category": "DOLLAR_PLACEHOLDER",
+      "scenario": "modifier_mutated",
+      "source": "source/effects_l_english.yml:2135",
+      "target": "$VALUE|-=2$",
+      "expected": "FAIL",
+      "assertion": "A modifier mutation changes formatting semantics and violates exact placeholder identity.",
+      "source_evidence_reference": "source/effects_l_english.yml:2135",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "$VALUE|+=2$ vs $VALUE|-=2$",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "$VALUE|+=2$"
+      ],
+      "expected_token_differences": [
+        "$VALUE|+=2$"
+      ]
+    },
+    {
+      "id": "FORMAT-004",
+      "category": "FORMAT_TAG",
+      "scenario": "simple_tag_preserved",
+      "source": "source/actions_l_english.yml:9",
+      "target": "#G 5#!",
+      "expected": "PASS",
+      "assertion": "Tag opening marker, tag name and closing marker are preserved.",
+      "source_evidence_reference": "source/actions_l_english.yml:9",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "#G 5#! vs #G 5#!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#G",
+        "#!"
+      ]
+    },
+    {
+      "id": "FORMAT-005",
+      "category": "FORMAT_DIRECTIVE",
+      "scenario": "exact_indent_newline_directive_preserved",
+      "source": "source/_achievements_l_english.yml:27 ACHIEVEMENTS_EXPLANATION",
+      "target": "#indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\\n$EFFECT_LIST_BULLET$Không có quy tắc trò chơi chặn thành tích nào được bật\\n$EFFECT_LIST_BULLET$Bạn chơi ở chế độ một người chơi",
+      "expected": "PASS",
+      "assertion": "The #indent_newline:2 directive is an exact control directive, not an ordinary paired formatting tag; it and the placeholder/newline tokens must remain unchanged.",
+      "source_evidence_reference": "source/_achievements_l_english.yml:27; ACHIEVEMENTS_EXPLANATION",
+      "evidence_status": "SOURCE_DERIVED_SYNTHETIC_TARGET",
+      "input_pair": "#indent_newline:2 Achievements are only unlockable if:\\n$EFFECT_LIST_BULLET$No achievement-blocking game rules are enabled\\n$EFFECT_LIST_BULLET$You play Single Player -> #indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\\n$EFFECT_LIST_BULLET$Không có quy tắc trò chơi chặn thành tích nào được bật\\n$EFFECT_LIST_BULLET$Bạn chơi ở chế độ một người chơi",
+      "fixture_classification": "EXECUTABLE",
+      "source_sample": "#indent_newline:2 Achievements are only unlockable if:\\n$EFFECT_LIST_BULLET$No achievement-blocking game rules are enabled\\n$EFFECT_LIST_BULLET$You play Single Player",
+      "protected_tokens": [
+        "#indent_newline:2",
+        "\\n",
+        "$EFFECT_LIST_BULLET$"
+      ]
+    },
+    {
+      "id": "FORMAT-006",
+      "category": "FORMAT_TAG",
+      "scenario": "nested_tooltip_tag",
+      "source": "source/economy_l_english.yml:113",
+      "target": "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!",
+      "expected": "PASS",
+      "assertion": "Parameterized tooltip syntax contains nested placeholder and icon tokens that must remain exact.",
+      "source_evidence_reference": "source/economy_l_english.yml:113",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#TOOLTIP:$BREAKDOWN_TAG$",
+        "$VAL|2+=L$",
+        "[gold_i]",
+        "#!"
+      ]
+    },
+    {
+      "id": "FORMAT-007",
+      "category": "FORMAT_TAG",
+      "scenario": "nested_tag_structure",
+      "source": "source/economy_l_english.yml:479",
+      "target": "#G #italic Low Risk#!#!",
+      "expected": "PASS",
+      "assertion": "Nested closing markers must remain balanced in exact order.",
+      "source_evidence_reference": "source/economy_l_english.yml:479",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "#G #italic Low Risk#!#!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#G",
+        "#italic",
+        "#!"
+      ]
+    },
+    {
+      "id": "FORMAT-008",
+      "category": "FORMAT_TAG",
+      "scenario": "missing_closing_marker",
+      "source": "source/actions_l_english.yml:9",
+      "target": "#G 5",
+      "expected": "FAIL",
+      "assertion": "A missing #! is a clear high-risk format-tag invariant violation.",
+      "source_evidence_reference": "source/actions_l_english.yml:9",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "#G 5#! vs #G 5",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#G",
+        "#!"
+      ],
+      "expected_token_differences": [
+        "#!"
+      ]
+    },
+    {
+      "id": "ICON-004",
+      "category": "ICON",
+      "scenario": "icon_identifier_preserved",
+      "source": "source/actions_l_english.yml:92",
+      "target": "@gold!",
+      "expected": "PASS",
+      "assertion": "Icon identifier and delimiters remain exact.",
+      "source_evidence_reference": "source/actions_l_english.yml:92",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "@gold! vs @gold!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "@gold!"
+      ]
+    },
+    {
+      "id": "ICON-005",
+      "category": "ICON",
+      "scenario": "icon_identifier_mutated",
+      "source": "source/actions_l_english.yml:92",
+      "target": "@prestige!",
+      "expected": "FAIL",
+      "assertion": "Changing @gold! to @prestige! changes the displayed game concept.",
+      "source_evidence_reference": "source/actions_l_english.yml:92",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "@gold! vs @prestige!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "@gold!"
+      ],
+      "expected_token_differences": [
+        "@gold!"
+      ]
+    },
+    {
+      "id": "ICON-006",
+      "category": "ICON",
+      "scenario": "dynamic_icon_placeholder",
+      "source": "source/economy_l_english.yml:156",
+      "target": "[$ICON$_i]",
+      "expected": "REVIEW_REQUIRED",
+      "assertion": "Dynamic bracket/icon composition is source-observed but runtime semantics require confirmation.",
+      "source_evidence_reference": "source/economy_l_english.yml:156",
+      "evidence_status": "SOURCE_DERIVED",
+      "input_pair": "[$ICON$_i]",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "Dynamic icon composition is source-observed but has no defensible executable Vietnamese target pair."
+    }
+  ],
+  "grammar_evidence": "EU5_LOCALIZATION_GRAMMAR_EVIDENCE.md",
+  "coverage": {
+    "fixture_count": 49,
+    "v0_1_fixture_count": 21,
+    "new_v0_2_fixture_count": 28,
+    "executable_fixture_count": 41,
+    "evidence_only_fixture_count": 8,
+    "category_counts": {
+      "DOLLAR_PLACEHOLDER": 6,
+      "DUPLICATE_KEY": 2,
+      "ENCODING": 2,
+      "ESCAPED_QUOTE": 3,
+      "FORMAT_DIRECTIVE": 1,
+      "FORMAT_TAG": 7,
+      "ICON": 6,
+      "KEY_STRUCTURE": 3,
+      "NEWLINE": 5,
+      "QUOTE_STRUCTURE": 6,
+      "SCOPE_OR_VARIABLE": 8
+    },
+    "expected_counts": {
+      "DETECT": 2,
+      "FAIL": 11,
+      "PASS": 29,
+      "REVIEW_REQUIRED": 7
+    },
+    "executable_category_counts": {
+      "DOLLAR_PLACEHOLDER": 6,
+      "DUPLICATE_KEY": 1,
+      "ESCAPED_QUOTE": 3,
+      "FORMAT_DIRECTIVE": 1,
+      "FORMAT_TAG": 7,
+      "ICON": 5,
+      "NEWLINE": 5,
+      "QUOTE_STRUCTURE": 5,
+      "SCOPE_OR_VARIABLE": 8
+    },
+    "evidence_only_category_counts": {
+      "DUPLICATE_KEY": 1,
+      "ENCODING": 2,
+      "ICON": 1,
+      "KEY_STRUCTURE": 3,
+      "QUOTE_STRUCTURE": 1
+    },
+    "test_level_counts": {
+      "STRING_LEVEL": {
+        "fixture_count": 34,
+        "executable_count": 29,
+        "evidence_only_count": 5
+      },
+      "TOKEN_LEVEL": {
+        "fixture_count": 15,
+        "executable_count": 12,
+        "evidence_only_count": 3
+      }
+    },
+    "test_purpose_level_counts": {
+      "CORPUS_VALIDATION": {
+        "STRING_LEVEL": 5,
+        "TOKEN_LEVEL": 3
+      },
+      "TOOL_BEHAVIOR_TEST": {
+        "STRING_LEVEL": 29,
+        "TOKEN_LEVEL": 12
+      }
+    },
+    "evidence_status_counts": {
+      "INHERITED_V0_1": 21,
+      "SOURCE_DERIVED": 22,
+      "SOURCE_DERIVED_SYNTHETIC_TARGET": 2,
+      "SOURCE_SCAN_NEGATIVE_UNVERIFIED": 3,
+      "SYNTHETIC_VALIDATOR_CASE": 1
+    },
+    "evidence_only_excluded_from_executable_pass_rates": 8
+  },
+  "baseline_reference": {
+    "source_branch": "docs/technical-integrity-foundation-v0.1",
+    "source_commit": "854677557989bbe42865efc091fbc685dd2b0b61",
+    "source_path": "documentation/technical-integrity/test_cases.json",
+    "snapshot_path": "tests/fixtures/test_cases_v0.1_baseline.json",
+    "snapshot_sha256": "3611385672faffadb50df25a96b5bc4f762baba53fb377477b058340a5c70153"
+  },
+  "evidence_statuses": [
+    "SOURCE_DERIVED",
+    "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
+    "SOURCE_DERIVED_SYNTHETIC_TARGET",
+    "SOURCE_INVARIANT_UNVERIFIED",
+    "SYNTHETIC_VALIDATOR_CASE"
+  ],
+  "test_purposes": [
+    "CORPUS_VALIDATION",
+    "TOOL_BEHAVIOR_TEST"
+  ],
+  "test_levels": [
+    "TOKEN_LEVEL",
+    "STRING_LEVEL"
+  ],
+  "result_categories": [
+    "CORPUS_VALIDATION",
+    "TOOL_BEHAVIOR_TEST"
+  ],
+  "source_provenance": {
+    "manifest_id": "EU5VH-SOURCE-MANIFEST-001",
+    "source_commit": "f00d85d3c54c3f138d0034020319c7b53dc58815",
+    "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b"
+  },
+  "fixture_metadata": {
+    "SCOPE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "DOLLAR-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "DOLLAR-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "DOLLAR-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "FORMAT-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "NEWLINE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "NEWLINE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "NEWLINE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ICON-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ICON-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ICON-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ESCQUOTE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ESCQUOTE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ESCQUOTE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "KEY-001": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "KEY-002": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "KEY-003": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "ENC-001": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "ENC-002": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "DUP-001": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DUP-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-006": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "NL-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "NL-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "SCOPE-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "SCOPE-006": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-007": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "SCOPE-008": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DOLLAR-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DOLLAR-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DOLLAR-006": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "FORMAT-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "FORMAT-006": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-007": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-008": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "ICON-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "ICON-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "ICON-006": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "TOKEN_LEVEL"
+    }
+  },
+  "source_reference_records": [
+    {
+      "fixture_id": "KEY-001",
+      "display_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_debug_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "KEY-002",
+      "display_reference": "source/character_names_l_english.yml:7482; Abul'l-Hassan",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/character_names_l_english.yml",
+      "line_start": 7482,
+      "line_end": 7482
+    },
+    {
+      "fixture_id": "KEY-003",
+      "display_reference": "Full source scan; no key declaration matching key:0",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Full source scan; no key declaration matching key:0"
+    },
+    {
+      "fixture_id": "ENC-001",
+      "display_reference": "All source .yml files; no single-file exception observed",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "All source .yml files; no single-file exception observed"
+    },
+    {
+      "fixture_id": "ENC-002",
+      "display_reference": "Source scan found LF; 0 CRLF files",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Source scan found LF; 0 CRLF files"
+    },
+    {
+      "fixture_id": "DUP-001",
+      "display_reference": "Source-wide parser scan",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Source-wide parser scan"
+    },
+    {
+      "fixture_id": "DUP-002",
+      "display_reference": "No observed duplicate; duplicate finding is conservative",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "No observed duplicate; duplicate finding is conservative"
+    },
+    {
+      "fixture_id": "QUOTE-004",
+      "display_reference": "source/_achievements_l_english.yml:290",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 290,
+      "line_end": 290
+    },
+    {
+      "fixture_id": "QUOTE-005",
+      "display_reference": "source/_achievements_l_english.yml:280",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 280,
+      "line_end": 280
+    },
+    {
+      "fixture_id": "QUOTE-006",
+      "display_reference": "Source-wide split-line scan; 0 unterminated key-value quote lines",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Source-wide split-line scan; 0 unterminated key-value quote lines"
+    },
+    {
+      "fixture_id": "NL-001",
+      "display_reference": "source/_debug_l_english.yml:27",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_debug_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "NL-002",
+      "display_reference": "source/map_markers_l_english.yml:18",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/map_markers_l_english.yml",
+      "line_start": 18,
+      "line_end": 18
+    },
+    {
+      "fixture_id": "SCOPE-004",
+      "display_reference": "source/_achievements_l_english.yml:141; lion_of_the_north_tt",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 141,
+      "line_end": 141
+    },
+    {
+      "fixture_id": "SCOPE-005",
+      "display_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_debug_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "SCOPE-006",
+      "display_reference": "source/trade_orders_l_english.yml:306; TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/trade_orders_l_english.yml",
+      "line_start": 306,
+      "line_end": 306
+    },
+    {
+      "fixture_id": "SCOPE-007",
+      "display_reference": "source/diplomacy_l_english.yml:869",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/diplomacy_l_english.yml",
+      "line_start": 869,
+      "line_end": 869
+    },
+    {
+      "fixture_id": "SCOPE-008",
+      "display_reference": "source/interfaces_l_english.yml:1251",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/interfaces_l_english.yml",
+      "line_start": 1251,
+      "line_end": 1251
+    },
+    {
+      "fixture_id": "DOLLAR-004",
+      "display_reference": "source/economy_l_english.yml:109",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 109,
+      "line_end": 109
+    },
+    {
+      "fixture_id": "DOLLAR-005",
+      "display_reference": "source/government_l_english.yml:514",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/government_l_english.yml",
+      "line_start": 514,
+      "line_end": 514
+    },
+    {
+      "fixture_id": "DOLLAR-006",
+      "display_reference": "source/effects_l_english.yml:2135",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/effects_l_english.yml",
+      "line_start": 2135,
+      "line_end": 2135
+    },
+    {
+      "fixture_id": "FORMAT-004",
+      "display_reference": "source/actions_l_english.yml:9",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 9,
+      "line_end": 9
+    },
+    {
+      "fixture_id": "FORMAT-005",
+      "display_reference": "source/_achievements_l_english.yml:27; ACHIEVEMENTS_EXPLANATION",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "FORMAT-006",
+      "display_reference": "source/economy_l_english.yml:113",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 113,
+      "line_end": 113
+    },
+    {
+      "fixture_id": "FORMAT-007",
+      "display_reference": "source/economy_l_english.yml:479",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 479,
+      "line_end": 479
+    },
+    {
+      "fixture_id": "FORMAT-008",
+      "display_reference": "source/actions_l_english.yml:9",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 9,
+      "line_end": 9
+    },
+    {
+      "fixture_id": "ICON-004",
+      "display_reference": "source/actions_l_english.yml:92",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 92,
+      "line_end": 92
+    },
+    {
+      "fixture_id": "ICON-005",
+      "display_reference": "source/actions_l_english.yml:92",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 92,
+      "line_end": 92
+    },
+    {
+      "fixture_id": "ICON-006",
+      "display_reference": "source/economy_l_english.yml:156",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 156,
+      "line_end": 156
+    }
+  ]
+}
