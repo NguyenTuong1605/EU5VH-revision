@@ -78,7 +78,7 @@ Evidence:
 - `source/character_names_l_english.yml:2007`
 - `source/casus_belli_l_english.yml:11`
 
-Literal `\n` occurs in 11,454 occurrences across 354 files.
+Literal `\n` occurs in 11,452 occurrences across 354 files.
 
 ```text
 debug.0001.desc: "[SCOPE.etCharacter('recipient').GetTitledFirstName] ...\n\nI am ..."
@@ -203,7 +203,7 @@ Evidence:
 
 ### Observed
 
-48,027 dollar-placeholder occurrences appear across 382 files.
+48,025 dollar-placeholder occurrences appear across 382 files.
 
 Plain placeholders:
 
@@ -306,7 +306,7 @@ Other source values use `#indent_newline:0`, `#indent_newline:1` and `#indent_ne
 
 ### Observed
 
-The source uses 8,389 closing `#!` markers across 273 files.
+The source uses 8,388 closing `#!` markers across 273 files.
 
 Simple and named tags:
 
@@ -419,11 +419,11 @@ Evidence:
 |---|---:|---|
 | Localization key | 253,404 entries | numeric key marker and duplicate-key runtime handling |
 | BOM | 584 files | loader normalization behavior |
-| `\n` | 11,454 occurrences / 354 files | exact UI expansion behavior |
+| `\n` | 11,452 occurrences / 354 files | exact UI expansion behavior |
 | Escaped quote `\"` | 542 occurrences / 18 files | parser acceptance of malformed quote boundaries |
-| Bracketed scopes/functions | 123,958 occurrences / 475 files | complete function grammar |
-| Dollar placeholders | 48,027 occurrences / 382 files | complete modifier semantics |
-| Formatting closing markers `#!` | 8,389 occurrences / 273 files | complete tag registry and nesting |
+| Bracketed scopes/functions | 123,742 matched pairs / 475 files | complete function grammar |
+| Dollar placeholders | 48,025 occurrences / 382 files | complete modifier semantics |
+| Formatting closing markers `#!` | 8,388 occurrences / 273 files | complete tag registry and nesting |
 | `#indent_newline:<N>` directives | Repeated in `_achievements`, `government` and `interfaces` source | complete directive registry and runtime indentation semantics |
 | Icons | 4,030 occurrences / 59 files | dynamic icon edge cases |
 
@@ -451,12 +451,12 @@ The manifest pins which source files were surveyed and allows a reviewer to
 verify each exact Git blob. A Git blob SHA-1 is Git object identity, not a
 standalone SHA-256 digest.
 
-**Reproducibility limitation:** the manifest does not reproduce the aggregate
-lexical counts in Sections 1–9. The scanner or exact commands used to derive
-those counts are not included in this PR. Accordingly, the file inventory and
-source examples are pinned evidence; aggregate counts remain reported survey
-results pending a reproducible scanner or independent rerun. This document
-does not claim independent parser/runtime conformance.
+The manifest now records the exact source inventory, and
+`tests/scan_grammar_evidence_v0_1.py` verifies the manifest before scanning:
+path set, 584-file count, committed tree SHA-1, per-file byte size, per-file Git
+blob SHA-1, and the worktree copy. Aggregate lexical counts are reproducible
+through the scanner, but they remain lexical source-survey results and do not
+claim parser/runtime conformance.
 
 ## 12. Reproducible source scanner
 
@@ -478,3 +478,24 @@ bracket metric is a lexical balanced-bracket count and does not interpret the fu
 EU5 function grammar. The report's historical aggregate figures should be compared
 against scanner output before being treated as reproducibly reproduced; any
 difference must be investigated rather than silently normalized.
+
+### 12.1 Corrected metric reconciliation
+
+All following values are deterministic results from one verified scan of manifest
+commit `f00d85d3c54c3f138d0034020319c7b53dc58815`, tree
+`e773aec22190b5e53a95ce136fb4d01e1f630e1b`, 584 `.yml` files.
+
+| Metric | Earlier evidence report | Reproduced scanner | Resolution |
+|---|---:|---:|---|
+| Localization entries | 253,404 | 253,404 | Confirmed |
+| Dollar-placeholder occurrences | 48,027 | 48,025 | Historical count has no reproducible line attribution; exact source-line cause remains unresolved |
+| Formatting closing markers `#!` | 8,389 | 8,388 | Historical count has no reproducible line attribution; exact source-line cause remains unresolved |
+| Literal `\n` escapes | 11,454 | 11,452 | Historical count has no reproducible line attribution; exact source-line cause remains unresolved |
+| Escaped quotes `\"` | 542 | 542 | Confirmed |
+| Icons | 4,030 | 4,030 | Confirmed |
+| Fully matched bracket expressions | 123,958 | 123,742 | Historical metric used a different bracket definition; scanner reports separate matched pairs and fully-balanced expressions |
+
+The scanner separately reports `matched_bracket_pairs`, `fully_balanced_expressions`,
+`unmatched_open_brackets`, `unmatched_close_brackets`, and
+`unfinished_expressions`. `[outer [inner]` is not fully balanced. It is not
+correct to name a matched-closing-bracket count a “balanced expression” count.

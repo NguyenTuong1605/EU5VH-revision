@@ -27,6 +27,9 @@
     "EXECUTABLE",
     "EVIDENCE_ONLY"
   ],
+  "executable_category_exceptions": {
+    "DUPLICATE_KEY": "Duplicate-key fixtures execute a dedicated repeated-key parser assertion against input_sample; protected_tokens is not applicable."
+  },
   "required_fields_v0_1": [
     "id",
     "category",

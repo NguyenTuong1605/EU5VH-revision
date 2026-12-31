@@ -88,11 +88,20 @@ Run the complete JSON, schema, protected-token and baseline-preservation validat
 
 ```sh
 python3 tests/validate_corpus_v0_2.py
+python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json
+python3 tests/scan_grammar_evidence_v0_1.py > /tmp/eu5vh_source_scan.json
+python3 -m compileall -q tests
+git diff --check
 ```
 
 The standard-library-only validator returns a non-zero exit code on failure and prints the per-ID v0.1 baseline comparison.
 
 Validation includes 21 per-ID comparisons of the complete JSON fixture objects, not just the required field subset. The validator also reports token assertions for each executable fixture; the retained v0.1 cases use category-specific extraction because their original objects have no v0.2 metadata.
+
+For v0.2 `EXECUTABLE` fixtures, `protected_tokens` must be present and non-empty unless
+the fixture category is explicitly declared as a category-specific exception.
+`DUPLICATE_KEY` is the controlled exception: it executes a dedicated repeated-key
+assertion against `input_sample` and does not use protected source/target token pairs.
 
 | Category | Fixture count |
 |---|---:|

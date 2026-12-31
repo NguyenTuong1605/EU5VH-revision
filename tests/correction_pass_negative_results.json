@@ -1,0 +1,97 @@
+{
+  "command": "python3 tests/test_correction_pass.py",
+  "exit_code": 0,
+  "status": "PASS",
+  "tests": [
+    {
+      "id": "NEG-001",
+      "test": "test_neg_001_version_marker",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-002",
+      "test": "test_neg_002_extra_manifest_file",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-003",
+      "test": "test_neg_003_deleted_manifest_file",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-004",
+      "test": "test_neg_004_sha1_change_same_size",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-005",
+      "test": "test_neg_005_byte_size_change",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-006",
+      "test": "test_neg_006_cross_file_duplicate",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-007",
+      "test": "test_neg_007_intra_file_duplicate",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-008",
+      "test": "test_neg_008_nested_unbalanced",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-009",
+      "test": "test_neg_009_unmatched_close",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-010",
+      "test": "test_neg_010_unmatched_open",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-011",
+      "test": "test_neg_011_missing_protected_tokens",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-012",
+      "test": "test_neg_012_empty_protected_tokens",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-013",
+      "test": "test_neg_013_mutated_protected_token",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-014",
+      "test": "test_neg_014_removed_protected_token",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-015",
+      "test": "test_neg_015_executable_no_assertion",
+      "exit_code": 0,
+      "status": "PASS"
+    }
+  ]
+}

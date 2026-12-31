@@ -53,6 +53,9 @@ REQUIRED_V2_FIELDS = {
     "evidence_status",
     "fixture_classification",
 }
+EXECUTABLE_CATEGORY_EXCEPTIONS = {
+    "DUPLICATE_KEY": "Duplicate-key fixtures execute a dedicated repeated-key parser assertion against input_sample; protected_tokens is not applicable.",
+}
 TOKEN_PATTERNS = {
     "SCOPE_OR_VARIABLE": re.compile(r"\[[^\[\]\n]*\]"),
     "DOLLAR_PLACEHOLDER": re.compile(r"\$[^$\n]+\$"),
@@ -145,6 +148,27 @@ def validate_baseline(corpus_cases: list[dict[str, Any]], baseline: dict[str, An
 def validate_executable_tokens(case: dict[str, Any], is_v0_1: bool) -> None:
     case_id = case["id"]
     category = case["category"]
+
+    if not is_v0_1:
+        explicit_tokens = case.get("protected_tokens")
+        if category in EXECUTABLE_CATEGORY_EXCEPTIONS:
+            require(
+                isinstance(case.get("assertion"), str) and bool(case["assertion"].strip()),
+                f"{case_id}: category-specific executable assertion is missing",
+            )
+            require(
+                isinstance(case.get("input_sample"), str) and bool(case["input_sample"].strip()),
+                f"{case_id}: DUPLICATE_KEY category-specific assertion needs input_sample",
+            )
+        else:
+            require(
+                isinstance(explicit_tokens, list) and bool(explicit_tokens),
+                f"{case_id}: EXECUTABLE v0.2 fixture is missing or has empty protected_tokens",
+            )
+            require(
+                all(isinstance(token, str) and bool(token) for token in explicit_tokens),
+                f"{case_id}: protected_tokens contains an empty or non-string token",
+            )
 
     if category == "DUPLICATE_KEY":
         sample = case.get("input_sample", case.get("target"))
@@ -270,13 +294,17 @@ def validate() -> None:
     require(len(cases) == EXPECTED_FIXTURE_COUNT, f"expected {EXPECTED_FIXTURE_COUNT} fixtures, got {len(cases)}")
     require(all(isinstance(case, dict) for case in cases), "every fixture must be an object")
 
-    for field in ("expected_results", "categories", "fixture_classifications", "required_fields_v0_1", "required_fields_v0_2", "optional_fields_v0_2", "coverage", "baseline_reference", "evidence_statuses"):
+    for field in ("expected_results", "categories", "fixture_classifications", "executable_category_exceptions", "required_fields_v0_1", "required_fields_v0_2", "optional_fields_v0_2", "coverage", "baseline_reference", "evidence_statuses"):
         require(field in corpus, f"missing top-level schema field: {field}")
     require(len(corpus["categories"]) == len(set(corpus["categories"])), "category enum contains duplicates")
     require(set(corpus["categories"]) == set(EXPECTED_CATEGORIES), "category enum does not match the v0.2 categories")
     require(len(corpus["expected_results"]) == len(set(corpus["expected_results"])), "expected_results enum contains duplicates")
     require(set(corpus["expected_results"]) == set(EXPECTED_OUTCOMES), "expected_results enum does not match expected outcomes")
     require(set(corpus["fixture_classifications"]) == {"EXECUTABLE", "EVIDENCE_ONLY"}, "fixture_classifications enum is invalid")
+    require(
+        corpus["executable_category_exceptions"] == EXECUTABLE_CATEGORY_EXCEPTIONS,
+        "executable_category_exceptions does not match the documented validator exceptions",
+    )
     require(corpus["required_fields_v0_1"] == ["id", "category", "scenario", "source", "target", "expected", "assertion"], "v0.1 required-field schema changed")
     require(set(corpus["required_fields_v0_2"]) == REQUIRED_V2_FIELDS, "v0.2 required-field schema is incomplete or unexpected")
     require(len(corpus["optional_fields_v0_2"]) == len(set(corpus["optional_fields_v0_2"])), "optional_fields_v0_2 contains duplicates")
