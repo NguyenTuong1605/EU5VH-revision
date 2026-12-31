@@ -182,7 +182,7 @@ A canonical `ReviewDecision` is required for human disposition. It must identify
 Decision types include Approve, Request Changes, Reject, and Defer. Subject-specific scopes include:
 
 - translation content: exact `TranslationRevision` and its exact source binding;
-- terminology: exact concept/term binding or term revision and affected scope;
+- terminology: exact `Term` identity or exact `TermBinding` identity, with the reviewed locale, concept, usage scope, and decision context. This Foundation does not define a `TermRevision` entity or imply immutable term revisioning; if one is introduced by a later approved design, decisions must bind to that exact revision;
 - export policy: exact `ExportPolicy` version and affected policy scope;
 - release artifact: exact `ExportManifest` and the release authorization scope.
 
@@ -284,4 +284,5 @@ These terms are not synonyms. A successful lexical test is not technical-validat
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial lifecycle and governance specification. |
+| 0.1 | 2026-12-31 | DRAFT | Final semantic correction: removed the undefined TermRevision reference and specified the current Term/TermBinding decision boundary. |
 | 0.1 | 2026-12-31 | DRAFT | Added separate manifest lifecycle, scoped ReviewDecision and QARun/QAResult subjects, EvidenceLink traceability, N01–N15 rules, and shared terminology. |
