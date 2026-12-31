@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  personality_events.1.title: "Nhiều mối quan tâm của [target_ruler.GetNameWithNoTooltip]"
  personality_events.1.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng tôi ngày càng quan tâm đến những hoạt động trí tuệ cao cấp và có thể dành nhiều ngày trò chuyện với những người uyên bác của [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng tôi. [target_ruler.GetHeSheFormal|U] đã bắt đầu mời các học giả từ gần xa đến giúp [target_ruler.GetHerHim] hiểu rõ hơn về cách thế giới và con người trong đó vận hành. \n\nVới tốc độ phát triển hiện tại, [target_ruler.GetName] [target_ruler.GetHerselfHimself] có thể trở thành một chuyên gia [target_ruler.GetHerHis] thực thụ nếu [target_ruler.GetSheHe] có thể dành đủ thời gian và nguồn lực cho các lĩnh vực [target_ruler.GetHerHis] mà mình lựa chọn."
  personality_events.1.a: "Chúng ta phải nỗ lực để hiểu thế giới vật chất xung quanh mình."
@@ -164,7 +164,7 @@
  personality_events.42.title: "Thế hệ mới"
  personality_events.42.desc: "Trong những năm qua, [target_ruler.GetName] đã thể hiện sự quan tâm lớn đến việc định hình quân đội của chúng ta và đã đích thân huấn luyện nhiều bộ óc trẻ sáng giá của quân đội. Thông qua những người được họ đỡ đầu này, [target_ruler.GetNameWithNoTooltip] đã có thể truyền bá [target_ruler.GetHerHis] những ý tưởng của họ trong hàng ngũ quân đội. [ROOT.GetCountry.GetGovernment.GetRulerTitle] tin rằng đã đến lúc [target_ruler.GetHerHis] học trò mới nhất của mình, [protege.GetName], thử sức [protege.GetHerHis]. Giờ đây chúng ta phải quyết định cách tốt nhất để [protege.GetSheHe] có thể mang lại lợi ích cho [ROOT.GetCountry.GetFlavorRank] cao quý của chúng ta."
  personality_events.42.a: "[protege.GetNameWithNoTooltip] nên tập trung vào các cuộc cải cách để nâng cao tinh thần của binh lính."
- personality_events.42.b: "Chúng ta cần một vị tướng mới."
+ personality_events.42.b: "Chúng ta cần một vị tướng mới." 
  personality_events.44.title: "Mặc cả quyết liệt"
  personality_events.44.desc: "Qua nhiều năm, nhiều người đã bắt đầu sợ [target_ruler.GetName] tại bàn đàm phán. [target_ruler.GetSheHe|U] hoàn toàn không khoan nhượng, hung dữ như sư tử và xảo quyệt như rắn. Cuối cùng, hầu hết mọi người đều nhượng bộ [target_ruler.GetNameWithNoTooltip] bất cứ điều gì [target_ruler.GetSheHe] muốn chỉ để thoát khỏi ánh mắt sắt đá của [target_ruler.GetHerHis]. Khi [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta triệu tập các chủ ngân hàng để đàm phán lại các khoản vay của quốc gia, tất cả chúng ta đều biết kết cục sẽ ra sao."
  personality_events.44.a: "Các chủ ngân hàng sẽ trằn trọc không ngủ được trong nhiều tháng tới!"

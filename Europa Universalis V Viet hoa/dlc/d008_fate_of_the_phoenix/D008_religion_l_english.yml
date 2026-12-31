@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  # Hellenism
 
@@ -138,7 +138,7 @@
  audacious_omen: "Người táo bạo"
  audacious_omen_desc: "Lao vào trận chiến để gây sát thương cho kẻ thù chắc chắn sẽ giúp chúng ta có được sự ưu ái của [ShowGodName('ares_god')] và giành được ân huệ của anh ấy."
  blood_soaked_omen: "Đẫm máu"
- blood_soaked_omen_desc: "Máu của kẻ thù chúng ta sẽ bị đổ ra và dâng lên cho vị thần đòi hỏi điều đó." #Blood Vì Thần Máu!
+ blood_soaked_omen_desc: "Máu của kẻ thù chúng ta sẽ bị đổ ra và dâng lên cho vị thần đòi hỏi điều đó." #Blood for the Blood God!
  malignant_omen: "Ác tính"
  malignant_omen_desc: "Không có chiến lược nào là quá xảo quyệt nếu mục đích là để tiêu diệt kẻ thù của chúng ta."
  indestructible_omen: "Bất khả phá hủy"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_eth.10.title: "[pero_covilha.GetNameWithNoTooltip]"
  flavor_eth.10.entry: "Pêro da Covilhã"
  flavor_eth.10.desc: "Một người đàn ông lạ mặt đã đến bờ biển của chúng ta, nhưng không phải bằng con đường [ShowAreaName('red_sea_area')] mà người nước ngoài thường đi đến đây. Ông ta tuyên bố mình là một phần của chuyến hành trình từ phía nam, một chuyến hành trình mà theo như chúng ta biết, chưa từng có ai thực hiện trước đây. Ông ta mang theo lời chào từ các vị vua Cơ Đốc giáo đồng đạo, mặc dù lời cầu nguyện của ông ta khác với những lời cầu nguyện mà chúng ta từng thấy trước đây. Chúng ta nên đối xử với người đàn ông này như thế nào?"
@@ -229,12 +229,13 @@
  flavor_eth.165.b: "Chúng ta đã vượt qua thời đại của những cuộc tranh luận tôn giáo."
  
 
- flavor_eth.200.title: "[ewostatewos.GetNameWithNoTooltip] Nhà sư" #senafe Debre Mariam https:///en.wikipedia.org/wiki/Debre_Mariam
+ flavor_eth.200.title: "[ewostatewos.GetNameWithNoTooltip] Nhà sư" #senafe Debre Mariam https://en.wikipedia.org/wiki/Debre_Mariam
  flavor_eth.200.entry: "Ewostatewos, nhà sư"
  flavor_eth.200.desc: "Trong những chuyến đi khắp đất nước để thăm các vị lãnh đạo, chúng tôi đã gặp một người thông thái đang giảng dạy cho dân thường. [ewostatewos.GetName] là một nhà sư và lãnh đạo tôn giáo đến từ phía bắc [ROOT.GetCountry.GetFlavorRank] của chúng tôi, ông có một tu viện và một số ít đệ tử, nhưng chỉ sau vài phút nghe bài giảng của ông, giám mục của chúng tôi đã nhanh chóng tỏ ra khó chịu với ông. \n\n[ewostatewos.GetNameWithNoTooltip] tuyên bố bảo vệ phong tục cổ xưa của [GetCountry('ETH').GetAdjective] [ShowReligionName('miaphysite')] dân thường là coi cả thứ Bảy và Chủ Nhật là ngày lễ. Giám mục của chúng tôi thì nói rằng giáo lý đó đi ngược lại mệnh lệnh của tộc trưởng chúng tôi ở [ShowLocationName('alexandria')] và có thể dẫn đến đủ loại vấn đề. Trong tâm trí ông, cách duy nhất là trừng phạt [ewostatewos.GetNameWithNoTooltip] vì đã dạy điều đó, để làm gương và không ai đi theo bước chân sai lầm của ông."
  flavor_eth.200.a: "Hãy làm theo lời khuyên của giám mục."
  flavor_eth.200.b: "Không cần phải trừng phạt, anh ta có thể đi nơi khác."
  flavor_eth.200.c: "Ông Ewostatewos có vẻ khôn ngoan hơn Giám mục của chúng ta, ông ấy có thể sẽ được bổ nhiệm vào vị trí đó."
+ flavor_eth.200.c.entry: "$name_eustathius.ethiopic_language$ seems wiser than our Bishop, he may get the position."
  flavor_eth.200.d: "Thực ra chúng tôi cũng quan tâm đến những điều ông ấy có thể dạy."
  
  flavor_eth.201.title: "[ewostatewos.GetNameWithNoTooltip], [GetCountry('ETH').GetAdjectiveWithNoTooltip] Nhà sư"
@@ -249,6 +250,7 @@
  flavor_eth.202.desc: "Những người theo [ewostatewos.GetName], vị sư bất mãn, hầu như đã biến mất trong thời gian sư phụ của họ vắng mặt và chúng tôi gần như đã quên mất ông ấy, đến mức sự trở lại của họ đã không được chúng tôi chú ý.\n\nTrong khi đó, họ đã xây dựng lại tu viện cũ của ông ấy và bắt đầu xây dựng những tu viện khác của riêng họ. Phe phái tu viện mới này bắt đầu tự gọi mình là #italic Ngôi nhà của [ewostatewos.GetNameWithNoTooltip]#!"
  house_of_ewostatewos_name: "Nhà Ewostatewos"
  flavor_eth.202.a: "Hãy cử một giáo sĩ tên Anorewos đến nói chuyện với họ."
+ flavor_eth.202.a.entry: "Send a clergyman $name_anorewos$, to talk to them."
  flavor_eth.202.b: "Chúng dám bất tuân lệnh [ROOT.GetCountry.GetGovernment.GetRulerTitle]! Không có cơ hội thứ hai!"
  flavor_eth.202.b.entry: "Chúng dám bất tuân lệnh ông ta! Không có cơ hội thứ hai!"
  flavor_eth.202.c: "Chúng tôi vẫn không quan tâm."

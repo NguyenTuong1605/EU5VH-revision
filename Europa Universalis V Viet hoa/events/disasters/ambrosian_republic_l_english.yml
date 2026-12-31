@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ambrosian_republic.1.title: "Một Chính phủ ổn định ở [ROOT.GetCountry.GetNameWithNoTooltip]"
  ambrosian_republic.1.desc: "Việc thành lập Cộng hòa Ambrosian Vàng không phải không gặp khó khăn, nhưng cuối cùng sự ổn định đã được thiết lập. Sau khi trải qua những thời kỳ hỗn loạn như vậy, quốc gia chúng ta đã thực sự được tôi luyện qua thử thách và trở nên mạnh mẽ hơn bao giờ hết. Hòa bình, công lý và tự do ngự trị khắp nơi [ROOT.GetCountry.GetName]."
  ambrosian_republic.1.b.desc: "Việc lập lại trật tự dưới sự cai trị của [target_country.GetName] không phải là không gặp khó khăn, nhưng cuối cùng sự yên bình sẽ thắng thế. Dù chuyện gì xảy ra, tương lai của chúng ta được đảm bảo dưới sự dẫn dắt của đối tác cấp cao. Hòa bình, công lý và tự do ngự trị khắp [ROOT.GetCountry.GetName]."

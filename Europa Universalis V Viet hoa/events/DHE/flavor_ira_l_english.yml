@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ira.1.title: "Các cuộc cải cách của [target_character.GetNameWithNoTooltip]"
  flavor_ira.1.entry: "Cải cách của một vị vua Ba Tư"
  flavor_ira.1.desc: "[target_character.GetName] đã chứng tỏ [target_character.GetHerHis] bản lĩnh là người thống nhất [ShowRegionName('persia_region')]. Tuy nhiên, [ShowCultureName('mongolian_culture')] cuộc chinh phục khu vực đã dẫn đến [GetInternationalOrganizationType('ilkhanate').GetName], cũng như các cuộc xâm lược nước ngoài khác đã nhấn mạnh sự cần thiết phải cải cách đáng kể ở [target_country.GetLongName] nếu [target_country.GetFlavorRank] muốn trường tồn theo thời gian."
@@ -49,6 +49,7 @@
  flavor_ira.7.entry: "Tārīkh-e 'Ālam-ārā-ye"
  flavor_ira.7.desc: "Sau cả đời làm việc trong bộ máy quan liêu [target_country.GetGovernment.GetAdjective], [target_character.GetName] đã hoàn thành một biên niên sử tuyệt vời về lịch sử của đất nước chúng ta. Bắt đầu từ khi thành lập [target_country.GetFlavorRank], [target_character.GetLastName] tiếp tục kể lại các sự kiện của mỗi vị vua kể từ đó - với trọng tâm rõ ràng vào [target_ruler.GetName]. Những phần gần đây hơn của giai đoạn được đề cập trong biên niên sử được rút ra từ kinh nghiệm phong phú của chính [target_character.GetLastNameWithNoTooltip] trong thời gian [target_character.GetHerHis] phục vụ cho [target_country.Custom('GetSeatOfPower')]."
  flavor_ira.7.a: "Một bản kể lại xuất sắc!"
+ variable_iskander_munshi_tt: "Eskandar Beg Munshi Chronicles the Reign"
 
  flavor_ira.8.title: "An-Najaf al-Ashraf"
  flavor_ira.8.entry: "$flavor_ira.8.title$"
@@ -313,6 +314,7 @@
  flavor_ira.46.a: "Chúng ta sẽ không đẩy [ROOT.GetCountry.GetFlavorRank] vào tình trạng hỗn loạn."
  flavor_ira.46.a.entry: "Chúng ta sẽ không đẩy vương quốc vào hỗn loạn."
  flavor_ira.46.b: "Chúng tôi sẵn sàng chiến đấu chống lại những kẻ giả mạo này."
+ variable_ira_qajar_dynasty_rebellion_flag_tt: "The Qajar Tribes are in Rebellion"
  qajar_pretenders: "[ShowDynastyNameWithNoTooltip('qajar_dynasty')] Kẻ giả mạo"
 
  flavor_ira.47.title: "Sự trỗi dậy của triều đại [ShowDynastyNameWithNoTooltip('safavid_dynasty')]"
@@ -359,6 +361,7 @@
  flavor_ira.1000.a: "Sự cạnh tranh này là di sản của chúng ta..."
  flavor_ira.1000.a.tt: "Chúng ta sẽ tạo điều kiện cho nhiều [events|e] hơn nữa, điều này càng làm trầm trọng thêm [target_country.GetName]"
  flavor_ira.1000.b: "...nhưng đó không nhất thiết phải là số phận của chúng ta."
+ variable_strongest_beylik_variable_tt: "We are the Strongest of the Beyliks"
  flavor_ira.1001.a: "Cuối cùng, chúng sẽ phải quỳ gối trước chúng ta."
 
  flavor_ira.1010.title: "$qizilbash$ Các cuộc nổi dậy ở [target_location.GetNameWithNoTooltip]"
@@ -400,6 +403,7 @@
  flavor_ira.1101.desc: "Tầng lớp quý tộc của [target_country.GetName] cũng giống như bất kỳ tầng lớp nào khác: bao gồm các thành viên trong xã hội sở hữu đất đai và tận tâm với các vấn đề chiến tranh của nhà nước. Tương tự như tất cả các gia tộc quý tộc trong lịch sử, tầng lớp quý tộc của chúng ta cố gắng mở rộng ảnh hưởng của họ đối với nhà nước bằng cách làm suy yếu quyền cai trị của [target_country.GetGovernment.GetRulerTitle], làm suy yếu quyền lực của [target_character.GetHerHis]. \n\n[origin_character.GetName] đã có sự khôn ngoan và tầm nhìn xa để dự đoán cuộc đấu tranh quyền lực, và do đó đã thành lập [ShowUnitDefinitionNameWithNoTooltip('a_ghilman')]. Giờ đây, dưới sự cai trị tài giỏi của [target_character.GetName], quyền lực chính trị của tất cả các phe phái đã bị loại bỏ. Cả [target_country.GetGovernment.GetEstateName('nobles_estate')] lẫn [target_country.Custom('GetQizilbashEstateName')] đều không có sự ủng hộ của các nhà lãnh đạo quân sự khác để áp đặt ý chí của họ lên [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  flavor_ira.1101.a: "Chia để trị."
  flavor_ira.1101.b: "Tuy nhiên, có lẽ chúng ta cần đến sự ảnh hưởng của họ vào lúc này."
+ variable_ira_ghilman_event_tt: "The Ghilman Slave-Soldiers Rise in Influence"
 
  flavor_ira.1200.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ShowReligionNameWithNoTooltip('shia')]"
  flavor_ira.1200.entry: "$IRA_ADJ$ Shia"

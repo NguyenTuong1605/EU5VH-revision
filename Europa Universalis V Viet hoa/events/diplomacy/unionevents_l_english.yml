@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  unionevents.1.title: "Các quý tộc địa phương biểu tình"
  unionevents.1.desc: "[ROOT.GetCountry.GetGovernment.GetFullRulerName|U] có vẻ như đang ưu ái các quý tộc [ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.GetName] hơn là các quý tộc [ROOT.GetCountry.GetCulture.GetName]. Giới quý tộc hiện tại của chúng ta đang rất bất bình vì hàng thế kỷ truyền thống tốt đẹp của họ đang bị phớt lờ một cách ngu ngốc. Điều này sẽ gây ra một số hậu quả nghiêm trọng cho vương quốc của chúng ta."
  unionevents.1.a: "Hãy chặt đầu vài tên trong số chúng!"

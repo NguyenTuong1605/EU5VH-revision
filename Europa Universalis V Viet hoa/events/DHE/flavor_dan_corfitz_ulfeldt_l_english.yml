@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_dan_corfitz_ulfeldt.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_dan_corfitz_ulfeldt.1.entry: "Corfits Ulfeldt"
  flavor_dan_corfitz_ulfeldt.1.desc: "[target_character.GetName] đã trở về [ROOT.GetCountry.GetName] sau khi du học tại [ShowLocationName('padova')], và bằng cách đó, anh ấy đã nhanh chóng giới thiệu [target_character.GetHerselfHimself] với [target_ruler.GetName] tốt bụng của chúng ta. Anh ấy đề nghị phục vụ [ROOT.GetCountry.GetFlavorRank], và hứa sẽ có rất nhiều việc."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_zzz.1.title: "Những bức tường của [target_location.GetNameWithNoTooltip]"
  flavor_zzz.1.entry: "Những bức tường thành Zazzau"
  flavor_zzz.1.desc: "Với sự gia tăng chủ nghĩa quân sự của chúng ta ở [ShowRegionName('guinea_region')], [target_location.GetName] đã trở thành trung tâm không chỉ của văn hóa mà còn của xung đột. Vì vậy, [target_character.GetName] muốn xây dựng những bức tường nhân danh [target_character.GetHerHis], đảm bảo rằng [target_location.GetRank.GetName] sẽ không bao giờ sụp đổ."

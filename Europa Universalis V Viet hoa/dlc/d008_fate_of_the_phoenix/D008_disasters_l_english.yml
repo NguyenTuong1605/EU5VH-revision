@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 #Fate of the Phoenix
  fate_of_the_phoenix: "Số phận của Phượng Hoàng"
@@ -66,7 +66,7 @@
  fate_of_the_phoenix.10.title: "Sự xuất hiện của một Strategos trung thành"
  fate_of_the_phoenix.10.desc: "Trong nhiều thập kỷ, [target_character.GetName], chỉ huy của [target_unit.GetName], đã phục vụ xuất sắc. Thông qua lòng trung thành và những chiến thắng liên tiếp, [target_character.GetSheHe] đã trở thành biểu tượng cho binh lính, hiện thân của kỷ luật và quyết tâm trong thời điểm bất ổn."
  fate_of_the_phoenix.10.a: "[target_character.GetShortNameWithNoTooltip] sẽ dẫn chúng ta đến chiến thắng!"
- major_victories_enhance_stats_tt: "Nếu [target_character.GetName] thắng giải lớn [battles|e], [target_character.GetHerHis] [abilities|e] có thể cải thiện"
+ major_victories_enhance_stats_tt: "Nếu [target_character.GetName] thắng giải lớn [battles|e], [target_character.GetHerHis] [abilities|e] có thể cải thiện" 
  
  fate_of_the_phoenix.11.title: "[target_character.GetNameWithNoTooltip] Giành được chiến thắng vĩ đại"
  fate_of_the_phoenix.11.desc: "[target_unit.GetName] của chúng ta đã giành được một chiến thắng vĩ đại trước một đội quân do [target_losing_country.GetName] chỉ huy, tại [target_location.GetName]. Tin tức về chiến thắng lan truyền nhanh chóng, củng cố niềm tin rằng Phượng Hoàng vẫn còn trường tồn. [target_character.GetShortName] đang trên đường [target_character.GetHerHis] trở thành một nhân vật huyền thoại."
@@ -89,6 +89,7 @@
  num_of_reforms_desc: "Số lượng cải cách"
  unlock_allelengyon_bureaucracy_kephalai_bureaucracy_tt: "Mở khóa $allelengyon_bureaucracy$ và $kephalai_bureaucracy$ [bureaucracies|e]"
  unlock_kritai_katholikoi_reformed_extra_effect: "[ShowModifierTypeName('country_cabinet_efficiency')] Hiệu ứng của [ShowGovernmentReformName('kritai_katholikoi_reformed')] [government_reform|e] sẽ trở nên vĩnh viễn"
+ italian_wars_empowerment_if_latin_tt: "Should we spearhead the [GetUniqueInternationalOrganization('foreign_league_balkan').GetName] during the upcoming [GetSituationByKey('italian_wars').GetName] [situation|e], [ShowCultureGroupName('italian_group')] [countries|e] may join our League more easily based on our [ShowSocietyDirectionName('latinization')]"
 
  fate_of_the_phoenix.15.title: "Kỷ nguyên suy tàn"
  fate_of_the_phoenix.15.desc: "Bất chấp những nỗ lực của chúng ta, những vùng đất vừa mất không thể giành lại được. Sự trỗi dậy của các Beylik lân cận, cùng với các thế lực thù địch bên ngoài biên giới [ShowRegionName('balkan_region')] của chúng ta, đã khiến việc đảo ngược tình thế trở nên bất khả thi. Sự suy tàn kéo dài vẫn tiếp diễn, và tương lai của [ROOT.GetCountry.GetFlavorRank] chìm trong bất ổn."

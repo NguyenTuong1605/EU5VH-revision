@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_wls.10.title: "Eisteddfod của [target_location.GetNameWithNoTooltip]"
  flavor_wls.10.desc: "Eisteddfod là một lễ hội văn hóa có nguồn gốc cổ xưa, một cuộc thi phổ biến nơi các thi sĩ và nhạc sĩ trình diễn những màn trình diễn âm nhạc và thơ ca đáng kinh ngạc. Năm nay, lễ hội dự kiến sẽ diễn ra ở [target_location.GetName].\n\nMặc dù lễ hội là một sự tôn vinh nghệ thuật và văn hóa, chúng tôi lo ngại rằng nó có thể kích động tình cảm chống đối [ROOT.GetCountry.GetCulture.GetName] và làm suy yếu quyền kiểm soát của chúng tôi đối với [target_location.GetProvince.GetName].\n\nTrong khi chúng tôi có thể đơn giản bỏ qua lễ hội như một hội chợ nông thôn, chúng tôi cũng có thể làm giảm bớt các thông điệp chính trị bằng cách đảm bảo rằng chỉ những thi sĩ được cấp phép (người hát những bài hát được chấp thuận) mới được biểu diễn.\n\nTất nhiên, chúng tôi cũng có thể giải tán sự hỗn loạn nông thôn này bằng một đội quân vũ trang."
  flavor_wls.10.a: "Hãy để ban tổ chức tự do quyết định."
@@ -51,6 +51,8 @@
  flavor_wls.15.tt5: "Các quý tộc sẽ bị từ chối"
  flavor_wls.15.d: "Hãy thả anh ta ra."
  flavor_wls.15.tt6: "Edmund Mortimer sẽ được thả tự do."
+ tripartite_indenture_tt: "[GetCountry('ENG').GetName] has agreed to divide the realm under the Tripartite Indenture"
+ ransom_paid_edmund_mortimer_tt: "[GetCountry('ENG').GetName] has paid a ransom for Edmund Mortimer's release"
 
  flavor_wls.16.title: "Một bậc thầy tình báo báo cáo"
  flavor_wls.16.desc_england_success: "Gia đình [dishonorable_dynasty.GetName] đã khen ngợi [GetCountry('ENG').GetGovernment.GetRuler.GetName] vì sự hào phóng của họ và đã đồng ý hạ vũ khí. Các gián điệp của chúng tôi xác nhận đã nhìn thấy quân đội của họ giải tán."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  horde_civil_war.1.title: "Cuộc khủng hoảng kế vị [ShowGovernmentTypeNameWithNoTooltip('steppe_horde')]"
  horde_civil_war.1.desc: "Cái chết của người cai trị trước đây đã khiến [target_country.GetLongName] rơi vào tình thế bấp bênh. [target_country.Custom('GetRulerOrRegentTitle')] mới có thể đã lên ngôi [target_country.GetAdjectiveWithNoTooltip], nhưng [target_character.GetSheHe] lại thiếu sự đoàn kết và ủng hộ của các chiến binh [target_character.GetHerHis]. Vì vậy, [scope_pretender.GetName], một lãnh chúa trong biên giới của chúng ta, đã bắt đầu tập hợp những người trung thành để thách thức [target_character.GetName] giành lấy ngai vàng [target_character.GetHerHis]..."
  horde_civil_war.1.a: "Mang cho tôi cái đầu [scope_pretender.GetHerHis] cắm trên cọc!"

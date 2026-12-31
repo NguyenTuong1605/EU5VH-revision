@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ned.1.title: "[target_location.GetNameWithNoTooltip] bốc cháy"
  flavor_ned.1.entry: "Harlingen bốc cháy"
  flavor_ned.1.desc: "Thảm kịch đã xảy ra ở [target_location.GetRank.GetName] của [target_location.GetName]! Một đám cháy lớn đã bùng phát, nhấn chìm một phần của [target_location.GetRank.GetNameWithNoTooltip], chẳng hạn như #italic Hội trường Hội đồng#! và #italic Kho lưu trữ#!. Người dân ở đó đã cố gắng dập lửa, nhưng một số người đã bị mắc kẹt trong đám cháy và thiệt mạng."
@@ -27,9 +27,10 @@
  flavor_ned.4.title: "[target_character.GetNameWithNoTooltip]"
  flavor_ned.4.entry: "Pieter Post, kiến trúc sư người Hà Lan"
  flavor_ned.4.desc: "Với thời kỳ hoàng kim của văn hóa và kiến trúc, dân số của chúng ta đã bắt đầu chuyển hướng sang những vấn đề ngoài chiến tranh và thương mại. Một trong số đó là [target_character.GetName], người tiên phong của phong cách kiến trúc Baroque Hà Lan #italic#!. Nếu chúng ta trợ cấp cho ông ấy, ông ấy có thể đưa nền văn hóa dân tộc chúng ta lên một tầm cao mới."
- flavor_ned.4.historical_info: "Trong thế kỷ 17, Hà Lan chứng kiến sự trỗi dậy của phong cách kiến trúc Baroque. Pieter Post, cùng với cộng sự Jacob van Campen, là những người tiên phong chính của phong cách này, thiết kế nhiều cung điện và bảo tàng mới."
+ flavor_ned.4.historical_info: "Trong thế kỷ 17, Hà Lan chứng kiến sự trỗi dậy của phong cách kiến trúc Baroque. Pieter Post, cùng với cộng sự Jacob van Campen, là những người tiên phong chính của phong cách này, thiết kế nhiều cung điện và bảo tàng mới." 
  flavor_ned.4.a: "Chúng tôi ủng hộ anh ấy."
  flavor_ned.4.b: "Cần xây dựng những công trình tốt hơn? Tiền của chúng ta cần được sử dụng vào những việc khác."
+ variable_ned_sponsored_baroque_architecture_flag_tt: "Baroque Architecture has been Sponsored"
  
  flavor_ned.5.title: "Đổi lấy [ShowRegionNameWithNoTooltip('japan_region')]"
  flavor_ned.5.entry: "Thương mại tại khu vực Nhật Bản"
@@ -64,13 +65,6 @@
  flavor_ned.9.desc: "Hòn đảo [ShowAreaName('sailan_area')] đóng vai trò là khu vực chiến lược đối với bất kỳ thương nhân nào ở $india$. [target_country.GetName] kiểm soát [ShowLocationName('kurunegala')], và cách duy nhất để chiếm được nó là bằng vũ lực."
  flavor_ned.9.a: "[ShowAreaNameWithNoTooltip('sailan_area')] thuộc về chúng ta."
  flavor_ned.9.b: "Phát động chiến tranh ở đó sẽ không phải là một quyết định khôn ngoan."
-
- flavor_ned.10.title: "Năm [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Đô đốc"
- flavor_ned.10.entry: "$flavor_ned.10.title$"
- flavor_ned.10.desc: "Vùng đất của chúng ta có thể do [target_character.GetName] cai trị, nhưng sự khác biệt giữa các tỉnh đã chia rẽ [ShowBuildingTypeName('admiralty')] của chúng ta. Sự bè phái giữa [ShowLocationName('groningen')], [ShowLocationName('hoorn')], [ShowLocationName('rotterdam')], [ShowLocationName('middelburg')] và [ShowLocationName('amsterdam')] ngăn cản chúng ta thống nhất hải quân. Tuy nhiên, việc cho phép họ theo đuổi lợi ích của mình có thể dẫn đến sự cam kết cao hơn từ mỗi bên."
- flavor_ned.10.a: "Hãy để cho các đô đốc hải quân này tồn tại độc lập."
- flavor_ned.10.b: "Hãy hợp nhất chúng thành một."
- NED_UNLOCKS_UNIFIED_ADMIRALTIES_GOV_REFORM: "Mở khóa [ShowGovernmentReformName('unified_admiralty_reform')] [government_reform|e]."
  
  flavor_ned.11.title: "Giải quyết [ShowAreaNameWithNoTooltip('taiwan_area')]"
  flavor_ned.11.entry: "Định cư khu vực Đài Loan"
@@ -99,13 +93,6 @@
  flavor_ned.14.desc: "Chiến tranh và bất hạnh đã hoành hành [ROOT.GetCountry.GetName]. Với việc lực lượng của [target_country.GetName] đã nắm quyền kiểm soát [ROOT.GetCountry.GetCapital.GetName], phần lớn [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] coi tham vọng của [target_character.GetName] và [target_character.GetHisHer] là nguyên nhân duy nhất của tất cả những điều này. Một đám đông giận dữ hiện đã tụ tập bên ngoài nhà của [target_character.GetNameWithNoTooltip] để hành quyết [target_character.GetHimHer]. Mặc dù bài phát biểu đầy sức thuyết phục của [target_character.GetHisHer], đám đông vẫn không dừng lại. Như những con thú, chúng tấn công [target_character.GetHimHer], dẫn đến cái chết của [target_character.GetHisHer]. Sau đó, một số bộ phận cơ thể bị mất, bị ăn thịt bởi đám đông tàn nhẫn đã tấn công [target_character.GetHimHer] ngay từ đầu."
  flavor_ned.14.a: "Ngay cả bây giờ, [ROOT.GetCountry.GetNameWithNoTooltip] vẫn không an toàn..."
  flavor_ned.14.a.entry: "Ngay cả bây giờ, chúng ta vẫn chưa an toàn..."
- 
- flavor_ned.15.title: "Bảy tỉnh"
- flavor_ned.15.entry: "$flavor_ned.15.title$"
- flavor_ned.15.desc: "Mặc dù các nước Vùng đất thấp đã được thống nhất vì một mục tiêu chung, nhưng họ vẫn bị chia rẽ do các tranh chấp về luật định và khác biệt văn hóa. Tuy nhiên, chúng ta có thể tận dụng sự bất đồng này để có lợi cho mình. Bằng cách thành lập một liên bang, nơi mỗi tỉnh có luật lệ và quyền lợi riêng, đồng thời vẫn tuân theo chính phủ trung ương, chúng ta có thể đảm bảo rằng mỗi tỉnh đều được bảo vệ và phát triển độc lập, cho phép chúng ta hướng ra bên ngoài nhiều hơn."
- flavor_ned.15.historical_info: "Trong cuộc Khởi nghĩa Hà Lan chống lại nhà Habsburg, người dân Hà Lan đã thành lập một liên minh trong đó mỗi tỉnh được phép giữ lại quyền lợi riêng của mình. Tuy nhiên, liên minh này vẫn bị chia rẽ bởi các phe phái, khi phe ủng hộ Nhà nước và phe ủng hộ Chính quyền Cộng hòa tranh giành quyền kiểm soát các tỉnh. Mãi đến thời kỳ Napoléon và nền Cộng hòa Batavia, toàn bộ hệ thống này mới bị bãi bỏ, dẫn đến sự hình thành Vương quốc Hà Lan như chúng ta biết ngày nay."
- flavor_ned.15.a: "Chúng ta hãy cùng nhau thành lập liên minh này."
- flavor_ned.15.b: "Phân quyền không phải là giải pháp."
  
  flavor_ned.16.title: "Thời kỳ hoàng kim của văn hóa [target_country.GetCulture.GetNameWithNoTooltip]"
  flavor_ned.16.entry: "Thời kỳ hoàng kim của văn hóa Hà Lan"
@@ -141,6 +128,7 @@
  flavor_ned.20.entry: "$flavor_ned.20.title$"
  flavor_ned.20.desc: "Các thương nhân của chúng ta cuối cùng đã có được nguồn cung [ShowGoodsName('pepper')]. Người dân [target_country.GetAdjective] giờ đây cuối cùng cũng có thể sử dụng mặt hàng mới này trong việc nấu nướng."
  flavor_ned.20.a: "Chừng nào chúng ta còn hải quân, [ShowGoodsNameWithNoTooltip('pepper')] sẽ vẫn chảy."
+ variable_ned_spice_greed_flag_tt: "Greed for Spices Grips the Republic"
  
  flavor_ned.21.title: "Triết lý của [target_character.GetNameWithNoTooltip]"
  flavor_ned.21.entry: "Triết lý của Pierre Bayle"
@@ -256,11 +244,12 @@
  flavor_ned.1002.desc: "Với việc chính quyền cũ của [target_country.GetName] bị lật đổ, [target_character.GetName] hiện là người cai trị hợp pháp của toàn bộ vùng đất [target_country.GetAdjectiveWithNoTooltip]. [target_character.GetHeShe|U] và [target_character.GetHisHer] [ROOT.GetCountry.GetGovernment.GetParliament.GetName] hiện đã sẵn sàng thảo luận về vấn đề [target_country.GetNameWithNoTooltip]."
  flavor_ned.1002.a: "Họ sẽ phải tuân theo [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]."
  flavor_ned.1002.a.entry: "Họ sẽ phải tuân phục $crown_estate$ của chúng ta."
+ variable_glorious_revolution_immortal_seven_flag_tt: "The Immortal Seven have Invited Our Intervention"
 
  flavor_ned.1003.title: "Sự hội nhập của nước Anh"
  flavor_ned.1003.desc: "Mặc dù lãnh thổ nước Anh hiện đang nằm dưới sự cai trị của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')], một bộ phận dân chúng vẫn đang chống lại sự cai trị của chúng ta. Chúng ta nên thảo luận với [ROOT.GetCountry.GetGovernment.GetParliament.GetName] về vấn đề này và cố gắng tìm ra giải pháp."
  flavor_ned.1003.a: "Bằng cách này hay cách khác, họ sẽ phải quỳ gối."
  
- #Goods demands: 
+ #Goods demands:
  dutch_spice_lust: "Sự thèm khát gia vị"
  ned_increased_grain_demands: "Nhu cầu ngũ cốc tăng cao"

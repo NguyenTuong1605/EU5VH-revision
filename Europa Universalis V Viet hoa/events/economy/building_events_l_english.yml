@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  building.1.title: "Đại học [new_university.GetNameWithNoTooltip]"
  building.1.desc: "Sau một loạt các cuộc tranh luận gay gắt dẫn đến bạo lực, các học giả từ Đại học [old_university.GetName] đã chạy trốn đến [new_university.GetName] để thành lập một cơ sở giáo dục đối thủ ở đó. \n\n[old_university.GetNameWithNoTooltip] cựu sinh viên chiếm một phần đáng kể trong [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], và họ đang kiến ​​nghị chúng tôi trấn áp cuộc nổi loạn giáo dục này."
  building.1.a: "Hãy khuyến khích cơ sở giáo dục mới này."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  colonial_federation_events.1000.title: "Tập trung hóa của [target_io.GetNameWithNoTooltip]"
  colonial_federation_events.1000.desc: "Ban đầu là một liên minh giữa nhiều thần dân thuộc địa của các cường quốc nước ngoài, [target_io.GetName] đã phát triển thành một nhà nước hoạt động với nhiều chính trị nội bộ và một mặt trận thống nhất bên ngoài. Tuy nhiên, kể từ ngày này trở đi, [target_io.GetNameWithNoTooltip] sẽ không còn chỉ là một liên kết lỏng lẻo nữa, mà là một cường quốc thống nhất do [target_character.GetName] của [target_country.GetName] lãnh đạo."

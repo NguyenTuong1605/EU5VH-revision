@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  great_pirate_era.1.title: "[target_country.GetNameWithNoTooltip] Tăng lên"
  great_pirate_era.1.desc: "[target_location.GetName] đã trở thành nạn nhân của nạn cướp biển hoành hành! Bọn sát thủ địa phương thậm chí còn tuyên bố [target_country.GetLongName]. Được tiếp thêm sức mạnh bởi sự vắng mặt của chính quyền hợp pháp trên đảo, chúng đã chiếm giữ pháo đài và tuyên bố thành lập một nước cộng hòa cướp biển.\n\n Đứng đầu là tên thuyền trưởng cướp biển khét tiếng [target_character.GetName] và [target_character2.GetName], quyền kiểm soát mong manh của chúng đối với băng đảng tội phạm trên đảo liên tục bị thử thách bởi các thuộc hạ tàn nhẫn, luôn sẵn sàng khai thác bất kỳ dấu hiệu yếu kém nào.\n\n Cái gọi là nước cộng hòa này không chỉ là sự vi phạm chủ quyền của chúng ta đối với [ShowProvinceDefinitionName('bahamas_province')] mà còn là một thách thức trực tiếp đối với trật tự và các giá trị của tất cả các quốc gia văn minh. Giờ đây, sự hỗn loạn đang ngự trị ở [target_country.GetNameWithNoTooltip]."

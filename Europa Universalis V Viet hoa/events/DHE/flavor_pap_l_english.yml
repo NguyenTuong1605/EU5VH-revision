@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_pap.1.title: "Tái tổ chức Tòa án Dị giáo"
  flavor_pap.1.entry: "$flavor_pap.1.title$"
  flavor_pap.1.desc: "Theo sáng kiến của [future_paul_iv_scope.GetName] từ [ShowLocationName('naples')], [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã tổ chức lại Tòa án Dị giáo La Mã theo mô hình Tây Ban Nha. Cùng với Dòng Tên, một thời kỳ khủng bố được áp đặt lên người dân. Tuy nhiên, các phương pháp tàn bạo này lại hiệu quả và dẫn đến việc xóa sổ hoàn toàn phong trào [ShowReligionAdjective('lutheran')] ở Bán đảo Ý."
@@ -123,9 +123,7 @@
  flavor_pap.20.desc: "Sau khi thống nhất toàn bộ [ShowRegionName('italy_region')] dưới ngọn cờ của [ShowReligionName('catholic')], [GetCountry('PAP').GetGovernment.GetRulerTitle] đã quyết định tuyên bố nó là '[ShowGovernmentReformName('kingdom_of_god_reform')]'. [ShowReligionNameWithNoTooltip('catholic')] tín đồ từ khắp nơi [ShowContinentName('europe')] đổ xô đến ngọn cờ [target_character.GetHerHis], háo hức được sống trong quốc gia kiểu mẫu về đức hạnh [ShowReligionGroupAdjective('christian')] này. Các cường quốc nước ngoài không còn có thể kiểm soát Hồng y đoàn nữa, nhưng họ cũng sẽ không mấy để ý đến bất kỳ [GetCountry('PAP').GetAdjective] sắc lệnh hay dự luật nào."
  flavor_pap.20.a: "Tất cả mọi người đều dưới một Chúa Trời!"
  flavor_pap.20.b: "Amen."
- STATIC_MODIFIER_NAME_kingdom_of_god_slot_modifier: "$kingdom_of_god_reform$"
- STATIC_MODIFIER_DESC_kingdom_of_god_slot_modifier: "Sức mạnh tôn giáo của $kingdom_of_god_reform$ có thể buộc ngay cả những bánh răng rỉ sét của bộ máy quan liêu cũng phải quỳ gối trước nó."
- 
+
  flavor_pap.21.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] Bị buộc tội làm cha của các con"
  flavor_pap.21.entry: "Giáo hoàng bị cáo buộc có con."
  flavor_pap.21.desc: "Tin đồn đang lan truyền khắp nơi rằng [GetCountry('PAP').GetGovernment.GetRulerTitle], dù đã thụ phong linh mục, vẫn bí mật có con. Một số người cho rằng những cáo buộc này là một âm mưu ác ý nhằm làm suy yếu quyền lực của [GetUniqueInternationalOrganization('catholic_church').GetName], trong khi những người khác lại khẳng định tin đồn có cơ sở, với những lời đồn thổi về tên cụ thể và bằng chứng. Các Hồng y và những người còn lại của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang phân vân không biết nên điều tra những cáo buộc này hay lặng lẽ bác bỏ để bảo vệ danh tiếng của chúng ta."
@@ -156,6 +154,8 @@
  flavor_pap.24.a: "Xây dựng lại cung điện."
  flavor_pap.24.b: "Thay vào đó, hãy cải thiện cơ sở hạ tầng rộng hơn của [ShowLocationNameWithNoTooltip('rome')]."
  flavor_pap.24.historical_info: "Vào cuối thế kỷ 16, Giáo hoàng Sixtus V đã ủy nhiệm kiến trúc sư nổi tiếng Domenico Fontana xây dựng lại Cung điện Lateran, vốn đã bị xuống cấp sau nhiều thế kỷ bị hỏa hoạn và bỏ hoang. Fontana đã biến đổi công trình cổ kính này, hiện đại hóa nó và bổ sung thêm các dãy nhà, sân trong và đại sảnh mới để khôi phục lại vị thế nổi bật của nó như một biểu tượng quyền lực của Giáo hoàng."
+ pap_fontana_alive_tt: "Domenico Fontana is alive"
+ variable_pap_can_rebuild_lateran_tt: "The Lateran Palace may be Rebuilt"
  
  flavor_pap.25.title: "Tăng cường [ShowBuildingTypeNameWithNoTooltip('castel_sant_angelo')]"
  flavor_pap.25.entry: "Củng cố pháo đài Castel Sant'Angelo"
@@ -163,14 +163,7 @@
  flavor_pap.25.a: "Biến nó thành một pháo đài kiên cố."
  flavor_pap.25.b: "Hệ thống phòng thủ hiện tại của nó là đủ."
  flavor_pap.25.historical_info: "Đến thế kỷ 16, Castel Sant'Angelo đã trở thành một pháo đài hoàn chỉnh, với các đường hầm ngầm nối liền nó với Vatican. Castel Sant'Angelo nổi tiếng vì đã bảo vệ Giáo hoàng Clement VII trong cuộc cướp phá Rome năm 1527, khi ông và tùy tùng tìm nơi trú ẩn tại đây để tránh quân xâm lược của Charles V."
- 
- flavor_pap.26.title: "Nơi ở mùa hè của Giáo hoàng"
- flavor_pap.26.entry: "$flavor_pap.26.title$"
- flavor_pap.26.desc: "[GetCountry('PAP').GetGovernment.GetRulerTitle] đã bày tỏ sự quan tâm đến việc xây dựng một dinh thự mùa hè tránh xa những con phố nhộn nhịp, đông đúc của trung tâm [ShowLocationName('rome')]. Đồi Quirinal, một trong Bảy Ngọn Đồi nổi tiếng của [ShowLocationNameWithNoTooltip('rome')], được xem là một địa điểm lý tưởng, mang đến một nơi nghỉ dưỡng yên tĩnh với những làn gió mát và tầm nhìn toàn cảnh. Nếu chúng ta tiến hành, kiến trúc sư nổi tiếng [fontana.GetName] có thể giám sát việc thiết kế và xây dựng cung điện."
- flavor_pap.26.a: "Xây dựng khu nhà nghỉ mùa hè trên đồi Quirinal."
- flavor_pap.26.b: "Đây không phải là thời điểm thích hợp cho những dự án xa hoa."
- flavor_pap.26.historical_info: "Cung điện Quirinal được xây dựng vào năm 1583 theo lệnh của Giáo hoàng Gregory XIII để làm nơi nghỉ hè cho Giáo hoàng. Được thiết kế với sự đóng góp của các kiến trúc sư nổi tiếng, trong đó có Domenico Fontana, cung điện này là nơi trú ẩn lý tưởng khỏi cái nóng và sự đông đúc của trung tâm Rome. Khi Vương quốc Ý mới thành lập sáp nhập phần lớn lãnh thổ còn lại của Giáo hoàng, cung điện Quirinal trở thành nơi ở của các vị vua Ý."
- 
+
  flavor_pap.27.title: "[pap_danti.GetNameWithNoTooltip]"
  flavor_pap.27.entry: "Ignazio Danti"
  flavor_pap.27.desc: "Nhà học giả và nhà toán học uyên bác [pap_danti.GetName] đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng tôi với những công trình ấn tượng của ông trong lĩnh vực thiên văn học, bản đồ học và chế tạo dụng cụ. [pap_danti.GetLastNameWithNoTooltip] nổi tiếng với việc tạo ra các bản đồ chính xác, biểu đồ thiên văn và đồng hồ mặt trời, và chuyên môn của ông đã chứng tỏ giá trị đối với các dự án kiến trúc của Giáo hội. Là một học giả tận tâm với việc thúc đẩy tri thức, [pap_danti.GetLastNameWithNoTooltip] có thể hỗ trợ chúng tôi rất nhiều bằng cách đóng góp kỹ năng của mình cho những tham vọng của chúng tôi."
@@ -193,6 +186,7 @@
  flavor_pap.29.desc: "Sau nhiều nỗ lực và sự hợp tác giữa những bộ óc vĩ đại nhất của [GetUniqueInternationalOrganization('catholic_church').GetName], chúng ta đã đạt được một bước đột phá trong cải cách lịch. [target_ruler.GetName] đã ban hành sắc lệnh giáo hoàng #italic Inter Gravissimas#!, công bố việc tạo ra một lịch mới để thay thế hệ thống Julian đầy khiếm khuyết. Lịch mới này điều chỉnh sự sai lệch theo mùa và dự đoán chính xác các ngày như Lễ Phục Sinh. Nó sẽ được áp dụng ngay lập tức, điều chỉnh lại các lễ kỷ niệm thiêng liêng và cuộc sống hàng ngày của chúng ta phù hợp với năm mặt trời tự nhiên."
  flavor_pap.29.a: "Một thành công vang dội!"
  flavor_pap.29.historical_info: "Năm 1582, Giáo hoàng Gregory XIII đã giới thiệu Lịch Gregorian, giải quyết được những vấn đề do Lịch Julian gây ra. Lịch này loại bỏ tất cả những ngày thừa tích lũy qua nhiều thế kỷ và áp dụng hệ thống năm nhuận chính xác hơn, ngăn ngừa lỗi này tái diễn."
+ variable_pap_reformed_calendar_tt: "The Calendar has been Reformed"
  
  flavor_pap.30.title: "Hiến chế Thánh thánh Matris Ecclesiæ"
  flavor_pap.30.entry: "$flavor_pap.30.title$"
@@ -402,7 +396,7 @@
  flavor_pap.1800.b: "Thật điên rồ! Nhưng hãy thử xem sao..."
  suffer_100_opinion_with_every_muslim_in_range_tt: "Mọi [ShowReligionGroupAdjective('muslim')] [country|e] được biết đến trong [diplomatic_range|e] của chúng ta sẽ nhận được [ShowBiasValue('opinion_tur_betrayed_the_true_faith')|-=0] [opinion|e] từ chúng ta."
  gain_50_opinion_with_every_christian_in_range_tt: "Mọi [ShowReligionGroupAdjective('christian')] [country|e] được biết đến trong [diplomatic_range|e] của chúng ta sẽ nhận được [ShowBiasValue('opinion_tur_embraced_the_true_faith')|+=0] [opinion|e] từ chúng ta."
- flavor_pap.1800.historical_info: "Năm 1461, Giáo hoàng Pius II đã viết một bức thư cho Sultan Mehmed II của Đế quốc Ottoman, đề nghị ông cải đạo sang Cơ đốc giáo. Đổi lại, Giáo hoàng hứa sẽ ban phước lành của Giáo hoàng, công nhận Mehmed là người cai trị hợp pháp các vùng đất Cơ đốc giáo mà ông kiểm soát, và hỗ trợ ông trong những nỗ lực tương lai. Tuy nhiên, bức thư này chưa bao giờ được chuyển đến tay Sultan, và có lẽ chỉ được lưu truyền trong cộng đồng Cơ đốc giáo ở châu Âu."
+ flavor_pap.1800.historical_info: "Năm 1461, Giáo hoàng Pius II đã viết một bức thư cho Sultan Mehmed II của Đế quốc Ottoman, đề nghị ông cải đạo sang Cơ đốc giáo. Đổi lại, Giáo hoàng hứa sẽ ban phước lành của Giáo hoàng, công nhận Mehmed là người cai trị hợp pháp các vùng đất Cơ đốc giáo mà ông kiểm soát, và hỗ trợ ông trong những nỗ lực tương lai. Tuy nhiên, bức thư này chưa bao giờ được chuyển đến tay Sultan, và có lẽ chỉ được lưu truyền trong cộng đồng Cơ đốc giáo ở châu Âu." 
 
  flavor_pap.1801.title: "Lời đề nghị về vương miện La Mã"
  flavor_pap.1801.desc: "Một thông điệp bất ngờ đã đến từ [GetCountry('PAP').GetName], gửi trực tiếp đến [GetCountry('TUR').GetGovernment.GetRulerTitle] của chúng ta. Trong thư, [GetCountry('PAP').GetGovernment.GetRulerTitle] đưa ra một lời đề nghị táo bạo: nếu chúng ta đồng ý cải đạo sang [ShowReligionName('catholic')], [GetUniqueInternationalOrganization('catholic_church').GetName] sẽ chính thức công nhận chúng ta là Hoàng đế hợp pháp của La Mã. Điều này sẽ chấm dứt cuộc xung đột gay gắt với Cơ Đốc giáo và, về lý thuyết, thống nhất các vương quốc của chúng ta dưới một tôn giáo duy nhất. Hầu hết mọi người coi đây là một động thái xảo quyệt nhằm lật đổ đế chế của chúng ta từ bên trong, trong khi một số người lại xem đây là cơ hội duy nhất để củng cố quyền lực trên khắp [ShowContinentName('europe')]. Các cố vấn của chúng ta coi đề xuất này là điên rồ, và việc đồng ý với nó có thể dẫn đến bất ổn nội bộ ở quy mô không thể tưởng tượng được."

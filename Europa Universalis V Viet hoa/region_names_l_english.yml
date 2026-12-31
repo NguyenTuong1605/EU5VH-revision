@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #Continents
  africa: "Châu phi"
  america: "Nước Mỹ"
@@ -66,12 +66,13 @@
     #North Africa
  egypt_region: "Ai Cập"
  maghreb_region: "Maghreb"
+ maghreb_region_ADJ: "Maghrebi"
     #South Africa
  southern_africa_region: "Nam Phi"
  zimbabwe_region: "Zimbabwe"
  southern_africa_islands_region: "Quần đảo Nam Phi"
     #West Africa
- sahel_region: "Sahel"
+ sahel_region: "Sahel" 
  guinea_region: "Guinea"
   #America
     #North America

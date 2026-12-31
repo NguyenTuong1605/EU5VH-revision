@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  mysticism_vs_jurisprudence.1.title: "Sự lan rộng của các tập tục cực đoan ở [spread_of_extreme_practices_province.GetNameWithNoTooltip]"
  mysticism_vs_jurisprudence.1.desc: "Một số hình thức thần bí [ShowReligionGroupAdjective('muslim')] mới đang nổi lên, một trong những hình thức gây tranh cãi nhất là một nhánh của các đạo sĩ Sufi được gọi là 'những người từ bỏ thế tục'. Những người đàn ông này tìm cách tách biệt hoàn toàn khỏi xã hội bình thường, cạo sạch lông trên cơ thể đến tận lông mày và công khai vi phạm các quy tắc của $sharia$ để chứng minh mối quan hệ độc đáo của họ với [ROOT.GetCountry.GetReligion.GetGodName], đồng thời đi lang thang từ thị trấn này sang thị trấn khác để xin ăn. Các học giả tôn giáo của chúng ta đang kêu gọi đàn áp họ, lập luận rằng xu hướng nhìn họ với sự kính sợ của dân chúng thiếu hiểu biết sẽ dẫn dắt mọi người rời xa đức tin chân chính."
  mysticism_vs_jurisprudence.1.a: "Hãy đuổi họ ra khỏi [spread_of_extreme_practices_province.GetNameWithNoTooltip]."

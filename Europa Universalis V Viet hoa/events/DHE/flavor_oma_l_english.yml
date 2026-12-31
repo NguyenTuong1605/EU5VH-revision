@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_oma.1.title: "Cuộc đấu tranh giành quyền lực"
  flavor_oma.1.entry: "$flavor_oma.1.title$"
  flavor_oma.1.desc: "Với tình trạng bất ổn ngày càng gia tăng ở [ROOT.GetCountry.GetName], các A'immah đã quyết định thực hiện kế hoạch của họ chống lại quốc gia, với hy vọng khôi phục lại chế độ Imamate cũ và quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] đối với [ROOT.GetCountry.GetGovernment.GetCourtTitle] và người dân thường."
@@ -123,6 +123,7 @@
  flavor_oma.15.a.entry: "Chúng tôi ủng hộ chế độ mới dưới sự lãnh đạo của ông ấy."
  flavor_oma.15.b: "Trục xuất [target_character2.GetNameWithNoTooltip] vì âm mưu chống lại [target_character.GetNameWithNoTooltip]."
  flavor_oma.15.b.entry: "Hãy trục xuất hắn vì tội âm mưu chống lại nhân vật đó."
+ variable_oma_theocracy_event_flag_tt: "A New Imamate has been Proclaimed"
  
  flavor_oma.16.title: "Dân cư hóa vùng ven biển"
  flavor_oma.16.entry: "$flavor_oma.16.title$"
@@ -137,6 +138,7 @@
  flavor_oma.17.desc: "Những nỗ lực trước đây của chúng tôi nhằm cung cấp [ShowLocationName('nizwa')] bằng hệ thống [ShowBuildingTypeName('oma_falaj')] đã chứng minh được sự thành công. Phần lớn người dân ở đó hiện hài lòng với nguồn nước mới của họ, sống một cuộc sống sung túc. [target_character.GetName] đã lên kế hoạch mở rộng hệ thống này sang các địa điểm khác, mặc dù chắc chắn chúng rất tốn kém."
  flavor_oma.17.a: "Một nỗ lực đáng trân trọng."
  flavor_oma.17.b: "Chỉ riêng kế hoạch thôi cũng đủ khiến chúng ta phá sản."
+ variable_oma_unlock_later_falaj_event_tt: "The Falaj Irrigation may be Expanded"
  
  flavor_oma.18.title: "Tham vọng quốc tế"
  flavor_oma.18.entry: "$flavor_oma.18.title$"

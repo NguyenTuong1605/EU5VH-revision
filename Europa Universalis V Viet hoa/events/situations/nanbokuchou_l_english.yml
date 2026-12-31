@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  nanbokuchou.1.title: "$nanbokuchou$"
  nanbokuchou.1.desc.common: "Thời điểm bất ổn đang đến gần khi dòng dõi Hoàng gia bị chia rẽ. Cả [target_koumyou.GetName] của dòng [GetCountry('NTC').GetAdjective] ở [GetCountry('NTC').GetCapital.GetName] và [target_go_daigo.GetName] của dòng [GetCountry('STC').GetAdjective] ở [GetCountry('STC').GetCapital.GetName] đều tuyên bố mình là người cai trị hợp pháp của Ngai vàng Hoa cúc."
  nanbokuchou.1.desc.north: "$nanbokuchou.1.desc.common$\n\nKể từ khi [target_go_daigo.GetNameWithNoTooltip] bỏ trốn khỏi [target_ashikaga.GetName] và ẩn náu [target_go_daigo.GetHerselfHimself] ở [ShowLocationNameWithNoTooltip('yoshino')], [target_go_daigo.GetSheHe] đã trở thành cái gai trong mắt chính quyền [GetUniqueInternationalOrganization('japanese_shogunate').GetName]."

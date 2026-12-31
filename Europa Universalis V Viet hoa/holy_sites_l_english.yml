@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  # Types
  #
@@ -41,7 +41,7 @@
  shikoku_henro: "Shikoku Henro"
  enryaku_ji: "Enryaku-ji"
  enryaku_ji_desc: "Được thành lập vào năm 788 sau Công nguyên trên núi Hiei bởi nhà sư Saichō, $enryaku_ji$ đã trở thành trụ sở của $SECT_TENDAI_NAME$ trường phái [ShowReligionGroupName('buddhist')] Nhật Bản. Đó là một trung tâm tu viện hùng mạnh, nơi cư ngụ của hàng ngàn nhà sư chiến binh và có ảnh hưởng đến các vấn đề của [ShowLocationName('kyoto')]."
- rock_hewn_churches_at_lalibela: "Các nhà thờ được đục đẽo vào đá ở Lalibela"
+ lalibela_church_st_george_holy_site: "Rock-Hewn Churches at Lalibela"
  zawiya_of_moulay_idris_ii: "Zāwiyah của Moulay 'Idris II"
  resting_place_of_sidi_ahmed_ou_moussa: "Nơi an nghỉ của $name_sidi$ $name_ahmad$"
  
@@ -59,10 +59,10 @@
  saint_katrine_monastery: "Tu viện Thánh Catherine"
  svetitskhoveli_cathedral: "Nhà thờ Svetitskhoveli"
  gelati_monastery: "Tu viện Gelati"
- kyiv_pechersk_lavra_monastery: "Tu viện Kyiv Pechersk Lavra"
- rila_monastery: "Tu viện Rila"
+ kyiv_pechersk_lavra_holy_site: "Kyiv Pechersk Lavra"
+ rila_monastery_holy_site: "Rila Monastery"
  studenica_monastery: "Tu viện Studenica"
- trinity_lavra_st_sergius: "Tu viện Trinity Lavra của Thánh Sergius"
+ trinity_lavra_st_sergius_holy_site: "Trinity Lavra of St. Sergius"
  kykkos_monastery: "Tu viện Kykkos"
  meteora_monasteries: "Tu viện Meteora"
  sumela_monastery: "Tu viện Sumela"
@@ -73,11 +73,22 @@
  jerusalem_the_holy_city_islam: "Thành phố linh thiêng của $jerusalem.arabic_language$"
  the_vatican: "Thánh Phêrô tại Vatican"
  the_vatican_desc: "Vương cung thánh đường Thánh Phêrô nguyên thủy ở Vatican vào năm [ShowLocationName('rome')] được Hoàng đế Constantine cho xây dựng vào thế kỷ thứ 4 trên mộ của Thánh Phêrô, vị $catholic_pope$ đầu tiên. Nó trở thành nhà thờ chính của [ShowReligionGroupName('christian')] Tây phương và là nơi đặt quyền lực của Giáo hoàng. Nó cũng là một trong những trung tâm hành hương chính của [ShowReligionName('catholic')]."
- santiago_de_compostela_cathedral: "Santiago de Compostela"
+ santiago_de_compostela_holy_site: "Santiago de Compostela"
  chartres_cathedral: "Chartres"
  cologne_cathedral: "Cologne"
  canterbury_cathedral: "Canterbury"
  armagh_cathedral: "Armagh"
+
+ #Iberia
+ batalha_monastery_holy_site: "Batalha Monastery"
+ burgos_cathedral: "Burgos Cathedral"
+ caravaca_vera_cruz: "Vera Cruz de Caravaca"
+ guadalupe_monastery: "Guadalupe Monastery"
+ montserrat_holy_site: "Montserrat"
+ oviedo_cathedral: "Oviedo Cathedral"
+ santo_toribio_de_liebana: "Santo Toribio de Liébana"
+ toledo_cathedral: "Toledo Cathedral"
+ zaragoza_basilica_del_pilar_holy_site: "Basílica del Pilar"
 
 #Inti
  inti_waka: "Inti Wak'a"
@@ -109,6 +120,17 @@
  fatima_masumeh_shrine: "Đền thờ Fāṭima al-Ma'ṣūma"
  al_kazimiyya_mosque: "Masjid al-Kāẓimiyya"
 
+#Maghreb
+ andalusian_mosque_fez: "Mosque of the Andalusians"
+ koutoubia_marrakesh_holy_site: "Kutubiyya Mosque"
+ mosque_of_uqba_kairouan: "Masjid 'Uqba"
+ moulay_idriss_zerhoun: "Moulay Idrīs Zarḥūn Shrine"
+ qarawiyyin_fez_holy_site: "Al-Qarawiyyīn"
+ sidi_bou_said: "Sīdī Bū Sa'īd Shrine"
+ sidi_boumediene_tlemcen: "Abū Madyan Shrine"
+ tin_mal_mosque: "Tin Māl Mosque"
+ zaytuna_tunis: "Al-Zaytūna"
+
  mile_church: "Dặm"
 
  alexandria_holy_city: "Alexandria"
@@ -123,7 +145,7 @@
 
  cholula_holy_city: "$cholollan$ Thành phố linh thiêng"
  cholula_holy_city_desc: "Kim tự tháp lớn của [ShowLocationName('cholollan')] được xây dựng qua nhiều giai đoạn trong hàng trăm năm. Được dành riêng cho vị thần [ShowGodName('quetzalcoatl_god')], đây là kim tự tháp lớn nhất trong khu vực. Ngay cả sau khi thành phố suy tàn, nó vẫn là một địa điểm linh thiêng và văn hóa đối với cư dân địa phương."
- teotihuacan_holy_city: "Thành phố Thánh Teōtīhuacān"
+ teotihuacan_temple_holy_site: "Teōtīhuacān Holy City"
  tollan_holy_city: "Thành phố linh thiêng Tōllān"
 
  #-----Hinduism-------
@@ -312,7 +334,7 @@
  artemision: "Artemision"
  delos: "Delos"
  olympieion: "Olympic"
- parthenon: "Đền Parthenon"
+ parthenon_of_athens_holy_site: "Parthenon"
  didima: "Didima"
  epidauros: "Epidauros"
  pella: "Pella"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_flo.1.title: "[target_artist.GetShortNameWithNoTooltip]"
  flavor_flo.1.entry: "Michelangelo"
  flavor_flo.1.desc: "Được coi là một trong những nghệ sĩ đương đại vĩ đại nhất, [target_artist.GetShortName] đã đạt được danh tiếng rất lớn. Một số tác phẩm của ông trong lĩnh vực hội họa, điêu khắc và kiến trúc nằm trong số những tác phẩm nổi tiếng nhất hiện có. Mặc dù tự coi mình chủ yếu là một nhà điêu khắc, ông cũng rất giỏi trong việc vẽ tranh tường hoặc thiết kế các công trình kiến trúc ấn tượng. Một nghệ sĩ như ông thực sự là hiện thân của tinh thần thời Phục Hưng."
@@ -140,6 +140,12 @@
  flavor_flo.42.a: "Mua quyền khai thác mỏ."
  flavor_flo.42.b: "Chúng ta nên dùng tiền vào những việc khác thì tốt hơn."
 
+ flavor_flo.4201.title: "[requesting_country.GetAdjectiveWithNoTooltip] Mining Proposition"
+ flavor_flo.4201.desc: "[requesting_country.GetName] has approached us with a proposal to purchase exclusive mining rights to the [ShowGoodsName('alum')] deposits recently discovered in [target_location.GetName]. Their merchants claim this arrangement would be mutually beneficial, but granting access to our lands' resources is not a decision to be taken lightly."
+ flavor_flo.4201.a: "Grant them the mining rights."
+ flavor_flo.4201.b: "We cannot agree to this arrangement."
+ flo_societas_alum: "Societas Aluminum"
+
  flavor_flo.43.title: "[target_location.GetNameWithNoTooltip] Mỏ phèn"
  flavor_flo.43.entry: "Mỏ phèn Volterra"
  flavor_flo.43.desc: "Với việc phát hiện mỏ phèn chua ở [ShowLocationName('viterbo')] gần đây và việc chúng ta giành được quyền khai thác mỏ này, chúng ta chắc chắn đã củng cố vị thế của mình trong hoạt động buôn bán phèn chua. Đồng thời, mỏ gần đó ở [target_location.GetName] đã trở nên dư thừa và có khả năng không sinh lời trong tương lai. Để duy trì hoạt động của nó, chúng ta sẽ cần dành một phần ngân sách cho nó, mà không chắc chắn về bất kỳ khoản đầu tư nào sẽ được hoàn vốn. Mặt khác, nếu chúng ta quyết định đóng cửa nó, chúng ta sẽ cắt giảm được mọi khoản lỗ tiềm năng, nhưng chắc chắn sẽ gây ra sự bất mãn trong số những người dân ở đó, những người sẽ buộc phải tìm kiếm các phương thức việc làm khác."
@@ -151,6 +157,7 @@
  flavor_flo.44.desc: "Trong suốt [GetCurrentYear], hội đồng [ROOT.GetCountry.GetName] đã lên tiếng yêu cầu triển khai một hệ thống đăng ký quy hoạch đô thị mới tại [target_location.GetName] và các khu dân cư lân cận, nhằm mục đích điều tiết và tổ chức sự phát triển đô thị của thành phố. Được thiết kế bởi các cố vấn và kiến trúc sư giỏi nhất của chúng tôi, hệ thống này bao gồm việc lập hồ sơ và đăng ký các bất động sản, đường phố và tòa nhà để thiết lập sự kiểm soát tốt hơn đối với sự mở rộng đô thị. Hệ thống này cũng bao gồm các quy định về phân vùng và hướng dẫn xây dựng, đảm bảo rằng thành phố phát triển một cách có trật tự và được quy hoạch hơn. Như một động thái hướng tới sự tập trung hóa và đô thị hóa mạnh mẽ hơn, hệ thống này sẽ phản ánh nỗ lực của thành phố trong việc quản lý sự phát triển và duy trì các tiêu chuẩn kiến trúc và thẩm mỹ của mình."
  flavor_flo.44.a: "Hãy cấp kinh phí cho các nỗ lực lập kế hoạch!"
  flavor_flo.44.b: "Chúng tôi không đủ khả năng chi trả cho việc này..."
+ variable_medici_in_power_tt: "The Medici Hold Power in Florence"
  
  flavor_flo.45.title: "[target_artist.GetNameWithNoTooltip] Yêu cầu tài trợ của chúng tôi"
  flavor_flo.45.entry: "Leonardo da Vinci vẽ bức Mona Lisa."
@@ -194,6 +201,7 @@
  flavor_flo.49.desc: "Trong một thời gian khá dài, triều đình của chúng ta đã thịnh vượng dưới sự dẫn dắt tài tình của [target_character.GetName]. Không gì khác ngoài một bậc thầy về quản lý, ngoại giao và chiến tranh đã đưa chúng ta đến một thời kỳ thịnh vượng và ổn định.\n\nTuy nhiên, vẫn còn một trở ngại giữa sự vươn lên đỉnh cao quyền lực hoàng gia của chúng ta và tình hình hiện tại. Các tiểu lãnh chúa, thành viên thượng viện, quý tộc và thương gia giàu có liên tục đặt ra những yêu cầu đối với quyền lực của [target_character.GetNameWithNoTooltip] và có lẽ đã đến lúc chúng ta phải giải quyết vấn đề gai góc này..."
  flavor_flo.49.a: "Đã đến lúc cải cách."
  flavor_flo.49.b: "Bước đi này có thể vẫn còn quá rủi ro..."
+ variable_golden_age_medici_variable_tt: "The Medici Golden Age has Dawned"
 
  flavor_flo.50.title: "Văn phòng của đêm"
  flavor_flo.50.entry: "$flavor_flo.50.title$"
@@ -281,6 +289,8 @@
  flavor_flo.62.a: "Chúng tôi chào đón [target_character.GetNameWithNoTooltip] bằng vòng tay rộng mở."
  flavor_flo.62.a.entry: "Chúng tôi chào đón ông ấy bằng vòng tay rộng mở."
  flavor_flo.62.b: "Giàu có không phải là nền tảng cho một hệ thống chính phủ."
+ flo_medici_tag_exists: "[ShowCountryNameIfActive('MEDICI')] [country|e] Exists"
+ our_ruler_is_the_same_as_medici_tag: "The [ruler|e] of [ROOT.GetCountry.GetName] is the same as of the [ShowCountryNameIfActive('MEDICI')]"
 
  flavor_flo.63.title: "[target_character.GetNameWithNoTooltip]"
  flavor_flo.63.entry: "John Hawkwood, một tay sai quân sự người Anh."
@@ -299,9 +309,9 @@
  flavor_vlt.2.title: "Bán hết"
  flavor_vlt.2.entry: "$flavor_vlt.2.title$"
  flavor_vlt.2.desc: "Vừa mới đây, người ta phát hiện ra rằng [target_character.GetName] đã cố gắng bán [target_country.GetFlavorRank] cho một thế lực láng giềng. Phản ứng của người dân rất trái chiều. Thậm chí, [target_country.GetGovernment.GetRulerTitle] đã bị một đám đông giận dữ bắt giữ và đang lên kế hoạch hành hình [target_character.GetHerHim]."
- flavor_vlt.2.historical_info: "$flavor_vlt.1.historical_info$"
- flavor_vlt.2.a: "Treo [target_character.GetHerHim]!"
- flavor_vlt.2.a.entry: "Treo cổ hắn!"
+ flavor_vlt.2.historical_info: "$flavor_vlt.1.historical_info$" 
+ flavor_vlt.2.a: "Treo [target_character.GetHerHim]!" 
+ flavor_vlt.2.a.entry: "Treo cổ hắn!" 
  flavor_vlt.2.b: "Các cuộc bạo loạn sẽ dạy cho [target_character.GetHerHim] một bài học."
  flavor_vlt.2.b.entry: "Các cuộc bạo loạn sẽ dạy cho ông ta một bài học."
  

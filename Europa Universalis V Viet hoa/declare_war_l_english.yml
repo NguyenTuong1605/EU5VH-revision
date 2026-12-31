@@ -1,8 +1,8 @@
-﻿l_english: 
+﻿l_english:
  PRICE_ON_WAR_IMPACT_ENTRY: "@trigger_yes!$NAME$ : $PRICE$"
  PRICE_ON_WAR_ANTAGONISM: "Nó cũng sẽ khiến những người khác [countries|e] có [antagonism|e] thiện cảm với chúng ta, mức độ thiện cảm đến đâu sẽ phụ thuộc vào việc họ quan tâm đến cuộc chiến này đến mức nào:"
  PRICE_ON_WAR_ANTAGONISM_ENTRY: "$NAME$: Cơ sở của $VAL|Y$[antagonism_i]"
- PRICE_ON_WAR_ANTAGONISM_ENTRY_LOCATION: "$NAME$ ([LOCATION.GetRank.GetIcon] [LOCATION.GetName]): Cơ sở của $VAL|Y$[antagonism_i]"
+ PRICE_ON_WAR_ANTAGONISM_ENTRY_LOCATION: "$NAME$ ([LOCATION.GetRank.GetIcon] [LOCATION.GetName]): Cơ sở của $VAL|Y$[antagonism_i]" 
  PRICE_ON_WAR_KICKED_OUT_OF_IO: "Một số [international_organizations|e] không tán thành việc tuyên chiến với các thành viên khác:"
  PRICE_ON_WAR_KICKED_OUT_OF_IO_ENTRY: "@trigger_yes!Chúng ta sẽ bị đuổi khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
  DECLARE_WAR_ENEMY_ALLY_ALREADY_AT_WAR: "@[COUNTRY.GetFlag]! [COUNTRY.GetLongName|Y] KHÔNG thể tham gia [war|e] vì họ đang ở [war|e] với @[DEFENDER.GetFlag]! [DEFENDER.GetName|Y]"
@@ -30,3 +30,5 @@
  CANT_BREAK_COBELLIGERENT_TRUCE: "[country|e] này không thể được gọi trong khi đang có [truce|e] với kẻ thù"
  WILL_ACCEPT_PROMISE_LAND: "[Country.GetName] sẽ chấp nhận [call_to_arms] nếu bạn hứa sẽ cho họ đất ở [peace_treaty|e]."
  PRICE_ON_WAR_TRUST: "Việc tuyên chiến sẽ ngay lập tức làm giảm [trust|e] lòng tin của chúng ta với những người phòng thủ xuống [GetDefine('NDiplomacy', 'TRUST_CHANGE_DECLARE_WAR')|R] và thêm [GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_DEFENDER')|R] nếu chúng ta phá vỡ [truce|e] thỏa thuận với họ. Phá vỡ thỏa thuận ngừng bắn sẽ làm giảm lòng tin của chúng ta với mọi quốc gia khác trong phạm vi xuống [GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_IN_RANGE')|R]."
+ PRICE_ON_WAR_TRUST_JOIN: "Joining this war $PRICE_ON_WAR_TRUST_COMMON$"
+ PRICE_ON_WAR_TRUST_COMMON: "will immediatelly lower our [trust|e] with the defenders by [GetDefine('NDiplomacy', 'TRUST_CHANGE_DECLARE_WAR')|R] and by additional [GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_DEFENDER')|R] if we are breaking a [truce|e] with them. Breaking a truce will lower our trust with every other nation in range by [GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_IN_RANGE')|R]."

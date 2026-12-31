@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  muslim_school_opinion_events.1.title: "Sự tôn trọng lẫn nhau giữa [ROOT.GetCountry.GetReligiousSchool.GetName] và [SCOPE.sCountry('school_opinion_increase_country').GetReligiousSchool.GetName]"
  muslim_school_opinion_events.1.desc: "Chưa từng có bất kỳ sự khác biệt thần học nào đáng để dẫn đến một cuộc xung đột thực sự giữa các trường phái [ROOT.GetCountry.GetReligiousSchool.GetName] và [SCOPE.sCountry('school_opinion_increase_country').GetReligiousSchool.GetName] và cả hai phong tục thường cùng tồn tại song song.\nTuy nhiên, sự hợp tác lâu dài giữa các quốc gia [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetReligiousSchool.GetName] và [SCOPE.sCountry('school_opinion_increase_country').GetAdjective] [SCOPE.sCountry('school_opinion_increase_country').GetReligiousSchool.GetName] đã dẫn đến một kỷ nguyên mới của sự hiểu biết và tôn trọng lẫn nhau."
  muslim_school_opinion_events.1.a: "Thượng đế thật vĩ đại."

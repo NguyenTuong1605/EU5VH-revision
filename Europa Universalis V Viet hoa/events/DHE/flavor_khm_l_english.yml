@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_khm.1000.title: "[ShowBuildingTypeNameWithNoTooltip('khmer_baray')] của [target_location.GetNameWithNoTooltip]"
  flavor_khm.1000.entry: "Bảo trì hệ thống thủy lợi Angkor"
  flavor_khm.1000.desc: "[ShowBuildingTypeName('khmer_baray')] của [target_location.GetName] cung cấp cho [target_location.GetRank.GetName] một nguồn nước quan trọng. Trong những biến động của những thập kỷ qua và sự kế vị của [target_old_ruler.GetName], nó đã không nhận được sự quan tâm và chăm sóc cần thiết và đang dần mất đi hiệu quả. Nếu chúng ta không hành động ngay bây giờ, hồ chứa nước lớn này có thể trở nên vô dụng trong tương lai."
@@ -10,6 +10,7 @@
  flavor_khm.1001.desc: "[ShowBuildingTypeName('khmer_baray')] hiện đã xuống cấp trầm trọng đến mức chúng ta sẽ không còn có thể sử dụng nguồn dự trữ nước khổng lồ của nó để cung cấp cho người dân nữa."
  flavor_khm.1001.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_khm.1001.a.entry: "$common_string_curses$"
+ variable_khm_baray_in_disrepair_tt: "The Barays of [ShowLocationName('angkor')] have Fallen into Disrepair"
 
  flavor_khm.1100.title: "Sự mất mát của [target_art.GetNameWithNoTooltip]"
  flavor_khm.1100.entry: "Tượng Phật Ngọc đang bị bao vây."

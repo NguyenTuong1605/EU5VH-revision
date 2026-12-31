@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  theocratic_flavor.1.title: "Không phải tất cả những thứ lấp lánh đều là vàng."
  theocratic_flavor.1.desc: "Một sứ giả đến triều đình chúng ta mang theo một cuốn sách cổ. Ông ta nói rằng lịch sử thế giới được viết trên một cuốn sách có những tấm vàng. Kiến thức cấm kỵ đó đã rơi vào tay vị vua vĩ đại của chúng ta, người có tầm nhìn thấu suốt bao hàm vô số bí ẩn. Liệu chúng ta có nên để [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đọc những trang sách bị nguyền rủa này không?"
  theocratic_flavor.1.a: "Nó là vàng."

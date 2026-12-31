@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_csu.100.title: "[ShowBuildingTypeNameWithNoTooltip('panaqa_building')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_csu.100.entry: "Tòa nhà Panaqa của $CSU$"
  flavor_csu.100.desc: "Với sự qua đời của vị vua vĩ đại cuối cùng của chúng ta, hoàng tộc đã phân chia đất đai cho [ShowBuildingTypeName('panaqa_building')] cũ. Một lần nữa, chu kỳ lại bắt đầu, và [ROOT.GetCountry.GetGovernment.GetRulerTitle] hiện tại phải thiết lập [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] di sản của riêng mình thông qua chinh phục."
@@ -15,9 +15,9 @@
 
  flavor_csu.201.title: "Sự phản bội!"
  flavor_csu_201_desc: "[concubine_poisoner.GetName] đã đầu độc #italic aqha#! của [qusqu_ruler.GetName] chúng ta và khi lính canh đến giúp [qusqu_ruler.GetHerHim], [qusqu_ruler.GetSheHe] đã nằm chết trên sàn phòng ngai vàng."
- flavor_csu.201.desc.a: "$flavor_csu_201_desc$\n\nNhưng sự phản bội không dừng lại ở đó, vì chiến binh [usurper_inka.GetName] đã nắm lấy cơ hội và thay vì trừng phạt kẻ đầu độc, hắn đã cướp ngôi cho [usurper_inka.GetHerselfHimself] và bắt đầu gọi [usurper_inka.GetHerselfHimself] #italic là Sapa Inka#!"
- flavor_csu.201.tt.a: "Thức uống này có dư vị lạ..."
- flavor_csu.201.desc.b: "$flavor_csu_201_desc$\n\nNgười phụ nữ phản bội đã bị lính canh bắt giữ và chỉ nhờ thân phận công chúa của [GetCountry('AYA').GetName] mà cô ta mới thoát khỏi lưỡi dao.\nPhải làm gì với cô ta đây?"
+ flavor_csu.201.desc.a: "$flavor_csu_201_desc$\n\nNhưng sự phản bội không dừng lại ở đó, vì chiến binh [usurper_inka.GetName] đã nắm lấy cơ hội và thay vì trừng phạt kẻ đầu độc, hắn đã cướp ngôi cho [usurper_inka.GetHerselfHimself] và bắt đầu gọi [usurper_inka.GetHerselfHimself] #italic là Sapa Inka#!" 
+ flavor_csu.201.tt.a: "Thức uống này có dư vị lạ..." 
+ flavor_csu.201.desc.b: "$flavor_csu_201_desc$\n\nNgười phụ nữ phản bội đã bị lính canh bắt giữ và chỉ nhờ thân phận công chúa của [GetCountry('AYA').GetName] mà cô ta mới thoát khỏi lưỡi dao.\nPhải làm gì với cô ta đây?" 
  flavor_csu.201.a: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] đã chết, [ROOT.GetCountry.GetGovernment.GetRulerTitle] muôn năm!"
  flavor_csu.201.a.entry: "Vua đã băng hà, muôn năm!"
  flavor_csu.201.b: "Đồ phản bội! [old_heir.GetNameWithNoTooltip] là [ROOT.GetCountry.GetGovernment.GetRulerTitle] thật sự."

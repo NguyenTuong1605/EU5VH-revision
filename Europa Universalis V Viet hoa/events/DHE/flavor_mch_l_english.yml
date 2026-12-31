@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_mch.1.title: "Cải cách của [target_character.GetShortNameWithNoTooltip]"
  flavor_mch.1.entry: "Cải cách Nhà nước Mãn Châu"
  flavor_mch.1.desc: "[target_character.GetShortName] đã đưa ra một đề xuất cải cách [ROOT.GetCountry.GetLongName]. [target_character.GetSheHe|U] nhằm mục đích cải cách chính phủ, hành chính và hệ thống tư pháp với $china$ làm hình mẫu."
@@ -42,9 +42,10 @@
 
  flavor_mch.7.title: "[target_character.GetNameWithNoTooltip] Rồng Hổ"
  flavor_mch.7.entry: "Một vị vua giành được danh hiệu Rồng-Hổ."
- flavor_mch.7.desc: "Vô số trận chiến mà [target_character.GetName] đã giành chiến thắng đã mang lại cho [target_character.GetHerHim] danh hiệu [ShowTraitName('dragon_tiger')]. Với một nhà lãnh đạo vĩ đại như vậy, [ROOT.GetCountry.GetLongName] chắc chắn sẽ có một thời kỳ hoàng kim phía trước."
+ flavor_mch.7.desc: "Vô số trận chiến mà [target_character.GetName] đã giành chiến thắng đã mang lại cho [target_character.GetHerHim] danh hiệu [ShowTraitName('dragon_tiger')]. Với một nhà lãnh đạo vĩ đại như vậy, [ROOT.GetCountry.GetLongName] chắc chắn sẽ có một thời kỳ hoàng kim phía trước." 
  flavor_mch.7.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_mch.7.a.entry: "$common_string_brilliant$"
+ variable_mch_num_of_battles_won_tt: "Our Ruler has Won Many Battles"
 
  flavor_mch.8.title: "Tám lá cờ của [ShowRegionNameWithNoTooltip('mongolia_region')]"
  flavor_mch.8.entry: "Tám lá cờ của vùng Mông Cổ"
@@ -95,15 +96,7 @@
  flavor_mch.15.desc: "Khi cuộc chinh phục $china$ của chúng ta tiến triển, Tám [ShowCultureGroupName('chinese_group')] Cờ không thể đáp ứng được số lượng tân binh đang cố gắng gia nhập quân đội [ROOT.GetCountry.GetAdjective]. Chúng ta sẽ không từ chối họ tại các văn phòng tuyển quân, vì điều đó chỉ đẩy những người này về phía những kẻ nổi loạn đang hoành hành đất nước chúng ta. Thay vào đó, chúng ta hãy thành lập [ShowPolicyName('mch_green_standard_army')], nơi sẽ giam giữ những tân binh đó và giúp chúng ta duy trì trật tự tại các vùng đất đã chinh phục ở $china$."
  flavor_mch.15.a: "Hãy thiết lập nó ngay lập tức!"
  flavor_mch.15.b: "Hiện tại chúng tôi không đủ khả năng chi trả."
-
- flavor_mch.16.title: "Áp dụng chế độ cũ"
- flavor_mch.16.entry: "$flavor_mch.16.title$"
- flavor_mch.16.desc: "Chúng ta chỉ là một nhánh khác trong dòng dõi các hoàng đế thần thánh của $china$. Các triều đại trước chúng ta đã thiết lập những bộ máy quan liêu hiệu quả, có khả năng duy trì [GetInternationalOrganization('middle_kingdom').GetName] khổng lồ. Tại sao chúng ta không nên áp dụng những chính sách đó? Hành động như vậy sẽ khiến chúng ta [ShowSocietyDirectionName('sinicized')] hơn, đồng thời bảo tồn tính liên tục và củng cố quyền lực của chúng ta trong mắt dân chúng."
- flavor_mch.16.a: "Chúng ta sẽ áp dụng những thể chế đó."
- flavor_mch.16.b: "Ưu tiên [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('tribes_estate')]."
- flavor_mch.16.b.entry: "Ưu tiên $tribes_estate$."
- unlock_chinese_language_reforms: "Điều này sẽ mở khóa [ShowGovernmentReformName('three_departments_system')] [government_reform|e]."
- MCH_conditional_benefit: "Nếu chúng ta không đón nhận [ShowGovernmentReformName('three_departments_system')] [government_reform|e], [ShowEstatePrivilegeName('mch_tribal_favor')] sẽ mang lại thêm lợi ích."
+ variable_chinese_banners_tt: "The Banner System is in Place"
 
  flavor_mch.17.title: "Tuyên bố của $QNG$"
  flavor_mch.17.entry: "$flavor_mch.17.title$"

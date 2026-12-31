@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_hun_ven.1.title: "Khu định cư [ShowCultureNameWithNoTooltip('dalmatian')|U]"
  flavor_hun_ven.1.entry: "Hiệp ước Zadar - Sự kiện của Hungary"
  flavor_hun_ven.1.desc: "Trong nhiều năm, [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] đã mơ ước thoát khỏi sự giam cầm của nội địa và giành được một cửa ngõ hướng ra [ShowAreaName('adriatic_sea_area')]. Khi các đặc vụ của chúng ta mang đến tin tức về sự suy yếu của [GetCountry('VEN').GetAdjective], một số người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho rằng đây chính là cơ hội mà chúng ta đã chờ đợi. Thay vì lao thẳng vào chiến tranh, người ta đề xuất rằng chúng ta nên gây áp lực lên [GetCountry('VEN').GetNameWithNoTooltip] để họ nhượng bộ bằng con đường ngoại giao."

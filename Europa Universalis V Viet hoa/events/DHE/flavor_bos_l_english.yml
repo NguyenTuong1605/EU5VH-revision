@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_bos.1.title: "Khát vọng độc lập"
  flavor_bos.1.entry: "$flavor_bos.1.title$"
  flavor_bos.1.desc: "Cái chết của [hun_robert.GetName] đã mở ra một cơ hội chưa từng có. Khi [GetCountry('HUN').GetName] suy yếu và mất tập trung, [target_ruler.GetName] bắt đầu hình dung ra [ROOT.GetCountry.GetName] được tự do khỏi sự cai trị của [GetCountry('HUN').GetAdjectiveWithNoTooltip]. Thay vì tham gia vào một cuộc nổi dậy công khai, người ta đề xuất rằng chúng ta nên bắt đầu âm thầm làm suy yếu sự cai trị của họ và tham gia vào ngoại giao với kẻ thù của họ, những người có thể hữu ích trong việc theo đuổi tự do của chúng ta."
@@ -6,7 +6,7 @@
  flavor_bos.1.b: "Chúng ta sẽ vẫn trung thành với [GetCountry('HUN').GetAdjectiveWithNoTooltip] [GetCountry('HUN').GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]."
  flavor_bos.1.b.entry: "Chúng ta sẽ vẫn trung thành với $HUN_ADJ$ $crown_estate$."
  flavor_bos.1.a.tt: "Việc tiếp tục làm suy yếu quyền lực của [GetCountry('HUN').GetAdjectiveWithNoTooltip], chẳng hạn như cải thiện quan hệ với các đối thủ của họ và làm giảm lòng trung thành của chúng ta, có thể buộc [GetCountry('HUN').GetNameWithNoTooltip] phải xem xét lại vị thế của chúng ta với tư cách là thần dân của họ."
- flavor_bos.1.historical_info: "Triều đại của Stephen II được đánh dấu bằng những nỗ lực đáng kể nhằm giải phóng Bosnia khỏi ách thống trị của Hungary bằng cách lợi dụng mâu thuẫn giữa Hungary và các đối thủ của mình. Sau cái chết của các đồng minh chủ chốt của Hungary, như Vua Charles Robert và Mikac của Slavonia, Stephen bắt đầu lợi dụng các cuộc chiến tranh của Hungary với Venice thông qua hối lộ, che giấu lòng trung thành, và thậm chí tiết lộ cả vị trí quân sự. Những hành động này đã khiến Stephen có biệt danh là "Học trò của quỷ", và khiến vị vua mới của Hungary không tin tưởng ông ta, nhưng vương triều kiệt quệ lại thiếu sức mạnh và ý chí để phế truất ông ta. Đến cuối triều đại của ông, quyền lực của Hungary đối với Bosnia chỉ còn mang tính hình thức."
+ flavor_bos.1.historical_info: "Triều đại của Stephen II được đánh dấu bằng những nỗ lực đáng kể nhằm giải phóng Bosnia khỏi ách thống trị của Hungary bằng cách lợi dụng mâu thuẫn giữa Hungary và các đối thủ của mình. Sau cái chết của các đồng minh chủ chốt của Hungary, như Vua Charles Robert và Mikac của Slavonia, Stephen bắt đầu lợi dụng các cuộc chiến tranh của Hungary với Venice thông qua hối lộ, che giấu lòng trung thành, và thậm chí tiết lộ cả vị trí quân sự. Những hành động này đã khiến Stephen có biệt danh là "Học trò của quỷ", và khiến vị vua mới của Hungary không tin tưởng ông ta, nhưng vương triều kiệt quệ lại thiếu sức mạnh và ý chí để phế truất ông ta. Đến cuối triều đại của ông, quyền lực của Hungary đối với Bosnia chỉ còn mang tính hình thức." 
  
  flavor_bos.2.title: "Sự suy tàn của [GetCountry('SER').GetNameWithNoTooltip]"
  flavor_bos.2.entry: "Sự suy tàn của Serbia"

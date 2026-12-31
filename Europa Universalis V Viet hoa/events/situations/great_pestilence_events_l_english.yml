@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  great_pestilence.1.title: "[ShowSituationNameWithNoTooltip('great_pestilence')]"
  great_pestilence.1.repeatedText: "Căn bệnh này khó lường và nguy hiểm, đôi khi gây sốt và phát ban, đôi khi nôn mửa hoặc mê sảng và hầu như luôn dẫn đến tử vong."
  great_pestilence.1.desc: "Một bệnh dịch bí ẩn đang tàn phá người dân của chúng ta ở [diseased_location_scope.GetName]. Nó lây nhiễm cho tất cả mọi người, bất kể giai cấp, lòng mộ đạo hay sự bảo vệ tâm linh của họ. $great_pestilence.1.repeatedText$\n\nTất cả các phương thuốc đã biết đều thất bại khi áp dụng cho tình trạng ma quỷ này và dường như không có lời cầu nguyện hay lễ vật nào có tác dụng [ROOT.GetCountry.GetReligion.GetGodName] để mang lại sự bảo vệ cho người dân của chúng ta."
@@ -24,6 +24,10 @@
  great_pestilence.5.desc: "Sự giận dữ và sợ hãi trong dân chúng của [target_location.GetName] đã lên đến mức không thể kiềm chế được nữa và phải được trút ra ngoài lên người khác. Ai đó cần phải trở thành nguyên nhân gây ra tai họa này, và người đó phải trả giá.\n\nCho dù đó là người nghèo, người xấu xí, hay bất kỳ nhóm thiểu số nào, quần chúng đều yêu cầu phải truy lùng và truy tố một nhóm người vì đã mang tai họa này đến cho chúng ta. Chúng ta có thể giúp tổ chức sự kiện này và kiểm soát nó, hoặc cố gắng ngăn chặn bạo lực giữa các tầng lớp xã hội chỉ để rồi bạo lực đó lại nhắm vào chúng ta."
  great_pestilence.5.a: "Hãy tổ chức một cuộc săn bắn!"
  great_pestilence.5.b: "Đừng đổ lỗi số phận của chúng ta cho người khác!"
+ great_pestilence.8.t: "A Plea from the Colonies"
+ great_pestilence.8.desc: "Frightened letters arrive from our colony at [target_location.GetName], where the great pestilence is cutting down the native population in numbers no one can explain. Our colonists have watched the sickness spread unchecked, and they are certain it is only a matter of time before it turns on them. They beg the crown for silver and supplies, for physicians and provisions, for anything that might spare them the fate they see all around them.\n\nDo we answer their plea and send what aid we can across the ocean, or leave them to face the pestilence with what little they have?"
+ great_pestilence.8.a: "Send silver and supplies to the colony."
+ great_pestilence.8.b: "The treasury stays shut. They must endure."
 
  great_pestilence.6.t: "Nhu cầu về tiền xu"
  great_pestilence.6.desc: "Tình hình tàn khốc do [ShowSituationName('great_pestilence')] gây ra ở nhiều làng mạc tại [target_location.GetName] đã khiến họ ngừng nộp thuế.\n\nNhiều người đã thiệt mạng hoặc mắc bệnh, và những người chưa gục ngã trước dịch bệnh cũng phải vật lộn để đáp ứng nhu cầu của chính mình, chứ đừng nói đến những yêu cầu của [ROOT.GetCountry.GetFlavorRank].\n\nTuy nhiên, thiệt hại mà việc thiếu kinh phí có thể gây ra cho toàn dân vượt xa sự nghèo khó của một số ít làng mạc, vì vậy các nhân viên thu thuế của chúng tôi đã rất tích cực nhắc nhở người dân địa phương nộp thuế. Thật không may, điều này đã nhận được phản hồi tương tự."

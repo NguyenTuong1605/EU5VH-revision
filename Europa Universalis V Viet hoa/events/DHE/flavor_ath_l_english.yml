@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ath.1.title: "Cuộc đột kích gần đây [target_country.GetAdjectiveWithNoTooltip]"
  flavor_ath.1.entry: "Các cuộc tấn công gần đây của Aydinid"
  flavor_ath.1.desc: "Vùng đất của chúng ta trên bờ biển [ShowAreaName('aegean_sea_area')] trong những năm gần đây đã phải hứng chịu nhiều cuộc tấn công tàn khốc từ tay người Thổ Nhĩ Kỳ [target_country.GetAdjective]. Vì những cuộc tấn công này do [target_character.GetName] thực hiện, chúng ta nghĩ rằng cái chết may mắn của hắn sẽ mang lại cho chúng ta sự giải thoát; tuy nhiên, cuộc tấn công gần đây của người kế nhiệm hắn ở [ShowAreaName('thrace_area')] không để lại chút nghi ngờ nào về ý định của hắn — [target_character2.GetName] sẽ trở lại [ShowScriptedGeographyName('greece_geography')] để cướp bóc một lần nữa. Chúng ta phải đối phó với mối đe dọa này trước khi nó có thể gieo rắc thêm đau khổ trong các thành phố của chúng ta — một cuộc phản công hoặc một [GetInternationalOrganizationType('crusade').GetName] sẽ là cần thiết."
@@ -12,6 +12,7 @@
  flavor_ath.2.b: "Đưa [ROOT.GetCountry.GetFlavorRank] cho [arg_ruler.GetShortNameWithNoTooltip]."
  flavor_ath.2.b.entry: "Hãy dâng vương quốc đó cho hắn."
  ath_sicily_may_declare_war: "[sic_country.GetName] sẽ giành được [ShowCasusBelliName('cb_subject_broke_free')] [casus_belli|e] trước [ROOT.GetCountry.GetName] nếu [arg_ruler.GetName] trở thành người cai trị mới của [ROOT.GetCountry.GetNameWithNoTooltip]"
+ ath_legal_heir_of_guillem: "[scope_heir.GetName] will become the legal ruler of [ROOT.GetCountry.GetName] while [arg_ruler.GetName] considers [regent_of_athens.GetName]'s proposal. Should [arg_ruler.GetShortNameWithNoTooltip] accept, [arg_ruler.GetHeShe] will become the new ruler of [ROOT.GetCountry.GetNameWithNoTooltip]."
 
  flavor_ath.3.title: "[scope_athens.GetAdjectiveWithNoTooltip] [scope_athens.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Cung cấp [scope_athens.GetLongNameWithNoTooltip]"
  flavor_ath.3.desc: "Một nhà ngoại giao từ [scope_athens.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] với một lời đề nghị đầy hứa hẹn nhưng cũng đầy nguy hiểm. Ông ta mang theo tin tức rằng [scope_ath_william.GetName] của [scope_athens.GetNameWithNoTooltip] đột ngột qua đời sau một thời gian ngắn lâm bệnh, và cái chết của ông ta đã khiến [ROOT.GetCountry.GetFlavorRank] không còn người cai trị. Trong khi nhiều người [scope_athens.GetGovernment.GetEstateName('nobles_estate')] của [scope_athens.GetNameWithNoTooltip] đang chờ đợi người kế vị của [scope_ath_william.GetShortNameWithNoTooltip], nhiếp chính lâm thời [regent_of_athens.GetShortName] đã dàn xếp một thỏa thuận với những người [scope_athens.GetAdjectiveWithNoTooltip] [scope_athens.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] khác vẫn trung thành với [arg_ruler.GetDynasty.GetName], và muốn thấy [arg_ruler.GetName] lên ngôi làm người cai trị mới. \n\n[regent_of_athens.GetShortNameWithNoTooltip] đã lưu ý rằng Công ty [ShowCultureName('catalan')] đã bày tỏ sự không hài lòng với [scope_ath_william.GetDynasty.GetName], và mặc dù lịch sử giữa [arg_ruler.GetShortNameWithNoTooltip] và công ty khá căng thẳng do việc lật đổ [scope_slained_brienne.GetName], nhưng với đủ sự khéo léo, ban lãnh đạo của họ có thể bị thuyết phục để ủng hộ việc khôi phục [arg_ruler.GetDynasty.GetNameWithNoTooltip] cho [scope_athens.GetFlavorRank]. Nếu sự ủng hộ của họ được đảm bảo, [scope_sic_country.GetAdjective] [scope_sic_country.GetGovernment.GetCourtTitle] có thể sẵn sàng để [scope_athens.GetNameWithNoTooltip] tuột khỏi tầm tay họ mà không gây xung đột."
@@ -59,6 +60,7 @@
  flavor_ath.9.a: "Bây giờ là lúc để tấn công sâu hơn vào [ShowProvinceDefinitionNameWithNoTooltip('thessaly_province')]!"
  flavor_ath.9.b: "Điều động Đại đội [ShowCultureNameWithNoTooltip('catalan')] đi đột kích [ShowAreaNameWithNoTooltip('northern_greece_area')]."
  flavor_ath.9.c: "Chúng ta sẽ chờ đợi thời cơ thích hợp."
+ variable_de_brienne_rule_of_athens_tt: "The de Brienne Claim to Athens Endures"
 
  flavor_ath.10.title: "Dân số của [ShowCultureNameWithNoTooltip('greek_culture')] [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_ath.10.entry: "Sự cai trị ở Hy Lạp"
@@ -108,15 +110,6 @@
  flavor_ath.14.b.entry: "Thay vào đó, chúng ta nên tìm cách vun đắp quan hệ với ông ta."
  flavor_ath.14.c: "Các vấn đề của [scope_ach_ruler.GetShortNameWithNoTooltip] không liên quan đến [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ath.14.c.entry: "Việc của người cai trị không liên quan đến chúng ta."
- 
-
- flavor_ath.15.title: "[the_pope.GetNameWithNoTooltip] Tìm kiếm [ROOT.GetCountry.GetAdjectiveWithNoTooltip] sự hỗ trợ để khôi phục [GetCountry('LAT').GetLongNameWithNoTooltip]"
- flavor_ath.15.entry: "Giáo hoàng đề xuất khôi phục đế chế La Mã."
- flavor_ath.15.desc: "Một nhà ngoại giao đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [ROOT.GetCountry.GetName] từ [scope_papal_states.GetLongName] với một đề xuất đầy tham vọng. [the_pope.GetNameWithNoTooltip] đã nhận thấy sức mạnh đang lên của [ROOT.GetCountry.GetNameWithNoTooltip], cùng với ảnh hưởng đang suy yếu của [scope_byz.GetName], và giờ đây coi chúng ta là một đối thủ mà [GetCountry('LAT').GetLongName] có thể được khôi phục ở [constantinople_location.GetName].\n\nNếu chúng ta đồng ý với một số yêu cầu của họ và nếu [GetCountry('LAT').GetLongNameWithNoTooltip] được khôi phục, [the_pope.GetShortNameWithNoTooltip] sẽ cung cấp sự ủng hộ hoàn toàn của [scope_papal_states.GetLongNameWithNoTooltip] và công nhận [scope_ruler.GetName] là người cai trị hợp pháp của [constantinople_location.GetNameWithNoTooltip]."
- flavor_ath.15.a: "Chấp nhận yêu cầu của [the_pope.GetShortNameWithNoTooltip] để khôi phục [GetCountry('LAT').GetLongNameWithNoTooltip]."
- flavor_ath.15.a.entry: "Chấp nhận yêu cầu khôi phục $LAT$ của anh ấy."
- flavor_ath.15.b: "Chúng tôi sẽ không bị ràng buộc bởi tham vọng của [the_pope.GetShortNameWithNoTooltip]."
- flavor_ath.15.b.entry: "Chúng ta sẽ không bị ràng buộc bởi tham vọng của Giáo hoàng."
 
  flavor_ath.16.title: "Các yêu sách của [GetCountry('THE').GetLongNameWithNoTooltip]"
  flavor_ath.16.entry: "Khai hoang đất đai Thessalonica"

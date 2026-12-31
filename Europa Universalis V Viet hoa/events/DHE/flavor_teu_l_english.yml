@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_teu.1.title: "Các cuộc nổi dậy của Liên minh Phổ"
  flavor_teu.1.entry: "$flavor_teu.1.title$"
  flavor_teu.1.desc: "Bất chấp những nỗ lực tốt nhất của chúng tôi, chúng tôi vẫn không thể ngăn chặn những nỗ lực của Liên minh Phổ nhằm làm suy yếu sự cai trị của [ROOT.GetCountry.GetAdjective]. Các thành phố đã cam kết ủng hộ Liên minh đã tập hợp quân đội và nổi dậy công khai. Như chúng tôi đã nghi ngờ, nhiều thành viên của Liên minh có quan hệ với Ba Lan và đã yêu cầu Ba Lan can thiệp vào cuộc xung đột sắp tới. Có vẻ như một cuộc chiến đẫm máu ở Phổ là không thể tránh khỏi trừ khi chúng ta từ bỏ sự cai trị của mình đối với các thành phố này."
@@ -59,12 +59,6 @@
  flavor_teu.8.b: "Hãy đánh thuế họ một khoản nhỏ."
  flavor_teu.8.c: "Chúng ta sẽ tìm nguồn thu nhập khác."
 
- flavor_teu.11.title: "Sửa đổi [ShowEstatePrivilegeNameWithNoTooltip('kulm_law')]"
- flavor_teu.11.entry: "Sửa đổi Luật Kulm"
- flavor_teu.11.desc: "[ShowSituationName('black_death')] đã tàn phá toàn bộ lục địa [ShowContinentName('europe')], tàn phá nhiều thị trấn và đẩy các khu định cư vào cảnh hoang tàn. Mặc dù tác động kinh tế đối với [ROOT.GetCountry.GetLongName] rất khủng khiếp, nhưng điều tồi tệ hơn nữa là dân số giảm ở Đức đã làm giảm áp lực di cư, làm giảm tốc độ tăng trưởng dân số ở [ShowAreaName('prussia_area')]. Trừ khi chúng ta cung cấp thêm các ưu đãi để khuyến khích di cư đến vùng đất [ROOT.GetCountry.GetAdjectiveWithNoTooltip], chúng ta sẽ sớm không còn người di cư nào, những người là một phần thiết yếu trong sứ mệnh Cơ Đốc hóa của chúng ta."
- flavor_teu.11.a: "Cung cấp thêm phúc lợi cho người di cư."
- flavor_teu.11.b: "Chúng ta sẽ cần phải đối phó với điều này."
-
  flavor_teu.12.title: "[ShowGoodsNameWithNoTooltip('amber')] Độc quyền"
  flavor_teu.12.entry: "Độc quyền hổ phách"
  flavor_teu.12.desc: "[ROOT.GetCountry.GetLongName] sở hữu nhiều tài nguyên và của cải tự nhiên, nhưng ít có tài nguyên nào quan trọng và được săn đón như [target_goods.GetName]. Đó là lý do tại sao [ROOT.GetCountry.GetFlavorRank] đã đặt nó dưới quyền tài phán của [ROOT.GetCountry.GetGovernment.GetAdjective] và sẽ tiếp tục coi nó như một độc quyền quý giá. Tuy nhiên, chủ nghĩa bảo hộ như vậy có nguy cơ làm phật lòng [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], những người muốn được tham gia vào hoạt động thương mại này và có thể thu được lợi ích rất lớn từ việc buôn bán với một nguồn tài nguyên quý giá như vậy."
@@ -72,6 +66,7 @@
  flavor_teu.12.b: "Hãy tiết lộ bí mật độc quyền của chúng tôi."
  flavor_teu.12.c: "Hãy trao nó cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] thay vào đó."
  flavor_teu.12.c.entry: "Hãy trao nó cho $peasants_estate$ thay vào đó."
+ governmental_monopoly_renewed: "Renewed Governmental Monopoly"
 
  flavor_teu.13.title: "[target_character.GetNameWithNoTooltip]"
  flavor_teu.13.entry: "Dorothy von Montau, Nữ ẩn sĩ"
@@ -105,11 +100,6 @@
  flavor_teu.17.a: "Trở thành người bảo trợ của [target_character.GetArtistType.GetNameWithNoTooltip]."
  flavor_teu.17.a.entry: "Hãy trở thành người bảo trợ cho nghệ sĩ."
  flavor_teu.17.b: "Chúng tôi không thể dành ra số tiền lớn như vậy."
- 
- teu_impact_on_kulm_law: "[ShowEstatePrivilegeName('kulm_law')] sẽ được sửa đổi bởi:\n#g +10.0%#! [ShowModifierTypeName('rural_migration_attraction')]\n#r -10.0%#! [ShowModifierTypeName('burghers_estate_max_tax')]"
- teu_impact_on_kulm_law_not_revised: "[ShowEstatePrivilegeName('kulm_law')] sẽ được sửa đổi bởi:\n#r -50.0%#! [ShowModifierTypeName('german_migration_attraction_modifier')]"
- kulm_law_revised_tooltip: "Đã sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua $flavor_teu.11.title$ [event|e]."
- kulm_law_not_revised_tooltip: "Đã chọn không sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua $flavor_teu.11.title$ [event|e]."
 
  flavor_teu.100.title: "Cuộc Thập tự chinh Phổ"
  flavor_teu.100.desc: "Nhiều năm trước, các chiến binh thập tự chinh vinh quang của vùng Baltic đã tuyên bố Cuộc Thập tự chinh Phổ của họ vì vinh quang của Chúa Kitô. Nhiều người đã hưởng ứng lời kêu gọi đó, một trong số họ là niềm tự hào của [ROOT.GetCountry.GetAdjective] Vương miện: [target.GetName]."

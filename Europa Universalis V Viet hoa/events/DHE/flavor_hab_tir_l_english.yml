@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_hab_tir.1.title: "Ảnh hưởng [GetCountry('BOH').GetAdjectiveWithNoTooltip]"
  flavor_hab_tir.1.entry: "Cuộc hôn nhân đầy sóng gió của Tirol"
@@ -29,6 +29,7 @@
  flavor_hab_tir.4.b.entry: "Vinh quang cho triều đại!"
  flavor_hab_tir.4.c: "[target_ruler.GetDynasty.GetNameWithNoTooltip] cuối cùng rồi cũng sẽ được yêu mến!"
  flavor_hab_tir.4.c.entry: "Rồi đây, triều đại này sẽ được yêu mến!"
+ flavor_hab_tir.4.d: "We must defend our sovereignty!"
 
  flavor_hab_tir.5.title: "Một triều đại mới cho [ROOT.GetCountry.GetLongNameWithNoTooltip]"
  flavor_hab_tir.5.entry: "$flavor_hab_tir.5.title$"

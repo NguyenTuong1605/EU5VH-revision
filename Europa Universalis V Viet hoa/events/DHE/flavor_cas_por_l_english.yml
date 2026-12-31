@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_cas_por.1.title: "Royal Fifth"
  flavor_cas_por.1.entry: "$flavor_cas_por.1.title$"
  flavor_cas_por.1.desc_common: "[ROOT.GetCountry.GetGovernment.GetRulerTitle], với tư cách là người cai trị duy nhất của [ROOT.GetCountry.GetName], có quyền sở hữu tất cả tài nguyên thiên nhiên và của cải nằm trong [ROOT.GetCountry.GetFlavorRank]. Đó là lý do tại sao tất cả tài nguyên thiên nhiên được người dân [ROOT.GetCountry.GetAdjectiveWithNoTooltip] khai thác đều thuộc về [target_character.GetName] một cách hợp pháp. Tuy nhiên, nếu mọi người đều phải giao nộp tài sản của mình cho chính phủ, sẽ không có động lực để thực hiện các hoạt động khai thác mỏ và đó là lý do tại sao chúng tôi quyết định khai thác tài nguyên ở [ShowPolicyName('royal_fifth_law')]."

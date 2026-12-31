@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_sale_of_lusatia.1000.title: "Lời cam kết của [GetCountry('SOR').GetNameWithNoTooltip]"
  flavor_sale_of_lusatia.1000.entry: "Tái khẳng định cam kết Lusatia"
@@ -24,6 +24,8 @@
  flavor_sale_of_lusatia.1100.c: "Chúng ta sẽ giành lại mảnh đất thuộc về mình!"
  flavor_sale_of_lusatia.1100.d: "Có lẽ đó là một sự thiếu sót trong phán đoán."
  flavor_sale_of_lusatia.1100.historical_info: "Sau khi Hiệp ước năm 1353 hết hạn, Otto von Wittelsbach đã bán tước hiệu và đất đai của Bá quốc Lusatia cho Vương triều Bohemia, và họ đã chấp nhận lời đề nghị. Lusatia trở thành lãnh thổ của Bohemia, thống nhất Thượng và Hạ Lusatia một lần nữa dưới một sự cai trị."
+ pledge_of_lusatia_accepted_tt: "The Lusatian Pledge has been accepted"
+ pledge_of_lusatia_timeout_tt: "The Lusatian Pledge has run its course"
 
  flavor_sale_of_lusatia.1101.desc: "Với việc cam kết của [GetCountry('SOR').GetName] với [GetCountry('MEI').GetName] kết thúc, [GetCountry('BRA').GetName] đã quyết định đề nghị mua toàn bộ [GetCountry('SOR').GetLongNameWithNoTooltip] từ chúng ta. Mặc dù giá khá cao, nhưng đây có thể là một khoản đầu tư sinh lời cho chúng ta."
  flavor_sale_of_lusatia.1101.a: "Chúng tôi chấp nhận điều đó!"

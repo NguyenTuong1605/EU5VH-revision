@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
   fall_of_delhi.1.entry: "$delhi_situation.1.title$"
   fall_of_delhi.18.entry: "$delhi_situation.18.title$"
@@ -15,7 +15,7 @@
   side_with_delhi_tt: "Chúng tôi sẽ đứng về phía #G #! [GetCountry('DLH').GetNameWithNoTooltip] trong [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
 
   delhi_situation.3.title: "Giờ khắc đen tối nhất"
-  delhi_situation.3.desc: "Than ôi, nhiều năm suy tàn, quản lý yếu kém và sự lạm dụng quyền lực hoàng gia đã dẫn đến thời khắc này. Vô tình và với những ham muốn đen tối, những kẻ muốn xâm chiếm đất đai của chúng ta đã bước ra từ bóng tối và tuyên bố ý định của chúng. Vài thập kỷ tới chắc chắn sẽ đầy rẫy hiểm nguy, chỉ có đức tin và sức mạnh của chúng ta mới có thể giúp chúng ta vượt qua. Tuy nhiên, chúng ta là một dân tộc kiêu hãnh, di sản của chúng ta là sự chinh phục một lãnh thổ rộng lớn, một điều mà lịch sử của chúng ta có lẽ chưa từng chứng kiến. Chúng ta sẽ không chết mà không chiến đấu!"
+  delhi_situation.3.desc: "Than ôi, nhiều năm suy tàn, quản lý yếu kém và sự lạm dụng quyền lực hoàng gia đã dẫn đến thời khắc này. Vô tình và với những ham muốn đen tối, những kẻ muốn xâm chiếm đất đai của chúng ta đã bước ra từ bóng tối và tuyên bố ý định của chúng. Vài thập kỷ tới chắc chắn sẽ đầy rẫy hiểm nguy, chỉ có đức tin và sức mạnh của chúng ta mới có thể giúp chúng ta vượt qua. Tuy nhiên, chúng ta là một dân tộc kiêu hãnh, di sản của chúng ta là sự chinh phục một lãnh thổ rộng lớn, một điều mà lịch sử của chúng ta có lẽ chưa từng chứng kiến. Chúng ta sẽ không chết mà không chiến đấu!" 
   delhi_situation.3.a: "Điều tồi tệ nhất vẫn chưa đến..."
   dlh_situation_commences_tt: "Một số nước láng giềng và thần dân của chúng ta đã chọn cách cầm vũ khí chống lại chúng ta. Nếu chúng ta đánh bại họ hoặc bảo vệ được chủ quyền của mình, điều này sẽ giúp chúng ta rất nhiều trong việc vượt qua thảm họa này."
 
@@ -134,4 +134,5 @@
   delhi_situation.22.a: "Chúng ta phải đáp ứng những yêu cầu của họ."
   delhi_situation.22.b: "Trả tiền cho những người ủng hộ họ."
   delhi_situation.22.c: "Rõ ràng đây là việc không xứng tầm với chúng ta."
+  delhi_situation.22.d: "The rebellion no longer threatens us."
   every_supporting_pop_gains_25_satisfaction: "Mỗi [pop|e] theo sau [target_rebel.GetNameWithNoTooltip] sẽ nhận được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]. Điều này có thể kết thúc hiệu quả [rebellion|e] tùy thuộc vào [ShowModifierTypeName('pop_leave_rebels_threshold')] [modifier|e]"

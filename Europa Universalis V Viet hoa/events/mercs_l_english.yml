@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  mercs.1.title: "Sự bất mãn giữa [SCOPE.sMercenary('patriotic_mercs').GetName]"
  mercs.1.desc: "Nhiều người trong số [SCOPE.sMercenary('patriotic_mercs').GetName] đã nảy sinh những tình cảm ủy mị vô căn cứ đối với quê hương đáng thương của họ [SCOPE.sCountry('merc_home_country').GetName]. Một phần lớn đàn ông của họ đang đào ngũ, kinh hoàng trước ý nghĩ nhìn thấy các thành phố quê hương của mình bốc cháy."
  mercs.1.a: "Trái tim của họ yếu ớt."
@@ -24,3 +24,9 @@
  mercs.10.desc: "[pious_mercs.GetName] Họ rất coi trọng đức tin của mình, ít nhất là theo tiêu chuẩn của những lính đánh thuê. Được khích lệ bởi chính nghĩa của chúng ta, Đại đội đang rất phấn khởi khi chuẩn bị chiến đấu với những kẻ vô thần [pious_mercs_enemy.GetName]."
  mercs.10.a: "Chính nghĩa của chúng ta là chính nghĩa!"
 
+ mercs.11.title: "Mercenaries Abandoning Contract"
+ mercs.11.desc: "Some of our hired mercenaries have endured a month of severe hardship in terms of attrition — starving and suffering mounting losses with no relief in sight. Their commanders have sent word that they will abandon our contract unless conditions improve immediately."
+ mercs.11.a: "We cannot help them. Let them go."
+ mercs.11.b: "Rush emergency supplies at once."
+ mercs.100.a: "Monitor the situation."
+ mercs_bailed_out: "The affected [sub_units|e] are bailed out for a year"

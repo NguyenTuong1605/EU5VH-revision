@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  PLAYER_PROFILING_WELCOME_HEADER: "Chào mừng đến với #italic Europa Universalis V#!!"
  PLAYER_PROFILING_WELCOME: "#italic Europa Universalis V#! là một trò chơi chiến lược vĩ mô lịch sử sâu sắc về số phận của các quốc gia trong thời kỳ cuối Trung Cổ và đầu Hiện đại khi họ tranh giành quyền lực toàn cầu thông qua chiến tranh, ngoại giao, thuộc địa hóa và những thay đổi về kinh tế và xã hội.\n\nNếu bạn mới làm quen với #italic Europa Universalis#! và cơ chế của nó, chúng tôi khuyên bạn nên chọn một trong các tùy chọn #W $PLAYER_PROFILING_BT$#!.\n\nHoặc, nếu bạn đã là một nhà lãnh đạo thế giới giàu kinh nghiệm và muốn bỏ qua phần Hướng dẫn, hãy nhấp vào tùy chọn #W $PLAYER_PROFILING_START_NEW_GAME_BT$#!."
  PLAYER_PROFILING_PLAY: "Chơi"
@@ -34,10 +34,6 @@
  PLAYER_PLAYSTYLE_MILITARY_TL: "#T $PLAYER_PLAYSTYLE_MILITARY$ #!\n$PLAYER_PLAYSTYLE_MILITARY_DESC$"
 
  PLAYER_PLAYSTYLE_TOOLTIP_TITLE: "Chọn phong cách chơi của bạn"
-
- PLAYER_PLAYSTYLE_PICK_TL: "Chọn Playstyle để cho phép quản lý thủ công các hệ thống được liệt kê bên dưới."
- PLAYER_PLAYSTYLE_PICK_PLAYSTYLE: "Chọn phong cách chơi"
- PLAYER_PLAYSTYLE_UNPICK_PLAYSTYLE: "Gỡ bỏ lối chơi"
 
  HINTS_ADM_TITLE: "Lời khuyên về kinh tế"
  HINTS_ADM_TEXT: "Nếu cơ chế này hoạt động, chúng ta sẽ nhận được lời khuyên về mặt kinh tế từ thành viên giỏi nhất trong Chính phủ."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_bng.1.title: "Ảnh hưởng của [target_artist.GetNameWithNoTooltip]"
  flavor_bng.1.entry: "Nur Qutb Alam và Dòng Chishti"
  flavor_bng.1.desc: "[target_artist.GetName], xuất thân từ một gia đình có thế lực, đã nhận được sự hoan nghênh rộng rãi với tư cách là một học giả và nhà văn, người bảo tồn những giáo lý của Dòng Sufi Chishti ở [ROOT.GetCountry.GetName]. Với danh tiếng ngày càng tăng của ông trong số [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], chúng ta có thể nâng cao vị thế của mình trong dân chúng bằng cách mời ông đến triều đình và bảo trợ cho ông. Điều này sẽ làm tăng thêm ảnh hưởng của dòng tu này trong nước ta, củng cố các giá trị của họ trong xã hội."

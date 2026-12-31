@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  industrialization_events.1.title: "Động cơ khí quyển"
  industrialization_events.1.desc: "Mặc dù việc sử dụng hơi nước làm nguồn năng lượng cho động cơ chuyển động đã được biết đến từ thời cổ đại, nhưng những phát triển gần đây đang khai thác nó cho các ứng dụng thực tiễn hơn. Dựa trên các máy bơm khí thử nghiệm cũ hơn, [target_scientist.GetName] đã tạo ra trong [invention_province.GetName] một loại động cơ mới sử dụng áp suất hơi nước để di chuyển một xi lanh và bơm nước ra khỏi các mỏ ẩm ướt. Động cơ khí quyển hiện cho phép khai thác mỏ ở những nơi trước đây không thể và việc áp dụng nó sẽ làm tăng đáng kể hiệu quả của các mỏ ở nước ta."
  industrialization_events.1.a: "Chúng ta có thể cảm nhận được hơi thở của sự tiến bộ."

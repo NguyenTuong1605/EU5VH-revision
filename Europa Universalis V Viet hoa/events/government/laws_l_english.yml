@@ -143,9 +143,6 @@
  laws.0030.a: "Hãy dỡ bỏ các rào chắn."
  laws.0030.b: "Hãy cho phép họ ở lại."
 
- laws.0040.title: "Một cái mới [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
- laws.0040.desc: "Với việc [target_character.GetName] hiện đang nắm quyền, [target_character.GetSheHe] đã lên kế hoạch di dời [ROOT.GetCountry.GetGovernment.GetCourtTitle] đến một địa điểm khác, theo thông lệ trong [ROOT.GetCountry.GetName]. Các lựa chọn là [target_location.GetName], [target_location2.GetName] và [target_location3.GetName]. Bạn sẽ chọn cái nào?"
- laws.0040.a: "[target_location.GetNameWithNoTooltip] là lựa chọn tốt nhất."
- laws.0040.b: "[target_location2.GetNameWithNoTooltip] là một vị trí tốt."
- laws.0040.c: "Kẻ yếu thế [target_location3.GetRank.GetNameWithNoTooltip] của [target_location3.GetNameWithNoTooltip] là lựa chọn tốt nhất."
- laws.0040.d: "Chúng ta hãy giữ [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] làm thủ đô."
+ laws.0031.t: "The Wandering Court"
+ laws.0031.desc: "With [target_location.GetName] no longer under our control, the [ShowBuildingTypeName('itinerant_court_seat')] has been reestablished at [ROOT.GetCountry.GetCapital.GetName]."
+ laws.0031.a: "So be it."

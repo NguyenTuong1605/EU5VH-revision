@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  muslim_school_events.1.title: "Một thẩm phán tài năng"
  muslim_school_events.1.desc: "Việc học thần học và luật thường là một quá trình dài bao gồm việc nghiên cứu các tác phẩm luật cổ điển, dưới sự hướng dẫn của $rank_county_arabic_ruler_male$ các [ShowBuildingTypeName('madrasa')] vị [ShowBuildingTypeName('madrasa')] khác nhau. Với mỗi tác phẩm hoặc bài bình luận được học, sinh viên sẽ nhận được một chứng chỉ, một 'Ijāza. Tùy thuộc vào [ShowBuildingTypeNameWithNoTooltip('madrasa')] và $rank_county_arabic_ruler_male$ vị $rank_county_arabic_ruler_male$ nào, giá trị của 'Ijāza có thể không nhất thiết giống nhau. \n\n [ShowBuildingTypeNameWithNoTooltip('madrasa')] ở [mufti_province.GetName] gần đây đã tạo được ấn tượng rất tốt trên khắp đất nước, không nghi ngờ gì nữa, sinh viên từ đó sẽ có một sự nghiệp tuyệt vời với tư cách là Qāḍī hoặc Muftī trong tương lai."
  muslim_school_events.1.a: "Chúng tôi cần một Qāḍī mới."

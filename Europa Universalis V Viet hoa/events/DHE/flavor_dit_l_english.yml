@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_dit.1.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_dit.1.entry: "$flavor_dit.1.title$"
  flavor_dit.1.desc: "Những vùng đất do [ShowPopTypeName('peasants')] chúng ta chăm sóc nhận được rất ít sự quan tâm từ thế giới bên ngoài, điều này đã dẫn đến sự phát triển của các cộng đồng tự quản, tách biệt khỏi ảnh hưởng của bất kỳ [ShowPopTypeName('nobles')] nào. Có lẽ đã đến lúc rũ bỏ những mối ràng buộc cuối cùng còn sót lại với xã hội phong kiến của [ShowContinentName('europe')] và đón nhận những cấu trúc của [ShowGovernmentReformName('peasant_republic_reform')] đã dẫn dắt chúng ta trong nhiều thế kỷ."

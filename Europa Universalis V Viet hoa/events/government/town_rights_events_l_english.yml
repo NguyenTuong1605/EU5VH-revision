@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  town_rights_events.1.title: "Cảng chính của [target_location.GetNameWithNoTooltip]"
  town_rights_events.1.desc: "Sự quan tâm của chúng tôi đối với việc phát triển [target_location.GetName] đã dẫn đến việc [target_location.GetRank.GetName] thu hút được những cơ hội thương mại sinh lợi. Các quan chức phụ trách [target_province.GetName] đã liên hệ với chúng tôi để yêu cầu hướng dẫn về cách sử dụng tốt nhất nguồn tài nguyên mới này."
@@ -22,7 +22,7 @@
  town_rights_events.3.c: "Phân phát nó cho mọi người ở [target_location.GetNameWithNoTooltip]."
  every_location_gains_mild_prosperity: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
  every_pop_in_target_location_mild_satisfaction_tt: "[pops|e] của chúng ta ở [target_location.GetName] sẽ đạt được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
- income_gained_depends_on_crown_estate_power_tt: "Lợi ích [gold|e] đạt được phụ thuộc rất nhiều vào [crown_power|e] của chúng ta"
+ income_gained_depends_on_crown_estate_power_tt: "Lợi ích [gold|e] đạt được phụ thuộc rất nhiều vào [crown_power|e] của chúng ta" 
 
   town_rights_events.4.title: "Các kho thóc của [target_location.GetNameWithNoTooltip] sắp cạn kiệt"
  town_rights_events.4.desc: "Tin xấu đến từ kho thóc [target_location.GetRank.GetName] của [target_location.GetName]. Hư hỏng, quản lý yếu kém, hoặc một sự thay đổi khắc nghiệt của mùa vụ đã khiến nguồn dự trữ bị cạn kiệt vào lúc cần thiết nhất. Người dân [target_province.GetName] giờ đây trông chờ chúng ta cứu giúp, nếu không tình trạng khan hiếm sẽ lan rộng khắp vùng nông thôn."

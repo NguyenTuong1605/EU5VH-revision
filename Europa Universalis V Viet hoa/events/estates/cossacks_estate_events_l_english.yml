@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  cossack_estate_events.1.title: "Sự xâm chiếm thảo nguyên"
  cossack_estate_events.1.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] phàn nàn rằng ngày càng nhiều nông nô bỏ nhà cửa an toàn được cung cấp cho họ để tìm kiếm vận may giữa [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] của thảo nguyên. Họ cảm thấy chúng ta phải chịu trách nhiệm vì đã để cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] trở nên quá mạnh và điều đó đang khiến nông nô bỏ rơi những người chủ hợp pháp của họ. \n\n Đại diện của các gia tộc lớn của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] hiện yêu cầu chúng ta hạn chế quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('cossacks_estate')] để [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] có thể tự mình mở rộng lãnh địa của họ ở các vùng giáp thảo nguyên. Bằng cách này, họ lập luận, những cánh đồng hoang dã có thể được thuần hóa và luật pháp của vương quốc được duy trì."
  cossack_estate_events.1.a: "Phải đưa những nông nô này trở về."

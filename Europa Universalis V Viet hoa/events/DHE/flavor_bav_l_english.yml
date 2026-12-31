@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_bav.1.title: "Cuối cùng cũng có người bầu cử!"
  flavor_bav.1.entry: "$flavor_bav.1.title$"
  flavor_bav.1.desc: "Những nỗ lực và lòng trung thành của [target_ruler.GetName] cuối cùng đã được [hre_emperor.GetName] đền đáp, người đã công nhận tầm quan trọng của chúng ta và trao cho chúng ta tước vị Tuyển hầu tước. Chúng ta nên ăn mừng bước ngoặt này trong lịch sử của [ROOT.GetCountry.GetName] và tổ chức một buổi dạ hội lớn."

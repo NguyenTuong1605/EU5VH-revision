@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  HAS_PROP_FORTS_IN_LOC: "Có $NUM|Y$ cấp độ công sự, lan truyền [zone_of_control|e] trên [locations|e] liền kề."
  HAS_FORTS_IN_LOC: "Có $NUM|Y$ cấp độ công sự đơn giản."
  HAS_CITY_WALLS_IN_LOC: "Có [city_walls|e] (tối thiểu [fort|e] Cấp độ: I). Tường không xếp chồng lên nhau với [fort|e] thật."

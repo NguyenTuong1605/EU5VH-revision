@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  hussite_flavor.1.title: "Một người đàn ông của văn hóa"
  hussite_flavor.1.desc: "Người ta thừa nhận rộng rãi rằng việc chúng ta tuân theo những lời dạy của [GetCharacter('boh_jan_hus').GetName] đã truyền cảm hứng cho những nơi thờ phượng và sùng kính mới, nơi khuyến khích những biểu hiện nghệ thuật mộ đạo và các cuộc tranh luận thần học, nhằm nỗ lực miêu tả thần thánh và nắm bắt bản chất của niềm tin và lời cầu nguyện.\n\n Một trong những cá nhân đó là [target_artist.GetName], người rất mong muốn cung cấp [target_artist.GetHerHis] dịch vụ để giúp nâng cao hơn nữa sự huy hoàng, uy tín và sự tinh thông của chúng ta về nghệ thuật."
  hussite_flavor.1.a: "[target_artist.GetHerHis|U] các dịch vụ sẽ hữu ích."

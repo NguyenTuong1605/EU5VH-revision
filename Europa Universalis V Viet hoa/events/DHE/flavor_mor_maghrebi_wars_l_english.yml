@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_mor_maghrebi_wars.1000.title: "Người anh trai đầy tham vọng"
  flavor_mor_maghrebi_wars.1000.desc: "Sau cái chết của người [old_ruler.GetName] yêu quý, con trai ông [new_ruler.GetName] đã lên ngôi [GetCountry('TUN').GetName] theo nguyện vọng của [old_ruler.GetShortNameWithNoTooltip].\n\n Thay vì tôn trọng công nhận vị trí hợp pháp của người cai trị mới, em trai ông [usurper_scope.GetName] đã tiến hành một cuộc đảo chính và chiếm đoạt quyền lực cho mình. Trước sự kinh hoàng của [ShowEstateTypeName('nobles_estate')] hiện tại, kẻ tiếm quyền đã hành quyết em trai mình, loại bỏ mọi cơ hội khôi phục lại vị trí hợp pháp [ROOT.GetCountry.GetGovernment.GetRulerTitle].\n\n Lựa chọn duy nhất còn lại cho những người trung thành là mời một quốc gia nước ngoài vào đất nước để giúp họ lật đổ kẻ tiếm quyền."
  flavor_mor_maghrebi_wars.1000.historical_info: "Sau cái chết của Sultan Hafsid, Abu Yahya Abu Bakr, một cuộc khủng hoảng triều đình bắt đầu với lễ đăng quang của kẻ tiếm quyền, Abu Hafs Umar, người đã ra lệnh ám sát tất cả các anh em trai của mình, đảm bảo quyền thừa kế ngai vàng duy nhất của ông ta."

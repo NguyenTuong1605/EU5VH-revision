@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  burghers_estate_events.1.title: "Sự tiến bộ của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]"
  burghers_estate_events.1.desc: "Vị thế của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] không dựa trên những truyền thống lâu đời như của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] hay [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')]. Thay vào đó, họ phải tự tạo dựng sự nghiệp bằng cách làm việc chăm chỉ và sau đó mạo hiểm lợi nhuận để mở rộng kinh doanh. Tuy nhiên, nhìn chung, điều này đã mang lại thành công lớn cho họ trong thời gian gần đây. Mặc dù không danh giá bằng, nhưng kinh doanh là xương sống của nền kinh tế chúng ta, và thông qua việc kiểm soát tiền tệ, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] đã успела gia tăng quyền lực của họ đối với đất nước chúng ta."
  burghers_estate_events.1.a: "[ROOT.GetCountry.Custom('common_string_ok')]"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  dynastic.1.title: "Tội lỗi xác thịt"
  dynastic.1.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] nhận thấy [ruler_char.GetHerselfHimself] bị mê hoặc bởi một người nào đó [devil_char.GetName] mà bóng dáng của người đó ám ảnh các hành lang [ROOT.GetCountry.GetGovernment.GetAdjective] vào ban ngày và giấc mơ của [ROOT.GetCountry.GetGovernment.GetRulerTitle] vào ban đêm. Sự cám dỗ đang trở nên quá lớn đối với [ruler_char.GetHerHim], nhưng cuối cùng, chỉ có số phận mới có thể quyết định liệu [ruler_char.GetShortName] có phải cầu xin sự tha thứ cho nhiều hơn là chỉ những suy nghĩ vào Chủ nhật này hay không."
  dynastic.1.a: "Nhu cầu về một [ROOT.GetCountry.GetGovernment.GetHeirTitle] mới xuất hiện trước nhu cầu về sự tha thứ."

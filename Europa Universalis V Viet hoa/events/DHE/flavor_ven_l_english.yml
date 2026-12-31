@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ven.1.title: "Sự tiến hóa của xã [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_ven.1.entry: "$flavor_ven.1.title$"
  flavor_ven.1.desc: "Trong nhiều thế kỷ, Công xã [ROOT.GetCountry.GetName] - và cùng với đó là Hội đồng Bốn mươi - đã phục vụ [ROOT.GetCountry.GetFlavorRank] với tư cách là cơ quan chính phủ tối cao, đồng thời biến [ROOT.GetCountry.GetGovernment.GetRulerTitle] ngày càng trở thành một hình tượng đại diện cho quốc gia. Đương nhiên, sự phát triển này trái ngược với mong muốn của những người cai trị được bầu chọn, những người dự định có một vai trò quan trọng trong chính trị nội bộ của nhà nước.\n\n Khi những cải cách mới được đưa vào bộ máy hành chính [ROOT.GetCountry.GetAdjectiveWithNoTooltip], Công xã cũ, cũng như Hội đồng Bốn mươi, nhận thấy mình đang ở trong tình trạng lỗi thời. Nhiều nhiệm vụ của hội đồng đã được chuyển giao cho [ROOT.GetCountry.GetGovernment.GetParliament.GetName], và công xã không còn đủ khả năng đáp ứng những yêu cầu hành chính ngày càng tăng của nhà nước. Đã đến lúc phải thay thế hoàn toàn cả hai thể chế này bằng một cơ quan chính phủ mới, cơ quan này cũng giúp [ROOT.GetCountry.GetGovernment.GetRulerTitle] tham gia tích cực hơn vào chính trị nội bộ."
@@ -11,6 +11,7 @@
  flavor_ven.2.entry: "$flavor_ven.2.title$"
  flavor_ven.2.desc: "Sau sự sụp đổ của [ShowLocationName('constantinople')], một lượng lớn binh lính [ShowCultureName('greek_culture')|U] và [ShowCultureName('albanian')|U] đã gia nhập phe [ROOT.GetCountry.GetLongName] để chiến đấu chống lại [GetCountry('TUR').GetAdjective]. Họ được gọi là Stratioti, xuất phát từ từ [ShowCultureNameWithNoTooltip('greek_culture')|U] có nghĩa là Binh lính, và là lực lượng kỵ binh nhẹ đáng sợ. Một trong những thủ lĩnh nổi bật nhất của họ là Graitzas Palaiologos, người đã giữ vững vị trí chỉ huy [GetCountry('BYZ').GetAdjective] cho đến năm 1461."
  flavor_ven.2.a: "Kẻ thù của chúng ta sẽ khiếp sợ chúng!"
+ flavor_ven.2.trigger_tt: "[ShowLocationName('constantinople')] is owned by [GetCountry('TUR').GetNameWithNoTooltip]"
 
  flavor_ven.3.title: "Tòa án dị giáo dòng Dominican"
  flavor_ven.3.entry: "$flavor_ven.3.title$"
@@ -119,13 +120,14 @@
  flavor_ven.1000.a: "Hãy gửi trợ giúp đến [ShowLocationNameWithNoTooltip('alexandria')]!"
  ven_helping_mamelukes: "Giúp đỡ $mamluks$"
  flavor_ven.1000.b: "Đó không phải là vấn đề của chúng ta."
+ variable_MAM_POR_conflict_tt: "The [ShowGoodsName('pepper')] Trade is Threatened by Conflict"
  flavor_ven.1001.title: "[ven_scope.GetNameWithNoTooltip] gửi trợ giúp"
  flavor_ven.1001.desc: "Với việc [GetCountry('POR').GetAdjective] kiểm soát hoạt động thương mại ở [ShowRegionName('indian_ocean_region')], hoạt động thương mại [ven_scope.GetGovernment.GetGovernmentType.GetName] của [ven_scope.GetName] đã trở nên vô cùng đáng lo ngại. Vì chúng tôi luôn có mối quan hệ khá tốt, họ đã gửi viện trợ cho chúng tôi, với [ShowGoodsName('lumber')] để đóng tàu mới và các nguồn lực khác cho các thương nhân của chúng tôi."
  flavor_ven.1001.a: "Tin tốt!"
  venetian_help: "Trợ giúp người Venice"
 
  flavor_ven.19.title: "Một Liên Minh Bất Chính"
- flavor_ven.19.desc: "[GetCountry('TUR').GetName|U] đã nhắm đến [target_province.GetName], và do đó đang cân nhắc một cuộc tấn công chống lại [target_country.GetName]. Trong một động thái ngoại giao bất ngờ, họ đề xuất chúng ta liên minh. Nếu chúng ta cho họ mượn sức mạnh hải quân và khẳng định yêu sách của họ ở miền nam [ShowRegionName('italy_region')], họ hứa sẽ đến giúp đỡ chúng ta trong tương lai.\n\n Điều này chắc chắn có thể mang lại lợi ích, nhưng liệu chúng ta có dám bắt tay với kẻ thù của Cơ Đốc giáo không?"
+ flavor_ven.19.desc: "[GetCountry('TUR').GetName|U] đã nhắm đến [target_province.GetName], và do đó đang cân nhắc một cuộc tấn công chống lại [target_country.GetName]. Trong một động thái ngoại giao bất ngờ, họ đề xuất chúng ta liên minh. Nếu chúng ta cho họ mượn sức mạnh hải quân và khẳng định yêu sách của họ ở miền nam [ShowRegionName('italy_region')], họ hứa sẽ đến giúp đỡ chúng ta trong tương lai.\n\n Điều này chắc chắn có thể mang lại lợi ích, nhưng liệu chúng ta có dám bắt tay với kẻ thù của Cơ Đốc giáo không?" 
  flavor_ven.19.historical_info: "Mặc dù Venice và Đế quốc Ottoman thường là kẻ thù không đội trời chung, nhưng vào năm 1479, người Ottoman đã đề xuất một liên minh chống lại Vương quốc Naples. Chính quyền Venice cuối cùng đã từ chối thỏa thuận này, nhưng đại sứ của họ ở Constantinople đã khuyến khích người Thổ Nhĩ Kỳ chiếm Otranto và một số thành phố khác ở miền nam nước Ý."
  flavor_ven.19.a: "Chỉ cung cấp hỗ trợ ngoại giao."
  flavor_ven.19.b: "Đồng ý với đề xuất này."
@@ -139,13 +141,6 @@
  flavor_ven.20.a: "Chúng ta hãy tiếp tục đấu tranh cho quyền lợi của mình!"
  flavor_ven.20.b: "Chúng ta không đủ khả năng để tiến hành chiến tranh trên đất liền."
  flavor_ven.20.historical_info: "Để đảm bảo các tuyến đường thương mại và tăng cường an ninh cho Venice, Cộng hòa Venice bắt đầu mở rộng lãnh thổ sang lục địa Ý bằng cách chiếm đất từ Verona. Điều này cuối cùng dẫn đến việc thành lập cái gọi là 'Domini di Terraferma'; tức là 'Các lãnh địa trên đất liền'. Chúng đóng vai trò như một vùng đệm giữa các nước láng giềng trên đất liền và Venice."
- 
- flavor_ven.21.title: "[ShowBuildingTypeNameWithNoTooltip('teatro_san_cassiano')]"
- flavor_ven.21.entry: "Nhà hát San Cassiano"
- flavor_ven.21.desc: "[ShowLocationName('venice')], vốn đã là một viên ngọc sáng chói trong bức tranh văn hóa của [ShowRegionName('italy_region')], từ lâu đã là nơi sinh sống của một cộng đồng nghệ sĩ và người biểu diễn phát triển mạnh mẽ. Để củng cố hơn nữa vị thế của nơi này như một trung tâm xuất sắc về nghệ thuật và cung cấp một sân khấu lớn cho những công dân tài năng của chúng ta, ngày càng có nhiều lời kêu gọi xây dựng một nhà hát và nhà hát opera tráng lệ. Công trình được đề xuất [ShowBuildingTypeName('teatro_san_cassiano')] sẽ là một ngọn hải đăng của sự lộng lẫy và giàu có, thể hiện sự rực rỡ về nghệ thuật của [ShowLocationNameWithNoTooltip('venice')] và thu hút những người ngưỡng mộ từ khắp nơi."
- flavor_ven.21.a: "Hãy ủy thác việc xây dựng nó!"
- flavor_ven.21.b: "Chúng ta không đủ khả năng chi trả."
- flavor_ven.21.historical_info: "Nhà hát San Cassiano, được xây dựng ở Venice vào năm 1637, là nhà hát opera công cộng đầu tiên trên thế giới, đánh dấu một cột mốc quan trọng trong lịch sử nghệ thuật biểu diễn và củng cố vai trò của Venice như một trung tâm văn hóa hàng đầu."
 
  flavor_ven.23.title: "Sự xâm nhập của [ShowLocationNameWithNoTooltip('venice')]"
  flavor_ven.23.entry: "Sự xâm chiếm Venice"
@@ -158,6 +153,7 @@
  flavor_ven.24.desc: "[ShowLocationName('venice')] đã bị ảnh hưởng bởi một thảm họa bất ngờ khi những trận mưa lớn khiến mực nước biển Adriatic dâng cao, dẫn đến lũ lụt nghiêm trọng trên khắp [target_location.GetRank.GetName]. Nước lũ đã nhấn chìm đường phố, nhà cửa và cơ sở hạ tầng thiết yếu, gây thiệt hại đáng kể và khiến vô số người dân phải di dời. Trận lũ không ngừng nghỉ đã làm gián đoạn cuộc sống hàng ngày, thương mại và sự ổn định của [target_location.GetRank.GetNameWithNoTooltip] thân yêu của chúng ta. Mức độ nghiêm trọng của thảm họa này đòi hỏi hành động nhanh chóng và quyết đoán để giảm thiểu thiệt hại và ngăn chặn sự tàn phá hơn nữa."
  flavor_ven.24.a: "Thực hiện các biện pháp để giảm thiểu thiệt hại."
  flavor_ven.24.b: "Người dân địa phương sẽ tự xoay xở được thôi."
+ variable_flooding_of_venice_var_tt: "[ShowLocationName('venice')] has been Flooded"
  
  flavor_ven.25.title: "Sự sụp đổ của [ShowLocationNameWithNoTooltip('constantinople')]"
  flavor_ven.25.entry: "Sự sụp đổ của Constantinople"
@@ -180,13 +176,6 @@
  flavor_ven.26.c.tt: "[GetCountry('KOJ').GetLongName] sẽ được thành lập như là [ShowSubjectTypeName('vassal')] của chúng tôi tại toàn bộ [ShowAreaName('levant_area')]. Chúng tôi sẽ chuyển giao quyền sở hữu tất cả các địa điểm và trung tâm của chúng tôi tại [ShowAreaNameWithNoTooltip('levant_area')] cho họ."
  flavor_ven.26.c: "Chúng ta sẽ tái thiết lập [GetCountry('KOJ').GetNameWithNoTooltip] ở tất cả [ShowAreaNameWithNoTooltip('levant_area')]."
  flavor_ven.26.c.entry: "Chúng ta sẽ tái thiết lập $KOJ$ ở tất cả [ShowAreaNameWithNoTooltip('levant_area')]."
- 
- flavor_ven.27.title: "Mở rộng [ShowBuildingTypeNameWithNoTooltip('doges_palace')]"
- flavor_ven.27.entry: "Mở rộng Cung điện Doge"
- flavor_ven.27.desc: "Việc xây dựng [ShowBuildingTypeName('doges_palace')] ở [ShowLocationName('venice')] bắt đầu vào thế kỷ thứ 9 và tiếp tục trong suốt các thế kỷ sau đó. Ban đầu được hình dung như một công trình giống như pháo đài, cung điện đã phát triển theo thời gian thành một biểu tượng tráng lệ của kiến trúc Gothic. Kỳ quan kiến trúc này phục vụ mục đích kép, vừa là nơi cư trú của [ROOT.GetCountry.GetGovernment.GetRulerTitle], nhà lãnh đạo chính trị tối cao của [GetCountry('VEN').GetLongNameWithNoTooltip], vừa là nơi đặt nhiều văn phòng và tòa án chính phủ.\n\nTuy nhiên, theo thời gian, tòa nhà đã trở nên cũ kỹ và cần được cải tạo. Có lẽ, chúng ta nên xem xét việc biến nó thành một cung điện thậm chí còn lớn hơn cả những nơi ở hoàng gia của các vị vua phương Tây."
- flavor_ven.27.a: "Ý tưởng hay đấy!"
- flavor_ven.27.b: "Cung điện hiện tại đã rất đẹp rồi."
- flavor_ven.27.historical_info: "Đến thế kỷ 16, Cung điện Doge đã trải qua những đợt cải tạo và mở rộng đáng kể, dẫn đến sự gia tăng đáng kể về vẻ tráng lệ. Một trong những sự phát triển nổi bật nhất là việc hoàn thành mặt tiền mang tính biểu tượng, hướng ra Kênh đào Lớn, phô diễn vẻ đẹp kiến trúc của cung điện cho tất cả những ai đến bằng đường thủy. Giai đoạn cải tạo và mở rộng này càng củng cố vị thế của cung điện như một biểu tượng trường tồn của quyền lực và uy quyền của Venice. Các sảnh và phòng của nó, được đặc trưng bởi những thiết kế tinh xảo và trang trí xa hoa, không chỉ chứng kiến hàng thế kỷ hoạt động chính trị mà còn là minh chứng trường tồn cho lịch sử phong phú của thành phố và tầm quan trọng liên tục của nó trên trường quốc tế."
  
  flavor_ven.28.title: "[ShowBuildingTypeNameWithNoTooltip('venetian_arsenal')]"
  flavor_ven.28.entry: "Kho vũ khí Venice"
@@ -284,6 +273,7 @@
  flavor_ven.44.entry: "Adrian Willaert"
  flavor_ven.44.desc: "[target_character.GetName] là một nhà soạn nhạc tài ba và có tầm nhìn xa, người đã định hình sâu sắc [ShowAdvanceName('ven_venetian_school_of_music')], xứng đáng với vị trí là người sáng lập đáng kính của nó. Những sáng tác đột phá và phương pháp giảng dạy của ông đã nâng [ROOT.GetCountry.GetName] lên tầm cao mới về sự xuất sắc trong âm nhạc, thu hút các nhạc sĩ tài năng từ khắp [ShowContinentName('europe')] đến học tập và biểu diễn tại đây. Những đóng góp của [target_character.GetLastNameWithNoTooltip], chẳng hạn như việc mang phong cách Pháp-Flemish đến [ROOT.GetCountry.GetFlavorRank] của chúng ta, không chỉ làm phong phú thêm di sản văn hóa của chúng ta mà còn định vị [ROOT.GetCountry.GetNameWithNoTooltip] như một trung tâm hàng đầu về sự đổi mới và tinh tế trong âm nhạc."
  flavor_ven.44.a: "Những đóng góp của ông ấy được ghi nhận rộng rãi!"
+ variable_unlocked_venetian_school_of_music_characters_tt: "The [ShowAdvanceName('ven_venetian_school_of_music')] Flourishes"
  
  flavor_ven.45.title: "[ShowAdvanceNameWithNoTooltip('ven_venetian_school_of_music')] - [target_character.GetNameWithNoTooltip]"
  flavor_ven.45.entry: "Giuseppe Zarlino"
@@ -323,13 +313,7 @@
  callergis_rebellion_joining: "Tất cả [ShowCultureName('greek_culture')] [pops|e] trong [ShowAreaName('aegean_archipelago_area')] thuộc sở hữu của [GetCountry('CRT').GetName] tham gia [callergis_rebellion.GetName]"
  callergis_rebellion: "Cuộc nổi loạn của Callergis"
  flavor_ven.50.historical_info: "Cuộc nổi dậy của dòng họ Callergis là một cuộc nổi dậy trên đảo Crete do gia đình quý tộc nổi tiếng Callergis lãnh đạo, chống lại sự cai trị của Venice. Được thúc đẩy bởi mong muốn khôi phục quyền tự trị địa phương và giải quyết những bất bình đối với chính quyền Venice, cuộc nổi dậy đã nhận được sự ủng hộ rộng rãi trong dân chúng Crete. Mặc dù đạt được những thành công ban đầu, cuộc nổi dậy cuối cùng đã bị lực lượng Venice dập tắt, dẫn đến một cuộc đàn áp tàn bạo và củng cố hơn nữa quyền kiểm soát của Venice đối với hòn đảo."
- 
- flavor_ven.51.title: "[ShowBuildingTypeNameWithNoTooltip('piazza_san_marco')]"
- flavor_ven.51.entry: "Quảng trường San Marco"
- flavor_ven.51.desc: "Sức mạnh và sự giàu có ngày càng tăng của đất nước lừng lẫy [ROOT.GetCountry.GetFlavorRank] của chúng ta đòi hỏi phải đầu tư vào sự phát triển của thủ đô, đảm bảo rằng sự thịnh vượng của chúng ta được phản ánh rõ nét trong sự tráng lệ của [ShowLocationName('venice')]. Một đề xuất đã được đưa ra để cải tạo quảng trường trung tâm, [ShowBuildingTypeName('piazza_san_marco')], biến đổi nó với những mái vòm tráng lệ và đá cẩm thạch để thể hiện sự huy hoàng của đế chế hàng hải của chúng ta. Việc cải tạo như vậy sẽ làm tăng vẻ đẹp của thành phố và là minh chứng cho sức mạnh bền vững và vị thế văn hóa nổi bật của chúng ta."
- flavor_ven.51.a: "Chúng tôi sẽ tài trợ cho việc cải tạo."
- flavor_ven.51.b: "Việc cải tạo tốn quá nhiều chi phí."
- flavor_ven.51.historical_info: "#italic Quảng trường San Marco#!, còn được gọi là Quảng trường Thánh Mark, là quảng trường công cộng chính ở Venice, Ý, và là một trong những địa danh nổi tiếng nhất của thành phố. Quảng trường được xây dựng vào khoảng thế kỷ thứ 9 và mở rộng đến kích thước hiện tại vào thế kỷ 12, đã liên tục được cải tạo và bổ sung thêm các công trình kiến trúc mới. Nó được bao quanh bởi các tòa nhà mang tính biểu tượng, bao gồm Vương cung thánh đường Thánh Mark, Cung điện Doge và Tháp đồng hồ Thánh Mark, và từng là nơi tụ họp trung tâm ở Venice trong nhiều thế kỷ, nơi diễn ra các hoạt động chính trị, tôn giáo và xã hội."
+ variable_ven_enable_callgeri_revolt_tt: "The Callergis Stir Rebellion in Crete"
  
  flavor_ven.52.title: "Tháp đồng hồ Thánh Mark"
  flavor_ven.52.entry: "$flavor_ven.52.title$"
@@ -385,13 +369,6 @@
  flavor_ven.59.b.entry: "Hãy bắt giữ người cai trị và phế truất ông ta khỏi chức vụ."
  flavor_ven.59.c: "Hình phạt cho tội phản quốc là tử hình!"
  flavor_ven.59.historical_info: "Năm 1355, Doge Marino Faliero đã cố gắng giành quyền kiểm soát Cộng hòa Venice. Không hài lòng với những hạn chế trong quyền lực của mình và bị thúc đẩy bởi những bất bình cá nhân, Faliero đã âm mưu lật đổ chính phủ hiện hành và tự mình lên làm nhà độc tài. Tuy nhiên, âm mưu của ông đã bị phát hiện trước khi nó có thể thành hiện thực. Faliero bị bắt, xét xử và xử tử vì tội phản quốc, một lời nhắc nhở mạnh mẽ về sự kiên cường của chủ nghĩa cộng hòa Venice và hậu quả nghiêm trọng dành cho những kẻ dám phá hoại nó."
- 
- flavor_ven.60.title: "Củng cố [ShowLocationNameWithNoTooltip('dubrovnik')]"
- flavor_ven.60.entry: "Củng cố Ragusa"
- flavor_ven.60.desc: "[ShowLocationName('dubrovnik')] là một [target_location.GetRank.GetName] trung tâm thương mại lớn và là một trong những tài sản quý giá nhất của đế chế hàng hải của chúng ta. Mặc dù tầm quan trọng của nó, [ShowLocationNameWithNoTooltip('dubrovnik')] lại có hệ thống phòng thủ khá yếu, khiến nó dễ dàng trở thành con mồi cho kẻ thù xâm lược từ cả đường bộ và đường biển. Việc phân bổ vàng để xây dựng một công sự thích hợp để bảo vệ nó chắc chắn sẽ không phí phạm."
- flavor_ven.60.a: "[ShowLocationNameWithNoTooltip('dubrovnik')] phải được bảo vệ tốt."
- flavor_ven.60.b: "Hệ thống phòng thủ hiện tại của nó đủ mạnh."
- flavor_ven.60.historical_info: "Được xây dựng vào thế kỷ 14, Tường thành Ston là một loạt các bức tường đá phòng thủ nằm trên bán đảo Pelješac ở Croatia. Những bức tường này có chức năng bảo vệ các mỏ muối quý giá và thị trấn Ston. Trải dài khoảng 7 km, Tường thành Ston là một trong những công trình phòng thủ dài nhất ở châu Âu, nổi tiếng với chiều dài ấn tượng và tầm quan trọng chiến lược trong thời trung cổ."
  
  flavor_ven.61.title: "[ven_platina.GetNameWithNoTooltip]"
  flavor_ven.61.entry: "Bartolomeo Platina"
@@ -483,7 +460,12 @@
  flavor_ven.73.desc: "Nhu cầu tài chính của [ROOT.GetCountry.GetFlavorRank] chúng ta ngày càng trở nên phức tạp, đòi hỏi phải thành lập một ngân hàng nhà nước đúng nghĩa. Ngân hàng Giro, dưới sự kiểm soát trực tiếp của Thượng viện, có thể giám sát tài chính của [ROOT.GetCountry.GetName], đảm bảo sự ổn định và hiệu quả hơn trong các vấn đề kinh tế của chúng ta. Cơ quan này không chỉ quản lý quỹ nhà nước mà còn tạo điều kiện thuận lợi cho thương mại và củng cố nền tảng tài chính của chúng ta."
  flavor_ven.73.a: "Ngân hàng sẽ đảm bảo tài chính cho chúng ta."
  flavor_ven.73.b: "Không cần thiết phải làm vậy."
- 
+ flavor_ven.73.historical_info: "The #italic Banco del Giro#! was established in Venice in 1619 under the authority of the Venetian Senate. Created to manage public debt and provide stable financial services, it succeeded earlier private banking institutions and introduced a system of bank transfers that reduced reliance on physical coinage. The bank operated under direct state supervision, making it one of the most closely controlled public financial institutions in Europe, and served the Serenissima until the fall of the Republic in 1797."
+
+ flavor_ven.732.title: "$flavor_ven.73.title$"
+ flavor_ven.732.desc: "We have been entrusted with the finances of [GetCountry('VEN').GetName]. The wealth of their trade empire and their public debt are now under our stewardship. We shall prove ourselves worthy of this great responsibility."
+ flavor_ven.732.a: "The ledgers balance, and the coffers fill."
+
  flavor_ven.74.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] Tòa án dị giáo"
  flavor_ven.74.entry: "$flavor_ven.74.title$"
  flavor_ven.74.desc: "Sự lan rộng của các dị giáo đặt ra mối đe dọa đáng kể đối với sự ổn định tinh thần và chính trị của [ROOT.GetCountry.GetFlavorRank] chúng ta. Để chống lại mối đe dọa ngày càng gia tăng này, người ta đã đề xuất rằng chúng ta nên mở rộng Tòa án Dị giáo ở [ROOT.GetCountry.GetName] với sự hỗ trợ của [GetCountry('PAP').GetName]. Cần phải đưa ra quyết định liệu có nên theo đuổi một cuộc điều tra dị giáo triệt để, một cách tiếp cận ôn hòa hơn, hay hoàn toàn tránh việc thành lập một tòa án dị giáo, cân nhắc những lợi ích và hậu quả tiềm tàng đối với xã hội và chính quyền của chúng ta."
@@ -561,6 +543,7 @@
  flavor_ven.84.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_ven.84.a.entry: "$common_string_brilliant$"
  flavor_ven.84.historical_info: "Gia tộc Foscari đã sản sinh ra một số nhân vật nổi bật trong chính trường Venice, đáng chú ý nhất là Francesco Foscari, người giữ chức Doge (người đứng đầu chính quyền Venice) từ năm 1423 cho đến khi bị buộc phải từ chức và đột ngột qua đời năm 1457. Triều đại của ông được đánh dấu bằng các chính sách bành trướng và những phát triển quan trọng trong cấu trúc chính trị Venice. Thời kỳ cầm quyền của Francesco Foscari được đặc trưng bởi sự củng cố quyền lực của Venice ở phía đông Địa Trung Hải và sự tham gia vào các cuộc chiến chống lại Milan và Đế quốc Ottoman. Gia tộc Foscari cũng đóng vai trò quan trọng trong việc tăng cường ảnh hưởng của Venice đối với thương mại và sự thống trị của thành phố này ở Địa Trung Hải."
+ variable_ven_foscari_favor_tt: "The Foscari Family Holds the Dogeship"
  
  flavor_ven.85.title: "$diarii$"
  flavor_ven.85.entry: "$flavor_ven.85.title$"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  colonial_nation.4.title: "Chiến sĩ tự do hay kẻ nổi loạn?"
  colonial_nation.4.desc: "Một đại tá trong quân đội đang tạo dựng tên tuổi cho mình như một người ủng hộ mạnh mẽ cuộc kháng chiến vũ trang chống lại [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetLongName]. Bên cạnh là một người lính tài giỏi, ông ta dường như là một nhà lãnh đạo truyền cảm hứng và lôi cuốn, và ngày càng nhiều người lắng nghe những ý tưởng độc lập của ông ta.\n\n Chúng ta có nên coi ông ta là kẻ phản bội và kẻ nổi loạn, hay ông ta có thể là người giúp chúng ta rũ bỏ xiềng xích thuộc địa và dẫn dắt [ROOT.GetCountry.GetName] chúng ta đến tự do?"
  colonial_nation.4.a: "Thăng chức cho anh ta lên cấp tướng!"

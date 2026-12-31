@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  sailor_event.1.title: "Biển cả bao la và vô tận"
  sailor_event.1.desc: "Không giống như lời kêu gọi đến chiến trường trên đất liền, một vấn đề về nghĩa vụ và tìm kiếm vinh quang, biển cả thu hút nhiều tâm hồn tự do, những người ít quan tâm đến những điều đó. Những câu chuyện về việc dong buồm trên các đại dương thế giới và những cuộc thám hiểm trong quá khứ của hạm đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] được các thủy thủ già kể lại như những cuộc phiêu lưu, nhiều cảnh tượng tuyệt vời được ghi nhớ, nhiều sự hy sinh lớn lao bị lãng quên.\n\nVới một di sản như vậy, có gì đáng ngạc nhiên khi giới trẻ của [ROOT.GetCountry.GetName] khao khát sự bao la của biển cả? Nhiều người nữa đã gia nhập hải quân của chúng ta trong năm qua. Một số có thể kết thúc cuộc đời mình dưới đáy đại dương, nhưng những người trở về chắc chắn sẽ giữ cho những câu chuyện sống mãi."
  sailor_event.1.a: "Chúng ta viết nên di sản truyền cảm hứng cho các thế hệ tương lai."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ASSIGN_LAW_POLICY_TITLE: "Chỉ định một Chính sách Luật $STRING$"
  # Custom Tags
  forbids_no_policy: "Phải có bất kỳ chính sách nào"
@@ -38,6 +38,10 @@
  court_of_culture_policy_desc: "Cung điện trước hết và trên hết là nơi ở của hoàng gia, và đóng vai trò là trung tâm văn hóa và uy tín. Các công việc chính phủ và hành chính được tách biệt khỏi đời sống cung đình."
  itinerant_court_policy: "Tòa án lưu động"
  itinerant_court_policy_desc: "Để quản lý tốt hơn quy mô rộng lớn của quốc gia, hoàng gia không bị ràng buộc ở một địa điểm duy nhất. Thay vào đó, họ di chuyển khắp đất nước và quản lý chính quyền địa phương tại chỗ."
+ itinerant_court_capital_projection_tt: "#italic The [proximity|e] source of the [capital_with_icon|e] is reduced while the [ShowBuildingTypeName('itinerant_court_seat')] is away#!"
+ itinerant_court_reseat_tt: "Re-seat the [ShowBuildingTypeName('itinerant_court_seat')] via the [ShowGenericActionName('seat_the_itinerant_court')] [parliament|e] request"
+ pte_itinerant_court_seat: "Can be moved via the [ShowGenericActionName('seat_the_itinerant_court')] [parliament|e] request"
+ itinerant_court_policy_at_risk_tt: "#italic The [ShowBuildingTypeName('itinerant_court_seat')] will be lost if [ShowSocietyDirectionName('decentralization')] is lower than #W 10#! #!"
  military_court_policy: "Tòa án quân sự"
  military_court_policy_desc: "Chi tiêu tiền cho bất cứ thứ gì ngoài những nhu yếu phẩm thiết yếu cho triều đình là một ý tưởng nực cười, chỉ khuyến khích sự tự mãn và lười biếng. Nhà vua sẽ sống một cuộc sống tiết kiệm và dành nhiều ngân sách hơn cho quân đội."
  humanist_court_policy: "Tòa án Nhân văn"
@@ -51,6 +55,7 @@
   #
  harem_law: "Luật Harem"
  harem_law_desc: "Hậu cung là một thể chế quan trọng trong hoàng gia, đảm bảo việc sinh ra người thừa kế cho triều đình."
+ unlocks_harem_law_tt: "Unlocks the [law|e] [ShowLawName('harem_law')]"
  secluded_harem_policy: "Hậu cung biệt lập"
  secluded_harem_policy_desc: "Hậu cung của chúng tôi không dành cho công chúng bên ngoài cung điện xem. Vì vậy, nó giữ vai trò kín đáo hơn trong hoàng gia và tuyệt đối không được can thiệp trực tiếp vào công việc của nhà vua."
  public_harem_policy: "Harem công cộng"
@@ -190,6 +195,7 @@
  iqta_law_desc: "#italic $iqta_law$#! là [ShowReligionGroupAdjective('muslim')] hoạt động 'thu thuế theo mùa': thu thuế đất từ [ShowEstateTypeName('peasants_estate')] như một phần của #italic Zakāh#!, việc bố thí, mà [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] các quốc gia thường thu để tạo thành thu nhập cơ bản của họ."
  efficient_tax_farming: "Thu thuế theo kiểu canh tác"
  efficient_tax_farming_desc: "Việc thu thuế bất động sản hiệu quả là xương sống của nền kinh tế quốc gia. Bất chấp những gì [ShowEstateTypeName('peasants_estate')] có thể ủng hộ, nguồn thu này rất quan trọng để tài trợ cho các dự án, nỗ lực và chiến dịch khác nhau. Do đó, việc tích lũy nguồn thu và quản lý chung nên được giao cho những người nắm giữ $iqta_law$ có phương pháp."
+ reduces_diwan_al_jund_negative_tt: "Reduces [ShowBureaucracyTypeName('diwan_al_jund_bureaucracy')] [bureaucracy|e] negative effect by #G 20%#!"
  jagir_taxation: "Thuế Jāgir"
  jagir_taxation_desc: "Hệ thống Jāgir #italic cấp đất và quyền thu thuế cho những người được nhà nước bổ nhiệm, được gọi là Jagirdar #italic. Trải qua nhiều thập kỷ kể từ khi ra đời, hệ thống này đã phát triển sao cho cơ quan cầm quyền vẫn giữ quyền lực hành chính và quân sự, trong khi các Jagirdar thu thuế và chuyển một phần doanh thu đó cho ngân khố."
  land_acquisition: "Thu mua đất"
@@ -203,9 +209,29 @@
  jesuits_allowed_desc: "Dòng Tên là một dòng tu [ShowReligionAdjective('catholic')], chủ yếu có nguồn gốc từ bán đảo Iberia, phát triển cùng với Phong trào Phản Cải cách. Thông qua công việc truyền giáo và cải đạo mạnh mẽ, ảnh hưởng và khả năng quý báu của họ sẽ cho phép chúng ta đẩy nhanh quá trình cải đạo dân số ngoại đạo và dị giáo của chúng ta với cái giá là giảm bớt sự khoan dung."
  jesuits_not_allowed: "Không được phép"
  jesuits_not_allowed_desc: "Mặc dù có thể nhờ đến các dòng tu để cải đạo những người dị giáo trong dân chúng ta, nhưng thay vào đó, chúng ta sẽ khoan dung với tất cả thần dân và đối xử với họ như những người bình đẳng thực sự bất kể tín ngưỡng của họ. Sự can thiệp của dòng Tên không được hoan nghênh trong vương quốc của chúng ta."
+ 
+ ibadi_shurat_law: "The Širā'"
+ ibadi_shurat_law_desc: "Though martyrdom is recognized all across the [ShowReligionGroupAdjective('muslim')] world, the [ShowReligionAdjective('ibadi')] religion has a unique outlook on the practice. This concept, the Širā', represents 'selling one's soul' for the faith. This pious bravado encourages ordinary citizens to give their lives for the good of the community, even if it means going against their unjust 'Imām."
+ ibadi_institutionalize_the_shurat_policy: "Institutionalize the $shurat$"
+ ibadi_institutionalize_the_shurat_policy_desc: "The Širā'' has become institutionalized in our state, now more of a bureaucracy than a religious concept. The $shurat$ are now legally declared soldiers who have given up their earthly possessions and joined a company of other dozens of martyrs in other to give their lives for their faith."
+ ibadi_maintain_the_status_of_imam_policy: "Maintain the Status of 'Imām aš-Šārī"
+ ibadi_maintain_the_status_of_imam_policy_desc: "The [ShowEstateTypeName('clergy_estate')] of this state recognize [ShowPolicyName('ibadi_shari_imam_policy')] as a distinct state of the Imamate."
+ ibadi_imamate_law:  "'Imām of the Community"
+ ibadi_imamate_law_desc: "The [ShowReligionAdjective('ibadi')] religious law stipulates that a faithful community must be ruled by an 'Imām at all times, with the single, notable exception of Kitmān. Different scholars interpret this rule differently: those in [ShowRegionName('maghreb_region')] tend to distinguish 4 different states of Imamate, while those in [ShowAreaName('oman_area')] believe the [ShowPolicyName('ibadi_shari_imam_policy')] to not be a different type of Imamate. This difference is due to the divergent histories of the two [ShowReligionAdjectiveWithNoTooltip('ibadi')] communities — the Maghrebi have been in the [ShowPolicyName('ibadi_kitman_imam_policy')] since the fall of the Rustamids, and were not given a chance to develop their view on the Širā'."
+ ibadi_kitman_imam_policy: "State of Kitmān"
+ ibadi_kitman_imam_policy_desc: "During times when no independent or sufficiently powerful [ShowReligionAdjective('ibadi')] community exists, the religious law makes it permissible for no 'Imām to rule over the community. In such a case, representatives of the [ShowEstateTypeName('clergy_estate')] form a council to assume the responsibilities of community leadership."
+ ibadi_zuhur_imam_policy:  "'Imām aẓ-Ẓuhūr"
+ ibadi_zuhur_imam_policy_desc: "The title of $ibadi_zuhur_imam_policy$ epitomizes the ideal ruler over the community during its most favorable times. Such an 'Imām exhibits desirable traits according to the [ShowReligionAdjective('ibadi')] scholars; justice (#italic 'adl#!), asceticism (#italic zuhd#!), and religiosity (#italic war'#!). The most important being justice, as the faithful would even appoint a heathen leader, were he seen as exceptionally just."
+ ibadi_daif_imam_policy: "'Imām aḍ-Ḍa'īf"
+ ibadi_daif_imam_policy_desc: "Times of desperation call for an $ibadi_daif_imam_policy$, a weak leader called upon in dire times for the [ShowReligionAdjective('ibadi')] community. Such a leader lacks in religious knowledge (#italic ilm#!), and is therefore expected to consult with the [ShowEstateTypeName('clergy_estate')] for all important rulings. Such a leader is also referred to as a 'defensive' one ('Imām ad-difā'ī), as they are chosen in times of desperation due to their worldly qualities, especially military skills."
+ ibadi_shari_imam_policy: "Šārī Imamate"
+ ibadi_shari_imam_policy_desc: "In $ibadi_shari_imam_policy$, the ruler is primed to lead an army of $shurat$ to establish the rule of the [ShowReligionName('ibadi')]. This 'Imām possesses all the qualities of the [ShowPolicyName('ibadi_zuhur_imam_policy')], but is also willing to launch holy wars."
+ enables_ibadi_shari_imam_policy: "Enables the [ShowPolicyName('ibadi_shari_imam_policy')] [policy|e], which can be enacted by using [ShowGenericActionName('mobilize_the_shurat_action')] [action|e]"
+ enables_shurat_bureaucracy: "Enables the [ShowBureaucracyTypeName('shurat_bureaucracy')] [bureaucracy|e]"
+ can_be_changed_to_with_THIS_action: "Can be set using by [THIS.GetGenericAction.GetName]"
  #
  fra_reformation_tolerance_edicts: "Sắc lệnh Cải cách"
- fra_reformation_tolerance_edicts_desc: "Cuộc Cải cách đang lan rộng khắp [ShowContinentNameWithNoTooltip('europe')], và [GetCountry('FRA').GetName] đang ở tuyến đầu của sự bùng phát này. Chính sách của Nhà nước đối với những người cuồng tín mới nổi này sẽ rất quan trọng trong việc biến họ thành bạn bè — hay kẻ thù của chúng ta."
+ fra_reformation_tolerance_edicts_desc: "Cuộc Cải cách đang lan rộng khắp [ShowContinentNameWithNoTooltip('europe')], và [GetCountry('FRA').GetName] đang ở tuyến đầu của sự bùng phát này. Chính sách của Nhà nước đối với những người cuồng tín mới nổi này sẽ rất quan trọng trong việc biến họ thành bạn bè — hay kẻ thù của chúng ta." 
  protestant_tolerance: "Sắc lệnh về [ShowReligionAdjectiveWithNoTooltip('lutheran')] Khoan dung"
  protestant_tolerance_desc: "Những đặc quyền đặc biệt đã được trao cho dân số [ShowReligionAdjective('lutheran')] trên khắp [GetCountry('FRA').GetName], ngăn chặn sự đàn áp của họ. Tuy nhiên, chính sách của [GetCountry('FRA').GetGovernment.GetCourtTitle] bị [ShowReligionAdjective('catholic')] [ShowEstateTypeName('clergy_estate')] coi là dị giáo."
  reformist_tolerance: "Sắc lệnh về khoan dung tôn giáo"
@@ -308,6 +334,7 @@
  heir_religion_law: "Tôn giáo của người thừa kế"
  heir_religion_law_desc: "Khả năng quyết định tôn giáo của người thừa kế có ý nghĩa quan trọng trong các vấn đề kế vị và quản trị. Nó cho phép các nhà cai trị và chính phủ duy trì sự ổn định tôn giáo, đảm bảo rằng niềm tin và thực hành của người cai trị phù hợp với đa số thần dân. Cuối cùng, quyền quyết định tôn giáo của người thừa kế đại diện cho một yếu tố quan trọng trong sự cân bằng tinh tế giữa tự do tôn giáo, quản trị và sự hài hòa xã hội."
  act_of_settlement_tt: "Đã mở khóa nó thông qua [dynamic_historical_event|e]"
+ recently_negotiated_succession_law_locked_tt: "Our [union_partner|e] has recently enforced a change to this law"
  heir_special_succession: "Kế vị đặc biệt"
  heir_special_succession_desc: "Tôn giáo của [heir|e] không được xác định bởi luật lệ mà bởi chính [heir_selection|e]."
  heir_same_religion: "Cùng tôn giáo"
@@ -346,13 +373,6 @@
  barter_exchange_desc: "Nhiều loại hàng hóa và nguyên liệu khác nhau, chẳng hạn như gia súc, vải vóc, vỏ sò, ca cao, v.v., có thể được sử dụng làm đơn vị tiền tệ chung trong thương mại."
  stavraton_coin_policy: "Tiền xu Stavraton"
  stavraton_coin_policy_desc: "Được tạo ra từ hỗn hợp bạc nguyên chất và một ít đồng, Stavraton được thiết kế để thay thế hyperpyron đã lỗi thời#italic nhằm mục đích hồi sinh nền kinh tế và hiện đại hóa tỷ giá hối đoái."
-
-
-
-
-
-
-
 
  #
  # Estates specific
@@ -473,6 +493,16 @@
  benefits_for_privateers_desc: "Cướp biển là một viễn cảnh hấp dẫn đối với những hải tặc tư nhân. Lời hứa về kho báu, danh tiếng và nhiều rượu rum hơn cho bụng họ đã dẫn dắt nhiều thủy thủ dũng cảm dấn thân vào một cuộc sống đầy phiêu lưu — và nguy hiểm…"
  mch_green_standard_army: "Quân đội Tiêu chuẩn Xanh"
  mch_green_standard_army_desc: "$mch_green_standard_army$ là một đội quân phụ trợ gồm các công dân Hàn [ShowCultureGroupName('chinese_group')] có nhiệm vụ tăng cường lực lượng của chúng ta cũng như bảo vệ các vùng đất chúng ta chinh phục ở [ShowSubContinentName('east_asia')]."
+ mercenary_market_law: "Mercenary Market Law"
+ mercenary_market_law_desc: "Mercenary companies are raised from the common folk of our lands, whether we hire them ourselves or not. How we treat foreign powers who come recruiting on our own soil, be they rivals or friends, is a matter of policy."
+ unrestricted_mercenary_market_policy: "Unrestricted Market"
+ unrestricted_mercenary_market_policy_desc: "We place no formal restrictions on who may recruit mercenary companies raised from our lands. Let the market sort out who pays what."
+ open_mercenary_market_policy: "Open Market"
+ open_mercenary_market_policy_desc: "We shall welcome recruiters of every stripe, even those we are currently at war with, and charge every foreign power a standing fee for the privilege of hiring companies raised on our soil."
+ restricted_mercenary_market_policy: "Restricted Market"
+ restricted_mercenary_market_policy_desc: "Our rivals shall find it far costlier to poach the fighting men of our own lands. Let them look elsewhere for cheap soldiers."
+ condottieri_business_policy: "Condottieri Business"
+ condottieri_business_policy_desc: "Coin has no allegiance. Our #italic condottieri#! companies shall contract with any power willing to pay, friend or foe alike, and in return, our treasury shall see a generous share of every contract signed."
  battle_leadership_law: "Luật Lãnh Đạo Chiến Đấu"
  battle_leadership_law_desc: "Sức mạnh của một đội quân phụ thuộc vào khả năng lãnh đạo của nó. Một vị tướng bất tài có thể là tai họa cho quốc gia, trong khi một nhà lãnh đạo quân sự tài ba sẽ được biết đến và kính nể trên mọi chiến trường."
  noble_command_policy: "Mệnh lệnh cao quý"
@@ -518,6 +548,7 @@
  decentralized_bureaucracy_policy_desc: "Một bộ máy hành chính phi tập trung trao nhiều quyền quyết định hơn cho các nhà quản lý hoặc thống đốc địa phương, những người sau đó phải chịu trách nhiệm trước quốc vương."
  namestnik_policy: "Văn phòng Namestnik"
  namestnik_policy_desc: "#italicnamestnik#! là một chức vụ hành chính tương đương với phó vương. Họ chịu trách nhiệm quản lý địa phương các tỉnh và tiểu bang của chúng ta."
+ disabled_namestnik_policy: "Has not limited the $namestnik_policy$ with the $mos_limit_namestnik_decision.title$ [decision|e]"
  autonomous_offices: "Văn phòng tự trị"
  autonomous_offices_desc: "Các thương nhân trong Liên minh của chúng tôi được hưởng những đặc quyền nhất định nhờ sự quản lý của chúng tôi. Mặc dù họ được liên kết thành một liên minh lỏng lẻo dựa trên lợi ích chung, nhưng họ không bị ràng buộc bởi những thủ tục hành chính rườm rà."
  port_logs: "Nhật ký cổng"
@@ -535,6 +566,7 @@
  dynastic_administration_policy_desc: "Các lãnh địa không phải là đồng minh đáng tin cậy của [ShowEstateTypeName('crown_estate')], vì họ sẽ luôn ưu tiên mở rộng ảnh hưởng của bản thân hơn là phục vụ nhà nước. Chỉ những người thân của người cai trị mới nên được giao phó việc quản lý các vấn đề hành chính của vương quốc chúng ta."
  yorkist_tradition_policy: "Truyền thống Yorkist"
  yorkist_tradition_policy_desc: "Những người đàn ông có học thức nhưng địa vị thấp hơn cũng có thể đóng góp dễ dàng như [ShowEstateTypeName('clergy_estate')], và kinh nghiệm thực tiễn của họ khiến họ trở thành những người bổ sung tuyệt vời cho bất kỳ chức vụ chính phủ nào. Truyền thống Yorkist nói rằng bất kỳ người đàn ông biết chữ nào có xuất thân đáng chú ý đều có thể tham gia vào hàng ngũ quản trị, cùng với những người đã cống hiến hết mình cho việc phụng sự Chúa."
+ yorkist_tradition_tt: "Has unlocked it through a [decision|e]"
  #
  #
  # Tribal ones
@@ -616,8 +648,6 @@
  court_of_appeals: "Tòa phúc thẩm"
  court_of_appeals_desc: "$flavor_swe.15.historical_info$"
 
-
-
  vlach_law_policy: "Luật Vlach"
  vlach_law_policy_desc: "Kết hợp độc đáo giữa truyền thống chăn nuôi và các chuẩn mực pháp lý, $vlach_law_policy$ bao hàm một hệ thống riêng biệt quản lý các cộng đồng [ShowCultureGroupName('romanian_group')] trên khắp châu Âu thời trung cổ. Nó khẳng định quyền đi lại, mang vũ khí và săn bắn trong khi miễn cho họ khỏi nghĩa vụ lao động bắt buộc đối với chủ đất, thay vào đó họ phải nộp thuế bằng gia súc hoặc tiền xu. Hơn nữa, nó thiết lập một cam kết nghĩa vụ quân sự ràng buộc được điều chỉnh cho từng lãnh địa, tạo ra một mạng lưới [ShowCultureGroupNameWithNoTooltip('romanian_group')] và di sản pháp lý."
 
@@ -685,9 +715,15 @@
  chi_ming_dynasty_code_policy: "Bộ luật vĩ đại"
  chi_ming_dynasty_code_policy_desc: "$chi_ming_dynasty_code_policy$ sẽ được thành lập để giải quyết tất cả các vấn đề nghiêm trọng mà triều đại chúng ta đang phải đối mặt và những vấn đề mà các bậc tiền nhiệm của chúng ta đã phải đối mặt. Nó sẽ đảm bảo rằng chúng ta sẽ không rơi vào tình trạng tham nhũng và lạm dụng quyền lực của các bộ trưởng!"
 
+ mll_leges_palatinae: "Leges Palatinae"
+ mll_leges_palatinae_desc: "$mll_leges_palatinae$ shall strengthen the power of our court along with legitimizing our right as a independent state."
+
  scottish_civil_law: "Luật dân sự Scotland"
  scottish_civil_law_desc: "Trường Cao đẳng Tư pháp đã cải cách Luật Dân sự của chúng ta theo một tiêu chuẩn mới. Cơ quan này bao gồm các thành viên được đào tạo bài bản của đất nước chúng ta, những người sẽ đưa ra phán quyết về bất kỳ chủ đề quan trọng nào liên quan đến #italic Luật Scotland#!."
 
+ carta_de_logu_policy: "Carta de Logu"
+ carta_de_logu_policy_desc: "Emerging from the Giudicato of Arborea, this is one of the first comprehensive legal codes in Europe written in a Romance vernacular (Sardinian). It establishes a culture of 'Rule of Law' that protects the rights of commoners and regulates pastoral land use. This legal sophistication allows the Sardinians to maintain a unified social fabric. It fosters a cultural identity defined by civic rights and a deep-seated respect for the collective ownership of the #italic Logu#!."
+ #
  naval_doctrine_law: "Học thuyết hải quân"
  naval_doctrine_law_desc: "Các học thuyết hải quân đại diện cho các kỹ năng mà [navy|e] của chúng ta có thể chuyên sâu. Chúng ta càng nghiên cứu học thuyết lâu thì chúng càng trở nên vững chắc trong hải quân và chúng ta càng giỏi hơn. Theo thời gian, điều này có thể dẫn đến những phần thưởng mạnh mẽ cho hạm đội hùng mạnh của chúng ta."
  #
@@ -787,6 +823,7 @@
  pte_clergy_estate_cannot_marry: "@clergy_estate_cannot_marry_negative! $MODIFIER_TYPE_NAME_clergy_estate_cannot_marry$: #R Có#!"
  pte_no_imperial_armory: "Có thể xây dựng bất kỳ cái mới nào [ShowBuildingTypeName('hre_imperial_armory_foreign')]: #R Không#!"
  pte_yes_imperial_armory: "Có thể xây dựng bất kỳ cái mới nào [ShowBuildingTypeName('hre_imperial_armory_foreign')]: #G Có#!"
+ pte_no_imperial_circles: "Imperial Circles formed: #R No#!"
 
  fleet_in_being: "Hạm đội trong sự tồn tại"
  fleet_in_being_desc: "Ảnh hưởng hải quân của chúng ta sẽ được phát huy mà không cần hạm đội rời cảng, trừ những điều kiện vô cùng thuận lợi."
@@ -833,6 +870,7 @@
  
  ara_consulate_sea: "Lãnh sự quán Biển"
  ara_consulate_sea_desc: "Lãnh sự quán biển là một cơ quan bán tư pháp mới sẽ quản lý luật hàng hải và thương mại."
+ unlocks_fondaco_rights_tt: "Unlocks the [ShowRelationTypeName('fondaco_rights')] [relation_type|e]"
  nav_maritime_code: "Bộ luật Hàng hải Navarre"
  nav_maritime_code_desc: "Dựa trên Fuero gốc của San Sebastián, luật hàng hải lâu đời nhất ở [ShowContinentName('europe')], bộ luật này áp dụng cho mọi cảng mà chúng tôi sở hữu và nêu chi tiết các quyền và nghĩa vụ của cư dân tại đó."
 
@@ -841,6 +879,8 @@
 
  state_piracy_policy: "Cướp biển nhà nước"
  state_piracy_policy_desc: "Quốc gia chúng ta hoàn toàn ủng hộ các hành vi cướp biển chống lại kẻ thù. Danh tiếng của chúng ta có thể bị ảnh hưởng vì sử dụng những chiến thuật này, nhưng lợi ích kinh tế có thể rất lớn."
+ state_piracy_policy_at: "The opinion of every known [country|e] with the [ShowPolicyName('anti_piracy_policy')] [policy|e] to us changes by [ShowBiasValue('allows_state_piracy_modifier')|+=0]."
+ state_piracy_policy_dt: "The opinion of every known [country|e] with the [ShowPolicyName('anti_piracy_policy')] [policy|e] to us changes by [ShowBiasValue('allows_state_piracy_modifier')|-=0]."
  has_state_piracy_policy_access: "Có [ShowAdvanceName('privateers')] hoặc [ShowAdvanceName('letters_of_marque')] [advance|e], hoặc là một trong những quốc gia đủ điều kiện."
  issue_letter_of_marque_policy: "Giấy phép cướp biển"
  issue_letter_of_marque_policy_desc: "Mặc dù chúng ta không nhất thiết ủng hộ cướp biển, nhưng nó lại mang đến một cơ hội tuyệt vời để đưa những tên tội phạm chuyên nghiệp đối đầu với kẻ thù của chúng ta. Chúng ta sẽ cấp Giấy phép tấn công cho các thuyền trưởng tàu cướp biển để họ có thể tự do tấn công tàu của kẻ thù mà không sợ bị truy tố."
@@ -890,7 +930,7 @@
  #
  native_policy: "Chính sách bản địa"
  native_policy_desc: "Điều này thiết lập chính sách mà đất nước chúng ta sẽ tuân theo đối với người bản địa sinh sống tại các thuộc địa của chúng ta."
- native_trade: "Buôn bán"
+ native_trade: "Buôn bán" 
  native_trade_desc: "Chính quyền thuộc địa của chúng ta sẽ khuyến khích giao thương với người dân bản địa để thiết lập một dòng chảy hàng hóa sinh lợi thường xuyên vào thị trường của chúng ta."
  native_subjugation: "Sự khuất phục"
  native_subjugation_desc: "Chính quyền thuộc địa của chúng ta sẽ cố gắng khuất phục dân bản địa để biến họ thành nguồn lao động mới, sinh lợi cho đất nước."
@@ -1157,8 +1197,6 @@
  great_imperial_army_desc: "Cấp độ lập pháp cuối cùng cho [ShowBuildingTypeName('hre_imperial_armory_foreign')]. Sau khi được ban hành, tiềm năng của quân đội dưới sự kiểm soát trực tiếp của [GetUniqueInternationalOrganization('hre').GetLeaderTitle] sẽ đạt đến một tầm cao chưa từng thấy."
  great_imperial_army_tt: "Tất cả các thành viên của [GetUniqueInternationalOrganization('hre').GetName] phải đóng góp [manpower|e] cho [GetUniqueInternationalOrganization('hre').GetLeaderTitle]"
 
-
-
  perpetual_diet_policy_tt: "[location|e] với nơi ở của #Y Chế độ ăn vĩnh cửu#! nhận được các bổ ngữ sau:"
 
  imperial_voting_law: "Bầu cử Hoàng gia"
@@ -1206,6 +1244,11 @@
  princely_bishopric_electorate_policy_desc: "Cử tri đoàn của [GetUniqueInternationalOrganization('hre').GetName] vẫn chia rẽ giữa [ShowSpecialStatusNamePlural('elector')] và [ShowSpecialStatusNamePlural('archbishop_elector')]."
  secularized_electors_policy: "Cử tri thế tục hóa"
  secularized_electors_policy_desc: "Các quan điểm trước đây của [ShowSpecialStatusNamePlural('archbishop_elector')] đã được thế tục hóa hoàn toàn."
+ secularized_electors_policy_removes_archbishop_electors_tt: "All [ShowSpecialStatusNamePlural('archbishop_elector')] lose their [special_status|e] in the [GetUniqueInternationalOrganization('hre').GetName] if they do not secularize"
+
+ #Electorate Organization - elector-count preview shown when hovering each policy.
+ #The sentence lives once in ELECTORATE_ORG_COUNT_PREVIEW; C++ (GetElectorateOrgCountPreviewForPolicy) fills the counts, resolves the Traditional/Secularized branch, and applies the engine clamp. Each policy just passes its own key.
+ ELECTORATE_ORG_COUNT_PREVIEW: "After this reform there will be up to #Y $PRINCE_MAX$#! $PRINCE_NAME$ (currently #Y $PRINCE_NOW$#!) and up to #Y $ARCH_MAX$#! $ARCH_NAME$ (currently #Y $ARCH_NOW$#!)."
 
  electorate_religion_law: "Luật Tôn giáo của Cử tri"
  electorate_religion_law_desc: "Tôn giáo là một trụ cột chính của [GetUniqueInternationalOrganization('hre').GetName] đối với cả Hoàng đế và [ShowSpecialStatusNamePlural('elector')]."
@@ -1258,7 +1301,6 @@
  landfriede_parliament_issue_rank_3: "Hòa bình của [ShowParliamentIssueTypeName('hre_demand_internal_peace')] [parliament_issue|e] sẽ kéo dài #G 5#! năm."
  landfriede_parliament_issue_rank_4: "Hòa bình của [ShowParliamentIssueTypeName('hre_demand_internal_peace')] [parliament_issue|e] sẽ kéo dài #G 10#! năm."
 
-
  imperial_diet_law: "Nghị viện Hoàng gia"
  imperial_diet_law_desc: "[ShowParliamentTypeName('hre_court_assembly')] là một hệ thống cổ xưa, và do đó nhiều điều khoản và thủ tục của nó đã rất lỗi thời. Đã đến lúc phải sửa đổi nó và thiết lập một [ShowLawNameWithNoTooltip('imperial_diet_law')] phù hợp hơn để bảo vệ tốt hơn các lợi ích đa dạng của tất cả các thành viên của [GetInternationalOrganizationType('hre').GetName]."
  no_imperial_diet_policy: "Chế độ ăn truyền thống"
@@ -1278,7 +1320,6 @@
  perpetual_diet_policy_desc: "$perpetual_diet_law_desc$"
  perpetual_diet: "Là nơi cư trú của #Y Chế độ ăn kiêng vĩnh cửu#!"
 
-
  power_of_the_emperor_law: "Sức mạnh của [GetUniqueInternationalOrganization('hre').GetLeaderTitle]"
  power_of_the_emperor_law_desc: "Quyền lực của [GetUniqueInternationalOrganization('hre').GetLeaderTitle] là một chủ đề phức tạp. Các thành viên của [GetInternationalOrganizationType('hre').GetName] và [ShowSpecialStatusNamePlural('elector')] đều có những lợi ích mâu thuẫn với những lợi ích của [GetUniqueInternationalOrganization('hre').GetLeaderTitle], nhưng họ nhận ra rằng một [GetUniqueInternationalOrganization('hre').GetLeaderTitle] không có quyền lực sẽ không thể bảo vệ Đế chế."
  renovatio_policy: "Renovatio Imperii"
@@ -1293,38 +1334,38 @@
  holy_roman_figurehead_policy_desc: "[GetUniqueInternationalOrganization('hre').GetLeaderTitle] không còn là một quân chủ nắm quyền lực trong [GetUniqueInternationalOrganization('hre').GetName]. Tất cả luật lệ và chính sách hiện nay đều nằm trong tay Nghị viện Hoàng gia và [ShowSpecialStatusNamePlural('elector')]."
 
  #Old HRE reforms
- #reichsreform: "Cải cách Đế chế"
- #reichsreform_desc: "Cải cách đế chế theo mô hình tập trung hơn."
- #reichsreform_policy: "Kêu gọi cải cách Đế chế"
- #reichsreform_policy_desc: "Cải cách đế chế theo mô hình tập trung hơn."
- #reichsregiment: "Trung đoàn Đế chế"
- #reichsregiment_desc: "Hợp nhất Nghị viện Hoàng gia và giảm bớt sự phức tạp trong lập pháp."
- #reichsregiment_policy: "Viện Reichsregiment"
- #reichsregiment_policy_desc: "Hợp nhất Nghị viện Hoàng gia và giảm bớt sự phức tạp trong lập pháp."
+ #reichsreform: "Reichsreform"
+ #reichsreform_desc: "Reform the Empire to a more centralized model."
+ #reichsreform_policy: "Call for Reichsreform"
+ #reichsreform_policy_desc: "Reform the Empire to a more centralized model." 
+ #reichsregiment: "Reichsregiment"
+ #reichsregiment_desc: "Consolidate the Imperial Diet, and reduce the legislative complexity."
+ #reichsregiment_policy: "Institute Reichsregiment"
+ #reichsregiment_policy_desc: "Consolidate the Imperial Diet, and reduce the legislative complexity."
  #reichsstabilitaet: "Absolute Reichsstabilität"
- #reichsstabilitaet_desc: "Bảo vệ sự ổn định của Đế chế bằng cách đảm bảo các phương tiện cho sự bành trướng của nó."
+ #reichsstabilitaet_desc: "Safeguard the stability of the Empire by securing the means for its expansion."
  #reichsstabilitaet_policy: "Absolute Reichsstabilität"
- #reichsstabilitaet_policy_desc: "Bảo vệ sự ổn định của Đế chế bằng cách đảm bảo các phương tiện cho sự bành trướng của nó."
+ #reichsstabilitaet_policy_desc: "Safeguard the stability of the Empire by securing the means for its expansion."
  #gemeinerpfennig: "Gemeiner Pfennig"
- #gemeinerpfennig_desc: "Yêu cầu các quốc gia thành viên của Đế chế La Mã Thần thánh thu một loại thuế đặc biệt và nộp trực tiếp cho Hoàng đế."
+ #gemeinerpfennig_desc: "Require member states of the HRE to levy a special tax to be paid directly to the Emperor."
  #gemeinerpfennig_policy: "Enact Gemeiner Pfennig"
- #gemeinerpfennig_policy_desc: "Yêu cầu các quốc gia thành viên của Đế chế La Mã Thần thánh thu một loại thuế đặc biệt và nộp trực tiếp cho Hoàng đế."
- #diet: "Ăn kiêng"
- #diet_desc: "Thiết lập một kỳ họp thường trực của Nghị viện Hoàng gia để các vấn đề quan trọng có thể được đưa ra thảo luận khi chúng phát sinh."
- #perpetual_diet_policy: "Chế độ ăn vĩnh viễn"
- #perpetual_diet_policy_desc: "Thiết lập một kỳ họp thường trực của Nghị viện Hoàng gia để các vấn đề quan trọng có thể được đưa ra thảo luận khi chúng phát sinh."
+ #gemeinerpfennig_policy_desc: "Require member states of the HRE to levy a special tax to be paid directly to the Emperor."
+ #diet: "Diet"
+ #diet_desc: "Institute a permanent session of the Imperial Diet so that important matters can be brought before it as and when they happen."
+ #perpetual_diet_policy: "Perpetual Diet"
+ #perpetual_diet_policy_desc: "Institute a permanent session of the Imperial Diet so that important matters can be brought before it as and when they happen."
  #landsknechtswesen: "Landsknechtwesen"
- #landsknechtswesen_desc: "Tổ chức các đội lính đánh thuê rải rác khắp nước Đức thành các trung đoàn chính quy sẵn sàng phục vụ cho việc phòng thủ Đế quốc."
- #landsknechtswesen_policy: "Tạo ra Landsknechtwesen"
- #landsknechtswesen_policy_desc: "Tổ chức các đội lính đánh thuê rải rác khắp nước Đức thành các trung đoàn chính quy sẵn sàng phục vụ cho việc phòng thủ Đế quốc."
- #hofgericht: "Tòa án tối cao"
- #hofgericht_desc: "Giảm bớt tính độc lập lập pháp bằng cách biến Hoàng đế thành người có thẩm quyền pháp lý tối cao trong Đế quốc."
- #hofgericht_policy: "Cải cách Tòa án tối cao Hofgericht"
- #hofgericht_policy_desc: "Giảm bớt tính độc lập lập pháp bằng cách biến Hoàng đế thành người có thẩm quyền pháp lý tối cao trong Đế quốc."
- #imperial_estates: "Khu đất Hoàng gia"
- #imperial_estates_desc: "Hạn chế quyền tự do của các tầng lớp quý tộc trong hoàng gia để họ không còn khả năng chống đối Hoàng đế nữa."
- #curtail_imperial_estates_policy: "Hạn chế quyền lực của Hoàng gia"
- #curtail_imperial_estates_policy_desc: "Hạn chế quyền tự do của các tầng lớp quý tộc trong hoàng gia để họ không còn khả năng chống đối Hoàng đế nữa."
+ #landsknechtswesen_desc: "Organize Germany's many mercenary bands into official regiments available for the Empire's defense."
+ #landsknechtswesen_policy: "Create the Landsknechtwesen"
+ #landsknechtswesen_policy_desc: "Organize Germany's many mercenary bands into official regiments available for the Empire's defense."
+ #hofgericht: "Hofgericht"
+ #hofgericht_desc: "Reduce legislative independence by making the Emperor the final legal authority within the Empire."
+ #hofgericht_policy: "Reform the Hofgericht"
+ #hofgericht_policy_desc: "Reduce legislative independence by making the Emperor the final legal authority within the Empire."
+ #imperial_estates: "Imperial Estates"
+ #imperial_estates_desc: "Curb the freedoms of the Imperial Estates so that they are no longer able to defy the Emperor."
+ #curtail_imperial_estates_policy: "Curtail the Imperial Estates"
+ #curtail_imperial_estates_policy_desc: "Curb the freedoms of the Imperial Estates so that they are no longer able to defy the Emperor."
 
  #Buddhism Sects
  main_philosophy_law: "Triết lý chính"
@@ -1388,7 +1429,7 @@
  
 
  hun_frontier_fortresses: "Các pháo đài biên giới"
- hun_frontier_fortresses_desc: "Lãnh thổ của chúng ta bị bao vây bởi nhiều nước láng giềng hiếu chiến. Để bảo vệ người dân, chúng ta phải đầu tư vào các công sự ở biên giới, đảm bảo chúng được cấp đủ kinh phí và vật tư."
+ hun_frontier_fortresses_desc: "Lãnh thổ của chúng ta bị bao vây bởi nhiều nước láng giềng hiếu chiến. Để bảo vệ người dân, chúng ta phải đầu tư vào các công sự ở biên giới, đảm bảo chúng được cấp đủ kinh phí và vật tư." 
  vegvar_system: "Hệ thống Végvár"
  vegvar_system_desc: "[GetEstateName('crown_estate')] thường xuyên đóng góp tài chính để duy trì mạng lưới công sự vững chắc trên khắp vương quốc của chúng ta."
  not_maintained: "Không được bảo trì"
@@ -1490,7 +1531,6 @@
  sakoku_disabled: "Mở cửa đất nước"
  sakoku_disabled_desc: "Với biên giới mở cửa với thế giới, cả thương mại và những ý tưởng mới đều có thể tự do lưu chuyển."
 
-
  jap_buke_shohatto: "Buke Shohatto"
  jap_buke_shohatto_desc: "Một loạt các sắc lệnh quy định hành vi đúng mực của samurai. Chúng được thiết kế để truyền cảm hứng cho samurai tự hoàn thiện bản thân."
  jap_buke_shohatto_enforced: "Đã thực thi $jap_buke_shohatto$"
@@ -1548,6 +1588,22 @@
  order_of_the_black_eagle_policy_desc: "Huân chương Đại bàng Đen, một tổ chức thế tục, thiên về quân sự hơn là tâm linh. Thành viên của huân chương này thường bao gồm các thành viên hoàng gia, các thành viên hoàng gia nước ngoài đến thăm, và các vị tướng tài ba được khen thưởng vì công lao của họ."
  order_of_the_white_eagle_policy: "Huân chương Đại bàng trắng"
  order_of_the_white_eagle_policy_desc: "Huân chương quân đội $order_of_the_white_eagle_policy$ được trao tặng cho những người ủng hộ nhà nước thân cận nhất và những công dân ưu tú nhất của chúng ta như một phần thưởng cho sự phục vụ đất nước. Huân chương này cũng được trao cho các vị khách cấp cao đã đến thăm chúng ta."
+ order_of_saint_george: "Order of Saint George"
+ order_of_saint_george_desc: "This order, known as the 'Chivalric Society of Saint George,' embodies a commitment to the ideals of chivalry and honor, promoting these values through knightly tournaments and festivals."
+ order_of_the_ermine: "Order of the Ermine"
+ order_of_the_ermine_desc: "The Order of the Ermine draws inspiration from the [GetCountry('ENG').GetAdjective] Order of the Garter. With the ermine as its symbol, representing unwavering personal honor, the order recognizes both men and women, regardless of social status, for exceptional service to the Duchy of [ShowAreaName('brittany_area')]."
+ order_of_the_dragon: "Order of the Dragon"
+ order_of_the_dragon_desc: "Also known as the '#italic Societas Draconica#!', this Order was dedicated to defending the [GetCountry('HUN').GetAdjective] monarchy, the [ShowReligionAdjective('catholic')] Church, and [ShowReligionGroupName('christian')] against the threat of the [GetCountry('TUR').GetLongName], heretics, and pagans. Modeled after the Order of St. George and inspired by the crusading spirit of the time, it unites the [ShowEstateTypeName('nobles_estate')] and the [ShowEstateTypeName('crown_estate')] under the symbols of the ouroboros and the red cross, fostering a collective defense against foreign and domestic threats while offering the $nobles_estate$ royal protection and honors in return for their loyalty."
+ order_of_the_band: "Order of the Band"
+ order_of_the_band_desc: "The Order of the Band is composed of the most excellent knights, who swear their loyalty and obedience to the ruler of [GetCountry('CAS').GetName]. Its members are held to high standards of scrupulous and impeccable courtly behavior, regularly participate in jousts, and must be above all else supportive and loyal to their ruler."
+ order_of_the_swan: "Order of the Swan"
+ order_of_the_swan_desc: "The Order of the Swan is dedicated to promoting piety and spreading the cult of the Virgin Mary. Members of this Order include many princes from the ruling dynasty as well as the [ShowEstateTypeName('nobles_estate')], all united in perseverance."
+ order_of_the_black_eagle: "Order of the Black Eagle"
+ order_of_the_black_eagle_desc: "The secular Order of the Black Eagle is more of a military order than a spiritual one. Members of this Order tend to include members of the royal family, visiting foreign royals, and distinguished generals who have been awarded for their merit."
+ order_of_the_white_eagle: "Order of the White Eagle"
+ order_of_the_white_eagle_desc: "The military $order_of_the_white_eagle_policy$ is awarded to the closest supporters of the state and the most brilliant of our citizens as a reward for their service to the country. It is also bestowed upon high-ranking visitors who have graced us with their presence."
+ order_of_lebrel_blanco: "Order of the White Greyhound"
+ order_of_lebrel_blanco_desc: "The Order of the White Greyhound was established by Charles III the Noble as the highest chivalric distinction of the $NAV$ Crown, selecting from the most loyal and distinguished knights of the realm. Its members, bound by an oath of mutual brotherhood and fidelity, are expected to embody the swiftness and loyalty of the greyhound in all their deeds. The order stands as a mark of royal prestige and trust, binding the Crown's closest allies in perpetual service and honor."
  society_with_the_donkey: "$noble_society_baden_palatine$"
  society_with_the_donkey_desc: "$noble_society_baden_palatine_desc$"
  society_lion_nassau: "$noble_society_nassau$"
@@ -1560,6 +1616,8 @@
  society_elephant_tyrol_desc: "$noble_society_tyrol_desc$"
  society_hubertus_cologne: "$noble_society_cologne$"
  society_hubertus_cologne_desc: "$noble_society_cologne_desc$"
+ order_of_the_jar: "Order of the Jar"
+ order_of_the_jar_desc: "Using the fervor of the people in [ShowRegionName('iberia_region')], the $order_of_the_jar$ is meant to serve as a way to reward knights loyal to the [ShowEstateTypeName('crown_estate')], whilst also playing a prominent role in court ceremonies."
 
 #Six Ministries Overseer
  six_ministries_overseer_law: "Sáu Bộ Giám sát"
@@ -1568,8 +1626,10 @@
  chi_grand_chancellorship_desc: "Sáu Bộ sẽ báo cáo cho Phủ Thủ tướng, do Thủ tướng cánh tả và Thủ tướng cánh hữu đại diện, trong đó Thủ tướng cánh tả giữ các vị trí cao cấp hơn."
  chi_grand_secretariat: "Ban Thư ký tối cao"
  chi_grand_secretariat_desc: "Sáu Bộ sẽ chuyển hồ sơ của họ cho $chi_grand_secretariat$, người sẽ tiến hành phân tích và chuẩn bị để trình lên quốc vương."
+ six_boards_grand_secretariat_oversight_tt: "Improves [ShowBureaucracyTypeName('six_boards_bureaucracy')] [bureaucracy|e] positive effect by #G 20%#!"
  chi_direct_report: "Báo cáo trực tiếp"
  chi_direct_report_desc: "Sáu bộ sẽ trực tiếp báo cáo cho quốc vương. Điều này củng cố quyền lực của quốc vương, nhưng cũng có thể làm giảm hiệu quả cai trị."
+ six_boards_direct_report_oversight_tt: "Improves [ShowBureaucracyTypeName('six_boards_bureaucracy')] [bureaucracy|e] positive effect by #G 10%#!"
 
 #Ashta Pradham Council
  ashta_pradhan_council_law: "Hội đồng Ashta Pradhan"
@@ -1676,7 +1736,6 @@
  ministry_of_works_desc: "Quản lý toàn bộ công trình xây dựng trong nước, Bộ Công Thương chịu trách nhiệm xây dựng và duy trì toàn bộ cơ sở hạ tầng trong vương quốc, từ nhà cửa, đường sá đến kênh rạch, cũng như quản lý tài nguyên và tiêu chuẩn hóa trọng lượng và đo lường. Bằng cách đảm bảo bộ hoạt động không gặp trở ngại, cơ sở hạ tầng của vương quốc sẽ luôn có nền tảng vững chắc."
  better_infrastructure_works_results_tt: "Sẽ đạt được kết quả tốt hơn khi chúng ta [ShowGenericActionName('proclaim_decree')] của [ShowPolicyName('commence_infrastructure_works_decree')]"
 
-
 #Middle Kingdom Decrees
  middle_kingdom_decrees: "$middle_kingdom$"
  middle_kingdom_decrees_desc: "Sắc lệnh hoàng gia là chìa khóa cho hoạt động tốt của [GetUniqueInternationalOrganization('middle_kingdom').GetName], đảm bảo rằng quyền lực của [GetUniqueInternationalOrganization('middle_kingdom').GetLeaderTitle] được thực thi trên toàn quốc."
@@ -1693,7 +1752,6 @@
  reinforce_fortifications_decree: "Tăng cường công sự"
  reinforce_fortifications_decree_desc: "Các công sự là chìa khóa cho sự sống còn của chúng ta. Chúng ta cần duy trì chúng trong tình trạng tốt nhất và đảm bảo rằng tất cả các điểm dễ bị tổn thương trên lãnh thổ của chúng ta đều được củng cố đúng mức."
  middle_kingdom_members: "Tổng [members|e] của [GetUniqueInternationalOrganization('middle_kingdom').GetName]"
-
 
 #Sinicization and DOP
 
@@ -1740,7 +1798,6 @@
  couteume_de_normaundie: "Coutume de Normandie"
  couteume_de_normaundie_desc: "Các tập quán được hệ thống hóa của [GetCountry('NRM').GetLongName] nhấn mạnh quyền sở hữu đất đai phong kiến, đặc quyền của quý tộc và quyền tự trị địa phương. Trong khi ủng hộ một xã hội phi tập trung và truyền thống, những luật lệ này tạo thành một khuôn khổ pháp lý vững chắc, đảm bảo quyền lực của giới quý tộc và bảo tồn bản sắc riêng biệt của [GetCountry('NRM').GetFlavorRank]."
 
-
 #Byzantium
  pronoia_system: "Hệ thống Prónoia"
  pronoia_system_desc: "$pronoia_system$ có chức năng như một phương tiện chuyển giao tạm thời các quyền tài chính của hoàng đế, chẳng hạn như thuế hoặc thu nhập từ nhiều nguồn khác nhau, cho các cá nhân hoặc tổ chức. Không giống như hệ thống phong kiến phổ biến ở châu Âu vào thời điểm đó, các khoản trợ cấp Prónoia không mang tính cha truyền con nối cũng không thể chuyển nhượng, và quyền sở hữu cuối cùng vẫn thuộc về Hoàng đế. Đổi lại những đặc quyền này, hệ thống này cuối cùng phục vụ mục đích giúp người đứng đầu nhà nước huy động quân đội khi cần thiết, và kéo theo việc quân đội phải tự chi trả phần lớn chi phí của mình."
@@ -1761,12 +1818,13 @@
  byz_megas_domestikos_policy: "Bộ chỉ huy Mégas Doméstikos"
  byz_megas_domestikos_policy_desc: "Văn phòng #italic $byz_megas_domestikos_policy$#! Đại Quản Gia của các Trường phái đặt quyền chỉ huy tối cao trên chiến trường của tất cả các đạo quân đế quốc vào tay một vị chỉ huy được bổ nhiệm duy nhất. Thay vì phân tán quyền lực quân sự giữa các sĩ quan tagmata cạnh tranh nhau, Mégas Doméstikos điều phối chiến lược trên toàn bộ chiến trường. Uy tín của chức vụ này thu hút những [ShowPopTypeName('nobles')] ưu tú nhất phục vụ dưới ngọn cờ của nó, và những trận chiến giành được dưới ngọn cờ của ông ta rèn giũa quân đội của chúng ta thành một đội quân thiện chiến với tốc độ gấp đôi so với các chiến dịch thông thường."
 
+ byz_tagmata_policy_upgraded: "Reformed Tágmata"
+ byz_tagmata_policy_upgraded_desc: "Through the sweeping reforms born of crisis, the Tágmata have been reforged into something closer to the fearsome professional soldiers of old. Stricter drill, restored imperial funding, and a renewed sense of purpose have elevated the regiments above the diminished force they had become. These soldiers stand apart from the feudal levy not merely in name but in discipline, cohesion, and battlefield effectiveness."
 
 #Rome
 
  new_corpus_juris_civilis: "Corpus Juris Civilis"
  new_corpus_juris_civilis_desc: "Bộ luật La Mã đồ sộ, được biên soạn dưới thời Hoàng đế Justinian, đã tập hợp hàng thế kỷ các phán quyết, sắc lệnh và trí tuệ vào một thể thống nhất. Bộ sách Codex, Digest, Institutes và Novellae cùng nhau một lần nữa trở thành xương sống của nền quản trị và công lý, đảm bảo quyền lực, tính nhất quán pháp lý và sự vận hành đúng đắn của chính phủ chúng ta."
-
 
 #Poland 
  council_of_three_lands_policy: "Hội đồng Ba Vùng đất"
@@ -2177,6 +2235,7 @@
  mutual_offense_law_desc: "Chính sách này nêu rõ cách các thành viên sẽ hỗ trợ lẫn nhau trong trường hợp họ tuyên chiến với một quốc gia khác."
  assured_offense_policy: "Tấn công chắc chắn"
  assured_offense_policy_desc: "Các thành viên sẽ tự động tham gia vào các cuộc chiến tranh tấn công do các thành viên khác tuyên bố."
+ SPONSOR_EXEMPT_FROM_OFFENSIVE_WARS: "Is not a [ShowSpecialStatusName('italian_league_sponsor')] of this League"
  automatic_offense_policy: "Vi phạm tự động"
  automatic_offense_policy_desc: "Các thành viên sẽ tự động được triệu tập tham gia các cuộc chiến tranh tấn công do các thành viên khác tuyên bố, nhưng không bắt buộc phải chấp nhận."
  possible_offense_policy: "Hành vi vi phạm có thể xảy ra"
@@ -2222,6 +2281,7 @@
  union_codified_inheritance_policy_bt: "#R Đã khóa [heir_selections|e] không thể áp dụng cũng không thể ghi đè#!"
  union_codified_inheritance_policy_ct: "Mỗi thành viên của [GetInternationalOrganizationType('union').GetName] đều chấp nhận [ShowLawName('heir_religion_law')] của [ShowSpecialStatusName('senior_partner')] nếu có thể"
  union_codified_inheritance_policy_dt: "#R [senior_partner_country.GetGovernment.GetHeirSelection.GetName] KHÔNG thể áp dụng cho các thành viên khác#!"
+ union_codified_inheritance_policy_no_sp_dt: "#R No [ShowSpecialStatusName('senior_partner')] exists#!"
 
  union_economic_law: "Nền kinh tế của Liên bang"
  union_economic_law_desc: "Một vị vua có thể cai trị nhiều ngai vàng, nhưng các thành viên của [GetInternationalOrganizationType('union').GetName] lại rất tách biệt về kinh tế. Luật này sẽ đưa tất cả họ xích lại gần nhau hơn."
@@ -2234,6 +2294,7 @@
  union_diplomatic_law_desc: "Vì [GetInternationalOrganizationType('union').GetName] được lãnh đạo từ một ngai vàng duy nhất, nên nảy sinh câu hỏi về cách thức xử lý ngoại giao của $union$.\n\n#Y Tuy nhiên, các vấn đề chiến tranh vẫn nằm trong tay các Lãnh địa của các đối tác liên minh của chúng ta.#!"
  union_unified_external_diplomacy_policy: "Ngoại giao thống nhất"
  union_unified_external_diplomacy_policy_desc: "Các vấn đề ngoại giao của [GetInternationalOrganizationType('union').GetName] được tập trung tại [ShowSpecialStatusName('senior_partner')], trong khi các thành viên khác bị hạn chế trong ngoại giao. Tuy nhiên, các vấn đề chiến tranh vẫn nằm trong tay các Lãnh địa, mặc dù hiện nay họ có động lực lớn hơn để giảm thiểu rủi ro trong các nỗ lực của mình."
+ union_unified_external_diplomacy_policy_limited_diplomacy_tt: "their union has an active [ShowSpecialStatusName('senior_partner')] and they are not it"
  union_organized_diplomats_policy: "Các nhà ngoại giao có tổ chức"
  union_organized_diplomats_policy_desc: "Các nhà ngoại giao của [GetInternationalOrganizationType('union').GetName] không phục vụ cho một tổ chức duy nhất, mà là toàn bộ $union$. Mỗi thành viên đều có quyền truy cập vào khả năng của họ và có thể sử dụng chúng cho các vấn đề ngoại giao của riêng mình."
  
@@ -2253,6 +2314,8 @@
  union_automatic_offense_policy_desc: "[GetInternationalOrganizationType('union').GetName] có bản chất rất hung hăng. Mỗi thành viên được kêu gọi hãy theo các thành viên khác tham gia vào cuộc chiến tấn công."
  union_possible_offense_policy: "Hành vi vi phạm có thể xảy ra"
  union_possible_offense_policy_desc: "Để tồn tại, [GetInternationalOrganizationType('union').GetName] phải phát triển mạnh mẽ thông qua chinh phục và gia tăng quyền lực của chính mình. Mỗi thành viên có thể được phép triệu tập các thành viên khác trong thời chiến."
+ would_not_break_truces_tt: "Does NOT have a [truce|e] with the enemy"
+ would_no_stability_hit_from_high_opinion_tt: "Has an [opinion|e] lower than [GetDefine('NDiplomacy','OPINION_GOOD_RELATIONS')|=] of the enemy"
 
  union_unification_of_crowns_law: "Vấn đề thống nhất"
  union_unification_of_crowns_law_desc: "[GetInternationalOrganizationType('union').GetName] trong hầu hết các biến thể của nó chỉ là một liên minh lỏng lẻo của các quốc gia khác nhau được cai trị từ cùng một ngai vàng. Tuy nhiên, khả năng thống nhất dưới ngọn cờ của [ShowSpecialStatusName('senior_partner')] không phải là điều không thể xảy ra..."
@@ -2264,6 +2327,8 @@
  union_crown_unification_policy_desc: "Đã đến lúc tập trung hóa [GetInternationalOrganizationType('union').GetName] cuối cùng! Dưới sự giám sát trang nhã của [ShowSpecialStatusName('senior_partner')], các quốc gia thành viên đã đồng ý với các quy trình sáp nhập ngoại giao."
  union_federal_union_policy: "Liên bang Liên bang"
  union_federal_union_policy_desc: "[GetInternationalOrganizationType('union').GetName] trước hết và trên hết là một liên minh phòng thủ. Không một quốc gia thành viên nào quan tâm đến việc thống nhất các ngai vàng thành một thực thể chính trị duy nhất, và chủ quyền của mỗi quốc gia riêng lẻ được bảo vệ."
+ union_pace_of_unification_law: "Pace of Unification"
+ union_pace_of_unification_law_desc: "With the unification of crowns now underway, the [ShowSpecialStatusName('senior_partner')] may decide how swiftly the [ShowSpecialStatusNamePlural('junior_partner')] are absorbed into a single realm."
 
  #Austria
  dop_rudolfine_house_rules: "Quy tắc gia đình được cải cách"
@@ -2285,7 +2350,7 @@
  mongol_law_policy: "Luật Mông Cổ"
  mongol_law_policy_desc: "Mặc dù được giữ bí mật với công chúng, $mongol_law_policy$ hướng đến ba mục tiêu: sự phục tùng đối với người cai trị hiện tại, đoàn kết người dân và trừng phạt nghiêm khắc bất kỳ hành vi sai trái nào đối với nhà nước. Bằng cách giữ bí mật với công chúng, nó cũng có thể dễ dàng được thay đổi để phù hợp với bất kỳ nhu cầu nào khác."
 
- #Mughals: 
+ #Mughals:
  dahsala_system: "Thuế Dahsala"
  dahsala_system_desc: "Thay vì để luật thuế địa phương phát triển cho người dân bình thường trong $india$, việc tổ chức tất cả chúng trong $dahsala_system$ sẽ cho phép chúng ta đánh thuế họ một cách hợp lý."
 
@@ -2434,3 +2499,35 @@
 
  lit_casimir_code_policy: "Sudebnik của Lithuania"
  lit_casimir_code_policy_desc: "Để chống lại việc thiếu luật lệ trong nước, cũng như các hoạt động tội phạm do những người thuộc tầng lớp cao hơn thực hiện, $lit_casimir_code_policy$ đã được viết ra nhằm mục đích kiềm chế sự hỗn loạn một cách thích đáng, cũng như trao thêm quyền lực cho [GetEstateName('crown_estate')]."
+#Imperial Circles Law
+ imperial_circles_law: "Imperial Circles"
+ imperial_circles_law_desc: "The $imperial_circles_law$ divides the [GetUniqueInternationalOrganization('hre').GetName] into geographic administrative regions, each led by a designated [circle_leader|e]."
+ no_imperial_circles: "No Imperial Circles"
+ no_imperial_circles_desc: "The [GetUniqueInternationalOrganization('hre').GetName] has no formal geographic subdivisions."
+ imperial_circles_established: "Imperial Circles Established"
+ imperial_circles_established_desc: "The [GetUniqueInternationalOrganization('hre').GetName] is divided into Imperial Circles, each governed by a designated [circle_leader|e] who coordinates their region's affairs."
+
+#Italian Wars Law
+ administration_of_italian_lands_law: "Administration of Italian Lands"
+ administration_of_italian_lands_law_desc: "Defines how the crown governs its Italian territories in the wake of the Italian Wars."
+ locations_in_italy_gain_tt: "[locations|e] we own in [ShowRegionName('italy_region')] gain:"
+ italian_direct_rule_policy: "Direct Rule"
+ italian_direct_rule_policy_desc: "Crown-appointed governors are installed across our Italian holdings, keeping a firm grip over the towns and cities of the peninsula and leaving little room for local defiance."
+
+ italian_local_autonomy_policy: "Local Autonomy"
+ italian_local_autonomy_policy_desc: "Italian communes and nobles are left to govern their own affairs. Freed from the burden of central oversight, cities invest in themselves and grow rich in the process."
+
+ italian_tribute_system_policy: "Tribute System"
+ italian_tribute_system_policy_desc: "Italian lands are put to work for the crown. Their workshops run harder and their levies are called more freely, funneling the output of the peninsula into our coffers and armies."
+
+ italian_catepanate_policy: "Catepanate of Italy"
+ italian_catepanate_policy_desc: "Governors from the East are installed across Italian lands, reasserting a foreign power's presence on the peninsula and drawing its peoples gradually into the fold of the realm."
+
+ italian_ordonnances_royales_policy: "Ordonnances Royales"
+ italian_ordonnances_royales_policy_desc: "The crown expands its administrative reach by issuing new ordinances for its Italian holdings, creating offices to extend royal authority and tightening the king's grip over the domain."
+
+ italian_adelantamiento_policy: "Adelantamiento of Italy"
+ italian_adelantamiento_policy_desc: "Adelantados govern Italian cities in the crown's name, drawing them into Iberian trade networks and pulling them ever closer into the orbit of the realm."
+
+ italian_imperial_fiefs_policy: "Italian Imperial Fiefs"
+ italian_imperial_fiefs_policy_desc: "Italian territories are incorporated as imperial fiefs, their populations bound by feudal obligation. The Emperor's presence quiets local discontent while swelling the ranks of imperial levies."

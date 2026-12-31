@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_bah.1.title: "[ShowBuildingTypeNameWithNoTooltip('mahmud_gawan_madrasa')]"
  flavor_bah.1.entry: "Trường Madrasa Mahmud Gawan"
  flavor_bah.1.desc: "Để khẳng định lại tầm ảnh hưởng của [ShowReligionName('shia')] ở [ShowRegionName('deccan_region')], [target_character.GetName] đã chọn xây dựng một trường madrasa mới lấy cảm hứng từ kiến trúc ở [ShowSubContinentName('central_asia')]. Được đặt tên là [ShowBuildingTypeName('mahmud_gawan_madrasa')], trường này được kỳ vọng sẽ trở thành một trong những trường đại học [ShowReligionGroupName('muslim')] vĩ đại nhất ở $india$, với các lớp học dành cho khoảng 500 sinh viên đến từ khắp nơi trên thế giới. Thư viện của trường cũng được lên kế hoạch lưu trữ các đầu sách từ mọi nơi trên trái đất, với hy vọng biến [target_location.GetName] thành một trong những nơi tuyệt vời nhất từng tồn tại."

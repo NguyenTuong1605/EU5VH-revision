@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
 #Fate of the Phoenix Actions
  PERFORM_request_papal_donation_ACTION_SETUP: "Khi [country|e] yêu cầu quyên góp từ [GetCountry('PAP').GetLongNameWithNoTooltip]"

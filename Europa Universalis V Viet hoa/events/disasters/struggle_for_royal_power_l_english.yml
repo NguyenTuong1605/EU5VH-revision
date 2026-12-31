@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  struggle_for_royal_power.1.title: "Cuộc đấu tranh giành quyền lực hoàng gia"
  struggle_for_royal_power.1.desc: "Căng thẳng giữa [ROOT.GetCountry.GetGovernment.GetRulerTitle] và Sejm đã lên đến đỉnh điểm. [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã hoàn toàn không thể chịu đựng được việc liên tục phải thỏa hiệp với Szlachta để hoàn thành ngay cả những hành động quản trị nhỏ nhất, với việc các quý tộc này luôn tìm cớ để chống lại nhà vua trong mọi hoàn cảnh. [ROOT.GetCountry.GetGovernment.GetRulerTitle] tin rằng cuối cùng đã đến lúc chấm dứt quyền lực của Sejm ở [ROOT.GetCountry.GetName]."
  struggle_for_royal_power.1.a: "Phát động chiến tranh chống lại tầng lớp Szlachta."

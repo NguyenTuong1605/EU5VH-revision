@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  anglican_events.1.title: "Trưng bày huy hiệu hoàng gia"
  anglican_events.1.desc: "Sau khi các biểu tượng của Giáo hoàng bị phá hủy và loại bỏ, các nhà thờ Anh giáo trở nên khá trống trải về mặt trang trí. Người ta đã ra sắc lệnh rằng thay vì những biểu tượng báng bổ này, Huy hiệu Hoàng gia của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] sẽ được trưng bày. Sự hiện diện của Huy hiệu Hoàng gia củng cố trong nhận thức của công chúng về thực tế của trật tự mới; rằng [ROOT.GetCountry.GetGovernment.GetRuler.GetName] được Chúa bổ nhiệm không chỉ với tư cách là [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName], mà còn là Thống đốc Tối cao của Giáo hội."
  anglican_events.1.a: "Hãy tự hào trưng bày Quốc huy Hoàng gia trong mọi nhà thờ."

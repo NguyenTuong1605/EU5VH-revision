@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  TRAIT_WHEN_RULER: "[ruler_trait|e]"
  TRAIT_WHEN_GENERAL: "[general_trait|e]"
  TRAIT_WHEN_ADMIRAL: "[admiral_trait|e]"
@@ -73,6 +73,7 @@
  tactical_genius: "Thiên tài chiến thuật"
  bold_fighter: "Chiến binh dũng cảm"
  well_connected: "Kết nối tốt"
+ worldly: "Worldly"
  strict: "Nghiêm ngặt"
  inspiring_leader: "Nhà lãnh đạo truyền cảm hứng"
  martial_educator: "Nhà huấn luyện võ thuật"
@@ -88,7 +89,7 @@
  loose_lips: "Lời nói thiếu thận trọng"
  obsessive_perfectionist: "Người cầu toàn ám ảnh"
  malevolent: "Ác độc"
- #Personality Modifier Descriptions - Note: Không nên đề cập trực tiếp đến giới tính hoặc tước hiệu của quốc vương.
+ #Personality Modifier Descriptions - Note: don't refer directly to the sex or title of the monarch.
  desc_conqueror: "Vị vua này là một kẻ chinh phục. Dưới chế độ này, chúng ta sẽ có thể sáp nhập thêm các vùng đất mới vào lãnh thổ của mình một cách hiệu quả hơn."
  desc_tolerant: "Vị lãnh đạo này khoan dung. Các nhóm thiểu số tôn giáo sẽ phát triển mạnh dưới chế độ của chúng ta."
  desc_just: "Vị vua này công chính. Nhờ am hiểu sâu sắc các luật lệ và phong tục của vương quốc, thần dân tin tưởng chúng ta sẽ cai trị một cách chính trực và công bằng."
@@ -96,6 +97,7 @@
  desc_kind_hearted: "Vị vua này có tấm lòng nhân hậu. Lòng quan tâm sâu sắc đến người dân thường trong vương quốc đã khiến nhà vua được yêu mến và đất nước chúng ta trở nên kiên cường hơn trước những thời kỳ khó khăn nói chung và sự tàn phá của chiến tranh nói riêng."
  desc_free_thinker: "Vị lãnh đạo này là một người có tư tưởng tự do. Không bị ràng buộc bởi những giáo điều cứng nhắc, lãnh đạo của chúng ta khuyến khích mọi người thử những điều mới mẻ và suy luận tự do về hướng đi của đất nước vĩ đại này trong tương lai."
  desc_well_connected: "Vị vua này có mối quan hệ rộng. Triều đình và nội các của chúng ta được hưởng lợi từ mạng lưới quan hệ rộng lớn giữa các bộ óc vĩ đại của thời đại nhà vua."
+ desc_worldly: "This ruler is Worldly. Practical experience gathered firsthand in workshops, harbors, and counting-houses has taught our ruler how to get things done."
  desc_calm: "Vị lãnh đạo này có tính cách điềm tĩnh. Bằng việc không bao giờ mất bình tĩnh hay giữ thể diện, vị lãnh đạo này sẽ vừa truyền cảm hứng bằng tấm gương, vừa đưa ra những quyết định thấu đáo, giúp chúng ta nhanh chóng vượt qua mọi khủng hoảng mà thế giới có thể mang đến."
  desc_careful: "Vị vua này rất cẩn trọng. Bằng cách khéo léo điều hướng xung quanh các quy tắc bất thành văn trong quan hệ giữa các quốc gia, nhà vua có thể giảm thiểu tác động của những hành vi vi phạm thực tế của chúng ta."
  desc_secretive: "Vị lãnh đạo này rất kín đáo. Bản năng tự nhiên là giữ kín mọi chuyện và mã hóa thư từ sẽ lan tỏa xuống và khiến toàn bộ chính phủ của chúng ta khó bị kẻ thù xâm nhập hơn."
@@ -190,6 +192,7 @@
  eunuch: "Hoạn quan"
  desc_eunuch: "Nhân vật này đã bị thiến, thường là để thực hiện các chức năng xã hội cụ thể tại triều đình trong các xã hội đa thê."
  eunuch_die_desc: "[CHARACTER.GetSheHe|U] có thể lập mưu giỏi như bất kỳ ai trong số họ, và trong số cả [CHARACTER.GetHerHis] kẻ thù lẫn đồng minh, [CHARACTER.GetSheHe] sẽ được nhớ đến rất nhiều."
+ eunuch_born_with: "has unfortunately been born a $TRAIT$, a malformation of the body denying them the ability ever to father children of their own."
  raised_by_eunuchs: "Được nuôi dưỡng bởi thái giám"
  desc_raised_by_eunuchs: "Nhân vật này đã sống trong môi trường có nhiều thái giám từ khi còn rất nhỏ và rất cảm thông với họ."
  raised_by_eunuchs_die_desc: "[CHARACTER.GetSheHe|U] đã sống [CHARACTER.GetHerHis] cả cuộc đời khốn khổ như một con rối của phe thái giám quyền lực."
@@ -234,14 +237,17 @@
  blind: "Mù"
  desc_blind: "Người này đã mất khả năng nhìn."
  blind_die_desc: "[CHARACTER.GetHerHis|U] Mù lòa là một tai họa bi thảm, nhưng [CHARACTER.GetSheHe] đã đối mặt với nó bằng lòng dũng cảm và phẩm giá."
- 
+ blind_born_with: "has tragically been born $TRAIT$, lacking the gift of sight from their very first breath."
+
  one_eyed: "Một mắt"
  desc_one_eyed: "Người này đã mất thị lực ở một mắt."
  one_eyed_die_desc: "[CHARACTER.GetSheHe|U] không thể nhìn bằng mắt [CHARACTER.GetHerHis], nhưng điều đó không ngăn cản quyết tâm [CHARACTER.GetHerHis] của tôi."
+ one_eyed_born_with: "has been born $TRAIT$, seeing the world through only one eye."
 
  maimed: "bị thương tật"
  desc_maimed: "Người này đã bị thương nặng, dẫn đến mất một chi."
  maimed_die_desc: "Sau một sự cố đau thương, [CHARACTER.GetSheHe] đã sống [CHARACTER.GetHerHis] ngày với thân thể tàn phế."
+ maimed_born_with: "has tragically been born $TRAIT$, with a malformed limb that will hinder them throughout life."
 
  scarred: "Sẹo"
  desc_scarred: "Người này đã sống sót sau một chấn thương nhẹ ở mặt, để lại một vết sẹo khá đẹp."
@@ -258,18 +264,22 @@
  sickly: "ốm yếu"
  desc_sickly: "Người này có sức khỏe yếu và thường xuyên bị ốm."
  sickly_die_desc: "[CHARACTER.GetSheHe|U] đã phải vật lộn với bệnh tật suốt [CHARACTER.GetHerHis] cuộc đời đáng thương."
+ sickly_born_with: "has been born $TRAIT$, frail and prone to coughing fits, with all who tend the babe fearing for the worst."
 
  healthy: "Khỏe mạnh"
  desc_healthy: "Người này có sức khỏe tốt và thường rất vui vẻ."
  healthy_die_desc: "[CHARACTER.GetSheHe|U] đã sống một cuộc đời khỏe mạnh và trọn vẹn, được bao quanh bởi những người thân yêu."
+ healthy_born_with: "has been born $TRAIT$, with rosy cheeks and good strong lungs that promise a long and vigorous life!"
 
  hunchback: "Người gù lưng"
  desc_hunchback: "Người này sinh ra với dị tật cột sống, ảnh hưởng đến tư thế và ngoại hình."
  hunchback_die_desc: "[CHARACTER.GetSheHe|U] sống với chứng gù lưng và sẽ được nhớ đến với [CHARACTER.GetHerHis] dáng đi khập khiễng và hình dáng đặc biệt."
+ hunchback_born_with: "has been born $TRAIT$, with a deformed spine that will mark them for the whole of their life."
 
  smallpox_trait: "Bệnh đậu mùa"
  desc_smallpox_trait: "Người này đã mắc bệnh đậu mùa. Sốt, nôn mửa và các vết phồng rộp rỉ dịch khắp cơ thể - một căn bệnh hành hạ chậm chạp và đau đớn."
  smallpox_trait_die_desc: "Bệnh đậu mùa cuối cùng đã cướp đi sinh mạng của [CHARACTER.GetHerHis], cơn sốt và những vết phồng rộp cuối cùng đã tàn phá [CHARACTER.GetHerHim]."
+ smallpox_trait_lost_title: "No longer afflicted by Smallpox"
 
  pockmarked_trait: "Rỗ"
  desc_pockmarked_trait: "Bệnh đậu mùa đã để lại dấu ấn trên người này, với những vết sẹo lớn và những vết lõm khắp mặt - một lời nhắc nhở vĩnh viễn về lần mắc bệnh đậu mùa trước đây."
@@ -278,12 +288,14 @@
  bubonic_plague_trait: "Bệnh dịch hạch"
  desc_bubonic_plague_trait: "Người này đã mắc phải bệnh dịch hạch. Căn bệnh khủng khiếp tàn phá cơ thể họ - những vết sưng đen, cơn sốt dữ dội và cái chết đến từ từ."
  bubonic_plague_trait_die_desc: "Cái chết đen đã cướp đi [CHARACTER.GetHerHis] sinh mạng, cũng như đã cướp đi sinh mạng của rất nhiều người khác."
+ bubonic_plague_trait_lost_title: "No longer afflicted by Bubonic Plague"
  #
  just_die_desc: "Vương quốc của chúng ta sẽ thiếu những phán quyết công bằng và khách quan."
  righteous_die_desc: "Nhân dân ta thương tiếc sự ra đi của vị lãnh đạo đức độ nhất trong thời đại chúng ta."
  kind_hearted_die_desc: "Người dân của chúng ta nhớ đến [CHARACTER.GetHerHim] như một vị vua nhân từ và yêu thương."
  free_thinker_die_desc: "[CHARACTER.GetSheHe|U] chưa bao giờ sợ phá vỡ những truyền thống cũ để thúc đẩy mục tiêu của chúng tôi."
  well_connected_die_desc: "Không nghi ngờ gì nữa, [CHARACTER.GetSheHe] hiện đang tạo dựng những mối quan hệ quý giá ở thế giới bên kia."
+ worldly_die_desc: "[CHARACTER.GetSheHe|U] had seen more of the world, and understood it better, than most rulers ever will."
  calm_die_desc: "[CHARACTER.GetSheHe|U] đã mang lại hòa bình và trật tự cho vương quốc của chúng ta."
  secretive_die_desc: "Chắc chắn [CHARACTER.GetSheHe] đã mang theo nhiều bí mật của [CHARACTER.GetHerHis] xuống mồ."
  intricate_web_weaver_die_desc: "[CHARACTER.GetSheHe|U] được cả một đội ngũ người cung cấp thông tin thương tiếc."
@@ -321,7 +333,7 @@
  obsessive_perfectionist_die_desc: "[CHARACTER.GetHerHis|U] Việc can thiệp liên tục vào mọi dự án cơ sở hạ tầng đã để lại cho đất nước chúng ta một danh sách dài các khoản chi phí mà chúng ta sẽ không thể nào bù đắp được."
  malevolent_die_desc: "Thần dân của chúng ta giờ đây có thể yên tâm hơn khi biết rằng triều đại khủng bố độc ác của [CHARACTER.GetHerHis] đã kết thúc."
  conqueror_die_desc: "Kẻ thù của chúng ta chắc chắn sẽ thở phào nhẹ nhõm khi [CHARACTER.GetHerHis] bị diệt vong."
- #Obituaries for Generals/Admirals: 
+ #Obituaries for Generals/Admirals:
  military_theorist_die_desc: "[CHARACTER.GetSheHe|U] đã chết, nhưng [CHARACTER.GetHerHis] lý thuyết sẽ sống mãi!"
  strategist_die_desc: "[CHARACTER.GetHerHis|U] Quốc gia khóc thương trước sự mất mát nặng nề này."
  mamluk_die_desc: "[CHARACTER.GetHerHis|U] những người anh em cùng chiến tuyến sẽ nhớ [CHARACTER.GetHimHer]."
@@ -462,6 +474,9 @@
  desc_stargazer: "Từ thuở sơ khai, những vì sao đã thu hút ánh nhìn của nhân loại, và nhiều người tìm kiếm sự hiện diện thiêng liêng giữa chúng. Tôi là một trong số đó, luôn hướng tầm nhìn lên bầu trời để tìm kiếm tri thức và câu trả lời. Bởi vì có rất nhiều điều có thể học hỏi từ các vì sao nếu ta chịu khó quan sát."
  stargazer_die_desc: "Ngôi sao từng là nguồn sống của [CHARACTER.GetName] đã lụi tàn, và nhiều người than thở về sự tăm tối của thế giới khi thiếu vắng nó. Kiến thức về bầu trời sẽ không còn được truyền lại qua giọng nói của [CHARACTER.GetHerHis] nữa, và nhiều ánh nhìn từng hướng lên giờ đây sẽ cúi xuống."
  
+ devout: "Devout"
+ desc_devout: "TODO"
+ devout_die_desc: "TODO"
  
  administrator: "Quản trị viên"
  administrator_die_desc: "Nhiệm vụ do [CHARACTER.GetName] thực hiện đã kết thúc, và cùng với đó, chính quyền của chúng ta đã mất đi một trong những người đóng góp lớn nhất. Nếu không có những hành động và sự giám sát tỉ mỉ và được tính toán kỹ lưỡng của [CHARACTER.GetHerHis], guồng máy chính phủ của chúng ta sẽ vận hành chậm hơn."

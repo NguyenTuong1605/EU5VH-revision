@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  subject_interaction_events.1.title: "Kẻ giả mạo trỗi dậy"
  subject_interaction_events.1.desc: "Vị vua tiền nhiệm của [ROOT.GetCountry.GetName] có [target_previous_ruler.GetHerHis] người ủng hộ, và nhiều người trong số họ tin rằng họ có quyền претен на ngai vàng của [ROOT.GetCountry.GetName] hơn [target_ruler.GetName]. Họ đã tập hợp được một lực lượng khá lớn và đang tiến về [ROOT.GetCountry.GetCapital.GetName], với ý định đưa người cai trị 'thực sự' lên ngai vàng."
  subject_interaction_events.1.a: "Hãy yêu cầu sự giúp đỡ từ The [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetLongNameWithNoTooltip]."

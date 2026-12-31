@@ -1,8 +1,22 @@
-﻿l_english: 
+﻿l_english:
 #Common Loc
  DISASTER_BREAKDOWN: "Sự cố nghiêm trọng"
  no_event_occurs_tt: "Không có [event|e] xảy ra"
  an_event_occurs_tt: "Một [event|e] liên quan đến [disaster|e] này có thể xảy ra"
+#Oligarchic Capture
+ #Disaster
+ oligarchic_capture: "Oligarchic Capture"
+ oligarchic_capture_desc: "The crown's grip on our republic has slipped, and a powerful faction now moves to seize the levers of state. Law reform stalls, opposition voices are silenced, and unless we act the oligarchs will entrench themselves above the will of the people..."
+ oligarchic_faction_name: "Oligarchic Faction"
+ oligarchic_capture_faction_won_civil_war_tt: "The #Y Oligarchic Faction#! has won the civil war and seized control of the state"
+ oligarchic_faction_not_active_tt: "There are no active #Y Oligarchic Faction#! [rebels|e]"
+#Crisis of Faith
+ #Disaster
+ crisis_of_faith: "Crisis of Faith"
+ crisis_of_faith_desc: "Devotion to the state church has collapsed, and rival preachers fill the void with schism and reform. The clergy fractures between those who would purge the heretics and those who would treat with them. Our standing as a divinely sanctioned realm hangs in the balance..."
+ schismatic_clergy_name: "Schismatic Clergy"
+ crisis_of_faith_schismatic_clergy_won_civil_war_tt: "The #Y Schismatic Clergy#! has won the civil war"
+ schismatic_clergy_not_active_tt: "There are no active #Y Schismatic Clergy#! [rebels|e]"
 #Succession Crisis
  #Disaster
  succession_crisis: "Khủng hoảng kế vị"
@@ -22,7 +36,7 @@
  sc_ask_help_from_the_nobility: "Yêu cầu sự giúp đỡ từ giới quý tộc"
  sc_ask_help_from_the_nobility_desc: "Nhiều thành viên của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')] trong [actor.GetFlavorRank] của chúng ta có ảnh hưởng đáng kể. Nếu chúng ta giành được thiện cảm của họ, chắc chắn chúng ta sẽ đánh bại bất kỳ kẻ giả mạo nào muốn lật đổ chúng ta."
  sc_ask_help_from_the_clergy: "Yêu cầu sự giúp đỡ từ giới chức tôn giáo"
- sc_ask_help_from_the_clergy_desc: "Thông qua đức tin sâu sắc, những truyền thống [actor.GetReligion.GetGroup.GetAdjective] bất khuất của chúng ta sẽ vững vàng khi chúng ta tìm kiếm sự ưu ái và hỗ trợ của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('clergy_estate')] trong cuộc khủng hoảng đang diễn ra."
+ sc_ask_help_from_the_clergy_desc: "Thông qua đức tin sâu sắc, những truyền thống [actor.GetReligion.GetGroup.GetAdjective] bất khuất của chúng ta sẽ vững vàng khi chúng ta tìm kiếm sự ưu ái và hỗ trợ của [SCOPE.sCountry('actor').GetGovernment.GetEstateName('clergy_estate')] trong cuộc khủng hoảng đang diễn ra." 
  sc_ask_help_from_the_burghers: "Yêu cầu sự giúp đỡ từ các công dân"
  sc_ask_help_from_the_burghers_desc: "Những bậc thầy về tiền bạc, những người nắm giữ quyền lực to lớn, cần được kêu gọi hỗ trợ các nỗ lực quân sự, nếu những kẻ mưu mô đẩy [actor.GetFlavorRank] của chúng ta vào một cuộc nội chiến. Túi tiền đầy ắp của họ sẽ là một sự bổ sung tuyệt vời cho ngân khố của chúng ta..."
  choose_writer: "Chọn một [ShowArtistTypeNameWithNoTooltip('writer')]"
@@ -158,7 +172,7 @@
  #Disaster
  crisis_of_the_chinese_dynasty: "Cuộc khủng hoảng của [GetCountry('CHI').GetLongNameWithNoTooltip]"
  crisis_of_the_chinese_dynasty_desc: "Trời tối dần và xám xịt. Chúng ta đang đứng trên bờ vực mất đi ân huệ của thần thánh! Áp lực từ bên trong và bên ngoài ngày càng gia tăng; bộ máy quan liêu sụp đổ và thất bại trong nông nghiệp đã làm nghiêng cán cân chống lại chúng ta. Người dân không còn công nhận chúng ta là những người cai trị hợp pháp của [GetCountry('CHI').GetFlavorRank]!"
- ccd_celestial_authority_trigger: "[celestial_authority_gc|e] của chúng tôi ít nhất là #Y 90#! (hiện tại: #Y [GetUniqueInternationalOrganization('middle_kingdom').MakeScope.GetVariable('celestial_authority').GetValue|V1]#!)"
+ ccd_celestial_authority_trigger: "[celestial_authority_gc|e] của chúng tôi ít nhất là #Y 90#! (hiện tại: #Y [GetUniqueInternationalOrganization('middle_kingdom').MakeScope.GetVariable('celestial_authority').GetValue|V1]#!)" 
 
  #Triggers
  cmd_has_reformed_cabinet_tt: "Đã ban hành [ShowGenericActionName('cmd_reform_the_cabinet')] [action|e]"
@@ -221,6 +235,13 @@
  #Disaster
  rise_of_the_szlachta: "Sự trỗi dậy của $nobles_estate_szlachta$"
  rise_of_the_szlachta_desc: "Chúng ta không còn xa lạ gì với những khuynh hướng tham quyền lực của $nobles_estate_szlachta$. Khi ảnh hưởng của $nobles_estate_szlachta$ ngày càng lớn, những yêu cầu ngày càng cao về đặc quyền của họ tràn ngập triều đình chúng ta. Những thủ đoạn chính trị này gợi nhớ đến một con thú rừng đang rình rập, rình mồi và chờ cơ hội tấn công. Chắc chắn, họ sẽ nắm lấy cơ hội đầu tiên để thách thức quyền lực của chúng ta!"
+ rise_of_the_szlachta_crown_triumphant: "Crown Triumphant"
+ rise_of_the_szlachta_crown_triumphant_desc: "Grants #Y $STATIC_MODIFIER_NAME_pol_supremacy_over_the_nobles_modifier$#! for 20 years, scaling with our [crown_power|e]. Revokes up to three [estate_privilege|e] held by the $nobles_estate_szlachta$ and raises our [stability|e] sharply."
+ rise_of_the_szlachta_nobles_ascendant: "Nobles Ascendant"
+ rise_of_the_szlachta_nobles_ascendant_desc: "Replaces our major [government_reform|e] with the [ShowGovernmentReformName('rule_of_the_sejm')], turning us into a [ShowGovernmentTypeName('monarchy')] if we are not one already. The $nobles_estate_szlachta$ gain the [ShowEstatePrivilegeName('golden_liberty')] and our crown passes by [ShowHeirSelectionName('elective_succession')] thereafter."
+ rise_of_the_szlachta_burghers_empowered: "Burghers Empowered"
+ rise_of_the_szlachta_burghers_empowered_desc: "Shifts us far toward [ShowSocietyDirectionName('plutocracy')], and toward [ShowSocietyDirectionName('mercantilism')] once the [ShowAgeName('age_4_reformation')] has begun. The [ShowEstateTypeName('burghers_estate')] gain up to three different [estate_privilege|e]. From then on we need far less [societal_value|e], [legitimacy|e], and [ShowEstateTypeName('burghers_estate')] [estate_power|e] to become a [ShowGovernmentTypeName('republic')]."
+ variable_rise_of_szlachta_burghers_outcome_variable_tt: "The [ShowEstateTypeName('burghers_estate')] have Seized Power"
 
  #Actions
  pw_push_for_aristocracy: "Đẩy tới [ShowSocietyDirectionNameWithNoTooltip('aristocracy')]"
@@ -238,6 +259,7 @@
  death_of_hayan_wuruk: "Cái chết của [GetCharacter('maj_hayam_wuruk').GetNameWithNoTooltip]"
  death_of_hayan_wuruk_desc: "Sự ra đi của nhà lãnh đạo vĩ đại của chúng ta [GetCharacter('maj_hayam_wuruk').GetName] đã đẩy [GetCountry('MAJ').GetFlavorRank] vào tình trạng hỗn loạn lớn. Giai đoạn hỗn loạn này có thể kéo dài nhiều năm, khi những người từng cúi đầu trước chúng ta nổi dậy chống lại quyền lực của chúng ta. Tranh chấp về người kế vị và sự suy yếu quyền lực của chúng ta [GetCountry('MAJ').GetAdjective] là hai vấn đề cấp bách cần được giải quyết ngay lập tức nếu chúng ta muốn sống sót qua thảm họa này."
  hayan_wuruk_has_passed_tt: "[GetCharacter('maj_hayam_wuruk').GetName] đã qua đời trong #Y 10#! năm qua"
+ death_of_hayan_wuruk_time_limit_tt: "If the [disaster|e] lasts #Y 20#! years or more, ending it will cause all of our [subjects|e] to break free (#Y [THIS.GetVariable('maj_death_of_hayan_wuruk_timer').GetValue]#!/#Y 240#! months)"
 
 #Curse of Stefan Uros III
  #Disaster
@@ -276,7 +298,7 @@
  decline_of_empire_desc: "Từng hùng mạnh và bất khả xâm phạm, lãnh địa của chúng ta giờ đây đang chênh vênh trên bờ vực sụp đổ. Tham nhũng hoành hành trong các thể chế, các tỉnh thành trở nên bất ổn dưới sức nặng của sự bỏ bê, và các thế lực nước ngoài lượn lờ như kền kền, háo hức chia chác những gì còn sót lại của vinh quang xưa. Thời kỳ hoàng kim từng định hình nên chúng ta đã phai mờ trong ký ức, và những vết nứt trong nền tảng của chúng ta ngày càng rộng ra. Nếu chúng ta không hành động nhanh chóng để giải quyết sự mục nát bên trong và khôi phục lại quyền kiểm soát, đế chế của chúng ta sẽ sụp đổ, chỉ còn lại tàn tích và sự tiếc nuối, một cái bóng của vinh quang xưa..."
  has_not_had_decline_of_empire_last_25_years: "Chưa từng có [disaster|e] này trong #Y 25#! năm qua"
  not_recently_become_empire_tt: "Đã sở hữu [ShowCountryRankName('rank_empire')] [country_rank|e] ít nhất #Y 15#! năm"
- complacent_decline_actions_price: "$decline_of_empire$ Giá hành động"
+ decline_of_empire_actions_price: "$decline_of_empire$ Actions Price"
 
  cd_inspect_area: "Kiểm tra một khu vực"
  cd_inspect_area_desc: "[actor.GetFlavorRank] của chúng ta đã ngủ quên trên chiến thắng quá lâu rồi. Đã đến lúc nhắc nhở các khu vực nằm trong biên giới của chúng ta rằng chúng ta đang nắm quyền kiểm soát, đập tan mọi tham vọng mà họ có thể có."
@@ -320,3 +342,7 @@
  robber_barons_spread_tt: "Các ông trùm công nghiệp đã mở rộng tầm ảnh hưởng của họ."
  robber_barons_stay_put_tt: "Các ông trùm tư bản vẫn đang ngủ yên."
  TURMOIL_IN_BRANDENBURG_DISASTERS_MODIFIERS_TT_LIST: "Trong suốt thời gian [disaster|e], quốc gia này sẽ nhận được:"
+ 
+ #Twilight of the Tsardom
+ twilight_of_the_tsardom: "Twilight of the [ShowGovernmentReformNameWithNoTooltip('tsardom')]"
+ twilight_of_the_tsardom_desc: "Even since the death of Ivan Asen II, [GetCountry('BUL').GetName] has been struggling with weak rule, noble infighting, and foreign encroachment. Burdened by internal division and external threats alike, the [GetCountry('BUL').GetFlavorRank] now faces a perilous twilight, one from which it may emerge renewed, or collapse into ruin."

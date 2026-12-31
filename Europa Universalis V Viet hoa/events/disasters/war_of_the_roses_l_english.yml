@@ -1,6 +1,7 @@
-﻿l_english: 
+﻿l_english:
  war_of_the_roses.1.title: "Chiến tranh Hoa hồng"
  war_of_the_roses.1.desc: "Hai nhánh nhỏ của Nhà Plantagenet, Nhà Lancaster và Nhà York, đều tuyên bố là người thừa kế hợp pháp ngai vàng nước Anh. Các cuộc giao tranh lẻ tẻ giữa những người ủng hộ họ đã nổ ra ở một số tỉnh thành trên khắp đất nước.\n\nBiểu tượng huy hiệu của họ, một bông hồng đỏ và một bông hồng trắng, đã trở thành đồng nghĩa với cuộc xung đột hiện được biết đến rộng rãi với tên gọi Chiến tranh Hoa hồng."
+ war_of_the_roses.1.desc.lancaster_ruler: "The House [ShowDynastyName('york_dynasty')], a junior branch of the House of [ShowDynastyName('plantagenet_dynasty')], has long disputed the right of the ruling House [ShowDynastyName('lancaster_dynasty')] to the throne of [ROOT.GetCountry.GetName]. Now their supporters have taken up arms, and even within the House [ShowDynastyNameWithNoTooltip('lancaster_dynasty')] a rival claimant has emerged to challenge [ROOT.GetGovernment.GetRuler.GetName].\n\nThe heraldic symbols of the two cadet houses, a red rose and a white rose, have already become synonymous with the conflict now commonly known as the [ShowDisasterName('war_of_the_roses')]."
  war_of_the_roses.1.a: "Hãy ủng hộ Nhà Lancaster."
  york_rebels_joining: "Tất cả [pops|e] ở [ShowProvinceDefinitionName('north_riding_province')] và [ShowProvinceDefinitionName('west_riding_province')] sẽ tham gia cuộc nổi dậy của [target_york_head.GetName]"
  war_of_the_roses.1.b: "Hãy ủng hộ Nhà York."

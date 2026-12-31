@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_swi.1.title: "Những thành tựu của [target_character.GetNameWithNoTooltip]"
  flavor_swi.1.entry: "Thành tựu của Matthaus Schiner"
  flavor_swi.1.desc: "Một trụ cột trung tâm trong việc thành lập [ShowCultureGroupName('swiss_group')] Đội cận vệ Tòa Thánh, [target_character.GetName] cũng có thể phục vụ chúng ta trong những vấn đề khác, nếu chúng ta sẵn lòng gắn bó chặt chẽ hơn với [ROOT.GetCountry.GetGovernment.GetCourtTitle] [target_character.GetNameWithNoTooltip] của chúng ta. Làm việc cho chính phủ của chúng ta có thể nâng cao danh tiếng của chúng ta và mở ra những con đường ngoại giao mà trước đây bị đóng kín."
@@ -80,6 +80,7 @@
  flavor_swi.1001.a: "[ROOT.GetCountry.GetReligion.GetGodName] Chúc phúc cho nghề buôn bán đẫm máu của họ."
  flavor_swi.1001.a.entry: "Chúa phù hộ cho hoạt động buôn bán đẫm máu của chúng."
  flavor_swi.1001.historical_info: "Sau cuộc Cách mạng các phường hội năm 1336, 22 thành viên Hội đồng cũ đã chạy trốn khỏi Zürich đến thị trấn Rapperswil gần đó, thuộc quyền kiểm soát của nhà Habsburg. Từ đó, họ tiến hành các nỗ lực nhằm làm suy yếu chính quyền của Rudolf Brun ở Zürich. Những nỗ lực này lên đến đỉnh điểm vào đêm ngày 24 tháng 2 năm 1350, được gọi là Đêm Ám sát ở Zürich. Khi những kẻ âm mưu tiến vào thành phố, được những người ủng hộ từ bên trong Zürich cho phép vào, họ đã gặp phải sự kháng cự dữ dội từ Brun và các phường hội, những người đã được thông báo về âm mưu từ trước. Sau một cuộc giao tranh ngắn nhưng ác liệt, những kẻ âm mưu đã bị đánh bại và chiến thắng của cuộc Cách mạng các phường hội được đảm bảo."
+ variable_zur_guild_constitution_accepted_tt: "The Guild Constitution was Accepted"
 
  flavor_swi.1002.title: "Vụ cướp phá Rapperswil"
  flavor_swi.1002.entry: "$flavor_swi.1002.title$"
@@ -88,11 +89,13 @@
  swi_sacked_our_town: "Đã cướp phá thị trấn của chúng ta"
  flavor_swi.1002.b: "Quá rủi ro."
  flavor_swi.1002.historical_info: "Để phản ứng trực tiếp trước âm mưu đảo chính, Rudolf Brun đã tiến quân vào thị trấn Rapperswil, nơi ủng hộ những người lưu vong ở Zurich. Lo sợ cho tính mạng của Bá tước Rapperswil, Johannes von Habsburg-Laufenburg, thị trấn đã đầu hàng và bị quân đội của Brun tàn phá. Nhờ sự trung gian hòa giải của Ludwig von Wittelsbach, Hầu tước xứ Brandenburg, hòa bình cuối cùng đã được lập lại."
+ variable_zur_coup_prevented_tt: "The Coup in [ShowLocationName('zurich')] was Prevented"
 
  flavor_swi.1003.title: "Sự trở lại của những kẻ lưu vong"
  flavor_swi.1003.entry: "$flavor_swi.1003.title$"
  flavor_swi.1003.desc: "Với sự thất bại của các cuộc cải cách của [target_ruler.GetName], những người lưu vong tìm nơi trú ẩn ở thị trấn Rapperswil đã giành được sự ủng hộ đáng kể từ các thành viên hội đồng của [ShowLocationName('zurich')]. Vào một đêm nhiều mây, họ đã đột nhập vào thành phố và ám sát [target_ruler.GetNameWithNoTooltip] khi [target_ruler.GetHerHis] đang ngủ. Với cái chết của [target_ruler.GetNameWithNoTooltip], những người lưu vong đã đưa [target_new_ruler.GetNameWithNoTooltip] lên lãnh đạo [ShowLocationNameWithNoTooltip('zurich')] và chính phủ của chúng ta."
  flavor_swi.1003.a: "Trật tự cũ cuối cùng đã được khôi phục."
+ variable_zur_guild_constitution_declined_tt: "The Guild Constitution was Declined"
 
  flavor_swi.1100.title: "[target_character.GetNameWithNoTooltip]"
  flavor_swi.1100.entry: "Zwingli được bổ nhiệm làm người thuyết giáo."
@@ -121,12 +124,14 @@
  flavor_swi.1103.entry: "Chuyển đổi Zwingli"
  flavor_swi.1103.desc: "Nhờ ảnh hưởng liên tục của [target_character.GetName] và các nhà truyền giáo khác đã tham gia vào sự nghiệp của ông, [ROOT.GetCountry.GetName] hiện là một quốc gia [ShowReligionAdjective('lutheran')] chiếm ưu thế. Do ảnh hưởng rộng khắp của họ, chúng ta sẽ không còn lựa chọn nào khác ngoài việc tuyên bố [ShowReligionNameWithNoTooltip('lutheran')] là đức tin của chúng ta."
  flavor_swi.1103.a: "Điều này là không thể tránh khỏi."
+ variable_swi_zwingli_won_debate_tt: "Zwingli Prevailed in the Disputation"
 
  flavor_swi.1104.title: "[ShowReligionAdjectiveWithNoTooltip('lutheran')]Hỗ trợ cho [target_character.GetNameWithNoTooltip]"
  flavor_swi.1104.entry: "Zwingli bị giam cầm - Cuộc nổi dậy của nông dân"
  flavor_swi.1104.desc: "Người dân của chúng tôi không hài lòng với cách đối xử thù địch của chúng tôi đối với [target_character.GetName]. Họ đã tổ chức các cuộc biểu tình và bắt đầu phá hủy các hình ảnh và tượng tôn giáo trong các nhà thờ trên đất nước chúng tôi. Những người bài trừ hình tượng này yêu cầu [target_character.GetNameWithNoTooltip] được thả và được phép thuyết giảng trở lại."
  flavor_swi.1104.a: "Chúng ta sẽ dập tắt cuộc nổi loạn!"
  flavor_swi.1104.b: "Hãy nhượng bộ trước yêu cầu của họ."
+ variable_swi_zwingli_imprisoned_debate_tt: "Zwingli was Imprisoned after the Disputation"
  zwingli_support_rebels: "Cuộc nổi dậy bài trừ thần tượng của Zwingli"
  zwingli_support_rebels_joining: "Tất cả [ShowReligionAdjective('lutheran')] [pops|e] trong [ROOT.GetCountry.GetNameWithNoTooltip] đều thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [target_zwingli_support_rebels.GetName]."
 

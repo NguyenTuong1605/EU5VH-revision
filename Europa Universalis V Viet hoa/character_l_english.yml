@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  character_him: "anh ta"
  character_his: "của anh ấy"
  character_her: "cô ấy"
@@ -12,7 +12,7 @@
  expensive_in_depth_education: "Giáo dục đắt đỏ"
  balanced_education_desc: "Cuộc sống luôn mang đến đủ loại thử thách cho những người được định sẵn để cai trị. Nếu muốn chuẩn bị chu đáo cho con cháu hoàng gia, chúng cần được giáo dục một cách cân bằng."
  administrative_education_desc: "Những mưu đồ và thủ đoạn chính trị của nhà nước có thể khiến một người lãnh đạo tiềm năng cảm thấy choáng ngợp. Để tránh sự thiếu năng lực trong nghệ thuật lãnh đạo, việc tập trung vào giáo dục quản lý là điều khôn ngoan."
- diplomatic_education_desc: "Sức sống của quốc gia chúng ta nằm ở khả năng đàm phán và những chiến thuật ngoại giao khôn ngoan. Vì vậy, chúng ta phải truyền đạt những giá trị này cho con cháu hoàng gia nếu muốn duy trì ưu thế ngoại giao so với kẻ thù."
+ diplomatic_education_desc: "Sức sống của quốc gia chúng ta nằm ở khả năng đàm phán và những chiến thuật ngoại giao khôn ngoan. Vì vậy, chúng ta phải truyền đạt những giá trị này cho con cháu hoàng gia nếu muốn duy trì ưu thế ngoại giao so với kẻ thù." 
  military_education_desc: "Thể hiện sức mạnh quân sự là xương sống của quốc gia chúng ta. Việc tập trung vào các vấn đề quân sự, nghiên cứu bản chất của chiến tranh cũng như quản lý lực lượng vũ trang là vô cùng quan trọng đối với mục đích giáo dục."
  expensive_in_depth_education_desc: "Tài sản của chúng ta đủ để đảm bảo một nền giáo dục chuyên sâu cho người thừa kế. Tiếp cận với những gia sư giỏi nhất và nguồn tài liệu phong phú sẽ mang lại cho chúng ta kiến thức độc đáo cũng như nền giáo dục tốt nhất mà tiền bạc có thể mua được."
  character_role: "Hiện tại [role|e]"
@@ -52,6 +52,7 @@
  CHARACTER_ROLE_GENERAL: "[general|e]"
  CHARACTER_ROLE_ADMIRAL: "[admiral|e]"
  CHARACTER_ROLE_EXPLORER: "[explorer|e]"
+ CHARACTER_ROLE_EXPEDITION_LEADER: "[expedition|e] Leader"
  CHARACTER_ROLE_ARTIST: "[artist|e]"
  CHARACTER_ROLE_RELIGIOUS_FIGURE: "[religious_figure|e]"
  CHARACTER_ROLE_REBEL: "[rebel|e]"

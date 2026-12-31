@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  DAI_NGU: "Đại Ngu"
  DAI_NGU_ADJ: "$DAI_NGU$"
 
@@ -44,6 +44,7 @@
  flavor_chi_dai.7.desc: "Sự phản kháng ở $jiaozhi_province$ rất đáng kể, khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] ở [ROOT.GetCountry.GetCapital.GetName] vô cùng tức giận. Để thúc đẩy sự hội nhập của tỉnh, các bộ trưởng muốn ban hành các chính sách hỗ trợ sự đồng hóa và Hán hóa người dân [ShowCultureName('vietnamese_culture')] đồng thời thu hút nhiều lao động tài năng đến thủ đô."
  flavor_chi_dai.7.a: "Ban hành các chính sách."
  flavor_chi_dai.7.b: "Chúng sẽ được tích hợp vào thời điểm thích hợp."
+ variable_has_province_of_jiaozhi_tt: "We Hold $jiaozhi_province$"
 
  flavor_chi_dai.8.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
  flavor_chi_dai.8.entry: "Cuộc nổi dậy của Lê Lợi"

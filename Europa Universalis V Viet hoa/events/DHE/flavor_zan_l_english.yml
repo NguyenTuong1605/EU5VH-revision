@@ -1,13 +1,4 @@
-﻿l_english: 
- 
- flavor_zan.1.title: "[ShowBuildingTypeNameWithNoTooltip('husuni_kubwa')]"
- flavor_zan.1.entry: "Husuni Kubwa"
- flavor_zan.1.desc: "[GetCharacter('zan_abu_al_mawahib_al_hasan_ibn_suleiman').GetName] ban đầu đã ủy thác xây dựng một [ROOT.GetCountry.GetGovernment.GetAdjective] dinh thự ở trung tâm [target_location.GetName], với ý định trở thành cung điện ấn tượng nhất. Tuy nhiên, những rủi ro, việc chuyển hướng nguồn vốn và bệnh tật cá nhân đều nhằm mục đích trì hoãn và chấm dứt hoàn toàn dự án. Bất chấp những khó khăn này, các kiến trúc sư của chúng tôi đã trình bày một kế hoạch cập nhật cho cung điện, được củng cố bằng các nhà kho và phòng ốc được thiết kế đặc biệt cho việc giao dịch thương mại, kèm theo một phòng ngai vàng lộng lẫy. Trở ngại duy nhất của họ hiện nay là tiền bạc."
- flavor_zan.1.a: "Khởi công xây dựng."
- flavor_zan.1.b: "Hiện tại thì nó vẫn còn quá đắt..."
- flavor_zan.1.historical_info: "Cung điện Husuni Kubwa là minh chứng cho tài năng kiến trúc và chính trị của Vương quốc Hồi giáo Kilwa trong thời kỳ đỉnh cao vào thế kỷ 14. Được xây dựng dưới thời Sultan al-Ḥasan ibn Sulaymān ở Kilwa Kisiwani, quần thể cung điện rộng lớn này, trải rộng trên diện tích 1,6 ha, được xây dựng chủ yếu bằng đá san hô và mang đậm nét pha trộn của kiến trúc Swahili, Hồi giáo và Ba Tư. Nó bao gồm các phòng riêng sang trọng, sân trong rộng lớn, nhà tắm hiện đại và phòng kho, cho thấy vai trò đa diện của nó như một nơi ở của hoàng gia, trung tâm thương mại và pháo đài."
- construct_the_building_at_another_time_tt: "Chúng ta có thể chọn xây dựng [ShowBuildingTypeNameWithNoTooltip('husuni_kubwa')] vào một thời điểm khác..."
-
+﻿l_english:
  flavor_zan.2.title: "Sự đúc tiền của [target_character2.GetNameWithNoTooltip]"
  flavor_zan.2.entry: "Tiền xu của Al-Ḥasan ibn Sulaymān"
  flavor_zan.2.desc: "Vị [target_character2.GetName] vĩ đại đã đóng vai trò là ngọn hải đăng của đức hạnh và sự quản lý khôn ngoan. Những cải cách và quyết định sáng suốt của ông đã dẫn dắt [GetCountry('ZAN').GetFlavorRank] chúng ta đến một thời kỳ thịnh vượng ổn định, với thương mại lan tỏa đến những vùng đất xa xôi, mang về những vật phẩm quý giá cần thiết cho việc buôn bán. \n\n Để tạo điều kiện thuận lợi cho hệ thống này, ông đã ra lệnh giới thiệu một loại tiền tệ thống nhất nhằm hỗ trợ việc trao đổi hàng hóa. Nhân dịp kỷ niệm ngày ông qua đời, chúng ta được nhắc nhở rằng cuối cùng chúng ta sẽ cần phải quyết định xem có nên đúc tiền xu mới mang tên và chân dung của [target_character.GetName] hay tiếp tục sử dụng những đồng tiền hiện có..."
@@ -67,6 +58,7 @@
  flavor_zan.9.desc: "Với ngày càng nhiều thương nhân nước ngoài đến [ShowRegionName('swahili_coast_region')] từ các quốc gia [ShowReligionGroupAdjective('muslim')] chính thống, những phong tục Shirazi cổ xưa của chúng ta ngày càng bị đe dọa. Chúng ta đã chứng kiến với sự ghê tởm khi một số triều đại Shirazi cũ của [ShowRegionNameWithNoTooltip('swahili_coast_region')] bị lật đổ bởi một tầng lớp thương nhân bản địa đang nổi lên, liên minh với những người mới đến.\n\nTuy nhiên, là một trong những triều đại Shirazi lâu đời và hùng mạnh nhất, chúng ta vẫn đứng vững. Để gây ấn tượng thích hợp với cả người nước ngoài và những kẻ gây rối trong nước, có lẽ tốt nhất là chúng ta nên giao cho các nhà chép sử của mình viết biên niên sử về dòng dõi nổi tiếng của chúng ta, để không ai có thể nghi ngờ về nguồn gốc Shirazi và cội rễ Hồi giáo lâu đời của triều đại chúng ta."
  flavor_zan.9.a: "Chúng ta hãy cùng nhau lập nên một biên niên sử như vậy."
  flavor_zan.9.b: "Chúng ta còn nhiều việc quan trọng hơn cần giải quyết."
+ variable_followed_ways_of_ancestors_variable_tt: "We Follow the Ways of our Ancestors"
 
  flavor_zan.10.title: "Sự xuất hiện của [target_country.GetAdjectiveWithNoTooltip]"
  flavor_zan.10.entry: "Sự xuất hiện của người Bồ Đào Nha"

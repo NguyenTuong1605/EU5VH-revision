@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  culture_japan.1.title: "O-Ie Sōdō"
  culture_japan.1.desc: "Gần đây, các tranh chấp giữa các gia đình khác nhau [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ngày càng trở nên gay gắt, thậm chí dẫn đến thương vong. Nếu tình trạng này tiếp diễn, nó có thể gây ra mối đe dọa nghiêm trọng đến sự ổn định của hệ thống chính trị, và do đó cần được xem xét rất nghiêm túc.\n\n Những mối thù hận này đã ăn sâu vào văn hóa đến mức người ta bắt đầu gọi nó là 'cuộc chiến gia tộc', hay #italic O-Ie Sōdō#!. Chừng nào nó không liên quan trực tiếp đến họ, người ta coi những xung đột này chỉ là chuyện thường ngày, thậm chí còn là một hình thức giải trí nào đó.\n\n Giờ đây, có vẻ như [target_character.GetName] [target_character.GetHerselfHimself] đã vướng vào một trong những tranh chấp này, và người dân đang đòi [target_character.GetHerHis] phải trả giá bằng mạng sống."
  culture_japan.1.a: "[target_character.GetSheHe|U] đáng lẽ phải biết rõ hơn!"

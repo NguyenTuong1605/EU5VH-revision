@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_hun.1.title: "[janos_hunyadi.GetNameWithNoTooltip]"
  flavor_hun.1.entry: "János Hunyadi"
  flavor_hun.1.desc: "Một viên quan trẻ xuất thân khiêm tốn đang tạo dựng tên tuổi cho mình tại triều đình — [janos_hunyadi.GetName], thuộc dòng họ [janos_hunyadi.GetDynasty.GetName]. Mặc dù anh ta vẫn chưa chứng tỏ được bản thân trên chiến trường, nhưng những người có con mắt tinh tường trong việc đánh giá tài năng có thể nhận thấy rằng anh ta sở hữu sự kết hợp hiếm có giữa kỷ luật, tham vọng và uy quyền tự nhiên. Những người có tầm cỡ như anh ta không thể mãi vô danh, và dường như chỉ là vấn đề thời gian trước khi anh ta vươn lên lãnh đạo quân đội của chúng ta."
@@ -260,7 +260,7 @@
  flavor_hun.430.c: "Hãy cứ để nguyên như vậy. Đó là một dấu hiệu từ trời."
  flavor_hun.430.d: "Hãy tìm ra thủ phạm! Đánh đòn hắn và bất cứ ai dám than phiền về tình trạng của vương miện!"
 
- flavor_hun.440.title: "Truyền thống bị phá vỡ"
+ flavor_hun.440.title: "Truyền thống bị phá vỡ" 
  flavor_hun.440.desc: "Từ thời vua Béla III, [scope_holy_crown_of_hungary.GetName] đã được dùng để đăng quang cho mọi vị vua.\n\n Truyền thống đó kết thúc vào ngày hôm nay, khi [ruler_scope.GetName] lên ngôi [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của [ROOT.GetCountry.GetName] với một chiếc vương miện khác trên đầu.\n\n [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vô cùng bất mãn trước việc thiếu Vương miện Thánh và nhiều người cho rằng lễ đăng quang không thể thực sự hợp lệ nếu không có nó."
  flavor_hun.440.a: "Chúng ta phải lấy lại nó bằng mọi giá!"
  
@@ -309,13 +309,6 @@
  flavor_hun.500.b: "Hãy đề nghị anh ấy một vị trí tại [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_hun.500.b.entry: "Hãy đề nghị anh ấy một vị trí tại tòa án."
  flavor_hun.500.historical_info: "Kinizsi là một trong những vị tướng tài năng và nổi tiếng nhất trong đội quân Hắc quân của Vua Matthias Corvinus. Tài năng lãnh đạo xuất sắc của ông trong các chiến dịch chống Ottoman vào cuối thế kỷ XV đã để lại dấu ấn lâu dài. Đặc biệt, Kinizsi đã đánh bại Ali Bey trong Trận Breadfield năm 1479 dù quân số ít hơn 3 người. Chiến thắng lớn này đảm bảo rằng người Thổ Nhĩ Kỳ sẽ không dám tấn công Hungary trong nhiều năm tới."
- 
- flavor_hun.510.title: "[ShowBuildingTypeNameWithNoTooltip('bibliotheca_corviniana')]"
- flavor_hun.510.entry: "Thư viện Corviniana"
- flavor_hun.510.desc: "Khi [ShowInstitutionName('renaissance')] lan rộng khắp lục địa như một đám cháy rừng, thổi bùng ngọn lửa tri thức và sự hồi sinh văn hóa, [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã rộn ràng với những khả năng mà nó mang lại. Các học giả, nghệ sĩ và nhà tư tưởng đã bắt đầu tụ họp tại các thành phố của chúng ta, được truyền cảm hứng bởi làn sóng ý tưởng mới đang lan rộng khắp [ShowContinentName('europe')]. Một đề xuất đã được đưa ra - xây dựng một thư viện lớn ở [ROOT.GetCountry.GetCapital.GetName] - một thư viện sẽ thu hút các học giả từ khắp nơi và biến [GetCountry('HUN').GetName] thành một thành trì của [ShowInstitutionNameWithNoTooltip('renaissance')]. Tuy nhiên, việc tài trợ cho một dự án đầy tham vọng như vậy sẽ khá tốn kém. Liệu chúng ta có nên đầu tư vào việc xây dựng [ShowBuildingTypeName('bibliotheca_corviniana')] không?"
- flavor_hun.510.a: "Tuyệt vời!"
- flavor_hun.510.b: "Chúng ta không đủ khả năng chi trả."
- flavor_hun.510.historical_info: "Matthias Corvinus, được mệnh danh là "Vua Phục Hưng", là một người bảo trợ vĩ đại cho nghệ thuật và khoa học. Trong thời kỳ trị vì của ông, Hungary trở thành quốc gia đầu tiên ngoài Ý đón nhận phong trào Phục Hưng, và Thư viện Corviniana trở thành một trong những đóng góp lớn nhất của ông cho sự phục hưng văn hóa ở Hungary. Nó đóng vai trò là trung tâm giao lưu học thuật và giữ vai trò then chốt trong việc phổ biến kiến thức khắp cả nước. Các học giả từ khắp châu lục đã đổ về thư viện, góp phần vào sự sôi động trí tuệ của thời kỳ Phục Hưng. Nó là biểu tượng cho sự nhiệt huyết trí tuệ của thời kỳ Phục Hưng ở Hungary và sức mạnh của sự bảo trợ trong việc nuôi dưỡng tri thức và sự đổi mới."
  
  flavor_hun.520.title: "Lâu đài Bran"
  flavor_hun.520.entry: "$flavor_hun.520.title$"

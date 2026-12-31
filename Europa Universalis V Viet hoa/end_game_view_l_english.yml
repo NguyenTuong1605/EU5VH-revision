@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  END_GAME_VIEW_LOSING_TITLE: "Trò chơi kết thúc"
  END_GAME_VIEW_LOSING_TEXT: "Quốc gia chúng ta đã không thể vượt qua được diễn biến của sự kiện, không đủ mạnh mẽ và quyết tâm so với các nước láng giềng. Trong tương lai, người dân [COUNTRY.GetAdjective] sẽ chỉ được nhớ đến trong bảo tàng, nơi các học giả sẽ nghiên cứu về sự thất bại của chúng ta."
   
@@ -12,5 +12,8 @@
  CONTINUE_PAST_END_DATE: "Tiếp tục chơi"
  CONTINUE_PAST_END_DATE_TOOLTIP: "Tiếp tục chơi\nThành tích sẽ bị vô hiệu hóa từ bây giờ"
  END_GAME_VIEW_QUIT_TOOLTIP: "Kết thúc trò chơi và quay lại menu chính."
+ END_GAME_VIEW_PLAY_TIMELINE: "Play Campaign Timeline"
  END_GAME_VIEW_OBSERVE: "Quan sát"
  END_GAME_VIEW_OBSERVE_TOOLTIP: "Tiếp tục ở Chế độ Quan sát"
+ TOGGLE_LEFT_PANEL: "Toggle Panel"
+ TOGGLE_LEFT_PANEL_DESC: "Show or hide the side panel"

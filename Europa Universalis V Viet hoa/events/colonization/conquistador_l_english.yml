@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  conquistador.1.title: "Chinh phục [SCOPE.sLocation('target_location').GetNameWithNoTooltip]"
  conquistador.1.desc: "Nhà chinh phục của chúng ta đã đến [SCOPE.sLocation('target_location').GetName], sẵn sàng mở rộng tầm ảnh hưởng của chúng ta."
  conquistador.1.a: "Hãy xem chúng ta có thể tìm thấy gì nào!"

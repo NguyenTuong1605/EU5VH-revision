@@ -1,10 +1,12 @@
-﻿l_english: 
+﻿l_english:
  flavor_mol.1000.title: "[target_character.GetShortNameWithNoTooltip] [target_character.GetNicknameWithNoTooltip]"
  flavor_mol.1000.entry: "Dragoș Vodă, Người sáng lập Moldavia"
  flavor_mol.1000.desc: "Kể từ khi thành lập [target_country.GetLongName], [root_country.GetName] đã liên tục xung đột với những kẻ cướp bóc, [target_country.GetCulture.GetName]. [target_character.GetShortName] của [target_location.GetName] dự định thống nhất [target_area.GetName] dưới ngọn cờ của ông ấy và của chúng ta. [target_character.GetShortNameWithNoTooltip] đã thề trung thành với [root_character.GetName], và hứa sẽ định cư ở vùng biên giới và phục vụ [root_country.GetFlavorRank] với tư cách là một [ShowSubjectTypeName('march')] trung thành."
  flavor_mol.1000.historical_info: "Dragoș Vodă, hay còn gọi là Dragoș Người Sáng Lập, là Voivode đầu tiên của Moldavia và là chư hầu của Vương triều Hungary. Sau chiến thắng vang dội trước Hãn quốc Kim Trúc năm 1345, Dragoș và những người khác từ Maramureş đã tiến đến sông Moldova để định cư trên vùng đất này. Tuy nhiên, sự kiện "xuống ngựa" trên bờ sông nói trên vẫn còn nhiều điều bí ẩn và do đó, việc thành lập Moldavia cũng là một chủ đề gây tranh cãi."
  flavor_mol.1000.a: "Hãy để anh ấy tìm thấy [ShowSubjectTypeNameWithNoTooltip('march')]."
  flavor_mol.1000.a.at: "[target_character.GetName] sẽ mạo hiểm tiến vào [target_area.GetName] để thiết lập $MOL_ADJ$ [ShowSubjectTypeName('march')]"
+ flavor_mol.1000.trigger_subject: "[GetCountry('GLH').GetName] has a [ShowCultureName('moldovan')] [subject|e] in [ShowAreaName('moldavia_area')] or with a presence there"
+ flavor_mol.1000.trigger_no_human_subject: "No [ShowCultureName('moldovan')] [subject|e] of [GetCountry('GLH').GetName] in [ShowAreaName('moldavia_area')] or with a presence there is controlled by a player"
  flavor_mol.1000.a.bt: "#R Điều này có thể gây xung đột với [target_country.GetName]#!"
  flavor_mol.1000.b: "Chúng ta không thể mạo hiểm chọc giận [target_country.GetNameWithNoTooltip]."
  flavor_mol.1000.b.entry: "Chúng ta không thể mạo hiểm chọc giận họ."

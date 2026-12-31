@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  generic_mission_events.4.title: "[arguing_estate.GetNameWithNoTooltip] Biểu tình ở [target_location.GetNameWithNoTooltip]"
  generic_mission_events.4.desc: "[arguing_estate.GetName] bày tỏ mối lo ngại ngày càng tăng về ảnh hưởng ngày càng lớn của [mission_target_estate.GetName] lãnh địa trong triều đình chúng ta. Tại [target_location.GetName], các cuộc biểu tình của họ ngày càng gay gắt hơn, cáo buộc [target_character.GetName] thiên vị và phớt lờ sự cân bằng quyền lực truyền thống. \n\n Tình trạng bất ổn đe dọa làm mất ổn định sự hợp tác được quản lý cẩn thận giữa các lãnh địa và làm suy yếu sự thống nhất nội bộ của [ROOT.GetCountry.GetFlavorRank] chúng ta. Các cố vấn và các nhà quản lý địa phương của chúng ta khuyên chúng ta nên can thiệp trước khi cuộc biểu tình lan rộng ra toàn bộ kinh đô."

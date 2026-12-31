@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_hun_ser.1000.title: "Một lời đề nghị dành cho [target_location.GetNameWithNoTooltip]"
  flavor_hun_ser.1000.entry: "Lời đề nghị dành cho Belgrade - Serbia"
  flavor_hun_ser.1000.desc: "Qua nhiều thế kỷ, [target_location.GetName] đã nhiều lần đổi chủ. Nhiều quốc gia đã từng kiểm soát [target_location.GetRank.GetName] có vị trí chiến lược quan trọng này, cho phép họ củng cố quyền kiểm soát đối với khu vực rộng lớn hơn xung quanh sông Danube. [ROOT.GetCountry.GetAdjective] đã chấm dứt quyền kiểm soát [target_location.GetNameWithNoTooltip] vào năm 1319, khi [target_location.GetRank.GetNameWithNoTooltip] bị [target_country.GetName] chiếm giữ. Vì giờ đây chúng ta đã liên minh với họ, có lẽ chúng ta có thể gửi cho [target_country.GetNameWithNoTooltip] một lời đề nghị - vàng đổi lấy [target_location.GetNameWithNoTooltip]. Nhiều người đang hy vọng có cơ hội đàm phán để lấy lại [target_location.GetNameWithNoTooltip], vì việc nhượng lại nó cho một đồng minh sẽ không ảnh hưởng đến an ninh của [target_country.GetNameWithNoTooltip]."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_chi_mon.1.title: "Chiến thắng tại [target_location.GetNameWithNoTooltip]"
  flavor_chi_mon.1.desc: "Tin vui đã đến với [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta ở [ROOT.GetCountry.GetCapital.GetName]. Không chỉ giành chiến thắng trong trận chiến tại [target_location.GetName] như dự kiến, mà chiến thắng của chúng ta còn tuyệt đối đến mức chúng ta đã bắt được [captured_emperor.GetName], người lãnh đạo [GetInternationalOrganizationType('middle_kingdom').GetName]. Nếu tận dụng lợi thế này, chúng ta có thể giành được những nhượng bộ lớn từ [target_war.GetName]."
  flavor_chi_mon.1.a: "Phát huy lợi thế của chúng ta."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  devotion_events.1.title: "Bệnh viện Đa khoa"
  devotion_events.1.desc: "Đã có đề xuất thành lập một trung tâm [ShowBuildingTypeName('hospital')|l] chung, nơi những người cần giúp đỡ sẽ được chào đón và hỗ trợ. Sức khỏe cộng đồng rất quan trọng, và việc cung cấp một khóa học hộ sinh miễn phí cùng một số cơ sở để phòng chống dịch bệnh sẽ nâng cao đời sống của mọi người."
  devotion_events.1.a: "Chúng ta còn chờ gì nữa? Làm đi!"
@@ -124,13 +124,13 @@
  devotion_events.200.title: "Vị Imam địa phương Ḵaṭīb"
  devotion_events.200.desc: "[target_heir.GetName] là người dẫn dắt các buổi cầu nguyện trong nhà thờ Hồi giáo và là người thuyết giảng trong buổi cầu nguyện tập thể vào thứ Sáu trước khi [target_heir.GetSheHe] được chọn để cai trị [ROOT.GetCountry.GetFlavorRank] của chúng ta sau [target_ruler.GetName]. Cộng đồng địa phương, những người đã bầu [target_heir.GetHerHim] làm Imām Ḵaṭīb, sẽ rất buồn khi thấy [target_heir.GetNameWithNoTooltip] ra đi, vì ít người nào uyên bác và đức hạnh như [target_heir.GetHerHim] trong việc hướng dẫn cộng đồng về những điều cơ bản của [ShowReligionGroupName('muslim')]. Khi [target_heir.GetSheHe] ra đi, các câu hỏi tôn giáo giờ đây sẽ phải được hỏi một người kém hơn [target_heir.GetNameWithNoTooltip], nhưng những gì họ mất đi, chúng ta sẽ được."
  devotion_events.200.a: "Chúng ta đã lựa chọn [target_heir.GetNameWithNoTooltip] một cách sáng suốt."
- devotion_events.201.title: "Các Nguyên tắc Hướng dẫn"
+ devotion_events.201.title: "Các Nguyên tắc Hướng dẫn" 
  devotion_events.201.desc: "Một số người có thể cho rằng Al-Šūrā là một phần của cấu trúc cai trị, nhưng không phải là một trong những trụ cột của nó. Các cuộc họp nên tuân theo giáo huấn của [ShowReligionGroupName('muslim')], các cuộc tham vấn tuân theo hướng dẫn của $common_string_quran$ và $sunnah$. Người lãnh đạo nên được bầu chọn từ những người tham dự để chủ trì cuộc họp. Các cuộc thảo luận dựa trên mušāwara và muḏākara - sự cân nhắc và đồng thuận. Mọi người đều có thể bày tỏ ý kiến của mình và ý kiến của đa số được chấp nhận, miễn là nó không vi phạm giáo huấn của $common_string_quran$ và $sharia$."
  devotion_events.201.a: "Hãy biến nó thành một trong những trụ cột."
  devotion_events.201.b: "Có vẻ đây là một cách dễ dàng để quản lý đất nước chúng ta."
  devotion_events.202.title: "Trái Tim Lòng Thương Xót"
  devotion_events.202.desc: "Alī ibn Abī Ṭālib, anh em họ của Nhà tiên tri, cầu bình an cho người, đã từng nói: 'Hãy lấp đầy trái tim của bạn bằng lòng thương xót, tình yêu thương và lòng tốt đối với thần dân của bạn. Đừng đối xử với họ như một con thú tham lam, coi họ là con mồi dễ dàng, vì họ có hai loại: hoặc họ là anh em của bạn trong tôn giáo hoặc ngang bằng với bạn trong tạo vật. Sai lầm đến với họ bất ngờ, thiếu sót vượt quá khả năng của họ, những hành vi xấu xa và tội lỗi được họ phạm phải một cách cố ý và do nhầm lẫn. Vì vậy, hãy tha thứ cho họ đến mức độ mà bạn hy vọng [ROOT.GetCountry.GetReligion.GetGodName] sẽ tha thứ cho bạn. Bởi vì bạn ở trên họ, và Đấng đã bổ nhiệm bạn ở trên bạn, và [ROOT.GetCountry.GetReligion.GetGodName] ở trên Đấng đã bổ nhiệm bạn. [ROOT.GetCountry.GetReligion.GetGodName] đã yêu cầu bạn hoàn thành các yêu cầu của họ và Ngài đang thử thách bạn với họ.'\n\n Một bài học quý giá có thể được rút ra từ những lời của ông, mà chúng ta có thể cống hiến hết mình hoặc tìm cách kết hợp vào việc quản lý của mình."
- devotion_events.202.a: "In šā' Allāh."
+ devotion_events.202.a: "In šā' Allāh." 
  devotion_events.202.b: "Những lời khôn ngoan mà chúng ta sẽ ghi nhớ."
  devotion_events.203.title: "Bayt al-Māl"
  devotion_events.203.desc: "Ngôi nhà của sự giàu có quản lý thuế và đóng vai trò là kho bạc quản lý tài chính cá nhân và chi tiêu của chính phủ. Nó cũng quản lý $zakah$, loại thuế mà mỗi người giàu [ShowReligionGroupAdjective('muslim')] phải trả để phân phối cho những người cần giúp đỡ, thất nghiệp, bị thương hoặc không có khả năng làm việc. Năm vừa qua, bất kể những vấn đề [ROOT.GetCountry.GetFlavorRank] mà chúng ta phải đối mặt, người dân của chúng ta đã có một năm đặc biệt. Số tiền $zakah$ đổ vào Bayt al-Māl vượt quá mọi kỳ vọng mà chúng ta có thể có."
@@ -193,4 +193,5 @@
  devotion_events.219.desc: "Chưa đầy vài tháng kể từ khi chúng tôi bổ nhiệm một Qāḍī mới - một thẩm phán xét xử theo $sharia$ - cho mỗi tỉnh của chúng tôi, vậy mà nhiều người trong số họ đã đến gặp chúng tôi với vẻ mặt cau có và ánh mắt lo lắng. Họ kể cho chúng tôi nghe về sự suy đồi của người dân, tội ác và những hành vi bất kính của họ. Họ đã nhắc nhở chúng tôi một cách nghiêm khắc về Ḥisba, bổn phận được thần thánh ban cho chúng tôi là can thiệp, ra lệnh điều đúng và ngăn cấm điều sai. Luật của [ROOT.GetCountry.GetReligion.GetGodName] phải được tuân theo. Người dân của chúng tôi cần muṭṭawwi'īn - cảnh sát tôn giáo - để thực thi $sharia$."
  devotion_events.219.a: "Tìm kiếm tình nguyện viên và huấn luyện họ trở thành Muḥtasibīn."
  devotion_events.219.b: "Đây không phải là cách giải quyết đúng đắn."
+ devotion_events.219.c: "Let the [ShowBureaucracyTypeNameWithNoTooltip('mazalim_court_bureaucracy')] hear these grievances instead."
  

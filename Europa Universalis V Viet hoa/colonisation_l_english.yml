@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  COLONIAL_CHARTER: "$ADJ$ Thuộc địa của [PROVINCE_DEFINITION.GetNameWithNoTooltip]"
  START_COLONY_TT: "Việc tạo ra Hiến chương Thuộc địa cho [PROVINCE_DEFINITION.GetName|Y] sẽ tốn của chúng ta $COST$ chi phí ban đầu. Điều này sẽ thu hút [pops|e] đến [locations|E] ở [PROVINCE_DEFINITION.GetName] theo thời gian, và cuối cùng sẽ giúp chúng ta sở hữu toàn bộ lãnh thổ."
  ABANDON_COLONY_TT: "Từ bỏ Hiến chương Thuộc địa vì [COLONIAL_CHARTER.GetName|Y] sẽ khiến chúng ta phải trả trước $COST$. Những [pops|e] người đã di cư vào [locations|E] mà chúng ta không sở hữu sẽ bị chúng ta bỏ rơi."
@@ -23,7 +23,9 @@
  COLONIAL_CHARTER_CURRENT_WITH_CABINET_ENTRY: "$BULLET_WITH_TAB$$VAL|Y$ [pops|e] sẽ di chuyển từ [LOCATION.GetName] để xâm chiếm [TARGET_LOCATION.GetName]."
  COLONIAL_CHARTER_CTA: "Nhấp chuột trái để xoay camera"
  COLONIAL_CHARTER_COUNT: "Hiện tại, có $OWN|Y$ [locations|E] đã bị [COUNTRY.GetName] xâm chiếm, và một $POSSIBLE|Y$ khác vẫn có thể xảy ra."
- COLONIAL_MARITIME_IN: "[maritime_presence|E] trong [REGION.GetName]: x$VAL|Y2$"
+ COLONIAL_MARITIME_IN_SEAZONE: "The [maritime_presence|E] in [LOCATION.GetName]: x$VAL|Y2$"
+ COLONIAL_MARITIME_IN_SEAZONES: "The [maritime_presence|E] across $COUNT|Y$ sea zones: #TOOLTIP:$BREAKDOWN_TAG$ x$VAL|L2$#!"
+ COLONIAL_MARITIME_SEAZONE_ENTRY: "[LOCATION.GetName]: x$VAL|Y2$"
  COLONIAL_MARITIME_NOT_IN: "[REGION.GetName] không phải là [coastal|e]: x$VAL|Y2$"
  COLONIAL_DISTANCE: "Khoảng cách từ [COUNTRY.GetCapital.GetName]: x$VAL|Y2$"
 

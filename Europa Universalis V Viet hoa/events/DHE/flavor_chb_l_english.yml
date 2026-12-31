@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_chb.1.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
  flavor_chb.1.entry: "Cuộc nổi dậy của Hasan Kuchak"
  flavor_chb.1.desc: "[GetCharacter('chb_chupan').GetName] là một trong những vị tướng quan trọng nhất của [GetCountry('MGE').GetName]. Mặc dù dòng dõi của ông có phần sa sút, nhưng không bị diệt vong, và giờ đây cháu trai của ông [target_character.GetName] đã tập hợp được nhiều người ủng hộ xung quanh mình. Một trong những người ủng hộ ông là thống đốc của [target_location.GetName], cho phép ông nắm quyền kiểm soát [target_location.GetRank.GetName] và toàn bộ khu vực xung quanh, thậm chí ông còn bắt giữ và xử tử [GetCharacter('jal_muhammad_khan').GetName]."

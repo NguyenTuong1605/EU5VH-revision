@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  lots_of_sikhs: "Nhiều [pops|e] trong [country|e] của chúng tôi hiện đang theo dõi [ShowReligionName('sikhism')]."
  sikhism.1.title: "Đức tin [ShowReligionAdjectiveWithNoTooltip('sikhism')]"
  sikhism.1.desc: "[target_location.GetName] nằm trên biên giới giữa những người theo [ShowReligionName('hindu')] và [ShowReligionGroupName('muslim')]. Trong khu vực này, nơi đầy rẫy căng thẳng và khác biệt về tôn giáo, một người đàn ông tên là [target_character.GetName] đã bắt đầu rao giảng rằng không có [ShowReligionAdjectiveWithNoTooltip('hindu')] hay [ShowReligionGroupAdjectiveWithNoTooltip('muslim')], mà chân lý nằm ở Thượng đế, người không phải là cả hai.\n\nMặc dù việc [target_character.GetHisHer] bác bỏ các phong tục cổ xưa đã làm phẫn nộ những tín đồ [target_religion.GetAdjectiveWithNoTooltip] sùng đạo, nhưng sự coi thường tín ngưỡng của [target_character.GetNameWithNoTooltip] đã cho phép những lời dạy của [target_character.GetHisHer] bén rễ trong dân chúng. Các môn đệ của [target_character.GetHisHer|U] được gọi là người Sikh và đang nhanh chóng truyền bá đức tin mới này khắp [target_location.GetNameWithNoTooltip]."

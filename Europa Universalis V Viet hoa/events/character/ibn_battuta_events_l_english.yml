@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  survive_string: "Nếu [target_character.GetLastName] sống sót sau những chuyến hành trình [target_character.GetHerHis], thì [country|e] người sẽ che chở cho [target_character.GetHerHim] sẽ biết được"
  ibn_battuta_events.1.title: "Một người du lịch khắp thế giới"
  ibn_battuta_events.1.entry: "$ibn_battuta_events.1.title$"
@@ -7,6 +7,10 @@
  ibn_battuta_events.1.b: "[target_character.GetSheHe|U] nhất định phải ghé thăm [target_location_2.GetNameWithNoTooltip]!"
  ibn_battuta_events.1.c: "Cảng [target_location_3.GetNameWithNoTooltip] là một cảnh tượng đáng chiêm ngưỡng trong những chuyến du lịch [target_character.GetHerHis]."
  ibn_battuta_events.1.d: "Gửi [target_character.GetHerHim] trực tiếp đến đích [target_character.GetHerHis]."
+ ibn_battuta_events.1.a.entry: "Guide his voyage to [ShowLocationNameWithNoTooltip('pasai')]."
+ ibn_battuta_events.1.b.entry: "He must visit [ShowLocationNameWithNoTooltip('angkor')]!"
+ ibn_battuta_events.1.c.entry: "The port of [ShowLocationNameWithNoTooltip('martaban')] is a sight to behold on his travels."
+ ibn_battuta_events.1.d.entry: "Send him directly to his destination."
  ibn_battuta_events.1.historical_info: "Ibn Battuta là một nhà du lịch và học giả người Maroc, sinh ra ở Tangier vào đầu thế kỷ XIV. Ông rời nhà khi còn trẻ để thực hiện một cuộc hành hương tôn giáo đến Mecca, nhưng những chuyến đi của ông trải rộng khắp phần lớn thế giới được biết đến. Trong suốt ba thập kỷ, ông đã đến thăm các vùng đất ở châu Phi, Trung Đông, Ba Tư, Ấn Độ, Trung Á và thậm chí cả một số vùng của Trung Quốc. Trên đường đi, ông giữ các vị trí chuyên gia pháp luật và thẩm phán tại một số tòa án Hồi giáo. Bản ghi chép chi tiết về chuyến đi của ông, được gọi là Rihla, mang đến một cái nhìn hiếm hoi và phong phú về nhiều nền văn hóa và xã hội trong thời kỳ đó."
  ibn_battuta_will_islamic_texts_in_pasai_tt: "Trong khi ở [target_location_1.GetName], [target_character.GetLastName] sẽ nghiên cứu các văn bản [ShowReligionGroupAdjective('muslim')]. Các điểm dừng tiếp theo trong hành trình [target_character.GetHerHis] sẽ được hưởng lợi từ phần thưởng [ShowSocietyDirectionName('jurisprudence')]."
  when_ibn_battuta_drafts_rihla_he_will_remember_sumatra_tt: "$survive_string$ [target_location_1.GetArea.GetName]"

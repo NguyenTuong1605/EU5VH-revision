@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  pilgrimage_events.1.title: "Sạt lở đất"
  pilgrimage_events.1.desc: "Trong chuyến hành hương [target_ruler.GetHerHis] đến [target_holy_site.GetName] ở [target_location.GetName], đoàn tùy tùng của [target_ruler.GetName] và [target_ruler.GetHerHis] đã gặp phải một trở ngại khá lớn trên đường đi. Dường như những trận mưa gần đây đã làm đất xung quanh bị xói mòn và gây ra sạt lở, gây thiệt hại đáng kể cho các khu định cư gần đó. Đường đi đã hoàn toàn biến mất và nhà cửa bị cuốn trôi bởi đất; các vườn cây bị tàn phá và người dân không còn phương tiện sinh sống. Người dân đến [target_ruler.GetShortNameWithNoTooltip] để xin giúp đỡ trong việc xây dựng lại sinh kế của họ."
  pilgrimage_events.1.a: "Hãy tặng họ vàng để giảm bớt gánh nặng cho họ."

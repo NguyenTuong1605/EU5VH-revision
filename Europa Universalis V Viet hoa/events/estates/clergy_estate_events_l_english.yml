@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  clergy_events_common: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] từ lâu đã là một trong những trụ cột hàng đầu của [ROOT.GetCountry.GetLongName], các thành viên của tổ chức này không chỉ cung cấp sự hướng dẫn về mặt tinh thần mà còn đóng vai trò là người quản lý, thẩm phán và nhà ngoại giao vì lợi ích của [ROOT.GetCountry.GetGovernment.GetRulerTitle] chúng ta."
  clergy_estate_common_ending: "Tuy nhiên, tình hình ngày càng khó khăn và nhà nước phải gánh chịu ngày càng nhiều khoản chi phí. Những đề xuất rằng có lẽ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] có thể đóng góp tự nguyện đã không được đón nhận tích cực."
  clergy_estate_events.1.title: "Libertas Ecclesiae"

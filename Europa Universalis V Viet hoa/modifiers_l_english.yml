@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  # Types
  #
@@ -13,6 +13,7 @@
  no_less_left_than_right: "không kém $LEFT|Y$ so với $RIGHT|Y$"
  potential_modifier_desc: "Nếu chúng ta có $REQUIREMENTS$; chúng ta sẽ nhận được:\n$MODIFIER|Y$:\n$EFFECTS$"
  potential_modifier_scale: "(được chia tỷ lệ với $FACTORS$)"
+ auto_modifier_current_scale: "Effects currently multiplied by $VALUE|2Y$ due to $FACTORS$"
  #
  crown_estate_satisfaction: "Vương miện [estate_satisfaction|e]"
  nobles_estate_satisfaction: "[ShowEstateTypeName('nobles_estate')] [estate_satisfaction|e]"
@@ -33,7 +34,7 @@
  cossacks_estate_power: "[ShowEstateTypeName('cossacks_estate')] [estate_power|e]"
  
  BOOLEAN_MODIFIER_SOURCES: "Bạn có thể thiết lập cài đặt này ở những vị trí sau:"
- SUBJECT_TYPE_OVERLORD: "[subject_types|e] (Chúa tể)"
+ SUBJECT_TYPE_OVERLORD: "[subject_types|e] (Chúa tể)" 
  SUBJECT_TYPE_SUBJECT: "[subject_types|e] (Chủ đề)"
  IO_SPECIAL_STATUS: "[international_organizations|e] - Trạng thái đặc biệt"
  IO_LEADERS: "[international_organizations|e] - Lãnh đạo"

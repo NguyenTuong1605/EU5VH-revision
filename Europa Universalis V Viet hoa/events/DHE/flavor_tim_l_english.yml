@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_tim.1.title: "Cái chết của [target_timur.GetNameWithNoTooltip]"
  flavor_tim.1.entry: "Cái chết của Timur"
  flavor_tim.1.desc.common: "Sau một sự thăng tiến nhanh chóng và cả đời chiến tranh cùng sự cai trị bằng bàn tay sắt, [target_timur.GetName] cuối cùng đã qua đời. Khởi đầu là một thành viên nhỏ của triều đại [ShowDynastyName('borjigin_dynasty')], với ý chí mạnh mẽ và tài năng quân sự, [target_timur.GetNameWithNoTooltip] đã tạo dựng được một di sản cho phép ông đứng ngang hàng với $genghis_khan_name$ [GetCharacter('genghis_khan').GetHerselfHimself]."
@@ -87,6 +87,7 @@
  flavor_tim.11.b: "Họ có thể sử dụng nó cho các công trình của riêng mình."
  flavor_tim.11.c: "[target_character.GetNameWithNoTooltip] sẽ dẫn dắt kiến trúc mới này!"
  flavor_tim.11.c.entry: "Nhân vật chính sẽ dẫn dắt công trình kiến trúc mới này!"
+ variable_tim_allow_timurid_architecture_event_tt: "The Timurid Architectural Style is Emerging"
 
  flavor_tim.12.title: "Phát triển của $tamerlane_chess$"
  flavor_tim.12.entry: "$flavor_tim.12.title$"

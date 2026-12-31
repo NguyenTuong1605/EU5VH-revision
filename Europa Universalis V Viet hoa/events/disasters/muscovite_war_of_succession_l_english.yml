@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  muscovite_succession_war.17.title: "Chiến tranh kế vị Muscovite"
  muscovite_succession_war.17.desc: "Trong một cuộc tấn công bất ngờ, một đội quân trung thành với [pretender.GetName] tiến vào cổng [target_location.GetName] mà không gặp phải sự kháng cự nào và chiếm quyền kiểm soát các công sự của nó. Giờ đây, chúng ta phải đối mặt với thách thức chiếm lại nó trong khi chống lại các cuộc nổi loạn khác, những kẻ chắc chắn đã trở nên táo bạo hơn sau sai lầm này. \n\n[pretender.GetSheHe|U] đã tự xưng là [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName] và xử tử bất kỳ binh lính bất trung nào còn lại trong thành phố."

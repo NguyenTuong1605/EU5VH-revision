@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_kni.3.title: "Chiếc thuyền buồm lớn của [ShowLocationNameWithNoTooltip('alexandria')]"
  flavor_kni.3.entry: "Đại thuyền buồm Alexandria"
  flavor_kni.3.desc: "Hạm đội nhỏ nhưng thiện chiến của [ROOT.GetCountry.GetName] là nỗi kinh hoàng của nhiều kẻ thù [ShowReligionAdjective('muslim')] trong hàng trăm năm. Việc giữ cho vùng biển không bị cướp biển của kẻ thù xâm chiếm, cũng như bắt giữ các tàu buôn [ShowReligionAdjective('muslim')], đã giúp kho bạc trên [ROOT.GetCountry.GetCapital.GetName] luôn đầy ắp và các thủy thủ [ShowReligionAdjective('muslim')] khiếp sợ. Một trong những sự kiện nổi tiếng nhất là việc bắt giữ tàu Great Carrack từ [ShowLocationName('alexandria')] ở [GetCurrentYear], chứa đầy của cải khổng lồ."
@@ -50,6 +50,7 @@
  flavor_kni.11.entry: "$flavor_kni.11.title$"
  flavor_kni.11.desc: "Một trong những vị tướng của chúng tôi, [target_character.GetName], đã được phong tước hiệu #italic Fidei Defensor#! - Người Bảo vệ Đức tin. Có vẻ như lời thỉnh cầu long trọng của chúng tôi tới Tòa Thánh để được phong tước hiệu này đã có hiệu quả. Chúng tôi tin rằng những nỗ lực của [target_character.GetNameWithNoTooltip] để bảo vệ Kitô giáo là xuất sắc và dưới sự lãnh đạo của [target_character.GetHerHis], quân đội của [target_religion.GetName] sẽ truyền bá đức tin của chúng ta đến mọi ngóc ngách trên thế giới."
  flavor_kni.11.a: "Hoàn toàn xứng đáng!"
+ variable_knights_battles_won_tt: "The Order has Won Many Battles"
  
  #The Knights of the New World
  flavor_kni.12.title: "Hiệp sĩ Tân Thế giới"

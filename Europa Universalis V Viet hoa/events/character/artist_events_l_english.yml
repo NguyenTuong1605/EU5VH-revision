@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
  artist_events.1.title: "Các tác phẩm thần học của [target_character.GetNameWithNoTooltip]"
  artist_events.1.desc: "Nổi tiếng với kỹ năng kể chuyện [target_character.GetHerHis], [target_character.GetName] gần đây đã lấn sân sang các tác phẩm phụng vụ và thần học, đan xen giữa thần thánh với hài kịch và châm biếm. Những tác phẩm này, dù gay gắt với vị thế của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] trong xã hội chúng ta, đã tạo ra một làn sóng [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] quan tâm đến văn hóa và nghệ thuật viết. Áp lực ngày càng gia tăng, được thúc đẩy bởi những người [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] bị ảnh hưởng, nhằm loại bỏ [ROOT.GetCountry.GetGovernment.GetCourtTitle] khỏi [target_character.GetNameWithNoTooltip] nếu không chúng ta sẽ phải hứng chịu sự giận dữ của [ROOT.GetCountry.GetReligion.GetGodName]."
@@ -230,6 +230,8 @@
  artist_events.44.desc: "Luật pháp của chúng ta cai trị một cách công bằng trên khắp [ROOT.GetCountry.GetFlavorRank]. Ngay cả đối với những kẻ tìm cách phá hoại sự tiến bộ và lật đổ chúng ta, luật pháp vẫn dang rộng vòng tay nhân từ mà không hề thiên vị. \n\n Đó là trường hợp của [target_rebel.GetName] và những người ủng hộ họ. Cách tiếp cận chu đáo đối với việc bảo vệ pháp lý cho [target_character.GetName] đã giúp thuyết phục nhiều người từ bỏ khuynh hướng nổi loạn, cho chúng ta cơ hội tác động đến họ theo cách chúng ta thấy phù hợp."
  artist_events.44.a: "Người chăn chiên tốt luôn chào đón những con chiên lạc trở về."
  artist_events.44.b: "Hãy nắm bắt cơ hội và áp đặt văn hóa của chúng ta lên họ!"
+ artist_events.44.a.tt: "Every [pop|e] supporting the [target_rebel.GetName] will gain [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
+ pacify_rebel_pops_surrender_tt: "The [rebellion|e] is brought to an end and its supporters lay down their arms"
  every_supporter_pop_gains_20_satisfaction_tt: "Mỗi [pop|e] ủng hộ [target_rebel.GetName] [rebellion|e] sẽ nhận được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
 
  artist_events.45.title: "Một sự trùng hợp pháp lý dễ chịu"
@@ -276,6 +278,7 @@
  artist_events.52.a: "Đây quả thực là một hoạt động mang tính tâm linh rất cao."
  artist_events.52.b: "Đó chỉ là một cách để tạo ra những tác phẩm nghệ thuật đẹp, không hơn không kém."
 
+ 
  artist_events.53.title: "Người thầy và người học việc"
  artist_events.53.desc: "Trong bất kỳ nỗ lực nghệ thuật nào, luôn có hai người, một bậc thầy và một người học việc, và mục tiêu của người học việc là cuối cùng sẽ vượt qua bậc thầy. Vì mục đích đó, [target_apprentice.GetName] đã xuất hiện trước [ROOT.GetCountry.GetGovernment.GetCourtTitle], không hài lòng với khả năng của chính mình. [target_apprentice.GetSheHe|U] yêu cầu chúng ta cho phép [target_apprentice.GetHerHim] trở thành học trò của [target_artist.GetName], người [target_artist.GetArtistType.GetName] nổi tiếng và tài giỏi hơn nhiều. Điều đó rõ ràng sẽ giúp [target_apprentice.GetHerHim] cải thiện khả năng của mình, nhưng chắc chắn sẽ khiến [target_artist.GetNameWithNoTooltip] không thể thực hiện [target_artist.GetHerHis] các trách nhiệm khác."
  artist_events.53.a: "Cho phép [target_apprentice.GetHerHim] tham gia học việc."

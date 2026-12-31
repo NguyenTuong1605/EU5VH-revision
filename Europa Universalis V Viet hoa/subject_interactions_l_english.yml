@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  colonial_nation: "Quốc gia thuộc địa"
  colonial_nation_desc: "Một $colonial_nation$ là một [subject|e] tập trung vào việc quản lý [overseas|e] [colonies|e] thay mặt cho [overlord|e] của nó. Nó được hưởng lợi từ việc tăng [ShowModifierTypeName('global_population_capacity_modifier')] và khả năng sử dụng [ShowPopTypeName('slaves')] để làm việc trong [rgo|e], đồng thời cấp cho [overlord|e] của nó một sự gia tăng [merchant_power|e], cũng như thanh toán bằng [manpower|e] và [sailors|e] ngoài [gold|e]."
@@ -12,8 +12,10 @@
  hanseatic_member_desc: "Liên minh Hanseatic là một liên đoàn các thành phố thương mại tập trung vào phòng thủ và thương mại, đứng đầu là $HSA$. Là thành viên của Liên minh Hanseatic, quốc gia [subject|e] này được hưởng [ShowModifierTypeName('selling_efficiency')] và [ShowModifierTypeName('loyalty_to_overlord')] tăng lên, cũng như [ShowModifierTypeName('merchant_maintenance_efficiency')] giảm xuống. [overlord|e], chỉ có thể là $HSA$, được hưởng [ShowModifierTypeName('global_merchant_capacity_modifier')] tăng lên, cũng như được thanh toán dưới hình thức [manpower|e] và [sailors|e] nhưng ít hơn [gold|e] so với một [ShowSubjectTypeName('vassal')] thông thường."
  state_bank: "Ngân hàng Nhà nước"
  state_bank_desc: "Điều này [subject|e] thể hiện mối liên hệ chặt chẽ giữa chủ thể với tư cách là một công ty và [overlord|e] của nó, chỉ có thể là một quốc gia có [ShowGovernmentReformName('banking_country')] [government_reform|e]. Chúng được tăng lên [ShowModifierTypeName('diplomatic_reputation')], trong khi chúa tể bị giảm đi [ShowModifierTypeName('bank_interest')] và khả năng rút một nửa kho bạc của $state_bank$ với [ShowCountryInteractionName('siphon_income')] [country_interaction|e] thay vì số tiền bình thường."
+ familial_governor: "Familial Governor"
+ familial_governor_desc: "A governor belonging to the powerful dynasty of the overlord. Governors can have variable autonomy and might even become independent."
  secessionists: "Những người ly khai"
- secessionists_desc: "[subject|e] này có rất nhiều điểm tương đồng với [overlord|e] của nó ở hầu hết các khía cạnh quản lý và rất muốn liên kết với chúng về mặt chính trị. Do đó, chúng có thể [annexed|e] một cách tương đối dễ dàng. Chúng ngày càng [ShowModifierTypeName('loyalty_to_overlord')] và [ShowModifierTypeName('annexation_speed')] mạnh hơn."
+ secessionists_desc: "[subject|e] này có rất nhiều điểm tương đồng với [overlord|e] của nó ở hầu hết các khía cạnh quản lý và rất muốn liên kết với chúng về mặt chính trị. Do đó, chúng có thể [annexed|e] một cách tương đối dễ dàng. Chúng ngày càng [ShowModifierTypeName('loyalty_to_overlord')] và [ShowModifierTypeName('annexation_speed')] mạnh hơn." 
  trade_company: "Công ty thương mại"
  trade_company_desc: "Một $trade_company$ là một tập đoàn đầu tư, hướng đến việc thu được lợi ích tài chính cho chính nó và [overlord|e] của nó. Chúng luôn là một [ShowGovernmentTypeName('republic')] và được tăng [ShowModifierTypeName('selling_efficiency')], cũng như nghĩa vụ thanh toán tăng lên cho chủ nhân của chúng so với một [ShowSubjectTypeName('vassal')] thông thường."
  vassal: "chư hầu"
