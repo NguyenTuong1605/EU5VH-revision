@@ -400,17 +400,16 @@ A logical model should not be distorted merely to fit an early storage choice.
 
 1. Does key identity remain project_id + canonical_key across all locales, namespaces, mods, and game builds, or are there loader-specific namespaces?
 2. What is the actual EU5 loader's behavior for duplicate keys within a file and across files?
-3. Can the selected parser retain raw lexemes, comments, whitespace, escapes, BOM, and reliable source spans?
+3. Can the selected parser retain raw lexemes, comments, whitespace, escapes, BOM, and reliable file-level byte spans under the v0.3 coordinate contract?
 4. What versioned equivalence policy determines whether a lexical-only change creates a new SourceStringRevision or a new observation of the same parsed content?
-5. Resolved in v0.3: derive build provenance through EntryOccurrence → FileSnapshot; do not duplicate game_build_id on SourceObservation.
-6. What evidence is sufficient to identify a moved/renamed file or key as a continuation?
-7. Are whole-string translation revisions sufficient initially, or is segment-level alignment required?
-8. Which nested scopes, formatting tags, and control directives require a tree representation?
-9. How should dynamic icon expressions and unsupported bracket constructs be represented without false classification?
-10. Should term bindings be manually curated first, with automated suggestions later?
-11. Which review and QA conditions are mandatory before export, and who may approve exceptions?
-12. What output encoding/BOM/line-ending policy is required for Vietnamese localization files, distinct from the observed English-source convention?
-13. Which storage technology best supports the approved logical model and operational requirements?
+5. What evidence is sufficient to identify a moved/renamed file or key as a continuation?
+6. Are whole-string translation revisions sufficient initially, or is segment-level alignment required?
+7. Which nested scopes, formatting tags, and control directives require a tree representation?
+8. How should dynamic icon expressions and unsupported bracket constructs be represented without false classification?
+9. Should term bindings be manually curated first, with automated suggestions later?
+10. Which review and QA conditions are mandatory before export, and who may approve exceptions?
+11. What output encoding/BOM/line-ending policy is required for Vietnamese localization files, distinct from the observed English-source convention?
+12. Which storage technology best supports the approved logical model and operational requirements?
 
 Resolve these through evidence and design review before physical schema implementation.
 
