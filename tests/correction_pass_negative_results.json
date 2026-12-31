@@ -92,6 +92,36 @@
       "test": "test_neg_015_executable_no_assertion",
       "exit_code": 0,
       "status": "PASS"
+    },
+    {
+      "id": "NEG-016",
+      "test": "test_neg_016_source_root_mismatch",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-017",
+      "test": "test_neg_017_extra_unescaped_pair_in_middle",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-018",
+      "test": "test_neg_018_missing_closing_quote",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-019",
+      "test": "test_neg_019_extra_quote_after_close",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-020",
+      "test": "test_neg_020_multiple_quoted_values",
+      "exit_code": 0,
+      "status": "PASS"
     }
   ]
 }

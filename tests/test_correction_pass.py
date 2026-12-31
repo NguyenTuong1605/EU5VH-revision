@@ -214,6 +214,68 @@ class CorrectionPassTests(unittest.TestCase):
         result = self.assert_validator_rejects(mutate)
         self.assertTrue(result.returncode != 0)
 
+    def test_neg_016_source_root_mismatch(self):
+        with tempfile.TemporaryDirectory() as td:
+            alternate = Path(td) / "alternate"
+            alternate.mkdir()
+            (alternate / "sample.yml").write_text('\ufeffsample: "value"\n', encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, str(SCANNER_PATH), "--source-root", str(alternate)],
+                cwd=ROOT,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                text=True,
+                check=False,
+            )
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("SOURCE ROOT MISMATCH", result.stderr)
+            self.assertEqual(result.stdout.strip(), "")
+
+    def test_neg_017_extra_unescaped_pair_in_middle(self):
+        def mutate(corpus):
+            for case in corpus["cases"]:
+                if case["id"] == "QUOTE-004":
+                    case["input_pair"] = '"A valid value." -> "Một" giá trị "hợp lệ."'
+                    case["protected_tokens"] = ['\\"']
+        result = self.assert_validator_rejects(mutate)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertTrue("quote structure" in result.stderr.lower())
+
+    def test_neg_018_missing_closing_quote(self):
+        def mutate(corpus):
+            for case in corpus["cases"]:
+                if case["id"] == "QUOTE-004":
+                    case["input_pair"] = '"A valid value." -> "Một giá trị hợp lệ.'
+                    case["protected_tokens"] = ['\\"']
+        result = self.assert_validator_rejects(mutate)
+        self.assertNotEqual(result.returncode, 0)
+
+    def test_neg_019_extra_quote_after_close(self):
+        def mutate(corpus):
+            for case in corpus["cases"]:
+                if case["id"] == "QUOTE-004":
+                    case["input_pair"] = '"A valid value." -> "Một giá trị hợp lệ." extra"'
+                    case["protected_tokens"] = ['\\"']
+        result = self.assert_validator_rejects(mutate)
+        self.assertNotEqual(result.returncode, 0)
+
+    def test_neg_020_multiple_quoted_values(self):
+        def mutate(corpus):
+            for case in corpus["cases"]:
+                if case["id"] == "QUOTE-004":
+                    case["input_pair"] = '"A valid value." -> "Một" "hợp lệ"'
+                    case["protected_tokens"] = ['\\"']
+        result = self.assert_validator_rejects(mutate)
+        self.assertNotEqual(result.returncode, 0)
+
+    def test_quote_backslash_parity(self):
+        odd = validator.analyze_quote_structure(r'"He said \"yes\"."')
+        even = validator.analyze_quote_structure(r'"He said \\"yes\\"."')
+        self.assertEqual(len(odd["escaped_positions"]), 2)
+        self.assertEqual(odd["unescaped_quote_count"], 2)
+        self.assertEqual(even["unescaped_quote_count"], 4)
+        self.assertTrue(even["has_extra_quote"])
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
@@ -223,7 +285,7 @@ if __name__ == "__main__":
     result = unittest.TextTestRunner(verbosity=2).run(suite)
 
     if args.json_out:
-        negative_ids = [f"NEG-{index:03d}" for index in range(1, 16)]
+        negative_ids = [f"NEG-{index:03d}" for index in range(1, 21)]
         test_names = [
             "test_neg_001_version_marker",
             "test_neg_002_extra_manifest_file",
@@ -240,6 +302,11 @@ if __name__ == "__main__":
             "test_neg_013_mutated_protected_token",
             "test_neg_014_removed_protected_token",
             "test_neg_015_executable_no_assertion",
+            "test_neg_016_source_root_mismatch",
+            "test_neg_017_extra_unescaped_pair_in_middle",
+            "test_neg_018_missing_closing_quote",
+            "test_neg_019_extra_quote_after_close",
+            "test_neg_020_multiple_quoted_values",
         ]
         failed_test_names = {
             test.id().rsplit(".", 1)[-1]

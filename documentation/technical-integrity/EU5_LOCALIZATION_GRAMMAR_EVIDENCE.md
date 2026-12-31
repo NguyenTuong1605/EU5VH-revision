@@ -473,6 +473,12 @@ file count, byte totals, entry count, duplicate-key count, BOM/line-ending count
 literal `\\n`, escaped quotes, dollar placeholders, balanced bracket expressions,
 formatting closing markers, `#indent_newline:<N>` directives, and icons.
 
+Before scanning, the scanner reads `EU5_V1.4.10_SOURCE_MANIFEST.json`, verifies the
+declared source commit/tree and exact 584-file path/blob/size set, and requires
+`--source-root` (when supplied) to resolve to the manifest's `source_root`. Any
+source-root mismatch or integrity failure is returned as a non-zero error with no
+success JSON.
+
 The scanner deliberately does **not** claim parser or runtime conformance. Its
 bracket metric is a lexical balanced-bracket count and does not interpret the full
 EU5 function grammar. The report's historical aggregate figures should be compared

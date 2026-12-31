@@ -356,6 +356,24 @@ def main() -> int:
         return 2
 
     try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"MANIFEST READ FAILED: {exc}", file=sys.stderr)
+        return 2
+    manifest_source_root = manifest.get("source_root")
+    if not isinstance(manifest_source_root, str) or not manifest_source_root:
+        print("MANIFEST VERIFICATION FAILED: source_root is missing or invalid", file=sys.stderr)
+        return 2
+    declared_source_root = (ROOT / manifest_source_root).resolve()
+    if source_root != declared_source_root:
+        print(
+            "SOURCE ROOT MISMATCH: "
+            f"manifest source_root={declared_source_root}, selected source_root={source_root}",
+            file=sys.stderr,
+        )
+        return 2
+
+    try:
         verification = verify_manifest(ROOT, manifest_path)
     except ScannerVerificationError as exc:
         print(f"MANIFEST VERIFICATION FAILED: {exc}", file=sys.stderr)
@@ -411,7 +429,8 @@ def main() -> int:
     result = {
         "scanner_id": "EU5VH-TECH-SOURCE-SCAN-001",
         "scanner_version": "0.1",
-        "source_root": "source/",
+        "source_root": source_root.as_posix(),
+        "manifest_source_root": manifest_source_root,
         "manifest_verification": verification,
         "file_count": len(files),
         "aggregate": dict(sorted(aggregate.items())),

@@ -103,6 +103,15 @@ the fixture category is explicitly declared as a category-specific exception.
 `DUPLICATE_KEY` is the controlled exception: it executes a dedicated repeated-key
 assertion against `input_sample` and does not use protected source/target token pairs.
 
+The scanner CLI requires `--source-root` to resolve exactly to the `source_root`
+declared in `EU5_V1.4.10_SOURCE_MANIFEST.json`. A mismatched source root is rejected
+before any success report is emitted.
+
+For v0.2 `QUOTE_STRUCTURE` fixtures, validation distinguishes unescaped quotes from
+quotes escaped by an odd number of preceding backslashes. It rejects missing closers,
+extra quotes, multiple quoted values, and extra text after a closed value. This lexical
+check is fixture-corpus validation only and does not claim EU5 parser conformance.
+
 | Category | Fixture count |
 |---|---:|
 | `DOLLAR_PLACEHOLDER` | 6 |

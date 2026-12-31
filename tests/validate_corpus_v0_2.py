@@ -98,17 +98,48 @@ def split_pair(pair: str) -> tuple[str, str] | None:
     return None
 
 
-def unescaped_quote_count(value: str) -> int:
-    count = 0
-    escaped = False
-    for character in value:
-        if character == "\\" and not escaped:
-            escaped = True
+def analyze_quote_structure(value: str) -> dict[str, int | list[int] | bool]:
+    unescaped_positions: list[int] = []
+    escaped_positions: list[int] = []
+    for index, character in enumerate(value):
+        if character != '"':
             continue
-        if character == '"' and not escaped:
-            count += 1
-        escaped = False
-    return count
+        slash_count = 0
+        previous = index - 1
+        while previous >= 0 and value[previous] == "\\":
+            slash_count += 1
+            previous -= 1
+        if slash_count % 2 == 1:
+            escaped_positions.append(index)
+        else:
+            unescaped_positions.append(index)
+
+    quote_count = len(unescaped_positions)
+    has_missing_close = quote_count == 1
+    has_extra_quote = quote_count > 2
+    extra_after_close = False
+    valid_single_pair = False
+    if quote_count == 2:
+        opening, closing = unescaped_positions
+        before_open = value[:opening].strip()
+        after_close = value[closing + 1:].strip()
+        extra_after_close = bool(after_close)
+        valid_single_pair = not before_open.startswith('"') and not after_close
+
+    return {
+        "unescaped_positions": unescaped_positions,
+        "escaped_positions": escaped_positions,
+        "unescaped_quote_count": quote_count,
+        "valid_single_pair": valid_single_pair,
+        "has_missing_close": has_missing_close,
+        "has_extra_quote": has_extra_quote,
+        "extra_after_close": extra_after_close,
+    }
+
+
+def unescaped_quote_count(value: str) -> int:
+    analysis = analyze_quote_structure(value)
+    return int(analysis["unescaped_quote_count"])
 
 
 def validate_baseline(corpus_cases: list[dict[str, Any]], baseline: dict[str, Any], baseline_raw: bytes) -> None:
@@ -219,11 +250,43 @@ def validate_executable_tokens(case: dict[str, Any], is_v0_1: bool) -> None:
     require(set(expected_differences) <= set(protected), f"{case_id}: expected token differences must be declared protected tokens")
 
     if category == "QUOTE_STRUCTURE":
-        if case["expected"] == "FAIL":
-            require(unescaped_quote_count(source_text) != unescaped_quote_count(target_text), f"{case_id}: expected quote-boundary failure was not present")
+        if is_v0_1:
+            if case["expected"] == "FAIL":
+                require(
+                    unescaped_quote_count(source_text) != unescaped_quote_count(target_text),
+                    f"{case_id}: expected quote-boundary failure was not present",
+                )
+            else:
+                require(
+                    unescaped_quote_count(source_text) % 2 == 0,
+                    f"{case_id}: source sample has unbalanced quote boundaries",
+                )
+                require(
+                    unescaped_quote_count(target_text) % 2 == 0,
+                    f"{case_id}: target sample has unbalanced quote boundaries",
+                )
+        elif case["expected"] == "FAIL":
+            source_analysis = analyze_quote_structure(source_text)
+            target_analysis = analyze_quote_structure(target_text)
+            require(
+                source_analysis["valid_single_pair"] is True,
+                f"{case_id}: source quote structure is not exactly one unescaped string pair",
+            )
+            require(
+                target_analysis["valid_single_pair"] is not True,
+                f"{case_id}: target quote structure does not contain the expected boundary failure",
+            )
         else:
-            require(unescaped_quote_count(source_text) % 2 == 0, f"{case_id}: source sample has unbalanced quote boundaries")
-            require(unescaped_quote_count(target_text) % 2 == 0, f"{case_id}: target sample has unbalanced quote boundaries")
+            source_analysis = analyze_quote_structure(source_text)
+            target_analysis = analyze_quote_structure(target_text)
+            require(
+                source_analysis["valid_single_pair"] is True,
+                f"{case_id}: source quote structure is not exactly one unescaped string pair",
+            )
+            require(
+                target_analysis["valid_single_pair"] is True,
+                f"{case_id}: target quote structure is not exactly one unescaped string pair",
+            )
 
     if explicit_tokens:
         differing: set[str] = set()
