@@ -1,0 +1,398 @@
+# EU5 v1.4.10 Localization Grammar Evidence
+
+- Evidence ID: `EU5VH-GRAMMAR-EVIDENCE-001`
+- Target: Europa Universalis V v1.4.10 English source
+- Source scope: `584` `.yml` files under `source/`
+- Status: **DRAFT**
+- Relative to specification: `EU5VH-TECH-001 v0.1`
+- Corpus relationship: proposed foundation for `TEST_CORPUS v0.2`
+
+## 1. Method and confidence boundary
+
+This report is grounded in source-file inspection. It does **not** claim independent game-runtime parser conformance.
+
+- **Observed**: the exact token or structure occurs in v1.4.10 source.
+- **Inferred**: a parse rule is suggested by repeated source structure.
+- **Unverified**: only the actual EU5 parser or game runtime can decide whether the structure is legal, semantically active, or equivalent after translation.
+
+The source scan found 253,404 localization entries across 584 files. It found no duplicate key names in the same file and no key name reused across files.
+
+## 2. Key structure and version marker
+
+### Observed
+
+- The normal source declaration is `key: "value"`.
+- Keys use ASCII letters, digits, underscores, dots and hyphens. Apostrophes also occur in real keys:
+
+```text
+nick_elbow_high: "\"Elbow-High\""
+Abul'l-Hassan: "Abul'l-Hassan"
+O'nias: "O'nias"
+```
+
+Evidence:
+
+- `source/character_names_l_english.yml:2007`
+- `source/character_names_l_english.yml:7482`
+- `source/location_names/location_names_l_english.yml:19531`
+
+- The source has 253,404 entries and a UTF-8 BOM in all 584 files.
+- No numeric key/version marker such as `key:0` was found. `:0` in source strings belongs to formatting constructs such as `#indent_newline:0`, not to the key declaration.
+
+Evidence:
+
+- `source/_achievements_l_english.yml:9`
+- `source/government_l_english.yml:1410`
+
+### Duplicate-key behavior
+
+No duplicate key name was found either in one file or across the source tree. This is source evidence only; it does not establish parser behavior if a future malformed file is introduced.
+
+### Parsing implications
+
+- A safe preliminary key parser should support a leading indent, dots, underscores, hyphens and apostrophes.
+- A numeric suffix immediately after the key colon must not be assumed to exist because no v1.4.10 source example was observed.
+- Duplicate keys should remain a validator invariant and `DUPLICATE_KEY` finding.
+
+### Unverified
+
+- Whether `:0` is accepted by an EU5 localization parser in target/localized files.
+- Whether other version markers exist but are absent in this source snapshot.
+
+## 3. Quoted strings and escaping
+
+### Observed
+
+All observed key values begin and end as quoted strings on one physical source line. No unterminated key-value quote or actual source value spanning multiple physical lines was found.
+
+Escaped quotes occur in 542 occurrences across 18 files.
+
+```text
+ACHIEVEMENT_DESC_crossing_the_pillars: "Starting as Castile, ... the \"Battle of the Strait\" ..."
+nick_elbow_high: "\"Elbow-High\""
+```
+
+Evidence:
+
+- `source/_achievements_l_english.yml:290`
+- `source/character_names_l_english.yml:2007`
+- `source/casus_belli_l_english.yml:11`
+
+Literal `\n` occurs in 11,454 occurrences across 354 files.
+
+```text
+debug.0001.desc: "[SCOPE.etCharacter('recipient').GetTitledFirstName] ...\n\nI am ..."
+ONMAP_UNIT_TOOLTIP: "$NAME$ ($CONTROLLER$)\n($MORALE|Y$%)..."
+```
+
+Evidence:
+
+- `source/_debug_l_english.yml:27`
+- `source/map_markers_l_english.yml:18`
+- `source/actions_l_english.yml:472`
+
+No physical double-line quoted value was found. Ordinary apostrophes inside a value do not create quote escape sequences.
+
+### Parsing implications
+
+- Outer delimiters are physical double quotes.
+- `\"` is an escaped quote inside the value, not a new outer boundary.
+- Literal `\n` is a layout token encoded as two characters and must be compared exactly.
+- A parser should scan escaped double quotes and distinguish them from closing quotes.
+
+### Unverified
+
+- Acceptance of unescaped internal double quotes.
+- Backslash semantics for sequences other than `\"` and `\n`.
+- Whether the parser expands `\n`, strips it, or forwards it to UI text rendering.
+
+## 4. Bracket scopes, variables and function calls
+
+### Observed
+
+Simple concept scopes:
+
+```text
+[ruler|e]
+[casus_belli|e]
+[COUNTRY.GetName]
+```
+
+Evidence:
+
+- `source/actions_l_english.yml:35`
+- `source/casus_belli_l_english.yml:157`
+- `source/effects_l_english.yml:32`
+
+Nested scope chains:
+
+```text
+[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]
+[SCOPE.sCharacter('recipient').GetName]
+[TARGET_COUNTRY.GetCulture.GetName]
+```
+
+Evidence:
+
+- `source/events/government/societal_values_l_english.yml:896`
+- `source/character_interactions_l_english.yml:43`
+- `source/diplomacy_l_english.yml:215`
+
+Function calls with a single quoted argument:
+
+```text
+[ShowSituationName('war_of_religions')]
+[GetCountry('MNG').GetName]
+[SCOPE.sCharacter('recipient').GetName]
+```
+
+Evidence:
+
+- `source/_achievements_l_english.yml:141`
+- `source/_achievements_l_english.yml:157`
+- `source/character_interactions_l_english.yml:43`
+
+Function calls with multiple arguments and nested values:
+
+```text
+[GetDefine('NDiplomacy', 'TRUST_CHANGE_BREAK_TRUCE_IN_RANGE')|R]
+[ShowModifierTypeNameWithBreakdown('reject_subjugation_reasons', TARGET_COUNTRY.GetCountry)]
+[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]
+[ShowTriggerConditions('flavor_swi_999_trigger', PlayerScope.Self)]
+[(int32)12]
+```
+
+Evidence:
+
+- `source/declare_war_l_english.yml:34`
+- `source/diplomacy_l_english.yml:928`
+- `source/_debug_l_english.yml:27`
+- `source/laws_and_policies_l_english.yml:2189`
+- `source/parliament_l_english.yml:92`
+
+Some functions use a parenthesized value as a single argument, for example `(bool)yes`, `(int32)12`, `(CFixedPoint)-1.0`.
+
+Evidence:
+
+- `source/trade_orders_l_english.yml:306`
+- `source/parliament_l_english.yml:92`
+- `source/interfaces_l_english.yml:294`
+
+Bracketed values may include modifiers after `|`, for example `[EconomyView.GetAllExpense|2+=]`.
+
+Evidence:
+
+- `source/interfaces_l_english.yml:1251`
+
+### Parsing implications
+
+- Bracket contents must not be split on every dot or comma.
+- Single quotes are arguments inside a bracketed expression, not outer string delimiters.
+- Nested function calls and scope chains require a bracket-depth-aware parser.
+- Exact token identity includes case, punctuation, argument order and modifiers.
+
+### Unverified
+
+- Complete function grammar and permitted argument types.
+- Whether every syntactically plausible bracket expression is runtime-valid.
+- Whether some nested expressions contain parser-specific operators absent from this source.
+
+## 5. Dollar placeholders
+
+### Observed
+
+48,027 dollar-placeholder occurrences appear across 382 files.
+
+Plain placeholders:
+
+```text
+$NAME$
+$ACTOR$
+$BREAKDOWN$
+```
+
+Placeholder modifiers:
+
+```text
+$AMOUNT|Y$
+$VAL|<+=2$
+$VALUE|0=+/%$
+$VAL|+-2=$
+$SCORE|2+=$
+$AMOUNT|2Y$
+```
+
+Evidence:
+
+- `source/effects_l_english.yml:46`
+- `source/economy_l_english.yml:109`
+- `source/opinions_l_english.yml:48`
+- `source/effects_l_english.yml:1120`
+- `source/effects_l_english.yml:2135`
+
+Adjacent placeholders and placeholders followed by icons occur:
+
+```text
+$VAL|0Y$$ICON$
+$BULLET$$PERC|2%$
+$NAME$ $CONTROLLER$
+```
+
+Evidence:
+
+- `source/government_l_english.yml:514`
+- `source/interfaces_l_english.yml:93`
+- `source/map_markers_l_english.yml:18`
+
+A placeholder can be embedded in formatting and tooltip parameters:
+
+```text
+#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!
+```
+
+Evidence:
+
+- `source/economy_l_english.yml:113`
+
+### Parsing implications
+
+- Preserve the complete identifier and modifier text exactly.
+- Do not split only on `|` without preserving the closing `$`.
+- Adjacent `$...$$...$` sequences must remain separate tokens.
+
+### Unverified
+
+- Runtime semantics of every modifier combination.
+- Whether modifiers may contain every observed character in arbitrary combinations.
+
+## 6. Formatting tags
+
+### Observed
+
+The source uses 8,389 closing `#!` markers across 273 files.
+
+Simple and named tags:
+
+```text
+#G 5#!
+#Y Regional Culture#! 
+#italic Saṃgha#! 
+#T [great_power_points|E]#! 
+#L one or more blockers#! 
+```
+
+Evidence:
+
+- `source/actions_l_english.yml:9`
+- `source/actions_l_english.yml:935`
+- `source/estate_l_english.yml:414`
+- `source/diplomacy_l_english.yml:102`
+- `source/government_l_english.yml:456`
+
+Parameterized tags:
+
+```text
+#indent_newline:3
+#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#! 
+#TOOLTIP:SPYNETWORK_FOG,[GetDefine(...)],X $VALUE$#! 
+```
+
+Evidence:
+
+- `source/interfaces_l_english.yml:140`
+- `source/economy_l_english.yml:113`
+- `source/diplomacy_l_english.yml:3287`
+
+Nested tags occur:
+
+```text
+#TOOLTIP:$BREAKDOWN_TAG$ #L $VAL|+=0$#! #!
+#V $NAME$: #TOOLTIP:$BREAKDOWN_TAG$ #L Subject Opinion Modifiers#!#! 
+#G #italic Low Risk[SelectLocalization(...)]#!#! 
+```
+
+Evidence:
+
+- `source/diplomacy_l_english.yml:93`
+- `source/opinions_l_english.yml:96`
+- `source/economy_l_english.yml:479`
+
+### Parsing implications
+
+- `#!` is an observed closing marker.
+- A tag may be named, parameterized or nested.
+- Visible text inside a tag may be translated without changing the tag identifier.
+
+### Unverified
+
+- Complete allowed tag registry and nesting semantics.
+- Runtime rendering of malformed or unbalanced tags.
+
+## 7. Icons
+
+### Observed
+
+4,030 icon occurrences appear across 59 files. The normal form is `@identifier!`.
+
+```text
+$GOLD|0$@gold!
+@trigger_no!
+[TRADE.GetGoods.GetIcon]
+[$ICON$_i]
+```
+
+Evidence:
+
+- `source/actions_l_english.yml:92`
+- `source/actions_l_english.yml:146`
+- `source/economy_l_english.yml:115`
+- `source/economy_l_english.yml:156`
+
+### Parsing implications
+
+- Preserve the identifier and both `@` and `!` exactly.
+- Icon variables may combine with a placeholder inside bracketed icon syntax such as `[$ICON$_i]`.
+
+### Unverified
+
+- Whether additional icon delimiters or dynamic icon forms exist in loaded scripts outside localization.
+
+## 8. Encoding and file-level structure
+
+### Observed
+
+- All 584 source files have UTF-8 BOM.
+- No CRLF-only files were found; source files use LF.
+- No physical multiline key value was found.
+- No source key names were duplicated.
+
+### Parsing implications
+
+- UTF-8 BOM handling is required for each source file.
+- The parser should support LF and should not normalize evidence before hashing.
+- Duplicate-key checks need to account for comments and header declarations, not merely raw colon matches.
+
+### Unverified
+
+- Translations may use a different encoding or line-ending convention.
+- The actual EU5 loader behavior for BOM, CRLF and BOM removal.
+
+## 9. Source coverage summary
+
+| Construct | Repeated source evidence | Unverified parser behavior |
+|---|---:|---|
+| Localization key | 253,404 entries | numeric key marker and duplicate-key runtime handling |
+| BOM | 584 files | loader normalization behavior |
+| `\n` | 11,454 occurrences / 354 files | exact UI expansion behavior |
+| Escaped quote `\"` | 542 occurrences / 18 files | parser acceptance of malformed quote boundaries |
+| Bracketed scopes/functions | 123,958 occurrences / 475 files | complete function grammar |
+| Dollar placeholders | 48,027 occurrences / 382 files | complete modifier semantics |
+| Formatting closing markers `#!` | 8,389 occurrences / 273 files | complete tag registry and nesting |
+| Icons | 4,030 occurrences / 59 files | dynamic icon edge cases |
+
+## 10. Recommended grammar evidence use
+
+- Preserve v0.1 fixtures unchanged.
+- Add real-source positive cases for key, BOM, escapes, literal newline, nested scopes, modifier tokens, nested tags and icons.
+- Add negative fixtures only for clear local invariants such as missing quotes, missing closing markers or changed exact tokens.
+- Use `REVIEW_REQUIRED` for numeric key markers, cross-line values, parser-specific duplicate behavior and any nesting rule not independently parsed.
