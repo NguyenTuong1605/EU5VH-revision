@@ -433,3 +433,27 @@ Evidence:
 - Add real-source positive cases for key, BOM, escapes, literal newline, nested scopes, modifier tokens, nested tags and icons.
 - Add negative fixtures only for clear local invariants such as missing quotes, missing closing markers or changed exact tokens.
 - Use `REVIEW_REQUIRED` for numeric key markers, cross-line values, parser-specific duplicate behavior and any nesting rule not independently parsed.
+
+
+## 11. Source snapshot provenance and reproducibility boundary
+
+The source inventory used for this evidence report is now pinned by
+`EU5_V1.4.10_SOURCE_MANIFEST.json`.
+
+- Repository: `NguyenTuong1605/EU5VH-revision`
+- Source commit: `f00d85d3c54c3f138d0034020319c7b53dc58815`
+- Git tree: `e773aec22190b5e53a95ce136fb4d01e1f630e1b`
+- Inventory rule: every tracked `.yml` blob under `source/` in that commit
+- Inventory: 584 files; 22,075,727 bytes
+- Each manifest row records its repository-relative path, Git blob SHA-1, and byte size.
+
+The manifest pins which source files were surveyed and allows a reviewer to
+verify each exact Git blob. A Git blob SHA-1 is Git object identity, not a
+standalone SHA-256 digest.
+
+**Reproducibility limitation:** the manifest does not reproduce the aggregate
+lexical counts in Sections 1–9. The scanner or exact commands used to derive
+those counts are not included in this PR. Accordingly, the file inventory and
+source examples are pinned evidence; aggregate counts remain reported survey
+results pending a reproducible scanner or independent rerun. This document
+does not claim independent parser/runtime conformance.
