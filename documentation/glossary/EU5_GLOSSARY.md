@@ -36,24 +36,19 @@ This register records provisional translations only. Definitions and contextual 
 | English term | Vietnamese proposal | Status | Note |
 |---|---|---|---|
 | Subject | Quốc gia phụ thuộc | Draft | Umbrella concept: any Country subordinate to an Overlord. “Chư hầu” may be too narrow as a universal rendering. |
-
-| English term | Vietnamese proposal | Status | Note |
-|---|---|---|---|
 | Vassal | — | Pending Review | No first-class Vassal concept was established in the inspected game-concept file; do not use as a synonym for Subject by default. |
 | Tributary | — | Pending Review | No first-class Tributary concept was established in the inspected game-concept file; verify actual subject-type occurrences before proposing a canonical rendering. |
-| Personal Union | Liên minh cá nhân | Draft | Verify EU5's exact mechanic and established series terminology. |
+| Personal Union | Liên minh cá nhân | Pending Review | Concept label is present, but detailed mechanic and succession context have not yet been inspected. |
 | Annexation | Sáp nhập | Draft | Distinguish from Integration where the mechanics differ. |
 | Integration | Hợp nhất | Draft | Administrative incorporation of a conquered Location into its owner's apparatus; explicitly distinct from Annexation. Review Vietnamese wording before approval. |
+
+| Peasants (Pop Type) | Nông dân | Draft | Pop type in pops_l_english.yml; do not confuse with the Peasants Estate, whose displayed name is Commoners. |
 
 ## Military
 
 | English term | Vietnamese proposal | Status | Note |
 |---|---|---|---|
-| Peasants (Pop Type) | Nông dân | Draft | Pop type in pops_l_english.yml; do not confuse with the Peasants Estate, whose displayed name is Commoners. |
-
-| English term | Vietnamese proposal | Status | Note |
-|---|---|---|---|
-| Levy | Quân trưng tập | Draft | Verify whether it refers to troops, the act of raising troops, or a levy obligation. |
+| Levy | Quân trưng tập | Draft | A military unit raised by a Pop when called; Army Levy and Navy Levy are distinct forms. |
 | Standing Army | Quân thường trực | Pending Review | Appears descriptively in the Manpower explanation; inspect exact usage and distinguish from regular regiments. |
 
 ## Geography and administration

@@ -16,7 +16,7 @@ POP_POPS,POP_POPS_001,Pops,Nhóm dân cư,population,A Pop is a group of people 
 POP_POPULATION,POP_POPULATION_001,Population,Dân số,population,,,,,,1.4.10,Draft
 DIP_VASSAL,DIP_VASSAL_001,Vassal,,diplomacy,No first-class concept confirmed in inspected game-concept file; review occurrences.,,,,1.4.10,Pending Review
 DIP_TRIBUTARY,DIP_TRIBUTARY_001,Tributary,,diplomacy,No first-class concept confirmed in inspected game-concept file; review occurrences.,,,,1.4.10,Pending Review
-DIP_PERSONAL_UNION,DIP_PERSONAL_UNION_001,Personal Union,Liên minh cá nhân,diplomacy,Verify exact EU5 mechanic.,,,,,"1.4.10",Draft
+DIP_PERSONAL_UNION,DIP_PERSONAL_UNION_001,Personal Union,Liên minh cá nhân,diplomacy,Mechanic definition requires further review.,,,,game_concept_personal_union,1.4.10,Pending Review
 DIP_ANNEXATION,DIP_ANNEXATION_001,Annexation,Sáp nhập,diplomacy,Distinguish from Integration if mechanics differ.,,,,,"1.4.10",Draft
 DIP_INTEGRATION,DIP_INTEGRATION_001,Integration,Hợp nhất,diplomacy,Provisional distinction from Annexation; verify source context.,,,,,"1.4.10",Draft
 MIL_LEVY,MIL_LEVY_001,Levy,Quân trưng tập,military,Verify whether term means troops, the act, or an obligation.,,,,,"1.4.10",Draft

@@ -23,3 +23,5 @@ All entries are chronological. Do not rewrite history to conceal earlier termino
 - Identified a material distinction: the Peasants Estate is displayed as “Commoners”, while “Peasants” is a Pop Type. Commoners is now Pending Review; Peasants remains a separate Pop Type proposal.
 - Reclassified State, Vassal, Tributary, and Standing Army for further review. No entries were promoted to Approved.
 - No game localization files were modified.
+
+- Corrected the register layout and aligned Personal Union to Pending Review because its concept label was found but its detailed mechanics were not validated.
