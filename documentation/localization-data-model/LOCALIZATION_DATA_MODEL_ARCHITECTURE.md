@@ -2,7 +2,7 @@
 
 - **Document ID:** EU5VH-LDM-001
 - **Version:** 0.1
-- **Status:** DRAFT
+- **Status:** APPROVED
 - **Owner:** Project Owner
 - **Applies to:** `NguyenTuong1605/EU5VH-revision`
 - **Depends on:** EU5VH-GOV-001 v0.1 (APPROVED); EU5VH-TECH-001 v0.1 (APPROVED)
@@ -235,6 +235,7 @@ The complete terminology list is normative across all Foundation documents.
 
 | Version | Date | Status | Change |
 |---|---|---|---|
+| 0.1 | 2026-12-31 | APPROVED | Project Owner approved Foundation v0.1. |
 | 0.1 | 2026-12-31 | DRAFT | Initial storage-neutral architecture foundation. |
 | 0.1 | 2026-12-31 | DRAFT | Final editorial correction: aligned the shared manifest-lifecycle vocabulary with the governed Withdrawn state. |
 | 0.1 | 2026-12-31 | DRAFT | Final semantic correction: aligned Dataset identity treatment with the explicit Project-level rule and evidence threshold. |
