@@ -1,0 +1,7 @@
+﻿l_english: 
+ mayan_events.1.title: "Sự Khởi Đầu của một K'atun mới"
+ mayan_events.1.desc: "Sau hai mươi năm, một K'atun mới bắt đầu trong Chu kỳ dài của dân tộc chúng ta.\n\nLà những người lãnh đạo của [ROOT.GetCountry.GetLongName] chúng ta có bổn phận tổ chức một lễ hội tráng lệ để tôn vinh [ROOT.GetCountry.GetReligion.GetGodName] và đánh dấu sự khởi đầu của một chu kỳ mới trong đời sống văn hóa của chúng ta. Dân tộc chúng ta kỳ vọng chúng ta sẽ tổ chức một lễ hội thật hoành tráng và xa hoa đến mức nó sẽ được nhớ mãi trong nhiều năm tới.\n\nĐó là lý do tại sao chúng ta đã chuẩn bị kỹ lưỡng trong nhiều năm và đã đến lúc chúng ta tận dụng tất cả những gì đã chuẩn bị."
+ mayan_events.1.a: "Ca ngợi [ROOT.GetCountry.GetReligion.GetGodName]."
+ mayan_events.1.b: "Hãy nhanh chóng hoàn tất những chi tiết cuối cùng!"
+ mayan_events.1.c: "Chúng tôi đã chuẩn bị sẵn sàng."
+ mayan_events.1.d: "Người dân sẽ thất vọng."

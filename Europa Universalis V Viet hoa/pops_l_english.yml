@@ -1,0 +1,56 @@
+﻿l_english: 
+ nobles: "Quý tộc"
+ clergy: "Giáo sĩ"
+ burghers: "Thị dân"
+ laborers: "Công nhân"
+ soldiers: "Những người lính"
+ peasants: "Nông dân"
+ slaves: "Nô lệ"
+ tribesmen: "Người bộ lạc"
+ #
+ nobles_desc: "Đây là những người giàu có và quyền lực, với dòng dõi không thể nghi ngờ. Đây là [pops|e] cung cấp [characters|e] chính để dẫn dắt [country|e]."
+ clergy_desc: "Các nhà lãnh đạo tinh thần của chúng ta [country|e], tức là giáo sĩ [pops|e], tạo thành nhóm người duy trì các truyền thống tôn giáo của chúng ta và giáo dục người dân về những bí ẩn của đức tin."
+ burghers_desc: "Đây là những người đại diện cho tầng lớp thương gia của [country|e], kinh tế và tài chính là lĩnh vực thống trị của họ. Họ chủ yếu sinh sống ở [towns_and_cities|e], nơi họ thúc đẩy sự giàu có bằng [buildings|e] sản xuất."
+ peasants_desc: "Đây là những người dân thường mà chúng ta cai trị. Hầu hết họ sống bằng nghề nông tự cung tự cấp hoặc ở các làng mạc của chúng ta."
+ slaves_desc: "Đây là những người bị tước đoạt quyền lợi, làm việc thu gom [raw_materials|e] hoặc tại [plantations|e] cho chủ nhân của họ, bị đối xử như hàng hóa do xuất thân hoặc do mua bán [markets|e]."
+ tribesmen_desc: "Đây là những cộng đồng sinh sống tại [rural_locations|e], tự cung tự cấp bằng nghề nông, chăn nuôi hoặc săn bắn hái lượm, và chúng ta khó có thể cai trị họ vì họ duy trì cấu trúc và tổ chức xã hội riêng biệt của mình."
+ laborers_desc: "Đây là những người làm công việc lao động chân tay trong [towns_and_cities|e] và [rural_locations|e] của chúng ta. Họ canh tác đất đai để tạo ra, thu hoạch và gom góp [raw_materials|e] là xương sống của đất nước, hoặc làm công nhân lao động phổ thông trong các nhà máy."
+ soldiers_desc: "Đây là những người dân thường cung cấp [manpower|e] cho [armies|e] và [garrisons|e] của chúng ta cũng như [sailors|e] cho [navies|e] của chúng ta."
+
+ 
+ #
+ nobles_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('nobles')]"
+ clergy_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('clergy')]"
+ burghers_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('burghers')]"
+ laborers_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('laborers')]"
+ soldiers_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('soldiers')]"
+ peasants_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('peasants')]"
+ slaves_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('slaves')]"
+ tribesmen_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('tribesmen')]"
+ 
+ 
+ nobles_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('nobles')]"
+ clergy_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('clergy')]"
+ burghers_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('burghers')]"
+ laborers_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('laborers')]"
+ soldiers_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('soldiers')]"
+ peasants_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('peasants')]"
+ slaves_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('slaves')]"
+ tribesmen_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('tribesmen')]"
+ 
+ 
+ 
+ 
+ #
+ POP_TYPE_BELONGS_TO: "Là một phần của [ESTATE.GetName] [estate|e]"
+ POP_TYPE_FOOD: "Mỗi #Y 1.000#! [pops|e] ăn $VAL|2Y$ [food|e] mỗi tháng."
+ POP_TYPE_UPPER_CLASS: "Là [upper_class|e]."
+ POP_TYPE_LOWER_CLASS: "Là [lower_class|e]."
+ POP_TYPE_COUNTS_TOWARDS_MARKET_LANGUAGE: "Tính vào [market_language|e]"
+ POP_TYPE_CAN_BE_PROMOTED: "Có thể được nâng cấp từ $INFO$ nếu [location|e] có thể hỗ trợ nhiều hơn loại này."
+ POP_TYPE_PROMOTE_TO: "Có thể được nâng cấp lên $INFO$ nếu [location|e] có thể hỗ trợ nhiều loại hơn."
+ POP_TYPE_SCALE_FOR_ASS_CON_PRO: "[assimilates|e] và [converts|e] ở tốc độ $VAL|2%V$."
+ POP_TYPE_SCALE_FOR_PROMOTE_PRO: "[promotes|e] với tốc độ $VAL|2%V$."
+ POP_TYPE_SCALE_FOR_MIGRATE_PRO: "[migrates|e] với tốc độ $VAL|2%V$."
+ POP_TYPE_SCALE_FOR_PROMOTE_PRO_BY_TYPE: "[POP_TYPE.GetName] [promote|e] ở tốc độ $SPEED|2%V$.\n"
+ 

@@ -1,0 +1,90 @@
+﻿l_english: 
+
+ #Jurchen Confederation Events
+
+  jurchen_confederation_events.1.title: "Thời thế đang thay đổi"
+  jurchen_confederation_events.1.desc: "Cách đây không lâu, tổ tiên chúng ta, và cha ông họ trước đó, đã săn bắn và nuôi sống người dân bằng ngựa, chiến đấu với kẻ thù và sống một cuộc sống tự do. Giờ đây, những sứ giả từ [target_jc_leader.GetName] muốn triệt tiêu chúng ta, làm cùn đi sự sắc bén của chúng ta và xóa bỏ những truyền thống đáng tự hào của chúng ta với tư cách là những lãnh chúa bộ lạc trên vùng đất của mình. Họ khăng khăng rằng việc chấp nhận lối sống của những người hàng xóm phía Nam là cách đúng đắn, đồng thời xóa bỏ bản sắc của chúng ta trong quá trình đó."
+  jurchen_confederation_events.1.a: "Hãy thôi kiêu ngạo đi và lắng nghe, họ nói đúng đấy!"
+  jurchen_confederation_events.1.b: "Hí! Đi đi!"
+
+  jurchen_confederation_events.2.title: "Một bậc thầy cưỡi ngựa xứng đáng"
+  jurchen_confederation_events.2.desc: "Không nhiều người đã thể hiện xuất sắc trên lưng ngựa như [target_character.GetName]. Kỹ năng bắn cung [target_character.GetHerHis|U] đã giúp chúng ta giành được nhiều chiến thắng trong các cuộc thi danh giá, chứng minh năng lực chiến trường của chúng ta trước những người hàng xóm hiếu chiến. Tuy nhiên, các cố vấn của chúng ta trên khắp [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã ca ngợi rằng [target_character.GetHeSheFormal] sẽ là một món quà ngoại giao tuyệt vời dành cho các nhà lãnh đạo của Liên minh chúng ta ở [target_jc_leader.GetName]."
+  jurchen_confederation_events.2.a: "Bah! Nhà của [target_character.GetShortNameWithNoTooltip] ở đây!"
+  jurchen_confederation_events.2.b: "Rất tốt, chúng ta hãy hy vọng họ chấp nhận [target_character.GetHerHim]..."
+
+  jurchen_confederation_events.3.title: "Một món quà từ [target_member.GetNameWithNoTooltip]"
+  jurchen_confederation_events.3.desc: "Các sứ giả từ các thành viên liên minh của chúng ta ở [target_member.GetName] đã đến mang theo quà để kết bạn với người dân của chúng ta. Trong số đó, có một người khỏe mạnh, được cho là đã giành chiến thắng trong nhiều giải đấu bắn cung và cưỡi ngựa trên khắp vùng đất quê nhà. [target_character.GetShortName] rất háo hức bắt đầu một cuộc phiêu lưu mới ở một triều đình mới và đang mong chờ lễ giới thiệu của [target_character.GetHerHis]."
+  jurchen_confederation_events.3.a: "[target_character.GetSheHe|U] sẽ là một sự bổ sung tuyệt vời cho đội ngũ của chúng ta, chào mừng!"
+  jurchen_confederation_events.3.b: "Cút đi, tên ăn mày bẩn thỉu!"
+
+  jurchen_confederation_events.4.title: "Nền tảng của xã hội chúng ta"
+  jurchen_confederation_events.4.desc: "Dân tộc chúng ta đã sống sót qua hàng trăm năm hỗn loạn. Chiến tranh, nạn đói và những kẻ chinh phục tham lam đã không thể dập tắt ngọn lửa rực cháy trong trái tim chúng ta. Tuy nhiên, sự cạnh tranh gần đây với [target_jurchen_country_2.GetName] đã bắt đầu trở thành một vấn đề khá phiền toái. Kỵ binh của họ thường xuyên vượt qua biên giới của chúng ta, cưỡi ngựa đến tận những cánh đồng của chúng ta chỉ để bị cáo buộc là cướp bóc mùa màng, gây nguy hiểm cho người dân của chúng ta. Hành vi này không thể được dung thứ, và cũng không thể được chấp nhận!"
+  jurchen_confederation_events.4.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+  jurchen_confederation_events.4.b: "Hãy lập tức chuyển khiếu nại này lên lãnh đạo liên đoàn của chúng ta!"
+
+  jurchen_confederation_events.5.title: "Sự cạnh tranh giữa [target_jurchen_country_1.GetNameWithNoTooltip] và [target_jurchen_country_2.GetNameWithNoTooltip]"
+  jurchen_confederation_events.5.desc: "Không có gì đáng xấu hổ khi có tính khí nóng nảy, vào những ngày khác, đó sẽ là một phẩm chất được người dân chúng ta tán thưởng. Tuy nhiên, sự cạnh tranh gần đây giữa các thủ lĩnh của [target_jurchen_country_1.GetName] và [target_jurchen_country_2.GetName] đang leo thang nguy hiểm đến mức có thể dẫn đến chiến tranh toàn diện. Theo lời đồn, các đội tuần tra của họ thường đi lạc và sau đó cướp phá mùa màng của nhau. Họ đã quên mất ai là người bắt đầu chuyện này và đã tìm đến chúng ta để nhờ giúp đỡ giải quyết tranh chấp."
+  jurchen_confederation_events.5.a: "Quyết định ủng hộ [target_jurchen_country_1.GetNameWithNoTooltip]."
+  jurchen_confederation_events.5.b: "Người dân [target_jurchen_country_2.GetNameWithNoTooltip] nói đúng!"
+  jurchen_confederation_events.5.c: "Sao cả hai người không từ bỏ những thói quen thiếu văn minh của mình đi?"
+
+  jurchen_confederation_events.6.title: "Những rắc rối của một xã hội văn minh"
+  jurchen_confederation_events.6.desc: "Chuyện gì đã xảy ra với dân tộc chúng ta? Chúng ta từng tự do, hoang dã, yêu thiên nhiên và cuộc sống. Tổ tiên chúng ta nổi tiếng với kỹ năng săn bắt và cưỡi ngựa khi họ giương cao lá cờ Jīn khắp $china$, chinh phục vô số người dưới gót chân mình.\n\nNgày nay, tất cả những gì chúng ta làm là lo lắng về ngân sách, cân đối tài chính, nghĩa vụ đối với liên minh và nghi thức triều đình. Chuyện gì đã xảy ra với những chiến binh từng kiêu hãnh của chúng ta?"
+  jurchen_confederation_events.6.a: "Than ôi, đây là cuộc sống của chúng ta bây giờ..."
+  jurchen_confederation_events.6.b: "Chúng ta phải chống lại và bảo vệ những truyền thống của mình!"
+
+  jurchen_confederation_events.7.title: "Các chiến binh của chúng ta đang cố gắng đọc sách."
+  jurchen_confederation_events.7.desc: "Những nỗ lực tập trung hóa xã hội và áp dụng lối sống của các nước láng giềng phía Nam đã mang lại kết quả. Nhiều chiến binh của chúng ta đã tìm đọc những cuốn sách dày cộp để học kinh thánh và thích nghi với thời đại mới. Tuy nhiên, nhiều cá nhân ở vị trí cao hơn vẫn khăng khăng giữ gìn những lối sống cũ..."
+  jurchen_confederation_events.7.a: "Có lẽ chúng cần được khoan thêm!"
+  jurchen_confederation_events.7.b: "Đọc sách là tương lai."
+
+  jurchen_confederation_events.8.title: "Những Yêu Cầu Của Nhân Dân"
+  jurchen_confederation_events.8.desc: "Người dân chúng ta luôn khao khát được tiếp cận với hàng hóa từ nước ngoài. Những mặt hàng quý hiếm và hàng hóa ngoại lai luôn thu hút người dân chúng ta. Nhiều người trong chính quyền ủng hộ ý tưởng thúc đẩy buôn bán những mặt hàng gần gũi nhất với phong tục tập quán của bộ lạc, nhấn mạnh lập trường bảo hộ chống lại những biến đổi của thời cuộc. Tuy nhiên, có lẽ nên xem xét những tiếng nói ủng hộ cách tiếp cận cởi mở hơn đối với tương lai..."
+  jurchen_confederation_events.8.a: "Chúng tôi là những chiến binh kiêu hãnh, chúng tôi cần ngựa và đồ da!"
+  jurchen_confederation_events.8.b: "Chúng ta đừng né tránh việc đón nhận tương lai!"
+
+  jurchen_confederation_events.9.title: "Một bài học về cuộc sống"
+  jurchen_confederation_events.9.desc: "Ít người cưỡi ngựa nào của chúng ta thành thạo nghệ thuật phi nước đại với tốc độ chóng mặt mà vẫn giữ được sự uyển chuyển. Vì vậy, không có gì đáng ngạc nhiên khi [target_heir.GetName] lại một lần nữa ngã khỏi ngựa của [target_heir.GetHerHis]. Vết thương không nguy hiểm đến tính mạng, mặc dù [ROOT.GetCountry.GetGovernment.GetHeirTitle] yêu quý của chúng ta hiện đang được chăm sóc y tế khẩn cấp. Điều đáng chú ý là con ngựa của [target_heir.GetShortNameWithNoTooltip] đã không rời khỏi bên cạnh chủ nhân của nó. Những người chứng kiến vụ tai nạn cho biết con ngựa thậm chí còn cố gắng che chắn cho người cưỡi, làm giảm bớt tác động của cú ngã..."
+  jurchen_confederation_events.9.a: "Đó là một con ngựa tuyệt vời!"
+  jurchen_confederation_events.9.b: "Haha, cú ngã đó chắc hẳn trông buồn cười lắm!"
+
+  jurchen_confederation_events.10.title: "Một cuộc ẩu đả vượt quá giới hạn"
+  jurchen_confederation_events.10.desc: "Tính nóng nảy và khí thế hung hăng không phải là điều xa lạ với người dân chúng ta. Nhiều cuộc ẩu đả dữ dội đã diễn ra trong các quán rượu với vô số rượu chè và những cuộc ăn chơi trác táng. Tuy nhiên, một cuộc tranh cãi gần đây giữa các thủ lĩnh quyền lực ở [target_capital.GetName] đã vượt khỏi tầm kiểm soát. Lửa đã thiêu rụi một phần lớn khu vực và không khí tràn ngập một hỗn hợp hôi thối của tiếng la hét, lửa và máu, với những cuộc tranh cãi leo thang thành chiến tranh công khai vì danh dự của các gia tộc đối địch..."
+  jurchen_confederation_events.10.a: "Đây là dấu hiệu của sự lãnh đạo yếu kém, thật không may..."
+  jurchen_confederation_events.10.b: "Chúng tôi sẽ chịu trách nhiệm về thiệt hại, đây quả là một màn thể hiện sức mạnh tuyệt vời!"
+
+  jurchen_confederation_events.11.title: "Thế hệ tiếp theo"
+  jurchen_confederation_events.11.desc: "Các học giả và cố vấn của chúng tôi đã tỉ mỉ sắp xếp các kế hoạch tương lai cho thế hệ chiến binh và nhân viên tiếp theo của quốc gia vĩ đại của chúng ta. Trong khi [ROOT.GetCountry.GetGovernment.GetCabinetTitle] và các bộ trưởng của chúng tôi ủng hộ sự phát triển của nền văn hóa, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] kiên quyết ủng hộ ý tưởng về một quân đội hoàn hảo."
+  jurchen_confederation_events.11.a: "Chúng ta sẽ gìn giữ văn hóa của mình."
+  jurchen_confederation_events.11.b: "Một dân tộc mà không có một đội quân đúng nghĩa thì còn là gì?"
+
+  jurchen_confederation_events.12.title: "Kháng cự với những phương pháp mới"
+  jurchen_confederation_events.12.desc: "Ai cũng biết rằng những nỗ lực hệ thống hóa luật pháp trên toàn liên bang của chúng ta đã tạo ra kẻ thù và gián điệp ở khắp mọi nơi. Cho dù đó là những kẻ tiếm quyền hay đối thủ, những kẻ muốn hãm hại chúng ta đều âm mưu sau cánh cửa đóng kín, lên kế hoạch cho sự sụp đổ của chúng ta. Gần đây, đa số các cố vấn của chúng ta đã lên tiếng, đưa ra tối hậu thư. Họ yêu cầu chúng ta phải dừng ngay lập tức các nỗ lực tập trung hóa, đe dọa sẽ gây ra nổi loạn và bất ổn nếu chúng ta tiếp tục..."
+  jurchen_confederation_events.12.a: "Đúng vậy, chúng ta đều là những tay đua mạo hiểm trong máu..."
+  jurchen_confederation_events.12.b: "Chúng ta sẽ không bị đe dọa bởi những điều nhỏ nhặt!"
+  jurchen_sinicization_tt: "Kể từ nay, việc thông qua bất kỳ đạo luật nào trong Liên minh #G của chúng ta#! trong suốt thời gian trị vì còn lại của [target_ruler.GetName] sẽ phải chịu #R -10#! [stability|e] và #R -10#! [tribal_cohesion|e]"
+
+  jurchen_confederation_events.13.title: "Hãy quan sát những người xung quanh bạn."
+  jurchen_confederation_events.13.desc: "Ai cũng biết rằng những người hàng xóm phía Nam của chúng ta nắm giữ rất nhiều kiến thức quý giá được cất giấu trong các cuốn sách và thư viện trên khắp lãnh thổ rộng lớn của họ. Ý tưởng thiết lập một kênh liên lạc để nghiên cứu lối sống của họ là một ý tưởng hấp dẫn nhưng cũng gây ra nhiều tranh cãi..."
+  jurchen_confederation_events.13.a: "Việc truyền bá kiến thức là ưu tiên hàng đầu."
+  jurchen_confederation_events.13.b: "Chúng ta không thể mạo hiểm làm mất lòng người dân."
+
+  jurchen_confederation_events.14.title: "Đỉnh cao của hạnh phúc"
+  jurchen_confederation_events.14.desc: "Rất ít người tìm thấy hạnh phúc trong cuộc sống tăm tối và xám xịt này. Bị quấy rầy bởi bệnh tật, mất mát và sự đơn điệu của cuộc sống thường nhật, hầu hết đều sống một cuộc đời buồn tẻ và tẻ nhạt. Điều tương tự không thể nói về các thành viên trong bộ tộc của chúng ta khi chúng ta tự do cưỡi ngựa, cướp bóc và gây chiến với những người hàng xóm kém cỏi hơn. Tuy nhiên, các đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã xuất hiện, lưu ý rằng họ xứng đáng được hưởng một phần lớn trong sự giàu có mới tìm thấy của chúng ta..."
+  jurchen_confederation_events.14.a: "Chia sẻ là thể hiện sự quan tâm."
+  jurchen_confederation_events.14.b: "Sao họ không chia sẻ đầu mũi vũ khí của chúng ta nhỉ?"
+
+  jurchen_confederation_events.15.title: "Một ngày săn bắn tuyệt vời"
+  jurchen_confederation_events.15.desc: "Mùi đất bụi lan tỏa trong không khí khi những người thợ săn phi nước đại, tiếng chó sủa và sự hồi hộp chờ đợi cú bắn hoàn hảo để hạ gục con mồi... Đó là một số yếu tố tạo nên huyền thoại về một cuộc săn bắn thành công, một truyền thống mà chúng ta kế thừa từ thời tổ tiên. Gần đây, một nhóm thợ săn đã trở về nhà với chiến lợi phẩm dồi dào, mang chúng về làm quà tặng cho [ROOT.GetCountry.GetGovernment.GetCourtTitle]..."
+  jurchen_confederation_events.15.a: "Đó chính là điều tuyệt vời nhất trong cuộc sống!"
+  jurchen_confederation_events.15.b: "Những tập tục này thuộc về quá khứ."
+
+  jurchen_confederation_events.16.title: "[target_jc_leader.GetNameWithNoTooltip] Đề xuất thống nhất"
+  jurchen_confederation_events.16.desc: "Thời kỳ được Liên bang bảo hộ dường như sắp kết thúc. Lãnh đạo của chúng ta đã có một động thái quyền lực trắng trợn nhằm hạn chế nền độc lập của chúng ta và thống nhất dưới ngọn cờ của họ."
+  jurchen_confederation_events.16.a: "Chúng ta sẽ cùng nhau vươn lên!"
+  jurchen_confederation_events.16.b: "Chúng ta không thể từ bỏ nền độc lập của mình..."
+
+  jurchen_confederation_events.17.title: "Kỷ nguyên Thống nhất vĩ đại"
+  jurchen_confederation_events.17.desc: "Nhiều thủ lĩnh tạo nên liên minh của chúng ta đã được hưởng quyền tự trị tương đối và ảnh hưởng đáng kể trong lãnh địa của họ. Tuy nhiên, nếu chúng ta muốn vươn lên và thách thức những kẻ muốn tiếp tục khuất phục chúng ta, chúng ta phải đoàn kết dưới một ngọn cờ. Hôm nay đánh dấu ngày chúng ta đã thành công trong việc áp đặt ý chí của mình lên các thành viên khác của [target_io.GetName]."
+  jurchen_confederation_events.17.a: "Thời khắc của chúng ta đã đến!"
+  jurchen_confederation_unification_effort_tt: "Các thành viên của [target_io.GetNameWithNoTooltip] sẽ được lựa chọn trở thành [subject|e] dưới sự chỉ huy của chúng tôi hoặc chấp nhận rủi ro cấp cho chúng tôi [casus_belli|e] chống lại họ."

@@ -1,0 +1,94 @@
+﻿l_english: 
+ # AI Personality names (used as PdxDataLocalize(GetKey()) in CAiPersonality: :GetName)
+ ai_aggressive: "Hung dữ"
+ ai_expansionist: "Chủ nghĩa bành trướng"
+ ai_defensive: "Phòng thủ"
+ ai_cautious: "Thận trọng"
+ ai_opportunistic: "Cơ hội"
+ ai_isolationist: "Chủ nghĩa biệt lập"
+ ai_friendly: "Thân thiện"
+
+ # AI Personality descriptions (key + "_desc")
+ ai_aggressive_desc: "Quốc gia này theo đuổi quyền lực bằng vũ lực. Họ nhanh chóng phát động chiến tranh, đòi hỏi những điều khoản hòa bình khắc nghiệt và coi các cường quốc láng giềng là chướng ngại vật cần phải vượt qua hơn là đối tác cần được vun đắp."
+ ai_expansionist_desc: "Quốc gia này tìm cách mở rộng biên giới và tầm ảnh hưởng. Họ ủng hộ việc tăng trưởng lãnh thổ, tích cực theo đuổi các yêu sách và có xu hướng khuất phục hơn là sáp nhập trực tiếp khi có cơ hội."
+ ai_defensive_desc: "Quốc gia này chủ yếu quan tâm đến việc bảo vệ những gì mình đang có. Họ thích tránh những xung đột không cần thiết, xây dựng sức mạnh trong nước và phản ứng lại các mối đe dọa hơn là tạo ra chúng."
+ ai_cautious_desc: "Quốc gia này thận trọng và kiên nhẫn. Họ luôn tìm kiếm các giải pháp ngoại giao trước tiên, tránh những cuộc chiến mà họ không thể giành chiến thắng quyết định, và coi trọng sự ổn định hơn là chủ nghĩa phiêu lưu."
+ ai_opportunistic_desc: "Quốc gia này tính toán và thực dụng. Họ luôn để ý điểm yếu của người khác và tận dụng những thời điểm thuận lợi, nhưng tránh tham gia vào các cuộc xung đột khi kết quả không chắc chắn."
+ ai_isolationist_desc: "Quốc gia này tập trung vào nội bộ, ưu tiên phát triển trong nước và tránh can thiệp vào các vấn đề nước ngoài. Nước này duy trì quan điểm trung lập mạnh mẽ và nhìn nhận các nghĩa vụ ngoại giao với thái độ nghi ngờ."
+ ai_friendly_desc: "Quốc gia này coi trọng các liên minh, thiện chí và sự công bằng. Họ đầu tư mạnh vào ngoại giao, chấp nhận các điều khoản hòa bình hợp lý và có xu hướng tích lũy được các đối tác đáng tin cậy theo thời gian."
+
+ # Diplomacy filter category header
+ CUSTOM_SEARCH_FILTER_AI_PERSONALITY_CATEGORY_NAME: "Nhân vật quốc gia"
+
+ # Tooltip section header
+ AI_PERSONALITY_MODIFIERS: "Các yếu tố điều chỉnh hành vi"
+
+ # AI disposition labels (how this country sees the player)
+ AI_DISPOSITION_ALARMED: "Báo động"
+ AI_DISPOSITION_WARY: "Thận trọng"
+ AI_DISPOSITION_PLANNING_WAR: "Lập kế hoạch chiến tranh"
+ AI_DISPOSITION_COVETS: "Thèm khát đất của bạn"
+ AI_DISPOSITION_RIVALS: "Đối thủ"
+ AI_DISPOSITION_INDIFFERENT: "Vô tư"
+
+ # AI disposition descriptions (tooltip body for each disposition)
+ AI_DISPOSITION_ALARMED_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi bạn là mối đe dọa hiện hữu và có khả năng sẽ tìm kiếm các liên minh phòng thủ hoặc thực hiện hành động phủ đầu chống lại bạn."
+ AI_DISPOSITION_WARY_DESC: "Điều này [country_disposition|e] có nghĩa là họ thận trọng khi ở gần bạn và sẽ miễn cưỡng nhượng bộ hoặc hạ thấp cảnh giác."
+ AI_DISPOSITION_PLANNING_WAR_DESC: "Điều này [country_disposition|e] có nghĩa là họ có một khiếu nại hoặc bất bình đang được xử lý và đang chuẩn bị dùng vũ lực để giải quyết."
+ AI_DISPOSITION_COVETS_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi vùng đất của bạn là một mục tiêu hấp dẫn và có thể tìm cách chinh phục hoặc khuất phục bạn khi có cơ hội."
+ AI_DISPOSITION_RIVALS_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi bạn là đối thủ và sẽ chống lại lợi ích của bạn ở bất cứ đâu có thể, bao gồm cả việc hỗ trợ kẻ thù của bạn."
+ AI_DISPOSITION_INDIFFERENT_DESC: "[country_disposition|e] Điều này cho thấy họ không có tình cảm mạnh mẽ nào đối với bạn vào thời điểm này."
+
+ # Country tooltip row labels
+ AI_ATTITUDE_TOOLTIP_TITLE: "Thái độ và lập trường"
+ AI_SEES_YOU_AS: "Xem bạn như:"
+
+ # Objectives display text (shown in country tooltip)
+ OBJECTIVES_HEADER: "Mục tiêu:"
+ OBJECTIVES_SPY_NETWORK_REQUIRED: "Xây dựng [spy_network|e] phía trên #G 25#! để tiết lộ các mục tiêu chiến lược của họ."
+ OBJECTIVE_EXPAND_AGAINST: "• Muốn chinh phục [COUNTRY.GetLongName]"
+ OBJECTIVE_EXPAND_AGAINST_CB: "• Muốn chinh phục [COUNTRY.GetLongName] và đã [casus_belli|e]"
+ OBJECTIVE_SUBJUGATE_TARGET: "• Tìm cách biến [COUNTRY.GetLongName] thành chư hầu"
+ OBJECTIVE_DEFEND_AGAINST: "• Tìm cách kiềm chế [COUNTRY.GetLongName]"
+ OBJECTIVE_BUILD_OPINION: "• Xây dựng tình bạn với [COUNTRY.GetLongName]"
+ CURRENTLY_NO_DIPLOMATIC_OBJECTIVES: "Hiện tại họ không có bất kỳ mục tiêu ngoại giao nào."
+
+ # EAiDisposition enum token localization (used in trigger description tooltips)
+ alarmed: "Báo động"
+ wary: "Thận trọng"
+ planning_war: "Lập kế hoạch chiến tranh"
+ covets: "Thèm muốn"
+ rivals: "Đối thủ"
+ indifferent: "Vô tư"
+
+ # Personality mapmode tooltip title ("[Country] is [Personality]")
+ AI_PERSONALITY_MAPMODE_TITLE: "[COUNTRY.GetLongNameWithNoTooltip] là $PERSONALITY$"
+
+ # Disposition mapmode tooltip titles (per disposition, for country hover while in ai_disposition_mapmode)
+ AI_DISPOSITION_ALARMED_MAPMODE_TITLE: "[COUNTRY.GetName] đang báo động"
+ AI_DISPOSITION_WARY_MAPMODE_TITLE: "[COUNTRY.GetName] đang thận trọng"
+ AI_DISPOSITION_PLANNING_WAR_MAPMODE_TITLE: "[COUNTRY.GetName] đang lên kế hoạch chiến tranh"
+ AI_DISPOSITION_COVETS_MAPMODE_TITLE: "[COUNTRY.GetName] thèm muốn đất của bạn"
+ AI_DISPOSITION_RIVALS_MAPMODE_TITLE: "[COUNTRY.GetName] coi bạn là đối thủ"
+ AI_DISPOSITION_INDIFFERENT_MAPMODE_TITLE: "[COUNTRY.GetName] thờ ơ"
+
+ # Disposition reason text (dynamic "why" lines appended to _DESC in GetDispositionToPlayerDesc)
+ AI_DISPOSITION_REASON_ECO: "Nền kinh tế của bạn lớn hơn nhiều so với nền kinh tế của họ."
+ AI_DISPOSITION_REASON_MILITARY: "Sức mạnh quân sự của các bạn vượt xa họ."
+ AI_DISPOSITION_REASON_COVETS_COUNT: "Họ mong muốn $COUNT|Y$ lãnh thổ của bạn."
+ AI_DISPOSITION_REASON_RIVALS_FORMAL: "Hai bên đã chính thức được chỉ định là đối thủ của nhau."
+ AI_DISPOSITION_REASON_RIVALS_CB: "Họ có cớ để chống lại bạn."
+ AI_DISPOSITION_REASON_RIVALS_ANTAGONISM: "Giữa các quốc gia của các bạn đang tồn tại sự đối kháng mạnh mẽ."
+
+ # Conquer desire location tooltip strings
+ AI_CONQUER_DESIRE_NO_SELECTION: "Chọn một quốc gia để xem các mục tiêu chiến lược của họ."
+ AI_CONQUER_DESIRE_LOCATION_OWNED: "[COUNTRY.GetLongName] đã sở hữu địa điểm này."
+ AI_CONQUER_DESIRE_LOCATION_NONE: "[COUNTRY.GetLongName] không có hứng thú chinh phục địa điểm này."
+ AI_CONQUER_DESIRE_LOCATION_SCORE: "[COUNTRY.GetLongName] có $ ĐIỂM|2/%G$ mong muốn đối với địa điểm này!"
+
+ # Map mode names and descriptions
+ ai_personality_mapmode: "Nhân vật nổi bật của các quốc gia"
+ ai_personality_mapmode_desc: "Mỗi quốc gia được tô điểm bằng cá tính riêng – đặc điểm cơ bản chi phối hành vi ngoại giao và quân sự của họ."
+ ai_disposition_mapmode: "Đặc điểm quốc gia"
+ ai_disposition_mapmode_desc: "Mỗi quốc gia sẽ được tô màu dựa trên cách họ nhìn nhận bạn — từ lo ngại và cảnh giác đến thèm muốn lãnh thổ của bạn hoặc chủ động lên kế hoạch chiến tranh."
+

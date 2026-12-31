@@ -1,0 +1,9 @@
+﻿l_english: 
+
+ flavor_tri.1.title: "#italic Codex Balduini Trevirensis#!"
+ flavor_tri.1.entry: "$flavor_tri.1.title$"
+ flavor_tri.1.desc: "Chúng ta đã được ban tặng một biên niên sử tuyệt đẹp mô tả một khoảnh khắc định mệnh trong lịch sử triều đại của chúng ta! Mô tả chi tiết chiến dịch ở Ý của [GetCharacter('lux_henry_vii_luxembourg').GetName], vị Hoàng đế đầu tiên của triều đại chúng ta, nó làm nổi bật vị thế cao quý của gia tộc chúng ta và quyền thừa kế chính đáng của họ đối với ngai vàng Hoàng đế. Mặc dù họa sĩ muốn giữ kín danh tính, nhưng những miêu tả của họ về lễ đăng quang của [GetCharacter('lux_henry_vii_luxembourg').GetNameWithNoTooltip] và Hội đồng Tuyển hầu củng cố vị thế của chúng ta trong [GetInternationalOrganization('hre').GetName]."
+ flavor_tri.1.a: "Nó sẽ trang trí [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta ở [target_location.GetNameWithNoTooltip]."
+ flavor_tri.1.a.entry: "Nó sẽ tô điểm cho sân trong của chúng ta ở thủ đô."
+ flavor_tri.1.b: "Tặng nó cho [GetInternationalOrganization('hre').GetLeaderTitle]."
+ flavor_tri.1.b.entry: "Tặng nó cho Hoàng đế."

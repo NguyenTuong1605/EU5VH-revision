@@ -1,0 +1,5 @@
+﻿l_english: 
+ exploration_success.1.title: "Học viên sĩ quan ưu tú"
+ exploration_success.1.desc: "Sau khi đoàn thám hiểm trở về [target.GetName] thành công, chúng tôi được biết [actor.GetName] dành nhiều lời khen ngợi cho một sĩ quan trẻ đầy triển vọng, người đã phục vụ đoàn thám hiểm với thành tích xuất sắc."
+ exploration_success.1.a: "Hãy giao cho anh ta quyền chỉ huy các cuộc thám hiểm của riêng mình."
+ exploration_success.1.b: "Chúng ta cần những học viên sĩ quan giỏi."

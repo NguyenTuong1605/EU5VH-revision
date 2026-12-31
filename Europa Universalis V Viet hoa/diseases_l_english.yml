@@ -1,0 +1,26 @@
+﻿l_english: 
+ bubonic_plague: "Bệnh dịch hạch"
+ bubonic_plague_desc: "Một dịch bệnh khủng khiếp càn quét các tuyến đường thương mại sầm uất, không chừa một ai, dù giàu hay nghèo. Những người nhiễm bệnh đều bị sưng tấy đen ở háng và nách, sốt cao khủng khiếp và tử vong. Một số người tin rằng bệnh này do các loài vật gây hại sống lang thang trên đường phố và đồng ruộng mang đến, lây lan căn bệnh hiểm nghèo từ người này sang người khác."
+
+ malaria: "Sốt rét"
+ malaria_desc: "Bệnh sốt rét, nỗi ám ảnh lâu đời của nhân loại, là một bệnh truyền nhiễm lây từ người sang người qua vết cắn của muỗi nhiễm bệnh. Bệnh này gây ra các triệu chứng như ớn lạnh, đau đầu, đổ mồ hôi và sốt cao kéo dài ba đến bốn ngày."
+
+ typhus: "Bệnh thương hàn"
+ typhus_desc: "Căn bệnh chết người này gây ra cho người mắc phải sốt cao, phát ban đỏ lớn có thể lan khắp cơ thể và rối loạn tâm thần có thể trở nặng, đến mức mê sảng hoàn toàn. Những người bất hạnh nào rơi vào tình trạng đó sẽ bị hoại tử và chắc chắn sẽ chết."
+ local_typhus_impact_modifier: "yếu tố điều chỉnh vị trí bệnh sốt phát ban"
+
+ influenza: "Cúm"
+ influenza_desc: "Thường được người dân hiểu là bệnh cúm, đây là một căn bệnh lây lan rộng rãi với các triệu chứng thường nhẹ như sổ mũi hoặc sốt ở người khỏe mạnh, nhưng có thể cực kỳ nguy hiểm đối với những người quá nhỏ tuổi, quá già hoặc những người đã suy yếu do chấn thương hoặc bệnh tật khác."
+ influenza_location_modifier: "Yếu tố điều chỉnh vị trí cúm"
+
+ measles: "Bệnh sởi"
+ measles_desc: "Bệnh sởi, còn được gọi là sởi đỏ, là một bệnh dịch lây lan cực nhanh từ người sang người, gây sốt, ho, hắt hơi và phát ban lớn, phẳng, cuối cùng lan ra toàn bộ cơ thể. Bệnh này tấn công trẻ em dữ dội nhất, và trẻ em có nguy cơ tử vong rất cao nếu bị nhiễm bệnh."
+ measles_location_modifier: "Bộ điều chỉnh vị trí bệnh sởi"
+
+ smallpox: "Bệnh đậu mùa"
+ smallpox_desc: "Bệnh đậu mùa là một căn bệnh khủng khiếp gây ra sốt, nôn mửa và cuối cùng là vô số mụn nước chứa đầy dịch bao phủ toàn bộ cơ thể của nạn nhân xấu số. Sự bùng phát của bệnh dịch này rất nguy hiểm và những người sống sót thường bị mù suốt đời."
+ smallpox_location_modifier: "yếu tố điều chỉnh vị trí bệnh đậu mùa"
+
+ great_pestilence_location_modifier: "Đại dịch hạch - yếu tố điều chỉnh vị trí"
+
+ DISEASE_CHARACTER_TRAIT: "Gây ra cho các nhân vật: [Trait.GetName]"

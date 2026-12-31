@@ -1,0 +1,20 @@
+﻿l_english: 
+ privilege_events.100.title: "Mời những người định cư Đức"
+ privilege_events.100.desc: "Do dịch bệnh và chiến tranh, đất nước chúng ta hầu như bị suy giảm dân số và số lượng nông dân ít ỏi còn lại phân bố rải rác trên lãnh thổ rộng lớn, khiến các hoạt động đòi hỏi số lượng lớn lao động, như thu hoạch mùa màng hoặc khai hoang đất đai mới, trở nên rất khó thực hiện.\n\nChúng ta có thể mời những người định cư và thợ thủ công mới từ vùng đất Đức đến và xây dựng các thị trấn mới trong lãnh thổ của mình bằng cách cung cấp cho họ sự giúp đỡ và các đặc quyền, chẳng hạn như quyền được tự quản lý theo luật riêng và thuế suất thấp hơn."
+ privilege_events.100.desc.kulm_law: "[german_province.GetName] khá đông đúc đã trở thành một môi trường sống quá cạnh tranh. Đó là lý do tại sao nhiều người từ [german_province.GetNameWithNoTooltip] và vùng lân cận đã chọn tìm kiếm một cuộc sống tốt hơn ở [target_province.GetName], bị thu hút bởi những đặc quyền hào phóng mà chúng tôi cung cấp như một phần của [ShowEstatePrivilegeName('kulm_law')]."
+ privilege_events.100.a: "Hãy chào đón họ."
+ privilege_events.100.b: "Giúp họ ổn định cuộc sống ngay lập tức."
+ privilege_events.100.c: "Chúng ta không cần thêm người nước ngoài."
+ privilege_events.100.d: "Chúng tôi không thể tìm thêm người nào sẵn lòng di cư."
+ enough_migrants_tt: "Đã có đủ người di cư rồi"
+ not_enough_migrants_tt: "Không còn người di cư nữa"
+
+ privilege_events.101.title: "Di chuyển đến [target_province.GetNameWithNoTooltip]"
+ privilege_events.101.desc: "Được truyền cảm hứng bởi những đặc quyền do [migration_destination_country.GetLongName] ban tặng, nhiều người định cư từ [scope_german_location.GetProvinceDefinition.GetName] đã bỏ rơi gia đình với hy vọng tạo dựng một cuộc sống tốt đẹp hơn ở [target_province.GetName]. Mặc dù luật pháp của chúng ta cho phép những cuộc di cư như vậy, nhưng nhiều cuộc di cư như thế có thể dẫn đến sự suy giảm dân số."
+ privilege_events.101.a: "Chúng ta không thể làm gì được sao?"
+ privilege_events.101.tt: "[event|e] này đã được kích hoạt do [german_province.GetName] đáp ứng:\n[ShowTriggerConditionsForScope('privilege_events_100_is_in_bad_shape', SCOPE.sProvince('german_province').GetProvince.MakeScope.Self)]"
+
+ privilege_events.110.title: "Một gia đình mới nổi lên trong thế giới sách"
+ privilege_events.110.desc: "Gia đình [target_dynasty.GetName] mới giàu có đã trở nên rất có ảnh hưởng ở quê nhà [location_scope.GetName] của họ, nhưng xuất thân thấp kém sẽ ngăn cản họ đạt được các chức vụ quyền lực thực sự trong [ROOT.GetCountry.GetName].\n\nHọ đã cử một sứ giả đến triều đình của chúng tôi yêu cầu chúng tôi cho phép gia đình họ được thêm vào #italic Libro d'Oro#!, điều này sẽ phong tước cho họ và biến họ thành #italic Quý tộc#! của [ROOT.GetCountry.GetNameWithNoTooltip].\n\nViệc thêm một gia đình mới theo cách này vào [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chắc chắn sẽ làm phật lòng các thành viên khác, nhưng gia đình [target_dynasty.GetNameWithNoTooltip] cũng đã gửi một rương lớn đầy vàng để giúp chúng tôi đưa ra quyết định."
+ privilege_events.110.a: "Chấp nhận và mời một trong số họ đến tòa án."
+ privilege_events.110.b: "Hãy loại bỏ những kẻ giả danh thấp kém này."

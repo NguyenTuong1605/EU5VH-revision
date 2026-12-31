@@ -1,0 +1,41 @@
+﻿l_english: 
+ 
+ russian_principality_events.2.title: "Tăng cường sản xuất nông nghiệp"
+ russian_principality_events.2.desc: "Một thời kỳ hòa bình và ổn định kéo dài bất thường đã cho phép nông dân tại các điền trang lớn của tu viện và quý tộc bắt đầu áp dụng các kỹ thuật canh tác hiện đại hơn. Canh tác nương rẫy vẫn là phương pháp phổ biến ở nhiều vùng trong vương quốc, nhưng với sự lan rộng của luân canh cây trồng, dân số ở một số khu vực đang tăng lên đáng kể."
+ russian_principality_events.2.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+ 
+ russian_principality_events.3.title: "Các lãnh chúa nhỏ"
+ russian_principality_events.3.desc: "Với ách thống trị của người Tatar ngày càng trở thành ký ức xa vời và việc mở rộng đất đai do [ROOT.GetCountry.GetGovernment.GetRulerTitle] trực tiếp quản lý, ngày càng rõ ràng rằng chúng ta cần nhiều chủ đất nhỏ hơn. Theo truyền thống, tầng lớp quý tộc sở hữu đất đai sẽ là những ứng cử viên hàng đầu được trao đặc quyền này, ngay cả đối với những mảnh đất nhỏ hơn, nhưng sự ổn định nội bộ lớn hơn có nghĩa là chúng ta có thể đề bạt những người có phẩm chất khác để đảm nhiệm những vấn đề kinh tế và nông nghiệp này."
+ russian_principality_events.3.a: "Chúng ta hãy tiếp tục ưu ái tầng lớp quý tộc Boyar."
+ russian_principality_events.3.b: "Chúng ta hãy phân phối đất đai cho những người sở hữu đất nhỏ hơn."
+ 
+ russian_principality_events.4.title: "Thu mua đất"
+ russian_principality_events.4.desc: "Quyền lực trung ương của [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] đang ngày càng lớn mạnh và không cần cống nạp cho các hãn ở Trung Á, nên thu nhập khả dụng của chúng ta cũng tăng lên. Một vụ mùa bội thu bất thường đã mang lại cho chúng ta một khoản thặng dư đáng kể. Chúng ta có thể dùng số tiền này để dự phòng cho những lúc khó khăn, nhưng cũng có thể đầu tư để mua lại đất đai của các tiểu vương và các điền trang tu viện."
+ russian_principality_events.4.a: "Đất đai mới là của cải đích thực."
+ russian_principality_events.4.b: "Chúng ta cần vàng cho kho bạc hoàng gia."
+ russian_principality_events.4.c: "Chúng ta phải tận dụng điều này như một đòn bẩy trong các vấn đề quốc gia."
+ 
+ russian_principality_events.5.title: "Nạn đói của [famine_province.GetNameWithNoTooltip]"
+ russian_principality_events.5.desc: "Sự kết hợp giữa dịch bệnh và thời tiết khắc nghiệt đã phá hủy hoàn toàn mùa màng ở một số vùng của Vương quốc. Trong những lúc như thế này, nhiều người tìm đến nhà nước hoặc Giáo hội để được hỗ trợ, những người khác rời bỏ đất đai của mình hoặc tìm kiếm sự bảo vệ từ các quý tộc Boyar quyền lực, các lãnh địa tu viện hoặc thậm chí gia nhập Cossack ở những vùng đất hoang dã."
+ russian_principality_events.5.a: "Chúng ta sẽ để việc này cho các quý tộc địa phương giải quyết."
+ STATIC_MODIFIER_NAME_russian_famine: "Nạn đói"
+ russian_principality_events.5.b: "Chúng ta sẽ để Giáo hội giải quyết việc này."
+ russian_principality_events.5.c: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] sẽ giúp họ."
+ 
+
+ 
+ russian_principality_events.7.title: "Ngày Thánh George"
+ russian_principality_events.7.desc: "Theo truyền thống, nông dân có quyền di chuyển từ khu vực này sang khu vực khác theo các hình thức được kiểm soát vào ngày lễ Thánh George. Điều này đảm bảo một mức độ di động nhất định đồng thời bảo vệ mùa màng năm đó. Tuy nhiên, gần đây, nhiều địa chủ phàn nàn rằng nông dân đang lạm dụng đặc quyền này để tìm kiếm một cuộc sống tốt hơn. Hôm nay, các địa chủ đã tìm cách gặp mặt, cầu xin chúng tôi thu hồi quyền này đối với nông dân của họ. Nếu không, họ cho rằng họ sẽ không thể thực hiện nghĩa vụ quân sự mà nhà nước yêu cầu."
+ russian_principality_events.7.a: "Hạn chế sự di chuyển của họ."
+ russian_principality_events.7.b: "Chúng tôi sẽ không miễn trừ những vùng đất này khỏi luật pháp của chúng tôi."
+
+ russian_principality_events.8.title: "Khuôn dập Appanage Holder"
+ russian_principality_events.8.desc: "Một vị Hoàng tử của [ROOT.GetCountry.GetName] đã băng hà và [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đang thương tiếc sự ra đi của người anh em. Là [ROOT.GetCountry.GetGovernment.GetRulerTitle] hiện tại, chúng ta nên phân phối lại những vùng đất mà người quá cố nắm giữ như một phần đất thừa kế. Những người anh em còn lại của chúng ta chắc chắn sẽ mong muốn được chia một phần đất, nhưng chúng ta có thể tận dụng cơ hội này để tăng diện tích đất đai của chính mình..."
+ russian_principality_events.8.a: "Chúng ta hãy chiếm đoạt đất đai cho riêng mình."
+ russian_principality_events.8.b: "Chúng ta phải đảm bảo sự ủng hộ của anh em mình."
+ 
+ russian_principality_events.9.title: "Các chư hầu Tatar"
+ russian_principality_events.9.desc: "Với việc chiếm được đất đai của người Tatar, chúng ta đã trở thành bá chủ của những dân tộc mà chúng ta từng bị lệ thuộc trong một thời gian dài. Mặc dù đây là một chiến thắng cho người dân [ROOT.GetCountry.GetAdjective], nhưng nó cũng là một cơ hội.\nNhư chúng ta đã nhận thức một cách đau đớn trong nhiều thế kỷ, người Tatar là những kỵ binh xuất sắc và hiểu rõ thảo nguyên hơn bất kỳ ai khác. Nếu chúng ta cho phép các thủ lĩnh địa phương tiếp tục cai trị người dân của họ, nhưng nhân danh chúng ta, họ có thể sẽ sẵn sàng phục vụ trong quân đội của chúng ta."
+ russian_principality_events.9.a: "Một ý tưởng tuyệt vời!"
+ russian_principality_events.9.b: "Chúng ta không thể cho phép người Hồi giáo có những quyền như vậy trong lãnh thổ của mình."
+ 

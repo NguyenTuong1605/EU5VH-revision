@@ -1,0 +1,4 @@
+﻿l_english: 
+ diseases.1.title: "Một đợt bùng phát mới"
+ diseases.1.desc: "Người dân [location_scope.GetName] tuyệt vọng khi gia đình và hàng xóm của họ gục ngã trước sự bùng phát không ngừng của [disease.GetName] hiện đang lan rộng khắp khu vực. Những khu phố từng nhộn nhịp giờ đây vang vọng nỗi lo lắng và bất an. \n\n Thật không may, chúng ta hầu như không thể làm gì để ngăn chặn sự lây lan của dịch bệnh vào lãnh thổ của chúng ta."
+ diseases.1.a: "[ROOT.GetCountry.Custom('common_string_negative')]"

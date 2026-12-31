@@ -1,0 +1,5 @@
+﻿l_english: 
+ character_events.1.title: "Sự thay đổi tâm trạng của [target_character.GetNameWithNoTooltip]"
+ character_events.1.title.no_event_target: "Sự thay đổi tâm trạng"
+ character_events.1.desc: "Mặc dù là một người có trách nhiệm cao và là người lãnh đạo của [ROOT.GetCountry.GetName], [target_character.GetName] lại không may được biết đến với [target_character.GetHerHis] hành vi thất thường và thay đổi tâm trạng. Một lần nữa, [target_character.GetHeSheFormal] thái độ của ông ta đối với công việc nhà nước nằm ngoài tầm hiểu biết của [target_character.GetHerHis] thần dân..."
+ character_events.1.a: "Chúng ta hãy hy vọng [target_character.GetSheHe] sẽ không trở thành gánh nặng cho quốc gia chúng ta..."

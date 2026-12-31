@@ -1,0 +1,12 @@
+﻿l_english: 
+
+ colonial_federation_events.1000.title: "Tập trung hóa của [target_io.GetNameWithNoTooltip]"
+ colonial_federation_events.1000.desc: "Ban đầu là một liên minh giữa nhiều thần dân thuộc địa của các cường quốc nước ngoài, [target_io.GetName] đã phát triển thành một nhà nước hoạt động với nhiều chính trị nội bộ và một mặt trận thống nhất bên ngoài. Tuy nhiên, kể từ ngày này trở đi, [target_io.GetNameWithNoTooltip] sẽ không còn chỉ là một liên kết lỏng lẻo nữa, mà là một cường quốc thống nhất do [target_character.GetName] của [target_country.GetName] lãnh đạo."
+ colonial_federation_events.1000.a: "Mong rằng điều này sẽ dẫn đến một tương lai thịnh vượng cho tất cả mọi người!"
+ colonial_federation_unify_the_io_tt: "Chúng tôi hợp nhất [target_io.GetName] thành một thực thể duy nhất"
+
+ colonial_federation_events.1001.title: "$colonial_federation_events.1000$"
+ colonial_federation_events.1001.desc: "Các lá phiếu đã được bỏ. Nhân dân ta đã cất lên tiếng nói rõ ràng và mạnh mẽ. [target_io.GetName] cũ sẽ được thống nhất thành một quốc gia duy nhất dưới sự hướng dẫn giám sát của [target_character.GetName] - và chúng ta sẽ trở thành một phần của nó."
+ colonial_federation_events.1001.a: "Nhà nước mới muôn năm!"
+ colonial_federation_events.1001.b: "Chúng ta sẽ không bao giờ quỳ gối trước bất cứ ai!"
+ colonial_federation_break_away_tt: "Mỗi địa điểm thuộc sở hữu là một [core|e] của [target_country.GetName] đều tách khỏi chúng tôi"

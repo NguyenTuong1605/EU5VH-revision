@@ -1,0 +1,93 @@
+﻿l_english: 
+ 
+ loan_icon: "Biểu tượng khoản vay"
+ loan_icon_desc: "Cho vay một [ShowWorkOfArtTypeName('icon')] cho một [country|e] khác trong thời hạn #Y 10#! năm, và một khoản phí tùy thuộc vào [income|e] của họ và [art_quality|e] của [work_of_art|e]. Điều này cũng sẽ cải thiện [opinion|e] và [trust|e] giữa hai quốc gia."
+ loan_icon_tt_no_target: "Chúng tôi sẽ gửi đề nghị cho mượn một trong những [works_of_art|e] của chúng tôi cho [country|e] mục tiêu để đổi lấy [gold|e]"
+ loan_icon_tt: "Họ sẽ nhận được lời đề nghị cho họ vay [SCOPE.sWorkOfArt('target').GetName] của chúng tôi để đổi lấy [SCOPE.GetValue('icon_price_value')|2][gold_i]"
+ loan_icon_bad_economy_tt: "Họ dường như đang gặp khó khăn về kinh tế, vì vậy #R họ có thể không đồng ý #! nếu họ không có đủ hàng tốt [opinion|e] từ chúng ta"
+ loan_icon_choose_icon: "Chọn [ShowWorkOfArtTypeName('icon')] để cho mượn"
+ not_already_receiving_icon_tt: "Họ chắc hẳn chưa được cho mượn một [ShowWorkOfArtTypeName('icon')]"
+ icon_not_already_loaned_tt: "Hiện tại chúng ta không được mượn cái này [ShowWorkOfArtTypeName('icon')] từ một cái khác [country|e]"
+
+ mend_schism: "Hàn gắn sự chia rẽ"
+ mend_schism_desc: "Trong nhiều thế kỷ qua, [ShowReligionGroupName('christian')] đã bị chia rẽ. Với tất cả các trụ sở của Ngũ Giáo hội nằm dưới sự kiểm soát của chúng ta, đã đến lúc chúng ta phải phát huy ảnh hưởng của mình để hàn gắn vết sẹo đó và hòa giải các Giáo hội."
+ restore_rome_primacy: "Khôi phục [ShowLocationNameWithNoTooltip('rome')] Quyền ưu tiên"
+ restore_rome_primacy_desc: "[ShowLocationName('rome')] là kinh đô đầu tiên của Đế chế, và ngay cả khi Đông và Tây bị chia cắt, nó vẫn tiếp tục là một thành phố quan trọng cho đến khi phần phía Tây sụp đổ. Giờ đây, với Thành phố Vĩnh Hằng một lần nữa nằm dưới sự kiểm soát của chúng ta, chúng ta có thể khôi phục lại vị thế hàng đầu của nó như là kinh đô ban đầu."
+ patriarch_not_in_rome_tt: "[GetInternationalOrganizationType('autocephalous_patriarchate').GetName] của chúng ta không được đặt tại [ShowLocationName('rome')]"
+ reestablish_hellenism: "Thiết lập lại [ShowReligionNameWithNoTooltip('hellenism_religion')]"
+ reestablish_hellenism_desc: "Tôn giáo cổ xưa của dân tộc ta quyến rũ vương triều bằng những truyền thống và sự huyền bí của nó. Chúng ta có thể khôi phục lại vinh quang xưa và biến nó thành một tôn giáo lớn một lần nữa."
+
+ add_omen: "Thêm điềm báo"
+ add_omen_god: "Hãy chọn Chúa để được hướng dẫn về điềm báo."
+ select_omen: "Kêu gọi điềm báo"
+ select_omen_desc: "Vị vua của chúng ta sẽ cầu khẩn một điềm báo."
+ select_omen_tt: "Chúng ta sẽ nhận được phần thưởng tạm thời cho [country|e] của mình. Sức mạnh phụ thuộc vào [ability|e] liên quan của [ruler|e] của chúng ta."
+ select_omen_god_is_active_tt: "[target.GetName] hiện đang bận với một [omen|e] khác."
+ select_omen_god: "Chọn điềm báo"
+ select_omen_god_desc: "Người cai trị của chúng ta sẽ chọn một vị thần để được hướng dẫn trong việc lựa chọn một [omen|e]."
+ select_omen_god_tt: "Chọn một vị thần để được hướng dẫn trong việc lựa chọn [omen|e]."
+
+ 
+ host_olympiad: "Đăng cai Thế vận hội"
+ host_olympiad_desc: "Vua của chúng ta sẽ tổ chức một giải đấu trò chơi tại [ShowReligionAdjective('hellenism_religion')] [holy_site|e] để tôn vinh các vị thần."
+ host_olympiad_location_tt: "Người được chọn [location|e] nhận được [ShowModifier('host_olympiad_location_modifier')] trong suốt thời gian diễn ra sự kiện Olympic."
+ host_olympiad_effect_tt_location: "Hiệu ứng sẽ tăng lên so với [target.GetName] của [holy_site_importance_short|e] hoặc [target.GetImportance]."
+ host_olympiad_effect_tt_no_location: "Hiệu ứng sẽ tăng lên tương đối so với [holy_site_importance_short|e] của [holy_site|e] đã chọn."
+ 
+ sponsor_troop_feast: "Hãy tổ chức một bữa tiệc chiêu đãi binh lính."
+ sponsor_troop_feast_desc: "Bằng cách tổ chức một bữa tiệc cho quân đội, chúng ta sẽ giữ cho binh lính ở trạng thái thể lực và tinh thần tốt nhất, đảm bảo họ luôn sẵn lòng phục vụ đất nước."
+
+
+ roman_festivals: "Tổ chức lễ hội La Mã"
+ roman_festivals_desc: "Mỗi tháng trong năm đều có nhiều lễ hội để tôn vinh các vị thần của chúng ta, nhưng nhân dịp này, chúng ta sẽ sử dụng quyền lực nhà nước để tổ chức một buổi lễ long trọng."
+ explanation_roman_festivals_tt: "[ShowReligionAdjective('hellenism_religion')] Mọi người tổ chức nhiều lễ hội dành riêng cho các vị thần của họ. Mỗi tháng, các lễ hội lại khác nhau, và chúng ta sẽ nhận được những hiệu quả khác nhau tùy thuộc vào cách thức tổ chức."
+ compitalia_tt: "Lễ hội Compitalia được tổ chức để tôn vinh #italic Lares Compitales#!, các vị thần hộ gia đình của ngã tư đường."
+ lupercalia_tt: "Lễ hội Lupercalia xoay quanh chủ đề sức khỏe, sinh sản và thanh tẩy thành phố."
+ quinquatria_tt: "Quinquatria là một lễ hội để tôn vinh Nữ thần [ShowGodName('athena_god')]."
+ fordicidia_tt: "Fordicidia là một lễ hội xoay quanh sự sinh sản, nông nghiệp và chăn nuôi. Trong sự kiện này, những người tham gia lễ hội hiến tế một con bò đang mang thai cho nữ thần đất, #italic Tellus#!."
+ mercuralia_tt: "Mercuralia là một lễ hội để tôn vinh vị thần đưa tin, [ShowGodName('hermes_god')]."
+ vestalia_tt: "Vestalia là lễ hội tôn vinh nữ thần của bếp lửa, #italic Vesta#!."
+ neptunalia_tt: "Lễ hội Neptunalia là một lễ hội tôn vinh Thần [ShowGodName('poseidon_god')]."
+ vinalia_rustica_tt: "Lễ hội Vinalia Rustica xoay quanh vụ thu hoạch nho, sự phát triển của rau củ và sự sinh sôi nảy nở. Lễ hội được tổ chức để tôn vinh cả [ShowGodName('zeus_god')] và [ShowGodName('aphrodite_god')]."
+ ludi_romani_tt: "Lễ hội Ludi Romani có một loạt trò chơi và hoạt động giải trí để tôn vinh [ShowGodName('zeus_god')]."
+ equus_october_tt: "Tháng Mười Equus bao gồm các lễ hội đua ngựa và lễ hiến tế ngựa để tôn vinh [ShowGodName('ares_god')], trùng với thời điểm kết thúc mùa chiến dịch nông nghiệp và quân sự."
+ ludi_plebeii_tt: "Ludi Plebeii là một lễ hội bao gồm nhiều buổi biểu diễn kịch nghệ và các cuộc thi thể thao xoay quanh người dân thường."
+ saturnalia_tt: "Saturnalia là một lễ hội để tôn vinh thần thời gian, #italic Saturn#!."
+
+ greek_festivals: "Hồi sinh một lễ hội Hy Lạp cổ đại"
+ greek_festivals_desc: "Mỗi vùng miền trong lãnh thổ của chúng ta đều có một lễ hội đặc biệt để tôn vinh một hoặc nhiều vị thần của chúng ta. Chúng ta sẽ sử dụng quyền lực của nhà nước để hỗ trợ mọi vùng miền và tăng cường nỗ lực của họ nhằm tạo nên buổi lễ long trọng nhất từ trước đến nay."
+ greek_festivals_tt: "Chúng tôi có địa điểm kinh doanh tại ít nhất một trong các tỉnh sau: [ShowProvinceDefinitionName('laconia_province')], [ShowProvinceDefinitionName('achaea_province')], [ShowProvinceDefinitionName('arcadia_province')], [ShowProvinceDefinitionName('attica_province')], [ShowProvinceDefinitionName('smyrna_province')], [ShowProvinceDefinitionName('central_macedonia_province')], [ShowProvinceDefinitionName('lower_macedonia_province')], [ShowProvinceDefinitionName('aetolia_province')], [ShowProvinceDefinitionName('rodos_province')], [ShowProvinceDefinitionName('messenia_province')], [ShowProvinceDefinitionName('aydin_province')]."
+ gymnopaedia_tt: "Lễ hội Gymnopaedia được tổ chức ở #italic Sparta#! để tôn vinh thần #italic Apollo#!."
+ gymnopaedia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('gymnopaedia_modifier')]."
+ laphria_tt: "Lễ hội Laphria được tổ chức ở [ShowProvinceDefinitionName('achaea_province')] để tôn vinh nữ thần #italic Artemis#!."
+ laphria_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('laphria_modifier')]."
+ lykaia_tt: "Lễ hội Lykaia được tổ chức ở [ShowProvinceDefinitionName('arcadia_province')] như một nghi lễ trưởng thành dành cho thanh thiếu niên và như một biện pháp bảo vệ chống lại mối đe dọa của người sói."
+ lykaia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('lykaia_modifier')]."
+ panathenaic_games_tt: "Đại hội Panathenaic được tổ chức ở [ShowProvinceDefinitionName('attica_province')] để tôn vinh Nữ thần [ShowGodName('athena_god')]."
+ panathenaic_games_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('panathenaic_games_modifier')]."
+ apaturia_tt: "Lễ hội Apaturia được tổ chức ở [ShowProvinceDefinitionName('smyrna_province')] để tôn vinh các vị thần [ShowGodName('zeus_god')] và [ShowGodName('athena_god')]."
+ apaturia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('apaturia_modifier')]."
+ hetairideia_tt: "Lễ hội Hetairideia được tổ chức ở [ShowProvinceDefinitionName('central_macedonia_province')] để tôn vinh vị thần [ShowGodName('zeus_god')]."
+ hetairideia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('hetairideia_modifier')]."
+ apellai_tt: "Lễ hội Apellai được tổ chức ở [ShowProvinceDefinitionName('aetolia_province')] để tôn vinh thần #italic Apollo#!."
+ apellai_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('apellai_modifier')]."
+ halieia_tt: "Lễ hội Halieia được tổ chức ở [ShowProvinceDefinitionName('rodos_province')] để tôn vinh thần #italic Helios#!."
+ halieia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('halieia_modifier')]."
+ heraclean_games_tt: "Các trò chơi Heraclean được tổ chức ở [ShowProvinceDefinitionName('lower_macedonia_province')] để tôn vinh anh hùng và thần #italic Heracles#!."
+ heraclean_games_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('heraclean_games_modifier')]."
+ carneia_tt: "Lễ hội Carneia được tổ chức ở [ShowProvinceDefinitionName('messenia_province')] để tôn vinh thần #italic Apollo#!."
+ carneia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('carneia_modifier')]."
+ panionia_tt: "Lễ hội Panionia được tổ chức ở [ShowProvinceDefinitionName('aydin_province')] để tôn vinh vị thần [ShowGodName('poseidon_god')]."
+ panionia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('panionia_modifier')]."
+
+
+ hire_advisor_eunuch_chance_tt: "10–100% cơ hội thuê một [ShowTraitName('eunuch')] [character|e] với mức trung bình cao hơn [abilities|e], được tính theo [ShowBureaucracyTypeName('court_eunuchs_bureaucracy')] sự củng cố và [ShowModifierTypeName('eunuch_power')]."
+
+ grant_a_triumph: "Hãy trao chiến thắng"
+ grant_a_triumph_desc: "Những thành công cần được ăn mừng. Một nhà lãnh đạo quân đội tài ba nên được giới thiệu với dân chúng như một người chiến thắng trong một cuộc diễu hành khải hoàn hoành tráng."
+ grant_a_triumph_tt: "Chúng ta đã giành chiến thắng trong một cuộc chiến trong 5 năm qua."
+ grant_a_triumph_triumphant_bonus_tt: "Người được chọn [character|e] sẽ nhận được đặc điểm [ShowTraitName('triumphant')]"
+
+
+
+ 

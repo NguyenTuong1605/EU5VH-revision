@@ -1,0 +1,60 @@
+﻿l_english: 
+
+#Misc
+  generic_colonize_explore: "Mạo hiểm bước vào vùng đất chưa được khám phá"
+  generic_colonize_explore_DESCRIPTION: "Tiếng gọi của những chân trời xa xăm và những vùng đất chưa được khai phá khơi dậy tham vọng của chúng ta. Chúng ta phải lập bản đồ biển cả, khám phá những vùng lãnh thổ mới và mở rộng tầm ảnh hưởng để đảm bảo sự thịnh vượng cho vương quốc trong tương lai."
+  generic_colonize_explore_CRITERIA_DESCRIPTION: "Chúng ta hoặc đã bắt đầu khám phá những vùng biển chưa được khai phá, hoặc đã đặt nền móng cho sự bành trướng thuộc địa."
+  generic_colonize_explore_BUTTON_TOOLTIP: "Điều chưa biết mang đến tiềm năng vô hạn cho sự phát triển, giàu có và danh vọng. Chúng ta phải đón nhận nó."
+  generic_colonize_explore_BUTTON_DETAILS: "Thế giới rộng lớn bên ngoài biên giới của chúng ta đầy rẫy những bí ẩn và cơ hội. Bằng cách khám phá những vùng đất chưa được biết đến và thiết lập thuộc địa, chúng ta có thể khẳng định vị trí của mình trong lịch sử và định hình vận mệnh của vương quốc!"
+
+#Missions
+  mission_hire_explorer: "Thuê nhà thám hiểm"
+  mission_hire_explorer_desc: "Chúng ta cần những nhà thám hiểm khỏe mạnh để khai thác triệt để những điều chưa biết."
+  mission_chart_horizon: "Vạch ra đường chân trời"
+  mission_chart_horizon_desc: "Những cuộc thám hiểm trên bộ và trên biển sẽ khai phá chân trời, khám phá và lập bản đồ những vùng đất chưa từng được con người chúng ta đặt chân đến."
+  mission_new_maps: "Bản đồ mới"
+  mission_new_maps_desc: "Để hiểu đúng tầm quan trọng của những khám phá mới, chúng ta phải thúc đẩy các cuộc thám hiểm nhằm lập bản đồ và hoàn thiện các vùng lãnh thổ đó."
+  mission_overseas_efforts: "Nỗ lực ở nước ngoài"
+  mission_overseas_efforts_desc: "Rõ ràng là chúng ta đang đứng trước ngưỡng cửa của một kỷ nguyên mới. Tiến lên phía trước và chinh phục những vùng đất chưa được khám phá chính là cách để ghi tên mình vào sử sách trong nhiều thế kỷ tới."
+  mission_settle_horizon: "Định cư ở chân trời"
+  mission_settle_horizon_desc: "Nhu cầu mở rộng đã khiến các cố vấn của chúng tôi ủng hộ ý tưởng cử người đến các thuộc địa tiềm năng. Dòng người định cư chắc chắn sẽ dẫn đến sự lan tỏa kiến thức và việc áp dụng các công nghệ mới cũng như hàng hóa thô."
+  mission_colonial_ambitions: "Tham vọng thuộc địa"
+  mission_colonial_ambitions_desc: "Việc thiết lập thuộc địa ở nước ngoài và khai thác tài nguyên của chúng là một cách tuyệt vời để mở rộng phạm vi thương mại và do đó, cả sức mạnh của chúng ta. Để đạt được mục tiêu đó, chúng ta phải tìm cách thiết lập các thuộc địa, sẵn sàng phục vụ và thúc đẩy lợi ích của chúng ta."
+
+
+#Tooltips
+  land_explo_key: "Nếu chúng ta hoàn thành nhiệm vụ với ít nhất #Y 1#! đất [exploration|e]:"
+  yes_land_explo_bonus_tt: "@trigger_yes! $land_explo_key$"
+  no_land_explo_bonus_tt: "@trigger_no! $land_explo_key$"
+  sea_explo_key: "Nếu chúng ta hoàn thành nhiệm vụ với ít nhất #Y 1#! biển [exploration|e]:"
+  yes_sea_explo_bonus_tt: "@trigger_yes! $sea_explo_key$"
+  no_sea_explo_bonus_tt: "@trigger_yes! $sea_explo_key$"
+  mission_colonial_ambitions_tt: "Một trong những người dân thuộc địa của chúng tôi [subjects|e] sẽ nhận được khoản giảm giá #G #! cho [liberty_desire|e] của họ"
+  mission_settle_horizon_tt: "Hàng tháng [events|e] về các khu định cư thuộc địa của chúng ta có thể diễn ra trong khi [mission_task|e] này đang hoạt động"
+  
+ 
+
+#Events
+
+  generic_colonial_exploration_events.1.title: "Những nhà thám hiểm đối đầu"
+  generic_colonial_exploration_events.1.desc: "Thời đại vĩ đại của việc lập bản đồ chân trời đã sản sinh ra một thế hệ những nhà hàng hải và nhà thám hiểm tài ba, khao khát khám phá những điều chưa biết. Trong số họ, nhiều nhà thám hiểm nổi tiếng như [target_character_1.GetName] và [target_character_2.GetName] đã nổi lên, mỗi người đều khao khát lên đường và tạo dựng tên tuổi cho mình. \n\n Bản chất cạnh tranh của họ đã thúc đẩy cả hai vươn lên tầm cao hơn, cố gắng vượt trội hơn nhau về kỹ năng và tham vọng. Khi sự cạnh tranh của họ ngày càng gay gắt, một trong số họ bắt đầu nổi bật, tài năng xuất chúng của họ tỏa sáng hơn bao giờ hết, sẵn sàng dẫn dắt dân tộc chúng ta đến vinh quang lớn lao hơn nữa."
+  generic_colonial_exploration_events.1.a: "Ưu ái [target_character_1.GetNameWithNoTooltip]."
+  generic_colonial_exploration_events.1.b: "[target_character_2.GetNameWithNoTooltip] sẽ dẫn chúng ta đến vinh quang!"
+  generic_colonial_exploration_events.1.c: "Còn [target_character_3.GetNameWithNoTooltip] thì sao?"
+  generic_colonial_exploration_events.1.d: "Sự vĩ đại như vậy không thể bị giới hạn bởi chỉ một cá nhân!"
+  next_completed_exploration_will_fire_event_tt: "[exploration|e] tiếp theo mà chúng ta hoàn thành trong vòng #Y 10#! năm tới sẽ kích hoạt [event|e]"
+
+  generic_colonial_exploration_events.2.title: "Tương lai của ngành thám hiểm"
+  generic_colonial_exploration_events.2.desc: "Sau nhiều tháng hành trình đầy nguy hiểm và lập bản đồ tỉ mỉ, các nhà thám hiểm của chúng ta đã trở về với những ghi chép chi tiết về những vùng đất xa xôi và vùng biển chưa được khám phá. Những phát hiện của họ thật phi thường, mang lại cả cơ hội tức thời cho các cuộc thám hiểm tiếp theo và những hiểu biết có thể thúc đẩy khoa học hàng hải.\n\nTuy nhiên, [ROOT.GetCountry.GetGovernment.GetCourtTitle] lại chia rẽ về cách tốt nhất để sử dụng nguồn kiến thức phong phú này. Một số người cho rằng nên trao quyền cho nhà thám hiểm triển vọng nhất để tiếp tục vượt qua các giới hạn, trong khi những người khác ủng hộ việc hướng những khám phá này vào tiến bộ công nghệ để mang lại lợi ích cho các thế hệ tương lai. Quyết định chắc chắn sẽ định hình hướng đi của những nỗ lực thám hiểm của người dân chúng ta."
+  generic_colonial_exploration_events.2.a: "Hãy tài trợ cho các nghiên cứu trong tương lai."
+  generic_colonial_exploration_events.2.b: "Hãy ủng hộ các nhà thám hiểm của chúng tôi ngay bây giờ."
+
+  generic_colonial_exploration_events.3.title: "Tương lai của ngành thám hiểm"
+  generic_colonial_exploration_events.3.desc: "Những người định cư ở [target_charter.GetName] đã đề xuất một kế hoạch cải đạo người bản địa sang [ROOT.GetCountry.GetReligion.GetName] và sau đó sang văn hóa [ROOT.GetCountry.GetCulture.GetName], tin rằng những nỗ lực như vậy không chỉ mang lại sự giác ngộ tâm linh mà còn thúc đẩy sự hội nhập chặt chẽ hơn với thuộc địa.\n\nBằng cách chấp nhận lối sống của chúng ta, người bản địa có thể đóng góp trực tiếp hơn vào sự phát triển và thịnh vượng của thuộc địa. Tuy nhiên, nỗ lực như vậy sẽ đòi hỏi sự hỗ trợ tài chính đáng kể từ [ROOT.GetCountry.GetCapital.GetName] để tài trợ cho công việc truyền giáo và các chương trình văn hóa. Trong khi một số người coi đây là một khoản đầu tư quan trọng cho tương lai của hiến chương, những người khác lại cảnh báo chống lại việc can thiệp vào lối sống của người bản địa, lo sợ rằng điều đó có thể phá vỡ sự cân bằng mong manh trong tỉnh."
+  generic_colonial_exploration_events.3.a: "Chúng tôi sẽ tài trợ cho những nỗ lực này."
+  generic_colonial_exploration_events.3.b: "Chúng ta đừng nên phá vỡ hiện trạng."
+  natives_left_undisturbed_tt: "#italic Người dân bản địa ở [target_charter.GetNameWithNoTooltip] sẽ không bị quấy rầy#!"
+
+  generic_colonial_exploration_events.4.title: "Colony đang thu hút được sự chú ý"
+  generic_colonial_exploration_events.4.desc: "Tin tức về vùng đất rộng lớn và những cơ hội đầy hứa hẹn ở [target_charter.GetName] đã bắt đầu lan rộng khắp quê hương. Các thương nhân, nông dân và những gia đình ưa mạo hiểm đều bị cuốn hút bởi những câu chuyện về sự thịnh vượng và tự do ở thế giới mới này.\n\n Được khích lệ bởi những thành công của những người định cư đầu tiên, nhiều người hiện đang chuẩn bị thực hiện cuộc hành trình vượt biển để tìm kiếm một cuộc sống tốt đẹp hơn. Sự gia tăng quan tâm này hứa hẹn sẽ thúc đẩy dân số của thuộc địa và đẩy nhanh sự phát triển của nó, biến nó thành một trung tâm hoạt động và tăng trưởng thịnh vượng."
+  generic_colonial_exploration_events.4.a: "Chúng ta chỉ có thể hy vọng xu hướng này sẽ tiếp tục."

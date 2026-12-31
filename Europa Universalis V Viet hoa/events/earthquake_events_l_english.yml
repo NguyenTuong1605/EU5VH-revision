@@ -1,0 +1,52 @@
+﻿l_english: 
+
+ STATIC_MODIFIER_NAME_minor_recovery_effort: "Những nỗ lực phục hồi nhỏ"
+ STATIC_MODIFIER_NAME_major_recovery_effort: "Những nỗ lực phục hồi quy mô lớn"
+ earthquake_events.1.title: "Động đất ở [target_location.GetNameWithNoTooltip]"
+ earthquake_events.1.desc: "Than ôi, một thảm họa lớn đã xảy ra [target_location.GetName]. Cứ như thể trời và đất tách ra, tạo ra hoạt động địa chấn mạnh mẽ dẫn đến việc nhiều người dân phải di dời và nhiều tòa nhà trên khắp thành phố bị phá hủy. Trên hết, [ShowWorkOfArtName('hagia_sophia')] tuyệt vời của chúng ta đã bị thiệt hại nặng nề, có thể mất nhiều năm và tốn kém để sửa chữa..."
+ earthquake_events.1.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
+ earthquake_events.1.b: "Hãy cấp kinh phí sửa chữa ngay lập tức!"
+
+ earthquake_events.title: "Trận động đất [target_location.GetNameWithNoTooltip] của [GetCurrentYear]"
+
+ earthquake_events_minor.desc: "Khu vực xung quanh [target_location.GetName] đã ghi nhận một loạt trận động đất trong vài ngày qua. Mặc dù người dân hoảng loạn và thiệt hại đáng kể đã xảy ra cả trong trận động đất và các vụ cháy sau đó, nhưng may mắn thay, thiệt hại dường như vẫn trong tầm kiểm soát. Các cố vấn của chúng tôi cũng chỉ ra rằng chúng ta có thể tận dụng sự tàn phá này như một cơ hội thuận lợi để tái đầu tư vào [target_location.GetNameWithNoTooltip] và định hình nó theo mong muốn của chúng ta."
+ earthquake_events_minor.a: "[target_location.GetOwner.Custom('common_string_negative')]"
+ earthquake_events_minor.a.tt: "[target_location.GetName] và [locations|E] lân cận sẽ mất một lượng nhỏ [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị phá hủy bởi thảm họa."
+ earthquake_events_minor.b: "Ủng hộ [target_location.GetNameWithNoTooltip] bằng một ít tiền"
+ earthquake_events_minor.b.tt: "[target_location.GetName] và khu vực lân cận [locations|E] sẽ mất một lượng nhỏ [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị phá hủy bởi thảm họa. Với khoản đầu tư của chúng tôi vào [location|E], chúng tôi sẽ dễ dàng hơn trong việc tái thiết."
+
+ earthquake_events_major.desc: "Một trận động đất đã xảy ra tại [target_location.GetName]! Những dư chấn mạnh trong vài ngày qua đã tàn phá [target_location.GetNameWithNoTooltip] và khu vực xung quanh trên diện rộng. Mặc dù phần lớn thiệt hại vẫn chưa được thống kê đầy đủ, nhưng rõ ràng là sự tàn phá do sự kiện này gây ra sẽ ảnh hưởng đến khu vực trong một thời gian dài, trừ khi chúng ta hành động ngay lập tức và gửi viện trợ đến những người bị ảnh hưởng!"
+ earthquake_events_major.a: "[target_location.GetOwner.Custom('common_string_negative')]"
+ earthquake_events_major.a.tt: "[target_location.GetName] và [locations|E] lân cận sẽ mất một lượng lớn [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị phá hủy bởi thảm họa."
+ earthquake_events_major.b: "Việc tái đầu tư là cần thiết để giúp [target_location.GetNameWithNoTooltip] phục hồi"
+ earthquake_events_major.b.tt: "[target_location.GetName] và khu vực lân cận [locations|E] sẽ mất một lượng lớn [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị phá hủy bởi thảm họa. Với khoản đầu tư của chúng tôi vào [location|E], chúng tôi sẽ dễ dàng hơn trong việc tái thiết."
+
+ earthquake_events_catastrophic.desc: "Trong vài ngày qua, một trận động đất kinh hoàng chưa từng có đã xảy ra ở [target_location.GetName]! Sức mạnh của trận động đất này lớn hơn nhiều so với những gì chúng ta thường trải nghiệm và người dân [target_location.GetNameWithNoTooltip] đã phải chịu đựng rất nhiều trong thảm họa này. Nhiều người bị chôn vùi trong đống đổ nát của các tòa nhà, thậm chí nhiều người hơn nữa mất nhà cửa và nơi trú ẩn. Nếu không có sự tái đầu tư, [target_location.GetNameWithNoTooltip] chắc chắn sẽ mất hàng thập kỷ để phục hồi đúng cách và chúng ta nên chăm sóc đúng mức cho khu vực bị ảnh hưởng."
+ earthquake_events_catastrophic.a: "[target_location.GetOwner.Custom('common_string_negative')]"
+ earthquake_events_catastrophic.a.tt: "[target_location.GetName] và [locations|E] lân cận sẽ mất một lượng lớn [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị phá hủy bởi thảm họa."
+ earthquake_events_catastrophy.b: "Chúng ta cần giúp đỡ những người bất hạnh!"
+ earthquake_events_catastrophy.b.tt: "[target_location.GetName] và khu vực lân cận [locations|E] sẽ mất một lượng lớn [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị phá hủy bởi thảm họa. Với khoản đầu tư của chúng tôi vào [location|E], chúng tôi sẽ dễ dàng hơn trong việc tái thiết."
+
+ #specific earthquake loc
+ earthquake_events.79.historical_info: "Trận động đất tàn phá Lisbon là một thảm họa kinh hoàng, gây chấn động khắp châu Âu và thậm chí cả Tân Thế giới. Vào ngày 1 tháng 11 năm 1755, mặt đất đột nhiên rung chuyển và các tòa nhà bắt đầu đổ sụp. Đối với những người sống sót, thảm họa vẫn chưa kết thúc khi lửa bùng lên khắp thành phố, được gió mạnh thổi bùng. Hàng ngàn người đã trở thành nạn nhân của cơn sóng thần khổng lồ ập vào đất liền chỉ vài phút sau đó. Số người chết được ước tính vào thời điểm đó là từ 20.000 đến 40.000 người, và xét tất cả các yếu tố, lời giải thích #italic sự trừng phạt của Chúa#! là một quan điểm được lan truyền rộng rãi ở cả Bồ Đào Nha và các nơi khác."
+
+ earthquake_events.7.historical_info: "Trận động đất Lisbon năm 1531 xảy ra vào sáng ngày 26 tháng 1 năm 1531. Cường độ rung lắc dữ dội kết hợp với trận lũ lụt sau đó của sông Tagus và sóng thần ập vào bờ biển Bồ Đào Nha đã gây thiệt hại nghiêm trọng cho thành phố và khiến khoảng 30.000 người thiệt mạng."
+
+ earthquake_events.1000.title: "Trận động đất [target_location.GetNameWithNoTooltip]"
+ earthquake_events.1000.desc: "Như thể vận rủi của chúng ta chưa chấm dứt, một trận động đất kinh hoàng đã ập đến [target_location.GetName] và các khu vực xung quanh. Gần như mọi tòa nhà trong thành phố đều bị phá hủy, khiến hàng nghìn cư dân phải bỏ chạy tìm nhà mới ở nơi khác. Nhưng đây không chỉ là một đòn giáng mạnh vào nền kinh tế từng rất sôi động của [target_location.GetNameWithNoTooltip] — mà nó còn có thể mở đường cho kẻ thù xâm lược!"
+ earthquake_events.1000.a: "Xin Chúa thương xót chúng ta!"
+ earthquake_events.1000.b: "Chúng ta phải lập tức điều quân đến củng cố khu vực này."
+ earthquake_events.1000.tt: "[target_location.GetName] và các khu vực ven biển lân cận [locations|E] sẽ mất [prosperity|e], mất [pops|e] và một số [buildings|e] sẽ bị ảnh hưởng bởi thảm họa"
+ earthquake_events.1000.historical_info: "Trận động đất ngày 2 tháng 3 năm 1354 đã tàn phá Gallipoli. Quân Ottoman nhanh chóng nắm bắt cơ hội vượt qua eo biển Dardanelles và chiếm thành phố, nhờ đó giành được chỗ đứng đầu tiên ở châu Âu."
+
+ earthquake_events.1001.title: "$earthquake_events.1000.title$"
+ earthquake_events.1001.desc: "Thành phố [target_country.GetAdjectiveWithNoTooltip] của [target_location.GetName] đã bị một trận động đất tàn phá, và giờ đây nằm trong tình trạng hỗn loạn và đổ nát. Người dân tản mát khắp nơi và hệ thống phòng thủ đang rối ren. Đây dường như là một cơ hội trời cho để cố gắng giành lại thành phố từ [target_country.GetName], và tái định cư nó với những thần dân trung thành của chúng ta. Nhưng một cách tiếp cận thận trọng hơn là mời một số người dân thị trấn có tay nghề cao đến định cư ở [capital_location.GetName]."
+ earthquake_events.1001.a: "Một dấu hiệu từ Chúa! Lên kế hoạch tấn công!"
+ earthquake_events.1001.b: "Khuyến khích những người bị ảnh hưởng chuyển đến [capital_location.GetNameWithNoTooltip]."
+ earthquake_events.1001.historical_info: "$earthquake_events.1000.historical_info$"
+
+ earthquake_events.1100.title: "Số phận của [target_location.GetNameWithNoTooltip]"
+ earthquake_events.1100.entry: "Số phận của Gallipoli"
+ earthquake_events.1100.desc: "[target_location.GetName] nằm trong đống đổ nát sau trận động đất, và cuộc chinh phục của chúng ta không làm cho nó tốt hơn. Nhưng thành phố hoang vắng này mang đến một cơ hội tuyệt vời cho việc tái định cư, và [ShowCultureName('turkish_culture')] người Anatolia thuộc cả tầng lớp thành thị và du mục đã bắt đầu di chuyển đến - tất nhiên là được chúng ta khuyến khích. Điều này sẽ trở thành một cứ điểm quan trọng ở Rumelia!"
+ earthquake_events.1100.a: "Đó là ý muốn của Chúa."
+ earthquake_events.1100.historical_info: "Sau khi tướng Süleyman Pasha của Đế quốc Ottoman chinh phục Gallipoli, thành phố hoang vắng này được tái định cư bởi những người Thổ Nhĩ Kỳ di cư từ Anatolia, và trở thành thành trì đầu tiên của người Thổ Nhĩ Kỳ ở châu Âu. Điều này gây ra nhiều lo ngại ở Constantinople, và cuối cùng dẫn đến cuộc Thập tự chinh Savoyard năm 1366-1367."

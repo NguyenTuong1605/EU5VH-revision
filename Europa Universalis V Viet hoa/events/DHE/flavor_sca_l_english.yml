@@ -1,0 +1,6 @@
+﻿l_english: 
+ flavor_sca.1.title: "Sự thống nhất của [ShowRegionNameWithNoTooltip('scandinavian_region')]"
+ flavor_sca.1.entry: "Thống nhất Scandinavia"
+ flavor_sca.1.desc: "Lần đầu tiên trong lịch sử, tất cả các vương quốc của [ShowRegionName('scandinavian_region')] đã được thống nhất dưới một vị vua duy nhất. Sự thống nhất mang tính bước ngoặt này đánh dấu một kỷ nguyên mới trong lịch sử của chúng ta, thiết lập vị thế của chúng ta như một cường quốc hùng mạnh trên trường châu Âu. Với sự hợp nhất của các vương quốc phía bắc này, chúng ta không chỉ thống nhất ảnh hưởng văn hóa và chính trị mà còn củng cố vị thế của mình trong các vấn đề quốc tế."
+ flavor_sca.1.a: "Một thành công vang dội!"
+ flavor_sca.1.historical_info: "Trong lịch sử, việc thống nhất Scandinavia thành một vương quốc tập trung duy nhất chưa bao giờ được thực hiện trọn vẹn. Mặc dù nhiều liên minh giữa các vương quốc, chẳng hạn như Liên minh Kalmar vào cuối thế kỷ 14 và đầu thế kỷ 15 và những nỗ lực của Đế quốc Thụy Điển vào thế kỷ 17, đại diện cho những nỗ lực đáng kể nhằm củng cố quyền lực của Scandinavia dưới một sự cai trị thống nhất, nhưng cuối cùng chúng đều tồn tại trong thời gian ngắn hoặc không hiệu quả."

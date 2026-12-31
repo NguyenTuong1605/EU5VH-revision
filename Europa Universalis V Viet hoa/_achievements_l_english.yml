@@ -1,0 +1,282 @@
+﻿l_english: 
+ ACHIEVEMENTS_LABEL: "Thành tựu"
+ ACHIEVEMENT_GROUP_TOOLTIP_TITLE: "Độ khó thành tựu"
+ ACHIEVEMENT_LOCKED_TEXT: "Thành tích chưa đạt được trong chiến dịch hiện tại"
+ ACHIEVEMENT_LOCKED_REQUIREMENTS_TITLE: "#V Điều kiện mở khóa#!:"
+ ACHIEVEMENT_NOT_POSSIBLE_TITLE: "Thành tích không khả dụng"
+ ACHIEVEMENT_REQUIRES_DLC_TITLE: "Thành tích DLC"
+ ACHIEVEMENT_REQUIRES_DLC: "Đã bật DLC: [GameDLC.GetName]"
+ ACHIEVEMENT_NOT_POSSIBLE_IRONMAN: "Thành tích chỉ có thể đạt được ở chế độ Ironman."
+ IRONMAN_LABEL: "Người Sắt"
+ IRONMAN_SAVEGAME_NAME: "Người Sắt của $COUNTRY$"
+ IRONMAN_SAVELABEL_NAME: "Ironman Đã Lưu Trò Chơi"
+ IRONMAN_PAUSE_MENU_TOOLTIP: "#T $IRONMAN_LABEL$"
+ ENABLE_IRONMAN: "Cho phép"
+ DISABLE_IRONMAN: "Vô hiệu hóa"
+ GAME_RULE_BLOCKS_ACHIEVEMENTS: "Luật chơi này vô hiệu hóa Thành tích."
+ GAME_BLOCKS_ACHIEVEMENTS: "Thiết lập này vô hiệu hóa Thành tích."
+ GAME_ALLOW_ACHIEVEMENTS: "Cài đặt sẵn này cho phép Thành tích"
+ GAME_RULE_BLOCKS_IRONMAN: "Luật chơi này vô hiệu hóa chế độ Ironman."
+ GAME_RULE_BLOCKS_ACHIEVEMENTS_IRONMAN: "Luật chơi này vô hiệu hóa cả Thành tích và chế độ Ironman."
+ IRONMAN_ENABLED_NO_HEADER: "#P Đã bật#!"
+ IRONMAN_DISABLED_NO_HEADER: "#N Đã tắt#!"
+ ACHIEVEMENTS_ENABLED_NO_HEADER: "#P Còn hàng#!"
+ ACHIEVEMENTS_DISABLED_NO_HEADER: "#N Không có sẵn#!"
+ ACHIEVEMENTS_DISABLED_NO_HEADER_PLAY_BUTTON: "#N Không khả dụng#!\n\nHiện tại không thể mở khóa thành tích khi đang chơi game.\n$ACHIEVEMENTS_EXPLANATION$"
+ ACHIEVEMENTS_EXPLANATION: "#indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\n$EFFECT_LIST_BULLET$Bạn chơi Chế độ chơi đơn\n$EFFECT_LIST_BULLET$Chế độ Ironman được bật\n$EFFECT_LIST_BULLET$Trò chơi chưa đến ngày kết thúc\n$EFFECT_LIST_BULLET$Bạn không sử dụng file lưu game của người chơi khác\n$EFFECT_LIST_BULLET$Các file game ảnh hưởng đến lối chơi không bị sửa đổi và bạn không sử dụng bất kỳ tùy chọn khởi chạy đặc biệt nào. (ví dụ: mã kiểm tra không bị sửa đổi)"
+ ACHIEVEMENT_GROUP_TITLE_CAESAR: "[Group.GetName]"
+ ACHIEVEMENT_GROUP_AMOUNT_CAESAR: "[Group.CalcNumberOfUnlockedVisibleAchievements] / [Group.GetNumberOfVisibleAchievements]"
+
+ # Achievements Very Easy
+ ACHIEVEMENT_until_death_do_us_apart: "Cho đến khi cái chết chia lìa đôi ta"
+ ACHIEVEMENT_DESC_until_death_do_us_apart: "Đảm bảo một cuộc hôn nhân hoàng gia với một quốc gia khác."
+ until_death_do_us_apart_tt: "Chúng tôi có một [royal_marriage|e]"
+
+ ACHIEVEMENT_that_is_mine: "Đó là của tôi!"
+ ACHIEVEMENT_DESC_that_is_mine: "Chinh phục một địa điểm."
+ that_is_mine_tt: "Chúng ta đã chinh phục được [location|e]"
+
+ ACHIEVEMENT_victorious: "Thắng lợi!"
+ ACHIEVEMENT_DESC_victorious: "Giành chiến thắng trong một cuộc chiến."
+ victorious_tt: "Chúng tôi đã thắng một [war|e]"
+
+ ACHIEVEMENT_its_just_business: "Chuyện thường tình thôi"
+ ACHIEVEMENT_DESC_its_just_business: "Tạo lập thị trường."
+ its_just_business_tt: "Chúng tôi đã tạo ra một [market|e]"
+
+ ACHIEVEMENT_all_in_favor: "Tất cả đều tán thành"
+ ACHIEVEMENT_DESC_all_in_favor: "Thông qua một dự luật tại Quốc hội."
+ all_in_favor_tt: "Chúng tôi đã vượt qua [parliament_issue|e]"
+
+ ACHIEVEMENT_patron_of_the_arts: "Người bảo trợ nghệ thuật"
+ ACHIEVEMENT_DESC_patron_of_the_arts: "Mời một nghệ sĩ."
+ patron_of_the_arts_tt: "Chúng tôi đã mời một [artist|e]"
+
+ ACHIEVEMENT_combined_arms: "Binh chủng phối hợp"
+ ACHIEVEMENT_DESC_combined_arms: "Có thể huy động đồng thời lực lượng dân quân"
+
+ ACHIEVEMENT_rule_of_law: "Nguyên tắc pháp quyền"
+ ACHIEVEMENT_DESC_rule_of_law: "Thay đổi chính sách."
+ rule_of_law_tt: "Chúng tôi đã thay đổi một [policy|e] trong một [law|e]"
+  
+ ACHIEVEMENT_brothers_in_arms: "Anh em đồng đội"
+ ACHIEVEMENT_DESC_brothers_in_arms: "Trở thành người tham gia thứ cấp trong một cuộc chiến mà bất kỳ người tham gia đồng minh nào có 90% điểm chiến tranh."
+
+ ACHIEVEMENT_city_of_cities: "Thành phố của các thành phố"
+ ACHIEVEMENT_DESC_city_of_cities: "Sở hữu một tỉnh trọng điểm với ít nhất 100 điểm phát triển."
+
+ ACHIEVEMENT_cold_war: "Chiến tranh Lạnh"
+ ACHIEVEMENT_DESC_cold_war: "Có một cuộc chiến không có xung đột kéo dài 2 năm."
+
+ ACHIEVEMENT_for_the_glory: "Vì vinh quang"
+ ACHIEVEMENT_DESC_for_the_glory: "Sáp nhập một thuộc địa bằng biện pháp ngoại giao."
+ for_the_glory_tt: "Chúng tôi đã sáp nhập một [subject|e]"
+
+ # Achievements Easy
+ ACHIEVEMENT_a_pile_of_gold: "Một đống vàng"
+ ACHIEVEMENT_DESC_a_pile_of_gold: "Sở hữu 35 địa điểm sản xuất vàng hoặc bạc."
+
+ ACHIEVEMENT_at_every_continent: "Trên mọi lục địa"
+ ACHIEVEMENT_DESC_at_every_continent: "Sở hữu một địa điểm kinh doanh tại mỗi châu lục."
+
+ ACHIEVEMENT_grand_coalition: "Liên minh lớn"
+ ACHIEVEMENT_DESC_grand_coalition: "Tham gia liên minh gồm hơn 5 quốc gia."
+
+ ACHIEVEMENT_it_belongs_in_a_museum: "Nó xứng đáng được trưng bày trong bảo tàng!"
+ ACHIEVEMENT_DESC_it_belongs_in_a_museum: "Sở hữu ngay một tác phẩm nghệ thuật mới."
+ it_belongs_in_a_museum_tt: "Chúng ta đã có được một [work_of_art|e] mới"
+
+ ACHIEVEMENT_a_cabinet_of_curiosities: "Tủ đồ vật kỳ lạ"
+ ACHIEVEMENT_DESC_a_cabinet_of_curiosities: "Hãy thực hiện đồng thời hành động của Nội các đối với cả ba loại hình."
+
+ ACHIEVEMENT_hearts_and_minds: "Trái tim và khối óc"
+ ACHIEVEMENT_DESC_hearts_and_minds: "Cải thiện quan điểm văn hóa với một quốc gia khác."
+ hearts_and_minds_tt: "Chúng tôi đã cải thiện [cultural_opinion|e] của một quốc gia khác"
+
+ ACHIEVEMENT_a_brave_new_world: "Một thế giới mới dũng cảm"
+ ACHIEVEMENT_DESC_a_brave_new_world: "Khám phá Thế giới Mới."
+
+ ACHIEVEMENT_three_mountains: "Ba ngọn núi"
+ ACHIEVEMENT_DESC_three_mountains: "Hình thành Ryūkyū."
+
+ ACHIEVEMENT_rule_britannia: "Nước Anh muôn năm!"
+ ACHIEVEMENT_DESC_rule_britannia: "Bắt đầu với tư cách là nước Anh"
+
+ ACHIEVEMENT_plus_ultra: "Plus Ultra"
+ ACHIEVEMENT_DESC_plus_ultra: "Giống như Castile hay Tây Ban Nha"
+
+
+ # Achievements Medium
+
+ ACHIEVEMENT_here_i_stand: "Tôi đứng đây"
+ ACHIEVEMENT_DESC_here_i_stand: "Hãy cải đạo sang Giáo hội Luther và khám phá 3 khía cạnh của đức tin."
+
+ ACHIEVEMENT_just_a_little_bit_more_patience: "Chỉ cần kiên nhẫn thêm một chút nữa thôi"
+ ACHIEVEMENT_DESC_just_a_little_bit_more_patience: "Chơi một chiến dịch từ năm 1337 đến năm 1836."
+
+ ACHIEVEMENT_potato_potato: "Khoai tây Khoai tây"
+ ACHIEVEMENT_DESC_potato_potato: "Khởi đầu là một quốc gia châu Âu"
+
+ ACHIEVEMENT_the_spice_must_flow: "Gia vị phải chảy"
+ ACHIEVEMENT_DESC_the_spice_must_flow: "Bắt đầu từ một quốc gia châu Âu"
+
+ ACHIEVEMENT_scientific_victory: "Chiến thắng khoa học"
+ ACHIEVEMENT_DESC_scientific_victory: "Cần nghiên cứu ít nhất 450 tiến bộ."
+
+ ACHIEVEMENT_cities_skyline: "Đường chân trời thành phố"
+ ACHIEVEMENT_DESC_cities_skyline: "Có tổng cộng 200 tầng nhà tại một địa điểm."
+
+ ACHIEVEMENT_moneytalks: "Tiền bạc lên tiếng"
+ ACHIEVEMENT_DESC_moneytalks: "Trở thành bá chủ kinh tế."
+
+ ACHIEVEMENT_doge_coins: "Đồng xu Doge"
+ ACHIEVEMENT_DESC_doge_coins: "Bắt đầu từ Venice"
+
+ ACHIEVEMENT_je_maintiendrai: "Je Maintiendrai"
+ ACHIEVEMENT_DESC_je_maintiendrai: "Hình thành nên Hà Lan như một quốc gia nhỏ"
+
+ ACHIEVEMENT_lion_of_the_north: "Sư Tử phương Bắc"
+ ACHIEVEMENT_DESC_lion_of_the_north: "Bắt đầu với tư cách là Thụy Điển"
+ lion_of_the_north_tt: "Chúng tôi đã tham gia tích cực vào cuộc chiến trong suốt [ShowSituationName('war_of_religions')] [situation|e]"
+
+ ACHIEVEMENT_the_navigator: "Người dẫn đường"
+ ACHIEVEMENT_DESC_the_navigator: "Giống như Bồ Đào Nha"
+
+ ACHIEVEMENT_true_heir_of_timur: "Người thừa kế đích thực của Timur"
+ ACHIEVEMENT_DESC_true_heir_of_timur: "Sau khi Timur trở thành người cai trị đất nước bạn"
+
+ ACHIEVEMENT_city_of_mans_desire: "Thành phố của khát vọng con người"
+ ACHIEVEMENT_DESC_city_of_mans_desire: "Bắt đầu với tư cách là Đế quốc Ottoman, chinh phục Constantinople và chấm dứt tình trạng "Sự trỗi dậy của người Thổ Nhĩ Kỳ" với tư cách là Beylik mạnh nhất."
+
+ ACHIEVEMENT_felix_austria: "Felix Áo"
+ ACHIEVEMENT_DESC_felix_austria: "Bắt đầu với tư cách là Áo"
+
+ ACHIEVEMENT_hongwu_di: "Hóngwǔ Dì"
+ ACHIEVEMENT_DESC_hongwu_di: "Với tư cách là người Minh"
+ hongwu_di_east_china_trigger_tt: "[ShowRegionName('east_china_region')] (không bao gồm [ShowAreaName('taiwan_area')]) thuộc sở hữu của [GetCountry('MNG').GetName] hoặc [subjects|e] của nó"
+
+ ACHIEVEMENT_break_the_yoke: "Phá vỡ ách nô lệ"
+ ACHIEVEMENT_DESC_break_the_yoke: "Phá vỡ ách thống trị của người Tatar với tư cách là một quốc gia Nga."
+ 
+ ACHIEVEMENT_lingua_franca: "Ngôn ngữ chung"
+ ACHIEVEMENT_DESC_lingua_franca: "Với tư cách là nước Pháp"
+ 
+ ACHIEVEMENT_crusader_kings: "Các vị vua Thập tự chinh"
+ ACHIEVEMENT_DESC_crusader_kings: "Giành chiến thắng trong một cuộc Thập tự chinh hoặc một cuộc Thánh chiến."
+ crusader_kings_tt: "Chúng tôi đã thắng một [war|e] với [ShowCasusBelliName('cb_crusade')] hoặc một [ShowCasusBelliName('cb_jihad')] [casus_belli|e]"
+
+
+ # Achievements Hard
+ ACHIEVEMENT_respected: "Kính trọng"
+ ACHIEVEMENT_DESC_respected: "Có 100 điểm Uy tín"
+
+ ACHIEVEMENT_letat_cest_moi: "L'État"
+ ACHIEVEMENT_DESC_letat_cest_moi: "Đạt giá trị 100 cho cả hai yếu tố Tập trung hóa và Chuyên chế."
+
+ ACHIEVEMENT_manchurian_candidate: "Ứng cử viên Mãn Châu"
+ ACHIEVEMENT_DESC_manchurian_candidate: "Bắt đầu với tư cách là một quốc gia có văn hóa Jurchen"
+
+ ACHIEVEMENT_house_of_hus: "Nhà cho Hus"
+ ACHIEVEMENT_DESC_house_of_hus: "Bắt đầu với tư cách là Bohemia"
+
+ ACHIEVEMENT_what_a_great_guy: "Thật là một người đàn ông tuyệt vời!"
+ ACHIEVEMENT_DESC_what_a_great_guy: "Hãy hiện diện ở mọi tiểu lục địa."
+
+ ACHIEVEMENT_total_control: "Kiểm soát hoàn toàn"
+ ACHIEVEMENT_DESC_total_control: "Có 20 địa điểm với 100% quyền kiểm soát."
+
+ ACHIEVEMENT_be_in_all_the_clubs: "Tham gia tất cả các câu lạc bộ"
+ ACHIEVEMENT_DESC_be_in_all_the_clubs: "Là thành viên của 6 tổ chức quốc tế."
+
+ ACHIEVEMENT_what_the_lord_giveth: "Những gì Chúa ban cho"
+ ACHIEVEMENT_DESC_what_the_lord_giveth: "Hãy bắt đầu bằng việc ban hành ít nhất 8 đặc quyền cho giới quý tộc"
+
+ ACHIEVEMENT_welfare_state: "Nhà nước phúc lợi"
+ ACHIEVEMENT_DESC_welfare_state: "Hãy thiết lập một kho dự trữ thực phẩm đầy đủ tại thị trường nước bạn với lượng hàng hóa ít nhất là 60.000 đơn vị."
+
+ ACHIEVEMENT_five_hundred_miles: "500 dặm"
+ ACHIEVEMENT_DESC_five_hundred_miles: "Sở hữu ít nhất 100 địa điểm"
+
+ ACHIEVEMENT_saladin_legacy: "Di sản của Saladin"
+ ACHIEVEMENT_DESC_saladin_legacy: "Bắt đầu từ triều đại Ayyubid"
+
+ ACHIEVEMENT_african_trade: "Thương mại châu Phi"
+ ACHIEVEMENT_DESC_african_trade: "Khởi đầu từ Kilwa"
+
+ ACHIEVEMENT_i_am_inevitable: "Tôi là điều không thể tránh khỏi"
+ ACHIEVEMENT_DESC_i_am_inevitable: "Nắm giữ tất cả các vị thế bá chủ."
+
+ ACHIEVEMENT_greatness_from_small_beginnings: "Sự vĩ đại bắt nguồn từ những khởi đầu nhỏ bé"
+ ACHIEVEMENT_DESC_greatness_from_small_beginnings: "Bắt đầu từ cấp Quận"
+
+ ACHIEVEMENT_goose_step_by_step: "Hướng dẫn từng bước cách làm ngỗng"
+ ACHIEVEMENT_DESC_goose_step_by_step: "Vì nước Phổ có hơn 50 giá trị xã hội chất lượng và mang tính tấn công."
+
+ ACHIEVEMENT_ill_be_wittelsback: "Tôi sẽ trở lại Wittelsback."
+ ACHIEVEMENT_DESC_ill_be_wittelsback: "Bắt đầu với tư cách là Brandenburg"
+ had_turmoil_in_brandenburg_disaster_tt: "Chúng tôi đã có [ShowDisasterName('turmoil_in_brandenburg')] [disaster|e]"
+ ill_be_wittelsback_tt: "Chúng tôi có điểm đầu tư Wittelsbacher là #Y 100#!"
+
+ ACHIEVEMENT_reformatio_imperii: "Reformatio Imperio"
+ ACHIEVEMENT_DESC_reformatio_imperii: "Hoàng đế Đế quốc La Mã Thần thánh đã ban hành các chính sách 'Hội nghị thường trực'"
+
+
+ # Achievements Very Hard
+
+ # Template
+# ACHIEVEMENT_name: ""
+# ACHIEVEMENT_DESC_name: ""
+
+ #Achievement Groups
+ # D008 DLC Achievements
+ ACHIEVEMENT_nut_allergy: "Dị ứng hạt"
+ ACHIEVEMENT_DESC_nut_allergy: "Hãy có 6 thành viên nội các có đặc điểm hoạn quan."
+
+ ACHIEVEMENT_reborn_from_the_ashes: "Tái sinh từ đống tro tàn"
+ ACHIEVEMENT_DESC_reborn_from_the_ashes: "Chiến thắng thảm họa Số phận Phượng Hoàng."
+ reborn_from_the_ashes_tt: "Chúng ta đã thắng [ShowDisasterName('fate_of_the_phoenix')] [disaster|e]"
+
+ ACHIEVEMENT_holy_flush: "Nước xả thánh"
+ ACHIEVEMENT_DESC_holy_flush: "Khôi phục Ngũ Giáo trưởng thành một quốc gia Chính thống giáo."
+
+ ACHIEVEMENT_give_me_back_my_legions: "Hãy trả lại quân đoàn của ta!"
+ ACHIEVEMENT_DESC_give_me_back_my_legions: "Có 10 đơn vị lính Lê dương trong một đạo quân."
+
+ ACHIEVEMENT_mare_nostrum: "Mare Nostrum"
+ ACHIEVEMENT_DESC_mare_nostrum: "Với tư cách là Đế chế La Mã"
+
+ ACHIEVEMENT_belisars_legacy: "Di sản của Belisar"
+ ACHIEVEMENT_DESC_belisars_legacy: "Với tư cách là Đế quốc Byzantine"
+
+ # Byzantine/Balkans Standard Achievements
+ ACHIEVEMENT_stefans_dream: "Giấc mơ của Stefan"
+ ACHIEVEMENT_DESC_stefans_dream: "Với tư cách là Serbia"
+
+ ACHIEVEMENT_the_empire_strikes_back: "Đế chế phản công"
+ ACHIEVEMENT_DESC_the_empire_strikes_back: "Với tư cách là một quốc gia Frankokratia"
+
+ ACHIEVEMENT_there_can_be_only_one: "Chỉ có thể có một"
+ ACHIEVEMENT_DESC_there_can_be_only_one: "Hoặc là Hoàng đế Đế quốc La Mã Thần thánh tiêu diệt Byzantium trong khi vẫn nắm giữ Constantinople"
+
+ ACHIEVEMENT_megalopolis: "Siêu đô thị"
+ ACHIEVEMENT_DESC_megalopolis: "Phát triển một địa điểm từ khu định cư nông thôn thành một siêu đô thị."
+
+ ACHIEVEMENT_the_great_great_wall: "Vạn Lý Trường Thành"
+ ACHIEVEMENT_DESC_the_great_great_wall: "Hãy xây dựng tường thành ở mọi vị trí dọc theo tuyến đường Vạn Lý Trường Thành."
+
+ ACHIEVEMENT_a_tale_of_two_cities: "Câu chuyện về hai thành phố"
+ ACHIEVEMENT_DESC_a_tale_of_two_cities: "Giả sử có hai thành phố trong cùng một tỉnh"
+
+ ACHIEVEMENT_GROUP_very_easy_achievements: "Rất dễ"
+ ACHIEVEMENT_GROUP_easy_achievements: "Dễ"
+ ACHIEVEMENT_GROUP_medium_achievements: "Trung bình"
+ ACHIEVEMENT_GROUP_hard_achievements: "Cứng"
+ ACHIEVEMENT_GROUP_very_hard_achievements: "Rất khó"
+ PLAY_BUTTON_IRONMAN_MODE_TOOLTIP: "Chế độ Người Sắt\n[SelectLocalization(GameIsIronman, 'IRONMAN_ENABLED_NO_HEADER', 'IRONMAN_DISABLED_NO_HEADER')]"
+ PLAY_BUTTON_ACHIEVEMENTS_TOOLTIP: "Thành tích [SelectLocalization(CanGetAchievements, 'ACHIEVEMENTS_ENABLED_NO_HEADER', 'ACHIEVEMENTS_DISABLED_NO_HEADER_PLAY_BUTTON')]"
+
+#Tooltips
+
+ has_emerged_victorious_during_rise_of_ottomans_situation_tt: "Chúng tôi đã giành chiến thắng trong [ShowSituationName('rise_of_the_ottomans')] [situation|e] với tư cách là Beylik mạnh nhất"
+ had_timur_as_past_ruler_tt: "Một trong những [rulers|e] trước đây của chúng tôi là [GetCharacter('chg_timur_lame_borjigin').GetName]"
+ hussites_won_hussite_wars_situation_tt: "[ShowReligionName('hussite')] đã chiến thắng trong [ShowSituationName('hussite_wars')] [situation|e]"

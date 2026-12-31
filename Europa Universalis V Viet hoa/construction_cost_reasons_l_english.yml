@@ -1,0 +1,26 @@
+﻿l_english: 
+ academic_cheap_sponsorship: "Tài trợ học thuật"
+ academic_expensive_sponsorship: "Tuyệt vời mới [ShowBuildingTypeName('university')]"
+
+ military_cheap_sponsorship: "Bảo trợ quân sự"
+ military_expensive_sponsorship: "Hệ thống phòng thủ tiên tiến"
+
+ palace_cheap_sponsorship: "Tài trợ cho cung điện"
+ palace_expensive_sponsorship: "Kiến trúc sư đắt tiền"
+
+ royal_sponsorship: "Sự bảo trợ của Hoàng gia"
+
+ nobles_cheap_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Tài trợ"
+ nobles_expensive_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] cản trở việc xây dựng"
+
+ clergy_cheap_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] Tài trợ"
+ clergy_expensive_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] cản trở việc xây dựng"
+
+ burghers_cheap_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] Tài trợ"
+ burghers_expensive_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] cản trở việc xây dựng"
+
+ peasants_cheap_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] Tài trợ"
+ peasants_expensive_sponsorship: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] cản trở việc xây dựng"
+
+ need_for_expensive_tools: "Cần có những công cụ đắt tiền"
+ confederation_funding_key: "Tài trợ của Liên đoàn"

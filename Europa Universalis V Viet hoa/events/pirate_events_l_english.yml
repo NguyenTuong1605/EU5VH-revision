@@ -1,0 +1,60 @@
+﻿l_english: 
+
+ pirate_events.1.title: "[target_character.GetNameWithNoTooltip] Tên cướp biển"
+ pirate_events.1.entry: "Nhân vật mục tiêu: Tên cướp biển"
+ pirate_events.1.desc: "[ROOT.GetCountry.GetName|U], từng là trung tâm của Đế chế Śrīvijaya vĩ đại, từ lâu đã là nơi tranh giành lãnh thổ của chúng ta với các đối thủ nước ngoài. Tình trạng của [GetCountry('MAJ').GetLongName] khiến [ROOT.GetCountry.GetFlavorRank] của chúng ta dễ bị tổn thương, và trong nhiều thập kỷ, nó đã trở thành nơi trú ẩn cho những tên cướp biển vô pháp. Tuy nhiên, tình thế đã thay đổi một lần nữa khi sự hiện diện trên biển của chúng ta mở rộng. Các nhóm cướp biển mới đã xuất hiện, và trong số đó nổi lên một thủ lĩnh xảo quyệt và tàn nhẫn, [target_character.GetName]. Được trao một vị trí trong hải quân của chúng ta, [target_character.GetSheHe] có thể chứng tỏ là một ứng cử viên sáng giá cho vị trí đô đốc."
+ pirate_events.1.a: "Chúng ta sẽ tìm kiếm vận may trên biển khơi!"
+ pirate_events.1.b: "Hãy để [target_character.GetHerHim] phục vụ trong hạm đội."
+ pirate_events.1.c: "Gửi [target_character.GetHerHim] đi."
+ government_implements_several_policies_relevant_to_pirates_tt: "Chính phủ của chúng tôi sẽ thực hiện một số [policies|e] để hỗ trợ các hoạt động cướp biển trên khắp các bờ biển của chúng tôi"
+
+ pirate_events.2.title: "Ban nhạc [target_character.GetNameWithNoTooltip]"
+ pirate_events.2.entry: "Dải ký tự mục tiêu"
+ pirate_events.2.desc: "Tên cướp biển khét tiếng [target_culture.GetName] và băng nhóm sát thủ tàn nhẫn [target_character.GetHerHis] đã cập cảng ở [target_location.GetName], nơi [target_character.GetSheHe] tìm cách diện kiến [target_character_2.GetName]. [target_character.GetShortNameWithNoTooltip] nổi tiếng với sự [target_character.GetHerHis] tàn bạo, giành được những chiến lợi phẩm nguy hiểm và đánh chìm nhiều kẻ thù chỉ trong năm nay. Người ta nói rằng ở [ShowAreaNameWithNoTooltip('taiwan_area')], [target_character.GetSheHe] đã tàn sát người dân bản địa và dùng máu của họ làm chất trám để bịt kín một chỗ rò rỉ trên tàu [target_character.GetHerHis]. \n\n[target_character.GetSheHe] tuyên bố rằng mục đích của [target_character.GetHerHis] ở [target_location.GetNameWithNoTooltip] là cung cấp [target_character.GetHerHis] dịch vụ cho [ROOT.GetCountry.GetFlavorRank] để đổi lấy nơi trú ẩn khỏi chính quyền [target_culture.GetNameWithNoTooltip]. Tuy nhiên, dựa trên [target_character.GetHerHis] danh tiếng và quy mô hạm đội [target_character.GetHerHis], có khả năng tham vọng thực sự của [target_character.GetHerHis] ở [target_location.GetRank.GetNameWithNoTooltip] còn vượt xa những gì [target_character.GetSheHe] tuyên bố."
+ build_galleys_to_navy_size_percentage_tt: "Một hạm đội tàu galley [ships|e] sẽ được đóng tại [target_location.GetName]"
+
+ pirate_events.4.title: "Chế độ chuyên chế của [target_character.GetNameWithNoTooltip]"
+ pirate_events.4.desc: "Khi một thuyền trưởng cướp biển giương cao lá cờ đen, hắn phải gieo rắc nỗi kinh hoàng vào lòng tất cả những ai nhìn thấy nó. Nhưng hắn cũng phải giành được sự tôn trọng của thủy thủ đoàn, và ít nhất là về lý thuyết, điều khiển con tàu với sự đồng ý của họ.\n\n[target_character.GetShortName] đã có được [target_character.GetHerselfHimself] danh tiếng tàn bạo và độc đoán. Những hình phạt [target_character.GetSheHe] dành cho ngay cả những tội danh nhỏ nhặt và vô căn cứ nhất cũng quá mức ngay cả theo tiêu chuẩn của những kẻ vô pháp. Tình trạng bất ổn đang gia tăng, và chỉ là vấn đề thời gian trước khi thủy thủ đoàn tự mình giải quyết vấn đề."
+ pirate_events.4.a: "Nổi loạn!"
+ pirate_events.4.b: "Lời nói của thuyền trưởng là luật."
+
+ pirate_events.5.title: "Phân chia chiến lợi phẩm"
+ pirate_events.5.desc: "Chiến lợi phẩm mới nhất của chúng tôi từ [target_privateer.GetName] hóa ra lại mang theo một kiện hàng có giá trị hơn nhiều so với dự kiến. Sự thật này vẫn chưa được tiết lộ cho các thủy thủ đoàn, những người mong đợi và yêu cầu được thêm chiến lợi phẩm bổ sung vào phần của họ.\n\nCác [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của các tàu liên quan muốn giữ lại số tiền để tân trang lại tàu của họ và mua thêm pháo, trong khi đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] lập luận rằng tốt nhất nên dùng số tiền đó để hối lộ các quan chức tại các cảng hợp pháp."
+ pirate_events.5.a: "Chia đều cho các thành viên trong nhóm."
+ pirate_events.5.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] sẽ lấy phần của họ."
+ pirate_events.5.c: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] sẽ nhận được thêm một phần."
+
+ pirate_events.6.title: "Tờ khai hàng hóa giả mạo"
+ pirate_events.6.desc: "Cướp biển là một hoạt động nguy hiểm, nhưng buôn lậu cũng có thể tiềm ẩn nhiều rủi ro nếu không có biện pháp phòng ngừa thích hợp. Những kẻ buôn lậu của chúng ta kiếm lời bằng cách mua hàng hóa bị đánh cắp từ các băng cướp biển và bán lại để kiếm lời ở các thị trường hợp pháp.\n\nĐể bán những hàng hóa thu được bất hợp pháp này, những kẻ buôn lậu phải hối lộ các quan chức cảng để họ bỏ qua nguồn gốc của chúng hoặc xuất trình các giấy tờ có thể chấp nhận được để chứng minh tính hợp pháp của chúng. [target_character.GetName], một người làm giả giấy tờ lành nghề, gần đây đã gia nhập đội ngũ của chúng ta và đã cung cấp cho chúng ta một số giấy tờ có thể được chấp nhận ở hầu hết mọi cảng, đảm bảo rằng các hoạt động của chúng ta sẽ tiếp tục diễn ra suôn sẻ."
+ pirate_events.6.a: "Điều này tốt cho việc kinh doanh."
+
+ pirate_events.7.title: "Những khiếm khuyết của cướp biển"
+ pirate_events.7.desc: "Thuyền trưởng của hạm đội [target_navy.GetName], [target_character.GetName], đã tạo dựng được danh tiếng khá lớn cho [target_character.GetHerselfHimself] trong việc phục vụ Hải quân [target_country.GetAdjective]. Tuy nhiên, khoản thanh toán [target_character.GetSheHe] nhận được cho [target_character.GetHerHis] các chuyến phiêu lưu lại ít hơn nhiều so với giá trị thực của chính các chuyến phiêu lưu đó. \n\nGiống như nhiều thuyền trưởng khôn ngoan, [target_character.GetSheHe] nhận ra rằng [target_character.GetSheHe] có thể kiếm được lợi nhuận lớn hơn bằng cách trở thành cướp biển. [target_character.GetSheHe|U] đã ném [target_character.GetHerHis] giấy phép cướp biển xuống biển và vạch ra lộ trình hướng về bờ biển của chúng ta. Là một tên cướp biển của [ROOT.GetCountry.GetLongName], [target_character.GetSheHe] sẽ được tự do cướp bóc [target_character.GetHerHis] thỏa thích và giữ lại những chiến lợi phẩm [target_character.GetSheHe] mà hắn ta đã cướp được một cách hợp pháp."
+ pirate_events.7.a: "Để trục lợi và cướp bóc!"
+
+ pirate_events.8.title: "Tàu chở nô lệ bị bắt giữ"
+ pirate_events.8.desc: "Sau khi lên tàu chiến lợi phẩm mới nhất của chúng tôi từ [target_privateer.GetName], chúng tôi phát hiện khoang chứa hàng chất đầy nô lệ bị bắt giữ. Nhiều thành viên trong thủy thủ đoàn của chúng tôi đã từng trải qua nỗi kinh hoàng của chế độ nô lệ, và đương nhiên bản năng đầu tiên của họ là yêu cầu giải phóng nô lệ và đưa họ vào thủy thủ đoàn hoặc gửi đến [target_location.GetName].\n\n Những thủy thủ ít lương tâm hơn, đặc biệt là những người ham vàng, lại muốn coi những người này như hàng hóa và bán họ cho những kẻ buôn lậu. Họ lập luận rằng sẽ không có bất kỳ khoản bồi thường nào bằng tiền cho những nỗ lực của họ trong việc chiếm lấy chiến lợi phẩm này nếu chúng tôi từ chối kiếm lời từ việc buôn bán nô lệ."
+ pirate_events.8.a: "Giải phóng họ! Hãy để họ sống tự do ở [target_location.GetNameWithNoTooltip]."
+ pirate_events.8.b: "Chúng chỉ là hàng hóa để bán kiếm lời."
+
+ pirate_events.9.title: "Lao dốc"
+ pirate_events.9.desc: "Đã đến lúc phải nghiêng tàu một lần nữa. Quá trình gian khổ này đòi hỏi các thủy thủ đoàn phải kéo tàu lên một bãi biển an toàn khi thủy triều lên và hạ chúng xuống một cách an toàn để lật nghiêng sang một bên nhằm lộ ra thân tàu để sửa chữa. \n\n Đây là một nhiệm vụ mà mọi tên cướp biển đều khiếp sợ, không chỉ vì nguy cơ hư hỏng tàu và thương tích cho thủy thủ đoàn rất cao mà còn vì công việc nặng nhọc mà họ phải thực hiện để đảm bảo công việc được hoàn thành đúng cách. Một số người ủng hộ trong số [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] của chúng ta cảm thấy rằng nên có một cách tiếp cận thoải mái hơn đối với việc nghiêng tàu, bất chấp sự khẳng định của [target_character.GetShortName] rằng việc không sửa chữa đúng cách sẽ gây ra nhiều vấn đề hơn về sau."
+ pirate_events.9.a: "Hãy đảm bảo các đội thi công làm việc kỹ lưỡng."
+ pirate_events.9.b: "Hãy để các thành viên phi hành đoàn nghỉ ngơi."
+
+ pirate_events.10.title: "Những kẻ buôn lậu đang chật vật"
+ pirate_events.10.desc: "Ngay cả trong thời điểm thuận lợi nhất, việc buôn lậu hàng cấm vào các cảng nước ngoài cũng rất khó khăn. Và đây chắc chắn không phải là thời điểm thuận lợi nhất. Nhiều kẻ buôn lậu của chúng ta đang trở về [target_location.GetName] sau khi hàng hóa của họ bị tịch thu. Một số người thậm chí không trở về và chờ đợi án tử hình."
+ pirate_events.10.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+
+ pirate_events.11.title: "Vị trí của [ROOT.GetCountry.Custom('GetHeadOfCabinetName')]"
+ pirate_events.11.desc: "Vì người tiền nhiệm [ROOT.GetCountry.Custom('GetHeadOfCabinetName')] của [ROOT.GetCountry.GetLongName] dường như đã bỏ việc, chúng ta cần một ứng viên mới cho vị trí này. Vị trí [ROOT.GetCountry.Custom('GetHeadOfCabinetName')] có thẩm quyền và trách nhiệm riêng biệt trong [ROOT.GetCountry.GetFlavorRank] của chúng ta. Được bầu chọn bởi thủy thủ đoàn, anh ta được kỳ vọng sẽ là người đại diện cho họ và bảo vệ quyền lợi của họ trước quyền lực thường xuyên tùy tiện của thuyền trưởng. \n\n Hai ứng viên ngay lập tức xuất hiện. [target_character_1.GetName] là người thực sự bênh vực cho thủy thủ đoàn; [target_character_1.GetSheHe] có cả sự khiêm nhường để lắng nghe những lo ngại của họ và sự dũng cảm để chống lại thuyền trưởng. Trong khi đó, [target_character_2.GetName] hoàn toàn nằm trong tầm kiểm soát của bất kỳ thuyền trưởng nào; [target_character_2.GetSheHe] rất giỏi thao túng thủy thủ đoàn khiến họ tin rằng mong muốn của chúng ta cũng là mong muốn của họ. Ai sẽ giành được trái tim và khối óc của những tên cướp biển đang tụ họp?"
+ pirate_events.11.a: "Quảng bá [target_character_1.GetNameWithNoTooltip]."
+ pirate_events.11.b: "Giao nhiệm vụ này cho [target_character_2.GetNameWithNoTooltip]"
+ pirate_events.11.c: "Không thể có sự thiên vị!"
+ as_long_as_cabinet_tt: "miễn là [character|e] này hoạt động trong [cabinet|e]"
+
+ pirate_events.12.title: "Phi hành đoàn bị đưa vào danh sách đen"
+ pirate_events.12.desc: "Thủy thủ đoàn của hạm đội chính của chúng ta là một mối nguy hiểm. Mặc dù họ có thành tích xuất sắc trong việc giao nộp chiến lợi phẩm, nhưng ngay khi cập cảng, tình trạng say xỉn và bạo lực của họ gây ra quá nhiều thiệt hại và rối loạn ở [target_location.GetName] đến nỗi nhiều người tự hỏi liệu họ có đáng để chịu đựng những rắc rối mà họ gây ra hay không. Sau một vụ việc đặc biệt tàn phá, [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] địa phương đã quyết định đưa toàn bộ thủy thủ đoàn vào danh sách đen, khiến họ không thể bán chiến lợi phẩm của mình ở bất cứ đâu trong [ROOT.GetCountry.GetFlavorRank].\n\n Điều này đã gây ra sự bất bình trong số những tên cướp biển coi [target_location.GetNameWithNoTooltip] là nhà; họ tin rằng quyền tự nhiên được sống theo ý muốn của họ đang bị vi phạm, và một số kẻ gây rối so sánh những kẻ buôn lậu với những quý tộc hợm hĩnh."
+ pirate_events.12.a: "Không ai dám thách thức bộ quy tắc của chúng tôi!"
+ pirate_events.12.b: "Duy trì lệnh cấm."
+ pirate_events.12.c: "Hãy dỡ bỏ lệnh cấm."

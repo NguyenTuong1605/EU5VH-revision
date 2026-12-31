@@ -1,0 +1,9 @@
+﻿l_english: 
+ flavor_jol.1.title: "Chuyển đổi của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+ flavor_jol.1.entry: "$flavor_jol.1.title$"
+ flavor_jol.1.desc: "Với tầm ảnh hưởng ngày càng tăng của chúng ta trong [ShowRegionName('guinea_region')], chúng ta đã thích nghi được với phần lớn các yêu cầu của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] trong các vùng đất bị chinh phục, tuy nhiên họ vẫn chưa hoàn toàn hòa nhập với các giá trị [ROOT.GetCountry.GetReligion.GetAdjective] cũng như [ROOT.GetCountry.GetCulture.GetName]. Có lẽ chúng ta có thể phát động một chiến dịch để giúp đỡ việc đó."
+ flavor_jol.1.a: "Để ổn định [ROOT.GetCountry.GetNameWithNoTooltip]!"
+ flavor_jol.1.a.entry: "Để ổn định chúng ta!"
+ flavor_jol.1.b: "Không cần phải đối đầu với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
+ flavor_jol.1.b.entry: "Không cần phải đối đầu với $nobles_estate$."
+ jol_convert_nobility_tt: "#Y 15%#! của chúng tôi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] [pops|e] sẽ chuyển đổi thành [ROOT.GetCountry.GetCulture.GetName] và [ROOT.GetCountry.GetReligion.GetName]"

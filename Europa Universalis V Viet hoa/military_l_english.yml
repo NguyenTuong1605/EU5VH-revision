@@ -1,0 +1,35 @@
+﻿l_english: 
+ HAS_PROP_FORTS_IN_LOC: "Có $NUM|Y$ cấp độ công sự, lan truyền [zone_of_control|e] trên [locations|e] liền kề."
+ HAS_FORTS_IN_LOC: "Có $NUM|Y$ cấp độ công sự đơn giản."
+ HAS_CITY_WALLS_IN_LOC: "Có [city_walls|e] (tối thiểu [fort|e] Cấp độ: I). Tường không xếp chồng lên nhau với [fort|e] thật."
+ INFLUENCE_FORT_ENTRY: "Trong [zone_of_control|e] của [LOCATION.GetName]."
+ FORT_FLIPPING: "#T Thay đổi bộ điều khiển#!\n [controller] của @location!$PROV|Y$ đang thay đổi thành $FLIPPER|Y$ do [fort|e] trong $FLIPPINGLOCATION|Y$.\n Tiến độ là $PERCENT|Y2%$."
+ CAPITAL_FLIPPING: "#T Thay đổi bộ điều khiển#!\n Bộ điều khiển [controller] của @location!$PROV|Y$ đang thay đổi thành $FLIPPER|Y$ do chúng điều khiển [province_capital|e] trong @location! $FLIPPINGLOCATION|Y$.\nTiến độ là $PERCENT|Y2%$."
+ FORT_FLIPPING_SLIPPING: "@location!$PROV$ lại đang tuột khỏi $FLIPPER$. Tiến bộ là $PERCENT|Y%$."
+ HAS_NO_FORTS: "Không có [forts|e] và không nằm trong [zone_of_control|e]."
+
+ APPLY_MILITARY_STANCE_TO_ALL: "Chọn tư thế quân sự cho tất cả đối tượng của chúng ta."
+
+ normal_military_stance: "Bình thường"
+ normal_military_stance_desc: "[subject|e] sẽ áp dụng cách tiếp cận cân bằng đối với chiến thuật quân sự."
+ normal_military_stance_desc_all: "Tất cả [subjects|e] của chúng tôi sẽ áp dụng cách tiếp cận cân bằng đối với chiến thuật quân sự."
+
+ aggressive_military_stance: "Hung dữ"
+ aggressive_military_stance_desc: "[subject|e] sẽ áp dụng cách tiếp cận hung hăng đối với chiến thuật quân sự, tìm cách bắt đầu các cuộc bao vây và truy đuổi các đơn vị trong lãnh thổ địch."
+ aggressive_military_stance_desc_all: "Tất cả [subjects|e] của chúng tôi sẽ áp dụng cách tiếp cận hung hăng đối với chiến thuật quân sự, tìm cách bắt đầu các cuộc bao vây và truy đuổi các đơn vị trong lãnh thổ địch."
+
+ supportive_military_stance: "Ủng hộ"
+ supportive_military_stance_desc: "[subject|e] sẽ áp dụng cách tiếp cận hỗ trợ đối với các chiến thuật quân sự, giúp đỡ các đơn vị của chúng ta."
+ supportive_military_stance_desc_all: "Tất cả [subjects|e] của chúng tôi sẽ áp dụng cách tiếp cận hỗ trợ đối với các chiến thuật quân sự, giúp đỡ các đơn vị của chúng tôi."
+
+ passive_military_stance: "Thụ động"
+ passive_military_stance_desc: "[subject|e] sẽ áp dụng cách tiếp cận thụ động đối với chiến thuật quân sự, thực hiện các hành động rủi ro thấp như phong tỏa cũng như bảo vệ lãnh thổ thân thiện."
+ passive_military_stance_desc_all: "Tất cả [subjects|e] của chúng tôi sẽ áp dụng cách tiếp cận thụ động đối với chiến thuật quân sự, thực hiện các hành động rủi ro thấp như phong tỏa cũng như bảo vệ lãnh thổ thân thiện."
+
+ defensive_military_stance: "Phòng thủ"
+ defensive_military_stance_desc: "[subject|e] sẽ áp dụng phương pháp phòng thủ trong chiến thuật quân sự, chỉ nhằm mục đích ngăn chặn kẻ thù thực hiện bất cứ hành động nào trên lãnh thổ đồng minh."
+ defensive_military_stance_desc_all: "Tất cả [subjects|e] của chúng ta sẽ áp dụng cách tiếp cận phòng thủ trong chiến thuật quân sự, chỉ nhằm mục đích ngăn chặn kẻ thù thực hiện bất cứ điều gì trên lãnh thổ đồng minh."
+
+ siege_raider_military_stance: "Kẻ đột kích bao vây"
+ siege_raider_military_stance_desc: "[subject|e] sẽ tập trung hoàn toàn vào việc bao vây các công sự của kẻ thù và hỗ trợ các cuộc bao vây đang diễn ra của chúng ta, tránh các trận đánh trên chiến trường nếu có thể."
+ siege_raider_military_stance_desc_all: "Tất cả [subjects|e] của chúng tôi sẽ tập trung hoàn toàn vào việc bao vây các công sự của kẻ thù và hỗ trợ các cuộc bao vây đang diễn ra của chúng tôi, tránh các trận đánh trên chiến trường nếu có thể."
