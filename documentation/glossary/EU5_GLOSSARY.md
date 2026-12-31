@@ -1,13 +1,14 @@
 # EU5VH — Initial Term Register
 
 **Status:** DRAFT 0.3  
-**Approval:** No entries in this register are Approved.  
+**Approval:** The `Nation` / `historical_homeland` sense is Approved within its recorded scope; all other entries remain at their listed statuses.  
 **Source baseline:** 1.4.10, pending direct key-level evidence.
 
 This register records provisional translations only. Definitions and contextual rules must be expanded after inspection of the relevant source keys and game mechanics.
 
 ## Political and government
 
+| Nation (historical / political prose) | Đất nước | Approved | Chỉ dùng khi Nation chỉ cộng đồng chính trị, lịch sử và lãnh thổ/quê hương chung; không dùng máy móc cho cơ chế Country/Nation hoặc nghĩa sắc tộc (Dân tộc). Xem `TERM_DECISION_REGISTER.md`. |
 | English term | Vietnamese proposal | Status | Note |
 |---|---|---|---|
 | Country | Quốc gia | Draft | Keep distinct from State. |
