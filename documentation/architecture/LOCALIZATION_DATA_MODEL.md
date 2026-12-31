@@ -104,7 +104,9 @@ The EU5 v1.4.10 English-source survey reports 253,404 entries across 584 files a
 
 Connects a logical entry to one physical declaration in a file snapshot.
 
-Fields: occurrence_id, entry_id, file_snapshot_id, source_span, occurrence_index, parser_record_id, raw_key_lexeme, occurrence_status.
+Fields: occurrence_id, entry_id, file_snapshot_id, source_span_start, source_span_end, source_span_unit, source_span_origin, occurrence_index, parser_record_id, raw_key_lexeme, occurrence_status.
+
+**Source-span contract:** offsets are half-open `[start, end)` byte offsets into the exact raw file byte sequence, beginning at byte 0 and including any UTF-8 BOM. `source_span_unit` is therefore `BYTE`; `source_span_origin` is `RAW_FILE_START_INCLUSIVE_BOM`. A parser that cannot provide these offsets must leave the span unavailable rather than substitute decoded-character offsets. String-level token spans use their separately declared coordinate system and must not be compared directly with file-level byte offsets.
 
 Every declaration is a separate occurrence, including repeated declarations of the same key. An occurrence is not discarded merely because another occurrence has the same key or value.
 
@@ -112,19 +114,24 @@ Every declaration is a separate occurrence, including repeated declarations of t
 
 Represents a distinct source-string content revision for one LocalizationEntry.
 
-Fields: source_revision_id, entry_id, source_locale_id, raw_value, raw_lexeme, parsed_value, value_hash, lexical_hash, supersedes_revision_id, created_at.
+Fields: source_revision_id, entry_id, source_locale_id, raw_lexeme, parsed_value, lexical_hash, parsed_value_hash, supersedes_revision_id, created_at.
 
-A content revision is not tied to one physical occurrence or one build. The same entry content may be observed in multiple builds or file locations. If raw lexical form changes while parsed value remains equal, retain enough lexical evidence to distinguish that change from a parsed-value change.
+The fields have distinct meanings:
+- `raw_lexeme` is the exact UTF-8 lexical byte sequence for the value token as it appears in the file, including its outer double-quote delimiters and any escape characters, but excluding the key, separator, indentation, and trailing line ending. It is retained losslessly; no escape decoding or Unicode normalization is applied.
+- `parsed_value` is the decoded string payload produced by the named parser after removing the outer delimiters and applying only the parser's verified escape rules. If parsing is unsupported or uncertain, it is unavailable and the parse status records that limitation.
+- `lexical_hash` hashes the exact bytes represented by `raw_lexeme`; `parsed_value_hash` hashes the UTF-8 encoding of `parsed_value` when available.
 
-The exact equivalence/hash policy (raw bytes, raw lexeme, decoded value, or a combination) must be versioned and documented before implementation.
+The ambiguous `raw_value` field is removed because it duplicated an undefined notion of raw content. A content revision is not tied to one physical occurrence or one build. The same entry content may be observed in multiple builds or file locations. Lexical changes that decode to the same parsed value remain distinguishable through `lexical_hash`.
+
+The policy for deciding whether a changed lexeme creates a new SourceStringRevision, a new lexical observation of the same parsed content, or both must be versioned before implementation; the two hashes preserve the evidence needed to make that decision.
 
 ### 5.8 SourceObservation
 
 Records that a SourceStringRevision was observed at a particular occurrence and build.
 
-Fields: source_observation_id, source_revision_id, occurrence_id, game_build_id, observed_at, parser_version, parse_status, evidence_id, notes.
+Fields: source_observation_id, source_revision_id, occurrence_id, observed_at, parser_version, parse_status, evidence_id, notes.
 
-The occurrence's FileSnapshot already identifies its build; game_build_id is repeated here only if needed for query integrity and must be checked against the referenced FileSnapshot. If that redundancy is not needed in the physical model, derive it through EntryOccurrence → FileSnapshot.
+The authoritative build provenance is derived through `occurrence_id → EntryOccurrence.file_snapshot_id → FileSnapshot.game_build_id`. Do not store a second `game_build_id` on SourceObservation in the logical model; duplicating it creates an avoidable consistency invariant. A future query-optimized physical view may expose the derived build identifier without making it an independently writable attribute.
 
 This entity replaces first_seen_build_id / last_seen_build_id on SourceStringRevision. First/last fields lose the many-to-many observation history and cannot represent multiple paths, files, or builds without ambiguity.
 
@@ -332,7 +339,7 @@ Constraints:
 - Every EntryOccurrence references an existing FileSnapshot and LocalizationEntry.
 - Every SourceStringRevision references one LocalizationEntry and source locale.
 - Every SourceObservation references one SourceStringRevision and one EntryOccurrence; their entry identities must agree.
-- The observation's build must agree with the build of the referenced FileSnapshot.
+- Build provenance for a SourceObservation is derived through its EntryOccurrence and the referenced FileSnapshot; it is not stored a second time on the observation.
 - Every TranslationRevision references an entry, exact source revision, and target locale; entry identity must agree with the source revision.
 - Every token occurrence references exactly one string revision.
 - Token raw text, type, multiplicity, nesting, position, span unit, and parse confidence are retained where available.
@@ -394,8 +401,8 @@ A logical model should not be distorted merely to fit an early storage choice.
 1. Does key identity remain project_id + canonical_key across all locales, namespaces, mods, and game builds, or are there loader-specific namespaces?
 2. What is the actual EU5 loader's behavior for duplicate keys within a file and across files?
 3. Can the selected parser retain raw lexemes, comments, whitespace, escapes, BOM, and reliable source spans?
-4. What equivalence policy determines whether a source change creates a new SourceStringRevision: raw lexeme, parsed value, or both?
-5. Should SourceObservation retain a direct build_id, or derive it only through EntryOccurrence → FileSnapshot?
+4. What versioned equivalence policy determines whether a lexical-only change creates a new SourceStringRevision or a new observation of the same parsed content?
+5. Resolved in v0.3: derive build provenance through EntryOccurrence → FileSnapshot; do not duplicate game_build_id on SourceObservation.
 6. What evidence is sufficient to identify a moved/renamed file or key as a continuation?
 7. Are whole-string translation revisions sufficient initially, or is segment-level alignment required?
 8. Which nested scopes, formatting tags, and control directives require a tree representation?
