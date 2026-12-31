@@ -55,15 +55,15 @@
 |---|---|---|---|
 | **TECHNICAL_INTEGRITY_REVIEW_SPEC.md** | ❌ No | ✅ **APPROVED** (but on wrong baseline) | **REUSE with rebase** — The approved spec must be carried forward to the correct baseline. Content is valid; only provenance needs correction. |
 | **MISMATCH_CLASSIFICATION_SPEC.md** | ❌ No | ❌ No | **CREATE NEW** — Detailed classification rules for 7 mismatch categories with 4 outcomes (Confirmed Defect, Potential Defect, Valid Difference, Insufficient Evidence) and 4 severity levels. Must be compatible with `EU5VH-TECH-001 v0.1`. |
-| **MISMATCH_CLASSIFICATION.csv** | ❌ No | ❌ No | **CREATE NEW** — Machine-readable classification rules table. One row per category × outcome combination with decision criteria, evidence requirements, and severity mapping. |
-| **CRITICAL_REVIEW_QUEUE.csv** | ❌ No | ❌ No | **CREATE NEW** — Prioritized queue of potentially destructive mismatches from the Full Key Audit (3,195 Scope, 1,422 Quote, 830 Dollar, 609 Format, 188 Newline, 53 Icon, 3 Escaped Quote). Must trace to source file, key, category, evidence, classification rationale, review status. |
+| **MISMATCH_CLASSIFICATION.csv** | ❌ No | ❌ No | **CREATE NEW** — Machine-readable classification rules table. One row per core category × outcome combination (7 × 4 = 28 core rules) with decision criteria, evidence requirements, and severity mapping. `FORMAT_DIRECTIVE` is a subtype of `FORMAT_TAG`, not a separate core category. |
+| **CRITICAL_REVIEW_QUEUE.csv** | ❌ No | ❌ No | **CREATE NEW** — Prioritized queue structure for potentially destructive mismatches from the Full Key Audit (3,195 Scope, 1,422 Quote, 830 Dollar, 609 Format, 188 Newline, 53 Icon, 3 Escaped Quote). 17 traceability fields including `provenance` to distinguish ILLUSTRATIVE/SYNTHETIC/AUDIT_FINDING. Template populated with 7 illustrative records (one per core category); full population requires Full Key Audit data. |
 | **CLASSIFICATION_REPORT.md** | ❌ No | ❌ No | **CREATE NEW** — Summary report documenting classification decisions, severity assignments, traceability to audit evidence, and unresolved items. |
 
 ---
 
 ## 5. Mismatch Category Coverage
 
-The commission requires coverage of 7 mismatch categories from the Full Key Audit:
+The commission requires coverage of 7 core mismatch categories from the Full Key Audit. `FORMAT_DIRECTIVE` is a syntactic subtype of `FORMAT_TAG` and not an eighth core category.
 
 | Category | Audit Candidates | Required Invariant (per `EU5VH-TECH-001 v0.1`) | Default Severity |
 |---|---:|---|---|
@@ -79,16 +79,15 @@ The commission requires coverage of 7 mismatch categories from the Full Key Audi
 - SCOPE_OR_VARIABLE: 8 fixtures
 - QUOTE_STRUCTURE: 6 fixtures
 - DOLLAR_PLACEHOLDER: 6 fixtures
-- FORMAT_TAG: 7 fixtures
-- FORMAT_DIRECTIVE: 1 fixture
+- FORMAT_TAG: 7 fixtures (+1 FORMAT_DIRECTIVE subtype fixture)
 - NEWLINE: 5 fixtures
 - ICON: 6 fixtures
 - ESCAPED_QUOTE: 3 fixtures
-- KEY_STRUCTURE: 3 fixtures (additional)
-- ENCODING: 2 fixtures (additional)
-- DUPLICATE_KEY: 2 fixtures (additional)
+- KEY_STRUCTURE: 3 fixtures (additional corpus category)
+- ENCODING: 2 fixtures (additional corpus category)
+- DUPLICATE_KEY: 2 fixtures (additional corpus category)
 
-All 7 required categories have fixture coverage in the proposed v0.2 corpus.
+All 7 core required categories have fixture coverage in the proposed v0.2 corpus. `FORMAT_DIRECTIVE` is covered as a subtype test case under `FORMAT_TAG`.
 
 ---
 
@@ -115,7 +114,7 @@ The commission requires 4 classification outcomes:
 
 ## 7. Traceability Requirements for Critical Review Queue
 
-Each queue entry must retain:
+Each queue entry must retain 17 core fields plus `provenance` (18 total):
 
 | Field | Source |
 |---|---|
@@ -123,7 +122,7 @@ Each queue entry must retain:
 | `file_path` | Full Key Audit source file |
 | `localization_key` | Full Key Audit key |
 | `source_version` | EU5 v1.4.10 (pinned commit `a14427c2652454f8aa5394ec22aa91163ed1184b`) |
-| `issue_type` | One of 7 mismatch categories |
+| `issue_type` | One of 7 core mismatch categories |
 | `severity` | CRITICAL / HIGH / MEDIUM / LOW |
 | `confidence` | HIGH / MEDIUM / LOW (independent of severity) |
 | `source_value` | Exact source string from audit |
@@ -134,6 +133,9 @@ Each queue entry must retain:
 | `review_status` | PENDING_REVIEW / APPROVED / REJECTED / DEFERRED |
 | `reviewer` | Assigned reviewer |
 | `evidence_refs` | Links to audit evidence (file, line, scanner output) |
+| `created_at` | Creation timestamp |
+| `updated_at` | Last update timestamp |
+| `provenance` | Record origin: ILLUSTRATIVE / SYNTHETIC / AUDIT_FINDING |
 
 ---
 
@@ -143,11 +145,15 @@ Each queue entry must retain:
 |---|---|
 | **Rebase `TECHNICAL_INTEGRITY_REVIEW_SPEC.md` from remote foundation branch** | The spec is APPROVED and technically sound. Only its provenance (baseline commit) is wrong. We will copy the content to the correct baseline and note the rebase. |
 | **Create `MISMATCH_CLASSIFICATION_SPEC.md` as new document** | No existing artifact provides the detailed classification rules matrix (category × outcome × severity × evidence). The `INDEPENDENT_AUDIT_FINDINGS_AND_CORRECTION_SPEC_v0.1.md` describes audit findings but not classification rules. |
-| **Create `MISMATCH_CLASSIFICATION.csv` as machine-readable rules** | Enables automated tooling and consistent human review. Maps directly to the spec. |
-| **Create `CRITICAL_REVIEW_QUEUE.csv` from audit candidate counts** | The Full Key Audit (referenced in `EU5VH-TECH-001 v0.1`) provides candidate counts but not individual findings. We will create a template queue structure with traceability fields, noting that population with individual findings requires the audit data (not available in this repo). |
+| **Create `MISMATCH_CLASSIFICATION.csv` as machine-readable rules** | Enables automated tooling and consistent human review. Maps directly to the spec. 28 core rules (7 categories × 4 outcomes); `FORMAT_DIRECTIVE` documented as subtype of `FORMAT_TAG`. |
+| **Create `CRITICAL_REVIEW_QUEUE.csv` as illustrative template** | The Full Key Audit (referenced in `EU5VH-TECH-001 v0.1`) provides candidate counts but not individual findings. We create a template queue structure with 17 traceability fields (including `provenance`), populated with 7 explicitly labeled ILLUSTRATIVE records (one per core category). Full population requires audit data (not available in repo). |
 | **Create `CLASSIFICATION_REPORT.md` as summary** | Documents the classification framework, severity model, and any decisions made during Foundation creation. |
 | **Do not modify `test_cases_v0.2.json` or `TEST_CORPUS_v0.2_PROPOSAL.md`** | These are DRAFT — PROPOSED at the approved baseline. The commission prohibits changing the approved corpus baseline. The v0.1 corpus on the foundation branch is separate (synthetic, 21 fixtures). |
 | **Do not modify `scan_grammar_evidence_v0_1.py` or `validate_corpus_v0_2.py`** | These are implemented tools at the approved baseline. Commission prohibits implementing a production validator. |
+| **Taxonomy correction: FORMAT_DIRECTIVE as FORMAT_TAG subtype** | Commission defines 7 core categories; directive is syntactic subtype, not an 8th core category. Applied per TI-IR-01. |
+| **Rule count reconciliation: 28 core rules** | Removed 4 FORMAT_DIRECTIVE core-category rules from CSV; added subtype documentation in spec. Applied per TI-IR-02. |
+| **Queue schema: 17 fields with provenance** | Added `provenance` field to distinguish ILLUSTRATIVE/SYNTHETIC/AUDIT_FINDING; corrected field count from 16 to 17. Applied per TI-IR-03. |
+| **Queue records: 7 illustrative, explicitly labeled** | Removed KEY_STRUCTURE (non-core); fixed 5 identical source/target records; all records now `provenance=ILLUSTRATIVE`. Applied per TI-IR-04, TI-IR-05. |
 
 ---
 
@@ -169,9 +175,9 @@ Each queue entry must retain:
 | Baseline verified | ✅ Approved baseline commit exists; working branch created from it |
 | Existing artifacts inventoried | ✅ 8 artifacts at approved baseline + 3 on remote foundation branch |
 | Duplicate documentation avoided | ✅ Reusing `TECHNICAL_INTEGRITY_REVIEW_SPEC.md` (with provenance note); not recreating corpus or validators |
-| 7 mismatch categories covered | ✅ All 7 have classification rules defined in spec; corpus v0.2 has fixtures for all |
-| Severity definitions operational | ✅ Defined in `EU5VH-TECH-001 v0.1`; will be extended in classification spec |
-| Critical Review Queue traceable | ⚠️ Template only — audit data not available for population |
+| 7 mismatch categories covered | ✅ All 7 core categories have classification rules; FORMAT_DIRECTIVE as subtype documented |
+| Severity definitions operational | ✅ Defined in `EU5VH-TECH-001 v0.1`; extended in classification spec |
+| Critical Review Queue traceable | ⚠️ Illustrative template only — 7 records with `provenance=ILLUSTRATIVE`; audit data not available for population |
 | Acceptance criteria independently evaluable | ✅ Will be documented in `CLASSIFICATION_REPORT.md` |
 | Compatibility with Grammar Evidence and Corpus | ✅ Classification spec references `EU5VH-GRAMMAR-EVIDENCE-001` and `EU5VH-TECH-CORPUS-001` |
 | No localization `.yml`, DATA-001, DATA-002, or approved corpus modified | ✅ Confirmed — only creating new documentation in `documentation/technical-integrity/` |

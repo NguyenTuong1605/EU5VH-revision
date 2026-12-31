@@ -19,6 +19,10 @@ This specification defines the classification rules for the seven mismatch categ
 
 This is a classification framework, not a defect database. It enables consistent human review and automated triage.
 
+**Rule Count Convention:** This specification defines 28 core classification rules (7 core categories × 4 outcomes). The accompanying `MISMATCH_CLASSIFICATION.csv` implements these 28 rules. `FORMAT_DIRECTIVE` is a syntactic subtype of `FORMAT_TAG` and is not counted as an eighth core category.
+
+**Provenance Labeling:** The `CRITICAL_REVIEW_QUEUE.csv` template includes a `provenance` field to distinguish ILLUSTRATIVE (derived from grammar evidence), SYNTHETIC (corpus test fixtures), and AUDIT_FINDING (Full Key Audit records) entries. All records in the current template are explicitly labeled `provenance=ILLUSTRATIVE` as the Full Key Audit individual findings are not available in this repository.
+
 ---
 
 ## 2. Classification Outcomes
@@ -120,6 +124,9 @@ Every mismatch finding must be assigned exactly one of these outcomes:
 
 **Pattern:** `#[A-Za-z][A-Za-z0-9_]*(?::[^\s#!]+)?|#!` (opening tag with optional parameter, generic close `#!`)
 
+**Subtype — Formatting Directives (`FORMAT_DIRECTIVE`):**  
+Control directives such as `#indent_newline:\d+` are a syntactic subtype of formatting tags. They share the same opening `#` delimiter and generic close `#!` mechanics but have a fixed parameterized form without translatable visible content. Classification rules for directives are included here as a sub-table; they are not a separate core category.
+
 | Outcome | Criteria | Evidence Required | Default Severity |
 |---|---|---|---|
 | `CONFIRMED_DEFECT` | Unbalanced tags (open without close, close without open); tag name mutated; nesting violated (crossing boundaries); generic close `#!` missing or extra; parameter syntax broken. | Tag stack analysis; exact tag boundary comparison. | `CRITICAL` if syntax broken; `HIGH` if nesting violated |
@@ -129,12 +136,12 @@ Every mismatch finding must be assigned exactly one of these outcomes:
 
 **Special Cases:**
 - Generic close `#!` has no tag identity — LIFO stack validation required.
-- Control directives (e.g., `#indent_newline:2`) are separate category `FORMAT_DIRECTIVE`.
+- Control directives (e.g., `#indent_newline:2`) are a subtype of `FORMAT_TAG` with fixed parameterized syntax and no translatable content; see sub-table below.
 - Tag names are case-sensitive.
 
 ---
 
-### 4.5 Formatting Directives (`FORMAT_DIRECTIVE`)
+#### 4.4.1 Subtype: Formatting Directives (`FORMAT_DIRECTIVE`)
 
 **Invariant:** Preserve directive syntax and parameters exactly.
 
@@ -146,6 +153,10 @@ Every mismatch finding must be assigned exactly one of these outcomes:
 | `POTENTIAL_DEFECT` | Directive moved; extra whitespace around directive; directive split across lines. | Position analysis; syntax validation. | `MEDIUM` |
 | `VALID_DIFFERENCE` | Directive preserved exactly; position change with no semantic impact (if verified). | Reviewer rationale. | `LOW` |
 | `INSUFFICIENT_EVIDENCE` | Directive behavior in target parser unverified; undocumented directive variants. | Grammar evidence reference. | `MEDIUM` |
+
+**Special Cases:**
+- Directives have no translatable visible content; only parameter values matter.
+- Directive position may affect layout but not semantic token association.
 
 ---
 
@@ -208,13 +219,14 @@ Every mismatch finding must be assigned exactly one of these outcomes:
 
 ## 5. Classification Decision Matrix (Summary)
 
+The seven core mismatch categories defined by the Commission. `FORMAT_DIRECTIVE` is a subtype of `FORMAT_TAG` (see §4.4.1).
+
 | Category | CONFIRMED_DEFECT | POTENTIAL_DEFECT | VALID_DIFFERENCE | INSUFFICIENT_EVIDENCE |
 |---|---|---|---|---|
 | SCOPE_OR_VARIABLE | Token mutated/deleted/inserted | Token moved, order changed | Token moved for grammar, verified | Complex/unsupported scope |
 | QUOTE_STRUCTURE | Invalid quote structure | Escape count diff, ambiguous | Valid alt quoting (documented) | Parser behavior unknown |
 | DOLLAR_PLACEHOLDER | ID/modifier changed/deleted | Reordered, position changed | Moved for grammar, verified | Complex modifier syntax |
 | FORMAT_TAG | Unbalanced, name mutated, nesting broken | Param changed, visible text modified | Visible text translated, syntax preserved | Tag set unknown |
-| FORMAT_DIRECTIVE | Parameter changed, malformed | Moved, whitespace diff | Preserved, verified no impact | Directive behavior unknown |
 | NEWLINE | Count mismatch, UI broken | Position changed, count same | Documented layout rule permits | UI rendering unknown |
 | ICON | Identifier changed/deleted | Moved, context changed | Preserved, grammar-verified move | Rendering unknown |
 | ESCAPED_QUOTE | Escape removed/corrupted, string invalid | Count diff, ambiguity | Preserved exactly | Target parser unknown |
@@ -274,6 +286,8 @@ DETECTED → CLASSIFIED → PENDING_REVIEW → APPROVED / REJECTED → COMMISSIO
 | `EU5VH-TECH-CORPUS-001` | `0.2` PROPOSED | Test fixtures validating classification logic. |
 | `EU5_V1.4.10_SOURCE_MANIFEST.json` | Approved | Source file/key traceability. |
 | `INDEPENDENT_AUDIT_FINDINGS_AND_CORRECTION_SPEC_v0.1.md` | Draft | Audit methodology and candidate counts reference. |
+
+**Note on Taxonomy:** The Commission defines seven core mismatch categories. `FORMAT_DIRECTIVE` is treated as a syntactic subtype of `FORMAT_TAG` (see §4.4.1) and is not an eighth core category. Classification rules for directives are included as a sub-table under `FORMAT_TAG`. Corpus v0.2 includes one `FORMAT_DIRECTIVE` fixture for test coverage; this does not elevate it to core category status.
 
 ---
 
