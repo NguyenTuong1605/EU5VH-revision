@@ -12,9 +12,9 @@
 This proposal extends v0.1 without modifying the approved v0.1 baseline:
 
 - All v0.1 fixture IDs and expected outcomes are preserved in `test_cases_v0.2.json`.
-- Synthetic v0.1 fixtures retain `evidence_status = SYNTHETIC_NOT_SOURCE_DERIVED`.
+- All 21 v0.1 fixture objects are retained exactly as defined in the approved v0.1 corpus; evidence metadata for v0.2 does not get injected into those objects.
 - New fixtures add source-grounded examples and parser ambiguity cases.
-- No localization file or validator implementation is included.
+- No localization file or validator implementation of the game grammar is included.
 
 ## 2. v0.2 additions
 
@@ -69,7 +69,7 @@ The v0.2 JSON must:
 - Refer every new source-derived case to an exact source file and key or line
 - Keep unresolved parser behavior visible as `REVIEW_REQUIRED`
 - Distinguish `EXECUTABLE` fixtures from `EVIDENCE_ONLY` records
-- Each executable source/target pair must declare protected tokens and verify them exactly
+- Protected tokens are asserted against parsed source/target samples; retained v0.1 fixtures use category-specific token extraction because their original schema has no `protected_tokens` field
 
 ## 5.1 Proposed v0.2 coverage
 
@@ -81,6 +81,18 @@ The generated v0.2 JSON contains 49 fixtures:
 - 8 evidence-only fixtures
 
 Executable fixtures include the 21 retained v0.1 synthetic fixtures plus 20 executable v0.2 fixtures. Evidence-only records do not inflate executable coverage.
+
+The exact v0.1 baseline is snapshotted at `tests/fixtures/test_cases_v0.1_baseline.json`. Its provenance is the `docs/technical-integrity-foundation-v0.1` branch at commit `854677557989bbe42865efc091fbc685dd2b0b61`; the snapshot SHA-256 is recorded in the v0.2 JSON and checked by the repository validator.
+
+Run the complete JSON, schema, protected-token and baseline-preservation validation from the repository root:
+
+```sh
+python3 tests/validate_corpus_v0_2.py
+```
+
+The standard-library-only validator returns a non-zero exit code on failure and prints the per-ID v0.1 baseline comparison.
+
+Validation includes 21 per-ID comparisons of the complete JSON fixture objects, not just the required field subset. The validator also reports token assertions for each executable fixture; the retained v0.1 cases use category-specific extraction because their original objects have no v0.2 metadata.
 
 | Category | Fixture count |
 |---|---:|

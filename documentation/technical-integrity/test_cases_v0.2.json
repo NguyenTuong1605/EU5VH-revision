@@ -53,6 +53,7 @@
     "input_pair",
     "input_sample",
     "protected_tokens",
+    "expected_token_differences",
     "parsed_assertion",
     "reason_not_executable"
   ],
@@ -333,26 +334,27 @@
       "id": "DUP-002",
       "category": "DUPLICATE_KEY",
       "scenario": "duplicate_key_definition",
-      "source": "No duplicate source key observed",
+      "source": "Synthetic duplicate-key fixture input",
       "target": "KEY: \"first\"\nKEY: \"second\"",
       "expected": "FAIL",
-      "assertion": "A duplicate-key invariant is testable even though runtime conflict behavior remains unverified.",
+      "assertion": "The fixture input contains the same key twice; the duplicate-key detector must report the duplicate.",
       "source_evidence_reference": "No observed duplicate; duplicate finding is conservative",
-      "evidence_status": "SOURCE_INVARIANT_UNVERIFIED",
-      "input_pair": "one key declared twice",
-      "fixture_classification": "EXECUTABLE"
+      "evidence_status": "SYNTHETIC_VALIDATOR_CASE",
+      "input_pair": "KEY: \"first\"\nKEY: \"second\"",
+      "fixture_classification": "EXECUTABLE",
+      "input_sample": "KEY: \"first\"\nKEY: \"second\""
     },
     {
       "id": "QUOTE-004",
       "category": "QUOTE_STRUCTURE",
       "scenario": "escaped_quote_preserved",
       "source": "source/_achievements_l_english.yml:290",
-      "target": "escaped quote preserved",
+      "target": "\"Bắt đầu với Castile, Morocco hoặc Granada, hãy giành chiến thắng trong cả hai tình huống \\\"Trận chiến eo biển\\\" và \\\"Thế kỷ Vàng\\\".\"",
       "expected": "PASS",
       "assertion": "Escaped internal double quotes remain separate from outer string delimiters.",
       "source_evidence_reference": "source/_achievements_l_english.yml:290",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "\"Starting as ... \\\"Battle of the Strait\\\" ...\"",
+      "input_pair": "\"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\" -> \"Bắt đầu với Castile, Morocco hoặc Granada, hãy giành chiến thắng trong cả hai tình huống \\\"Trận chiến eo biển\\\" và \\\"Thế kỷ Vàng\\\".\"",
       "source_sample": "\"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\"",
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
@@ -364,16 +366,16 @@
       "category": "QUOTE_STRUCTURE",
       "scenario": "apostrophe_is_not_escape",
       "source": "source/_achievements_l_english.yml:280",
-      "target": "apostrophe unchanged",
+      "target": "\"Nếu không thể đánh bại họ, hãy tham gia cùng họ.\"",
       "expected": "PASS",
       "assertion": "Ordinary apostrophes do not escape or terminate a double-quoted EU5 value.",
       "source_evidence_reference": "source/_achievements_l_english.yml:280",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "\"If You Can't Beat 'Em, Join 'Em\"",
+      "input_pair": "\"If You Can't Beat 'Em, Join 'Em\" -> \"Nếu không thể đánh bại họ, hãy tham gia cùng họ.\"",
       "source_sample": "\"If You Can't Beat 'Em, Join 'Em\"",
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
-        "'"
+        "\""
       ]
     },
     {
@@ -391,14 +393,15 @@
       "parsed_assertion": {
         "contains_real_line_feed": false,
         "contains_backslash_n": true
-      }
+      },
+      "reason_not_executable": "Source scan found no physical multiline value; this record only verifies the distinction between literal backslash+n and U+000A after JSON decoding."
     },
     {
       "id": "NL-001",
       "category": "NEWLINE",
       "scenario": "literal_n_sequence_preserved",
       "source": "source/_debug_l_english.yml:27",
-      "target": "debug.0001.desc with literal \\n\\n preserved",
+      "target": "\"Dòng thứ nhất.\\nDòng thứ hai.\"",
       "expected": "PASS",
       "assertion": "The escaped two-character sequence \n is preserved exactly and not converted to physical newline text.",
       "source_evidence_reference": "source/_debug_l_english.yml:27",
@@ -415,14 +418,23 @@
       "category": "NEWLINE",
       "scenario": "literal_n_removed",
       "source": "source/map_markers_l_english.yml:18",
-      "target": "\"$NAME$ ($CONTROLLER$) ($MORALE...)\"",
+      "target": "\"Đơn vị $NAME$ do $CONTROLLER$ chỉ huy, sĩ khí $MORALE|Y$%; tiếp viện mỗi tháng: $REINFORCEMENTS|Y$; trung đoàn: $REGIMENTS|Y$; bảo trì: $MAINTENANCE$.\"",
       "expected": "DETECT",
       "assertion": "Removing literal \\n changes layout evidence and requires UI/context review.",
       "source_evidence_reference": "source/map_markers_l_english.yml:18",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "source with literal \\n vs target without literal \\n",
+      "input_pair": "\"$NAME$ ($CONTROLLER$)\\n($MORALE|Y$%)(morale)\\nReinforcements/month: $REINFORCEMENTS|Y$\\nRegiments: $REGIMENTS|Y$\\nMaintenance: $MAINTENANCE$\" -> \"Đơn vị $NAME$ do $CONTROLLER$ chỉ huy, sĩ khí $MORALE|Y$%; tiếp viện mỗi tháng: $REINFORCEMENTS|Y$; trung đoàn: $REGIMENTS|Y$; bảo trì: $MAINTENANCE$.\"",
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
+        "\\n",
+        "$NAME$",
+        "$CONTROLLER$",
+        "$MORALE|Y$",
+        "$REINFORCEMENTS|Y$",
+        "$REGIMENTS|Y$",
+        "$MAINTENANCE$"
+      ],
+      "expected_token_differences": [
         "\\n"
       ]
     },
@@ -479,16 +491,19 @@
       "id": "SCOPE-007",
       "category": "SCOPE_OR_VARIABLE",
       "scenario": "nested_function_argument_mutated",
-      "source": "source/diplomacy_l_english.yml:869",
+      "source": "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]",
       "target": "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM_CHANGED')]",
       "expected": "FAIL",
       "assertion": "Any argument or define key mutation is an exact bracket-token violation.",
       "source_evidence_reference": "source/diplomacy_l_english.yml:869",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "source defines TRUST_EQUILIBRIUM; target defines TRUST_EQUILIBRIUM_CHANGED",
+      "input_pair": "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')] -> [GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM_CHANGED')]",
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
-        "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM_CHANGED')]"
+        "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]"
+      ],
+      "expected_token_differences": [
+        "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM')]"
       ]
     },
     {
@@ -554,6 +569,9 @@
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
         "$VALUE|+=2$"
+      ],
+      "expected_token_differences": [
+        "$VALUE|+=2$"
       ]
     },
     {
@@ -616,7 +634,7 @@
       "category": "FORMAT_TAG",
       "scenario": "nested_tag_structure",
       "source": "source/economy_l_english.yml:479",
-      "target": "#G #italic Low Risk...#!#!",
+      "target": "#G #italic Low Risk#!#!",
       "expected": "PASS",
       "assertion": "Nested closing markers must remain balanced in exact order.",
       "source_evidence_reference": "source/economy_l_english.yml:479",
@@ -643,6 +661,9 @@
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
         "#G",
+        "#!"
+      ],
+      "expected_token_differences": [
         "#!"
       ]
     },
@@ -675,6 +696,9 @@
       "input_pair": "@gold! vs @prestige!",
       "fixture_classification": "EXECUTABLE",
       "protected_tokens": [
+        "@gold!"
+      ],
+      "expected_token_differences": [
         "@gold!"
       ]
     },
@@ -737,5 +761,19 @@
       "KEY_STRUCTURE": 3,
       "QUOTE_STRUCTURE": 1
     }
-  }
+  },
+  "baseline_reference": {
+    "source_branch": "docs/technical-integrity-foundation-v0.1",
+    "source_commit": "854677557989bbe42865efc091fbc685dd2b0b61",
+    "source_path": "documentation/technical-integrity/test_cases.json",
+    "snapshot_path": "tests/fixtures/test_cases_v0.1_baseline.json",
+    "snapshot_sha256": "3611385672faffadb50df25a96b5bc4f762baba53fb377477b058340a5c70153"
+  },
+  "evidence_statuses": [
+    "SOURCE_DERIVED",
+    "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
+    "SOURCE_DERIVED_SYNTHETIC_TARGET",
+    "SOURCE_INVARIANT_UNVERIFIED",
+    "SYNTHETIC_VALIDATOR_CASE"
+  ]
 }
