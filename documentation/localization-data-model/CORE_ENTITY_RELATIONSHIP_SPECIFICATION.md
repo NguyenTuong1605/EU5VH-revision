@@ -18,6 +18,15 @@ The detailed conceptual model in EU5VH-DATA-001 v0.4 remains a related DRAFT pro
 
 ## 2. Entity catalogue
 
+### 2.0 Project and Dataset context
+
+`Project` and `Dataset` are contextual logical concepts inherited from EU5VH-DATA-001 v0.4, not implementation entities introduced by this Foundation. They provide the following necessary boundaries:
+
+- `Project` owns the project-level identity context, source locale, target locales, game builds, governance policy, and release context.
+- `Dataset` is a logical collection of snapshots and derived records. It may be used to scope an import, snapshot set, review, QA result, or export. Exact entity fields and cardinalities are unresolved.
+
+Until a later specification defines them, no required cardinality is invented. `LocalizationEntry` identity must include the Project context and may include an approved namespace or Dataset scope. A key is not globally unique. `GameBuild`, `FileSnapshot`, `Locale`, `Dataset`, and `Project` must remain distinguishable.
+
 ### 2.1 Source and technical structure
 
 | Entity | Responsibility | Identity / boundary |
@@ -46,12 +55,12 @@ The detailed conceptual model in EU5VH-DATA-001 v0.4 remains a related DRAFT pro
 
 | Entity | Responsibility | Identity / boundary |
 |---|---|---|
-| `EvidenceRecord` | Stores provenance supporting a claim, observation or decision | Evidence is reusable by multiple subjects; each relationship is explicit |
-| `ReviewDecision` | Records a human decision on an exact artifact revision | Decision applies to the referenced revision, not automatically to later revisions |
-| `QARun` | Records one execution of a named quality profile/tool | Reproducible run context, including versions and inputs |
-| `QAResult` | Records one finding/result from a QARun | Bound to the exact rule and artifact revision assessed |
+| `EvidenceRecord` | Stores provenance supporting a claim, observation or decision | Evidence is reusable by multiple subjects through explicit typed EvidenceLinks |
+| `ReviewDecision` | Records a human decision on an exact artifact revision or policy version | Subject type, exact subject/revision, authority, scope, rationale, evidence and timestamp are explicit |
+| `QARun` | Records one execution of a named quality profile/tool | Reproducible run context identifies exact subject scope, inputs, rule/profile, tool, time and outcome |
+| `QAResult` | Records one finding/result from a QARun | Bound to the exact subject/revision, rule, severity, evidence and disposition; it does not extend scope |
 | `ExportPolicy` | Defines versioned export eligibility rules | Policy version and approval state are explicit |
-| `ExportManifest` | Records a specific generated/validated/released output set | Exact inputs, policy, tools, hashes, exceptions and validation evidence |
+| `ExportManifest` | Records a specific output artifact and manifest lifecycle | Exact inputs, policy, tools, hashes, exceptions, validation evidence and lifecycle; release is separately authorized |
 
 ## 3. Identity rules
 
@@ -117,7 +126,7 @@ Concept 1 ── * Term
 TranslationRevision 1 ── * TermBinding
 Term 1 ── * TermBinding
 
-EvidenceRecord * ── * supported subjects (explicit links)
+EvidenceRecord * ── * EvidenceLink * ── * subjects/claims/decisions/findings
 ReviewDecision * ── 1 exact reviewed revision
 QARun 1 ── * QAResult
 ExportPolicy 1 ── * ExportManifest
@@ -125,6 +134,23 @@ ExportManifest ── exact TranslationRevision / validation / output evidence
 ```
 
 This diagram expresses conceptual cardinalities. It does not mandate a relational database or a specific join-table design.
+
+### 4.1 EvidenceLink
+
+The evidence relationship is a logical typed link, not a physical join-table requirement and not a second evidence entity.
+
+An `EvidenceLink` must identify at least:
+
+- the exact `EvidenceRecord`;
+- the subject type;
+- the exact subject identity and, where applicable, immutable revision or policy version;
+- the claim, observation, finding, or decision supported;
+- the relationship scope and boundaries;
+- provenance and locator information inherited from or associated with the evidence;
+- relationship polarity: Supporting, Contradicting, or Qualifying, where applicable;
+- evidence status and limitations that qualify the relationship.
+
+The subject may be a `SourceObservation`, `SourceStringRevision`, `TranslationRevision`, `ReviewDecision`, `QAResult`, `FileSnapshot`, `Dataset`, or `ExportManifest`, among other canonically defined subjects. The link must connect a decision or finding to the evidence that can explain it. An evidence link cannot make `EvidenceRecord` a universal approval token.
 
 ## 5. Relationship constraints
 
@@ -134,10 +160,52 @@ This diagram expresses conceptual cardinalities. It does not mandate a relationa
 4. A `TranslationRevision` references one exact source revision and one target locale; the entry identity must agree with the source revision.
 5. A token occurrence references exactly one source or translation revision.
 6. A `ReviewDecision` applies to an exact immutable artifact revision.
-7. A `QAResult` identifies the exact revision, rule, and run that produced it.
+7. A `QARun` identifies exact input artifacts/revisions, assessment scope, rule/profile, tool version, and timestamps. A `QAResult` identifies the exact subject/revision, rule, run, severity, result, findings, evidence and disposition.
 8. Evidence may support multiple subjects, but every support relationship must be explicit.
 9. A `ExportManifest` references exact translation revisions, an approved policy version, validation evidence, and output hashes.
 10. Superseded, rejected, or deprecated records remain historically queryable.
+
+### 5.1 Evidence traceability
+
+An evidence relationship is insufficient when it only says "the evidence supports the subject". It must record or resolve the subject identity/revision, scope, claim/finding/decision, and EvidenceRecord locator/provenance. A missing or ambiguous link means the decision or finding lacks traceability and must not be reported as evidence-complete.
+
+Contradicting evidence does not erase supporting evidence. Qualifying evidence records the boundary or exception of a conclusion. Evidence status, relationship polarity, and decision status are independent fields.
+
+### 5.2 String-revision ownership invariants
+
+`TechnicalTokenOccurrence` and `StructuralSignature` are derived observations of exactly one owner:
+
+- the owning revision is either a `SourceStringRevision` or a `TranslationRevision`;
+- the revision type and exact revision identity are explicit and stable;
+- the revision reference must resolve to an existing revision of the declared type;
+- the owner is never both a source revision and a translation revision;
+- parser/grammar/schema versions are recorded when they affect tokenization or structure;
+- reprocessing under a new parser or signature-schema version creates a new derived record and preserves the prior record;
+- raw source/text and historical observations are never overwritten to simulate reprocessing.
+
+An owner may be Source or Translation, but the exact type and identity must remain unambiguous. If the revision cannot be resolved or ownership is ambiguous, the record is invalid rather than eligible for technical comparison.
+
+### 5.3 Negative-test integrity rules
+
+The following invalid conditions are prohibited by the relationship constraints:
+
+| ID | Required prohibition |
+|---|---|
+| N01 | A `SourceObservation` must link a revision and occurrence with the same `LocalizationEntry`; otherwise it is invalid. |
+| N02 | A `TranslationRevision` must bind to a source revision with the same entry identity. |
+| N03 | Every derived token or signature must have exactly one resolvable owner revision. |
+| N04 | A derived token/signature record must not link both owner types. |
+| N05 | A structural signature must identify exact owner revision, parser/version, and signature schema/version. |
+| N06 | A supported decision/finding must have an explicit EvidenceLink with exact subject and scope. |
+| N07 | A passed technical result cannot create translation approval. |
+| N08 | `Eligible` does not imply that an `ExportManifest` lifecycle state is `Released`. |
+| N09 | Raw lexical source changes create distinct revisions; approval and QA are not inherited. |
+| N10 | Unknown syntax remains preserved and is not silently validated or normalized. |
+| N11 | Reprocessing creates append-oriented observations/signatures; it does not overwrite history. |
+| N12 | A `ReviewDecision` binds to an exact immutable revision and does not apply to a later revision. |
+| N13 | QA for a source revision does not prove translation or pair success. |
+| N14 | A generic `Approved` decision is not approval for another subject type. |
+| N15 | A manifest lifecycle `Validated` requires exact inputs and validation context. |
 
 ## 6. Translation Memory boundary
 
@@ -158,6 +226,8 @@ Earlier conceptual discussion used broader labels such as “LocalizationUnit”
 
 ## 8. Open decisions
 
+- Exact `Project` and `Dataset` logical entities and cardinalities, pending a later specification.
+- Which `LocalizationEntry` scope fields are required when project, namespace, mod, or dataset boundaries differ.
 - Whether `LocalizationEntry` identity is global to the project or scoped by a verified namespace.
 - How candidate key renames and file relocations are represented and evidenced.
 - Whether whole-string translation revisions are sufficient or segment-level entities are required.
@@ -175,9 +245,15 @@ Earlier conceptual discussion used broader labels such as “LocalizationUnit”
 - [ ] Evidence, review, QA, and export records preserve exact revision provenance.
 - [ ] Translation Memory is explicitly non-authoritative.
 - [ ] No physical schema or implementation detail is mandated.
+- [ ] Project/Dataset context is explicit and unresolved cardinalities are not invented.
+- [ ] Evidence relationships preserve subject, revision, scope, provenance, and polarity.
+- [ ] Token and signature ownership has exactly one resolvable source or translation revision.
+- [ ] Reprocessing is append-oriented and parser/schema provenance is retained.
+- [ ] The N01–N15 invalid conditions are documented and preventable.
 
 ## 10. Change history
 
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial core entity and relationship specification. |
+| 0.1 | 2026-12-31 | DRAFT | Added Project/Dataset context, explicit EvidenceLink traceability, strict derived-revision ownership, N01–N15 relationship rules, and strengthened acceptance criteria. |

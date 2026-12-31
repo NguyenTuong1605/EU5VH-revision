@@ -45,6 +45,18 @@ Question: what is known about technical integrity for the exact revision under a
 
 A Passed result is scoped to the exact artifact revision, validator/rule version, and input context. It is not a permanent guarantee after source or translation changes.
 
+### 2.2.1 QA subject scope
+
+For each `QARun` and `QAResult`, the assessment subject and exact inputs must be explicit:
+
+- source revision: the exact `SourceStringRevision`;
+- translation revision: the exact `TranslationRevision`;
+- source/translation pair: the exact source revision and exact translation revision;
+- file or dataset: the exact `FileSnapshot` set or Dataset scope;
+- export manifest: the exact `ExportManifest` and its exact inputs/output.
+
+A `QARun` must identify the assessment scope, exact input artifact or revision identifiers, rule/profile version, validator/tool version, timestamps, and run outcome. A `QAResult` must identify the QARun, exact rule, subject/revision, severity, result, findings, evidence payload/reference, and disposition where applicable. A successful check in one scope does not imply success in another scope.
+
 ### 2.3 Evidence status
 
 Question: how strongly does the available evidence support a claim or observation?
@@ -69,10 +81,32 @@ Question: may this exact revision or export be included in a governed release?
 | Not Evaluated | No release-policy assessment has been performed |
 | Blocked | One or more mandatory release gates are not satisfied |
 | Eligible | All applicable policy gates are satisfied or explicitly excepted |
-| Released | The Project Owner authorized the exact release artifact |
-| Withdrawn | A previously released artifact is withdrawn from use |
 
 Eligibility is evaluated against a versioned approved policy. It is not inferred from translation approval or technical validation alone.
+`Released` and `Withdrawn` are not `ReleaseEligibility` states. They belong only to `ExportManifest` lifecycle and describe an artifact authorization outcome.
+
+### 2.5 ExportManifest lifecycle
+
+An `ExportManifest` is a specific output artifact with a separate lifecycle. It answers what happened to that artifact, not whether the candidate is eligible for export under policy:
+
+| State | Meaning |
+|---|---|
+| Generated | A specific output artifact was produced from recorded exact inputs and a selection/policy context |
+| Validated | Named validation context checks were run against the exact manifest inputs/output and required evidence was recorded |
+| Released | The Project Owner authorized the exact validated manifest for distribution or use |
+| Rejected | The output artifact or manifest was dispositioned as not acceptable and was not authorized for release |
+| Withdrawn | A previously released artifact has been withdrawn from use |
+
+`Generated`, `Validated`, `Rejected`, and `Released` are manifest outcomes, not release-policy eligibility states.
+
+`ExportManifest` lifecycle rules:
+
+1. `Generated` does not imply `Validated`.
+2. `Validated` does not imply `Released`.
+3. `Validated` requires exact input/revision identifiers, policy and tool/profile versions, output hashes, and validation evidence.
+4. `Rejected` requires a disposition or rationale and must retain historical identity.
+5. `Withdrawn` requires exact prior manifest identity and a recorded decision scope; it does not erase release history.
+6. Project Owner authorization is required to mark an exact manifest `Released`; no governance rule permits an agent or passing check to perform that authorization.
 
 ## 3. Non-equivalence invariants
 
@@ -86,6 +120,8 @@ The following rules are mandatory:
 6. A new translation revision does not inherit approval from its predecessor.
 7. A changed validation profile/tool/rule set requires a new validation run; historical results remain intact.
 8. Draft, Pending Review, and machine-generated suggestions are not binding decisions.
+9. `ReleaseEligibility = Eligible` and manifest lifecycle `Released` are distinct: eligibility is a policy determination; release is an authorized Project Owner action.
+10. Manifest lifecycle `Validated` requires exact input/revision, validation profile/tool, findings, evidence, and disposition context.
 
 ## 4. Source and translation change lifecycle
 
@@ -128,15 +164,31 @@ AI-generated interpretations are not direct observations. They must be marked In
 
 Evidence may support multiple claims or decisions. Each relationship must be explicit; evidence must not become a generic approval token.
 
+An evidence relationship must identify the exact `EvidenceRecord`, subject type, exact subject identity/revision, claim/finding/decision, scope, provenance/locator, and polarity (Supporting, Contradicting, or Qualifying) where applicable. A review or QA disposition without a traceable evidence link may still be a valid human action, but it must disclose missing evidence; it must not be presented as evidence-complete.
+
 ## 6. Review and approval governance
 
-1. Reviews target immutable, identifiable revisions.
-2. A review decision records reviewer, decision, rationale, timestamp, and evidence references.
-3. Decisions include Approve, Request Changes, Reject, and Defer.
-4. Approval applies only to the exact reviewed artifact revision and stated scope.
-5. A materially changed revision requires a new decision unless an explicit, approved inheritance rule exists.
-6. Automated validation can inform a reviewer but cannot replace a human semantic/terminology decision.
-7. Project Owner authority and agent boundaries follow EU5VH-GOV-001.
+A canonical `ReviewDecision` is required for human disposition. It must identify:
+
+- exact subject type and exact subject identity;
+- exact reviewed revision or policy version;
+- decision type;
+- reviewer identity and authority;
+- rationale;
+- evidence references and traceable evidence links;
+- timestamp;
+- decision scope, limitations, exceptions, and affected locale/build/file/export context where relevant.
+
+Decision types include Approve, Request Changes, Reject, and Defer. Subject-specific scopes include:
+
+- translation content: exact `TranslationRevision` and its exact source binding;
+- terminology: exact concept/term binding or term revision and affected scope;
+- export policy: exact `ExportPolicy` version and affected policy scope;
+- release artifact: exact `ExportManifest` and the release authorization scope.
+
+Approval of one subject type is not generic approval of another. A generic `Approved` value has no meaning beyond the exact subject and scope stated in the decision. Approval applies only to the exact immutable subject revision or policy version. A materially changed revision or later revision requires a new decision unless an explicit, approved inheritance rule exists and is documented.
+
+Automated validation can inform a reviewer but cannot replace human semantic, terminology, policy, or release authority. Project Owner authority and agent boundaries follow EU5VH-GOV-001.
 
 ## 7. Validation governance
 
@@ -165,13 +217,51 @@ A release assessment must use an explicitly Approved, versioned `ExportPolicy`. 
 
 The states Generated, Validated, and Released are distinct. This Foundation defines no actual export policy and does not authorize an export workflow.
 
+The result of this release gate may establish `ReleaseEligibility` as `Eligible`, `Blocked`, or `Not Evaluated` for an exact candidate. It does not itself advance an `ExportManifest` through its lifecycle. An export artifact is `Generated` when produced and may become `Validated` only after exact-input validation context is recorded. It becomes `Released` only after a separate Project Owner authorization decision. `Eligible` therefore does not imply `Released`; `Validated` also does not imply `Released`.
+
 ## 9. Historical retention and audit
 
 Reviews, approvals, evidence records, validation runs, findings, and release manifests are append-oriented historical records. Corrections should supersede or disposition earlier records rather than erase them.
 
 A record may be marked Deprecated, Withdrawn, or Superseded according to its lifecycle, but historical identity and references remain queryable.
 
-## 10. Acceptance criteria
+## 10. Negative-test governance audit
+
+The following invalid conditions are prohibited by the rules in this document and the core entity specification:
+
+| ID | Preventing rule |
+|---|---|
+| N01 | `SourceObservation` must link a source revision and occurrence whose `LocalizationEntry` identities agree (CORE §5; CORE §5.1). |
+| N02 | A `TranslationRevision` must bind to an exact source revision with the same entry identity (CORE §3.4 and §5). |
+| N03 | Token/signature ownership must be exactly one resolvable owner revision (CORE §5.2). |
+| N04 | Token/signature ownership cannot reference both source and translation revisions (CORE §5.2). |
+| N05 | Structural signatures require exact owner, parser/grammar, and signature schema provenance (CORE §5.2; TECH §8). |
+| N06 | Decision/finding evidence must use an explicit EvidenceLink with subject and scope (CORE §4.1 and §5.1; LIFE §5). |
+| N07 | Technical Passed and translation Approved are independent dimensions (LIFE §2.1–§2.3 and §3). |
+| N08 | Eligibility is separate from manifest lifecycle; Eligible never implies Released (LIFE §2.4–§2.5). |
+| N09 | Raw lexical changes create new source revisions; approval and QA are not inherited (LIFE §4.1). |
+| N10 | Unknown syntax remains preserved and cannot be silently normalized or validated (ARCH §8; TECH §9). |
+| N11 | Reprocessing creates append-oriented derived records with new parser/schema context (CORE §5.2; TECH §3 and §8). |
+| N12 | A `ReviewDecision` applies only to the exact revision/policy named in its scope (LIFE §6). |
+| N13 | QA scope identifies exact subject/revision and cannot prove another scope passed (LIFE §2.2.1). |
+| N14 | Approval scope is subject-specific; generic Approved is not universal (LIFE §6). |
+| N15 | Manifest `Validated` requires exact inputs, policy/tool/profile, findings/evidence, and disposition (LIFE §2.5 and §7). |
+
+## 11. Shared terminology
+
+- **source revision:** exact `SourceStringRevision` identified by raw lexical identity;
+- **string revision:** exact source or translation revision where the owner type is explicit;
+- **technical validation:** assessment under a named validation profile/rule and tool context;
+- **QA:** a complete scoped assessment process and finding set;
+- **evidence status:** status of evidence for a claim/observation, independent of approval;
+- **release eligibility:** a policy result for an exact candidate;
+- **manifest lifecycle:** processing/outcome state of an exact `ExportManifest`;
+- **Unknown:** classification or parse status cannot be safely established;
+- **Review Required:** no safe decision is established and disposition is required.
+
+These terms are not synonyms. A successful lexical test is not technical-validation approval of every scope, and a release-policy decision is not an export-manifest action.
+
+## 12. Acceptance criteria
 
 - [ ] Translation, technical validation, evidence, and release eligibility are separate dimensions.
 - [ ] Every state has a clear meaning and scope.
@@ -182,9 +272,16 @@ A record may be marked Deprecated, Withdrawn, or Superseded according to its lif
 - [ ] Validation runs are reproducible and revision-bound.
 - [ ] Release requires an approved policy and explicit authorization.
 - [ ] Historical records are retained.
+- [ ] Export eligibility and ExportManifest lifecycle are separate.
+- [ ] ReviewDecision scope and authority are explicit.
+- [ ] QA scope identifies exact source/translation pair, file/dataset, or manifest subject.
+- [ ] N01–N15 are explicitly preventable by the documented rules.
+- [ ] An ExportManifest lifecycle and release eligibility remain distinct.
+- [ ] Shared terminology is consistent with the other Foundation documents.
 
-## 11. Change history
+## 13. Change history
 
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial lifecycle and governance specification. |
+| 0.1 | 2026-12-31 | DRAFT | Added separate manifest lifecycle, scoped ReviewDecision and QARun/QAResult subjects, EvidenceLink traceability, N01–N15 rules, and shared terminology. |

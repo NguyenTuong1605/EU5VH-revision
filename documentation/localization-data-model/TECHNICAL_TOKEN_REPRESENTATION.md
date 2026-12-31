@@ -71,6 +71,20 @@ Where supported by evidence and the selected parser, a token observation should 
 
 A flat unordered set is insufficient. It loses multiplicity, order, and nested relationships.
 
+### 5.1 Token ownership integrity
+
+Every `TechnicalTokenOccurrence` must belong to exactly one eligible string revision:
+
+1. the owner is explicitly declared as either `SourceStringRevision` or `TranslationRevision`;
+2. the exact revision identity and owner type resolve to an existing record;
+3. one record cannot reference both owner types or have a missing owner;
+4. source and translation revisions remain exact, immutable identities rather than universal string keys;
+5. parser/grammar versions affecting token classification are retained;
+6. coordinate units and origins are explicit;
+7. reprocessing with a different parser or grammar version creates a new derived occurrence and does not overwrite earlier observations.
+
+If ownership is ambiguous or the referenced revision is unavailable, the token observation is invalid/incomplete and must not be used as a validated technical fact.
+
 ## 6. Nesting and structure
 
 The representation must be capable of expressing parent/child relationships and nested constructs. Do not assume:
@@ -121,6 +135,18 @@ Comparison rules must distinguish:
 
 A multiset-only comparison is insufficient where order or nesting matters.
 
+### 8.1 Structural-signature integrity
+
+Every `StructuralSignature` must satisfy the same exact-owner rules as token occurrences:
+
+1. it belongs to exactly one `SourceStringRevision` or exactly one `TranslationRevision`;
+2. the owner type and exact revision identity are explicit and resolvable;
+3. it does not simultaneously reference both owner types;
+4. parser/grammar and structural-signature schema versions are recorded;
+5. the signature is reproducible from the exact owner revision and named versions;
+6. reprocessing with a different parser or signature schema produces a new signature record rather than replacing the historical signature;
+7. a missing owner, missing provenance, or ambiguous revision type prevents the signature from being treated as validated.
+
 ## 9. Unknown syntax and error handling
 
 Unknown syntax is not permission to delete, normalize, or reinterpret content.
@@ -157,9 +183,13 @@ Those require separate evidence, specification, and commission. The approved Tec
 - [ ] Unknown syntax is preserved and marked for review.
 - [ ] Derived signatures are versioned and never replace raw source.
 - [ ] No runtime-parser conformance claim is made.
+- [ ] Every token occurrence and structural signature has exactly one explicit, resolvable source or translation owner revision.
+- [ ] Parser/grammar/schema versions are retained and reprocessing is append-oriented.
+- [ ] Ambiguous or missing revision ownership is not treated as a validated technical result.
 
 ## 12. Change history
 
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial technical-token representation specification. |
+| 0.1 | 2026-12-31 | DRAFT | Added exact source/translation owner invariants, parser/schema provenance, append-oriented reprocessing, and strengthened acceptance criteria. |

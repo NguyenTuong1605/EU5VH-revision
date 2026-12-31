@@ -78,6 +78,30 @@ Principal records:
 
 This domain records who decided what, against which exact artifact revision, using which evidence and validation profile.
 
+### 3.4 Project, Dataset, and identity context
+
+`Project` and `Dataset` are not silently omitted or replaced by this Foundation:
+
+- `Project` is the contextual/administrative unit that owns localization work, locales, releases, and governance boundaries. It is defined and required in EU5VH-DATA-001 v0.4, but this Foundation does not replace or approve the proposal.
+- `Dataset` is a logical collection boundary for files and derived records. It provides scope for imports, snapshots, observations, QA, and exports. Its precise cardinality and lifecycle remain unresolved by the authoritative material.
+- `GameBuild` identifies the upstream source snapshot context; it is separate from a Project and from a Dataset.
+- `FileSnapshot` belongs to a GameBuild and a concrete file path, and may also be assigned to a Dataset where dataset membership is established.
+- `Locale` identifies a language/locale within Project and Dataset context; a filename suffix is not Locale identity.
+
+The current Foundation does not promote `Project` or `Dataset` into canonical implementation entities. It records that both are contextual logical concepts required by the v0.4 proposal and that a later specification must define their exact entities, identity fields, and cardinalities. Unresolved relationships must not be inferred:
+
+```text
+Project
+  ├── GameBuild
+  ├── Locale
+  └── Dataset (membership/cardinality unresolved)
+       ├── FileSnapshot
+       ├── LocalizationEntry (scope/cardinality unresolved)
+       └── governance/QA/export records (scope unresolved)
+```
+
+`LocalizationEntry` identity must be evaluated within a Project identity context and, only if an approved namespace policy requires it, within a Dataset or other scope. A key alone is never a universal permanent identifier. Project/entry scoping remains unresolved until the key, namespace, mod, build, and dataset uniqueness rules are evidenced.
+
 ## 4. Logical data flow
 
 ```text
@@ -95,12 +119,15 @@ GameBuild
                                                      Concept / TermBinding
 
 EvidenceRecord ── supports observations, claims, reviews and findings
+EvidenceLink ── typed trace from EvidenceRecord to exact subject and scope
 ReviewDecision ── records human decisions on exact revisions
 QARun ── QAResult ── records technical/quality assessment
 ExportPolicy ── ExportManifest ── records controlled output and release state
 ```
 
 The diagram is conceptual. It does not prescribe tables, JSON documents, foreign-key implementation, or a parser architecture.
+
+`EvidenceRecord` is the provenance-bearing evidence object. `EvidenceLink` (also termed a logical evidence relationship) is a typed relationship that identifies the exact subject, subject revision or policy, supported claim/observation/finding/decision, scope, provenance/locator, and polarity. It is not a competing alias for `EvidenceRecord`.
 
 ## 5. Identity and revision boundaries
 
@@ -159,6 +186,8 @@ Each requires a separate design decision and explicit commission.
 
 The following remain unresolved and must not be guessed during implementation:
 
+- exact cardinalities and identity fields for `Project` and `Dataset`;
+- whether `LocalizationEntry` identity is project-wide or additionally dataset/namespace scoped;
 - final logical identity scope across locales, namespaces, mods, and game builds;
 - actual duplicate-key resolution behavior of the EU5 loader;
 - selected parser and verified decoding policy;
@@ -168,7 +197,25 @@ The following remain unresolved and must not be guessed during implementation:
 - approved export policy, exception authority, and release procedure;
 - whether and when Translation Memory becomes an implemented capability.
 
-## 10. Acceptance criteria
+## 10. Shared terminology and semantic conventions
+
+The following terms are related but not interchangeable:
+
+- **source revision** means a distinct `SourceStringRevision` with exact `raw_lexeme` identity;
+- **string revision** is a general reference to either an exact `SourceStringRevision` or an exact `TranslationRevision`;
+- **technical validation** means assessment of technical structure or integrity under a named rule/profile and tool context;
+- **QA** means the complete quality-assessment record, including scope, profile/rule, tool, result, severity, findings, and disposition;
+- **evidence status** describes the strength or conflict of evidence for a specific claim or observation, not approval or validity;
+- **release eligibility** means whether an exact candidate satisfies a versioned release policy;
+- **manifest lifecycle** describes processing of a specific `ExportManifest`: `Generated`, `Validated`, `Released`, or `Rejected`;
+- **Unknown** means the model cannot safely classify or verify the syntax/content;
+- **Review Required** means the result cannot safely be decided and requires explicit disposition.
+
+`Unknown` and `Review Required` must not be inferred from a value, and neither status means a construct is accepted or rejected. Release eligibility and manifest lifecycle remain separate dimensions. `Observed`, `Supported`, and other evidence statuses also do not imply approval or release.
+
+The complete terminology list is normative across all Foundation documents.
+
+## 11. Acceptance criteria
 
 - [ ] The three architectural domains and their responsibilities are clear.
 - [ ] Logical identity, occurrence, file artifact, source revision, observation, and translation revision are distinct.
@@ -177,9 +224,16 @@ The following remain unresolved and must not be guessed during implementation:
 - [ ] Storage neutrality and implementation exclusions are explicit.
 - [ ] Governance and evidence boundaries are consistent with approved repository standards.
 - [ ] All unresolved decisions are visible and not silently converted into requirements.
+- [ ] Project and Dataset scope are explicitly distinguished from LocalizationEntry identity and unresolved cardinalities are visible.
+- [ ] Evidence relationships are typed, exact, scoped, and traceable to provenance.
+- [ ] Release eligibility and ExportManifest lifecycle are separate.
+- [ ] Review decisions and QA assessments are scoped by subject/revision and policy/context.
+- [ ] Negative-test N01–N15 are covered by explicit foundation rules.
+- [ ] Shared terminology is used consistently across all four Foundation documents.
 
-## 11. Change history
+## 12. Change history
 
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial storage-neutral architecture foundation. |
+| 0.1 | 2026-12-31 | DRAFT | Clarified Project/Dataset scope, evidence relationships, independent lifecycle boundaries, shared terminology, negative-test coverage, and acceptance criteria. |
