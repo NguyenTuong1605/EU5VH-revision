@@ -29,6 +29,7 @@ The proposal adds coverage for:
 - Quoted and parenthesized function arguments
 - Plain, modified and adjacent dollar placeholders
 - Simple, parameterized and nested formatting tags
+- Distinct control directives such as `#indent_newline:2`
 - Icon tokens
 - Unsupported or runtime-dependent syntax using `REVIEW_REQUIRED`
 
@@ -67,6 +68,8 @@ The v0.2 JSON must:
 - List coverage by category and expected outcome
 - Refer every new source-derived case to an exact source file and key or line
 - Keep unresolved parser behavior visible as `REVIEW_REQUIRED`
+- Distinguish `EXECUTABLE` fixtures from `EVIDENCE_ONLY` records
+- Each executable source/target pair must declare protected tokens and verify them exactly
 
 ## 5.1 Proposed v0.2 coverage
 
@@ -74,6 +77,10 @@ The generated v0.2 JSON contains 49 fixtures:
 
 - 21 preserved v0.1 fixtures
 - 28 new fixtures
+- 41 executable fixtures
+- 8 evidence-only fixtures
+
+Executable fixtures include the 21 retained v0.1 synthetic fixtures plus 20 executable v0.2 fixtures. Evidence-only records do not inflate executable coverage.
 
 | Category | Fixture count |
 |---|---:|
@@ -81,7 +88,8 @@ The generated v0.2 JSON contains 49 fixtures:
 | `DUPLICATE_KEY` | 2 |
 | `ENCODING` | 2 |
 | `ESCAPED_QUOTE` | 3 |
-| `FORMAT_TAG` | 8 |
+| `FORMAT_TAG` | 7 |
+| `FORMAT_DIRECTIVE` | 1 |
 | `ICON` | 6 |
 | `KEY_STRUCTURE` | 3 |
 | `NEWLINE` | 5 |

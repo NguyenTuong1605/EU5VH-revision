@@ -100,6 +100,8 @@ No physical double-line quoted value was found. Ordinary apostrophes inside a va
 - Literal `\n` is a layout token encoded as two characters and must be compared exactly.
 - A parser should scan escaped double quotes and distinguish them from closing quotes.
 
+The source does not contain a physical multiline key value with an actual line-feed inside the quoted value. `\n` observations are two-character escape sequences in a single physical source line. `QUOTE-006` is therefore classified as an escaped-literal ambiguity, not a physical multiline fixture.
+
 ### Unverified
 
 - Acceptance of unescaped internal double quotes.
@@ -265,7 +267,42 @@ Evidence:
 - Runtime semantics of every modifier combination.
 - Whether modifiers may contain every observed character in arbitrary combinations.
 
-## 6. Formatting tags
+## 6. Control directives and formatting tags
+
+### 6.1 Control directive: `#indent_newline`
+
+### Observed
+
+`#indent_newline:2` is used as a directive inside a localization value, not as an ordinary paired `#...#!` formatting tag:
+
+```text
+ACHIEVEMENTS_EXPLANATION: "#indent_newline:2 Achievements are only unlockable if:\n$EFFECT_LIST_BULLET$No achievement-blocking game rules are enabled\n$EFFECT_LIST_BULLET$You play Single Player"
+```
+
+Evidence:
+
+- `source/_achievements_l_english.yml:27`
+- `source/_achievements_l_english.yml:27`, key `ACHIEVEMENTS_EXPLANATION`
+
+Other source values use `#indent_newline:0`, `#indent_newline:1` and `#indent_newline:3`:
+
+- `source/_achievements_l_english.yml:9`
+- `source/government_l_english.yml:1410`
+- `source/interfaces_l_english.yml:140`
+
+### Exact preservation requirement
+
+- Preserve `#indent_newline:` and its numeric parameter exactly.
+- Preserve its position and relationship to the following localization text.
+- Do not infer that `#indent_newline:2` has paired `#!` closing syntax.
+- Do not infer runtime indentation width or parser behavior beyond source observation.
+
+### Unverified
+
+- Complete directive registry and parameter grammar.
+- Runtime rendering semantics of indentation values.
+
+### 6.2 Formatting tags
 
 ### Observed
 
@@ -292,7 +329,6 @@ Evidence:
 Parameterized tags:
 
 ```text
-#indent_newline:3
 #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#! 
 #TOOLTIP:SPYNETWORK_FOG,[GetDefine(...)],X $VALUE$#! 
 ```
@@ -388,6 +424,7 @@ Evidence:
 | Bracketed scopes/functions | 123,958 occurrences / 475 files | complete function grammar |
 | Dollar placeholders | 48,027 occurrences / 382 files | complete modifier semantics |
 | Formatting closing markers `#!` | 8,389 occurrences / 273 files | complete tag registry and nesting |
+| `#indent_newline:<N>` directives | Repeated in `_achievements`, `government` and `interfaces` source | complete directive registry and runtime indentation semantics |
 | Icons | 4,030 occurrences / 59 files | dynamic icon edge cases |
 
 ## 10. Recommended grammar evidence use

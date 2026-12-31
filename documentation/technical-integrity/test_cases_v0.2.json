@@ -10,6 +10,52 @@
     "REVIEW_REQUIRED",
     "FAIL"
   ],
+  "categories": [
+    "SCOPE_OR_VARIABLE",
+    "QUOTE_STRUCTURE",
+    "DOLLAR_PLACEHOLDER",
+    "FORMAT_TAG",
+    "FORMAT_DIRECTIVE",
+    "NEWLINE",
+    "ICON",
+    "ESCAPED_QUOTE",
+    "KEY_STRUCTURE",
+    "ENCODING",
+    "DUPLICATE_KEY"
+  ],
+  "fixture_classifications": [
+    "EXECUTABLE",
+    "EVIDENCE_ONLY"
+  ],
+  "required_fields_v0_1": [
+    "id",
+    "category",
+    "scenario",
+    "source",
+    "target",
+    "expected",
+    "assertion"
+  ],
+  "required_fields_v0_2": [
+    "id",
+    "category",
+    "scenario",
+    "source",
+    "expected",
+    "assertion",
+    "source_evidence_reference",
+    "evidence_status",
+    "fixture_classification"
+  ],
+  "optional_fields_v0_2": [
+    "target",
+    "source_sample",
+    "input_pair",
+    "input_sample",
+    "protected_tokens",
+    "parsed_assertion",
+    "reason_not_executable"
+  ],
   "cases": [
     {
       "id": "SCOPE-001",
@@ -18,9 +64,7 @@
       "source": "\"The [ROOT.GetCountry.GetName] army.\"",
       "target": "\"Đạo quân của [ROOT.GetCountry.GetName].\"",
       "expected": "PASS",
-      "assertion": "The complete bracketed token is present exactly once in both values.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "The complete bracketed token is present exactly once in both values."
     },
     {
       "id": "SCOPE-002",
@@ -29,9 +73,7 @@
       "source": "\"The [ROOT.GetCountry.GetName] army.\"",
       "target": "\"Đạo quân [ROOT.GetCountry.GetName].\"",
       "expected": "REVIEW_REQUIRED",
-      "assertion": "Token identity is unchanged but position differs; semantic association requires review.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Token identity is unchanged but position differs; semantic association requires review."
     },
     {
       "id": "SCOPE-003",
@@ -40,9 +82,7 @@
       "source": "\"The [ROOT.GetCountry.GetName] army.\"",
       "target": "\"Đạo quân [ROOT.GetCountry.GetTitle].\"",
       "expected": "FAIL",
-      "assertion": "A method name changed; exact token invariant is violated.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "A method name changed; exact token invariant is violated."
     },
     {
       "id": "QUOTE-001",
@@ -51,9 +91,7 @@
       "source": "KEY:0 \"A valid value.\"",
       "target": "KEY:0 \"Một giá trị hợp lệ.\"",
       "expected": "PASS",
-      "assertion": "One valid quoted value with intact outer delimiters.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "One valid quoted value with intact outer delimiters."
     },
     {
       "id": "QUOTE-002",
@@ -62,9 +100,7 @@
       "source": "KEY:0 \"He said \\\\\"Yes\\\\\".\"",
       "target": "KEY:0 \"Ông nói \\\\\"Phải\\\\\".\"",
       "expected": "PASS",
-      "assertion": "Escaped internal quotes remain escaped; full string remains bounded.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Escaped internal quotes remain escaped; full string remains bounded."
     },
     {
       "id": "QUOTE-003",
@@ -73,9 +109,7 @@
       "source": "KEY:0 \"A valid value.\"",
       "target": "KEY:0 \"Một giá trị hợp lệ.",
       "expected": "FAIL",
-      "assertion": "Target value has no closing string delimiter.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Target value has no closing string delimiter."
     },
     {
       "id": "DOLLAR-001",
@@ -84,9 +118,7 @@
       "source": "\"Gain $AMOUNT|Y$ gold.\"",
       "target": "\"Thu được $AMOUNT|Y$ vàng.\"",
       "expected": "PASS",
-      "assertion": "Placeholder identifier and modifier are byte-for-byte preserved.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Placeholder identifier and modifier are byte-for-byte preserved."
     },
     {
       "id": "DOLLAR-002",
@@ -95,9 +127,7 @@
       "source": "\"Gain $AMOUNT|Y$ gold.\"",
       "target": "\"Vàng: $AMOUNT|Y$.\"",
       "expected": "REVIEW_REQUIRED",
-      "assertion": "Placeholder is preserved but moved; verify grammatical and runtime association.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Placeholder is preserved but moved; verify grammatical and runtime association."
     },
     {
       "id": "DOLLAR-003",
@@ -106,9 +136,7 @@
       "source": "\"Gain $AMOUNT|Y$ gold.\"",
       "target": "\"Thu được $VALUE|Y$ vàng.\"",
       "expected": "FAIL",
-      "assertion": "Placeholder identifier changed from AMOUNT to VALUE.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Placeholder identifier changed from AMOUNT to VALUE."
     },
     {
       "id": "FORMAT-001",
@@ -117,9 +145,7 @@
       "source": "\" #G +10%#!\"",
       "target": "\" #G +10%#!\"",
       "expected": "PASS",
-      "assertion": "Illustrative opening and closing formatting markers are preserved.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Illustrative opening and closing formatting markers are preserved."
     },
     {
       "id": "FORMAT-002",
@@ -128,9 +154,7 @@
       "source": "\"#Y Unrest#!\"",
       "target": "\"#Y Bất ổn#!\"",
       "expected": "PASS",
-      "assertion": "Tag markers and tag identifier remain unchanged; visible text is translated.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Tag markers and tag identifier remain unchanged; visible text is translated."
     },
     {
       "id": "FORMAT-003",
@@ -139,9 +163,7 @@
       "source": "\"#Y Unrest#!\"",
       "target": "\"#Y Bất ổn\"",
       "expected": "FAIL",
-      "assertion": "Closing marker is missing under the illustrative fixture rule.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Closing marker is missing under the illustrative fixture rule."
     },
     {
       "id": "NEWLINE-001",
@@ -150,9 +172,7 @@
       "source": "\"First line.\\\\nSecond line.\"",
       "target": "\"Dòng thứ nhất.\\\\nDòng thứ hai.\"",
       "expected": "PASS",
-      "assertion": "Escaped newline count and sequence are preserved.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Escaped newline count and sequence are preserved."
     },
     {
       "id": "NEWLINE-002",
@@ -161,9 +181,7 @@
       "source": "\"First line.\\\\nSecond line.\"",
       "target": "\"Dòng thứ nhất. Dòng thứ hai.\"",
       "expected": "DETECT",
-      "assertion": "A newline was removed; determine whether the target UI permits this layout change.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "A newline was removed; determine whether the target UI permits this layout change."
     },
     {
       "id": "NEWLINE-003",
@@ -172,9 +190,7 @@
       "source": "\"A\\\\nB\\\\nC\"",
       "target": "\"A B\\\\nC\"",
       "expected": "REVIEW_REQUIRED",
-      "assertion": "Newline count and placement differ; layout and semantic grouping require context.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Newline count and placement differ; layout and semantic grouping require context."
     },
     {
       "id": "ICON-001",
@@ -183,9 +199,7 @@
       "source": "\"Gain @gold!.\"",
       "target": "\"Thu được @gold!.\"",
       "expected": "PASS",
-      "assertion": "Icon token is preserved exactly.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Icon token is preserved exactly."
     },
     {
       "id": "ICON-002",
@@ -194,9 +208,7 @@
       "source": "\"@manpower! Manpower\"",
       "target": "\"@manpower! Nhân lực\"",
       "expected": "PASS",
-      "assertion": "Icon token remains intact while visible text is translated.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Icon token remains intact while visible text is translated."
     },
     {
       "id": "ICON-003",
@@ -205,9 +217,7 @@
       "source": "\"Gain @gold!.\"",
       "target": "\"Thu được @prestige!.\"",
       "expected": "FAIL",
-      "assertion": "Icon identifier changed; the displayed concept may be wrong.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Icon identifier changed; the displayed concept may be wrong."
     },
     {
       "id": "ESCQUOTE-001",
@@ -216,9 +226,7 @@
       "source": "KEY:0 \"He said \\\\\"Yes\\\\\".\"",
       "target": "KEY:0 \"Ông nói \\\\\"Phải\\\\\".\"",
       "expected": "PASS",
-      "assertion": "Backslash-quote escape sequences are preserved.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Backslash-quote escape sequences are preserved."
     },
     {
       "id": "ESCQUOTE-002",
@@ -227,9 +235,7 @@
       "source": "KEY:0 \"Open \\\\\"the gate\\\\\" now.\"",
       "target": "KEY:0 \"Hãy mở \\\\\"cổng thành\\\\\" ngay.\"",
       "expected": "PASS",
-      "assertion": "Text is translated while both escaped quote sequences remain intact.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Text is translated while both escaped quote sequences remain intact."
     },
     {
       "id": "ESCQUOTE-003",
@@ -238,22 +244,20 @@
       "source": "KEY:0 \"He said \\\\\"Yes\\\\\".\"",
       "target": "KEY:0 \"Ông nói \"Phải\".\"",
       "expected": "FAIL",
-      "assertion": "Escape markers were removed, potentially terminating the string early.",
-      "source_evidence_reference": "Synthetic baseline fixture; not a claim of source parser conformance",
-      "evidence_status": "SYNTHETIC_NOT_SOURCE_DERIVED"
+      "assertion": "Escape markers were removed, potentially terminating the string early."
     },
     {
       "id": "KEY-001",
       "category": "KEY_STRUCTURE",
       "scenario": "standard_key_without_numeric_marker",
       "source": "source/_debug_l_english.yml:27 debug.0001.desc",
-      "target": "same key and quoted value in Vietnamese localization",
       "expected": "PASS",
       "assertion": "The key has an identifier followed by a colon and a quoted value; no numeric marker is synthesized.",
       "source_evidence_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] ...\"",
-      "source_sample": "debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] is my ...\""
+      "fixture_classification": "EVIDENCE_ONLY",
+      "source_sample": "debug.0001.desc: \"[SCOPE.etCharacter('recipient').GetTitledFirstName] is my [ROOT.GetCharacter.Custom2('relation_to_me' , SCOPE.etC('recipient')) ]\\n\\nI am [SCOPE.etCharacter('recipient').GetTitledFirstNamePossessive] [SCOPE.etC('recipient').Custom2('relation_to_me' , ROOT.GetCharacter) ]\"",
+      "reason_not_executable": "No concrete Vietnamese target pair is supplied; this fixture documents a structural invariant only."
     },
     {
       "id": "KEY-002",
@@ -265,8 +269,9 @@
       "assertion": "An apostrophe is part of the key character set and must not be split or escaped.",
       "source_evidence_reference": "source/character_names_l_english.yml:7482; Abul'l-Hassan",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "Abul'l-Hassan: \"Abul'l-Hassan\"",
-      "source_sample": "Abul'l-Hassan: \"Abul'l-Hassan\""
+      "fixture_classification": "EVIDENCE_ONLY",
+      "source_sample": "Abul'l-Hassan: \"Abul'l-Hassan\"",
+      "reason_not_executable": "No defensive Vietnamese target pair is included; this fixture records key-character evidence only."
     },
     {
       "id": "KEY-003",
@@ -278,7 +283,9 @@
       "assertion": "Source evidence does not justify accepting or rejecting numeric key markers as parser grammar.",
       "source_evidence_reference": "Full source scan; no key declaration matching key:0",
       "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
-      "input_sample": "KEY:0 \"value\""
+      "input_sample": "KEY:0 \"value\"",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "No source observation supports parser validity or invalidity."
     },
     {
       "id": "ENC-001",
@@ -290,7 +297,9 @@
       "assertion": "A parser must accept a BOM and may preserve or hash it explicitly without emitting a phantom key.",
       "source_evidence_reference": "All source .yml files; no single-file exception observed",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "source file bytes: EF BB BF + l_english:"
+      "input_pair": "source file bytes: EF BB BF + l_english:",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "Encoding bytes are evidence; no source/target localization pair."
     },
     {
       "id": "ENC-002",
@@ -302,7 +311,9 @@
       "assertion": "CRLF compatibility is not established by source inspection and requires parser/runtime confirmation.",
       "source_evidence_reference": "Source scan found LF; 0 CRLF files",
       "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
-      "input_pair": "CRLF text vs source LF text"
+      "input_pair": "CRLF text vs source LF text",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "CRLF behavior is unverified by source evidence."
     },
     {
       "id": "DUP-001",
@@ -314,7 +325,9 @@
       "assertion": "Each source key occurs once in its file and no source key name is reused across files.",
       "source_evidence_reference": "Source-wide parser scan",
       "evidence_status": "SOURCE_DERIVED",
-      "input_sample": "one key declaration per unique identifier"
+      "input_sample": "one key declaration per unique identifier",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "Source-scan aggregate evidence has no source/target pair."
     },
     {
       "id": "DUP-002",
@@ -326,7 +339,8 @@
       "assertion": "A duplicate-key invariant is testable even though runtime conflict behavior remains unverified.",
       "source_evidence_reference": "No observed duplicate; duplicate finding is conservative",
       "evidence_status": "SOURCE_INVARIANT_UNVERIFIED",
-      "input_pair": "one key declared twice"
+      "input_pair": "one key declared twice",
+      "fixture_classification": "EXECUTABLE"
     },
     {
       "id": "QUOTE-004",
@@ -339,7 +353,11 @@
       "source_evidence_reference": "source/_achievements_l_english.yml:290",
       "evidence_status": "SOURCE_DERIVED",
       "input_pair": "\"Starting as ... \\\"Battle of the Strait\\\" ...\"",
-      "source_sample": "\"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\""
+      "source_sample": "\"Starting as Castile, Morocco, or Granada, win both the \\\"Battle of the Strait\\\" and \\\"The Golden Century\\\" situations.\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\\\""
+      ]
     },
     {
       "id": "QUOTE-005",
@@ -352,19 +370,28 @@
       "source_evidence_reference": "source/_achievements_l_english.yml:280",
       "evidence_status": "SOURCE_DERIVED",
       "input_pair": "\"If You Can't Beat 'Em, Join 'Em\"",
-      "source_sample": "\"If You Can't Beat 'Em, Join 'Em\""
+      "source_sample": "\"If You Can't Beat 'Em, Join 'Em\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "'"
+      ]
     },
     {
       "id": "QUOTE-006",
       "category": "QUOTE_STRUCTURE",
-      "scenario": "physical_multiline_value",
+      "scenario": "escaped_literal_backslash_n_not_physical_multiline",
       "source": "No source key value spans a physical line",
-      "target": "KEY: \"first\\nsecond\"",
+      "target": "No target pair; input sample documents the escaped sequence only",
       "expected": "REVIEW_REQUIRED",
-      "assertion": "Actual physical line boundaries inside quote values are not established by source evidence; literal \\n remains distinct.",
+      "assertion": "After JSON parsing, input_sample contains the literal backslash+n characters and no U+000A line-feed character.",
       "source_evidence_reference": "Source-wide split-line scan; 0 unterminated key-value quote lines",
       "evidence_status": "SOURCE_SCAN_NEGATIVE_UNVERIFIED",
-      "input_sample": "KEY: \"first\\nsecond\""
+      "input_sample": "KEY: \"first\\nsecond\"",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "parsed_assertion": {
+        "contains_real_line_feed": false,
+        "contains_backslash_n": true
+      }
     },
     {
       "id": "NL-001",
@@ -377,7 +404,11 @@
       "source_evidence_reference": "source/_debug_l_english.yml:27",
       "evidence_status": "SOURCE_DERIVED",
       "input_pair": "\"text\\n\\nnext\" vs \"văn bản\\n\\ntiếp\"",
-      "source_sample": "\"...Possessive] [SCOPE... ]\\n\\nI am ...\""
+      "source_sample": "\"...Possessive] [SCOPE... ]\\n\\nI am ...\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\\n\\n"
+      ]
     },
     {
       "id": "NL-002",
@@ -389,7 +420,11 @@
       "assertion": "Removing literal \\n changes layout evidence and requires UI/context review.",
       "source_evidence_reference": "source/map_markers_l_english.yml:18",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "source with literal \\n vs target without literal \\n"
+      "input_pair": "source with literal \\n vs target without literal \\n",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "\\n"
+      ]
     },
     {
       "id": "SCOPE-004",
@@ -401,7 +436,11 @@
       "assertion": "A bracketed function call and its exact single-quoted argument are preserved.",
       "source_evidence_reference": "source/_achievements_l_english.yml:141; lion_of_the_north_tt",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "[ShowSituationName('war_of_religions')]"
+      "input_pair": "[ShowSituationName('war_of_religions')]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[ShowSituationName('war_of_religions')]"
+      ]
     },
     {
       "id": "SCOPE-005",
@@ -413,20 +452,28 @@
       "assertion": "Nested scope chains and all quoted arguments must be extracted as exact bracket content.",
       "source_evidence_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]"
+      "input_pair": "[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[ROOT.GetCharacter.Custom2('relation_to_me', SCOPE.etC('recipient'))]"
+      ]
     },
     {
       "id": "SCOPE-006",
       "category": "SCOPE_OR_VARIABLE",
       "scenario": "multiple_arguments_with_parenthesized_value",
-      "source": "source/trade_orders_l_english.yml:306",
-      "target": "[import_tariff_with_icon] with (bool)yes argument",
+      "source": "source/trade_orders_l_english.yml:306 TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT",
+      "target": "[import_tariff_with_icon] hiện được đặt ở mức [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] bởi [market_owner|e].",
       "expected": "PASS",
-      "assertion": "Parenthesized argument values and commas are not treated as bracket separators or quote boundaries.",
-      "source_evidence_reference": "source/trade_orders_l_english.yml:306",
-      "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "[import_tariff_with_icon] and ('bool') argument context",
-      "source_sample": "[import_tariff_w...Market.Self, '(bool)yes')|0%W]"
+      "assertion": "The complete bracket expression, including Goods.Self, Market.Self, the parenthesized argument and modifier, is preserved byte-for-byte in a concrete Vietnamese target sample.",
+      "source_evidence_reference": "source/trade_orders_l_english.yml:306; TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT",
+      "evidence_status": "SOURCE_DERIVED_SYNTHETIC_TARGET",
+      "input_pair": "\"[import_tariff_with_icon] are currently set to [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] by the [market_owner|e].\" -> \"[import_tariff_with_icon] hiện được đặt ở mức [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] bởi [market_owner|e].\"",
+      "source_sample": "\"[import_tariff_with_icon] are currently set to [ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W] by the [market_owner|e].\"",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[ShowGoodsTariffInMarket(Goods.Self, Market.Self, '(bool)yes')|0%W]"
+      ]
     },
     {
       "id": "SCOPE-007",
@@ -438,7 +485,11 @@
       "assertion": "Any argument or define key mutation is an exact bracket-token violation.",
       "source_evidence_reference": "source/diplomacy_l_english.yml:869",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "source defines TRUST_EQUILIBRIUM; target defines TRUST_EQUILIBRIUM_CHANGED"
+      "input_pair": "source defines TRUST_EQUILIBRIUM; target defines TRUST_EQUILIBRIUM_CHANGED",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[GetDefine('NDiplomacy', 'TRUST_EQUILIBRIUM_CHANGED')]"
+      ]
     },
     {
       "id": "SCOPE-008",
@@ -450,7 +501,11 @@
       "assertion": "Bracket scope/function name and trailing modifier are preserved byte-for-byte.",
       "source_evidence_reference": "source/interfaces_l_english.yml:1251",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "[EconomyView.GetAllExpense|2+=]"
+      "input_pair": "[EconomyView.GetAllExpense|2+=]",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "[EconomyView.GetAllExpense|2+=]"
+      ]
     },
     {
       "id": "DOLLAR-004",
@@ -462,7 +517,11 @@
       "assertion": "The full modifier string, including angle and arithmetic characters, is preserved exactly.",
       "source_evidence_reference": "source/economy_l_english.yml:109",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "$VAL|<+=2$ vs $VAL|<+=2$"
+      "input_pair": "$VAL|<+=2$ vs $VAL|<+=2$",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "$VAL|<+=2$"
+      ]
     },
     {
       "id": "DOLLAR-005",
@@ -474,7 +533,12 @@
       "assertion": "Adjacent dollar placeholders remain separate tokens and both identifiers are preserved.",
       "source_evidence_reference": "source/government_l_english.yml:514",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "$VAL|0Y$$ICON$ vs $VAL|0Y$$ICON$"
+      "input_pair": "$VAL|0Y$$ICON$ vs $VAL|0Y$$ICON$",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "$VAL|0Y$",
+        "$ICON$"
+      ]
     },
     {
       "id": "DOLLAR-006",
@@ -486,7 +550,11 @@
       "assertion": "A modifier mutation changes formatting semantics and violates exact placeholder identity.",
       "source_evidence_reference": "source/effects_l_english.yml:2135",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "$VALUE|+=2$ vs $VALUE|-=2$"
+      "input_pair": "$VALUE|+=2$ vs $VALUE|-=2$",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "$VALUE|+=2$"
+      ]
     },
     {
       "id": "FORMAT-004",
@@ -498,19 +566,31 @@
       "assertion": "Tag opening marker, tag name and closing marker are preserved.",
       "source_evidence_reference": "source/actions_l_english.yml:9",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "#G 5#! vs #G 5#!"
+      "input_pair": "#G 5#! vs #G 5#!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#G",
+        "#!"
+      ]
     },
     {
       "id": "FORMAT-005",
-      "category": "FORMAT_TAG",
-      "scenario": "parameterized_indent_tag",
-      "source": "source/_achievements_l_english.yml:27",
-      "target": "#indent_newline:2",
+      "category": "FORMAT_DIRECTIVE",
+      "scenario": "exact_indent_newline_directive_preserved",
+      "source": "source/_achievements_l_english.yml:27 ACHIEVEMENTS_EXPLANATION",
+      "target": "#indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\\n$EFFECT_LIST_BULLET$Không có quy tắc trò chơi chặn thành tích nào được bật\\n$EFFECT_LIST_BULLET$Bạn chơi ở chế độ một người chơi",
       "expected": "PASS",
-      "assertion": "Tag parameters such as indent_newline:2 are exact syntax and must not be translated or normalized.",
-      "source_evidence_reference": "source/_achievements_l_english.yml:27",
-      "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "#indent_newline:2 vs #indent_newline:2"
+      "assertion": "The #indent_newline:2 directive is an exact control directive, not an ordinary paired formatting tag; it and the placeholder/newline tokens must remain unchanged.",
+      "source_evidence_reference": "source/_achievements_l_english.yml:27; ACHIEVEMENTS_EXPLANATION",
+      "evidence_status": "SOURCE_DERIVED_SYNTHETIC_TARGET",
+      "input_pair": "#indent_newline:2 Achievements are only unlockable if:\\n$EFFECT_LIST_BULLET$No achievement-blocking game rules are enabled\\n$EFFECT_LIST_BULLET$You play Single Player -> #indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\\n$EFFECT_LIST_BULLET$Không có quy tắc trò chơi chặn thành tích nào được bật\\n$EFFECT_LIST_BULLET$Bạn chơi ở chế độ một người chơi",
+      "fixture_classification": "EXECUTABLE",
+      "source_sample": "#indent_newline:2 Achievements are only unlockable if:\\n$EFFECT_LIST_BULLET$No achievement-blocking game rules are enabled\\n$EFFECT_LIST_BULLET$You play Single Player",
+      "protected_tokens": [
+        "#indent_newline:2",
+        "\\n",
+        "$EFFECT_LIST_BULLET$"
+      ]
     },
     {
       "id": "FORMAT-006",
@@ -522,7 +602,14 @@
       "assertion": "Parameterized tooltip syntax contains nested placeholder and icon tokens that must remain exact.",
       "source_evidence_reference": "source/economy_l_english.yml:113",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!"
+      "input_pair": "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#TOOLTIP:$BREAKDOWN_TAG$",
+        "$VAL|2+=L$",
+        "[gold_i]",
+        "#!"
+      ]
     },
     {
       "id": "FORMAT-007",
@@ -534,7 +621,13 @@
       "assertion": "Nested closing markers must remain balanced in exact order.",
       "source_evidence_reference": "source/economy_l_english.yml:479",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "#G #italic Low Risk#!#!"
+      "input_pair": "#G #italic Low Risk#!#!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#G",
+        "#italic",
+        "#!"
+      ]
     },
     {
       "id": "FORMAT-008",
@@ -546,7 +639,12 @@
       "assertion": "A missing #! is a clear high-risk format-tag invariant violation.",
       "source_evidence_reference": "source/actions_l_english.yml:9",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "#G 5#! vs #G 5"
+      "input_pair": "#G 5#! vs #G 5",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "#G",
+        "#!"
+      ]
     },
     {
       "id": "ICON-004",
@@ -558,7 +656,11 @@
       "assertion": "Icon identifier and delimiters remain exact.",
       "source_evidence_reference": "source/actions_l_english.yml:92",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "@gold! vs @gold!"
+      "input_pair": "@gold! vs @gold!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "@gold!"
+      ]
     },
     {
       "id": "ICON-005",
@@ -570,7 +672,11 @@
       "assertion": "Changing @gold! to @prestige! changes the displayed game concept.",
       "source_evidence_reference": "source/actions_l_english.yml:92",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "@gold! vs @prestige!"
+      "input_pair": "@gold! vs @prestige!",
+      "fixture_classification": "EXECUTABLE",
+      "protected_tokens": [
+        "@gold!"
+      ]
     },
     {
       "id": "ICON-006",
@@ -582,7 +688,9 @@
       "assertion": "Dynamic bracket/icon composition is source-observed but runtime semantics require confirmation.",
       "source_evidence_reference": "source/economy_l_english.yml:156",
       "evidence_status": "SOURCE_DERIVED",
-      "input_pair": "[$ICON$_i]"
+      "input_pair": "[$ICON$_i]",
+      "fixture_classification": "EVIDENCE_ONLY",
+      "reason_not_executable": "Dynamic icon composition is source-observed but has no defensible executable Vietnamese target pair."
     }
   ],
   "grammar_evidence": "EU5_LOCALIZATION_GRAMMAR_EVIDENCE.md",
@@ -590,12 +698,15 @@
     "fixture_count": 49,
     "v0_1_fixture_count": 21,
     "new_v0_2_fixture_count": 28,
+    "executable_fixture_count": 41,
+    "evidence_only_fixture_count": 8,
     "category_counts": {
       "DOLLAR_PLACEHOLDER": 6,
       "DUPLICATE_KEY": 2,
       "ENCODING": 2,
       "ESCAPED_QUOTE": 3,
-      "FORMAT_TAG": 8,
+      "FORMAT_DIRECTIVE": 1,
+      "FORMAT_TAG": 7,
       "ICON": 6,
       "KEY_STRUCTURE": 3,
       "NEWLINE": 5,
@@ -607,6 +718,24 @@
       "FAIL": 11,
       "PASS": 29,
       "REVIEW_REQUIRED": 7
+    },
+    "executable_category_counts": {
+      "DOLLAR_PLACEHOLDER": 6,
+      "DUPLICATE_KEY": 1,
+      "ESCAPED_QUOTE": 3,
+      "FORMAT_DIRECTIVE": 1,
+      "FORMAT_TAG": 7,
+      "ICON": 5,
+      "NEWLINE": 5,
+      "QUOTE_STRUCTURE": 5,
+      "SCOPE_OR_VARIABLE": 8
+    },
+    "evidence_only_category_counts": {
+      "DUPLICATE_KEY": 1,
+      "ENCODING": 2,
+      "ICON": 1,
+      "KEY_STRUCTURE": 3,
+      "QUOTE_STRUCTURE": 1
     }
   }
 }
