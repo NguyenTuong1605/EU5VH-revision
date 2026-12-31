@@ -186,6 +186,26 @@
  },
  "duplicate_keys": 0,
  "vi_files_matched": 517,
+ "terms_count": 46,
+ "annotations_total": 741,
+ "senses_defined": 87,
+ "senses_identified": 87,
+ "review_confidence": {
+  "Cao": 389,
+  "Trung bình": 352
+ },
+ "review_evidence": {
+  "Direct": 111,
+  "Structural": 16,
+  "Contextual": 614
+ },
+ "rows_independent_review_needed": 630,
+ "rows_high_confidence_direct": 111,
+ "rows_independent_reviewed": 0,
+ "csv_bytes": 36146410,
+ "csv_sha256": "7454575ac7f5227f950ce287a11211949927bb1c216589278f1f388c07c8771f",
+ "csv_gzip_bytes": 8195423,
+ "csv_gzip_sha256": "14b31e252b883a5bc8da3e9f468d07515d0a6c0aa0cc2bcca1a2018f64890f18",
  "domains": {
   "Khác / Chưa xác định": 14769,
   "Giao diện và hệ thống chung": 12437,
@@ -203,6 +223,22 @@
    "reviewed": 7,
    "visible_rows": 3151,
    "files": 300,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "polity": 7
+   },
+   "confidence": {
+    "Cao": 7,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 5
+   },
+   "independent_review_needed": 5,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 3221,
     "Khác / Chưa xác định": 1018,
@@ -213,9 +249,6 @@
     "Quân sự": 110,
     "Kinh tế và thương mại": 54,
     "Địa lý và lãnh thổ": 27
-   },
-   "senses": {
-    "polity": 7
    }
   },
   "State": {
@@ -223,6 +256,25 @@
    "reviewed": 25,
    "visible_rows": 2063,
    "files": 252,
+   "senses_defined": 4,
+   "senses_identified": 4,
+   "senses": {
+    "compound": 4,
+    "apparatus": 10,
+    "polity": 9,
+    "condition": 2
+   },
+   "confidence": {
+    "Cao": 6,
+    "Trung bình": 19
+   },
+   "evidence": {
+    "Direct": 0,
+    "Structural": 0,
+    "Contextual": 25
+   },
+   "independent_review_needed": 25,
+   "high_confidence_direct": 0,
    "domains": {
     "Khác / Chưa xác định": 1145,
     "Chính trị và chính quyền": 402,
@@ -233,12 +285,6 @@
     "Địa lý và lãnh thổ": 38,
     "Kinh tế và thương mại": 35,
     "Quân sự": 29
-   },
-   "senses": {
-    "compound": 4,
-    "apparatus": 10,
-    "polity": 9,
-    "condition": 2
    }
   },
   "Nation": {
@@ -246,6 +292,22 @@
    "reviewed": 8,
    "visible_rows": 1019,
    "files": 199,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "polity_prose": 8
+   },
+   "confidence": {
+    "Cao": 0,
+    "Trung bình": 8
+   },
+   "evidence": {
+    "Direct": 0,
+    "Structural": 0,
+    "Contextual": 8
+   },
+   "independent_review_needed": 8,
+   "high_confidence_direct": 0,
    "domains": {
     "Khác / Chưa xác định": 555,
     "Chính trị và chính quyền": 163,
@@ -256,9 +318,6 @@
     "Tôn giáo": 25,
     "Quân sự": 16,
     "Địa lý và lãnh thổ": 10
-   },
-   "senses": {
-    "polity_prose": 8
    }
   },
   "Ruler": {
@@ -266,6 +325,22 @@
    "reviewed": 11,
    "visible_rows": 1548,
    "files": 250,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "office": 11
+   },
+   "confidence": {
+    "Cao": 11,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 4,
+    "Structural": 0,
+    "Contextual": 7
+   },
+   "independent_review_needed": 7,
+   "high_confidence_direct": 4,
    "domains": {
     "Khác / Chưa xác định": 845,
     "Giao diện và hệ thống chung": 352,
@@ -276,9 +351,6 @@
     "Xã hội và đẳng cấp": 59,
     "Quân sự": 45,
     "Kinh tế và thương mại": 15
-   },
-   "senses": {
-    "office": 11
    }
   },
   "Monarch": {
@@ -286,6 +358,22 @@
    "reviewed": 10,
    "visible_rows": 209,
    "files": 77,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "office": 10
+   },
+   "confidence": {
+    "Cao": 2,
+    "Trung bình": 8
+   },
+   "evidence": {
+    "Direct": 0,
+    "Structural": 2,
+    "Contextual": 8
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 0,
    "domains": {
     "Khác / Chưa xác định": 128,
     "Chính trị và chính quyền": 42,
@@ -296,9 +384,6 @@
     "Xã hội và đẳng cấp": 3,
     "Quân sự": 2,
     "Địa lý và lãnh thổ": 2
-   },
-   "senses": {
-    "office": 10
    }
   },
   "Monarchy": {
@@ -306,6 +391,23 @@
    "reviewed": 11,
    "visible_rows": 127,
    "files": 43,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "government_type": 5,
+    "named_realm": 6
+   },
+   "confidence": {
+    "Cao": 5,
+    "Trung bình": 6
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 9
+   },
+   "independent_review_needed": 9,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 89,
     "Chính trị và chính quyền": 59,
@@ -313,10 +415,6 @@
     "Ngoại giao và quan hệ quốc gia": 12,
     "Xã hội và đẳng cấp": 3,
     "Quân sự": 1
-   },
-   "senses": {
-    "government_type": 5,
-    "named_realm": 6
    }
   },
   "King": {
@@ -324,6 +422,22 @@
    "reviewed": 10,
    "visible_rows": 699,
    "files": 107,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "title": 10
+   },
+   "confidence": {
+    "Cao": 10,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 0,
+    "Structural": 0,
+    "Contextual": 10
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 0,
    "domains": {
     "Khác / Chưa xác định": 507,
     "Địa lý và lãnh thổ": 96,
@@ -334,9 +448,6 @@
     "Giao diện và hệ thống chung": 10,
     "Xã hội và đẳng cấp": 5,
     "Kinh tế và thương mại": 4
-   },
-   "senses": {
-    "title": 10
    }
   },
   "Subject": {
@@ -344,6 +455,25 @@
    "reviewed": 24,
    "visible_rows": 1083,
    "files": 202,
+   "senses_defined": 4,
+   "senses_identified": 4,
+   "senses": {
+    "dependency": 17,
+    "people": 4,
+    "liable": 1,
+    "topic": 2
+   },
+   "confidence": {
+    "Cao": 20,
+    "Trung bình": 4
+   },
+   "evidence": {
+    "Direct": 6,
+    "Structural": 0,
+    "Contextual": 18
+   },
+   "independent_review_needed": 18,
+   "high_confidence_direct": 6,
    "domains": {
     "Giao diện và hệ thống chung": 551,
     "Khác / Chưa xác định": 407,
@@ -354,12 +484,6 @@
     "Kinh tế và thương mại": 31,
     "Tôn giáo": 27,
     "Địa lý và lãnh thổ": 8
-   },
-   "senses": {
-    "dependency": 17,
-    "people": 4,
-    "liable": 1,
-    "topic": 2
    }
   },
   "Vassal": {
@@ -367,6 +491,23 @@
    "reviewed": 22,
    "visible_rows": 157,
    "files": 63,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "feudal_prose": 7,
+    "subject_type": 15
+   },
+   "confidence": {
+    "Cao": 15,
+    "Trung bình": 7
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 20
+   },
+   "independent_review_needed": 20,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 93,
     "Ngoại giao và quan hệ quốc gia": 54,
@@ -377,10 +518,6 @@
     "Tôn giáo": 3,
     "Địa lý và lãnh thổ": 3,
     "Kinh tế và thương mại": 1
-   },
-   "senses": {
-    "feudal_prose": 7,
-    "subject_type": 15
    }
   },
   "Tributary": {
@@ -388,6 +525,24 @@
    "reviewed": 15,
    "visible_rows": 53,
    "files": 31,
+   "senses_defined": 3,
+   "senses_identified": 3,
+   "senses": {
+    "cống_attr": 4,
+    "subject_type": 10,
+    "river": 1
+   },
+   "confidence": {
+    "Cao": 11,
+    "Trung bình": 4
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 13
+   },
+   "independent_review_needed": 13,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 41,
     "Giao diện và hệ thống chung": 14,
@@ -397,11 +552,6 @@
     "Quân sự": 2,
     "Xã hội và đẳng cấp": 2,
     "Kinh tế và thương mại": 1
-   },
-   "senses": {
-    "cống_attr": 4,
-    "subject_type": 10,
-    "river": 1
    }
   },
   "Overlord": {
@@ -409,6 +559,22 @@
    "reviewed": 9,
    "visible_rows": 232,
    "files": 70,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "superior": 9
+   },
+   "confidence": {
+    "Cao": 9,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 7
+   },
+   "independent_review_needed": 7,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 266,
     "Ngoại giao và quan hệ quốc gia": 113,
@@ -419,9 +585,6 @@
     "Xã hội và đẳng cấp": 3,
     "Tôn giáo": 2,
     "Địa lý và lãnh thổ": 1
-   },
-   "senses": {
-    "superior": 9
    }
   },
   "Personal Union": {
@@ -429,14 +592,27 @@
    "reviewed": 15,
    "visible_rows": 21,
    "files": 17,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "shared_ruler": 15
+   },
+   "confidence": {
+    "Cao": 13,
+    "Trung bình": 2
+   },
+   "evidence": {
+    "Direct": 0,
+    "Structural": 2,
+    "Contextual": 13
+   },
+   "independent_review_needed": 15,
+   "high_confidence_direct": 0,
    "domains": {
     "Giao diện và hệ thống chung": 16,
     "Khác / Chưa xác định": 14,
     "Ngoại giao và quan hệ quốc gia": 3,
     "Chính trị và chính quyền": 2
-   },
-   "senses": {
-    "shared_ruler": 15
    }
   },
   "Annexation": {
@@ -444,6 +620,23 @@
    "reviewed": 19,
    "visible_rows": 217,
    "files": 57,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "absorb_subject": 13,
+    "territorial": 6
+   },
+   "confidence": {
+    "Cao": 13,
+    "Trung bình": 6
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 17
+   },
+   "independent_review_needed": 17,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 148,
     "Ngoại giao và quan hệ quốc gia": 106,
@@ -452,10 +645,6 @@
     "Quân sự": 14,
     "Địa lý và lãnh thổ": 2,
     "Xã hội và đẳng cấp": 2
-   },
-   "senses": {
-    "absorb_subject": 13,
-    "territorial": 6
    }
   },
   "Integration": {
@@ -463,6 +652,24 @@
    "reviewed": 19,
    "visible_rows": 291,
    "files": 92,
+   "senses_defined": 3,
+   "senses_identified": 3,
+   "senses": {
+    "general": 7,
+    "annex_prose": 6,
+    "location_status": 6
+   },
+   "confidence": {
+    "Cao": 3,
+    "Trung bình": 16
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 16
+   },
+   "independent_review_needed": 16,
+   "high_confidence_direct": 3,
    "domains": {
     "Khác / Chưa xác định": 153,
     "Giao diện và hệ thống chung": 109,
@@ -472,11 +679,6 @@
     "Quân sự": 9,
     "Tôn giáo": 8,
     "Kinh tế và thương mại": 3
-   },
-   "senses": {
-    "general": 7,
-    "annex_prose": 6,
-    "location_status": 6
    }
   },
   "Location": {
@@ -484,6 +686,23 @@
    "reviewed": 14,
    "visible_rows": 979,
    "files": 215,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "generic": 3,
+    "map_unit": 11
+   },
+   "confidence": {
+    "Cao": 11,
+    "Trung bình": 3
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 12
+   },
+   "independent_review_needed": 12,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 1862,
     "Khác / Chưa xác định": 697,
@@ -494,10 +713,6 @@
     "Tôn giáo": 32,
     "Xã hội và đẳng cấp": 27,
     "Địa lý và lãnh thổ": 22
-   },
-   "senses": {
-    "generic": 3,
-    "map_unit": 11
    }
   },
   "Province": {
@@ -505,6 +720,22 @@
    "reviewed": 14,
    "visible_rows": 625,
    "files": 161,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "map_unit": 14
+   },
+   "confidence": {
+    "Cao": 9,
+    "Trung bình": 5
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 12
+   },
+   "independent_review_needed": 12,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 349,
     "Giao diện và hệ thống chung": 299,
@@ -515,9 +746,6 @@
     "Kinh tế và thương mại": 23,
     "Tôn giáo": 18,
     "Địa lý và lãnh thổ": 14
-   },
-   "senses": {
-    "map_unit": 14
    }
   },
   "Area": {
@@ -525,6 +753,23 @@
    "reviewed": 12,
    "visible_rows": 553,
    "files": 175,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "map_unit": 6,
+    "generic": 6
+   },
+   "confidence": {
+    "Cao": 6,
+    "Trung bình": 6
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 10
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 330,
     "Giao diện và hệ thống chung": 179,
@@ -535,10 +780,6 @@
     "Địa lý và lãnh thổ": 24,
     "Quân sự": 18,
     "Ngoại giao và quan hệ quốc gia": 15
-   },
-   "senses": {
-    "map_unit": 6,
-    "generic": 6
    }
   },
   "Region": {
@@ -546,6 +787,23 @@
    "reviewed": 11,
    "visible_rows": 735,
    "files": 177,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "generic": 8,
+    "map_unit": 3
+   },
+   "confidence": {
+    "Cao": 2,
+    "Trung bình": 9
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 9
+   },
+   "independent_review_needed": 9,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 511,
     "Giao diện và hệ thống chung": 86,
@@ -556,10 +814,6 @@
     "Ngoại giao và quan hệ quốc gia": 18,
     "Kinh tế và thương mại": 16,
     "Tôn giáo": 16
-   },
-   "senses": {
-    "generic": 8,
-    "map_unit": 3
    }
   },
   "Pop": {
@@ -567,6 +821,22 @@
    "reviewed": 12,
    "visible_rows": 272,
    "files": 161,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "pop_group": 12
+   },
+   "confidence": {
+    "Cao": 12,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 10
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 510,
     "Khác / Chưa xác định": 372,
@@ -577,9 +847,6 @@
     "Quân sự": 25,
     "Ngoại giao và quan hệ quốc gia": 16,
     "Địa lý và lãnh thổ": 2
-   },
-   "senses": {
-    "pop_group": 12
    }
   },
   "Population": {
@@ -587,6 +854,22 @@
    "reviewed": 10,
    "visible_rows": 793,
    "files": 167,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "total": 10
+   },
+   "confidence": {
+    "Cao": 10,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 8
+   },
+   "independent_review_needed": 8,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 382,
     "Khác / Chưa xác định": 357,
@@ -597,9 +880,6 @@
     "Ngoại giao và quan hệ quốc gia": 24,
     "Quân sự": 19,
     "Địa lý và lãnh thổ": 7
-   },
-   "senses": {
-    "total": 10
    }
   },
   "Pop Type / Social Class": {
@@ -607,6 +887,22 @@
    "reviewed": 6,
    "visible_rows": 30,
    "files": 25,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "pop_type": 6
+   },
+   "confidence": {
+    "Cao": 6,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 4
+   },
+   "independent_review_needed": 4,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 30,
     "Khác / Chưa xác định": 26,
@@ -614,9 +910,6 @@
     "Chính trị và chính quyền": 5,
     "Tôn giáo": 2,
     "Xã hội và đẳng cấp": 2
-   },
-   "senses": {
-    "pop_type": 6
    }
   },
   "Estate": {
@@ -624,6 +917,23 @@
    "reviewed": 17,
    "visible_rows": 602,
    "files": 127,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "interest_group": 14,
+    "property": 3
+   },
+   "confidence": {
+    "Cao": 17,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 4,
+    "Structural": 0,
+    "Contextual": 13
+   },
+   "independent_review_needed": 13,
+   "high_confidence_direct": 4,
    "domains": {
     "Giao diện và hệ thống chung": 593,
     "Khác / Chưa xác định": 210,
@@ -634,10 +944,6 @@
     "Quân sự": 8,
     "Tôn giáo": 7,
     "Địa lý và lãnh thổ": 3
-   },
-   "senses": {
-    "interest_group": 14,
-    "property": 3
    }
   },
   "Nobility": {
@@ -645,6 +951,23 @@
    "reviewed": 11,
    "visible_rows": 243,
    "files": 191,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "group_prose": 9,
+    "estate": 2
+   },
+   "confidence": {
+    "Cao": 2,
+    "Trung bình": 9
+   },
+   "evidence": {
+    "Direct": 1,
+    "Structural": 0,
+    "Contextual": 10
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 1,
    "domains": {
     "Khác / Chưa xác định": 748,
     "Chính trị và chính quyền": 221,
@@ -655,10 +978,6 @@
     "Kinh tế và thương mại": 16,
     "Ngoại giao và quan hệ quốc gia": 15,
     "Địa lý và lãnh thổ": 5
-   },
-   "senses": {
-    "group_prose": 9,
-    "estate": 2
    }
   },
   "Noble": {
@@ -666,6 +985,23 @@
    "reviewed": 15,
    "visible_rows": 672,
    "files": 147,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "person_adj": 11,
+    "pop_type": 4
+   },
+   "confidence": {
+    "Cao": 4,
+    "Trung bình": 11
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 12
+   },
+   "independent_review_needed": 12,
+   "high_confidence_direct": 3,
    "domains": {
     "Khác / Chưa xác định": 439,
     "Chính trị và chính quyền": 108,
@@ -676,10 +1012,6 @@
     "Tôn giáo": 15,
     "Ngoại giao và quan hệ quốc gia": 13,
     "Địa lý và lãnh thổ": 7
-   },
-   "senses": {
-    "person_adj": 11,
-    "pop_type": 4
    }
   },
   "Clergy": {
@@ -687,6 +1019,23 @@
    "reviewed": 12,
    "visible_rows": 186,
    "files": 160,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "group_prose": 11,
+    "estate": 1
+   },
+   "confidence": {
+    "Cao": 1,
+    "Trung bình": 11
+   },
+   "evidence": {
+    "Direct": 1,
+    "Structural": 0,
+    "Contextual": 11
+   },
+   "independent_review_needed": 11,
+   "high_confidence_direct": 1,
    "domains": {
     "Khác / Chưa xác định": 384,
     "Chính trị và chính quyền": 123,
@@ -697,10 +1046,6 @@
     "Ngoại giao và quan hệ quốc gia": 8,
     "Địa lý và lãnh thổ": 6,
     "Quân sự": 2
-   },
-   "senses": {
-    "group_prose": 11,
-    "estate": 1
    }
   },
   "Cleric": {
@@ -708,6 +1053,23 @@
    "reviewed": 9,
    "visible_rows": 57,
    "files": 45,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "person": 8,
+    "pop_type": 1
+   },
+   "confidence": {
+    "Cao": 1,
+    "Trung bình": 8
+   },
+   "evidence": {
+    "Direct": 1,
+    "Structural": 0,
+    "Contextual": 8
+   },
+   "independent_review_needed": 8,
+   "high_confidence_direct": 1,
    "domains": {
     "Giao diện và hệ thống chung": 51,
     "Khác / Chưa xác định": 31,
@@ -717,10 +1079,6 @@
     "Kinh tế và thương mại": 3,
     "Quân sự": 2,
     "Địa lý và lãnh thổ": 1
-   },
-   "senses": {
-    "person": 8,
-    "pop_type": 1
    }
   },
   "Burghers": {
@@ -728,6 +1086,22 @@
    "reviewed": 14,
    "visible_rows": 122,
    "files": 150,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "estate_and_pop": 14
+   },
+   "confidence": {
+    "Cao": 14,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 4,
+    "Structural": 0,
+    "Contextual": 10
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 4,
    "domains": {
     "Khác / Chưa xác định": 287,
     "Chính trị và chính quyền": 114,
@@ -738,9 +1112,6 @@
     "Tôn giáo": 10,
     "Địa lý và lãnh thổ": 9,
     "Ngoại giao và quan hệ quốc gia": 8
-   },
-   "senses": {
-    "estate_and_pop": 14
    }
   },
   "Commoners": {
@@ -748,6 +1119,23 @@
    "reviewed": 32,
    "visible_rows": 70,
    "files": 116,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "estate": 9,
+    "social_prose": 23
+   },
+   "confidence": {
+    "Cao": 2,
+    "Trung bình": 30
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 7,
+    "Contextual": 23
+   },
+   "independent_review_needed": 30,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 213,
     "Chính trị và chính quyền": 92,
@@ -757,10 +1145,6 @@
     "Kinh tế và thương mại": 9,
     "Quân sự": 8,
     "Ngoại giao và quan hệ quốc gia": 4
-   },
-   "senses": {
-    "estate": 9,
-    "social_prose": 23
    }
   },
   "Peasants": {
@@ -768,6 +1152,23 @@
    "reviewed": 22,
    "visible_rows": 320,
    "files": 109,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "social_prose": 13,
+    "pop_type": 9
+   },
+   "confidence": {
+    "Cao": 3,
+    "Trung bình": 19
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 19
+   },
+   "independent_review_needed": 19,
+   "high_confidence_direct": 3,
    "domains": {
     "Khác / Chưa xác định": 220,
     "Giao diện và hệ thống chung": 93,
@@ -778,10 +1179,6 @@
     "Kinh tế và thương mại": 9,
     "Ngoại giao và quan hệ quốc gia": 4,
     "Địa lý và lãnh thổ": 2
-   },
-   "senses": {
-    "social_prose": 13,
-    "pop_type": 9
    }
   },
   "Levy": {
@@ -789,6 +1186,23 @@
    "reviewed": 17,
    "visible_rows": 404,
    "files": 70,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "unit": 16,
+    "tax_prose": 1
+   },
+   "confidence": {
+    "Cao": 17,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 5,
+    "Structural": 0,
+    "Contextual": 12
+   },
+   "independent_review_needed": 12,
+   "high_confidence_direct": 5,
    "domains": {
     "Giao diện và hệ thống chung": 423,
     "Khác / Chưa xác định": 145,
@@ -799,10 +1213,6 @@
     "Ngoại giao và quan hệ quốc gia": 6,
     "Địa lý và lãnh thổ": 3,
     "Kinh tế và thương mại": 2
-   },
-   "senses": {
-    "unit": 16,
-    "tax_prose": 1
    }
   },
   "Regiment": {
@@ -810,6 +1220,22 @@
    "reviewed": 12,
    "visible_rows": 170,
    "files": 41,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "unit": 12
+   },
+   "confidence": {
+    "Cao": 12,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 10
+   },
+   "independent_review_needed": 10,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 208,
     "Quân sự": 91,
@@ -819,9 +1245,6 @@
     "Ngoại giao và quan hệ quốc gia": 3,
     "Xã hội và đẳng cấp": 3,
     "Địa lý và lãnh thổ": 1
-   },
-   "senses": {
-    "unit": 12
    }
   },
   "Standing Army": {
@@ -829,15 +1252,28 @@
    "reviewed": 10,
    "visible_rows": 55,
    "files": 18,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "permanent_force": 10
+   },
+   "confidence": {
+    "Cao": 10,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 8
+   },
+   "independent_review_needed": 8,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 35,
     "Chính trị và chính quyền": 10,
     "Giao diện và hệ thống chung": 6,
     "Quân sự": 5,
     "Xã hội và đẳng cấp": 1
-   },
-   "senses": {
-    "permanent_force": 10
    }
   },
   "Regular Army": {
@@ -845,13 +1281,26 @@
    "reviewed": 11,
    "visible_rows": 11,
    "files": 6,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "permanent_force": 11
+   },
+   "confidence": {
+    "Cao": 11,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 4,
+    "Structural": 0,
+    "Contextual": 7
+   },
+   "independent_review_needed": 7,
+   "high_confidence_direct": 4,
    "domains": {
     "Giao diện và hệ thống chung": 11,
     "Khác / Chưa xác định": 4,
     "Quân sự": 2
-   },
-   "senses": {
-    "permanent_force": 11
    }
   },
   "Stability": {
@@ -859,6 +1308,23 @@
    "reviewed": 14,
    "visible_rows": 344,
    "files": 135,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "general": 8,
+    "mechanic": 6
+   },
+   "confidence": {
+    "Cao": 6,
+    "Trung bình": 8
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 12
+   },
+   "independent_review_needed": 12,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 180,
     "Chính trị và chính quyền": 94,
@@ -868,10 +1334,6 @@
     "Kinh tế và thương mại": 12,
     "Tôn giáo": 12,
     "Quân sự": 11
-   },
-   "senses": {
-    "general": 8,
-    "mechanic": 6
    }
   },
   "Legitimacy": {
@@ -879,6 +1341,23 @@
    "reviewed": 15,
    "visible_rows": 199,
    "files": 94,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "general": 6,
+    "mechanic": 9
+   },
+   "confidence": {
+    "Cao": 9,
+    "Trung bình": 6
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 12
+   },
+   "independent_review_needed": 12,
+   "high_confidence_direct": 3,
    "domains": {
     "Khác / Chưa xác định": 120,
     "Chính trị và chính quyền": 39,
@@ -889,10 +1368,6 @@
     "Tôn giáo": 9,
     "Kinh tế và thương mại": 5,
     "Quân sự": 5
-   },
-   "senses": {
-    "general": 6,
-    "mechanic": 9
    }
   },
   "Prestige": {
@@ -900,6 +1375,23 @@
    "reviewed": 16,
    "visible_rows": 337,
    "files": 125,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "general": 10,
+    "mechanic": 6
+   },
+   "confidence": {
+    "Cao": 6,
+    "Trung bình": 10
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 14
+   },
+   "independent_review_needed": 14,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 214,
     "Giao diện và hệ thống chung": 53,
@@ -910,10 +1402,6 @@
     "Kinh tế và thương mại": 15,
     "Tôn giáo": 10,
     "Quân sự": 4
-   },
-   "senses": {
-    "general": 10,
-    "mechanic": 6
    }
   },
   "Opinion": {
@@ -921,6 +1409,23 @@
    "reviewed": 25,
    "visible_rows": 351,
    "files": 110,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "relation_score": 21,
+    "viewpoint": 4
+   },
+   "confidence": {
+    "Cao": 25,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 22
+   },
+   "independent_review_needed": 22,
+   "high_confidence_direct": 3,
    "domains": {
     "Giao diện và hệ thống chung": 216,
     "Ngoại giao và quan hệ quốc gia": 149,
@@ -931,10 +1436,6 @@
     "Quân sự": 7,
     "Địa lý và lãnh thổ": 7,
     "Kinh tế và thương mại": 5
-   },
-   "senses": {
-    "relation_score": 21,
-    "viewpoint": 4
    }
   },
   "Trust": {
@@ -942,6 +1443,23 @@
    "reviewed": 14,
    "visible_rows": 298,
    "files": 135,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "general": 9,
+    "relation_score": 5
+   },
+   "confidence": {
+    "Cao": 5,
+    "Trung bình": 9
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 11
+   },
+   "independent_review_needed": 11,
+   "high_confidence_direct": 3,
    "domains": {
     "Khác / Chưa xác định": 141,
     "Giao diện và hệ thống chung": 108,
@@ -952,10 +1470,6 @@
     "Địa lý và lãnh thổ": 11,
     "Tôn giáo": 10,
     "Quân sự": 5
-   },
-   "senses": {
-    "general": 9,
-    "relation_score": 5
    }
   },
   "Authority": {
@@ -963,6 +1477,24 @@
    "reviewed": 24,
    "visible_rows": 1251,
    "files": 223,
+   "senses_defined": 3,
+   "senses_identified": 3,
+   "senses": {
+    "central_rule": 7,
+    "right_to_command": 14,
+    "named_score": 3
+   },
+   "confidence": {
+    "Cao": 3,
+    "Trung bình": 21
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 21
+   },
+   "independent_review_needed": 21,
+   "high_confidence_direct": 3,
    "domains": {
     "Khác / Chưa xác định": 584,
     "Chính trị và chính quyền": 286,
@@ -973,11 +1505,6 @@
     "Quân sự": 36,
     "Kinh tế và thương mại": 32,
     "Địa lý và lãnh thổ": 18
-   },
-   "senses": {
-    "central_rule": 7,
-    "right_to_command": 14,
-    "named_score": 3
    }
   },
   "Power": {
@@ -985,6 +1512,25 @@
    "reviewed": 34,
    "visible_rows": 2381,
    "files": 286,
+   "senses_defined": 4,
+   "senses_identified": 4,
+   "senses": {
+    "great_power": 4,
+    "strength": 6,
+    "political_prose": 19,
+    "estate_crown": 5
+   },
+   "confidence": {
+    "Cao": 9,
+    "Trung bình": 25
+   },
+   "evidence": {
+    "Direct": 9,
+    "Structural": 0,
+    "Contextual": 25
+   },
+   "independent_review_needed": 25,
+   "high_confidence_direct": 9,
    "domains": {
     "Khác / Chưa xác định": 1205,
     "Giao diện và hệ thống chung": 640,
@@ -995,12 +1541,6 @@
     "Địa lý và lãnh thổ": 58,
     "Tôn giáo": 58,
     "Kinh tế và thương mại": 36
-   },
-   "senses": {
-    "great_power": 4,
-    "strength": 6,
-    "political_prose": 19,
-    "estate_crown": 5
    }
   },
   "Control": {
@@ -1008,6 +1548,24 @@
    "reviewed": 30,
    "visible_rows": 1229,
    "files": 237,
+   "senses_defined": 3,
+   "senses_identified": 3,
+   "senses": {
+    "general": 21,
+    "location_value": 4,
+    "controller": 5
+   },
+   "confidence": {
+    "Cao": 9,
+    "Trung bình": 21
+   },
+   "evidence": {
+    "Direct": 4,
+    "Structural": 5,
+    "Contextual": 21
+   },
+   "independent_review_needed": 26,
+   "high_confidence_direct": 4,
    "domains": {
     "Khác / Chưa xác định": 674,
     "Giao diện và hệ thống chung": 336,
@@ -1018,11 +1576,6 @@
     "Quân sự": 38,
     "Địa lý và lãnh thổ": 25,
     "Tôn giáo": 20
-   },
-   "senses": {
-    "general": 21,
-    "location_value": 4,
-    "controller": 5
    }
   },
   "Proximity": {
@@ -1030,6 +1583,23 @@
    "reviewed": 23,
    "visible_rows": 104,
    "files": 35,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "general": 11,
+    "mechanic": 12
+   },
+   "confidence": {
+    "Cao": 12,
+    "Trung bình": 11
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 21
+   },
+   "independent_review_needed": 21,
+   "high_confidence_direct": 2,
    "domains": {
     "Giao diện và hệ thống chung": 124,
     "Khác / Chưa xác định": 28,
@@ -1039,10 +1609,6 @@
     "Địa lý và lãnh thổ": 3,
     "Xã hội và đẳng cấp": 2,
     "Ngoại giao và quan hệ quốc gia": 1
-   },
-   "senses": {
-    "general": 11,
-    "mechanic": 12
    }
   },
   "Faith": {
@@ -1050,6 +1616,23 @@
    "reviewed": 21,
    "visible_rows": 1089,
    "files": 201,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "belief": 15,
+    "religion_synonym": 6
+   },
+   "confidence": {
+    "Cao": 0,
+    "Trung bình": 21
+   },
+   "evidence": {
+    "Direct": 0,
+    "Structural": 0,
+    "Contextual": 21
+   },
+   "independent_review_needed": 21,
+   "high_confidence_direct": 0,
    "domains": {
     "Khác / Chưa xác định": 482,
     "Tôn giáo": 194,
@@ -1060,10 +1643,6 @@
     "Địa lý và lãnh thổ": 25,
     "Kinh tế và thương mại": 18,
     "Ngoại giao và quan hệ quốc gia": 18
-   },
-   "senses": {
-    "belief": 15,
-    "religion_synonym": 6
    }
   },
   "Religion": {
@@ -1071,6 +1650,22 @@
    "reviewed": 9,
    "visible_rows": 586,
    "files": 125,
+   "senses_defined": 1,
+   "senses_identified": 1,
+   "senses": {
+    "mechanic": 9
+   },
+   "confidence": {
+    "Cao": 9,
+    "Trung bình": 0
+   },
+   "evidence": {
+    "Direct": 3,
+    "Structural": 0,
+    "Contextual": 6
+   },
+   "independent_review_needed": 6,
+   "high_confidence_direct": 3,
    "domains": {
     "Giao diện và hệ thống chung": 498,
     "Khác / Chưa xác định": 198,
@@ -1081,9 +1676,6 @@
     "Quân sự": 23,
     "Kinh tế và thương mại": 9,
     "Địa lý và lãnh thổ": 3
-   },
-   "senses": {
-    "mechanic": 9
    }
   },
   "Industry": {
@@ -1091,6 +1683,24 @@
    "reviewed": 24,
    "visible_rows": 250,
    "files": 60,
+   "senses_defined": 3,
+   "senses_identified": 3,
+   "senses": {
+    "trade_branch": 15,
+    "diligence": 1,
+    "promotion_system": 8
+   },
+   "confidence": {
+    "Cao": 8,
+    "Trung bình": 16
+   },
+   "evidence": {
+    "Direct": 2,
+    "Structural": 0,
+    "Contextual": 22
+   },
+   "independent_review_needed": 22,
+   "high_confidence_direct": 2,
    "domains": {
     "Khác / Chưa xác định": 158,
     "Giao diện và hệ thống chung": 30,
@@ -1100,11 +1710,6 @@
     "Địa lý và lãnh thổ": 9,
     "Tôn giáo": 1,
     "Quân sự": 1
-   },
-   "senses": {
-    "trade_branch": 15,
-    "diligence": 1,
-    "promotion_system": 8
    }
   },
   "Core": {
@@ -1112,6 +1717,23 @@
    "reviewed": 26,
    "visible_rows": 204,
    "files": 85,
+   "senses_defined": 2,
+   "senses_identified": 2,
+   "senses": {
+    "general": 13,
+    "territorial_status": 13
+   },
+   "confidence": {
+    "Cao": 13,
+    "Trung bình": 13
+   },
+   "evidence": {
+    "Direct": 4,
+    "Structural": 0,
+    "Contextual": 22
+   },
+   "independent_review_needed": 22,
+   "high_confidence_direct": 4,
    "domains": {
     "Giao diện và hệ thống chung": 121,
     "Khác / Chưa xác định": 114,
@@ -1121,10 +1743,6 @@
     "Tôn giáo": 11,
     "Xã hội và đẳng cấp": 6,
     "Kinh tế và thương mại": 5
-   },
-   "senses": {
-    "general": 13,
-    "territorial_status": 13
    }
   }
  }

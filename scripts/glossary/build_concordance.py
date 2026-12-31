@@ -7,7 +7,7 @@ Reads source files from the pinned git commit (not the working tree), merges the
 hand-written judgements in senses.tsv / annotations.tsv, and writes the CSV,
 the manifest and the statistics file. Deterministic: same commit, same output.
 """
-import collections, csv, hashlib, io, json, pathlib, re, subprocess, sys
+import collections, csv, gzip, hashlib, io, json, pathlib, re, subprocess, sys
 
 SOURCE_REV = "a14427c2652454f8aa5394ec22aa91163ed1184b"
 VI_DIR = "Europa Universalis V Viet hoa"
@@ -173,9 +173,11 @@ VI_CHECK = {
 def main():
     files = sorted(f for f in git("ls-tree", "-r", "-z", "--name-only", SOURCE_REV, "--", "source").decode().split("\0") if f.endswith(".yml"))
     vi_files = set(git("ls-tree", "-r", "-z", "--name-only", SOURCE_REV, "--", VI_DIR).decode().split("\0"))
-    senses = {(r["term"], r["sense_id"]): r for r in tsv("senses.tsv")}
+    sense_rows = tsv("senses.tsv")
+    annotation_rows = tsv("annotations.tsv")
+    senses = {(r["term"], r["sense_id"]): r for r in sense_rows}
     notes = {}
-    for r in tsv("annotations.tsv"):
+    for r in annotation_rows:
         k = (r["term"], r["key"])
         assert k not in notes, "duplicate annotation %s" % (k,)
         assert (r["term"], r["sense_id"]) in senses, "unknown sense %s" % r
@@ -184,7 +186,10 @@ def main():
               "match_types", "matched_forms", "variables", "domain", "review_status", "sense_id", "concept",
               "relation_note", "vietnamese_proposal", "evidence_type", "confidence", "limitation_note"]
     manifest, rows, used = [], [], set()
-    stats = {t: {"rows": 0, "reviewed": 0, "visible": 0, "files": set(), "domains": collections.Counter(), "senses": collections.Counter()} for t in TERMS}
+    stats = {t: {"rows": 0, "reviewed": 0, "visible": 0, "files": set(), "domains": collections.Counter(),
+                 "senses": collections.Counter(), "confidence": collections.Counter(),
+                 "evidence": collections.Counter(), "independent_review_needed": 0,
+                 "high_confidence_direct": 0} for t in TERMS}
     total_entries, entries_hit, unparsed, failed = 0, 0, [], []
     all_keys = collections.Counter()
     for f in files:
@@ -224,7 +229,14 @@ def main():
                 st = stats[term]
                 st["rows"] += 1; st["files"].add(f); st["domains"][dom] += 1
                 st["visible"] += any(h[0] == "visible_word" for h in hits[term])
-                if a: st["reviewed"] += 1; st["senses"][a["sense_id"]] += 1
+                if a:
+                    st["reviewed"] += 1; st["senses"][a["sense_id"]] += 1
+                    st["confidence"][a["confidence"]] += 1
+                    st["evidence"][a["evidence_type"]] += 1
+                    if a["confidence"] == "Cao" and a["evidence_type"] == "Direct":
+                        st["high_confidence_direct"] += 1
+                    else:
+                        st["independent_review_needed"] += 1
         manifest.append([f, hashlib.sha256(data).hexdigest(), len(entries), n_hit, "OK"])
     vi_check = {}
     for term, words in VI_CHECK.items():
@@ -239,14 +251,39 @@ def main():
             w = csv.writer(fh, lineterminator="\n"); w.writerow(header); w.writerows(body)
     write(OUT / "GLOSSARY_CONCORDANCE.csv", fields, rows)
     write(HERE / "source_manifest.csv", ["source_file", "sha256", "entries", "matched_entries", "status"], manifest)
+    csv_bytes = (OUT / "GLOSSARY_CONCORDANCE.csv").read_bytes()
+    csv_gzip = gzip.compress(csv_bytes, mtime=0, compresslevel=9)
+    defined_senses = collections.Counter(r["term"] for r in sense_rows)
+    identified_senses = {(r["term"], r["sense_id"]) for r in annotation_rows}
+    review_confidence = collections.Counter(r["confidence"] for r in annotation_rows)
+    review_evidence = collections.Counter(r["evidence_type"] for r in annotation_rows)
+    terms_summary = {}
+    for t, s in stats.items():
+        terms_summary[t] = {
+            "rows": s["rows"], "reviewed": s["reviewed"], "visible_rows": s["visible"], "files": len(s["files"]),
+            "senses_defined": defined_senses.get(t, 0), "senses_identified": len(s["senses"]),
+            "senses": dict(s["senses"]),
+            "confidence": {k: s["confidence"].get(k, 0) for k in ("Cao", "Trung bình")},
+            "evidence": {k: s["evidence"].get(k, 0) for k in ("Direct", "Structural", "Contextual")},
+            "independent_review_needed": s["independent_review_needed"],
+            "high_confidence_direct": s["high_confidence_direct"],
+            "domains": dict(s["domains"].most_common())}
     summary = {"source_rev": SOURCE_REV, "files_total": len(files), "files_ok": len(files) - len(failed), "failed": failed,
         "entries_total": total_entries, "entries_matched": entries_hit, "rows": len(rows),
         "rows_reviewed": sum(s["reviewed"] for s in stats.values()), "unparsed_lines": unparsed,
         "vi_check": vi_check, "duplicate_keys": sum(1 for c in all_keys.values() if c > 1),
         "vi_files_matched": sum(1 for f in files if VI_DIR + "/" + f[7:] in vi_files),
+        "terms_count": len(TERMS), "annotations_total": len(annotation_rows),
+        "senses_defined": len(sense_rows), "senses_identified": len(identified_senses),
+        "review_confidence": {k: review_confidence.get(k, 0) for k in ("Cao", "Trung bình")},
+        "review_evidence": {k: review_evidence.get(k, 0) for k in ("Direct", "Structural", "Contextual")},
+        "rows_independent_review_needed": sum(s["independent_review_needed"] for s in stats.values()),
+        "rows_high_confidence_direct": sum(s["high_confidence_direct"] for s in stats.values()),
+        "rows_independent_reviewed": 0,
+        "csv_bytes": len(csv_bytes), "csv_sha256": hashlib.sha256(csv_bytes).hexdigest(),
+        "csv_gzip_bytes": len(csv_gzip), "csv_gzip_sha256": hashlib.sha256(csv_gzip).hexdigest(),
         "domains": dict(collections.Counter(r[10] for r in rows).most_common()),
-        "terms": {t: {"rows": s["rows"], "reviewed": s["reviewed"], "visible_rows": s["visible"], "files": len(s["files"]),
-                      "domains": dict(s["domains"].most_common()), "senses": dict(s["senses"])} for t, s in stats.items()}}
+        "terms": terms_summary}
     (HERE / "stats.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print({k: v for k, v in summary.items() if k not in ("terms", "unparsed_lines", "domains", "vi_check")}, summary["unparsed_lines"])
 

@@ -30,7 +30,11 @@ Báo cáo bằng chứng và Khuyến nghị (chỉ dựa trên Tầng 2 và s�
 
 Hệ quả: “exhaustive” chỉ đúng cho **việc tìm kiếm theo các mẫu trên**, không đúng cho việc diễn giải ngữ nghĩa.
 
+**Không suy rộng thống kê:** Tầng 2 là mẫu chọn có chủ đích (định hướng theo thuật ngữ/tệp/nghĩa), không phải mẫu xác suất hay mẫu đại diện cho toàn bộ 40.439 dòng Tầng 1. Tỷ lệ bao phủ chỉ là số dòng đã đọc chia tổng dòng Tầng 1 của thuật ngữ, không phải độ chính xác hay tỷ lệ phân bố nghĩa trong nguồn. Số nghĩa đã nhận diện là cận dưới; có thể còn nghĩa chưa thấy. Muốn suy rộng thống kê phải định nghĩa trước phương pháp chọn mẫu (xác suất/phân tầng, khung mẫu, cỡ mẫu, seed, sai số).
+
 Loại bằng chứng: **Direct** (văn bản định nghĩa/nhãn), **Contextual** (ngữ cảnh entry), **Structural** (key, quan hệ dữ liệu), **Inference** (suy luận). Cột `confidence` đo độ chắc của việc **xếp nghĩa**. Mọi **đề xuất tiếng Việt đều là Inference** của người khảo sát, kể cả khi dòng có Direct Evidence.
+
+**Rà soát độc lập lần hai:** chưa thực hiện (0/741 dòng). `review_status = REVIEWED` chỉ là phán định ban đầu của một người khảo sát, không phải Confirmed hay Approved. Quy trình cho 7 cụm thuật ngữ nằm trong `GLOSSARY_REVIEW_RECOMMENDATIONS.md`.
 
 ## 2. Phạm vi và phiên bản nguồn
 
@@ -38,6 +42,7 @@ Loại bằng chứng: **Direct** (văn bản định nghĩa/nhãn), **Contextua
 - Phiên bản 1.4.10: theo ghi nhận của tài liệu dự án; đợt này không tự xác minh được từ một metadata phiên bản.
 - 584/584 tệp đọc thành công; 253.404 entry; manifest kèm SHA-256 tại `scripts/glossary/source_manifest.csv`.
 - Cột `vietnamese_reference` lấy từ `Europa Universalis V Viet hoa/` cùng commit (517/584 tệp có bản tương ứng). Đây là **tham chiếu**, không phải bằng chứng nghĩa.
+- `GLOSSARY_CONCORDANCE.csv`: 36.146.410 bytes (~36.15 MB; 34.47 MiB), SHA-256 `7454575ac7f5227f950ce287a11211949927bb1c216589278f1f388c07c8771f`. Phương án phân phối: xem `GLOSSARY_EVIDENCE_REPORT.md` mục 6; PR này giữ nguyên CSV trong Git.
 
 ### Cấu trúc CSV
 
@@ -47,91 +52,95 @@ Dòng `INDEX_ONLY` để trống các cột phán định. `domain` được suy
 
 ## 3. Danh sách thuật ngữ đã khảo sát
 
+Thống kê theo từng thuật ngữ: tổng dòng Tầng 1, số dòng đã rà soát ngữ nghĩa, tỷ lệ bao phủ, số nghĩa đã nhận diện, mức độ tin cậy (Cao/Trung bình), số trường hợp cần rà soát độc lập. **Cần rà soát độc lập** = số dòng đã rà soát không đạt đồng thời bằng chứng `Direct` và tin cậy `Cao` (tức là chưa phải bằng chứng định nghĩa trực tiếp, chắc chắn); 111 dòng Direct + Cao vẫn nằm trong mẫu rà soát theo cụm, không được coi là miễn kiểm tra. **Chưa có dòng nào được rà soát độc lập.**
+
 ### Chính trị và chính quyền
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Country | Glossary/Queue | 5.950 | 3.151 | 300 | 7 |
-| Nation | liên quan | 1.036 | 1.019 | 199 | 8 |
-| State | Glossary/Queue | 2.063 | 2.063 | 252 | 25 |
-| Ruler | Glossary/Queue | 1.887 | 1.548 | 250 | 11 |
-| Monarch | Glossary/Queue | 211 | 209 | 77 | 10 |
-| Monarchy | Glossary/Queue | 196 | 127 | 43 | 11 |
-| King | liên quan | 699 | 699 | 107 | 10 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Country | Glossary/Queue | 5.950 | 7 | 0.12% | 1 | 7 / 0 | 5 | 300 | 3.151 |
+| Nation | liên quan | 1.036 | 8 | 0.77% | 1 | 0 / 8 | 8 | 199 | 1.019 |
+| State | Glossary/Queue | 2.063 | 25 | 1.21% | 4 | 6 / 19 | 25 | 252 | 2.063 |
+| Ruler | Glossary/Queue | 1.887 | 11 | 0.58% | 1 | 11 / 0 | 7 | 250 | 1.548 |
+| Monarch | Glossary/Queue | 211 | 10 | 4.74% | 1 | 2 / 8 | 10 | 77 | 209 |
+| Monarchy | Glossary/Queue | 196 | 11 | 5.61% | 2 | 5 / 6 | 9 | 43 | 127 |
+| King | liên quan | 699 | 10 | 1.43% | 1 | 10 / 0 | 10 | 107 | 699 |
 
 ### Ngoại giao
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Subject | Glossary/Queue | 1.606 | 1.083 | 202 | 24 |
-| Vassal | Glossary/Queue | 200 | 157 | 63 | 22 |
-| Tributary | Glossary/Queue | 85 | 53 | 31 | 15 |
-| Overlord | liên quan | 512 | 232 | 70 | 9 |
-| Personal Union | Glossary/Queue | 35 | 21 | 17 | 15 |
-| Annexation | Glossary/Queue | 331 | 217 | 57 | 19 |
-| Integration | Glossary/Queue | 368 | 291 | 92 | 19 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Subject | Glossary/Queue | 1.606 | 24 | 1.49% | 4 | 20 / 4 | 18 | 202 | 1.083 |
+| Vassal | Glossary/Queue | 200 | 22 | 11.00% | 2 | 15 / 7 | 20 | 63 | 157 |
+| Tributary | Glossary/Queue | 85 | 15 | 17.65% | 3 | 11 / 4 | 13 | 31 | 53 |
+| Overlord | liên quan | 512 | 9 | 1.76% | 1 | 9 / 0 | 7 | 70 | 232 |
+| Personal Union | Glossary/Queue | 35 | 15 | 42.86% | 1 | 13 / 2 | 15 | 17 | 21 |
+| Annexation | Glossary/Queue | 331 | 19 | 5.74% | 2 | 13 / 6 | 17 | 57 | 217 |
+| Integration | Glossary/Queue | 368 | 19 | 5.16% | 3 | 3 / 16 | 16 | 92 | 291 |
 
 ### Địa lý và lãnh thổ
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Location | Glossary/Queue | 3.144 | 979 | 215 | 14 |
-| Province | Glossary/Queue | 1.003 | 625 | 161 | 14 |
-| Area | Glossary/Queue | 735 | 553 | 175 | 12 |
-| Region | Glossary/Queue | 819 | 735 | 177 | 11 |
-| Core | Glossary/Queue | 316 | 204 | 85 | 26 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Location | Glossary/Queue | 3.144 | 14 | 0.45% | 2 | 11 / 3 | 12 | 215 | 979 |
+| Province | Glossary/Queue | 1.003 | 14 | 1.40% | 1 | 9 / 5 | 12 | 161 | 625 |
+| Area | Glossary/Queue | 735 | 12 | 1.63% | 2 | 6 / 6 | 10 | 175 | 553 |
+| Region | Glossary/Queue | 819 | 11 | 1.34% | 2 | 2 / 9 | 9 | 177 | 735 |
+| Core | Glossary/Queue | 316 | 26 | 8.23% | 2 | 13 / 13 | 22 | 85 | 204 |
 
 ### Dân cư và đẳng cấp
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Pop | Glossary/Queue | 1.183 | 272 | 161 | 12 |
-| Population | Glossary/Queue | 1.002 | 793 | 167 | 10 |
-| Pop Type / Social Class | liên quan | 72 | 30 | 25 | 6 |
-| Estate | Glossary/Queue | 1.093 | 602 | 127 | 17 |
-| Nobility | Glossary/Queue | 1.272 | 243 | 191 | 11 |
-| Noble | liên quan | 780 | 672 | 147 | 15 |
-| Clergy | Glossary/Queue | 793 | 186 | 160 | 12 |
-| Cleric | liên quan | 108 | 57 | 45 | 9 |
-| Burghers | Glossary/Queue | 661 | 122 | 150 | 14 |
-| Commoners | Glossary/Queue | 438 | 70 | 116 | 32 |
-| Peasants | Glossary/Queue | 451 | 320 | 109 | 22 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Pop | Glossary/Queue | 1.183 | 12 | 1.01% | 1 | 12 / 0 | 10 | 161 | 272 |
+| Population | Glossary/Queue | 1.002 | 10 | 1.00% | 1 | 10 / 0 | 8 | 167 | 793 |
+| Pop Type / Social Class | liên quan | 72 | 6 | 8.33% | 1 | 6 / 0 | 4 | 25 | 30 |
+| Estate | Glossary/Queue | 1.093 | 17 | 1.56% | 2 | 17 / 0 | 13 | 127 | 602 |
+| Nobility | Glossary/Queue | 1.272 | 11 | 0.86% | 2 | 2 / 9 | 10 | 191 | 243 |
+| Noble | liên quan | 780 | 15 | 1.92% | 2 | 4 / 11 | 12 | 147 | 672 |
+| Clergy | Glossary/Queue | 793 | 12 | 1.51% | 2 | 1 / 11 | 11 | 160 | 186 |
+| Cleric | liên quan | 108 | 9 | 8.33% | 2 | 1 / 8 | 8 | 45 | 57 |
+| Burghers | Glossary/Queue | 661 | 14 | 2.12% | 1 | 14 / 0 | 10 | 150 | 122 |
+| Commoners | Glossary/Queue | 438 | 32 | 7.31% | 2 | 2 / 30 | 30 | 116 | 70 |
+| Peasants | Glossary/Queue | 451 | 22 | 4.88% | 2 | 3 / 19 | 19 | 109 | 320 |
 
 ### Quân sự
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Levy | Glossary/Queue | 715 | 404 | 70 | 17 |
-| Regiment | Glossary/Queue | 397 | 170 | 41 | 12 |
-| Standing Army | Glossary/Queue | 57 | 55 | 18 | 10 |
-| Regular Army | liên quan | 17 | 11 | 6 | 11 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Levy | Glossary/Queue | 715 | 17 | 2.38% | 2 | 17 / 0 | 12 | 70 | 404 |
+| Regiment | Glossary/Queue | 397 | 12 | 3.02% | 1 | 12 / 0 | 10 | 41 | 170 |
+| Standing Army | Glossary/Queue | 57 | 10 | 17.54% | 1 | 10 / 0 | 8 | 18 | 55 |
+| Regular Army | liên quan | 17 | 11 | 64.71% | 1 | 11 / 0 | 7 | 6 | 11 |
 
 ### Chỉ số và quan hệ
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Stability | Glossary/Queue | 435 | 344 | 135 | 14 |
-| Legitimacy | Glossary/Queue | 241 | 199 | 94 | 15 |
-| Prestige | Glossary/Queue | 420 | 337 | 125 | 16 |
-| Opinion | Glossary/Queue | 620 | 351 | 110 | 25 |
-| Trust | liên quan | 413 | 298 | 135 | 14 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Stability | Glossary/Queue | 435 | 14 | 3.22% | 2 | 6 / 8 | 12 | 135 | 344 |
+| Legitimacy | Glossary/Queue | 241 | 15 | 6.22% | 2 | 9 / 6 | 12 | 94 | 199 |
+| Prestige | Glossary/Queue | 420 | 16 | 3.81% | 2 | 6 / 10 | 14 | 125 | 337 |
+| Opinion | Glossary/Queue | 620 | 25 | 4.03% | 2 | 25 / 0 | 22 | 110 | 351 |
+| Trust | liên quan | 413 | 14 | 3.39% | 2 | 5 / 9 | 11 | 135 | 298 |
 
 ### Quyền lực và quản trị
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Authority | Glossary/Queue | 1.258 | 1.251 | 223 | 24 |
-| Power | Glossary/Queue | 2.788 | 2.381 | 286 | 34 |
-| Control | Glossary/Queue | 1.467 | 1.229 | 237 | 30 |
-| Proximity | Glossary/Queue | 176 | 104 | 35 | 23 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Authority | Glossary/Queue | 1.258 | 24 | 1.91% | 3 | 3 / 21 | 21 | 223 | 1.251 |
+| Power | Glossary/Queue | 2.788 | 34 | 1.22% | 4 | 9 / 25 | 25 | 286 | 2.381 |
+| Control | Glossary/Queue | 1.467 | 30 | 2.04% | 3 | 9 / 21 | 26 | 237 | 1.229 |
+| Proximity | Glossary/Queue | 176 | 23 | 13.07% | 2 | 12 / 11 | 21 | 35 | 104 |
 
 ### Tôn giáo và kinh tế
 
-| Thuật ngữ | Phạm vi | Dòng | Có từ hiển thị | Số tệp | Đã rà soát |
-|---|---|---:|---:|---:|---:|
-| Religion | liên quan | 1.042 | 586 | 125 | 9 |
-| Faith | Glossary/Queue | 1.094 | 1.089 | 201 | 21 |
-| Industry | Glossary/Queue | 250 | 250 | 60 | 24 |
+| Thuật ngữ | Phạm vi | Dòng Tầng 1 | Đã rà soát | Bao phủ | Số nghĩa | Tin cậy (Cao/TB) | Cần rà soát độc lập | Số tệp | Có từ hiển thị |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|
+| Religion | liên quan | 1.042 | 9 | 0.86% | 1 | 9 / 0 | 6 | 125 | 586 |
+| Faith | Glossary/Queue | 1.094 | 21 | 1.92% | 2 | 0 / 21 | 21 | 201 | 1.089 |
+| Industry | Glossary/Queue | 250 | 24 | 9.60% | 3 | 8 / 16 | 22 | 60 | 250 |
+
+**Tổng:** 46 thuật ngữ · 40.439 dòng Tầng 1 · 741 đã rà soát (1.83%) · 87 nghĩa đã nhận diện · Tin cậy Cao 389 / Trung bình 352 · Bằng chứng Direct 111 / Contextual 614 / Structural 16 · Cần rà soát độc lập 630 · Đã rà soát độc lập 0 · **TB = Trung bình; D/C/S = Direct/Contextual/Structural.**
 
 ## 4. Nhóm ngữ cảnh
 
@@ -537,3 +546,67 @@ Quản trị
 | Authority, Power | Mẫu quá nhỏ so với số lần xuất hiện; có thể còn nghĩa hoặc chỉ số chưa thấy. |
 | Domain “Khác / Chưa xác định” | Tên tệp không đủ để phân lĩnh vực; cần đọc từng entry. |
 | Cơ chế số học | Localization không xác nhận công thức; cần tệp script của game (ngoài phạm vi). |
+
+## 8. Mô hình đa nghĩa (tóm tắt)
+
+Chi tiết đầy đủ và đối chiếu `EU5VH-DATA-001`: xem `GLOSSARY_SEMANTIC_MODEL.md`.
+
+- **Lexeme ≠ Concept.** `State` (Lexeme, mặt chữ tiếng Anh) không phải một khái niệm; nó hiện thực nhiều Sense/Concept khác nhau: `polity`, `apparatus`, `condition`, `compound`.
+- **Một Lexeme có nhiều Sense/Concept.** Mỗi Sense có một Term tiếng Việt riêng (`senses.tsv`), được đề xuất theo ngữ cảnh; các bản dịch vẫn là Draft/Inference, chưa Approved.
+- **TermBinding** gắn một đoạn/entry với Concept + Term kèm điều kiện ngữ cảnh (key, `match_types`, domain, câu chữ xung quanh); trạng thái ban đầu là Suggested/initial, chỉ Confirmed sau quy trình rà soát độc lập, và không tự động Approved.
+- **Approved chỉ áp dụng cho một đơn vị thuật ngữ/nghĩa cụ thể** (Concept + locale + dạng từ, gắn revision nguồn cụ thể), không áp dụng cho toàn bộ Lexeme và không tự động lan sang nghĩa khác. Hiện **0 thuật ngữ Approved**.
+
+Các Lexeme có nhiều nghĩa đã nhận diện ở Tầng 2 (30/46 thuật ngữ; số nghĩa là số sense đã nhận diện, không phải tổng số nghĩa tồn tại):
+
+| Lexeme | Số nghĩa | Nghĩa (số dòng Tầng 2) |
+|---|---:|---|
+| State | 4 | `apparatus` (10), `polity` (9), `compound` (4), `condition` (2) |
+| Monarchy | 2 | `named_realm` (6), `government_type` (5) |
+| Subject | 4 | `dependency` (17), `people` (4), `topic` (2), `liable` (1) |
+| Vassal | 2 | `subject_type` (15), `feudal_prose` (7) |
+| Tributary | 3 | `subject_type` (10), `cống_attr` (4), `river` (1) |
+| Annexation | 2 | `absorb_subject` (13), `territorial` (6) |
+| Integration | 3 | `general` (7), `annex_prose` (6), `location_status` (6) |
+| Location | 2 | `map_unit` (11), `generic` (3) |
+| Area | 2 | `map_unit` (6), `generic` (6) |
+| Region | 2 | `generic` (8), `map_unit` (3) |
+| Core | 2 | `general` (13), `territorial_status` (13) |
+| Estate | 2 | `interest_group` (14), `property` (3) |
+| Nobility | 2 | `group_prose` (9), `estate` (2) |
+| Noble | 2 | `person_adj` (11), `pop_type` (4) |
+| Clergy | 2 | `group_prose` (11), `estate` (1) |
+| Cleric | 2 | `person` (8), `pop_type` (1) |
+| Commoners | 2 | `social_prose` (23), `estate` (9) |
+| Peasants | 2 | `social_prose` (13), `pop_type` (9) |
+| Levy | 2 | `unit` (16), `tax_prose` (1) |
+| Stability | 2 | `general` (8), `mechanic` (6) |
+| Legitimacy | 2 | `mechanic` (9), `general` (6) |
+| Prestige | 2 | `general` (10), `mechanic` (6) |
+| Opinion | 2 | `relation_score` (21), `viewpoint` (4) |
+| Trust | 2 | `general` (9), `relation_score` (5) |
+| Authority | 3 | `right_to_command` (14), `central_rule` (7), `named_score` (3) |
+| Power | 4 | `political_prose` (19), `strength` (6), `estate_crown` (5), `great_power` (4) |
+| Control | 3 | `general` (21), `controller` (5), `location_value` (4) |
+| Proximity | 2 | `mechanic` (12), `general` (11) |
+| Faith | 2 | `belief` (15), `religion_synonym` (6) |
+| Industry | 3 | `trade_branch` (15), `promotion_system` (8), `diligence` (1) |
+
+## 9. Rà soát độc lập lần hai theo cụm
+
+Chưa thực hiện: **0/741** dòng đã được rà soát độc lập; **630** dòng cần rà soát độc lập theo tiêu chí ưu tiên. Bảy cụm được đề xuất trong `GLOSSARY_REVIEW_RECOMMENDATIONS.md` (quy trình, biểu mẫu, thứ tự ưu tiên, câu hỏi trọng tâm):
+
+| Cụm | Đã rà soát ban đầu | Cần rà soát độc lập | Đã rà soát độc lập |
+|---|---:|---:|---:|
+| Subject / Vassal / Tributary / Overlord | 70 | 58 | 0 |
+| Country / State / Nation | 40 | 38 | 0 |
+| Estate / Commoners / Peasants / Pop Type | 77 | 66 | 0 |
+| Levy / Regiment / Standing Army | 39 | 30 | 0 |
+| Control / Proximity | 53 | 47 | 0 |
+| Opinion / Trust | 39 | 33 | 0 |
+| Annexation / Integration | 38 | 33 | 0 |
+
+## 10. Tái liệu liên quan
+
+- `GLOSSARY_SEMANTIC_MODEL.md` — mô hình đa nghĩa và đối chiếu `EU5VH-DATA-001` (DRAFT).
+- `GLOSSARY_EVIDENCE_REPORT.md` — báo cáo tổng hợp, thống kê theo thuật ngữ, phân phối CSV, quyết định cần Project Owner.
+- `GLOSSARY_REVIEW_RECOMMENDATIONS.md` — khuyến nghị thuật ngữ và quy trình rà soát độc lập theo 7 cụm.
