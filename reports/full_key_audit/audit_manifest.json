@@ -1,0 +1,69 @@
+{
+  "repository": "NguyenTuong1605/EU5VH-revision",
+  "base_commit": "576b48bda660036453a518524054caaa74c581a8",
+  "branch": "audit/full-repository-audit-v1.4.10",
+  "audit_timestamp": "2027-01-01T00:20:50.015857",
+  "source_directory": "D:\\EU5VH\\EU5VH-revision\\source",
+  "target_directory": "D:\\EU5VH\\EU5VH-revision\\Europa Universalis V Viet hoa",
+  "tool_version": "1.0",
+  "parser": "Custom Paradox Localization Parser",
+  "configuration": {
+    "threshold_rename": 0.7,
+    "technical_categories": [
+      "scope_variable",
+      "format_tag",
+      "icon",
+      "escaped_quote",
+      "newline",
+      "dollar_placeholder"
+    ]
+  },
+  "file_counts": {
+    "source_files": 584,
+    "vi_files": 518,
+    "files_both": 517,
+    "files_source_only": 67,
+    "files_vi_only": 1
+  },
+  "key_counts": {
+    "total_source_keys": 31183,
+    "total_vi_keys": 30455,
+    "matched_keys": 30414,
+    "matched_unchanged": 24186,
+    "matched_source_changed": 6228,
+    "source_only_keys": 769,
+    "vi_only_keys": 41
+  },
+  "classification_totals": {
+    "matched_unchanged": 24186,
+    "matched_source_changed": 6228,
+    "source_only": 769,
+    "vi_only": 41,
+    "potential_renames": 0
+  },
+  "technical_mismatch_totals": {
+    "SCOPE_VARIABLE": 45,
+    "NEWLINE": 14,
+    "DOLLAR_PLACEHOLDER": 15,
+    "ESCAPED_QUOTE": 1,
+    "FORMAT_TAG": 2
+  },
+  "output_files": [
+    "01_FILE_CLASSIFICATION.csv",
+    "02_MISSING_KEYS.csv",
+    "03_EXTRA_KEYS.csv",
+    "04_RENAMED_REPLACED_CANDIDATES.csv",
+    "05_TECHNICAL_MISMATCHES.csv",
+    "06_MANUAL_REVIEW_QUEUE.csv",
+    "07_SYNC_RECOMMENDATIONS.md",
+    "audit_manifest.json"
+  ],
+  "known_limitations": [
+    "Parser may not capture all Paradox localization syntax edge cases",
+    "Rename detection uses simple string similarity; may miss complex renames",
+    "Technical integrity checks use regex patterns; may not capture nested structures perfectly",
+    "Vietnamese localization is v1.2.4 vs source v1.4.10; version gap affects all comparisons",
+    "No game parser validation - technical checks are syntactic only"
+  ],
+  "audit_status": "COMPLETED"
+}
