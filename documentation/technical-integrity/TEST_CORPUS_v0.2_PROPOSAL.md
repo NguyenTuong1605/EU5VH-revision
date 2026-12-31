@@ -94,18 +94,32 @@ python3 -m compileall -q tests
 git diff --check
 ```
 
+The correction runner's JSON report contains separate `CORPUS_VALIDATION` and
+`TOOL_BEHAVIOR_TEST` result objects, a per-test result list, test polarity
+totals, fixture test-level coverage, and evidence-status counts. A behavior-test
+pass rate counts executed test methods only; it never treats evidence-only
+fixtures or corpus-schema checks as behavior-test passes.
+
 The standard-library-only validator returns a non-zero exit code on failure and prints the per-ID v0.1 baseline comparison.
 
 Validation includes 21 per-ID comparisons of the complete JSON fixture objects, not just the required field subset. The validator also reports token assertions for each executable fixture; the retained v0.1 cases use category-specific extraction because their original objects have no v0.2 metadata.
 
 For v0.2 `EXECUTABLE` fixtures, `protected_tokens` must be present and non-empty unless
 the fixture category is explicitly declared as a category-specific exception.
-`DUPLICATE_KEY` is the controlled exception: it executes a dedicated repeated-key
-assertion against `input_sample` and does not use protected source/target token pairs.
+`DUPLICATE_KEY` is the controlled exception: corpus validation checks that
+`input_sample` contains repeated declarations, while separate tool behavior tests
+exercise the actual duplicate registry. Collisions retain all declarations; no
+first-value/last-value loading precedence is inferred.
 
 The scanner CLI requires `--source-root` to resolve exactly to the `source_root`
 declared in `EU5_V1.4.10_SOURCE_MANIFEST.json`. A mismatched source root is rejected
 before any success report is emitted.
+
+Corpus/schema validation and tool behavior tests are separate report categories:
+the corpus validator emits `CORPUS_VALIDATION: PASS` and explicitly reports
+`TOOL_BEHAVIOR_TEST: NOT_RUN`. The correction test runner reports both categories
+independently. Schema acceptance is not a tool-behavior pass, and the test tools
+do not claim to execute the EU5 parser.
 
 For v0.2 `QUOTE_STRUCTURE` fixtures, validation distinguishes unescaped quotes from
 quotes escaped by an odd number of preceding backslashes. It rejects missing closers,
@@ -113,6 +127,28 @@ extra quotes, multiple quoted values, and extra text after a closed value. This 
 check is fixture-corpus validation only and does not claim EU5 parser conformance.
 The opening unescaped delimiter must be the first non-whitespace character in the
 field; the closing delimiter must be its last non-whitespace character.
+
+Every fixture has a separate `fixture_metadata` entry keyed by fixture ID.
+`test_purpose` is either `CORPUS_VALIDATION` or `TOOL_BEHAVIOR_TEST`;
+`test_level` is either `TOKEN_LEVEL` or `STRING_LEVEL`. The metadata map includes
+the inherited v0.1 IDs without modifying their baseline objects. Coverage is
+reported by level and fixture classification; evidence-only fixtures are not
+included in executable counts or pass rates. `test_result` in validation
+reports is independent of each fixture's `evidence_status`. The validator marks
+all fixture-level behavior results `NOT_RUN`; it reports corpus consistency
+separately and does not turn schema checks into fixture passes.
+
+Source references are bound by `source_provenance` to the manifest ID, source
+commit, and tree. `source_reference_records` structurally validate manifest-listed
+paths, file content, and line ranges, and retrieve the cited lines. Existing
+references without explicit manual review are reported as
+`EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT`; path/range existence
+does not automatically establish semantic support.
+
+Only formatting fixtures marked `GENERIC_CLOSE_LIFO` use ordered generic
+`#...#!` stack validation. The generic close marker has no tag identity, and
+this fixture-level rule is not generalized to control directives or asserted
+as a complete parser grammar.
 
 | Category | Fixture count |
 |---|---:|

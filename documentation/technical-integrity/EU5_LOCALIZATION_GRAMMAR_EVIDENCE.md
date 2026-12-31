@@ -203,7 +203,9 @@ Evidence:
 
 ### Observed
 
-48,025 dollar-placeholder occurrences appear across 382 files.
+48,025 `ACTIVE_VALUE` dollar-placeholder occurrences appear across 381 files.
+Raw text contains dollar placeholder-shaped text in 382 files; the additional
+comment-only file is identified in Section 12.2.
 
 Plain placeholders:
 
@@ -421,11 +423,17 @@ Evidence:
 | BOM | 584 files | loader normalization behavior |
 | `\n` | 11,452 occurrences / 354 files | exact UI expansion behavior |
 | Escaped quote `\"` | 542 occurrences / 18 files | parser acceptance of malformed quote boundaries |
-| Bracketed scopes/functions | 123,742 matched pairs / 475 files | complete function grammar |
-| Dollar placeholders | 48,025 occurrences / 382 files | complete modifier semantics |
+| Bracketed scopes/functions | 123,742 `ACTIVE_VALUE` matched pairs / 473 files; 475 `RAW_TEXT` files contain bracket characters | complete function grammar |
+| Dollar placeholders | 48,025 `ACTIVE_VALUE` occurrences / 381 files; 382 `RAW_TEXT` files | complete modifier semantics |
 | Formatting closing markers `#!` | 8,388 occurrences / 273 files | complete tag registry and nesting |
 | `#indent_newline:<N>` directives | Repeated in `_achievements`, `government` and `interfaces` source | complete directive registry and runtime indentation semantics |
 | Icons | 4,030 occurrences / 59 files | dynamic icon edge cases |
+
+The occurrence totals for dollar placeholders and bracket pairs below are
+`ACTIVE_VALUE` counts: the scanner extracts quoted values from non-comment key
+declarations. File coverage is reported separately for both scopes. `RAW_TEXT`
+includes comments and all other file text, so raw file presence is not evidence
+that an active localization value contains the construct.
 
 ## 10. Recommended grammar evidence use
 
@@ -491,17 +499,68 @@ All following values are deterministic results from one verified scan of manifes
 commit `f00d85d3c54c3f138d0034020319c7b53dc58815`, tree
 `e773aec22190b5e53a95ce136fb4d01e1f630e1b`, 584 `.yml` files.
 
-| Metric | Earlier evidence report | Reproduced scanner | Resolution |
+| Metric | Historical — unverified | Reproduced scanner | Resolution |
 |---|---:|---:|---|
-| Localization entries | 253,404 | 253,404 | Confirmed |
-| Dollar-placeholder occurrences | 48,027 | 48,025 | Historical count has no reproducible line attribution; exact source-line cause remains unresolved |
-| Formatting closing markers `#!` | 8,389 | 8,388 | Historical count has no reproducible line attribution; exact source-line cause remains unresolved |
-| Literal `\n` escapes | 11,454 | 11,452 | Historical count has no reproducible line attribution; exact source-line cause remains unresolved |
-| Escaped quotes `\"` | 542 | 542 | Confirmed |
-| Icons | 4,030 | 4,030 | Confirmed |
-| Fully matched bracket expressions | 123,958 | 123,742 | Historical metric used a different bracket definition; scanner reports separate matched pairs and fully-balanced expressions |
+| Localization entries | 253,404 | 253,404 | Reproduced |
+| Dollar-placeholder occurrences | 48,027 | 48,025 | `HISTORICAL — UNVERIFIED`; historical source-line attribution is unavailable |
+| Formatting closing markers `#!` | 8,389 | 8,388 | `HISTORICAL — UNVERIFIED`; historical source-line attribution is unavailable |
+| Literal `\n` escapes | 11,454 | 11,452 | `HISTORICAL — UNVERIFIED`; historical source-line attribution is unavailable |
+| Escaped quotes `\"` | 542 | 542 | Reproduced |
+| Icons | 4,030 | 4,030 | Reproduced |
+| Bracket expressions | 123,958 | 123,742 | `HISTORICAL — UNVERIFIED`; historical definition/provenance is not recoverable and is not conflated with the scanner's pair count |
 
 The scanner separately reports `matched_bracket_pairs`, `fully_balanced_expressions`,
 `unmatched_open_brackets`, `unmatched_close_brackets`, and
 `unfinished_expressions`. `[outer [inner]` is not fully balanced. It is not
 correct to name a matched-closing-bracket count a “balanced expression” count.
+
+### 12.2 Scope-specific measurements and unmatched bracket observation
+
+The following counts were independently reproduced from the manifest-pinned
+source. `RAW_TEXT` scans all file text, including comments; dollar occurrences
+use the scanner's dollar-token regex, and bracket pairs use its line-wise
+bracket counter. `ACTIVE_VALUE` scans only extracted quoted values from active
+key declarations, as emitted by the committed scanner.
+
+| Construct | Scope | Occurrences | Files with construct |
+|---|---|---:|---:|
+| Dollar placeholders | `RAW_TEXT` | 48,128 | 382 |
+| Dollar placeholders | `ACTIVE_VALUE` | 48,025 | 381 |
+| Matched bracket pairs | `RAW_TEXT` | 124,184 | 475 |
+| Matched bracket pairs | `ACTIVE_VALUE` | 123,742 | 473 |
+
+The extra raw-text dollar file is
+`source/customizable_localization_l_english.yml`; its placeholder examples at
+lines 112–123 are comments. The two extra raw-text bracket files are
+`source/character_names_dynamic_l_english.yml` (comment examples at lines 4–14)
+and `source/localization_commands_l_english.yml` (comment examples at lines 7
+and 60). These files contain the characters in comments but no corresponding
+active-value occurrence under the scanner's extraction rules.
+
+The active-value scan records two unmatched closing `]` characters on line 324
+of `source/general_tooltips_l_english.yml`, key
+`COUNTRY_TOOLTIP_RULER_AND_HEIR`. This is a lexical imbalance finding only.
+Neither the source YAML nor the scanner is changed to suppress it, and no claim
+is made about whether the EU5 parser accepts or rejects that line.
+
+### 12.3 Independent reproduction artifact
+
+The complete JSON output from the independent scan is preserved at
+[`evidence/eu5_localization_source_scan_f00d85d.json`](./evidence/eu5_localization_source_scan_f00d85d.json).
+
+- Size: 346,300 bytes
+- SHA-256: `49edda64870a83b2616decb853b2eadd9eb21d66cbc421913f012d073ff09e82`
+- Source commit/tree: `f00d85d3c54c3f138d0034020319c7b53dc58815` /
+  `e773aec22190b5e53a95ce136fb4d01e1f630e1b`
+- Scanner-changing commit: `fab5e6410c3115bdf7cc13a9317cdf96ad65f85e`
+- Scanner blob: `e210a6e3e4017759342e151feacbb4cafa5542be`
+- Environment: Python 3.14.2; Git 2.56.0; Linux 6.8.0-1073-azure x86_64
+- Reproduction command:
+
+```sh
+python3 tests/scan_grammar_evidence_v0_1.py > documentation/technical-integrity/evidence/eu5_localization_source_scan_f00d85d.json
+```
+
+The scanner verified the manifest source commit/tree and all 584 paths, byte
+sizes, and blob identities before producing this JSON. JSON output is lexical
+source evidence only; it does not establish parser or game-runtime conformance.

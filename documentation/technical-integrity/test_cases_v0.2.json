@@ -28,7 +28,7 @@
     "EVIDENCE_ONLY"
   ],
   "executable_category_exceptions": {
-    "DUPLICATE_KEY": "Duplicate-key fixtures execute a dedicated repeated-key parser assertion against input_sample; protected_tokens is not applicable."
+    "DUPLICATE_KEY": "Corpus validation checks repeated-key sample shape only; detector behavior is covered by separate tool behavior tests and no loading precedence is inferred."
   },
   "required_fields_v0_1": [
     "id",
@@ -763,7 +763,37 @@
       "ICON": 1,
       "KEY_STRUCTURE": 3,
       "QUOTE_STRUCTURE": 1
-    }
+    },
+    "test_level_counts": {
+      "STRING_LEVEL": {
+        "fixture_count": 34,
+        "executable_count": 29,
+        "evidence_only_count": 5
+      },
+      "TOKEN_LEVEL": {
+        "fixture_count": 15,
+        "executable_count": 12,
+        "evidence_only_count": 3
+      }
+    },
+    "test_purpose_level_counts": {
+      "CORPUS_VALIDATION": {
+        "STRING_LEVEL": 5,
+        "TOKEN_LEVEL": 3
+      },
+      "TOOL_BEHAVIOR_TEST": {
+        "STRING_LEVEL": 29,
+        "TOKEN_LEVEL": 12
+      }
+    },
+    "evidence_status_counts": {
+      "INHERITED_V0_1": 21,
+      "SOURCE_DERIVED": 22,
+      "SOURCE_DERIVED_SYNTHETIC_TARGET": 2,
+      "SOURCE_SCAN_NEGATIVE_UNVERIFIED": 3,
+      "SYNTHETIC_VALIDATOR_CASE": 1
+    },
+    "evidence_only_excluded_from_executable_pass_rates": 8
   },
   "baseline_reference": {
     "source_branch": "docs/technical-integrity-foundation-v0.1",
@@ -778,5 +808,469 @@
     "SOURCE_DERIVED_SYNTHETIC_TARGET",
     "SOURCE_INVARIANT_UNVERIFIED",
     "SYNTHETIC_VALIDATOR_CASE"
+  ],
+  "test_purposes": [
+    "CORPUS_VALIDATION",
+    "TOOL_BEHAVIOR_TEST"
+  ],
+  "test_levels": [
+    "TOKEN_LEVEL",
+    "STRING_LEVEL"
+  ],
+  "result_categories": [
+    "CORPUS_VALIDATION",
+    "TOOL_BEHAVIOR_TEST"
+  ],
+  "source_provenance": {
+    "manifest_id": "EU5VH-SOURCE-MANIFEST-001",
+    "source_commit": "f00d85d3c54c3f138d0034020319c7b53dc58815",
+    "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b"
+  },
+  "fixture_metadata": {
+    "SCOPE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "DOLLAR-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "DOLLAR-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "DOLLAR-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "FORMAT-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "NEWLINE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "NEWLINE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "NEWLINE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ICON-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ICON-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ICON-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ESCQUOTE-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ESCQUOTE-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "ESCQUOTE-003": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "KEY-001": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "KEY-002": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "KEY-003": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "ENC-001": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "ENC-002": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "DUP-001": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DUP-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "QUOTE-006": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "STRING_LEVEL"
+    },
+    "NL-001": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "NL-002": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "SCOPE-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "SCOPE-006": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "SCOPE-007": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "SCOPE-008": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DOLLAR-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DOLLAR-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "DOLLAR-006": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "FORMAT-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL"
+    },
+    "FORMAT-006": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-007": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "STRING_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "FORMAT-008": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL",
+      "format_structure_policy": "GENERIC_CLOSE_LIFO"
+    },
+    "ICON-004": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "ICON-005": {
+      "test_purpose": "TOOL_BEHAVIOR_TEST",
+      "test_level": "TOKEN_LEVEL"
+    },
+    "ICON-006": {
+      "test_purpose": "CORPUS_VALIDATION",
+      "test_level": "TOKEN_LEVEL"
+    }
+  },
+  "source_reference_records": [
+    {
+      "fixture_id": "KEY-001",
+      "display_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_debug_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "KEY-002",
+      "display_reference": "source/character_names_l_english.yml:7482; Abul'l-Hassan",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/character_names_l_english.yml",
+      "line_start": 7482,
+      "line_end": 7482
+    },
+    {
+      "fixture_id": "KEY-003",
+      "display_reference": "Full source scan; no key declaration matching key:0",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Full source scan; no key declaration matching key:0"
+    },
+    {
+      "fixture_id": "ENC-001",
+      "display_reference": "All source .yml files; no single-file exception observed",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "All source .yml files; no single-file exception observed"
+    },
+    {
+      "fixture_id": "ENC-002",
+      "display_reference": "Source scan found LF; 0 CRLF files",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Source scan found LF; 0 CRLF files"
+    },
+    {
+      "fixture_id": "DUP-001",
+      "display_reference": "Source-wide parser scan",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Source-wide parser scan"
+    },
+    {
+      "fixture_id": "DUP-002",
+      "display_reference": "No observed duplicate; duplicate finding is conservative",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "No observed duplicate; duplicate finding is conservative"
+    },
+    {
+      "fixture_id": "QUOTE-004",
+      "display_reference": "source/_achievements_l_english.yml:290",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 290,
+      "line_end": 290
+    },
+    {
+      "fixture_id": "QUOTE-005",
+      "display_reference": "source/_achievements_l_english.yml:280",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 280,
+      "line_end": 280
+    },
+    {
+      "fixture_id": "QUOTE-006",
+      "display_reference": "Source-wide split-line scan; 0 unterminated key-value quote lines",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "SOURCE_SCAN",
+      "claim": "Source-wide split-line scan; 0 unterminated key-value quote lines"
+    },
+    {
+      "fixture_id": "NL-001",
+      "display_reference": "source/_debug_l_english.yml:27",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_debug_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "NL-002",
+      "display_reference": "source/map_markers_l_english.yml:18",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/map_markers_l_english.yml",
+      "line_start": 18,
+      "line_end": 18
+    },
+    {
+      "fixture_id": "SCOPE-004",
+      "display_reference": "source/_achievements_l_english.yml:141; lion_of_the_north_tt",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 141,
+      "line_end": 141
+    },
+    {
+      "fixture_id": "SCOPE-005",
+      "display_reference": "source/_debug_l_english.yml:27; debug.0001.desc",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_debug_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "SCOPE-006",
+      "display_reference": "source/trade_orders_l_english.yml:306; TRADE_POLICIES_TARIFF_SLIDER_CURRENT_IMPORT_IN_MARKET_TT",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/trade_orders_l_english.yml",
+      "line_start": 306,
+      "line_end": 306
+    },
+    {
+      "fixture_id": "SCOPE-007",
+      "display_reference": "source/diplomacy_l_english.yml:869",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/diplomacy_l_english.yml",
+      "line_start": 869,
+      "line_end": 869
+    },
+    {
+      "fixture_id": "SCOPE-008",
+      "display_reference": "source/interfaces_l_english.yml:1251",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/interfaces_l_english.yml",
+      "line_start": 1251,
+      "line_end": 1251
+    },
+    {
+      "fixture_id": "DOLLAR-004",
+      "display_reference": "source/economy_l_english.yml:109",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 109,
+      "line_end": 109
+    },
+    {
+      "fixture_id": "DOLLAR-005",
+      "display_reference": "source/government_l_english.yml:514",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/government_l_english.yml",
+      "line_start": 514,
+      "line_end": 514
+    },
+    {
+      "fixture_id": "DOLLAR-006",
+      "display_reference": "source/effects_l_english.yml:2135",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/effects_l_english.yml",
+      "line_start": 2135,
+      "line_end": 2135
+    },
+    {
+      "fixture_id": "FORMAT-004",
+      "display_reference": "source/actions_l_english.yml:9",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 9,
+      "line_end": 9
+    },
+    {
+      "fixture_id": "FORMAT-005",
+      "display_reference": "source/_achievements_l_english.yml:27; ACHIEVEMENTS_EXPLANATION",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/_achievements_l_english.yml",
+      "line_start": 27,
+      "line_end": 27
+    },
+    {
+      "fixture_id": "FORMAT-006",
+      "display_reference": "source/economy_l_english.yml:113",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 113,
+      "line_end": 113
+    },
+    {
+      "fixture_id": "FORMAT-007",
+      "display_reference": "source/economy_l_english.yml:479",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 479,
+      "line_end": 479
+    },
+    {
+      "fixture_id": "FORMAT-008",
+      "display_reference": "source/actions_l_english.yml:9",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 9,
+      "line_end": 9
+    },
+    {
+      "fixture_id": "ICON-004",
+      "display_reference": "source/actions_l_english.yml:92",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 92,
+      "line_end": 92
+    },
+    {
+      "fixture_id": "ICON-005",
+      "display_reference": "source/actions_l_english.yml:92",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/actions_l_english.yml",
+      "line_start": 92,
+      "line_end": 92
+    },
+    {
+      "fixture_id": "ICON-006",
+      "display_reference": "source/economy_l_english.yml:156",
+      "review_status": "NOT_REVIEWED",
+      "reference_kind": "FILE_LINE",
+      "path": "source/economy_l_english.yml",
+      "line_start": 156,
+      "line_end": 156
+    }
   ]
 }

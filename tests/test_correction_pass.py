@@ -3,11 +3,12 @@
 
 from __future__ import annotations
 
-import copy
 import argparse
+import contextlib
 import importlib.util
+import io
 import json
-import shutil
+import re
 import subprocess
 import sys
 import tempfile
@@ -20,7 +21,6 @@ SCANNER_PATH = ROOT / "tests/scan_grammar_evidence_v0_1.py"
 VALIDATOR_PATH = ROOT / "tests/validate_corpus_v0_2.py"
 CORPUS_PATH = ROOT / "documentation/technical-integrity/test_cases_v0.2.json"
 MANIFEST_PATH = ROOT / "documentation/technical-integrity/EU5_V1.4.10_SOURCE_MANIFEST.json"
-BASELINE_PATH = ROOT / "tests/fixtures/test_cases_v0.1_baseline.json"
 
 
 def load_module(name: str, path: Path):
@@ -152,19 +152,9 @@ class CorrectionPassTests(unittest.TestCase):
             mutate(corpus)
             corpus_path = temp / "test_cases.json"
             corpus_path.write_text(json.dumps(corpus, ensure_ascii=False), encoding="utf-8")
-            script = VALIDATOR_PATH.read_text(encoding="utf-8")
-            temp_tests = temp / "tests"
-            temp_tests.mkdir(parents=True)
-            script_path = temp_tests / "validate.py"
-            script_path.write_text(script, encoding="utf-8")
-            temp_fixtures = temp / "tests/fixtures"
-            temp_fixtures.mkdir(parents=True)
-            shutil.copy(BASELINE_PATH, temp_fixtures / "test_cases_v0.1_baseline.json")
-            (temp / "documentation/technical-integrity").mkdir(parents=True)
-            shutil.copy(corpus_path, temp / "documentation/technical-integrity/test_cases_v0.2.json")
             result = subprocess.run(
-                [sys.executable, str(script_path)],
-                cwd=temp,
+                [sys.executable, str(VALIDATOR_PATH), "--corpus", str(corpus_path)],
+                cwd=ROOT,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 text=True,
@@ -212,7 +202,9 @@ class CorrectionPassTests(unittest.TestCase):
                 if case["id"] == "SCOPE-004":
                     case["assertion"] = ""
         result = self.assert_validator_rejects(mutate)
-        self.assertTrue(result.returncode != 0)
+        self.assertIn(
+            "executable assertion must be a non-empty string", result.stderr
+        )
 
     def test_neg_016_source_root_mismatch(self):
         with tempfile.TemporaryDirectory() as td:
@@ -249,6 +241,7 @@ class CorrectionPassTests(unittest.TestCase):
                     case["protected_tokens"] = ['\\"']
         result = self.assert_validator_rejects(mutate)
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn("quote structure", result.stderr.lower())
 
     def test_neg_019_extra_quote_after_close(self):
         def mutate(corpus):
@@ -258,6 +251,7 @@ class CorrectionPassTests(unittest.TestCase):
                     case["protected_tokens"] = ['\\"']
         result = self.assert_validator_rejects(mutate)
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn("quote structure", result.stderr.lower())
 
     def test_neg_020_multiple_quoted_values(self):
         def mutate(corpus):
@@ -267,6 +261,7 @@ class CorrectionPassTests(unittest.TestCase):
                     case["protected_tokens"] = ['\\"']
         result = self.assert_validator_rejects(mutate)
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn("quote structure", result.stderr.lower())
 
     def test_neg_021_prefix_before_opening_quote(self):
         def mutate(corpus):
@@ -296,6 +291,373 @@ class CorrectionPassTests(unittest.TestCase):
         self.assertEqual(even["unescaped_quote_count"], 4)
         self.assertTrue(even["has_extra_quote"])
 
+    def test_format_valid_nested_tags_accepted(self):
+        result = validator.analyze_format_structure(
+            "#G outer #italic inner#! outer#!"
+        )
+        self.assertTrue(result["valid"])
+        self.assertEqual(result["opening_count"], 2)
+        self.assertEqual(result["closing_count"], 2)
+        self.assertEqual(result["unclosed_tags"], [])
+
+    def test_format_incorrect_closing_order_rejected(self):
+        result = validator.analyze_format_structure("#!#G value")
+        self.assertFalse(result["valid"])
+        self.assertIn("CLOSING_MARKER_BEFORE_OPEN", result["issues"])
+        with self.assertRaisesRegex(
+            validator.ValidationError, "CLOSING_MARKER_BEFORE_OPEN"
+        ):
+            validator.require_valid_format_structure("#!#G value", "order-case")
+
+    def test_format_missing_closing_marker_rejected(self):
+        result = validator.analyze_format_structure("#G value")
+        self.assertFalse(result["valid"])
+        self.assertIn("MISSING_CLOSING_MARKER", result["issues"])
+        with self.assertRaisesRegex(
+            validator.ValidationError, "MISSING_CLOSING_MARKER"
+        ):
+            validator.require_valid_format_structure("#G value", "missing-case")
+
+    def test_format_excess_closing_marker_rejected(self):
+        result = validator.analyze_format_structure("#G value#!#!")
+        self.assertFalse(result["valid"])
+        self.assertIn("EXCESS_CLOSING_MARKER", result["issues"])
+        with self.assertRaisesRegex(
+            validator.ValidationError, "EXCESS_CLOSING_MARKER"
+        ):
+            validator.require_valid_format_structure("#G value#!#!", "excess-case")
+
+    def test_format_same_token_counts_invalid_order_rejected(self):
+        sample = "#!#G value#!#Y"
+        openings = len(re.findall(r"#(?:[A-Za-z][A-Za-z0-9_]*)(?::[^\s#!]+)?", sample))
+        closings = sample.count("#!")
+        result = validator.analyze_format_structure(sample)
+        self.assertEqual(openings, closings)
+        self.assertFalse(result["valid"])
+        self.assertIn("CLOSING_MARKER_BEFORE_OPEN", result["issues"])
+        self.assertIn("MISSING_CLOSING_MARKER", result["issues"])
+
+    def test_format_fixture_rejects_equal_counts_wrong_order(self):
+        case = {
+            "id": "FORMAT-REGRESSION-ORDER",
+            "category": "FORMAT_TAG",
+            "expected": "PASS",
+            "input_pair": "#G text#! -> #!#G text",
+            "protected_tokens": ["#G", "#!"],
+            "expected_token_differences": [],
+        }
+        with self.assertRaisesRegex(
+            validator.ValidationError, "target formatting structure is invalid"
+        ):
+            validator.validate_executable_tokens(case, is_v0_1=False)
+
+    def duplicate_registry(self, file_contents):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            source = root / "source"
+            source.mkdir()
+            paths = []
+            for name, text in file_contents.items():
+                path = source / name
+                path.write_bytes(b"\xef\xbb\xbf" + text.encode("utf-8"))
+                paths.append(path)
+            registry = scanner.build_duplicate_registry(paths, root)
+            snapshots = {path.name: path.read_text(encoding="utf-8-sig") for path in paths}
+            return registry, snapshots
+
+    def test_duplicate_detector_reports_within_file_duplicate(self):
+        registry, _ = self.duplicate_registry({
+            "one.yml": 'KEY: "first"\nKEY: "second"\n',
+        })
+        self.assertEqual(len(registry["intra_file"]), 1)
+        self.assertEqual(registry["intra_file"][0]["key"], "KEY")
+        self.assertEqual(registry["intra_file"][0]["occurrences"], 2)
+
+    def test_duplicate_detector_reports_cross_file_duplicate(self):
+        registry, _ = self.duplicate_registry({
+            "one.yml": 'KEY: "first"\n',
+            "two.yml": 'KEY: "second"\n',
+        })
+        self.assertEqual(len(registry["cross_file"]), 1)
+        self.assertEqual(registry["cross_file"][0]["key"], "KEY")
+        self.assertEqual(len(registry["cross_file"][0]["paths"]), 2)
+
+    def test_duplicate_detector_different_values_are_not_merged(self):
+        registry, snapshots = self.duplicate_registry({
+            "one.yml": 'KEY: "first"\nKEY: "second"\n',
+        })
+        self.assertEqual(registry["intra_file"][0]["occurrences"], 2)
+        self.assertIn('KEY: "first"', snapshots["one.yml"])
+        self.assertIn('KEY: "second"', snapshots["one.yml"])
+        self.assertNotIn("winner", registry["intra_file"][0])
+        self.assertNotIn("value", registry["intra_file"][0])
+
+    def test_duplicate_detector_normalizes_whitespace_and_version_marker(self):
+        registry, _ = self.duplicate_registry({
+            "one.yml": '  KEY  : "first"\nKEY:0 "second"\n',
+        })
+        self.assertEqual(len(registry["intra_file"]), 1)
+        self.assertEqual(registry["intra_file"][0]["key"], "KEY")
+        self.assertEqual(registry["intra_file"][0]["occurrences"], 2)
+
+    def test_duplicate_detector_ignores_comment_key_lookalikes(self):
+        registry, _ = self.duplicate_registry({
+            "one.yml": '# KEY: "comment"\n  #KEY: "also comment"\nKEY: "active"\n',
+        })
+        self.assertEqual(registry["intra_file"], [])
+        self.assertEqual(registry["cross_file"], [])
+
+    def test_duplicate_detector_reports_collisions_without_precedence(self):
+        registry, snapshots = self.duplicate_registry({
+            "one.yml": 'KEY: "first"\nKEY: "second"\n',
+        })
+        finding = registry["intra_file"][0]
+        self.assertEqual(finding, {
+            "key": "KEY",
+            "path": "source/one.yml",
+            "occurrences": 2,
+        })
+        self.assertEqual(snapshots["one.yml"].count("KEY:"), 2)
+        self.assertNotIn("first_value", finding)
+        self.assertNotIn("last_value", finding)
+
+    def test_report_separates_corpus_validation_from_tool_behavior(self):
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            report = validator.validate()
+        categories = report["result_categories"]
+        self.assertEqual(categories["CORPUS_VALIDATION"]["test_result"], "PASS")
+        self.assertEqual(categories["TOOL_BEHAVIOR_TEST"]["test_result"], "NOT_RUN")
+        self.assertTrue(
+            all(
+                fixture["test_result"] == "NOT_RUN"
+                for fixture in report["fixture_assessments"]
+            )
+        )
+        self.assertIn("evidence_status", report["fixture_assessments"][0])
+        self.assertIn("CORPUS_VALIDATION: PASS", output.getvalue())
+        self.assertIn("TOOL_BEHAVIOR_TEST: NOT_RUN", output.getvalue())
+
+    def test_evidence_only_fixtures_are_excluded_from_executable_counts(self):
+        with contextlib.redirect_stdout(io.StringIO()):
+            report = validator.validate()
+        coverage = report["fixture_coverage"]
+        self.assertEqual(
+            coverage["evidence_only_excluded_from_executable_pass_rates"], 8
+        )
+        self.assertEqual(
+            sum(
+                counts["evidence_only_count"]
+                for counts in coverage["by_test_level"].values()
+            ),
+            8,
+        )
+        evidence_only_rows = [
+            item
+            for item in report["fixture_assessments"]
+            if item["fixture_classification"] == "EVIDENCE_ONLY"
+        ]
+        self.assertEqual(len(evidence_only_rows), 8)
+        self.assertTrue(
+            all(item["test_result"] == "NOT_RUN" for item in evidence_only_rows)
+        )
+        self.assertTrue(all("evidence_status" in item for item in evidence_only_rows))
+        self.assertEqual(
+            sum(coverage["by_test_purpose_and_level"]["TOOL_BEHAVIOR_TEST"].values()),
+            41,
+        )
+
+    def test_token_and_string_level_coverage_remain_separate(self):
+        corpus = json.loads(CORPUS_PATH.read_text(encoding="utf-8"))
+        metadata = corpus["fixture_metadata"]
+        self.assertEqual(metadata["DOLLAR-004"]["test_level"], "TOKEN_LEVEL")
+        self.assertEqual(metadata["DOLLAR-001"]["test_level"], "STRING_LEVEL")
+        self.assertEqual(metadata["SCOPE-006"]["test_level"], "STRING_LEVEL")
+        self.assertEqual(metadata["ICON-004"]["test_level"], "TOKEN_LEVEL")
+        with contextlib.redirect_stdout(io.StringIO()):
+            report = validator.validate()
+        levels = report["fixture_coverage"]["by_test_level"]
+        self.assertEqual(levels["TOKEN_LEVEL"]["fixture_count"], 15)
+        self.assertEqual(levels["STRING_LEVEL"]["fixture_count"], 34)
+        self.assertEqual(sum(item["fixture_count"] for item in levels.values()), 49)
+
+    def source_manifest_rows(self):
+        manifest, _ = validator.read_json(MANIFEST_PATH)
+        return {row["path"]: row for row in manifest["files"]}
+
+    def valid_source_reference(self):
+        return {
+            "reference_kind": "FILE_LINE",
+            "path": "source/_achievements_l_english.yml",
+            "line_start": 290,
+            "line_end": 290,
+            "review_status": "NOT_REVIEWED",
+        }
+
+    def test_source_reference_missing_is_classified(self):
+        result = validator.validate_source_reference(None, self.source_manifest_rows())
+        self.assertEqual(result["status"], "MISSING_REFERENCE")
+
+    def test_source_reference_invalid_path_is_classified(self):
+        reference = self.valid_source_reference()
+        reference["path"] = "source/not_in_manifest.yml"
+        result = validator.validate_source_reference(
+            reference, self.source_manifest_rows()
+        )
+        self.assertEqual(result["status"], "INVALID_PATH")
+
+    def test_source_reference_unsupported_kind_is_classified(self):
+        reference = self.valid_source_reference()
+        reference["reference_kind"] = "RUNTIME_ASSERTION"
+        result = validator.validate_source_reference(
+            reference, self.source_manifest_rows()
+        )
+        self.assertEqual(result["status"], "UNSUPPORTED_REFERENCE_KIND")
+
+    def test_source_reference_content_mismatch_is_classified(self):
+        reference = self.valid_source_reference()
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            path = root / reference["path"]
+            path.parent.mkdir(parents=True)
+            path.write_bytes(b"\xef\xbb\xbfchanged: \"content\"\n")
+            result = validator.validate_source_reference(
+                reference, self.source_manifest_rows(), root
+            )
+        self.assertEqual(result["status"], "SOURCE_CONTENT_MISMATCH")
+
+    def test_source_reference_invalid_line_range_is_classified(self):
+        reference = self.valid_source_reference()
+        reference["line_end"] = 100000
+        result = validator.validate_source_reference(
+            reference, self.source_manifest_rows()
+        )
+        self.assertEqual(result["status"], "INVALID_LINE_RANGE")
+
+    def test_source_reference_retrieves_content_but_requires_semantic_review(self):
+        result = validator.validate_source_reference(
+            self.valid_source_reference(), self.source_manifest_rows()
+        )
+        self.assertEqual(
+            result["status"],
+            "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+        )
+        self.assertEqual(result["retrieved_line_count"], 1)
+        self.assertIn("ACHIEVEMENT_DESC", result["retrieved_content"])
+        self.assertEqual(len(result["retrieved_content_sha256"]), 64)
+
+    def test_source_reference_can_be_explicitly_manually_reviewed(self):
+        reference = self.valid_source_reference()
+        reference["review_status"] = "MANUAL_CONFIRMED"
+        reference["reviewer"] = "test reviewer"
+        reference["review_note"] = "Reviewed the source line against the fixture claim."
+        result = validator.validate_source_reference(
+            reference, self.source_manifest_rows()
+        )
+        self.assertEqual(
+            result["status"], "EXISTING_REFERENCE_MANUALLY_REVIEWED"
+        )
+
+    def test_source_reference_manual_flag_without_review_evidence_is_insufficient(self):
+        reference = self.valid_source_reference()
+        reference["review_status"] = "MANUAL_CONFIRMED"
+        result = validator.validate_source_reference(
+            reference, self.source_manifest_rows()
+        )
+        self.assertEqual(
+            result["status"],
+            "EXISTING_REFERENCE_WITH_INSUFFICIENT_SEMANTIC_SUPPORT",
+        )
+
+    def test_source_reference_missing_from_corpus_is_specific_failure(self):
+        def mutate(corpus):
+            corpus["source_reference_records"] = [
+                row
+                for row in corpus["source_reference_records"]
+                if row["fixture_id"] != "QUOTE-004"
+            ]
+
+        result = self.assert_validator_rejects(mutate)
+        self.assertIn("SOURCE_REFERENCE_MISSING_REFERENCE", result.stderr)
+
+    def test_source_reference_bad_path_is_specific_failure(self):
+        def mutate(corpus):
+            for row in corpus["source_reference_records"]:
+                if row["fixture_id"] == "QUOTE-004":
+                    row["path"] = "source/not_in_manifest.yml"
+
+        result = self.assert_validator_rejects(mutate)
+        self.assertIn("SOURCE_REFERENCE_INVALID_PATH", result.stderr)
+
+    def test_source_reference_bad_range_is_specific_failure(self):
+        def mutate(corpus):
+            for row in corpus["source_reference_records"]:
+                if row["fixture_id"] == "QUOTE-004":
+                    row["line_end"] = 100000
+
+        result = self.assert_validator_rejects(mutate)
+        self.assertIn("SOURCE_REFERENCE_INVALID_LINE_RANGE", result.stderr)
+
+    def test_source_manifest_identity_mismatch_is_specific_failure(self):
+        def mutate(corpus):
+            corpus["source_provenance"]["manifest_id"] = "wrong-manifest"
+
+        result = self.assert_validator_rejects(mutate)
+        self.assertIn("SOURCE_PROVENANCE_MISMATCH:manifest_id", result.stderr)
+
+    def test_source_commit_identity_mismatch_is_specific_failure(self):
+        def mutate(corpus):
+            corpus["source_provenance"]["source_commit"] = "0" * 40
+
+        result = self.assert_validator_rejects(mutate)
+        self.assertIn("SOURCE_PROVENANCE_MISMATCH:source_commit", result.stderr)
+
+    def test_raw_text_and_active_value_scope_are_reported_separately(self):
+        manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        scanner.verify_manifest(ROOT, MANIFEST_PATH)
+        raw_dollar_files = set()
+        active_dollar_files = set()
+        raw_bracket_files = set()
+        active_bracket_files = set()
+        raw_dollar_occurrences = 0
+        active_dollar_occurrences = 0
+        raw_bracket_pairs = 0
+        active_bracket_pairs = 0
+        for row in manifest["files"]:
+            path = ROOT / row["path"]
+            raw = path.read_bytes().decode("utf-8-sig")
+            if "$" in raw:
+                raw_dollar_files.add(row["path"])
+                raw_dollar_occurrences += len(scanner.DOLLAR_RE.findall(raw))
+            if "[" in raw or "]" in raw:
+                raw_bracket_files.add(row["path"])
+            for line in raw.splitlines():
+                raw_bracket_pairs += scanner.count_brackets(line)["matched_bracket_pairs"]
+
+            stats = scanner.scan_file(path, ROOT)["stats"]
+            if stats.get("dollar_placeholders", 0):
+                active_dollar_files.add(row["path"])
+                active_dollar_occurrences += stats["dollar_placeholders"]
+            if stats.get("matched_bracket_pairs", 0):
+                active_bracket_files.add(row["path"])
+                active_bracket_pairs += stats["matched_bracket_pairs"]
+
+        self.assertEqual((raw_dollar_occurrences, active_dollar_occurrences), (48128, 48025))
+        self.assertEqual((len(raw_dollar_files), len(active_dollar_files)), (382, 381))
+        self.assertEqual(
+            raw_dollar_files - active_dollar_files,
+            {"source/customizable_localization_l_english.yml"},
+        )
+        self.assertEqual((raw_bracket_pairs, active_bracket_pairs), (124184, 123742))
+        self.assertEqual((len(raw_bracket_files), len(active_bracket_files)), (475, 473))
+        self.assertEqual(
+            raw_bracket_files - active_bracket_files,
+            {
+                "source/character_names_dynamic_l_english.yml",
+                "source/localization_commands_l_english.yml",
+            },
+        )
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
@@ -304,60 +666,122 @@ if __name__ == "__main__":
     suite = unittest.defaultTestLoader.loadTestsFromTestCase(CorrectionPassTests)
     result = unittest.TextTestRunner(verbosity=2).run(suite)
 
+    with tempfile.TemporaryDirectory() as td:
+        validation_report_path = Path(td) / "corpus-validation.json"
+        corpus_process = subprocess.run(
+            [
+                sys.executable,
+                str(VALIDATOR_PATH),
+                "--json-out",
+                str(validation_report_path),
+            ],
+            cwd=ROOT,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            check=False,
+        )
+        corpus_report = (
+            json.loads(validation_report_path.read_text(encoding="utf-8"))
+            if validation_report_path.is_file()
+            else None
+        )
+
+    failures = {
+        test.id().rsplit(".", 1)[-1]
+        for test, _ in result.failures + result.errors
+    }
+    negative_names = {
+        test.id().rsplit(".", 1)[-1]
+        for test in unittest.defaultTestLoader.loadTestsFromTestCase(
+            CorrectionPassTests
+        )
+        if test.id().rsplit(".", 1)[-1].startswith("test_neg_")
+        or any(
+            marker in test.id().rsplit(".", 1)[-1]
+            for marker in (
+                "rejected",
+                "rejects",
+                "invalid_",
+                "bad_",
+                "missing_",
+                "mismatch",
+                "unsupported",
+            )
+        )
+        or test.id().rsplit(".", 1)[-1]
+        in {
+            "test_duplicate_detector_different_values_are_not_merged",
+            "test_duplicate_detector_normalizes_whitespace_and_version_marker",
+            "test_duplicate_detector_reports_collisions_without_precedence",
+            "test_duplicate_detector_reports_cross_file_duplicate",
+            "test_duplicate_detector_reports_within_file_duplicate",
+        }
+    }
+    tests = []
+    for test in unittest.defaultTestLoader.loadTestsFromTestCase(CorrectionPassTests):
+        name = test.id().rsplit(".", 1)[-1]
+        is_negative = name in negative_names
+        tests.append(
+            {
+                "id": (
+                    f"NEG-{int(name.removeprefix('test_neg_').split('_', 1)[0]):03d}"
+                    if name.startswith("test_neg_")
+                    else name.removeprefix("test_").upper()
+                ),
+                "test": name,
+                "test_purpose": "TOOL_BEHAVIOR_TEST",
+                "test_polarity": "NEGATIVE_INPUT" if is_negative else "POSITIVE_OR_CONTROL",
+                "test_result": "FAIL" if name in failures else "PASS",
+            }
+        )
+    positive_count = sum(
+        row["test_polarity"] == "POSITIVE_OR_CONTROL" for row in tests
+    )
+    negative_count = len(tests) - positive_count
+    tool_result = "PASS" if result.wasSuccessful() else "FAIL"
+    corpus_result = (
+        "PASS" if corpus_process.returncode == 0 else "FAIL"
+    )
+    report = {
+        "command": "python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json",
+        "result_categories": {
+            "CORPUS_VALIDATION": {
+                "test_result": corpus_result,
+                "exit_code": corpus_process.returncode,
+                "report": corpus_report,
+                "stdout": corpus_process.stdout if corpus_result != "PASS" else None,
+                "stderr": corpus_process.stderr if corpus_result != "PASS" else None,
+            },
+            "TOOL_BEHAVIOR_TEST": {
+                "test_result": tool_result,
+                "tests_run": result.testsRun,
+                "passed": result.testsRun - len(result.failures) - len(result.errors),
+                "failed": len(result.failures),
+                "errors": len(result.errors),
+                "positive_test_count": positive_count,
+                "negative_test_count": negative_count,
+            },
+        },
+        "test_results": tests,
+        "evidence_status": (
+            corpus_report["fixture_coverage"]["evidence_status_counts"]
+            if corpus_report
+            else {}
+        ),
+        "evidence_only_fixtures_excluded_from_tool_behavior_pass_rate": (
+            corpus_report["fixture_coverage"][
+                "evidence_only_excluded_from_executable_pass_rates"
+            ]
+            if corpus_report
+            else None
+        ),
+    }
     if args.json_out:
-        negative_ids = [f"NEG-{index:03d}" for index in range(1, 22)]
-        test_names = [
-            "test_neg_001_version_marker",
-            "test_neg_002_extra_manifest_file",
-            "test_neg_003_deleted_manifest_file",
-            "test_neg_004_sha1_change_same_size",
-            "test_neg_005_byte_size_change",
-            "test_neg_006_cross_file_duplicate",
-            "test_neg_007_intra_file_duplicate",
-            "test_neg_008_nested_unbalanced",
-            "test_neg_009_unmatched_close",
-            "test_neg_010_unmatched_open",
-            "test_neg_011_missing_protected_tokens",
-            "test_neg_012_empty_protected_tokens",
-            "test_neg_013_mutated_protected_token",
-            "test_neg_014_removed_protected_token",
-            "test_neg_015_executable_no_assertion",
-            "test_neg_016_source_root_mismatch",
-            "test_neg_017_extra_unescaped_pair_in_middle",
-            "test_neg_018_missing_closing_quote",
-            "test_neg_019_extra_quote_after_close",
-            "test_neg_020_multiple_quoted_values",
-            "test_neg_021_prefix_before_opening_quote",
-            "test_positive_exact_outer_quoted_value",
-            "test_positive_escaped_inner_quotes",
-            "test_quote_backslash_parity",
-        ]
-        failed_test_names = {
-            test.id().rsplit(".", 1)[-1]
-            for test, _ in result.failures + result.errors
-        }
-        report = {
-            "command": "python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json",
-            "exit_code": 0 if result.wasSuccessful() else 1,
-            "status": "PASS" if result.wasSuccessful() else "FAIL",
-            "tests": [
-                {
-                    "id": negative_ids[index],
-                    "test": test_name,
-                    "exit_code": 1 if test_name in failed_test_names else 0,
-                    "status": "FAIL" if test_name in failed_test_names else "PASS",
-                }
-                for index, test_name in enumerate(test_names[:21])
-            ],
-            "positive_tests": [
-                {
-                    "test": test_name,
-                    "exit_code": 1 if test_name in failed_test_names else 0,
-                    "status": "FAIL" if test_name in failed_test_names else "PASS",
-                }
-                for test_name in test_names[21:]
-            ],
-        }
         args.json_out.parent.mkdir(parents=True, exist_ok=True)
         args.json_out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    raise SystemExit(0 if result.wasSuccessful() else 1)
+    raise SystemExit(
+        0
+        if result.wasSuccessful() and corpus_process.returncode == 0
+        else 1
+    )
