@@ -1,27 +1,29 @@
 concept_id,term_id,english,vietnamese,domain,definition,usage_rule,alternatives,forbidden,source_keys,source_version,status
-POL_COUNTRY,POL_COUNTRY_001,Country,Quốc gia,political,,,,,,1.4.10,Draft
+POL_COUNTRY,POL_COUNTRY_001,Country,Quốc gia,political,,,,,game_concept_country,1.4.10,Draft
 POL_STATE,POL_STATE_001,State,,political,,No standalone game concept identified; descriptive usage only; pending context review.,,,,1.4.10,Pending Review
-POL_MONARCH,POL_MONARCH_001,Monarch,Quân vương,political,,Person holding monarchical office; distinguish from Monarchy.,,,,1.4.10,Draft
+POL_MONARCH,POL_MONARCH_001,Monarch,Quân vương,political,,Person holding monarchical office; distinguish from Monarchy.,,,,game_concept_monarch,1.4.10,Draft
 POL_MONARCHY,POL_MONARCHY_001,Monarchy,Chế độ quân chủ,political,,,,,,1.4.10,Draft
-POL_RULER,POL_RULER_001,Ruler,Người cai trị,political,,,,,,1.4.10,Draft
-POL_LEGITIMACY,POL_LEGITIMACY_001,Legitimacy,Chính danh,political,,,,,,1.4.10,Draft
-IDX_PRESTIGE,IDX_PRESTIGE_001,Prestige,Uy tín,indices,,,,,,1.4.10,Draft
-IDX_STABILITY,IDX_STABILITY_001,Stability,Ổn định,indices,,,,,,1.4.10,Draft
+POL_RULER,POL_RULER_001,Ruler,Người cai trị,political,,,,,game_concept_ruler,1.4.10,Draft
+POL_LEGITIMACY,POL_LEGITIMACY_001,Legitimacy,Chính danh,political,,,,,game_concept_legitimacy,1.4.10,Draft
+IDX_PRESTIGE,IDX_PRESTIGE_001,Prestige,Uy tín,indices,,,,,game_concept_prestige,1.4.10,Draft
+IDX_STABILITY,IDX_STABILITY_001,Stability,Ổn định,indices,,,,,game_concept_stability,1.4.10,Draft
 SOC_ESTATE,SOC_ESTATE_001,Estate,Đẳng cấp,society,Social-political estate; not property.,,,,,"1.4.10",Draft
 SOC_NOBILITY,SOC_NOBILITY_001,Nobility,Quý tộc,society,,,,,,1.4.10,Draft
 SOC_CLERGY,SOC_CLERGY_001,Clergy,Tăng lữ,society,,,,,,1.4.10,Draft
 SOC_BURGHERS,SOC_BURGHERS_001,Burghers,Thị dân,society,,,,,,1.4.10,Draft
 SOC_COMMONERS,SOC_COMMONERS_001,Commoners,,society,Displayed name of the Peasants Estate in source; Vietnamese rendering pending.,,,,peasants_estate,1.4.10,Pending Review
 POP_POPS,POP_POPS_001,Pops,Nhóm dân cư,population,A Pop is a group of people sharing pop type religion and culture.,,,,game_concept_pop,1.4.10,Draft
+POP_PEASANTS,POP_PEASANTS_001,Peasants,Nông dân,population,Pop Type label; distinct from the Peasants Estate displayed as Commoners.,,,,peasants,1.4.10,Draft
 POP_POPULATION,POP_POPULATION_001,Population,Dân số,population,,,,,,1.4.10,Draft
+DIP_SUBJECT,DIP_SUBJECT_001,Subject,Quốc gia phụ thuộc,diplomacy,Any Country subordinate to an Overlord; umbrella category.,,,,game_concept_subject,1.4.10,Draft
 DIP_VASSAL,DIP_VASSAL_001,Vassal,,diplomacy,No first-class concept confirmed in inspected game-concept file; review occurrences.,,,,1.4.10,Pending Review
 DIP_TRIBUTARY,DIP_TRIBUTARY_001,Tributary,,diplomacy,No first-class concept confirmed in inspected game-concept file; review occurrences.,,,,1.4.10,Pending Review
 DIP_PERSONAL_UNION,DIP_PERSONAL_UNION_001,Personal Union,Liên minh cá nhân,diplomacy,Mechanic definition requires further review.,,,,game_concept_personal_union,1.4.10,Pending Review
-DIP_ANNEXATION,DIP_ANNEXATION_001,Annexation,Sáp nhập,diplomacy,Distinguish from Integration if mechanics differ.,,,,,"1.4.10",Draft
-DIP_INTEGRATION,DIP_INTEGRATION_001,Integration,Hợp nhất,diplomacy,Provisional distinction from Annexation; verify source context.,,,,,"1.4.10",Draft
+DIP_ANNEXATION,DIP_ANNEXATION_001,Annexation,Sáp nhập,diplomacy,Overlord completely takes over a Subject.,,,,game_concept_annexation,1.4.10,Draft
+DIP_INTEGRATION,DIP_INTEGRATION_001,Integration,Hợp nhất,diplomacy,Administrative incorporation of a conquered Location into the owner's apparatus.,,,,game_concept_integration,1.4.10,Draft
 MIL_LEVY,MIL_LEVY_001,Levy,Quân trưng tập,military,Verify whether term means troops, the act, or an obligation.,,,,,"1.4.10",Draft
 MIL_STANDING_ARMY,MIL_STANDING_ARMY_001,Standing Army,Quân thường trực,military,Descriptive occurrence in manpower explanation; distinguish regular regiments and levies.,,,,,1.4.10,Pending Review
-GEO_LOCATION,GEO_LOCATION_001,Location,Địa điểm,geography,Verify whether this is a map location or a broader game entity.,,,,,"1.4.10",Draft
-GEO_PROVINCE,GEO_PROVINCE_001,Province,Tỉnh,geography,Verify hierarchy and game-specific meaning.,,,,,"1.4.10",Draft
-GEO_AREA,GEO_AREA_001,Area,Khu vực,geography,,,,,,1.4.10,Draft
+GEO_LOCATION,GEO_LOCATION_001,Location,Địa điểm,geography,Smallest land unit; part of a Province.,,,,game_concept_location,1.4.10,Draft
+GEO_PROVINCE,GEO_PROVINCE_001,Province,Tỉnh,geography,Group of Locations owned by the same Country.,,,,game_concept_province,1.4.10,Draft
+GEO_AREA,GEO_AREA_001,Area,Khu vực,geography,,,,,game_concept_area,1.4.10,Draft
 GEO_REGION,GEO_REGION_001,Region,Vùng,geography,Verify administrative/geographical hierarchy.,,,,,"1.4.10",Draft

@@ -28,6 +28,7 @@ This register records provisional translations only. Definitions and contextual 
 | Clergy | Tăng lữ | Draft | Estate/group context. |
 | Burghers | Thị dân | Draft | Estate/group context. |
 | Commoners | Chưa chốt | Pending Review | The Peasants Estate is labeled “Commoners” in the current source; translation requires a separate decision. |
+| Peasants (Pop Type) | Nông dân | Draft | Pop type in pops_l_english.yml; do not confuse with the Peasants Estate, whose displayed name is Commoners. |
 | Pops | Nhóm dân cư | Draft | A Pop is a group of people sharing pop type, religion, and culture; distinguish from total Population. |
 | Population | Dân số | Draft | Population quantity or demographic concept. |
 
@@ -41,8 +42,6 @@ This register records provisional translations only. Definitions and contextual 
 | Personal Union | Liên minh cá nhân | Pending Review | Concept label is present, but detailed mechanic and succession context have not yet been inspected. |
 | Annexation | Sáp nhập | Draft | Distinguish from Integration where the mechanics differ. |
 | Integration | Hợp nhất | Draft | Administrative incorporation of a conquered Location into its owner's apparatus; explicitly distinct from Annexation. Review Vietnamese wording before approval. |
-
-| Peasants (Pop Type) | Nông dân | Draft | Pop type in pops_l_english.yml; do not confuse with the Peasants Estate, whose displayed name is Commoners. |
 
 ## Military
 
