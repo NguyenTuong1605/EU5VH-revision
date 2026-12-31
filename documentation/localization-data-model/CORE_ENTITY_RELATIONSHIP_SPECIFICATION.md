@@ -25,7 +25,7 @@ The detailed conceptual model in EU5VH-DATA-001 v0.4 remains a related DRAFT pro
 - `Project` owns the project-level identity context, source locale, target locales, game builds, governance policy, and release context.
 - `Dataset` is a logical collection of snapshots and derived records. It may be used to scope an import, snapshot set, review, QA result, or export. Exact entity fields and cardinalities are unresolved.
 
-Until a later specification defines them, no required cardinality is invented. `LocalizationEntry` identity must include the Project context and may include an approved namespace or Dataset scope. A key is not globally unique. `GameBuild`, `FileSnapshot`, `Locale`, `Dataset`, and `Project` must remain distinguishable.
+Until a later specification defines them, no required cardinality is invented. `LocalizationEntry` identity must include the Project context. Dataset membership is collection/provenance scope by default and is not an identity component; it may become part of identity only through an explicit, approved identity policy supported by namespace and collision evidence. A key is not globally unique. `GameBuild`, `FileSnapshot`, `Locale`, `Dataset`, and `Project` must remain distinguishable.
 
 ### 2.1 Source and technical structure
 
@@ -126,7 +126,9 @@ Concept 1 ── * Term
 TranslationRevision 1 ── * TermBinding
 Term 1 ── * TermBinding
 
-EvidenceRecord * ── * EvidenceLink * ── * subjects/claims/decisions/findings
+EvidenceRecord 1 ── * EvidenceLink
+EvidenceLink * ── 1 exact Subject / revision / policy
+EvidenceLink * ── 1 exact Claim / observation / finding / decision
 ReviewDecision * ── 1 exact reviewed revision
 QARun 1 ── * QAResult
 ExportPolicy 1 ── * ExportManifest
@@ -137,12 +139,12 @@ This diagram expresses conceptual cardinalities. It does not mandate a relationa
 
 ### 4.1 EvidenceLink
 
-The evidence relationship is a logical typed link, not a physical join-table requirement and not a second evidence entity.
+The evidence relationship is a logical typed link, not a physical join-table requirement and not a second evidence entity. Each `EvidenceLink` identifies exactly one `EvidenceRecord`, one exact subject, and one claim, observation, finding, or decision. A subject or evidence record may participate in multiple links; a single link must not ambiguously bundle multiple subjects or claims.
 
 An `EvidenceLink` must identify at least:
 
 - the exact `EvidenceRecord`;
-- the subject type;
+- exactly one subject type and exact subject identity;
 - the exact subject identity and, where applicable, immutable revision or policy version;
 - the claim, observation, finding, or decision supported;
 - the relationship scope and boundaries;
@@ -256,4 +258,5 @@ Earlier conceptual discussion used broader labels such as “LocalizationUnit”
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial core entity and relationship specification. |
+| 0.1 | 2026-12-31 | DRAFT | Final semantic correction: made EvidenceLink cardinality explicit and aligned Dataset membership with the Project-level identity rule. |
 | 0.1 | 2026-12-31 | DRAFT | Added Project/Dataset context, explicit EvidenceLink traceability, strict derived-revision ownership, N01–N15 relationship rules, and strengthened acceptance criteria. |
