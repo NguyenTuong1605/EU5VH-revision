@@ -25,3 +25,13 @@ All entries are chronological. Do not rewrite history to conceal earlier termino
 - No game localization files were modified.
 
 - Corrected the register layout and aligned Personal Union to Pending Review because its concept label was found but its detailed mechanics were not validated.
+
+## 2026-12-31 — Project Owner decision: Nation / historical_homeland
+
+- Approved the Vietnamese rendering **“Đất nước”** for the `Nation` sense referring to a political community understood through shared history, territory, and homeland.
+- Scope is sense-specific and context-conditioned; this is not a global approval of the English lexeme `Nation`.
+- `Country` remains **“Quốc gia”** for the political/diplomatic game entity. `Nation` in game-mechanic contexts may still require “Quốc gia”; ethnic/cultural community remains a separate Draft candidate “Dân tộc”.
+- Added the `historical_homeland` sense to `scripts/glossary/senses.tsv`.
+- Did not modify `annotations.tsv`: the existing eight Nation annotations are broad `polity_prose` judgments and have not been individually reclassified to `historical_homeland`. No occurrence-level TermBinding is claimed.
+- No `.yml`, source data, schema, PR #5, PR #3, or Foundation schema was changed. PR #6 remains Draft and unmerged.
+- Full decision record: `TERM_DECISION_REGISTER.md`.
