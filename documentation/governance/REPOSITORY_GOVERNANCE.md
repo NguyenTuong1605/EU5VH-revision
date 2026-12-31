@@ -79,7 +79,7 @@ Every governance-controlled document or significant work item must carry a clear
 |---|---|---|
 | Idea | An option or problem statement; not yet a committed proposal | Analyze or discard |
 | Draft | A prepared proposal that is open to revision | Review |
-| Pending Review | Submitted for review; decision not yet recorded | Review and request changes |
+| Pending | Submitted for review; decision not yet recorded | Review and request changes |
 | Approved | Explicitly accepted by the Project Owner | May be commissioned or used as an authoritative requirement |
 | Commissioned | An approved, bounded task has been authorized for execution | Implement within scope |
 | Implemented | The authorized work has been completed and submitted | Validate and review |
@@ -122,7 +122,7 @@ A branch should represent one coherent review scope. Do not combine unrelated go
 
 ### 4.3 Base branch and dependencies
 
-- New independent work should branch from the latest `main).
+- New independent work should branch from the latest `main`.
 - A dependent change may target another work branch only when the dependency is explicit and documented.
 - Pull requests stacked on another branch must identify that base and be retargeted to `main` after the dependency is integrated.
 - Do not silently rebase or retarget another contributor's branch in a way that changes its review scope.
@@ -182,7 +182,7 @@ These are high-risk production assets.
 
 - The glossary is governed data, not an informal word list.
 - Each term decision should have a concept definition, domain, usage rule, alternatives/forbidden forms where relevant, evidence, and status.
-- Draft and Pending Review entries must not be treated as binding translations.
+- Draft and Pending entries must not be treated as binding translations.
 - Changes to Approved terminology require a recorded rationale and impact assessment across affected keys/files.
 
 ### 7.3 Technical specifications, corpus, and architecture
