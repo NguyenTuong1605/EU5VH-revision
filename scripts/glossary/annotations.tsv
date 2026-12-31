@@ -1,0 +1,743 @@
+# DRAFT - NOT APPROVED. Hand judgements for EU5VH Glossary Evidence Pass 2.
+term	key	sense_id	evidence_type	confidence	note
+Country	game_concept_country	polity	Direct	Cao	
+Country	game_concept_country_desc	polity	Direct	Cao	
+Country	anti_piracy_agreement_relation_desc	polity	Contextual	Cao	
+Country	sc_swiss_culture_and_geography_tt	polity	Contextual	Cao	
+Country	NOT_FIRST_IS_REAL_COUNTRY_TRIGGER	polity	Contextual	Cao	
+Country	flavor_dan.1100.desc	polity	Contextual	Cao	
+Country	eng_royal_society_decision.desc.entry	polity	Contextual	Cao	
+Nation	game_concept_nation	polity_prose	Contextual	Trung bình	
+Nation	ai_cautious_desc	polity_prose	Contextual	Trung bình	
+Nation	OTHER_PERFORMS_create_allied_pirate_nation_ACTION_TITLE	polity_prose	Contextual	Trung bình	
+Nation	flavor_plc.1003.desc	polity_prose	Contextual	Trung bình	
+Nation	diplomatic_status_warning_tooltip	polity_prose	Contextual	Trung bình	
+Nation	flavor_oma.10.desc	polity_prose	Contextual	Trung bình	
+Nation	societal_values.807.desc	polity_prose	Contextual	Trung bình	
+Nation	republicanism_policy_desc	polity_prose	Contextual	Trung bình	
+State	hook_and_cod_wars.100.desc.e	polity	Contextual	Trung bình	
+State	flavor_tim.9.desc	polity	Contextual	Trung bình	
+State	flavor_chi.54.desc	polity	Contextual	Trung bình	
+State	flavor_hab.2500.desc	polity	Contextual	Trung bình	
+State	flavor_cas.1101.desc	polity	Contextual	Trung bình	
+State	decline_of_mali.14.b	polity	Contextual	Trung bình	
+State	flavor_mfa.4.desc	polity	Contextual	Trung bình	
+State	qa_debug.10.d	polity	Contextual	Trung bình	
+State	flavor_brapru_teu.4.desc	polity	Contextual	Trung bình	
+State	game_concept_integration_desc	apparatus	Contextual	Trung bình	
+State	nobles_estate_desc	apparatus	Contextual	Trung bình	
+State	flavor_swe.60.desc	apparatus	Contextual	Trung bình	
+State	most_holy_synod_policy_desc	apparatus	Contextual	Trung bình	
+State	flavor_tur.124.historical_info	apparatus	Contextual	Trung bình	
+State	fra_taille_tax_decision.historical_info	apparatus	Contextual	Trung bình	
+State	flavor_cas.2602.historical_info	apparatus	Contextual	Trung bình	
+State	flavor_fra.2034.desc_royalist	apparatus	Contextual	Trung bình	
+State	cartographic_survey_expedition_historical_info	apparatus	Contextual	Trung bình	
+State	election.1.desc.junior	apparatus	Contextual	Trung bình	
+State	catholic_flavor.3.desc	condition	Contextual	Cao	
+State	standardized_relazioni_reform_desc	condition	Contextual	Cao	
+State	flavor_pap_holy_league.7.historical_info	compound	Contextual	Cao	
+State	cape_route_to_india_events.16.historical_info	compound	Contextual	Cao	
+State	hre.15.desc	compound	Contextual	Cao	
+State	adapt_religion_for_ruler	compound	Contextual	Cao	
+Ruler	game_concept_ruler	office	Direct	Cao	
+Ruler	game_concept_ruler_desc	office	Direct	Cao	
+Ruler	republic_desc	office	Direct	Cao	
+Ruler	theocracy_desc	office	Direct	Cao	
+Ruler	flavor_sco.106.a.entry	office	Contextual	Cao	
+Ruler	break_subject_union_desc	office	Contextual	Cao	
+Ruler	flavor_ach.14.desc	office	Contextual	Cao	
+Ruler	flavor_tim_governor.1.title	office	Contextual	Cao	
+Ruler	offer_support_heir_desc_to_unknown	office	Contextual	Cao	
+Ruler	hook_and_cod_wars.100.desc.a	office	Contextual	Cao	
+Ruler	flavor_nav.50.historical_info	office	Contextual	Cao	
+Monarch	game_concept_monarch	office	Structural	Cao	
+Monarch	monarchy_desc	office	Structural	Cao	
+Monarch	royal_court_desc	office	Contextual	Trung bình	
+Monarch	six_livres_policy_desc	office	Contextual	Trung bình	
+Monarch	union_economic_law_desc	office	Contextual	Trung bình	
+Monarch	flavor_nav.20.historical_info	office	Contextual	Trung bình	
+Monarch	flavor_eng.92.desc	office	Contextual	Trung bình	
+Monarch	STATIC_MODIFIER_NAME_BYZ_out_of_monarchs_favor	office	Contextual	Trung bình	
+Monarch	flavor_zmw.1100.historical_info	office	Contextual	Trung bình	
+Monarch	flavor_eng.207.title	office	Contextual	Trung bình	
+Monarchy	monarchy	government_type	Direct	Cao	
+Monarchy	monarchy_desc	government_type	Direct	Cao	
+Monarchy	rot_reform_into_monarchy	government_type	Contextual	Cao	
+Monarchy	authoritarianism_policy_desc	government_type	Contextual	Cao	
+Monarchy	separation_of_powers_desc	government_type	Contextual	Cao	
+Monarchy	flavor_hab.69.historical_info	named_realm	Contextual	Trung bình	
+Monarchy	flavor_hun.270.desc	named_realm	Contextual	Trung bình	
+Monarchy	spa_visigothic_inheritance_desc	named_realm	Contextual	Trung bình	
+Monarchy	flavor_eng.14.historical_info	named_realm	Contextual	Trung bình	
+Monarchy	flavor_cas.137.historical_info	named_realm	Contextual	Trung bình	
+Monarchy	french_centralized_monarchy	named_realm	Contextual	Trung bình	
+King	flavor_hab.2300.historical_info	title	Contextual	Cao	
+King	eng_austere_monastic_life_decision.historical_info	title	Contextual	Cao	
+King	flavor_nap.231.desc	title	Contextual	Cao	
+King	flavor_por.29.historical_info	title	Contextual	Cao	
+King	flavor_cas.19.historical_info	title	Contextual	Cao	
+King	flavor_ayu.9.historical_info	title	Contextual	Cao	
+King	fuero_real_town_rights_desc	title	Contextual	Cao	
+King	flavor_eng.134.historical_info	title	Contextual	Cao	
+King	flavor_bos.3.title	title	Contextual	Cao	
+King	tallinn_desc	title	Contextual	Cao	
+Subject	game_concept_subject	dependency	Direct	Cao	
+Subject	game_concept_subject_desc	dependency	Direct	Cao	
+Subject	vassal_desc	dependency	Direct	Cao	
+Subject	fiefdom_desc	dependency	Direct	Cao	
+Subject	march_desc	dependency	Direct	Cao	
+Subject	colonial_nation_desc	dependency	Direct	Cao	
+Subject	WE_PERFORM_demand_silver_tribute_ACTION_SETUP	dependency	Contextual	Cao	
+Subject	theocracy_subject_cannot_convert_tt	dependency	Contextual	Cao	
+Subject	NOT_THIRD_NUM_LOCATIONS_OWNED_OR_OWNED_BY_SUBJECTS_OR_BELOW_TRIGGER	dependency	Contextual	Cao	
+Subject	RIVALS_DIFFERENT_SUBJECT_STATUS_SELF	dependency	Contextual	Cao	
+Subject	CUSTOM_SEARCH_FILTER_DIPLO_SUBJECT_CAT_DESC	dependency	Contextual	Cao	
+Subject	NO_POSSIBLE_R_SUBJECT_TYPES	dependency	Contextual	Cao	
+Subject	game_concept_non_sovereign_subject	dependency	Contextual	Cao	
+Subject	flavor_cas.2606.desc	dependency	Contextual	Cao	
+Subject	STATIC_MODIFIER_DESC_subject_territory_connectivity	dependency	Contextual	Cao	
+Subject	hint_has_disloyal_subjects_hint_text_1	dependency	Contextual	Cao	
+Subject	diplomatic_status_receiving_appanage_grant_admin_autonomy_tooltip	dependency	Contextual	Cao	
+Subject	flavor_tur.145.desc	people	Contextual	Trung bình	
+Subject	flavor_luc.1001.b	people	Contextual	Trung bình	
+Subject	zabt_system_policy_desc	people	Contextual	Trung bình	
+Subject	flavor_chi.57.desc	people	Contextual	Trung bình	
+Subject	STATIC_MODIFIER_DESC_printing_boom	topic	Contextual	Cao	
+Subject	sinicization_disaster.2.desc	topic	Contextual	Cao	
+Subject	flavor_glh.3.desc_direct_appeal_to_khan	liable	Contextual	Cao	
+Vassal	vassal	subject_type	Direct	Cao	
+Vassal	vassal_desc	subject_type	Direct	Cao	
+Vassal	tributary_desc	subject_type	Contextual	Cao	
+Vassal	OFFER_vassalTITLE	subject_type	Contextual	Cao	
+Vassal	CANCEL_vassal_DESC	subject_type	Contextual	Cao	
+Vassal	flavor_sale_of_lusatia.1102.desc	subject_type	Contextual	Cao	
+Vassal	subject_interaction_events.18.desc	subject_type	Contextual	Cao	
+Vassal	subject_interaction_events.15.title	subject_type	Contextual	Cao	
+Vassal	mission_improve_relations_with_vassal_desc	subject_type	Contextual	Cao	
+Vassal	rus_paid_vassal_tribute	subject_type	Contextual	Cao	
+Vassal	cancel_guarantee_vassal_independence_happened_title	subject_type	Contextual	Cao	
+Vassal	societal_values.1803.title	subject_type	Contextual	Cao	
+Vassal	societal_values.1809.desc	subject_type	Contextual	Cao	
+Vassal	samanta_desc	subject_type	Contextual	Cao	
+Vassal	maha_samanta_desc	subject_type	Contextual	Cao	
+Vassal	flavor_liv.1.desc	feudal_prose	Contextual	Trung bình	
+Vassal	flavor_ath.6.desc	feudal_prose	Contextual	Trung bình	
+Vassal	assizes_of_romania_policy_desc	feudal_prose	Contextual	Trung bình	
+Vassal	ask_shugo_system_desc	feudal_prose	Contextual	Trung bình	
+Vassal	otm_christian_conversion_desc	feudal_prose	Contextual	Trung bình	
+Vassal	flavor_ara.201.desc	feudal_prose	Contextual	Trung bình	
+Vassal	flavor_kor.1.desc	feudal_prose	Contextual	Trung bình	
+Tributary	tributary	subject_type	Direct	Cao	
+Tributary	tributary_desc	subject_type	Direct	Cao	
+Tributary	tributary_overlord_opinion	subject_type	Contextual	Cao	
+Tributary	flavor_mos.9.desc	subject_type	Contextual	Cao	
+Tributary	trust_declined_tribute_offer	subject_type	Contextual	Cao	
+Tributary	treasure_fleet_expedition_outcome_overview	subject_type	Contextual	Cao	
+Tributary	flavor_cas.2500.historical_info	subject_type	Contextual	Cao	
+Tributary	gra_banu_nasr_desc	subject_type	Contextual	Cao	
+Tributary	STATIC_MODIFIER_NAME_chi_supporting_tributary_system	subject_type	Contextual	Cao	
+Tributary	sinicization_disaster.7.title	subject_type	Contextual	Cao	
+Tributary	subject_income_revolutions_advance_desc	cống_attr	Contextual	Trung bình	
+Tributary	flavor_kor.36.desc	cống_attr	Contextual	Trung bình	
+Tributary	flavor_chi.109.title	cống_attr	Contextual	Trung bình	
+Tributary	monument_dar_al_makhzen_desc	cống_attr	Contextual	Trung bình	
+Tributary	central_african_group_desc	river	Contextual	Cao	
+Overlord	game_concept_overlord	superior	Direct	Cao	
+Overlord	game_concept_overlord_desc	superior	Direct	Cao	
+Overlord	diplomatic_status_receiving_agitate_for_liberty_tooltip	superior	Contextual	Cao	
+Overlord	subject_pays_pradhana_maha_samanta	superior	Contextual	Cao	
+Overlord	manufacturing_center_desc	superior	Contextual	Cao	
+Overlord	MODIFIER_TYPE_NAME_loyalty_to_overlord	superior	Contextual	Cao	
+Overlord	fiefdom_desc	superior	Contextual	Cao	
+Overlord	offer_agitate_for_liberty_desc	superior	Contextual	Cao	
+Overlord	ACTION_merge_colonies_PERFORMED_ON_US_SETUP	superior	Contextual	Cao	
+Personal Union	game_concept_personal_union	shared_ruler	Structural	Trung bình	Không có _desc riêng cho Personal Union.
+Personal Union	game_concept_personal_unions	shared_ruler	Structural	Trung bình	Không có _desc riêng cho Personal Union.
+Personal Union	POL_accept_betrothal	shared_ruler	Contextual	Cao	
+Personal Union	flavor_nap.301.desc	shared_ruler	Contextual	Cao	
+Personal Union	flavor_brapru.1803.desc	shared_ruler	Contextual	Cao	
+Personal Union	PEACE_TREATY_UNION	shared_ruler	Contextual	Cao	
+Personal Union	dau_sale_of_viennois_tt	shared_ruler	Contextual	Cao	
+Personal Union	flavor_iberian_union.2.desc	shared_ruler	Contextual	Cao	
+Personal Union	PEACE_TREATY_BLOCKED_NO_UNION_CB	shared_ruler	Contextual	Cao	
+Personal Union	POL_accept_marriage	shared_ruler	Contextual	Cao	
+Personal Union	turmoil_in_brandenburg.1102.desc	shared_ruler	Contextual	Cao	
+Personal Union	NOR_scenario_desc	shared_ruler	Contextual	Cao	
+Personal Union	pol_privilege_of_koszyce_decision.historical_info	shared_ruler	Contextual	Cao	
+Personal Union	flavor_fra.2104.desc	shared_ruler	Contextual	Cao	
+Personal Union	flavor_plc.18.historical_info	shared_ruler	Contextual	Cao	
+Annexation	game_concept_annexation	absorb_subject	Direct	Cao	
+Annexation	game_concept_annexation_desc	absorb_subject	Direct	Cao	
+Annexation	ORG_CANT_ANNEX	absorb_subject	Contextual	Cao	
+Annexation	diplomatic_status_annex_target_tooltip	absorb_subject	Contextual	Cao	
+Annexation	ANNEX_SPEED_CONTRIBUTION_TT_INTERNATIONAL_ORGANIZATION	absorb_subject	Contextual	Cao	
+Annexation	ANNEX_TARGET_CIVIL_WAR_PENALTY	absorb_subject	Contextual	Cao	
+Annexation	monthly_events_about_annexation_tt	absorb_subject	Contextual	Cao	
+Annexation	diplomatic_status_annex_tooltip	absorb_subject	Contextual	Cao	
+Annexation	AUTOMATE_DIPLO_ANNEX_SUBJECTS_TOOLTIP	absorb_subject	Contextual	Cao	
+Annexation	frustrate_annexation	absorb_subject	Contextual	Cao	
+Annexation	dlh_demand_annexation_of_other_bengali_subjects_tt	absorb_subject	Contextual	Cao	
+Annexation	rtr_annex_all_loyalists_at	absorb_subject	Contextual	Cao	
+Annexation	maha_samanta_desc	absorb_subject	Contextual	Cao	
+Annexation	horde_civil_war.4.desc	territorial	Contextual	Trung bình	
+Annexation	rtr_get_annexed_tt	territorial	Contextual	Trung bình	
+Annexation	flavor_ven.69.historical_info	territorial	Contextual	Trung bình	
+Annexation	devotion_events.8.desc	territorial	Contextual	Trung bình	
+Annexation	flavor_gra.19.desc	territorial	Contextual	Trung bình	
+Annexation	rtr_demand_complete_annexation_desc	territorial	Contextual	Trung bình	
+Integration	game_concept_integration	location_status	Direct	Cao	
+Integration	game_concept_integration_desc	location_status	Direct	Cao	
+Integration	game_concept_integration_status_list	location_status	Direct	Cao	
+Integration	oma_zanzibar_integration	location_status	Contextual	Trung bình	
+Integration	qa_debug.27.title	location_status	Contextual	Trung bình	
+Integration	qa_debug.27.desc	location_status	Contextual	Trung bình	
+Integration	diplomatic_annex.1.desc	annex_prose	Contextual	Trung bình	
+Integration	flavor_fra.1102.desc	annex_prose	Contextual	Trung bình	
+Integration	flavor_fra.1102.title	annex_prose	Contextual	Trung bình	
+Integration	rtr_demand_complete_annexation_desc	annex_prose	Contextual	Trung bình	
+Integration	flavor_dan.1200.slv.tt	annex_prose	Contextual	Trung bình	
+Integration	STATIC_MODIFIER_NAME_dan_integrating_scania	annex_prose	Contextual	Trung bình	
+Integration	kgs_sahel_sudan_trade	general	Contextual	Trung bình	
+Integration	par_the_opera_obsession_desc	general	Contextual	Trung bình	
+Integration	kbo_pop_promote_action_action	general	Contextual	Trung bình	
+Integration	PERFORM_add_bureaucracy_action_ACTION_TITLE	general	Contextual	Trung bình	
+Integration	personality_events.14.desc	general	Contextual	Trung bình	
+Integration	flavor_vij.1.desc	general	Contextual	Trung bình	
+Integration	societal_values.2322.title	general	Contextual	Trung bình	
+Location	game_concept_location	map_unit	Direct	Cao	
+Location	game_concept_location_desc	map_unit	Direct	Cao	
+Province	game_concept_province	map_unit	Direct	Cao	
+Province	game_concept_province_desc	map_unit	Direct	Cao	
+Area	game_concept_area	map_unit	Direct	Cao	
+Area	game_concept_area_desc	map_unit	Direct	Cao	
+Region	game_concept_region	map_unit	Direct	Cao	
+Region	game_concept_region_desc	map_unit	Direct	Cao	
+Location	FOREIGN_PROVINCES_REST	map_unit	Contextual	Cao	
+Location	search_filter_location_has_no_town_rights_desc	map_unit	Contextual	Cao	
+Location	NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER	map_unit	Contextual	Cao	
+Location	WAR_GOAL_ALLOWED_LOCATIONS_ALLOWED	map_unit	Contextual	Cao	
+Location	game_concept_province_desc	map_unit	Contextual	Cao	
+Location	THIRD_HAS_ANY_RGO_OF_GOODS_METHOD_TRIGGER	map_unit	Contextual	Cao	
+Location	BUILD_BUILDING	map_unit	Contextual	Cao	
+Location	BUILD_COST_BREAKDOWNS_DET	map_unit	Contextual	Cao	
+Location	OTHER_PERFORMS_fortify_key_location_ACTION_LOG	map_unit	Contextual	Cao	
+Location	flavor_cas.1500.desc	generic	Contextual	Trung bình	
+Location	plantation_buildings_advance_desc	generic	Contextual	Trung bình	
+Location	htk_clan_spread_desc	generic	Contextual	Trung bình	
+Province	shugo_province_name	map_unit	Contextual	Cao	
+Province	game_concept_buying_food_desc	map_unit	Contextual	Cao	
+Province	mission_food_investment_tip	map_unit	Contextual	Cao	
+Province	aclla_distribution_desc_specific	map_unit	Contextual	Cao	
+Province	province_food_percentage	map_unit	Contextual	Cao	
+Province	industrialization_events.12.desc	map_unit	Contextual	Cao	
+Province	flavor_eng.240.desc_industrial_region	map_unit	Contextual	Cao	
+Province	colonial_charter.1.desc	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	game_concept_horde_unity_desc	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	centralized_bureaucracy_policy_desc	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	flavor_swe.29.historical_info	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	exploration_monthly.1.desc	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Area	PEACE_TREATY_SELECT_AREA	map_unit	Contextual	Cao	
+Area	GREAT_POWER_AREA_BREAKDOWN_HEADER	map_unit	Contextual	Cao	
+Area	flavor_ven_tur_conflict.1100.entry	map_unit	Contextual	Cao	
+Area	game_concept_industry_promotion_desc	map_unit	Contextual	Cao	
+Area	lutheranism_events.10.desc	generic	Contextual	Trung bình	
+Area	flavor_sco.7.desc	generic	Contextual	Trung bình	
+Area	flavor_gen_tun.2.desc	generic	Contextual	Trung bình	
+Area	flavor_eng.181.historical_info	generic	Contextual	Trung bình	
+Area	MAPMODE_VICTORY_CARDS	generic	Contextual	Trung bình	
+Area	qa_debug.8.desc	generic	Contextual	Trung bình	
+Region	qa_debug.8.desc	map_unit	Contextual	Trung bình	
+Region	flavor_swe.57.desc	generic	Contextual	Trung bình	
+Region	STATIC_MODIFIER_DESC_gujarat_cotton_base	generic	Contextual	Trung bình	
+Region	delhi_situation.4.desc	generic	Contextual	Trung bình	
+Region	vivaro_alpine_drailles_desc	generic	Contextual	Trung bình	
+Region	permic_group_desc	generic	Contextual	Trung bình	
+Region	delhi_situation.10.desc	generic	Contextual	Trung bình	
+Region	flavor_mei.180.b	generic	Contextual	Trung bình	
+Region	generic_colonize_explore_BUTTON_DETAILS	generic	Contextual	Trung bình	
+Pop	game_concept_pop	pop_group	Direct	Cao	
+Pop	game_concept_pop_desc	pop_group	Direct	Cao	
+Pop	RIVALS_NO_POP_COUNTRIES	pop_group	Contextual	Cao	
+Pop	game_pop_needs_breakdown_struct	pop_group	Contextual	Cao	
+Pop	expel_people_action_progress_tooltip	pop_group	Contextual	Cao	
+Pop	game_concept_political_power_desc	pop_group	Contextual	Cao	
+Pop	religion_population_in_country_greater_than	pop_group	Contextual	Cao	
+Pop	NOT_THIRD_CULTURE_POPULATION_TRIGGER	pop_group	Contextual	Cao	
+Pop	flavor_hun.360.b.tt	pop_group	Contextual	Cao	
+Pop	MODIFIER_TYPE_NAME_local_pop_assimilation_speed	pop_group	Contextual	Cao	
+Pop	POPCOUNT	pop_group	Contextual	Cao	
+Pop	every_pop_25_satisfaction_gain_tt	pop_group	Contextual	Cao	
+Population	game_concept_population	total	Direct	Cao	
+Population	game_concept_population_desc	total	Direct	Cao	
+Population	DIPLOREASON_TOTAL_POPULATION	total	Contextual	Cao	
+Population	flavor_fra.13.desc	total	Contextual	Cao	
+Population	flavor_hab.1605.a.tt	total	Contextual	Cao	
+Population	furs_de_valencia_town_rights_desc	total	Contextual	Cao	
+Population	hint_rebels_growing_diplomatic	total	Contextual	Cao	
+Population	kbo_pop_promote_action_action_progress_tooltip	total	Contextual	Cao	
+Population	colonial_charter.8.desc	total	Contextual	Cao	
+Population	societal_values.2207.desc	total	Contextual	Cao	
+Pop Type / Social Class	game_concept_pop_type	pop_type	Direct	Cao	
+Pop Type / Social Class	game_concept_pop_types	pop_type	Direct	Cao	
+Pop Type / Social Class	game_concept_pop_type_upper_desc	pop_type	Contextual	Cao	
+Pop Type / Social Class	POP_TYPES_OF	pop_type	Contextual	Cao	
+Pop Type / Social Class	ENCYCLOPEDIA_PAGE_POP_TYPES	pop_type	Contextual	Cao	
+Pop Type / Social Class	LOCATION_POPULATION_GROWTH_INFO_DISTRIBUTION	pop_type	Contextual	Cao	
+Estate	game_concept_estate	interest_group	Direct	Cao	
+Estate	game_concept_estates	interest_group	Direct	Cao	
+Estate	game_concept_estate_desc	interest_group	Direct	Cao	
+Estate	game_concept_political_power_desc	interest_group	Direct	Cao	
+Estate	oligarchic_capture.1.desc	interest_group	Contextual	Cao	
+Estate	flavor_por.47.desc	interest_group	Contextual	Cao	
+Estate	ESTATE_RELIGION_CHANGED_HERETIC_TITLE	interest_group	Contextual	Cao	
+Estate	hint_unhappy_estates_administrative	interest_group	Contextual	Cao	
+Estate	hint_pol_military	interest_group	Contextual	Cao	
+Estate	game_estate_satisfaction_struct	interest_group	Contextual	Cao	
+Estate	fra_fouage_tax_CATEGORY	interest_group	Contextual	Cao	
+Estate	lesson_estates_5_desc	interest_group	Contextual	Cao	
+Estate	societal_values.2105.desc	interest_group	Contextual	Cao	
+Estate	mission_fund_construction_projects_desc	interest_group	Contextual	Cao	
+Estate	flavor_tre.2.desc	property	Contextual	Cao	
+Estate	revised_geoponika_hippiatrika_desc	property	Contextual	Cao	
+Estate	russian_principality_events.2.desc	property	Contextual	Cao	
+Nobility	nobles_estate	estate	Direct	Cao	
+Nobility	award_knighthood_from_order_desc	estate	Contextual	Cao	
+Nobility	flavor_hab.66.desc	group_prose	Contextual	Trung bình	
+Nobility	noble_villa_desc	group_prose	Contextual	Trung bình	
+Nobility	flavor_pol.19.historical_info	group_prose	Contextual	Trung bình	
+Nobility	nax_naxian_sea_knights_advance_desc	group_prose	Contextual	Trung bình	
+Nobility	flavor_hab.43.historical_info	group_prose	Contextual	Trung bình	
+Nobility	hun_strengthened_towns_desc	group_prose	Contextual	Trung bình	
+Nobility	pol_brief_discussion_desc	group_prose	Contextual	Trung bình	
+Nobility	flavor_mos.93.historical_info	group_prose	Contextual	Trung bình	
+Nobility	grand_tour_expedition_historical_info	group_prose	Contextual	Trung bình	
+Noble	nobles	pop_type	Direct	Cao	
+Noble	nobles_desc	pop_type	Direct	Cao	
+Noble	game_concept_upper_class_desc	pop_type	Direct	Cao	
+Noble	search_filter_pop_is_nobles_name	pop_type	Contextual	Cao	
+Noble	flavor_ven.81.desc	person_adj	Contextual	Trung bình	
+Noble	rise_of_the_szlachta_nobles_ascendant	person_adj	Contextual	Trung bình	
+Noble	country_history_PAP	person_adj	Contextual	Trung bình	
+Noble	flavor_gen.52.historical_info	person_adj	Contextual	Trung bình	
+Noble	imperial_court_desc	person_adj	Contextual	Trung bình	
+Noble	flavor_fra.1002.desc.eng.a	person_adj	Contextual	Trung bình	
+Noble	flavor_ser.260.historical_info	person_adj	Contextual	Trung bình	
+Noble	meritocracy_desc	person_adj	Contextual	Trung bình	
+Noble	PERFORM_sacrifice_noble_blood_ACTION_TITLE	person_adj	Contextual	Trung bình	
+Noble	lieutenancy_advance_desc	person_adj	Contextual	Trung bình	
+Noble	a_eagle_warrior_desc	person_adj	Contextual	Trung bình	
+Clergy	clergy_estate	estate	Direct	Cao	
+Clergy	clergy_desc	group_prose	Contextual	Trung bình	
+Clergy	crisis_of_faith.101.desc	group_prose	Contextual	Trung bình	
+Clergy	united_faith_desc	group_prose	Contextual	Trung bình	
+Clergy	STATIC_MODIFIER_DESC_iberian_culture_mudejar_physicians	group_prose	Contextual	Trung bình	
+Clergy	crisis_of_faith.7.desc.not_ready	group_prose	Contextual	Trung bình	
+Clergy	mai_city_and_archbishop_desc	group_prose	Contextual	Trung bình	
+Clergy	flavor_hun.230.desc	group_prose	Contextual	Trung bình	
+Clergy	monastic_reformation_movement_desc	group_prose	Contextual	Trung bình	
+Clergy	MODIFIER_TYPE_NAME_global_clergy_max_literacy	group_prose	Contextual	Trung bình	
+Clergy	AUTO_MODIFIER_NAME_state_religion_clergy_ratio	group_prose	Contextual	Trung bình	
+Clergy	lutheranism_events.15.desc	group_prose	Contextual	Trung bình	
+Cleric	clergy	pop_type	Direct	Cao	
+Cleric	MODIFIER_TYPE_DESC_invite_foreign_cleric_cost_modifier	person	Contextual	Trung bình	
+Cleric	opinion_pap_reassign_cleric_positive	person	Contextual	Trung bình	
+Cleric	qa_debug.1003.e	person	Contextual	Trung bình	
+Cleric	WE_PERFORM_invite_foreign_cleric_ACTION_TITLE	person	Contextual	Trung bình	
+Cleric	regencies.8.desc	person	Contextual	Trung bình	
+Cleric	dreams_of_the_orchard_desc	person	Contextual	Trung bình	
+Cleric	STATIC_MODIFIER_DESC_witch_doctor	person	Contextual	Trung bình	
+Cleric	eng_order_of_the_garter_clergy_policy_desc	person	Contextual	Trung bình	
+Burghers	burghers_estate	estate_and_pop	Direct	Cao	
+Burghers	burghers	estate_and_pop	Direct	Cao	
+Burghers	burghers_estate_desc	estate_and_pop	Direct	Cao	
+Burghers	burghers_desc	estate_and_pop	Direct	Cao	
+Burghers	ask_burghers_for_loan_desc	estate_and_pop	Contextual	Cao	
+Burghers	societal_values.2003.b	estate_and_pop	Contextual	Cao	
+Burghers	SUBVENTION_BURGHER_ENTRY	estate_and_pop	Contextual	Cao	
+Burghers	mrk_atlas_caravan_terminus_desc	estate_and_pop	Contextual	Cao	
+Burghers	societal_values.109.desc	estate_and_pop	Contextual	Cao	
+Burghers	qa_debug.1002.f	estate_and_pop	Contextual	Cao	
+Burghers	STATIC_MODIFIER_NAME_burghers_in_power	estate_and_pop	Contextual	Cao	
+Burghers	demand_burgher_donations_hw_action_desc	estate_and_pop	Contextual	Cao	
+Burghers	CIVILWAR_FACTION_burghers_estate_NAME	estate_and_pop	Contextual	Cao	
+Burghers	spl_the_spoletine_silk_desc	estate_and_pop	Contextual	Cao	
+Commoners	peasants_estate	estate	Direct	Cao	
+Commoners	peasants_estate_desc	estate	Direct	Cao	
+Commoners	peasants_in_administration	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	increase_peasant_satisfaction_from_ikko_ikki	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	ask_commoners_for_stability	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	ask_commoners_for_stability_desc	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	rein_in_peasants	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	STATIC_MODIFIER_NAME_matters_of_the_peasants_modifier	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	PERFORM_ask_commoners_for_stability_ACTION_TITLE	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	sumo_desc	social_prose	Contextual	Trung bình	
+Commoners	peasants_hunting_grounds_desc	social_prose	Contextual	Trung bình	
+Commoners	personality_events.41.desc	social_prose	Contextual	Trung bình	
+Commoners	pirate_haven_desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_ara.9.desc	social_prose	Contextual	Trung bình	
+Commoners	nanban_trade.10.b	social_prose	Contextual	Trung bình	
+Commoners	flavor_ser.60.desc	social_prose	Contextual	Trung bình	
+Commoners	bah_karimis_desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_fra.1162.desc	social_prose	Contextual	Trung bình	
+Commoners	culture_greek.13.desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_gen.32.desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_boh.51.desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_hab.21.b	social_prose	Contextual	Trung bình	
+Commoners	flavor_hun.230.desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_ned.22.desc	social_prose	Contextual	Trung bình	
+Commoners	flavor_hab.45.historical_info	social_prose	Contextual	Trung bình	
+Commoners	flavor_cas.1800.b	social_prose	Contextual	Trung bình	
+Commoners	flavor_tur.197.desc	social_prose	Contextual	Trung bình	
+Commoners	qa_debug.1003.h	social_prose	Contextual	Trung bình	
+Commoners	flavor_boh.52.desc	social_prose	Contextual	Trung bình	
+Commoners	hussite_flavor.4.desc	social_prose	Contextual	Trung bình	
+Commoners	upper_bergregal_desc	social_prose	Contextual	Trung bình	
+Commoners	societal_values.2314.desc	social_prose	Contextual	Trung bình	
+Peasants	peasants	pop_type	Direct	Cao	
+Peasants	peasants_desc	pop_type	Direct	Cao	
+Peasants	game_concept_lower_class_desc	pop_type	Direct	Cao	
+Peasants	MODIFIER_TYPE_NAME_peasants_estate_cannot_marry	pop_type	Contextual	Trung bình	
+Peasants	PROVINCE_AVAILABLE_PEASANTS_TT_TITLE	pop_type	Contextual	Trung bình	
+Peasants	plague_satisfaction_and_spread_tt	pop_type	Contextual	Trung bình	
+Peasants	every_pop_25_satisfaction_gain_tt	pop_type	Contextual	Trung bình	
+Peasants	peasant_elective_desc	pop_type	Contextual	Trung bình	
+Peasants	flavor_hun.360.b.tt	pop_type	Contextual	Trung bình	
+Peasants	flavor_kor.26.historical_info	social_prose	Contextual	Trung bình	
+Peasants	mol_the_great_military_reforms_desc	social_prose	Contextual	Trung bình	
+Peasants	ikko_ikki.1.desc	social_prose	Contextual	Trung bình	
+Peasants	flavor_eng.54.historical_info	social_prose	Contextual	Trung bình	
+Peasants	flavor_dan.63.desc	social_prose	Contextual	Trung bình	
+Peasants	russian_principality_events.2.desc	social_prose	Contextual	Trung bình	
+Peasants	peasant_owns_their_food_desc	social_prose	Contextual	Trung bình	
+Peasants	flavor_gen.18.desc	social_prose	Contextual	Trung bình	
+Peasants	flavor_hun.160.desc	social_prose	Contextual	Trung bình	
+Peasants	hussite_flavor.10.desc	social_prose	Contextual	Trung bình	
+Peasants	flavor_fra.532.desc	social_prose	Contextual	Trung bình	
+Peasants	flavor_hab.57.desc	social_prose	Contextual	Trung bình	
+Peasants	peasant_connections_advance	social_prose	Contextual	Trung bình	
+Levy	game_concept_levy	unit	Direct	Cao	
+Levy	game_concept_levy_desc	unit	Direct	Cao	
+Levy	game_concept_army_levy	unit	Direct	Cao	
+Levy	game_concept_army_levy_desc	unit	Direct	Cao	
+Levy	a_feudal_levy_desc	unit	Direct	Cao	
+Levy	OUTLINER_CATEGORY_MILITARY_RAISE_LEVIES_TOOLTIP	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	MILITARY_OBJECTIVE_TYPE_ACTION_raise_land_levies	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	MILITARY_OBJECTIVE_TYPE_NAME_raise_navy_levies	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	hint_has_unraised_levies_in_war	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	ALERT_HAS_UNRAISED_LEVIES_TITLE	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	LOCATION_SPECIFIC_LOBBY_DESCRIPTION	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	slave_soldiers_desc	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	zamanitchka_voyska_desc	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	mll_torres_costaneres_desc	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	grand_embassy.14.desc	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	english_civil_war.258.desc	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	flavor_kor.26.historical_info	tax_prose	Contextual	Cao	
+Regiment	game_concept_regiment	unit	Direct	Cao	
+Regiment	game_concept_regiment_desc	unit	Direct	Cao	
+Regiment	TEMPLATE_SUB_UNIT_SUB	unit	Contextual	Cao	
+Regiment	TEMPLATE_SUB_UNIT_ADD_10	unit	Contextual	Cao	
+Regiment	CFCS_UNIT_DETAIL	unit	Contextual	Cao	
+Regiment	REGIMENT_BUILT_TITLE	unit	Contextual	Cao	
+Regiment	ESTATE_REGIMENTS_RECALLED_TITLE	unit	Contextual	Cao	
+Regiment	scottish_highlander_advance	unit	Contextual	Cao	
+Regiment	press_estate_private_regiments_action_desc	unit	Contextual	Cao	
+Regiment	platoon_fire_desc	unit	Contextual	Cao	
+Regiment	a_light_camelry_5_desc	unit	Contextual	Cao	
+Regiment	game_concept_regular_regiment_desc	unit	Contextual	Cao	
+Standing Army	game_concept_regular_regiment_desc	permanent_force	Direct	Cao	
+Standing Army	game_concept_manpower_desc	permanent_force	Direct	Cao	
+Standing Army	mamluk_government_desc	permanent_force	Contextual	Cao	
+Standing Army	large_army_policy	permanent_force	Contextual	Cao	
+Standing Army	flavor_rus.71.desc	permanent_force	Contextual	Cao	
+Standing Army	combined_arms_advance_reformation_desc	permanent_force	Contextual	Cao	
+Standing Army	institution_events.51.desc.fallback	permanent_force	Contextual	Cao	
+Standing Army	a_mamluk_unit_traditions_desc	permanent_force	Contextual	Cao	
+Standing Army	flavor_son.4.desc	permanent_force	Contextual	Cao	
+Standing Army	lat_the_golden_gate_customs_house_advance_desc	permanent_force	Contextual	Cao	
+Regular Army	game_concept_regular_army	permanent_force	Direct	Cao	
+Regular Army	game_concept_regular_army_desc	permanent_force	Direct	Cao	
+Regular Army	game_concept_regular_regiment	permanent_force	Direct	Cao	
+Regular Army	game_concept_regular_regiment_desc	permanent_force	Direct	Cao	
+Regular Army	UNIT_STRENGTH_ITEM_ARMY_REGULARS	permanent_force	Contextual	Cao	
+Regular Army	target_regular_army_size_simple	permanent_force	Contextual	Cao	
+Regular Army	SUBUNITCOUNT_ARMY_REGULARS	permanent_force	Contextual	Cao	
+Regular Army	army_heavy_infantry_desc	permanent_force	Contextual	Cao	
+Regular Army	flavor_pol.27.desc	permanent_force	Contextual	Cao	
+Regular Army	cro_reliance_on_adriatic_desc	permanent_force	Contextual	Cao	
+Regular Army	kah_adrar_ifoghas_desc	permanent_force	Contextual	Cao	
+Stability	game_concept_stability	mechanic	Direct	Cao	
+Stability	game_concept_stability_desc	mechanic	Direct	Cao	
+Stability	STABILITY_DECAY_CURRENT_VALUE	mechanic	Contextual	Cao	
+Stability	STABILITY_DECAY	mechanic	Contextual	Cao	
+Stability	MODIFIER_TYPE_DESC_stability_decay	mechanic	Contextual	Cao	
+Stability	STABILITY_INVESTMENT_SUMMARY	mechanic	Contextual	Cao	
+Legitimacy	game_concept_legitimacy	mechanic	Direct	Cao	
+Legitimacy	game_concept_legitimacy_desc	mechanic	Direct	Cao	
+Legitimacy	game_concept_government_power_desc	mechanic	Direct	Cao	
+Legitimacy	clergy_estate_events.2.desc	mechanic	Contextual	Cao	
+Legitimacy	flavor_tur.64.desc	mechanic	Contextual	Cao	
+Legitimacy	opinion_low_legitimacy	mechanic	Contextual	Cao	
+Legitimacy	STATIC_MODIFIER_NAME_fra_hyw_contested_succession	mechanic	Contextual	Cao	
+Legitimacy	decline_of_mali.7.desc	mechanic	Contextual	Cao	
+Legitimacy	flavor_mam.24.desc	mechanic	Contextual	Cao	
+Prestige	game_concept_prestige	mechanic	Direct	Cao	
+Prestige	game_concept_prestige_desc	mechanic	Direct	Cao	
+Prestige	italian_renaissance_culture.22.b	mechanic	Contextual	Cao	
+Prestige	cape_route_to_india_expedition_low_morale_prestige_tt	mechanic	Contextual	Cao	
+Prestige	holy_war.9.a.no_seat_tt	mechanic	Contextual	Cao	
+Prestige	societal_values.201.title	mechanic	Contextual	Cao	
+Stability	flavor_jap.11.desc	general	Contextual	Trung bình	
+Stability	cth_sufet_rule_desc	general	Contextual	Trung bình	
+Stability	country_history_ZMW	general	Contextual	Trung bình	
+Stability	nanbokuchou.2.a	general	Contextual	Trung bình	
+Stability	hs_tokugawa_desc	general	Contextual	Trung bình	
+Stability	flavor_eng.19.desc	general	Contextual	Trung bình	
+Stability	revolutionary_chaos.1001.desc	general	Contextual	Trung bình	
+Stability	laws.0030.desc	general	Contextual	Trung bình	
+Legitimacy	byz_porphyrogennetos_court_policy_desc	general	Contextual	Trung bình	
+Legitimacy	tfl_mulay_ali_emirate_desc	general	Contextual	Trung bình	
+Legitimacy	mlo_visconti_struggle	general	Contextual	Trung bình	
+Legitimacy	sc_commission_dynastic_history_desc	general	Contextual	Trung bình	
+Legitimacy	chg_sons_of_chagatai_desc	general	Contextual	Trung bình	
+Legitimacy	artist_events.14.title	general	Contextual	Trung bình	
+Prestige	flavor_ven.58.desc	general	Contextual	Trung bình	
+Prestige	mll_escola_cartografica_desc	general	Contextual	Trung bình	
+Prestige	mod_palazzo_ducale_desc	general	Contextual	Trung bình	
+Prestige	punish_chinese_expedition_foes_desc	general	Contextual	Trung bình	
+Prestige	flavor_ven.90.desc	general	Contextual	Trung bình	
+Prestige	empires.5.desc	general	Contextual	Trung bình	
+Prestige	firoz_minar_desc	general	Contextual	Trung bình	
+Prestige	order_of_lebrel_blanco_desc	general	Contextual	Trung bình	
+Prestige	flavor_tur.79.historical_info	general	Contextual	Trung bình	
+Prestige	flavor_brapru_teu.4.desc	general	Contextual	Trung bình	
+Opinion	game_concept_opinion	relation_score	Direct	Cao	
+Opinion	game_concept_opinion_desc	relation_score	Direct	Cao	
+Opinion	game_concept_cultural_opinion_desc	relation_score	Direct	Cao	
+Opinion	MODIFIER_TYPE_NAME_ai_opinion_bias	relation_score	Contextual	Cao	
+Opinion	AUTOMATE_DIPLO_SEND_GIFTS_TOOLTIP	relation_score	Contextual	Cao	
+Opinion	improve_cultural_view_effect_text_past	relation_score	Contextual	Cao	
+Opinion	DIPLOREASON_TARGET_OPINION	relation_score	Contextual	Cao	
+Opinion	DIPLOREASON_OPINION	relation_score	Contextual	Cao	
+Opinion	search_filter_country_only_negative_opinion_name	relation_score	Contextual	Cao	
+Opinion	OPINION_TYPE_TRIGGER	relation_score	Contextual	Cao	
+Opinion	opinion_improvement_passive_list_who_tt	relation_score	Contextual	Cao	
+Opinion	PERFORM_reduce_our_cultural_view_ACTION_SETUP	relation_score	Contextual	Cao	
+Opinion	excommunicate_tt	relation_score	Contextual	Cao	
+Opinion	WE_PERFORM_improve_our_cultural_view_ACTION_SETUP	relation_score	Contextual	Cao	
+Opinion	formalize_relations_desc	relation_score	Contextual	Cao	
+Opinion	reduce_our_cultural_view_choose_culture	relation_score	Contextual	Cao	
+Opinion	every_elector_25_opinion_tt	relation_score	Contextual	Cao	
+Opinion	opinion_opinion_influenced	relation_score	Contextual	Cao	
+Opinion	anti_piracy_policy_dt	relation_score	Contextual	Cao	
+Opinion	state_piracy_policy_dt	relation_score	Contextual	Cao	
+Opinion	mission_restore_province_desc	relation_score	Contextual	Cao	
+Opinion	rus_intellectual_movements_decision.desc	viewpoint	Contextual	Cao	
+Opinion	ajj_islamic_absorption_desc	viewpoint	Contextual	Cao	
+Opinion	tunisian_maliki_hanafi_synthesis_desc	viewpoint	Contextual	Cao	
+Opinion	hab_tractatus_incorporalibus_decision.desc	viewpoint	Contextual	Cao	
+Trust	game_concept_trust	relation_score	Direct	Cao	
+Trust	game_concept_trust_desc	relation_score	Direct	Cao	
+Trust	game_concept_opinion_desc	relation_score	Direct	Cao	
+Trust	formalize_relations_desc	relation_score	Contextual	Cao	
+Trust	form_closer_bond_iroquois_desc	relation_score	Contextual	Cao	
+Trust	flavor_kor.12.b.entry	general	Contextual	Trung bình	
+Trust	red_turban_rebellions.12.desc	general	Contextual	Trung bình	
+Trust	institute_governmental_purges_desc	general	Contextual	Trung bình	
+Trust	flavor_cas.2501.b	general	Contextual	Trung bình	
+Trust	flavor_tur.96.no_silent_service.desc	general	Contextual	Trung bình	
+Trust	lon_maragato_arrieros_desc	general	Contextual	Trung bình	
+Trust	corruption_event.4.desc	general	Contextual	Trung bình	
+Trust	crisis_of_the_chinese_dynasty.9.desc	general	Contextual	Trung bình	
+Trust	mission_create_cabinet_desc	general	Contextual	Trung bình	
+Authority	game_concept_papal_authority_desc	named_score	Direct	Cao	
+Authority	cc_papal_authority	named_score	Direct	Cao	
+Authority	papal_authority_weak_penalty_tt	named_score	Direct	Cao	
+Authority	rise_of_the_szlachta.8.desc	central_rule	Contextual	Trung bình	
+Authority	reduced_from_military_obligations_desc	central_rule	Contextual	Trung bình	
+Authority	flavor_bul.1.historical_info	central_rule	Contextual	Trung bình	
+Authority	flavor_bos.2.desc	central_rule	Contextual	Trung bình	
+Authority	country_history_ARM	central_rule	Contextual	Trung bình	
+Authority	flavor_mlo.35.desc	central_rule	Contextual	Trung bình	
+Authority	flavor_cas.2606.desc	central_rule	Contextual	Trung bình	
+Authority	dop_office_of_the_eristavi_desc	right_to_command	Contextual	Trung bình	
+Authority	flavor_cas.1900.desc	right_to_command	Contextual	Trung bình	
+Authority	flavor_ara.219.a	right_to_command	Contextual	Trung bình	
+Authority	sengoku.2.b	right_to_command	Contextual	Trung bình	
+Authority	flavor_byz.1102.desc	right_to_command	Contextual	Trung bình	
+Authority	pilgrimage_expedition_events.2.historical_info	right_to_command	Contextual	Trung bình	
+Authority	muslim_school_events.2.desc	right_to_command	Contextual	Trung bình	
+Authority	flavor_mam.3.desc	right_to_command	Contextual	Trung bình	
+Authority	societal_values.1108.desc	right_to_command	Contextual	Trung bình	
+Authority	crisis_of_the_sayfawa_dynasty.6.b.desc	right_to_command	Contextual	Trung bình	
+Authority	flavor_glh.1.desc	right_to_command	Contextual	Trung bình	
+Authority	hussite_wars.4.b.desc	right_to_command	Contextual	Trung bình	
+Authority	hussite_wars.4.c.desc	right_to_command	Contextual	Trung bình	
+Authority	flavor_sco.200.title	right_to_command	Contextual	Trung bình	
+Power	game_concept_estate_power_desc	estate_crown	Direct	Cao	
+Power	game_concept_crown_power_desc	estate_crown	Direct	Cao	
+Power	game_concept_political_power_desc	estate_crown	Direct	Cao	
+Power	MODIFIER_TYPE_NAME_local_cossacks_estate_power	estate_crown	Direct	Cao	
+Power	MODIFIER_TYPE_NAME_global_crown_estate_power	estate_crown	Direct	Cao	
+Power	game_concept_great_power_desc	great_power	Direct	Cao	
+Power	NOT_THIRD_great_power_ranking_TRIGGER	great_power	Direct	Cao	
+Power	flavor_hol.6.ottoman_trade_tt	great_power	Direct	Cao	
+Power	iwl_confederation_founding_desc	great_power	Direct	Cao	
+Power	bucentaur_desc	strength	Contextual	Trung bình	
+Power	crown_aragon_reform_desc	strength	Contextual	Trung bình	
+Power	increase_naval_spending_desc	strength	Contextual	Trung bình	
+Power	NOT_THIRD_LOCATION_PRIVATEER_POWER_TRIGGER	strength	Contextual	Trung bình	
+Power	flavor_eng.13.desc	strength	Contextual	Trung bình	
+Power	eng_factory_working_conditions_decision.b	strength	Contextual	Trung bình	
+Power	flavor_rus.9.desc	political_prose	Contextual	Trung bình	
+Power	zamindar_tax_privilege_desc	political_prose	Contextual	Trung bình	
+Power	STATIC_MODIFIER_DESC_civil_war_pretender_victor	political_prose	Contextual	Trung bình	
+Power	wokou_events.100.desc	political_prose	Contextual	Trung bình	
+Power	flavor_vij.25.desc	political_prose	Contextual	Trung bình	
+Power	flavor_hab.99.historical_info	political_prose	Contextual	Trung bình	
+Power	flavor_mor.29.desc	political_prose	Contextual	Trung bình	
+Power	flavor_tur.138.historical_info	political_prose	Contextual	Trung bình	
+Power	flavor_kor.20.common_introduction	political_prose	Contextual	Trung bình	
+Power	aachen_cathedral_desc	political_prose	Contextual	Trung bình	
+Power	MEX_f_desc	political_prose	Contextual	Trung bình	
+Power	devolution_of_powers_policy	political_prose	Contextual	Trung bình	
+Power	decline_of_mali.15.desc	political_prose	Contextual	Trung bình	
+Power	delhi_situation.1.title	political_prose	Contextual	Trung bình	
+Power	flavor_jap.102.desc	political_prose	Contextual	Trung bình	
+Power	flavor_nov.107.desc	political_prose	Contextual	Trung bình	
+Power	flavor_chi.91.desc	political_prose	Contextual	Trung bình	
+Power	parliaments.31.desc	political_prose	Contextual	Trung bình	
+Power	swedish_caps	political_prose	Contextual	Trung bình	
+Control	game_concept_control	location_value	Direct	Cao	
+Control	game_concept_control_desc	location_value	Direct	Cao	
+Control	flavor_cas.2304.a.tt	location_value	Direct	Cao	
+Control	hint_control_hint_text_1	location_value	Direct	Cao	
+Control	game_concept_location_desc	controller	Structural	Cao	
+Control	NOT_none_controler_equal	controller	Structural	Cao	
+Control	WAR_SCORE_99_DESC	controller	Structural	Cao	
+Control	flavor_ven_tur_conflict.1100.entry	controller	Structural	Cao	
+Control	flavor_kni.17.historical_info	controller	Structural	Cao	
+Control	institution_events.153.a	general	Contextual	Trung bình	
+Control	ENG_f_desc	general	Contextual	Trung bình	
+Control	cape_route_to_india_events.14.desc	general	Contextual	Trung bình	
+Control	nobles_mining_law_desc	general	Contextual	Trung bình	
+Control	flavor_lat.5.title	general	Contextual	Trung bình	
+Control	gbs_henna_export_desc	general	Contextual	Trung bình	
+Control	WE_PERFORM_control_the_food_market_ACTION_SETUP	general	Contextual	Trung bình	
+Control	flavor_dan_corfitz_ulfeldt_flight_common	general	Contextual	Trung bình	
+Control	turmoil_in_brandenburg.6.title	general	Contextual	Trung bình	
+Control	img_supreme_ruler_of_tokaido	general	Contextual	Trung bình	
+Control	colonial_revolution.1.a.tt	general	Contextual	Trung bình	
+Control	flavor_por.11.desc	general	Contextual	Trung bình	
+Control	IRE_f_desc	general	Contextual	Trung bình	
+Control	flavor_pap.5.desc	general	Contextual	Trung bình	
+Control	offer_deny_market_access_desc_to_unknown	general	Contextual	Trung bình	
+Control	control_of_the_borderlands	general	Contextual	Trung bình	
+Control	muscovite_succession_war.17.b	general	Contextual	Trung bình	
+Control	turmoil_in_brandenburg_desc	general	Contextual	Trung bình	
+Control	german_river_toll_castle_desc	general	Contextual	Trung bình	
+Control	rise_of_the_ottomans.600.historical_info	general	Contextual	Trung bình	
+Control	flavor_dan_corfitz_ulfeldt.7.desc	general	Contextual	Trung bình	
+Proximity	game_concept_proximity	mechanic	Direct	Cao	
+Proximity	game_concept_proximity_desc	mechanic	Direct	Cao	
+Proximity	MODIFIER_TYPE_NAME_lakes_proximity_impact	mechanic	Contextual	Cao	
+Proximity	MODIFIER_TYPE_NAME_mesa_wasteland_proximity_impact	mechanic	Contextual	Cao	
+Proximity	ROAD_BUILDER_PROXIMITY_SOURCES_HEADER	mechanic	Contextual	Cao	
+Proximity	lesson_mapmodes_2_desc	mechanic	Contextual	Cao	
+Proximity	lesson_basics_proximity_mapmode_2	mechanic	Contextual	Cao	
+Proximity	PROXIMITY_ADJACENT_DISTANCE_TEXT	mechanic	Contextual	Cao	
+Proximity	PROX_SPEED_MODIFIER	mechanic	Contextual	Cao	
+Proximity	PROXIMITY_ADJACENT_NAME	mechanic	Contextual	Cao	
+Proximity	hint_control_hint_text_1	mechanic	Contextual	Cao	
+Proximity	search_filter_location_is_proximity_source_desc	mechanic	Contextual	Cao	
+Proximity	trading_links_desc	general	Contextual	Trung bình	
+Proximity	fate_of_the_phoenix.7.desc	general	Contextual	Trung bình	
+Proximity	flavor_mor.14.desc	general	Contextual	Trung bình	
+Proximity	court_eunuchs_bureaucracy_desc	general	Contextual	Trung bình	
+Proximity	russian_group_desc	general	Contextual	Trung bình	
+Proximity	state_of_clerics_desc	general	Contextual	Trung bình	
+Proximity	flavor_dan.3.desc	general	Contextual	Trung bình	
+Proximity	narrows_desc	general	Contextual	Trung bình	
+Proximity	flavor_por.41.desc	general	Contextual	Trung bình	
+Proximity	flavor_fra_dau.100.desc	general	Contextual	Trung bình	
+Proximity	centralized_bureaucracy_policy_desc	general	Contextual	Trung bình	
+Religion	game_concept_religion	mechanic	Direct	Cao	
+Religion	game_concept_religion_desc	mechanic	Direct	Cao	
+Religion	change_religion	mechanic	Direct	Cao	
+Religion	qa_debug.3.desc	mechanic	Contextual	Cao	
+Religion	NOT_HAS_ANY_CONVERTABLE_POPS_TRIGGER	mechanic	Contextual	Cao	
+Religion	AI_DESIRE_DIFFERENT_RELIGION	mechanic	Contextual	Cao	
+Religion	qa_debug.3005.title	mechanic	Contextual	Cao	
+Religion	lesson_diplomacy_7	mechanic	Contextual	Cao	
+Religion	OTHER_PERFORMS_join_the_league_war_ACTION_SETUP	mechanic	Contextual	Cao	
+Faith	western_schism.1300.a.tt	religion_synonym	Contextual	Trung bình	
+Faith	relic_expedition_events.3.desc_hebron	religion_synonym	Contextual	Trung bình	
+Faith	d008_orthodox_events.7.desc	religion_synonym	Contextual	Trung bình	
+Faith	flavor_boh.7.a	religion_synonym	Contextual	Trung bình	
+Faith	flavor_chi.13.desc	religion_synonym	Contextual	Trung bình	
+Faith	game_concept_faith	religion_synonym	Contextual	Trung bình	
+Faith	fortified_towns_desc	belief	Contextual	Trung bình	
+Faith	heir_any_religion_desc	belief	Contextual	Trung bình	
+Faith	western_schism_11_12_common_string	belief	Contextual	Trung bình	
+Faith	societal_values.409.a	belief	Contextual	Trung bình	
+Faith	STATIC_MODIFIER_DESC_dev_heretics_tolerated	belief	Contextual	Trung bình	
+Faith	STATIC_MODIFIER_DESC_tolerant_court_modifier	belief	Contextual	Trung bình	
+Faith	tax_exemption_desc	belief	Contextual	Trung bình	
+Faith	arabia_cradle_of_islam_desc	belief	Contextual	Trung bình	
+Faith	nick_defender_of_the_faith	belief	Contextual	Trung bình	
+Faith	liturgical_mural_art_desc	belief	Contextual	Trung bình	
+Faith	flavor_eng.103.desc	belief	Contextual	Trung bình	
+Faith	expulsion_of_heathens_policy_desc	belief	Contextual	Trung bình	
+Faith	hre.902.desc_lutheran	belief	Contextual	Trung bình	
+Faith	culture_religion_events.21.title	belief	Contextual	Trung bình	
+Faith	art_key_holy_leader_portrait_desc	belief	Contextual	Trung bình	
+Industry	game_concept_industry_promotion_desc	promotion_system	Direct	Cao	
+Industry	PROMOTE_INDUSTRY_HEADER	promotion_system	Direct	Cao	
+Industry	INDUSTRY_SLOT_STATS_TT_TEXT	promotion_system	Contextual	Cao	
+Industry	MODIFIER_TYPE_NAME_grant_industry_promotion_cost_modifier	promotion_system	Contextual	Cao	
+Industry	AREA_SORT_BY_INDUSTRY_TAX_BASE	promotion_system	Contextual	Cao	
+Industry	NOT_industry_type_equal	promotion_system	Contextual	Cao	
+Industry	NOT_THIRD_IS_IN_PROMOTED_INDUSTRY_AREA_TRIGGER	promotion_system	Contextual	Cao	
+Industry	expand_gathering_operations	promotion_system	Contextual	Cao	
+Industry	ara_zaragoza_industry	trade_branch	Contextual	Trung bình	
+Industry	flavor_eng.231.historical_info	trade_branch	Contextual	Trung bình	
+Industry	flavor_mei.1.desc	trade_branch	Contextual	Trung bình	
+Industry	bur_rich_soil_of_burgundy_desc	trade_branch	Contextual	Trung bình	
+Industry	iberian_culture.29.a	trade_branch	Contextual	Trung bình	
+Industry	fine_cloth_workshop_desc	trade_branch	Contextual	Trung bình	
+Industry	STATIC_MODIFIER_NAME_ven_murano_glass_industry	trade_branch	Contextual	Trung bình	
+Industry	hint_unprofitable_buildings_diplomatic	trade_branch	Contextual	Trung bình	
+Industry	italian_renaissance_culture.1.desc	trade_branch	Contextual	Trung bình	
+Industry	flavor_ned.17.entry	trade_branch	Contextual	Trung bình	
+Industry	flavor_eng.111.historical_info	trade_branch	Contextual	Trung bình	
+Industry	ned_shipbuilding_industry	trade_branch	Contextual	Trung bình	
+Industry	eng_coke_smelting_decision.a	trade_branch	Contextual	Trung bình	
+Industry	TRADE_POLICY_STRATEGY_MERCANTILIST_DESC	trade_branch	Contextual	Trung bình	
+Industry	flavor_ned_paper_industry_title	trade_branch	Contextual	Trung bình	
+Industry	iberian_culture.9.desc	diligence	Contextual	Trung bình	
+Core	game_concept_core	territorial_status	Direct	Cao	
+Core	game_concept_cores	territorial_status	Direct	Cao	
+Core	game_concept_core_desc	territorial_status	Direct	Cao	
+Core	game_concept_integration_status_list	territorial_status	Direct	Cao	
+Core	STATIC_MODIFIER_NAME_sold_core_territory	territorial_status	Contextual	Cao	
+Core	LOST_CORE_DECLINING_MAP	territorial_status	Contextual	Cao	
+Core	VICTORYCARD_FLAVOR	territorial_status	Contextual	Cao	
+Core	hundred_years_war.200.tt.a	territorial_status	Contextual	Cao	
+Core	PEACE_TREATY_REVOKE_CORE	territorial_status	Contextual	Cao	
+Core	integration_core_info	territorial_status	Contextual	Cao	
+Core	republics.30.desc	territorial_status	Contextual	Cao	
+Core	qa_debug.27.desc	territorial_status	Contextual	Cao	
+Core	CORES_CATEGORY	territorial_status	Contextual	Cao	
+Core	flavor_kni.2002.desc	general	Contextual	Trung bình	
+Core	ira_the_qizilbash_desc	general	Contextual	Trung bình	
+Core	a_arquebusiers_desc	general	Contextual	Trung bình	
+Core	novi_fori_desc	general	Contextual	Trung bình	
+Core	pie_ordinanza_piedmontese_desc	general	Contextual	Trung bình	
+Core	red_turban_rebellions.4.desc	general	Contextual	Trung bình	
+Core	weapon_manufactory_desc	general	Contextual	Trung bình	
+Core	flavor_por.35.desc	general	Contextual	Trung bình	
+Core	flavor_flo.50.desc	general	Contextual	Trung bình	
+Core	tur_new_order_army_decision.historical_info	general	Contextual	Trung bình	
+Core	mission_army_mercenaries_desc	general	Contextual	Trung bình	
+Core	freedom_of_interpretation_desc	general	Contextual	Trung bình	
+Core	flavor_tur.50.desc	general	Contextual	Trung bình	

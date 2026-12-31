@@ -1,0 +1,1131 @@
+{
+ "source_rev": "a14427c2652454f8aa5394ec22aa91163ed1184b",
+ "files_total": 584,
+ "files_ok": 584,
+ "failed": [],
+ "entries_total": 253404,
+ "entries_matched": 29354,
+ "rows": 40439,
+ "rows_reviewed": 741,
+ "unparsed_lines": [],
+ "vi_check": {
+  "State": {
+   "translated_entries": 1668,
+   "contains": {
+    "nhà nước": 884,
+    "quốc gia": 433,
+    "tiểu bang": 168,
+    "trạng thái": 29
+   }
+  },
+  "Subject": {
+   "translated_entries": 889,
+   "contains": {
+    "chủ thể": 43,
+    "chư hầu": 23,
+    "thần dân": 399,
+    "đối tượng": 110,
+    "chủ đề": 126,
+    "phụ thuộc": 7
+   }
+  },
+  "Vassal": {
+   "translated_entries": 144,
+   "contains": {
+    "chư hầu": 141
+   }
+  },
+  "Tributary": {
+   "translated_entries": 41,
+   "contains": {
+    "chư hầu": 17,
+    "nhánh sông": 15,
+    "cống nạp": 11
+   }
+  },
+  "Overlord": {
+   "translated_entries": 208,
+   "contains": {
+    "lãnh chúa": 64,
+    "chúa tể": 52,
+    "bá chủ": 3,
+    "tông chủ": 0
+   }
+  },
+  "Annexation": {
+   "translated_entries": 195,
+   "contains": {
+    "sáp nhập": 181,
+    "phụ lục": 9
+   }
+  },
+  "Integration": {
+   "translated_entries": 250,
+   "contains": {
+    "hợp nhất": 12,
+    "tích hợp": 121,
+    "hội nhập": 66,
+    "sáp nhập": 25
+   }
+  },
+  "Location": {
+   "translated_entries": 824,
+   "contains": {
+    "địa điểm": 456,
+    "vị trí": 299,
+    "khu vực": 62
+   }
+  },
+  "Area": {
+   "translated_entries": 500,
+   "contains": {
+    "khu vực": 441,
+    "vùng": 93,
+    "lĩnh vực": 27
+   }
+  },
+  "Region": {
+   "translated_entries": 605,
+   "contains": {
+    "vùng": 283,
+    "khu vực": 421
+   }
+  },
+  "Estate": {
+   "translated_entries": 461,
+   "contains": {
+    "đẳng cấp": 7,
+    "điền trang": 102,
+    "bất động sản": 63,
+    "tầng lớp": 75
+   }
+  },
+  "Levy": {
+   "translated_entries": 292,
+   "contains": {
+    "thuế": 162,
+    "trưng binh": 0,
+    "trưng tập": 0,
+    "nghĩa vụ": 20
+   }
+  },
+  "Legitimacy": {
+   "translated_entries": 150,
+   "contains": {
+    "chính danh": 9,
+    "hợp pháp": 117,
+    "chính thống": 8,
+    "chính đáng": 7
+   }
+  },
+  "Opinion": {
+   "translated_entries": 314,
+   "contains": {
+    "ý kiến": 189,
+    "quan điểm": 77,
+    "thiện cảm": 11
+   }
+  },
+  "Authority": {
+   "translated_entries": 1054,
+   "contains": {
+    "quyền lực": 732,
+    "thẩm quyền": 58,
+    "quyền uy": 16,
+    "chính quyền": 201
+   }
+  },
+  "Power": {
+   "translated_entries": 2029,
+   "contains": {
+    "quyền lực": 1211,
+    "sức mạnh": 363,
+    "cường quốc": 242,
+    "nguồn điện": 33
+   }
+  },
+  "Faith": {
+   "translated_entries": 963,
+   "contains": {
+    "đức tin": 646,
+    "tín ngưỡng": 190,
+    "niềm tin": 120,
+    "tôn giáo": 208
+   }
+  },
+  "Core": {
+   "translated_entries": 187,
+   "contains": {
+    "cốt lõi": 92,
+    "lõi": 133
+   }
+  },
+  "Pop": {
+   "translated_entries": 219,
+   "contains": {
+    "pop": 110,
+    "nhạc pop": 25,
+    "dân số": 31,
+    "dân cư": 8
+   }
+  },
+  "Ruler": {
+   "translated_entries": 1301,
+   "contains": {
+    "người cai trị": 757,
+    "thước": 16
+   }
+  },
+  "Clergy": {
+   "translated_entries": 112,
+   "contains": {
+    "giáo sĩ": 94,
+    "tăng lữ": 14
+   }
+  }
+ },
+ "duplicate_keys": 0,
+ "vi_files_matched": 517,
+ "domains": {
+  "Khác / Chưa xác định": 14769,
+  "Giao diện và hệ thống chung": 12437,
+  "Chính trị và chính quyền": 5050,
+  "Ngoại giao và quan hệ quốc gia": 2632,
+  "Xã hội và đẳng cấp": 1829,
+  "Tôn giáo": 1356,
+  "Quân sự": 1041,
+  "Kinh tế và thương mại": 737,
+  "Địa lý và lãnh thổ": 588
+ },
+ "terms": {
+  "Country": {
+   "rows": 5950,
+   "reviewed": 7,
+   "visible_rows": 3151,
+   "files": 300,
+   "domains": {
+    "Giao diện và hệ thống chung": 3221,
+    "Khác / Chưa xác định": 1018,
+    "Ngoại giao và quan hệ quốc gia": 785,
+    "Chính trị và chính quyền": 425,
+    "Tôn giáo": 170,
+    "Xã hội và đẳng cấp": 140,
+    "Quân sự": 110,
+    "Kinh tế và thương mại": 54,
+    "Địa lý và lãnh thổ": 27
+   },
+   "senses": {
+    "polity": 7
+   }
+  },
+  "State": {
+   "rows": 2063,
+   "reviewed": 25,
+   "visible_rows": 2063,
+   "files": 252,
+   "domains": {
+    "Khác / Chưa xác định": 1145,
+    "Chính trị và chính quyền": 402,
+    "Xã hội và đẳng cấp": 181,
+    "Giao diện và hệ thống chung": 96,
+    "Tôn giáo": 82,
+    "Ngoại giao và quan hệ quốc gia": 55,
+    "Địa lý và lãnh thổ": 38,
+    "Kinh tế và thương mại": 35,
+    "Quân sự": 29
+   },
+   "senses": {
+    "compound": 4,
+    "apparatus": 10,
+    "polity": 9,
+    "condition": 2
+   }
+  },
+  "Nation": {
+   "rows": 1036,
+   "reviewed": 8,
+   "visible_rows": 1019,
+   "files": 199,
+   "domains": {
+    "Khác / Chưa xác định": 555,
+    "Chính trị và chính quyền": 163,
+    "Giao diện và hệ thống chung": 101,
+    "Xã hội và đẳng cấp": 77,
+    "Ngoại giao và quan hệ quốc gia": 53,
+    "Kinh tế và thương mại": 36,
+    "Tôn giáo": 25,
+    "Quân sự": 16,
+    "Địa lý và lãnh thổ": 10
+   },
+   "senses": {
+    "polity_prose": 8
+   }
+  },
+  "Ruler": {
+   "rows": 1887,
+   "reviewed": 11,
+   "visible_rows": 1548,
+   "files": 250,
+   "domains": {
+    "Khác / Chưa xác định": 845,
+    "Giao diện và hệ thống chung": 352,
+    "Chính trị và chính quyền": 324,
+    "Ngoại giao và quan hệ quốc gia": 114,
+    "Tôn giáo": 71,
+    "Địa lý và lãnh thổ": 62,
+    "Xã hội và đẳng cấp": 59,
+    "Quân sự": 45,
+    "Kinh tế và thương mại": 15
+   },
+   "senses": {
+    "office": 11
+   }
+  },
+  "Monarch": {
+   "rows": 211,
+   "reviewed": 10,
+   "visible_rows": 209,
+   "files": 77,
+   "domains": {
+    "Khác / Chưa xác định": 128,
+    "Chính trị và chính quyền": 42,
+    "Ngoại giao và quan hệ quốc gia": 17,
+    "Giao diện và hệ thống chung": 7,
+    "Kinh tế và thương mại": 5,
+    "Tôn giáo": 5,
+    "Xã hội và đẳng cấp": 3,
+    "Quân sự": 2,
+    "Địa lý và lãnh thổ": 2
+   },
+   "senses": {
+    "office": 10
+   }
+  },
+  "Monarchy": {
+   "rows": 196,
+   "reviewed": 11,
+   "visible_rows": 127,
+   "files": 43,
+   "domains": {
+    "Khác / Chưa xác định": 89,
+    "Chính trị và chính quyền": 59,
+    "Giao diện và hệ thống chung": 32,
+    "Ngoại giao và quan hệ quốc gia": 12,
+    "Xã hội và đẳng cấp": 3,
+    "Quân sự": 1
+   },
+   "senses": {
+    "government_type": 5,
+    "named_realm": 6
+   }
+  },
+  "King": {
+   "rows": 699,
+   "reviewed": 10,
+   "visible_rows": 699,
+   "files": 107,
+   "domains": {
+    "Khác / Chưa xác định": 507,
+    "Địa lý và lãnh thổ": 96,
+    "Chính trị và chính quyền": 32,
+    "Quân sự": 17,
+    "Tôn giáo": 14,
+    "Ngoại giao và quan hệ quốc gia": 14,
+    "Giao diện và hệ thống chung": 10,
+    "Xã hội và đẳng cấp": 5,
+    "Kinh tế và thương mại": 4
+   },
+   "senses": {
+    "title": 10
+   }
+  },
+  "Subject": {
+   "rows": 1606,
+   "reviewed": 24,
+   "visible_rows": 1083,
+   "files": 202,
+   "domains": {
+    "Giao diện và hệ thống chung": 551,
+    "Khác / Chưa xác định": 407,
+    "Ngoại giao và quan hệ quốc gia": 348,
+    "Chính trị và chính quyền": 143,
+    "Xã hội và đẳng cấp": 48,
+    "Quân sự": 43,
+    "Kinh tế và thương mại": 31,
+    "Tôn giáo": 27,
+    "Địa lý và lãnh thổ": 8
+   },
+   "senses": {
+    "dependency": 17,
+    "people": 4,
+    "liable": 1,
+    "topic": 2
+   }
+  },
+  "Vassal": {
+   "rows": 200,
+   "reviewed": 22,
+   "visible_rows": 157,
+   "files": 63,
+   "domains": {
+    "Khác / Chưa xác định": 93,
+    "Ngoại giao và quan hệ quốc gia": 54,
+    "Chính trị và chính quyền": 18,
+    "Giao diện và hệ thống chung": 12,
+    "Xã hội và đẳng cấp": 10,
+    "Quân sự": 6,
+    "Tôn giáo": 3,
+    "Địa lý và lãnh thổ": 3,
+    "Kinh tế và thương mại": 1
+   },
+   "senses": {
+    "feudal_prose": 7,
+    "subject_type": 15
+   }
+  },
+  "Tributary": {
+   "rows": 85,
+   "reviewed": 15,
+   "visible_rows": 53,
+   "files": 31,
+   "domains": {
+    "Khác / Chưa xác định": 41,
+    "Giao diện và hệ thống chung": 14,
+    "Ngoại giao và quan hệ quốc gia": 11,
+    "Địa lý và lãnh thổ": 9,
+    "Chính trị và chính quyền": 5,
+    "Quân sự": 2,
+    "Xã hội và đẳng cấp": 2,
+    "Kinh tế và thương mại": 1
+   },
+   "senses": {
+    "cống_attr": 4,
+    "subject_type": 10,
+    "river": 1
+   }
+  },
+  "Overlord": {
+   "rows": 512,
+   "reviewed": 9,
+   "visible_rows": 232,
+   "files": 70,
+   "domains": {
+    "Giao diện và hệ thống chung": 266,
+    "Ngoại giao và quan hệ quốc gia": 113,
+    "Khác / Chưa xác định": 64,
+    "Chính trị và chính quyền": 30,
+    "Kinh tế và thương mại": 19,
+    "Quân sự": 14,
+    "Xã hội và đẳng cấp": 3,
+    "Tôn giáo": 2,
+    "Địa lý và lãnh thổ": 1
+   },
+   "senses": {
+    "superior": 9
+   }
+  },
+  "Personal Union": {
+   "rows": 35,
+   "reviewed": 15,
+   "visible_rows": 21,
+   "files": 17,
+   "domains": {
+    "Giao diện và hệ thống chung": 16,
+    "Khác / Chưa xác định": 14,
+    "Ngoại giao và quan hệ quốc gia": 3,
+    "Chính trị và chính quyền": 2
+   },
+   "senses": {
+    "shared_ruler": 15
+   }
+  },
+  "Annexation": {
+   "rows": 331,
+   "reviewed": 19,
+   "visible_rows": 217,
+   "files": 57,
+   "domains": {
+    "Giao diện và hệ thống chung": 148,
+    "Ngoại giao và quan hệ quốc gia": 106,
+    "Khác / Chưa xác định": 37,
+    "Chính trị và chính quyền": 22,
+    "Quân sự": 14,
+    "Địa lý và lãnh thổ": 2,
+    "Xã hội và đẳng cấp": 2
+   },
+   "senses": {
+    "absorb_subject": 13,
+    "territorial": 6
+   }
+  },
+  "Integration": {
+   "rows": 368,
+   "reviewed": 19,
+   "visible_rows": 291,
+   "files": 92,
+   "domains": {
+    "Khác / Chưa xác định": 153,
+    "Giao diện và hệ thống chung": 109,
+    "Chính trị và chính quyền": 61,
+    "Xã hội và đẳng cấp": 13,
+    "Ngoại giao và quan hệ quốc gia": 12,
+    "Quân sự": 9,
+    "Tôn giáo": 8,
+    "Kinh tế và thương mại": 3
+   },
+   "senses": {
+    "general": 7,
+    "annex_prose": 6,
+    "location_status": 6
+   }
+  },
+  "Location": {
+   "rows": 3144,
+   "reviewed": 14,
+   "visible_rows": 979,
+   "files": 215,
+   "domains": {
+    "Giao diện và hệ thống chung": 1862,
+    "Khác / Chưa xác định": 697,
+    "Chính trị và chính quyền": 196,
+    "Ngoại giao và quan hệ quốc gia": 145,
+    "Quân sự": 102,
+    "Kinh tế và thương mại": 61,
+    "Tôn giáo": 32,
+    "Xã hội và đẳng cấp": 27,
+    "Địa lý và lãnh thổ": 22
+   },
+   "senses": {
+    "generic": 3,
+    "map_unit": 11
+   }
+  },
+  "Province": {
+   "rows": 1003,
+   "reviewed": 14,
+   "visible_rows": 625,
+   "files": 161,
+   "domains": {
+    "Khác / Chưa xác định": 349,
+    "Giao diện và hệ thống chung": 299,
+    "Chính trị và chính quyền": 193,
+    "Ngoại giao và quan hệ quốc gia": 53,
+    "Quân sự": 27,
+    "Xã hội và đẳng cấp": 27,
+    "Kinh tế và thương mại": 23,
+    "Tôn giáo": 18,
+    "Địa lý và lãnh thổ": 14
+   },
+   "senses": {
+    "map_unit": 14
+   }
+  },
+  "Area": {
+   "rows": 735,
+   "reviewed": 12,
+   "visible_rows": 553,
+   "files": 175,
+   "domains": {
+    "Khác / Chưa xác định": 330,
+    "Giao diện và hệ thống chung": 179,
+    "Chính trị và chính quyền": 70,
+    "Xã hội và đẳng cấp": 43,
+    "Tôn giáo": 30,
+    "Kinh tế và thương mại": 26,
+    "Địa lý và lãnh thổ": 24,
+    "Quân sự": 18,
+    "Ngoại giao và quan hệ quốc gia": 15
+   },
+   "senses": {
+    "map_unit": 6,
+    "generic": 6
+   }
+  },
+  "Region": {
+   "rows": 819,
+   "reviewed": 11,
+   "visible_rows": 735,
+   "files": 177,
+   "domains": {
+    "Khác / Chưa xác định": 511,
+    "Giao diện và hệ thống chung": 86,
+    "Chính trị và chính quyền": 86,
+    "Xã hội và đẳng cấp": 32,
+    "Địa lý và lãnh thổ": 27,
+    "Quân sự": 27,
+    "Ngoại giao và quan hệ quốc gia": 18,
+    "Kinh tế và thương mại": 16,
+    "Tôn giáo": 16
+   },
+   "senses": {
+    "generic": 8,
+    "map_unit": 3
+   }
+  },
+  "Pop": {
+   "rows": 1183,
+   "reviewed": 12,
+   "visible_rows": 272,
+   "files": 161,
+   "domains": {
+    "Giao diện và hệ thống chung": 510,
+    "Khác / Chưa xác định": 372,
+    "Chính trị và chính quyền": 139,
+    "Xã hội và đẳng cấp": 56,
+    "Tôn giáo": 37,
+    "Kinh tế và thương mại": 26,
+    "Quân sự": 25,
+    "Ngoại giao và quan hệ quốc gia": 16,
+    "Địa lý và lãnh thổ": 2
+   },
+   "senses": {
+    "pop_group": 12
+   }
+  },
+  "Population": {
+   "rows": 1002,
+   "reviewed": 10,
+   "visible_rows": 793,
+   "files": 167,
+   "domains": {
+    "Giao diện và hệ thống chung": 382,
+    "Khác / Chưa xác định": 357,
+    "Chính trị và chính quyền": 93,
+    "Kinh tế và thương mại": 51,
+    "Tôn giáo": 38,
+    "Xã hội và đẳng cấp": 31,
+    "Ngoại giao và quan hệ quốc gia": 24,
+    "Quân sự": 19,
+    "Địa lý và lãnh thổ": 7
+   },
+   "senses": {
+    "total": 10
+   }
+  },
+  "Pop Type / Social Class": {
+   "rows": 72,
+   "reviewed": 6,
+   "visible_rows": 30,
+   "files": 25,
+   "domains": {
+    "Giao diện và hệ thống chung": 30,
+    "Khác / Chưa xác định": 26,
+    "Kinh tế và thương mại": 7,
+    "Chính trị và chính quyền": 5,
+    "Tôn giáo": 2,
+    "Xã hội và đẳng cấp": 2
+   },
+   "senses": {
+    "pop_type": 6
+   }
+  },
+  "Estate": {
+   "rows": 1093,
+   "reviewed": 17,
+   "visible_rows": 602,
+   "files": 127,
+   "domains": {
+    "Giao diện và hệ thống chung": 593,
+    "Khác / Chưa xác định": 210,
+    "Chính trị và chính quyền": 194,
+    "Xã hội và đẳng cấp": 49,
+    "Ngoại giao và quan hệ quốc gia": 15,
+    "Kinh tế và thương mại": 14,
+    "Quân sự": 8,
+    "Tôn giáo": 7,
+    "Địa lý và lãnh thổ": 3
+   },
+   "senses": {
+    "interest_group": 14,
+    "property": 3
+   }
+  },
+  "Nobility": {
+   "rows": 1272,
+   "reviewed": 11,
+   "visible_rows": 243,
+   "files": 191,
+   "domains": {
+    "Khác / Chưa xác định": 748,
+    "Chính trị và chính quyền": 221,
+    "Xã hội và đẳng cấp": 153,
+    "Giao diện và hệ thống chung": 52,
+    "Tôn giáo": 32,
+    "Quân sự": 30,
+    "Kinh tế và thương mại": 16,
+    "Ngoại giao và quan hệ quốc gia": 15,
+    "Địa lý và lãnh thổ": 5
+   },
+   "senses": {
+    "group_prose": 9,
+    "estate": 2
+   }
+  },
+  "Noble": {
+   "rows": 780,
+   "reviewed": 15,
+   "visible_rows": 672,
+   "files": 147,
+   "domains": {
+    "Khác / Chưa xác định": 439,
+    "Chính trị và chính quyền": 108,
+    "Giao diện và hệ thống chung": 107,
+    "Xã hội và đẳng cấp": 52,
+    "Kinh tế và thương mại": 21,
+    "Quân sự": 18,
+    "Tôn giáo": 15,
+    "Ngoại giao và quan hệ quốc gia": 13,
+    "Địa lý và lãnh thổ": 7
+   },
+   "senses": {
+    "person_adj": 11,
+    "pop_type": 4
+   }
+  },
+  "Clergy": {
+   "rows": 793,
+   "reviewed": 12,
+   "visible_rows": 186,
+   "files": 160,
+   "domains": {
+    "Khác / Chưa xác định": 384,
+    "Chính trị và chính quyền": 123,
+    "Xã hội và đẳng cấp": 100,
+    "Tôn giáo": 88,
+    "Giao diện và hệ thống chung": 71,
+    "Kinh tế và thương mại": 11,
+    "Ngoại giao và quan hệ quốc gia": 8,
+    "Địa lý và lãnh thổ": 6,
+    "Quân sự": 2
+   },
+   "senses": {
+    "group_prose": 11,
+    "estate": 1
+   }
+  },
+  "Cleric": {
+   "rows": 108,
+   "reviewed": 9,
+   "visible_rows": 57,
+   "files": 45,
+   "domains": {
+    "Giao diện và hệ thống chung": 51,
+    "Khác / Chưa xác định": 31,
+    "Chính trị và chính quyền": 8,
+    "Xã hội và đẳng cấp": 7,
+    "Tôn giáo": 5,
+    "Kinh tế và thương mại": 3,
+    "Quân sự": 2,
+    "Địa lý và lãnh thổ": 1
+   },
+   "senses": {
+    "person": 8,
+    "pop_type": 1
+   }
+  },
+  "Burghers": {
+   "rows": 661,
+   "reviewed": 14,
+   "visible_rows": 122,
+   "files": 150,
+   "domains": {
+    "Khác / Chưa xác định": 287,
+    "Chính trị và chính quyền": 114,
+    "Xã hội và đẳng cấp": 107,
+    "Giao diện và hệ thống chung": 94,
+    "Kinh tế và thương mại": 16,
+    "Quân sự": 16,
+    "Tôn giáo": 10,
+    "Địa lý và lãnh thổ": 9,
+    "Ngoại giao và quan hệ quốc gia": 8
+   },
+   "senses": {
+    "estate_and_pop": 14
+   }
+  },
+  "Commoners": {
+   "rows": 438,
+   "reviewed": 32,
+   "visible_rows": 70,
+   "files": 116,
+   "domains": {
+    "Khác / Chưa xác định": 213,
+    "Chính trị và chính quyền": 92,
+    "Xã hội và đẳng cấp": 66,
+    "Giao diện và hệ thống chung": 35,
+    "Tôn giáo": 11,
+    "Kinh tế và thương mại": 9,
+    "Quân sự": 8,
+    "Ngoại giao và quan hệ quốc gia": 4
+   },
+   "senses": {
+    "estate": 9,
+    "social_prose": 23
+   }
+  },
+  "Peasants": {
+   "rows": 451,
+   "reviewed": 22,
+   "visible_rows": 320,
+   "files": 109,
+   "domains": {
+    "Khác / Chưa xác định": 220,
+    "Giao diện và hệ thống chung": 93,
+    "Chính trị và chính quyền": 66,
+    "Xã hội và đẳng cấp": 28,
+    "Quân sự": 19,
+    "Tôn giáo": 10,
+    "Kinh tế và thương mại": 9,
+    "Ngoại giao và quan hệ quốc gia": 4,
+    "Địa lý và lãnh thổ": 2
+   },
+   "senses": {
+    "social_prose": 13,
+    "pop_type": 9
+   }
+  },
+  "Levy": {
+   "rows": 715,
+   "reviewed": 17,
+   "visible_rows": 404,
+   "files": 70,
+   "domains": {
+    "Giao diện và hệ thống chung": 423,
+    "Khác / Chưa xác định": 145,
+    "Quân sự": 56,
+    "Chính trị và chính quyền": 55,
+    "Xã hội và đẳng cấp": 18,
+    "Tôn giáo": 7,
+    "Ngoại giao và quan hệ quốc gia": 6,
+    "Địa lý và lãnh thổ": 3,
+    "Kinh tế và thương mại": 2
+   },
+   "senses": {
+    "unit": 16,
+    "tax_prose": 1
+   }
+  },
+  "Regiment": {
+   "rows": 397,
+   "reviewed": 12,
+   "visible_rows": 170,
+   "files": 41,
+   "domains": {
+    "Giao diện và hệ thống chung": 208,
+    "Quân sự": 91,
+    "Khác / Chưa xác định": 81,
+    "Chính trị và chính quyền": 6,
+    "Kinh tế và thương mại": 4,
+    "Ngoại giao và quan hệ quốc gia": 3,
+    "Xã hội và đẳng cấp": 3,
+    "Địa lý và lãnh thổ": 1
+   },
+   "senses": {
+    "unit": 12
+   }
+  },
+  "Standing Army": {
+   "rows": 57,
+   "reviewed": 10,
+   "visible_rows": 55,
+   "files": 18,
+   "domains": {
+    "Khác / Chưa xác định": 35,
+    "Chính trị và chính quyền": 10,
+    "Giao diện và hệ thống chung": 6,
+    "Quân sự": 5,
+    "Xã hội và đẳng cấp": 1
+   },
+   "senses": {
+    "permanent_force": 10
+   }
+  },
+  "Regular Army": {
+   "rows": 17,
+   "reviewed": 11,
+   "visible_rows": 11,
+   "files": 6,
+   "domains": {
+    "Giao diện và hệ thống chung": 11,
+    "Khác / Chưa xác định": 4,
+    "Quân sự": 2
+   },
+   "senses": {
+    "permanent_force": 11
+   }
+  },
+  "Stability": {
+   "rows": 435,
+   "reviewed": 14,
+   "visible_rows": 344,
+   "files": 135,
+   "domains": {
+    "Khác / Chưa xác định": 180,
+    "Chính trị và chính quyền": 94,
+    "Giao diện và hệ thống chung": 79,
+    "Ngoại giao và quan hệ quốc gia": 30,
+    "Xã hội và đẳng cấp": 17,
+    "Kinh tế và thương mại": 12,
+    "Tôn giáo": 12,
+    "Quân sự": 11
+   },
+   "senses": {
+    "general": 8,
+    "mechanic": 6
+   }
+  },
+  "Legitimacy": {
+   "rows": 241,
+   "reviewed": 15,
+   "visible_rows": 199,
+   "files": 94,
+   "domains": {
+    "Khác / Chưa xác định": 120,
+    "Chính trị và chính quyền": 39,
+    "Giao diện và hệ thống chung": 30,
+    "Xã hội và đẳng cấp": 14,
+    "Địa lý và lãnh thổ": 10,
+    "Ngoại giao và quan hệ quốc gia": 9,
+    "Tôn giáo": 9,
+    "Kinh tế và thương mại": 5,
+    "Quân sự": 5
+   },
+   "senses": {
+    "general": 6,
+    "mechanic": 9
+   }
+  },
+  "Prestige": {
+   "rows": 420,
+   "reviewed": 16,
+   "visible_rows": 337,
+   "files": 125,
+   "domains": {
+    "Khác / Chưa xác định": 214,
+    "Giao diện và hệ thống chung": 53,
+    "Chính trị và chính quyền": 42,
+    "Xã hội và đẳng cấp": 34,
+    "Địa lý và lãnh thổ": 28,
+    "Ngoại giao và quan hệ quốc gia": 20,
+    "Kinh tế và thương mại": 15,
+    "Tôn giáo": 10,
+    "Quân sự": 4
+   },
+   "senses": {
+    "general": 10,
+    "mechanic": 6
+   }
+  },
+  "Opinion": {
+   "rows": 620,
+   "reviewed": 25,
+   "visible_rows": 351,
+   "files": 110,
+   "domains": {
+    "Giao diện và hệ thống chung": 216,
+    "Ngoại giao và quan hệ quốc gia": 149,
+    "Khác / Chưa xác định": 136,
+    "Chính trị và chính quyền": 63,
+    "Tôn giáo": 23,
+    "Xã hội và đẳng cấp": 14,
+    "Quân sự": 7,
+    "Địa lý và lãnh thổ": 7,
+    "Kinh tế và thương mại": 5
+   },
+   "senses": {
+    "relation_score": 21,
+    "viewpoint": 4
+   }
+  },
+  "Trust": {
+   "rows": 413,
+   "reviewed": 14,
+   "visible_rows": 298,
+   "files": 135,
+   "domains": {
+    "Khác / Chưa xác định": 141,
+    "Giao diện và hệ thống chung": 108,
+    "Ngoại giao và quan hệ quốc gia": 57,
+    "Chính trị và chính quyền": 44,
+    "Xã hội và đẳng cấp": 25,
+    "Kinh tế và thương mại": 12,
+    "Địa lý và lãnh thổ": 11,
+    "Tôn giáo": 10,
+    "Quân sự": 5
+   },
+   "senses": {
+    "general": 9,
+    "relation_score": 5
+   }
+  },
+  "Authority": {
+   "rows": 1258,
+   "reviewed": 24,
+   "visible_rows": 1251,
+   "files": 223,
+   "domains": {
+    "Khác / Chưa xác định": 584,
+    "Chính trị và chính quyền": 286,
+    "Giao diện và hệ thống chung": 93,
+    "Xã hội và đẳng cấp": 85,
+    "Tôn giáo": 78,
+    "Ngoại giao và quan hệ quốc gia": 46,
+    "Quân sự": 36,
+    "Kinh tế và thương mại": 32,
+    "Địa lý và lãnh thổ": 18
+   },
+   "senses": {
+    "central_rule": 7,
+    "right_to_command": 14,
+    "named_score": 3
+   }
+  },
+  "Power": {
+   "rows": 2788,
+   "reviewed": 34,
+   "visible_rows": 2381,
+   "files": 286,
+   "domains": {
+    "Khác / Chưa xác định": 1205,
+    "Giao diện và hệ thống chung": 640,
+    "Chính trị và chính quyền": 490,
+    "Ngoại giao và quan hệ quốc gia": 120,
+    "Xã hội và đẳng cấp": 104,
+    "Quân sự": 77,
+    "Địa lý và lãnh thổ": 58,
+    "Tôn giáo": 58,
+    "Kinh tế và thương mại": 36
+   },
+   "senses": {
+    "great_power": 4,
+    "strength": 6,
+    "political_prose": 19,
+    "estate_crown": 5
+   }
+  },
+  "Control": {
+   "rows": 1467,
+   "reviewed": 30,
+   "visible_rows": 1229,
+   "files": 237,
+   "domains": {
+    "Khác / Chưa xác định": 674,
+    "Giao diện và hệ thống chung": 336,
+    "Chính trị và chính quyền": 206,
+    "Ngoại giao và quan hệ quốc gia": 72,
+    "Xã hội và đẳng cấp": 55,
+    "Kinh tế và thương mại": 41,
+    "Quân sự": 38,
+    "Địa lý và lãnh thổ": 25,
+    "Tôn giáo": 20
+   },
+   "senses": {
+    "general": 21,
+    "location_value": 4,
+    "controller": 5
+   }
+  },
+  "Proximity": {
+   "rows": 176,
+   "reviewed": 23,
+   "visible_rows": 104,
+   "files": 35,
+   "domains": {
+    "Giao diện và hệ thống chung": 124,
+    "Khác / Chưa xác định": 28,
+    "Quân sự": 8,
+    "Chính trị và chính quyền": 7,
+    "Kinh tế và thương mại": 3,
+    "Địa lý và lãnh thổ": 3,
+    "Xã hội và đẳng cấp": 2,
+    "Ngoại giao và quan hệ quốc gia": 1
+   },
+   "senses": {
+    "general": 11,
+    "mechanic": 12
+   }
+  },
+  "Faith": {
+   "rows": 1094,
+   "reviewed": 21,
+   "visible_rows": 1089,
+   "files": 201,
+   "domains": {
+    "Khác / Chưa xác định": 482,
+    "Tôn giáo": 194,
+    "Chính trị và chính quyền": 158,
+    "Xã hội và đẳng cấp": 88,
+    "Giao diện và hệ thống chung": 82,
+    "Quân sự": 29,
+    "Địa lý và lãnh thổ": 25,
+    "Kinh tế và thương mại": 18,
+    "Ngoại giao và quan hệ quốc gia": 18
+   },
+   "senses": {
+    "belief": 15,
+    "religion_synonym": 6
+   }
+  },
+  "Religion": {
+   "rows": 1042,
+   "reviewed": 9,
+   "visible_rows": 586,
+   "files": 125,
+   "domains": {
+    "Giao diện và hệ thống chung": 498,
+    "Khác / Chưa xác định": 198,
+    "Tôn giáo": 165,
+    "Chính trị và chính quyền": 76,
+    "Ngoại giao và quan hệ quốc gia": 44,
+    "Xã hội và đẳng cấp": 26,
+    "Quân sự": 23,
+    "Kinh tế và thương mại": 9,
+    "Địa lý và lãnh thổ": 3
+   },
+   "senses": {
+    "mechanic": 9
+   }
+  },
+  "Industry": {
+   "rows": 250,
+   "reviewed": 24,
+   "visible_rows": 250,
+   "files": 60,
+   "domains": {
+    "Khác / Chưa xác định": 158,
+    "Giao diện và hệ thống chung": 30,
+    "Kinh tế và thương mại": 25,
+    "Chính trị và chính quyền": 15,
+    "Xã hội và đẳng cấp": 11,
+    "Địa lý và lãnh thổ": 9,
+    "Tôn giáo": 1,
+    "Quân sự": 1
+   },
+   "senses": {
+    "trade_branch": 15,
+    "diligence": 1,
+    "promotion_system": 8
+   }
+  },
+  "Core": {
+   "rows": 316,
+   "reviewed": 26,
+   "visible_rows": 204,
+   "files": 85,
+   "domains": {
+    "Giao diện và hệ thống chung": 121,
+    "Khác / Chưa xác định": 114,
+    "Chính trị và chính quyền": 23,
+    "Ngoại giao và quan hệ quốc gia": 22,
+    "Quân sự": 14,
+    "Tôn giáo": 11,
+    "Xã hội và đẳng cấp": 6,
+    "Kinh tế và thương mại": 5
+   },
+   "senses": {
+    "general": 13,
+    "territorial_status": 13
+   }
+  }
+ }
+}

@@ -1,0 +1,254 @@
+#!/usr/bin/env python3
+"""EU5VH Glossary Evidence Pass 2 - build the concordance (DRAFT - NOT APPROVED).
+
+Run from the repository root:
+    python3 -I scripts/glossary/build_concordance.py
+Reads source files from the pinned git commit (not the working tree), merges the
+hand-written judgements in senses.tsv / annotations.tsv, and writes the CSV,
+the manifest and the statistics file. Deterministic: same commit, same output.
+"""
+import collections, csv, hashlib, io, json, pathlib, re, subprocess, sys
+
+SOURCE_REV = "a14427c2652454f8aa5394ec22aa91163ed1184b"
+VI_DIR = "Europa Universalis V Viet hoa"
+HERE = pathlib.Path(__file__).resolve().parent
+OUT = pathlib.Path("documentation/glossary")
+
+# term -> (scope, visible-text regex, concept-link / $game_concept_*$ name regex)
+TERMS = {
+ "Country": ("glossary", r"countr(?:y|ies)", r"countr(?:y|ies)(?:_s)?"),
+ "State": ("glossary", r"states?", r"states?"),
+ "Nation": ("related", r"nations?", r"nations?"),
+ "Ruler": ("glossary", r"rulers?", r"rulers?(?:_s)?"),
+ "Monarch": ("glossary", r"monarchs?", r"monarchs?"),
+ "Monarchy": ("glossary", r"monarch(?:y|ies)", r"monarch(?:y|ies)"),
+ "King": ("related", r"kings?", r"kings?"),
+ "Subject": ("glossary", r"subjects?", r"(?:(?:dis)?loyal_|non_sovereign_)?subjects?"),
+ "Vassal": ("glossary", r"vassals?", r"vassals?"),
+ "Tributary": ("glossary", r"tributar(?:y|ies)", r"tributar(?:y|ies)"),
+ "Overlord": ("related", r"overlords?", r"(?:direct_)?overlords?"),
+ "Personal Union": ("glossary", r"personal unions?", r"personal_unions?"),
+ "Annexation": ("glossary", r"annex(?:ation|ations|ed|ing|es)?", r"annex(?:ation|ations|ed|ing)?"),
+ "Integration": ("glossary", r"integrat(?:e|ed|es|ing|ion|ions)", r"integrat(?:e|ed|ing|ion|ion_status)"),
+ "Location": ("glossary", r"locations?", r"locations?(?:_with_icon)?"),
+ "Province": ("glossary", r"provinces?", r"provinces?"),
+ "Area": ("glossary", r"areas?", r"areas?"),
+ "Region": ("glossary", r"regions?", r"regions?"),
+ "Pop": ("glossary", r"pops?", r"pops?"),
+ "Population": ("glossary", r"populations?", r"(?:total_)?population"),
+ "Pop Type / Social Class": ("related", r"pop types?|social class(?:es)?", r"pop_types?"),
+ "Estate": ("glossary", r"estates?", r"estates?"),
+ "Nobility": ("glossary", r"nobility", r"nobility"),
+ "Noble": ("related", r"nobles?", r"nobles?"),
+ "Clergy": ("glossary", r"clergy", r"clergy"),
+ "Cleric": ("related", r"clerics?", r"clerics?"),
+ "Burghers": ("glossary", r"burghers?", r"burghers?"),
+ "Commoners": ("glossary", r"commoners?", r"commoners?"),
+ "Peasants": ("glossary", r"peasants?", r"peasants?"),
+ "Levy": ("glossary", r"lev(?:y|ies|ied|ying)", r"(?:army_|navy_)?lev(?:y|ies)"),
+ "Regiment": ("glossary", r"regiments?", r"(?:regular_|private_)?regiments?"),
+ "Standing Army": ("glossary", r"standing arm(?:y|ies)", r"standing_arm(?:y|ies)"),
+ "Regular Army": ("related", r"regular (?:army|armies|regiments?)", r"regular_(?:army|regiments?)"),
+ "Stability": ("glossary", r"stability", r"stability(?:_i|_investment)?"),
+ "Legitimacy": ("glossary", r"legitimacy", r"legitimacy(?:_i)?"),
+ "Prestige": ("glossary", r"prestige", r"prestige(?:_i)?"),
+ "Opinion": ("glossary", r"opinions?", r"(?:(?:diplomatic|cultural|religious|estate)_)?opinions?(?:_i)?"),
+ "Trust": ("related", r"trust(?:ed|s)?", r"trust(?:ed|_i|_equilibrium)?"),
+ "Authority": ("glossary", r"authorit(?:y|ies)", r"(?:\w+_)?authority"),
+ "Power": ("glossary", r"powers?", r"(?:\w+_)?powers?"),
+ "Control": ("glossary", r"control(?:s|led|ling)?", r"(?:max_|self_)?control(?:led|s|_i)?"),
+ "Proximity": ("glossary", r"proximity", r"proximity"),
+ "Faith": ("glossary", r"faiths?", r"faith"),
+ "Religion": ("related", r"religions?", r"(?:\w+_)?religions?"),
+ "Industry": ("glossary", r"industr(?:y|ies)", r"industr(?:y|ies)"),
+ "Core": ("glossary", r"cores?|cored", r"cores?|cored"),
+}
+VIS = {t: re.compile(r"(?<![A-Za-z])(?:%s)(?![A-Za-z])" % v[1], re.I) for t, v in TERMS.items()}
+LINK = {t: re.compile(r"(?:%s)\Z" % v[2], re.I) for t, v in TERMS.items()}
+
+LINE = re.compile(r'^\s*([^\s#:][^:]*):\d*\s*"(.*)"')
+BRACKET = re.compile(r"\[([^\[\]]*)\]")
+CONCEPT_PIPE = re.compile(r"^\s*(\w+)\s*\|[^|]*$")
+CONCEPT_FN = re.compile(r"Concept\(\s*'(\w+)'")
+DOLLAR = re.compile(r"\$([^$\s]+)\$")
+# Data functions that render a term's in-game label, e.g. [ShowSubjectTypeName('vassal')].
+DISPLAY = re.compile(r"(?:Show|Get)(SubjectType|EstateType|Estate|PopType|GovernmentType)Name\w*\(\s*'(\w+)'")
+DISPLAY_TERMS = {("SubjectType", "vassal"): "Vassal", ("SubjectType", "tributary"): "Tributary",
+    ("PopType", "nobles"): "Noble", ("PopType", "clergy"): "Cleric", ("PopType", "burghers"): "Burghers",
+    ("PopType", "peasants"): "Peasants", ("GovernmentType", "monarchy"): "Monarchy"}
+for _kind in ("Estate", "EstateType"):
+    DISPLAY_TERMS.update({(_kind, "nobles_estate"): "Nobility", (_kind, "clergy_estate"): "Clergy",
+        (_kind, "burghers_estate"): "Burghers", (_kind, "peasants_estate"): "Commoners"})
+MARKUP = re.compile(r"@\w+!|#[A-Za-z_!]+")
+
+# File-name based domain. This is Contextual Evidence only, never a meaning claim.
+DOMAINS = [
+ ("Tôn giáo", r"religio|church|cathol|pope|papa|islam|buddh|hindu|reformation|heres|saint|god|holy|cardinal"),
+ ("Quân sự", r"combat|army|arm(y|ies)_|unit|war(_|s_)|military|navy|naval|siege|general|casus|mercenar|regiment|levy|levies|battle"),
+ ("Ngoại giao và quan hệ quốc gia", r"diplom|subject|country_interaction|international_org|union|peace|treat|hre|empire|relation|rival|alliance|wargoal"),
+ ("Kinh tế và thương mại", r"econom|trade|market|goods|building|production|food|loan|bank|coloni"),
+ ("Xã hội và đẳng cấp", r"estate|pops?_|societ|cultur|language|dynast|character|marriage"),
+ ("Địa lý và lãnh thổ", r"location|province|area|region|climate|terrain|topograph|vegetation|continent|map|explor|expedition"),
+ ("Chính trị và chính quyền", r"government|law|reform|polic|cabinet|parliament|govern|privilege|bureaucra|formable|integration|core|situation|disaster"),
+ ("Giao diện và hệ thống chung", r"interface|gui|tooltip|alert|message|hint|tutorial|setting|menu|frontend|outliner|notification|concept|trigger|effect|modifier|common|debug|achievement|credits|mapmode|game_rule|loading"),
+]
+def domain_of(path):
+    rel = path[len("source/"):].lower()
+    name = rel.rsplit("/", 1)[-1]
+    if rel.startswith("location_names/"):
+        return "Địa lý và lãnh thổ"
+    for key in (name, rel):
+        for label, pat in DOMAINS:
+            if re.search(pat, key):
+                return label
+    return "Khác / Chưa xác định"
+
+def git(*args):
+    return subprocess.run(["git", *args], capture_output=True, check=True).stdout
+
+def parse(data):
+    entries, bad = {}, []
+    for no, line in enumerate(data.decode("utf-8-sig").splitlines(), 1):
+        m = LINE.match(line)
+        if m:
+            entries.setdefault(m.group(1), (no, m.group(2)))
+        else:
+            s = line.strip()
+            if s and not s.startswith("#") and not s.startswith("l_english:"):
+                bad.append((no, s[:120]))
+    return entries, bad
+
+def match(value):
+    """Return {term: [(match_type, form)]} plus the variables present."""
+    brackets = BRACKET.findall(value)
+    dollars = DOLLAR.findall(value)
+    links = []
+    for b in brackets:
+        m = CONCEPT_PIPE.match(b)
+        if m:
+            links.append(("concept_link", m.group(1)))
+        links += [("concept_link", n) for n in CONCEPT_FN.findall(b)]
+    for d in dollars:
+        d = d.split("|")[0]
+        if d.startswith("game_concept_"):
+            links.append(("variable_ref", re.sub(r"(_desc)$", "", d[13:])))
+    plain = value
+    for _ in range(3):
+        plain = BRACKET.sub(" ", plain)
+    plain = MARKUP.sub(" ", DOLLAR.sub(" ", plain))
+    hits = collections.defaultdict(list)
+    for term in TERMS:
+        for m in VIS[term].finditer(plain):
+            hits[term].append(("visible_word", m.group(0)))
+        for kind, name in links:
+            if LINK[term].match(name):
+                hits[term].append((kind, name))
+    for b in brackets:
+        for kind, name in DISPLAY.findall(b):
+            if (kind, name) in DISPLAY_TERMS:
+                hits[DISPLAY_TERMS[kind, name]].append(("display_function", name))
+    variables = ["[%s]" % b for b in brackets] + ["$%s$" % d for d in dollars]
+    return hits, variables
+
+def tsv(name):
+    p = HERE / name
+    if not p.exists():
+        return []
+    with p.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader((l for l in f if not l.startswith("#")), delimiter="\t", quoting=csv.QUOTE_NONE))
+
+# Renderings to look for in the existing Vietnamese text of entries where the English word is visible.
+# Co-occurrence only (no word alignment): a hit does not prove the word translates the term.
+VI_CHECK = {
+ "State": ["nhà nước", "quốc gia", "tiểu bang", "trạng thái"], "Subject": ["chủ thể", "chư hầu", "thần dân", "đối tượng", "chủ đề", "phụ thuộc"],
+ "Vassal": ["chư hầu"], "Tributary": ["chư hầu", "nhánh sông", "cống nạp"], "Overlord": ["lãnh chúa", "chúa tể", "bá chủ", "tông chủ"],
+ "Annexation": ["sáp nhập", "phụ lục"], "Integration": ["hợp nhất", "tích hợp", "hội nhập", "sáp nhập"],
+ "Location": ["địa điểm", "vị trí", "khu vực"], "Area": ["khu vực", "vùng", "lĩnh vực"], "Region": ["vùng", "khu vực"],
+ "Estate": ["đẳng cấp", "điền trang", "bất động sản", "tầng lớp"], "Levy": ["thuế", "trưng binh", "trưng tập", "nghĩa vụ"],
+ "Legitimacy": ["chính danh", "hợp pháp", "chính thống", "chính đáng"], "Opinion": ["ý kiến", "quan điểm", "thiện cảm"],
+ "Authority": ["quyền lực", "thẩm quyền", "quyền uy", "chính quyền"], "Power": ["quyền lực", "sức mạnh", "cường quốc", "nguồn điện"],
+ "Faith": ["đức tin", "tín ngưỡng", "niềm tin", "tôn giáo"], "Core": ["cốt lõi", "lõi"], "Pop": ["pop", "nhạc pop", "dân số", "dân cư"],
+ "Ruler": ["người cai trị", "thước"], "Clergy": ["giáo sĩ", "tăng lữ"]}
+
+def main():
+    files = sorted(f for f in git("ls-tree", "-r", "-z", "--name-only", SOURCE_REV, "--", "source").decode().split("\0") if f.endswith(".yml"))
+    vi_files = set(git("ls-tree", "-r", "-z", "--name-only", SOURCE_REV, "--", VI_DIR).decode().split("\0"))
+    senses = {(r["term"], r["sense_id"]): r for r in tsv("senses.tsv")}
+    notes = {}
+    for r in tsv("annotations.tsv"):
+        k = (r["term"], r["key"])
+        assert k not in notes, "duplicate annotation %s" % (k,)
+        assert (r["term"], r["sense_id"]) in senses, "unknown sense %s" % r
+        notes[k] = r
+    fields = ["term", "term_scope", "source_file", "source_line", "localization_key", "english_text", "vietnamese_reference",
+              "match_types", "matched_forms", "variables", "domain", "review_status", "sense_id", "concept",
+              "relation_note", "vietnamese_proposal", "evidence_type", "confidence", "limitation_note"]
+    manifest, rows, used = [], [], set()
+    stats = {t: {"rows": 0, "reviewed": 0, "visible": 0, "files": set(), "domains": collections.Counter(), "senses": collections.Counter()} for t in TERMS}
+    total_entries, entries_hit, unparsed, failed = 0, 0, [], []
+    all_keys = collections.Counter()
+    for f in files:
+        data = git("show", "%s:%s" % (SOURCE_REV, f))
+        try:
+            entries, bad = parse(data)
+        except UnicodeDecodeError as e:
+            failed.append([f, str(e)]); manifest.append([f, hashlib.sha256(data).hexdigest(), 0, 0, "FAILED"]); continue
+        unparsed += [[f, n, s] for n, s in bad]
+        vi_path = VI_DIR + "/" + f[len("source/"):]
+        vi = parse(git("show", "%s:%s" % (SOURCE_REV, vi_path)))[0] if vi_path in vi_files else {}
+        total_entries += len(entries)
+        n_hit = 0
+        for key, (no, value) in entries.items():
+            all_keys[key] += 1
+            hits, variables = match(value)
+            # an annotation may also attach a term to an entry that the patterns miss
+            for (t, k) in notes:
+                if k == key and t not in hits:
+                    hits[t] = [("key_context", key)]
+            if not hits:
+                continue
+            n_hit += 1; entries_hit += 1
+            vv = vi.get(key, (0, None))[1]
+            vi_ref = "" if vv is None else ("(chưa dịch)" if vv == value else vv)
+            for term in sorted(hits):
+                a = notes.get((term, key))
+                s = senses[(term, a["sense_id"])] if a else {}
+                if a: used.add((term, key))
+                dom = domain_of(f)
+                rows.append([term, TERMS[term][0], f, no, key, value, vi_ref,
+                    "|".join(sorted({h[0] for h in hits[term]})), "|".join(sorted({h[1] for h in hits[term]})),
+                    " ".join(variables), dom, "REVIEWED" if a else "INDEX_ONLY",
+                    a["sense_id"] if a else "", s.get("concept", ""), s.get("relation", ""), s.get("vietnamese", ""),
+                    a["evidence_type"] if a else "", a["confidence"] if a else "",
+                    (a.get("note") or "") if a else "Chưa rà soát ngữ nghĩa; khớp theo mẫu chuỗi. Lĩnh vực suy theo tên tệp."])
+                st = stats[term]
+                st["rows"] += 1; st["files"].add(f); st["domains"][dom] += 1
+                st["visible"] += any(h[0] == "visible_word" for h in hits[term])
+                if a: st["reviewed"] += 1; st["senses"][a["sense_id"]] += 1
+        manifest.append([f, hashlib.sha256(data).hexdigest(), len(entries), n_hit, "OK"])
+    vi_check = {}
+    for term, words in VI_CHECK.items():
+        done = [r[6].lower() for r in rows if r[0] == term and "visible_word" in r[7] and r[6] not in ("", "(chưa dịch)")]
+        vi_check[term] = {"translated_entries": len(done),
+            "contains": {w: sum(bool(re.search(r"(?<!\w)%s(?!\w)" % w, v)) for v in done) for w in words}}
+    missing = sorted(set(notes) - used)
+    assert not missing, "annotations pointing at keys absent from snapshot: %s" % missing
+    rows.sort(key=lambda r: (r[0], r[2], r[3]))
+    def write(path, header, body):
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            w = csv.writer(fh, lineterminator="\n"); w.writerow(header); w.writerows(body)
+    write(OUT / "GLOSSARY_CONCORDANCE.csv", fields, rows)
+    write(HERE / "source_manifest.csv", ["source_file", "sha256", "entries", "matched_entries", "status"], manifest)
+    summary = {"source_rev": SOURCE_REV, "files_total": len(files), "files_ok": len(files) - len(failed), "failed": failed,
+        "entries_total": total_entries, "entries_matched": entries_hit, "rows": len(rows),
+        "rows_reviewed": sum(s["reviewed"] for s in stats.values()), "unparsed_lines": unparsed,
+        "vi_check": vi_check, "duplicate_keys": sum(1 for c in all_keys.values() if c > 1),
+        "vi_files_matched": sum(1 for f in files if VI_DIR + "/" + f[7:] in vi_files),
+        "domains": dict(collections.Counter(r[10] for r in rows).most_common()),
+        "terms": {t: {"rows": s["rows"], "reviewed": s["reviewed"], "visible_rows": s["visible"], "files": len(s["files"]),
+                      "domains": dict(s["domains"].most_common()), "senses": dict(s["senses"])} for t, s in stats.items()}}
+    (HERE / "stats.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print({k: v for k, v in summary.items() if k not in ("terms", "unparsed_lines", "domains", "vi_check")}, summary["unparsed_lines"])
+
+if __name__ == "__main__":
+    sys.exit(main())
