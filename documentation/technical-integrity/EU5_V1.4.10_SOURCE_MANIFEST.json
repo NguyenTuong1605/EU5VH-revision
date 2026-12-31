@@ -1,0 +1,2936 @@
+{
+  "manifest_id": "EU5VH-SOURCE-MANIFEST-001",
+  "status": "EVIDENCE_SNAPSHOT",
+  "target": "Europa Universalis V v1.4.10 English localization source",
+  "source_repository": "NguyenTuong1605/EU5VH-revision",
+  "source_commit": "f00d85d3c54c3f138d0034020319c7b53dc58815",
+  "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
+  "source_root": "source/",
+  "selection": "All tracked Git blobs under source/ whose paths end in .yml",
+  "file_count": 584,
+  "total_size_bytes": 22075727,
+  "hash_note": "git_blob_sha1 is Git's object identifier for the exact blob bytes; it is not a standalone SHA-256 digest.",
+  "completeness": "The recursive Git tree response was not truncated. This manifest pins the file inventory and blob identities; it does not by itself reproduce grammar-survey aggregate counts.",
+  "files": [
+    {
+      "path": "source/_achievements_l_english.yml",
+      "git_blob_sha1": "850037705b7a66d7acec23530663e64d3d1e72b6",
+      "size_bytes": 20088
+    },
+    {
+      "path": "source/_debug_l_english.yml",
+      "git_blob_sha1": "3a95da8418cdce6840ea7e95822c2a05638ffea3",
+      "size_bytes": 7800
+    },
+    {
+      "path": "source/actions_l_english.yml",
+      "git_blob_sha1": "ef351aade0dc3919c0340815cdb1137bbf5766db",
+      "size_bytes": 145935
+    },
+    {
+      "path": "source/advances_l_english.yml",
+      "git_blob_sha1": "8c499c616caff46f84bb506d33d62677a2bb8bec",
+      "size_bytes": 1453665
+    },
+    {
+      "path": "source/ai_personalities_l_english.yml",
+      "git_blob_sha1": "a96a4a3fc2985e70275c6515b53d8b17d94fdd4d",
+      "size_bytes": 15290
+    },
+    {
+      "path": "source/alerts_l_english.yml",
+      "git_blob_sha1": "fd64e7f67a81b638dec0a9456f47797954693172",
+      "size_bytes": 45231
+    },
+    {
+      "path": "source/ambitions_l_english.yml",
+      "git_blob_sha1": "f57d55a43287018c317cd5f481de82080d4ebf75",
+      "size_bytes": 4753
+    },
+    {
+      "path": "source/area_l_english.yml",
+      "git_blob_sha1": "01306b4c52e522eb1ba77103f2a264125ca0a419",
+      "size_bytes": 29440
+    },
+    {
+      "path": "source/area_preferences_l_english.yml",
+      "git_blob_sha1": "10793bf82cd21206f87b7d12fa91976ba739736c",
+      "size_bytes": 6317
+    },
+    {
+      "path": "source/artists_l_english.yml",
+      "git_blob_sha1": "166c5e7b37f29c2d3455b14a3741b2bb48d57086",
+      "size_bytes": 180741
+    },
+    {
+      "path": "source/auto_modifiers_l_english.yml",
+      "git_blob_sha1": "723471b8b24dce329731ff5571195c45d8cc4332",
+      "size_bytes": 22697
+    },
+    {
+      "path": "source/battle_simulator_l_english.yml",
+      "git_blob_sha1": "73a047d0b084ca6ce7d6640715eebe2a62a0f46c",
+      "size_bytes": 1422
+    },
+    {
+      "path": "source/bookmarks_l_english.yml",
+      "git_blob_sha1": "1951239fea993707cb6dbc3387906f6b430c4a9f",
+      "size_bytes": 688
+    },
+    {
+      "path": "source/buildings_l_english.yml",
+      "git_blob_sha1": "adce5c3ebdfd2d4bc6ed1256a7e362e0df1b6f98",
+      "size_bytes": 138451
+    },
+    {
+      "path": "source/bureaucracies_l_english.yml",
+      "git_blob_sha1": "68773da4596d957e90ab501932f61cf69f38ef0e",
+      "size_bytes": 14145
+    },
+    {
+      "path": "source/caesar_tools_l_english.yml",
+      "git_blob_sha1": "cb3c8eeb52be06894220772b017ffc003ce69167",
+      "size_bytes": 4097
+    },
+    {
+      "path": "source/canal_l_english.yml",
+      "git_blob_sha1": "af1617dc94b06d5af498b07a67d1d4af334fc5ba",
+      "size_bytes": 1498
+    },
+    {
+      "path": "source/casus_belli_l_english.yml",
+      "git_blob_sha1": "c37333336f60a5b9b44c083317542e701716948b",
+      "size_bytes": 25206
+    },
+    {
+      "path": "source/character_interactions_l_english.yml",
+      "git_blob_sha1": "fbb654da7abd641d474e24a00febe9b0c8e08c67",
+      "size_bytes": 27393
+    },
+    {
+      "path": "source/character_l_english.yml",
+      "git_blob_sha1": "1f1c4a4b33c2d93a7e619ccbe448458a1157d6c5",
+      "size_bytes": 14871
+    },
+    {
+      "path": "source/character_names_dynamic_l_english.yml",
+      "git_blob_sha1": "aaa6af47b9e97c7226bcbeaccce0d3370098617a",
+      "size_bytes": 978282
+    },
+    {
+      "path": "source/character_names_l_english.yml",
+      "git_blob_sha1": "2a761ef58c5f3a77398c814a0854ebc066821a15",
+      "size_bytes": 705066
+    },
+    {
+      "path": "source/colonisation_l_english.yml",
+      "git_blob_sha1": "539c01be2bccdf5442c5a28b3e21ce9138835f12",
+      "size_bytes": 6146
+    },
+    {
+      "path": "source/colony_feedback_l_english.yml",
+      "git_blob_sha1": "90f0369c6f233c22b595c9d1e688ecb636ea7c93",
+      "size_bytes": 7579
+    },
+    {
+      "path": "source/combat_l_english.yml",
+      "git_blob_sha1": "eede1b55bf6a41716fafabe2afa57226dc2338d5",
+      "size_bytes": 2490
+    },
+    {
+      "path": "source/common_used_strings_l_english.yml",
+      "git_blob_sha1": "e4e99941ee233ef772fded955ffb5106a3e79179",
+      "size_bytes": 4572
+    },
+    {
+      "path": "source/construction_cost_reasons_l_english.yml",
+      "git_blob_sha1": "d55cbbc1bcf40f85eb12f1195ab9c61bbb07f205",
+      "size_bytes": 1506
+    },
+    {
+      "path": "source/core_l_english.yml",
+      "git_blob_sha1": "1c7cff0e9d1ac71fe76dd75f407247cc3d7e943d",
+      "size_bytes": 25440
+    },
+    {
+      "path": "source/country_description_category_l_english.yml",
+      "git_blob_sha1": "997350e8a8b4a2230649148b79906e66586a071c",
+      "size_bytes": 2834
+    },
+    {
+      "path": "source/country_history_l_english.yml",
+      "git_blob_sha1": "0afae811eb8d9aa34e22d08a54076232162f93ce",
+      "size_bytes": 129552
+    },
+    {
+      "path": "source/country_interactions_l_english.yml",
+      "git_blob_sha1": "7975183c6453c2a637a6c3ba4c6d9eb71b77b389",
+      "size_bytes": 162065
+    },
+    {
+      "path": "source/country_names_l_english.yml",
+      "git_blob_sha1": "136eba943353b14aacc51d603b8eeecdff95dc3a",
+      "size_bytes": 98908
+    },
+    {
+      "path": "source/credits_l_english.yml",
+      "git_blob_sha1": "dfe35b474972866e7ee2f0516462b3206e2417a8",
+      "size_bytes": 27696
+    },
+    {
+      "path": "source/cultural_and_languages_l_english.yml",
+      "git_blob_sha1": "181ad02c4abe09fc89d20c6c337bfbddab233b3f",
+      "size_bytes": 77868
+    },
+    {
+      "path": "source/culture_groups_l_english.yml",
+      "git_blob_sha1": "b0fef8e0ed9e727aa258e45affd9a818204a6960",
+      "size_bytes": 45560
+    },
+    {
+      "path": "source/customizable_localization_l_english.yml",
+      "git_blob_sha1": "74a7e1ed8051d93ade4c74b3bd1b89105bdbfe48",
+      "size_bytes": 11156
+    },
+    {
+      "path": "source/decisions/aragon_decisions_l_english.yml",
+      "git_blob_sha1": "b167f7cef927a4d349d5eed25e8d8b469ac732ed",
+      "size_bytes": 1045
+    },
+    {
+      "path": "source/decisions/canal_decisions_l_english.yml",
+      "git_blob_sha1": "7e08601f692fcfad59c8f63d403977cf7b9e0c81",
+      "size_bytes": 2149
+    },
+    {
+      "path": "source/decisions/coal_prospecting_l_english.yml",
+      "git_blob_sha1": "446fd90cc51f7e222420f8a3c028d759e09a6754",
+      "size_bytes": 1338
+    },
+    {
+      "path": "source/decisions/flavor_decisions_byz_l_english.yml",
+      "git_blob_sha1": "acd96f6d66837447b5f23ab00acfc057cc7c9e13",
+      "size_bytes": 1628
+    },
+    {
+      "path": "source/decisions/flavor_decisions_eng_l_english.yml",
+      "git_blob_sha1": "e541bf8677f1083a902c47e9bdba3d87c720977b",
+      "size_bytes": 29020
+    },
+    {
+      "path": "source/decisions/flavor_decisions_fra_l_english.yml",
+      "git_blob_sha1": "fd2b24c17c215ff78f9a1272c8257b0542443333",
+      "size_bytes": 23372
+    },
+    {
+      "path": "source/decisions/flavor_decisions_hab_l_english.yml",
+      "git_blob_sha1": "34dda95b0272b714b5a905c03f1fd3f273505d0c",
+      "size_bytes": 8555
+    },
+    {
+      "path": "source/decisions/flavor_decisions_jap_l_english.yml",
+      "git_blob_sha1": "ab00ebd708cc6e98fefd3832f4443ca259ea1dad",
+      "size_bytes": 1057
+    },
+    {
+      "path": "source/decisions/flavor_decisions_lat_l_english.yml",
+      "git_blob_sha1": "059580da7a59285521fceed3833cf0ed36000ddb",
+      "size_bytes": 8210
+    },
+    {
+      "path": "source/decisions/flavor_decisions_pol_l_english.yml",
+      "git_blob_sha1": "3d448792640417419202ed388c130919f2635657",
+      "size_bytes": 7855
+    },
+    {
+      "path": "source/decisions/flavor_decisions_rus_l_english.yml",
+      "git_blob_sha1": "802cf3d0b22b7e7c8fcfd804e883da5b618352f7",
+      "size_bytes": 57301
+    },
+    {
+      "path": "source/decisions/flavor_decisions_tur_l_english.yml",
+      "git_blob_sha1": "55f0ac18a679cf8a0774df0201ef7919de8b847d",
+      "size_bytes": 18333
+    },
+    {
+      "path": "source/decisions/flavor_decisions_various_l_english.yml",
+      "git_blob_sha1": "920b7a762bca9da8c6e0c17edf6aac85960985f2",
+      "size_bytes": 59123
+    },
+    {
+      "path": "source/decisions/generic_age_decisions_l_english.yml",
+      "git_blob_sha1": "52019cca429070e205840d5d709e651fad45e84d",
+      "size_bytes": 7537
+    },
+    {
+      "path": "source/decisions/granada_decisions_l_english.yml",
+      "git_blob_sha1": "170bbbba7bf29ca69ef3ea81719620ffa1528a4e",
+      "size_bytes": 458
+    },
+    {
+      "path": "source/decisions/manila_galleon_charter_l_english.yml",
+      "git_blob_sha1": "2eca94f9eb9c36e6f832028c597489993f4d3135",
+      "size_bytes": 799
+    },
+    {
+      "path": "source/decisions/spanish_councils_decisions_l_english.yml",
+      "git_blob_sha1": "6381ac4b822168282d50a40d3c4a5195080f923d",
+      "size_bytes": 2335
+    },
+    {
+      "path": "source/declare_war_l_english.yml",
+      "git_blob_sha1": "fa856b9a4776fc25709376065bab54efeacab425",
+      "size_bytes": 4712
+    },
+    {
+      "path": "source/diplomacy_l_english.yml",
+      "git_blob_sha1": "662e4c3227b5dfa5fd01e042d663871f59dd3460",
+      "size_bytes": 276151
+    },
+    {
+      "path": "source/diplomatic_status_l_english.yml",
+      "git_blob_sha1": "6f979d80187bb9707adafe7251e4ecfa5bad4844",
+      "size_bytes": 24092
+    },
+    {
+      "path": "source/disasters_l_english.yml",
+      "git_blob_sha1": "37aef6b34ff172398cab90640e1cf89d450b9acd",
+      "size_bytes": 40200
+    },
+    {
+      "path": "source/diseases_l_english.yml",
+      "git_blob_sha1": "7728b8f4986e653c525d2ed27e87143abb29bb30",
+      "size_bytes": 2922
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_actions_l_english.yml",
+      "git_blob_sha1": "c44d9ba96afaf97d77d95c256d05e94cc99b3142",
+      "size_bytes": 10170
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_advances_l_english.yml",
+      "git_blob_sha1": "88d7a0c1d5719267ddc05bdf6311c866a1188d9c",
+      "size_bytes": 1989
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_character_interactions_l_english.yml",
+      "git_blob_sha1": "6b8264238d0e7bb80ae3202e502ef04946e1f616",
+      "size_bytes": 3289
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_character_l_english.yml",
+      "git_blob_sha1": "7a0ddbec0056a67e9bec75e922905a8e8e6f8479",
+      "size_bytes": 246
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_disasters_l_english.yml",
+      "git_blob_sha1": "1b5ce4c66218057c3e1c5b19236ddcea8ba9a391",
+      "size_bytes": 25287
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_economy_l_english.yml",
+      "git_blob_sha1": "a382940717b1ce7e61877e0f17fbd5225ecd96c2",
+      "size_bytes": 593
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_flavor_byz_l_english.yml",
+      "git_blob_sha1": "2b86dabb7e455d4c870fcc0e00aeaa5a1a56a906",
+      "size_bytes": 7732
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_government_l_english.yml",
+      "git_blob_sha1": "e050dea62b89e4ae14755a4fe164e7e7bf19285b",
+      "size_bytes": 11226
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_latinization_vs_hellenization_l_english.yml",
+      "git_blob_sha1": "14bc677a50f93031dc5ea6e286a48a663d084dfc",
+      "size_bytes": 24429
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_messages_l_english.yml",
+      "git_blob_sha1": "74f280c71d60fc429925eb04b32b882c06b90f5f",
+      "size_bytes": 17062
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_modifier_types_l_english.yml",
+      "git_blob_sha1": "06beeaf1596f78d3a03507d50c28c19e5a879793",
+      "size_bytes": 4789
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_opinions_l_english.yml",
+      "git_blob_sha1": "93bdb5e063e6fe9cd8b6cdd79dcbaace08f62185",
+      "size_bytes": 422
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_orthodox_events_l_english.yml",
+      "git_blob_sha1": "b6e0108683a32ec0bb66385f7b35fd8fce611c6f",
+      "size_bytes": 8268
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_reformation_l_english.yml",
+      "git_blob_sha1": "4e3f9170d2fb03da30f9a0b2cacb64063e6257e3",
+      "size_bytes": 5795
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_religion_l_english.yml",
+      "git_blob_sha1": "5f38566a37ecd6c66a0075b12cb7e48d7e4cb63e",
+      "size_bytes": 45346
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_static_modifiers_l_english.yml",
+      "git_blob_sha1": "9832421d0085ce56a301738d6451e1036edea6ad",
+      "size_bytes": 7148
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_subject_interactions_l_english.yml",
+      "git_blob_sha1": "2c8e2ea967ed35be00ba986dce5ea6767e8dcd2b",
+      "size_bytes": 487
+    },
+    {
+      "path": "source/dlc/d008_fate_of_the_phoenix/D008_units_l_english.yml",
+      "git_blob_sha1": "0ce2912052e124327e74381bc8015e8297c2e7e6",
+      "size_bytes": 4355
+    },
+    {
+      "path": "source/dynasty_names_l_english.yml",
+      "git_blob_sha1": "58511f8b37f1aee14e58b781ee0c3e3cdc6a1355",
+      "size_bytes": 62142
+    },
+    {
+      "path": "source/economy_l_english.yml",
+      "git_blob_sha1": "9a9ccff9ad8110c7c8c0d97eb9976582d09f09ef",
+      "size_bytes": 61989
+    },
+    {
+      "path": "source/editor_l_english.yml",
+      "git_blob_sha1": "73cbc73af84e2936b266a1646dde6ca367555c3f",
+      "size_bytes": 44
+    },
+    {
+      "path": "source/effects_l_english.yml",
+      "git_blob_sha1": "06da4e90d73697f7ca89f75e3c16d2de0141da11",
+      "size_bytes": 280151
+    },
+    {
+      "path": "source/encyclopedia_l_english.yml",
+      "git_blob_sha1": "07c254f9cd335efd429f98487a10df517ae27cbe",
+      "size_bytes": 3285
+    },
+    {
+      "path": "source/end_game_view_l_english.yml",
+      "git_blob_sha1": "c1d0e1997a7795aa2d0ef9251aa7b9e9d86349a4",
+      "size_bytes": 1468
+    },
+    {
+      "path": "source/estate_l_english.yml",
+      "git_blob_sha1": "64f0d971386ffc57fb344d25ecf50be093c03e60",
+      "size_bytes": 110549
+    },
+    {
+      "path": "source/estate_religion_discontent_l_english.yml",
+      "git_blob_sha1": "6cd89f8677bf004a24b1ee1cec1332258ff20715",
+      "size_bytes": 1206
+    },
+    {
+      "path": "source/events/character/artist_events_l_english.yml",
+      "git_blob_sha1": "3207c7e0a6b020d4309713b4ce5da31b535ab6cf",
+      "size_bytes": 41736
+    },
+    {
+      "path": "source/events/character/character_events_l_english.yml",
+      "git_blob_sha1": "8353acca0d718064dcaa71f8e30b5a98a60e34c7",
+      "size_bytes": 654
+    },
+    {
+      "path": "source/events/character/consort_events_l_english.yml",
+      "git_blob_sha1": "d9abc501ceee645bec27e405272fea7229feda24",
+      "size_bytes": 25567
+    },
+    {
+      "path": "source/events/character/court_flavor_events_l_english.yml",
+      "git_blob_sha1": "0e916a3b119a166647b67623bb2c4e234ad201e9",
+      "size_bytes": 23764
+    },
+    {
+      "path": "source/events/character/dynastic_l_english.yml",
+      "git_blob_sha1": "f09634e58d4d3b99e544fdc76129ecb718393bbc",
+      "size_bytes": 19256
+    },
+    {
+      "path": "source/events/character/ibn_battuta_events_l_english.yml",
+      "git_blob_sha1": "3481ba5fe87d2ba82d01ef10e4ed6044e7ceee16",
+      "size_bytes": 17327
+    },
+    {
+      "path": "source/events/character/noble_marriage_l_english.yml",
+      "git_blob_sha1": "0e1ee004eb1f3d2a0c96cacb73b19e8c402e1f4d",
+      "size_bytes": 1971
+    },
+    {
+      "path": "source/events/character/personality_events_l_english.yml",
+      "git_blob_sha1": "9b9cce1a5b72b61acd980c924406484568a0de0b",
+      "size_bytes": 42055
+    },
+    {
+      "path": "source/events/civil_war_events_l_english.yml",
+      "git_blob_sha1": "bed1cea6b0735f06f642b97cb252ab57a2dab38b",
+      "size_bytes": 380
+    },
+    {
+      "path": "source/events/colonial_federation_events_l_english.yml",
+      "git_blob_sha1": "2fabc7f31713ca63c133be2dc4dd6d2ddfc2178f",
+      "size_bytes": 1352
+    },
+    {
+      "path": "source/events/colonization/colonial_charter_l_english.yml",
+      "git_blob_sha1": "edead960118751e4fd826f28ac3d85ac2c5d861e",
+      "size_bytes": 5455
+    },
+    {
+      "path": "source/events/colonization/colonial_nation_l_english.yml",
+      "git_blob_sha1": "a74011bfcafd716972aeff69077742d7d39b9c12",
+      "size_bytes": 7798
+    },
+    {
+      "path": "source/events/colonization/colonial_policies_l_english.yml",
+      "git_blob_sha1": "229a55c5e29867186d45521eff79ccf881246d67",
+      "size_bytes": 6446
+    },
+    {
+      "path": "source/events/colonization/conquest_of_paradise_l_english.yml",
+      "git_blob_sha1": "b317eaab8c74df2fe75e3753a0b27ad206b67e5a",
+      "size_bytes": 11356
+    },
+    {
+      "path": "source/events/colonization/conquistador_l_english.yml",
+      "git_blob_sha1": "fb495cde37fee039c3d6d2221e58d9f180ff2701",
+      "size_bytes": 1089
+    },
+    {
+      "path": "source/events/colonization/settle_the_frontier_l_english.yml",
+      "git_blob_sha1": "82fdda3b73c7cc49c748b7063e8440fce924e6dd",
+      "size_bytes": 8073
+    },
+    {
+      "path": "source/events/culture/cultural_event_l_english.yml",
+      "git_blob_sha1": "549375282d1f929d1d7e81c23de6dc784e86cd15",
+      "size_bytes": 9153
+    },
+    {
+      "path": "source/events/culture/culture_greek_events_l_english.yml",
+      "git_blob_sha1": "137668b4cf2d6710bee6446d42c33f69a92a84c9",
+      "size_bytes": 42556
+    },
+    {
+      "path": "source/events/culture/culture_iberian_events_l_english.yml",
+      "git_blob_sha1": "e27834d49088b8f4a97f1dbfb4fd801c2a10e7ce",
+      "size_bytes": 23413
+    },
+    {
+      "path": "source/events/culture/culture_italian_events_l_english.yml",
+      "git_blob_sha1": "83870b01d7744345838893001844d52b08d82c3b",
+      "size_bytes": 32393
+    },
+    {
+      "path": "source/events/culture/culture_japan_l_english.yml",
+      "git_blob_sha1": "24a14f2a33ee6c2304322bed9ab0831c71363627",
+      "size_bytes": 33595
+    },
+    {
+      "path": "source/events/culture/culture_maghrebi_events_l_english.yml",
+      "git_blob_sha1": "d96d6f61c1b7776a8f60d8f524abb9bd54e46c93",
+      "size_bytes": 34243
+    },
+    {
+      "path": "source/events/culture/culture_religion_events_l_english.yml",
+      "git_blob_sha1": "6f886e4ec8e982f61847cda980b2b1fff5ca39d8",
+      "size_bytes": 17303
+    },
+    {
+      "path": "source/events/culture/haudenosaunee_l_english.yml",
+      "git_blob_sha1": "0094e8fac3a331f7c8de6e90aaad3087092af616",
+      "size_bytes": 2917
+    },
+    {
+      "path": "source/events/culture/language_events_l_english.yml",
+      "git_blob_sha1": "f7f5ef73db69b74b754d3adba0037aa56da97811",
+      "size_bytes": 4219
+    },
+    {
+      "path": "source/events/culture/maghrebi_cultural_change_events_l_english.yml",
+      "git_blob_sha1": "918e2e9d61b8a09d3bf46df09ec59d51c292c9ad",
+      "size_bytes": 1525
+    },
+    {
+      "path": "source/events/DHE/flavor_ach_l_english.yml",
+      "git_blob_sha1": "7aae91e6f6f1945706b458226f172f8a6ddf2ea2",
+      "size_bytes": 20105
+    },
+    {
+      "path": "source/events/DHE/flavor_ara_l_english.yml",
+      "git_blob_sha1": "e7fda1b3bd829d28a1879c387a56dd5b8a1c3f31",
+      "size_bytes": 60764
+    },
+    {
+      "path": "source/events/DHE/flavor_arm_l_english.yml",
+      "git_blob_sha1": "32f176ea592842cec6a3faee849b1f7f597d5172",
+      "size_bytes": 1308
+    },
+    {
+      "path": "source/events/DHE/flavor_ath_l_english.yml",
+      "git_blob_sha1": "51026ea0cb2d286122dd9790661a8f49b5fec56e",
+      "size_bytes": 24838
+    },
+    {
+      "path": "source/events/DHE/flavor_ayd_l_english.yml",
+      "git_blob_sha1": "aa6e270e0571f608384d764a389133de4647320d",
+      "size_bytes": 1205
+    },
+    {
+      "path": "source/events/DHE/flavor_ayu_l_english.yml",
+      "git_blob_sha1": "9fe9617632ff65c1bd847d5053a5062e25a73b16",
+      "size_bytes": 14779
+    },
+    {
+      "path": "source/events/DHE/flavor_azt_l_english.yml",
+      "git_blob_sha1": "1ef1c432bf5d57e7101c54c33989ed392ed399ab",
+      "size_bytes": 17023
+    },
+    {
+      "path": "source/events/DHE/flavor_bah_l_english.yml",
+      "git_blob_sha1": "005cceb1dc2035ddb7ea2a7d34936f1dfc8e9864",
+      "size_bytes": 3304
+    },
+    {
+      "path": "source/events/DHE/flavor_bav_l_english.yml",
+      "git_blob_sha1": "20b75dbcaedf64f630bee372d935847327a09019",
+      "size_bytes": 32677
+    },
+    {
+      "path": "source/events/DHE/flavor_bei_l_english.yml",
+      "git_blob_sha1": "255a173a06fbcfd458b9ad3625ff27adce43cf74",
+      "size_bytes": 1268
+    },
+    {
+      "path": "source/events/DHE/flavor_ben_l_english.yml",
+      "git_blob_sha1": "bb13bd51d71b900778b3694f358b72f310ad38e4",
+      "size_bytes": 5212
+    },
+    {
+      "path": "source/events/DHE/flavor_bng_l_english.yml",
+      "git_blob_sha1": "4c0e8ca688b66250faa2cde7400a294adae3a49f",
+      "size_bytes": 12103
+    },
+    {
+      "path": "source/events/DHE/flavor_boh_l_english.yml",
+      "git_blob_sha1": "2cd95258ab15144d4f29fac037fe6984ffc473e3",
+      "size_bytes": 49393
+    },
+    {
+      "path": "source/events/DHE/flavor_bos_l_english.yml",
+      "git_blob_sha1": "1553b421fc9d3c2ad532aae23a8d6c673351ca3c",
+      "size_bytes": 6893
+    },
+    {
+      "path": "source/events/DHE/flavor_brapru_l_english.yml",
+      "git_blob_sha1": "c7f895801ee522a0303bfa3d3b387a74aa107225",
+      "size_bytes": 79582
+    },
+    {
+      "path": "source/events/DHE/flavor_brb_l_english.yml",
+      "git_blob_sha1": "95f4c955f23d7506ac24dbe84e598674e4921809",
+      "size_bytes": 793
+    },
+    {
+      "path": "source/events/DHE/flavor_bri_l_english.yml",
+      "git_blob_sha1": "85363890e9cc2facbebb48ec8def03956986ab10",
+      "size_bytes": 480
+    },
+    {
+      "path": "source/events/DHE/flavor_bul_l_english.yml",
+      "git_blob_sha1": "2f27ad23a90d4becf0139a90cda0dc9c48bbcd53",
+      "size_bytes": 14204
+    },
+    {
+      "path": "source/events/DHE/flavor_byz_l_english.yml",
+      "git_blob_sha1": "39fd549d5f174434f358ca0e1966bc4b80bf75c0",
+      "size_bytes": 84562
+    },
+    {
+      "path": "source/events/DHE/flavor_byz_ser_l_english.yml",
+      "git_blob_sha1": "b9322e92f5be7a0d0660cb42da25364e7d40c9b1",
+      "size_bytes": 6506
+    },
+    {
+      "path": "source/events/DHE/flavor_byz_ven_l_english.yml",
+      "git_blob_sha1": "502f00b6381edb10014e53adeee3b0b58500b40c",
+      "size_bytes": 11186
+    },
+    {
+      "path": "source/events/DHE/flavor_cas_l_english.yml",
+      "git_blob_sha1": "95721ad4dcaeb0b55b6a38b26699a50265a2fdf2",
+      "size_bytes": 241767
+    },
+    {
+      "path": "source/events/DHE/flavor_cas_por_l_english.yml",
+      "git_blob_sha1": "24e0b4796ff3e94a7b54c8ac4c37755e3ac65a13",
+      "size_bytes": 1828
+    },
+    {
+      "path": "source/events/DHE/flavor_cas_rio_salado_l_english.yml",
+      "git_blob_sha1": "ce330ff6d30ccbec293e62b7bb9b4d5dcbad4514",
+      "size_bytes": 6196
+    },
+    {
+      "path": "source/events/DHE/flavor_chb_l_english.yml",
+      "git_blob_sha1": "fa55ee15de817c77412ffa68ab52ac6002e926cb",
+      "size_bytes": 1851
+    },
+    {
+      "path": "source/events/DHE/flavor_chi_dai_l_english.yml",
+      "git_blob_sha1": "dc5afb999d94d79cc801e3d11453e7d0b92020c3",
+      "size_bytes": 8871
+    },
+    {
+      "path": "source/events/DHE/flavor_chi_l_english.yml",
+      "git_blob_sha1": "bb7c96e54de4208880704368e98b5b3d56644381",
+      "size_bytes": 123598
+    },
+    {
+      "path": "source/events/DHE/flavor_chi_mon_l_english.yml",
+      "git_blob_sha1": "66bf55639c6c4d3a6d12430e46252d24f3e24b6d",
+      "size_bytes": 5465
+    },
+    {
+      "path": "source/events/DHE/flavor_chk_l_english.yml",
+      "git_blob_sha1": "b31208b1b7990390a7de0a1fea3a310627bbc250",
+      "size_bytes": 20292
+    },
+    {
+      "path": "source/events/DHE/flavor_cro_l_english.yml",
+      "git_blob_sha1": "7d9c3f420c4c5ee221e3439ee13bed4276369386",
+      "size_bytes": 7751
+    },
+    {
+      "path": "source/events/DHE/flavor_csu_l_english.yml",
+      "git_blob_sha1": "bf1856d96bf3b2fdf647f6da4650f43ae42a1e04",
+      "size_bytes": 6738
+    },
+    {
+      "path": "source/events/DHE/flavor_dah_l_english.yml",
+      "git_blob_sha1": "45f38ab0c78ad5db5fdd8da2b249e584c9d72bbc",
+      "size_bytes": 994
+    },
+    {
+      "path": "source/events/DHE/flavor_dai_l_english.yml",
+      "git_blob_sha1": "67bc84bc64fb8b28b615d1a78b851acda3f4e0a0",
+      "size_bytes": 7157
+    },
+    {
+      "path": "source/events/DHE/flavor_dan_corfitz_ulfeldt_l_english.yml",
+      "git_blob_sha1": "986ca6bc52ace2136636f1b5ebef1074a304d33c",
+      "size_bytes": 6214
+    },
+    {
+      "path": "source/events/DHE/flavor_dan_l_english.yml",
+      "git_blob_sha1": "797aacfa1e965eaf46f17ca16a3d6b3a075ec761",
+      "size_bytes": 78564
+    },
+    {
+      "path": "source/events/DHE/flavor_dan_skane_war_l_english.yml",
+      "git_blob_sha1": "dd1c4574b2af3aa48f5d3bd2171c8d3011eaabab",
+      "size_bytes": 5365
+    },
+    {
+      "path": "source/events/DHE/flavor_dit_l_english.yml",
+      "git_blob_sha1": "c1b4b1540165b5f4cb1eb1624c2e87f2de3e56fd",
+      "size_bytes": 813
+    },
+    {
+      "path": "source/events/DHE/flavor_dlh_l_english.yml",
+      "git_blob_sha1": "5dae2f33f33eb4ecb9a5face780a656a08d34aeb",
+      "size_bytes": 59712
+    },
+    {
+      "path": "source/events/DHE/flavor_eng_diplomacy_l_english.yml",
+      "git_blob_sha1": "f465aa7250d012aaf4ff39ee11ce4492fe5ab947",
+      "size_bytes": 25620
+    },
+    {
+      "path": "source/events/DHE/flavor_eng_l_english.yml",
+      "git_blob_sha1": "30066b3de51cc89e8dfe00089a7a67bb90db5d16",
+      "size_bytes": 326950
+    },
+    {
+      "path": "source/events/DHE/flavor_ere_l_english.yml",
+      "git_blob_sha1": "72883b3447c259515ddc252e4545e47381b08d88",
+      "size_bytes": 5863
+    },
+    {
+      "path": "source/events/DHE/flavor_eth_l_english.yml",
+      "git_blob_sha1": "fce57aa1a9524ec39e5361cb2e1355772936a481",
+      "size_bytes": 41776
+    },
+    {
+      "path": "source/events/DHE/flavor_flo_l_english.yml",
+      "git_blob_sha1": "1c13553fb5e8822f135a28627545a4b030494271",
+      "size_bytes": 46556
+    },
+    {
+      "path": "source/events/DHE/flavor_fra_dau_l_english.yml",
+      "git_blob_sha1": "ae4740bb8af1bcc4f404d887cb96052c42ae6d88",
+      "size_bytes": 4176
+    },
+    {
+      "path": "source/events/DHE/flavor_fra_l_english.yml",
+      "git_blob_sha1": "615d8aec23b5bc544136d7d32dad71c9764c2fe6",
+      "size_bytes": 277068
+    },
+    {
+      "path": "source/events/DHE/flavor_fra_sco_l_english.yml",
+      "git_blob_sha1": "99d54ee1c38e020b53f624e6722ede5b9ca548b4",
+      "size_bytes": 17212
+    },
+    {
+      "path": "source/events/DHE/flavor_gen_l_english.yml",
+      "git_blob_sha1": "6897048c428bf0ab0e9b13e3565fceefb4f4bdc5",
+      "size_bytes": 42750
+    },
+    {
+      "path": "source/events/DHE/flavor_gen_tun_l_english.yml",
+      "git_blob_sha1": "d9b430fd951cb617acc518f9bcf9b454b1484c59",
+      "size_bytes": 2985
+    },
+    {
+      "path": "source/events/DHE/flavor_geo_l_english.yml",
+      "git_blob_sha1": "ea6a9d885ab15d47da30f3818681e36ba5c20e28",
+      "size_bytes": 25609
+    },
+    {
+      "path": "source/events/DHE/flavor_glh_l_english.yml",
+      "git_blob_sha1": "4d2d1ad1f1a63f1f5471ee7159853dcf0bec0bb5",
+      "size_bytes": 6857
+    },
+    {
+      "path": "source/events/DHE/flavor_gra_l_english.yml",
+      "git_blob_sha1": "d21d57289107d8d0223fe383f25e25264a30456a",
+      "size_bytes": 28768
+    },
+    {
+      "path": "source/events/DHE/flavor_grm_l_english.yml",
+      "git_blob_sha1": "c9a27b9b03b490d715ca085282d29c622a9dbf1b",
+      "size_bytes": 1157
+    },
+    {
+      "path": "source/events/DHE/flavor_hab_l_english.yml",
+      "git_blob_sha1": "deab5b8acfc25ab00f8ad77714c2086c43a25d54",
+      "size_bytes": 166946
+    },
+    {
+      "path": "source/events/DHE/flavor_hab_tir_l_english.yml",
+      "git_blob_sha1": "22798991e3073c7df25b67c9153af3fbcc802837",
+      "size_bytes": 9389
+    },
+    {
+      "path": "source/events/DHE/flavor_ham_l_english.yml",
+      "git_blob_sha1": "40ea20ec339a1f3d63e0ba9524d812175ad40a50",
+      "size_bytes": 2871
+    },
+    {
+      "path": "source/events/DHE/flavor_hol_l_english.yml",
+      "git_blob_sha1": "1d967d4fdf1b9c2360f4d1321a7752adf57d39d2",
+      "size_bytes": 39432
+    },
+    {
+      "path": "source/events/DHE/flavor_hsa_l_english.yml",
+      "git_blob_sha1": "dab15d0e6a9780f89780549660ae5e445d7802fd",
+      "size_bytes": 9843
+    },
+    {
+      "path": "source/events/DHE/flavor_hun_l_english.yml",
+      "git_blob_sha1": "129f128dd288851c5a479b39ee3e584b447c7441",
+      "size_bytes": 68190
+    },
+    {
+      "path": "source/events/DHE/flavor_hun_ser_l_english.yml",
+      "git_blob_sha1": "5a814a13d37745e51982f4f684aba081f5958eaf",
+      "size_bytes": 3475
+    },
+    {
+      "path": "source/events/DHE/flavor_hun_ven_l_english.yml",
+      "git_blob_sha1": "af4046a5853a46ec246b4863517f70be195760a4",
+      "size_bytes": 2355
+    },
+    {
+      "path": "source/events/DHE/flavor_ice_l_english.yml",
+      "git_blob_sha1": "5b92b86d3252b668c96a757635b7fe6bc265a3f5",
+      "size_bytes": 2265
+    },
+    {
+      "path": "source/events/DHE/flavor_ira_l_english.yml",
+      "git_blob_sha1": "203cd5dd813ca0bc9c33ff392855ef8cf1dc2df4",
+      "size_bytes": 68557
+    },
+    {
+      "path": "source/events/DHE/flavor_ire_l_english.yml",
+      "git_blob_sha1": "35ac98af953403c90c86cc3c937ecccf5eaa98a5",
+      "size_bytes": 4545
+    },
+    {
+      "path": "source/events/DHE/flavor_iro_iroquois_l_english.yml",
+      "git_blob_sha1": "abe593b33ab02a5374c8034d228a67584ee9df1c",
+      "size_bytes": 26854
+    },
+    {
+      "path": "source/events/DHE/flavor_jap_kor_l_english.yml",
+      "git_blob_sha1": "05a89a389b6f451a9985b6f55935a1900351e43e",
+      "size_bytes": 1476
+    },
+    {
+      "path": "source/events/DHE/flavor_jap_l_english.yml",
+      "git_blob_sha1": "7784bdf4f96318ed1f64a9cead57bc5e776c175c",
+      "size_bytes": 56846
+    },
+    {
+      "path": "source/events/DHE/flavor_jol_l_english.yml",
+      "git_blob_sha1": "54e9510ec8d870eae8c6c23ca32461b4bcfe03b3",
+      "size_bytes": 1124
+    },
+    {
+      "path": "source/events/DHE/flavor_kbo_l_english.yml",
+      "git_blob_sha1": "f64a84261c1cf7588e9a650a4925c6cdd4564bba",
+      "size_bytes": 10714
+    },
+    {
+      "path": "source/events/DHE/flavor_khm_l_english.yml",
+      "git_blob_sha1": "8914f087ff448c3bc9d8d4ac62e426c48b2eb7a2",
+      "size_bytes": 2284
+    },
+    {
+      "path": "source/events/DHE/flavor_kie_l_english.yml",
+      "git_blob_sha1": "d9e177cec63ba6f4ef2283f5677864bf7c2ce109",
+      "size_bytes": 12059
+    },
+    {
+      "path": "source/events/DHE/flavor_kni_l_english.yml",
+      "git_blob_sha1": "978e70434b4accccb857a5ae37d46140116571d6",
+      "size_bytes": 29824
+    },
+    {
+      "path": "source/events/DHE/flavor_kni_pap_l_english.yml",
+      "git_blob_sha1": "f9a97b62d8e355450730ea24d742ef3248f737e8",
+      "size_bytes": 4524
+    },
+    {
+      "path": "source/events/DHE/flavor_kol_l_english.yml",
+      "git_blob_sha1": "39fc36fe56ed72750b89abb66ac35563f6e9f303",
+      "size_bytes": 497
+    },
+    {
+      "path": "source/events/DHE/flavor_kor_l_english.yml",
+      "git_blob_sha1": "28b49a2afcc07e53107fe378302289ffd4a583ee",
+      "size_bytes": 46362
+    },
+    {
+      "path": "source/events/DHE/flavor_lat_restored_l_english.yml",
+      "git_blob_sha1": "eb9de670e9240dff0d4693f15ddb0e535651679f",
+      "size_bytes": 8291
+    },
+    {
+      "path": "source/events/DHE/flavor_lit_l_english.yml",
+      "git_blob_sha1": "d7c181039d8e0938b9eae73e07cda6f331ce6353",
+      "size_bytes": 58514
+    },
+    {
+      "path": "source/events/DHE/flavor_liv_l_english.yml",
+      "git_blob_sha1": "e4ca33f026ade87592b4caba86b8140c6f470266",
+      "size_bytes": 3013
+    },
+    {
+      "path": "source/events/DHE/flavor_loi_l_english.yml",
+      "git_blob_sha1": "70e234bbd243cc1523ef358747db9d79d8e7938a",
+      "size_bytes": 1804
+    },
+    {
+      "path": "source/events/DHE/flavor_lub_l_english.yml",
+      "git_blob_sha1": "26d7ae0990206fe9b6ab4e3e81f6c02115b81899",
+      "size_bytes": 2257
+    },
+    {
+      "path": "source/events/DHE/flavor_luc_l_english.yml",
+      "git_blob_sha1": "0514c5db00cb2918b59685eb1d2e0dd56d263ff6",
+      "size_bytes": 7417
+    },
+    {
+      "path": "source/events/DHE/flavor_mai_l_english.yml",
+      "git_blob_sha1": "3b04651819e5ff1952098e9362a10f98a58e90d0",
+      "size_bytes": 656
+    },
+    {
+      "path": "source/events/DHE/flavor_maj_l_english.yml",
+      "git_blob_sha1": "91001a46aba26139363f886aa1b209772cd6527f",
+      "size_bytes": 26587
+    },
+    {
+      "path": "source/events/DHE/flavor_mal_l_english.yml",
+      "git_blob_sha1": "8ae6877a00329925715ff9eb07763fbe21042d01",
+      "size_bytes": 29011
+    },
+    {
+      "path": "source/events/DHE/flavor_mam_l_english.yml",
+      "git_blob_sha1": "e73aa81974d13c50fe507fe64562c579c899e8e4",
+      "size_bytes": 75638
+    },
+    {
+      "path": "source/events/DHE/flavor_mch_l_english.yml",
+      "git_blob_sha1": "66b4b4d1c2ffda35ff68f6970777ee6c2e020f5c",
+      "size_bytes": 14314
+    },
+    {
+      "path": "source/events/DHE/flavor_mei_l_english.yml",
+      "git_blob_sha1": "88d4f3be8072bcaaed56d8b8b87531cb359cd353",
+      "size_bytes": 40387
+    },
+    {
+      "path": "source/events/DHE/flavor_mfa_l_english.yml",
+      "git_blob_sha1": "0b251799a8974427a76e1cefba4930a2ff2689a9",
+      "size_bytes": 14766
+    },
+    {
+      "path": "source/events/DHE/flavor_mll_l_english.yml",
+      "git_blob_sha1": "ca1d74e02d5e3d4fa2fbaaaa145dc24076233d1a",
+      "size_bytes": 23143
+    },
+    {
+      "path": "source/events/DHE/flavor_mlo_l_english.yml",
+      "git_blob_sha1": "b95c4776eff94b3fb17fb891f834f2b37255bb28",
+      "size_bytes": 46148
+    },
+    {
+      "path": "source/events/DHE/flavor_mol_l_english.yml",
+      "git_blob_sha1": "3921dd93b74a07c241d2227a1d6f4a214b48c9d9",
+      "size_bytes": 5331
+    },
+    {
+      "path": "source/events/DHE/flavor_mor_l_english.yml",
+      "git_blob_sha1": "ad9178fdcaa711c9d571754a60f5ae43939d7038",
+      "size_bytes": 35567
+    },
+    {
+      "path": "source/events/DHE/flavor_mor_maghrebi_wars_l_english.yml",
+      "git_blob_sha1": "46798fe077badb7222f0e281a5709fb415705136",
+      "size_bytes": 4838
+    },
+    {
+      "path": "source/events/DHE/flavor_mos_l_english.yml",
+      "git_blob_sha1": "a55ecf445825a7a3563541eceef9c6dbda21606d",
+      "size_bytes": 148229
+    },
+    {
+      "path": "source/events/DHE/flavor_mug_l_english.yml",
+      "git_blob_sha1": "17ffb447cc61eb6232a4b2eb68488b0274e5f9e1",
+      "size_bytes": 13781
+    },
+    {
+      "path": "source/events/DHE/flavor_nap_l_english.yml",
+      "git_blob_sha1": "ff450081069ba4759bd026ca3141d008b010b877",
+      "size_bytes": 49808
+    },
+    {
+      "path": "source/events/DHE/flavor_nap_pap_l_english.yml",
+      "git_blob_sha1": "3078c0a57df28bb2542f0b0439508a76128f366e",
+      "size_bytes": 5585
+    },
+    {
+      "path": "source/events/DHE/flavor_nav_l_english.yml",
+      "git_blob_sha1": "6e581ba15c807013739c1e315d12efa182b68df4",
+      "size_bytes": 38390
+    },
+    {
+      "path": "source/events/DHE/flavor_ned_l_english.yml",
+      "git_blob_sha1": "6393b367646abf40563c986a105e0cb4c836f886",
+      "size_bytes": 30229
+    },
+    {
+      "path": "source/events/DHE/flavor_ned_plc_l_english.yml",
+      "git_blob_sha1": "d4169df00d18f64ad81817f2de8687a0446859b9",
+      "size_bytes": 1309
+    },
+    {
+      "path": "source/events/DHE/flavor_nor_l_english.yml",
+      "git_blob_sha1": "5e06c1660d6e908a6f379d190d5e27bd76c01e2a",
+      "size_bytes": 9554
+    },
+    {
+      "path": "source/events/DHE/flavor_nov_l_english.yml",
+      "git_blob_sha1": "d5aab47f7b98c8d5827696dcf57953b3c1898cde",
+      "size_bytes": 39362
+    },
+    {
+      "path": "source/events/DHE/flavor_nur_l_english.yml",
+      "git_blob_sha1": "0d173505d868a7b56e36770da228aaba7a50949b",
+      "size_bytes": 963
+    },
+    {
+      "path": "source/events/DHE/flavor_oma_l_english.yml",
+      "git_blob_sha1": "793ae2e646873f34233f9adb875c0f9a140d3670",
+      "size_bytes": 15608
+    },
+    {
+      "path": "source/events/DHE/flavor_ori_l_english.yml",
+      "git_blob_sha1": "c200d73352ce521eb36ee0701cb0d3976ee466b1",
+      "size_bytes": 16008
+    },
+    {
+      "path": "source/events/DHE/flavor_orm_oma_l_english.yml",
+      "git_blob_sha1": "078c6fe897da74e33d9680c1d96c1499bdaf1174",
+      "size_bytes": 1179
+    },
+    {
+      "path": "source/events/DHE/flavor_oyo_l_english.yml",
+      "git_blob_sha1": "8a39b94754975cdf2ed5f2e25e51a0e0c93cc279",
+      "size_bytes": 580
+    },
+    {
+      "path": "source/events/DHE/flavor_pal_l_english.yml",
+      "git_blob_sha1": "b2648abe121d982abae46db5cc3f9a320b284567",
+      "size_bytes": 2707
+    },
+    {
+      "path": "source/events/DHE/flavor_pap_holy_league_l_english.yml",
+      "git_blob_sha1": "d194419081a9253196e6fdf070d8065b5c7bc487",
+      "size_bytes": 7957
+    },
+    {
+      "path": "source/events/DHE/flavor_pap_l_english.yml",
+      "git_blob_sha1": "b4cbe413e186c3e1df7a505de00dc8f735771926",
+      "size_bytes": 63427
+    },
+    {
+      "path": "source/events/DHE/flavor_pav_l_english.yml",
+      "git_blob_sha1": "16996855d1ef512ffcf4dfc1629a5234d03d852b",
+      "size_bytes": 1891
+    },
+    {
+      "path": "source/events/DHE/flavor_pis_l_english.yml",
+      "git_blob_sha1": "2639023b9343b07e754dac25c772c68839c9dd5a",
+      "size_bytes": 12416
+    },
+    {
+      "path": "source/events/DHE/flavor_plc_l_english.yml",
+      "git_blob_sha1": "2350d863569504a1f2eedcc2158f6fa59de6be2b",
+      "size_bytes": 32507
+    },
+    {
+      "path": "source/events/DHE/flavor_pol_l_english.yml",
+      "git_blob_sha1": "158f6cf88b4d3773eab5169f217b8006d8d230f3",
+      "size_bytes": 82819
+    },
+    {
+      "path": "source/events/DHE/flavor_por_l_english.yml",
+      "git_blob_sha1": "86dbe070e53418cc70abb8757a728a88ad180b6f",
+      "size_bytes": 94843
+    },
+    {
+      "path": "source/events/DHE/flavor_pue_tribes_l_english.yml",
+      "git_blob_sha1": "3b837c7fe0ddfd12e585fc85117b085d1116e220",
+      "size_bytes": 6099
+    },
+    {
+      "path": "source/events/DHE/flavor_rag_l_english.yml",
+      "git_blob_sha1": "7e5e9e74782bb89b9dcf889a6eb668799e4e8145",
+      "size_bytes": 2367
+    },
+    {
+      "path": "source/events/DHE/flavor_rus_l_english.yml",
+      "git_blob_sha1": "77d4dbe8a544aba65048adf542eb446e4b569557",
+      "size_bytes": 91556
+    },
+    {
+      "path": "source/events/DHE/flavor_sale_of_lusatia_l_english.yml",
+      "git_blob_sha1": "4dfe63be659603e1382130cb04633a71df9f6479",
+      "size_bytes": 4964
+    },
+    {
+      "path": "source/events/DHE/flavor_sav_l_english.yml",
+      "git_blob_sha1": "fcbb41b9ef2050b2294d679f4615b24346966910",
+      "size_bytes": 1016
+    },
+    {
+      "path": "source/events/DHE/flavor_sca_l_english.yml",
+      "git_blob_sha1": "afe67275681fc92044460a0ac2687f9d3f73a780",
+      "size_bytes": 1094
+    },
+    {
+      "path": "source/events/DHE/flavor_sco_l_english.yml",
+      "git_blob_sha1": "081f443bc41bf71bc8b4fd37868b4ad741c56ded",
+      "size_bytes": 75756
+    },
+    {
+      "path": "source/events/DHE/flavor_ser_l_english.yml",
+      "git_blob_sha1": "a65fec3cace7a8c4ecdf3c7e5a7e85303e1194eb",
+      "size_bytes": 34689
+    },
+    {
+      "path": "source/events/DHE/flavor_sie_l_english.yml",
+      "git_blob_sha1": "85b4f9f36867ca3aec1b17dc4339ea75055c14ad",
+      "size_bytes": 11909
+    },
+    {
+      "path": "source/events/DHE/flavor_son_l_english.yml",
+      "git_blob_sha1": "7d433588c7c77c7ad00ef4e831b018cf29bdec1b",
+      "size_bytes": 15452
+    },
+    {
+      "path": "source/events/DHE/flavor_swe_dan_l_english.yml",
+      "git_blob_sha1": "fd77682f5b57a693965bb6bb32a13ec878ac6b10",
+      "size_bytes": 1844
+    },
+    {
+      "path": "source/events/DHE/flavor_swe_l_english.yml",
+      "git_blob_sha1": "cdcd4d2c6b84e87eba9c26812d4599a04eb9e52e",
+      "size_bytes": 80115
+    },
+    {
+      "path": "source/events/DHE/flavor_swe_nov_l_english.yml",
+      "git_blob_sha1": "dc92329a9802fbaeb4b715a174c22f46ff3f2096",
+      "size_bytes": 11114
+    },
+    {
+      "path": "source/events/DHE/flavor_swi_l_english.yml",
+      "git_blob_sha1": "b6b9df57291a2f206adfd1ba2ac69951008d484a",
+      "size_bytes": 23645
+    },
+    {
+      "path": "source/events/DHE/flavor_teu_l_english.yml",
+      "git_blob_sha1": "24f67ab4b2d9aff56104a1dbc094ecc4d8e8bcf8",
+      "size_bytes": 41829
+    },
+    {
+      "path": "source/events/DHE/flavor_tim_l_english.yml",
+      "git_blob_sha1": "e657e8188417ae3c2e337128df2941c24a558bc2",
+      "size_bytes": 26733
+    },
+    {
+      "path": "source/events/DHE/flavor_timurid_governors_l_english.yml",
+      "git_blob_sha1": "3ddd55f0a033a9d742d241abcda7a02003cb7f45",
+      "size_bytes": 11149
+    },
+    {
+      "path": "source/events/DHE/flavor_tle_l_english.yml",
+      "git_blob_sha1": "1cc3709416e74ae05c0e2e58c56ce521dca78cbb",
+      "size_bytes": 10080
+    },
+    {
+      "path": "source/events/DHE/flavor_tre_l_english.yml",
+      "git_blob_sha1": "860915493067321a036b9f42104749ef1255a3f2",
+      "size_bytes": 10303
+    },
+    {
+      "path": "source/events/DHE/flavor_tri_l_english.yml",
+      "git_blob_sha1": "673641dcdffdefb01241a83adb17da6d29b095f4",
+      "size_bytes": 1039
+    },
+    {
+      "path": "source/events/DHE/flavor_tun_l_english.yml",
+      "git_blob_sha1": "013ddf7a71c82c9d18f3b351b6677e1c26c82952",
+      "size_bytes": 17915
+    },
+    {
+      "path": "source/events/DHE/flavor_tur_l_english.yml",
+      "git_blob_sha1": "ace8ddcf1e349441c2e592b552ed656811711e3c",
+      "size_bytes": 283254
+    },
+    {
+      "path": "source/events/DHE/flavor_usa_l_english.yml",
+      "git_blob_sha1": "ae71b3317871e767e55130ebc7e4ff73efffdeed",
+      "size_bytes": 14931
+    },
+    {
+      "path": "source/events/DHE/flavor_ven_l_english.yml",
+      "git_blob_sha1": "a0206ee44f0ac258c256404ca6a84fa6544e320f",
+      "size_bytes": 111416
+    },
+    {
+      "path": "source/events/DHE/flavor_ven_papal_interdicts_l_english.yml",
+      "git_blob_sha1": "3fdb7d7c2c54a814fb5cdc1ab9af0dba45d1b33b",
+      "size_bytes": 1471
+    },
+    {
+      "path": "source/events/DHE/flavor_ven_tur_conflict_l_english.yml",
+      "git_blob_sha1": "9e7b66f86822d0a4faa4a9695bab7790efb1db2e",
+      "size_bytes": 5663
+    },
+    {
+      "path": "source/events/DHE/flavor_ver_l_english.yml",
+      "git_blob_sha1": "7707aecc77df5f9960af8c8e3d7a03d2a9217115",
+      "size_bytes": 13445
+    },
+    {
+      "path": "source/events/DHE/flavor_vij_l_english.yml",
+      "git_blob_sha1": "7872d8976bbfcc604fbabca040f9d80dc1361f19",
+      "size_bytes": 40335
+    },
+    {
+      "path": "source/events/DHE/flavor_vol_l_english.yml",
+      "git_blob_sha1": "565fd739984bb9a887b1e82e4c88daec69df4952",
+      "size_bytes": 12355
+    },
+    {
+      "path": "source/events/DHE/flavor_wal_l_english.yml",
+      "git_blob_sha1": "32bbe3a8fd86a8ebfe06e78c3a35c0657fab100b",
+      "size_bytes": 647
+    },
+    {
+      "path": "source/events/DHE/flavor_wittelsbach_house_union_l_english.yml",
+      "git_blob_sha1": "d4ff7667e6bcb140e936a1b9505bc0743f831047",
+      "size_bytes": 7432
+    },
+    {
+      "path": "source/events/DHE/flavor_wls_l_english.yml",
+      "git_blob_sha1": "3edccc3bff9d80a52736dd9ff4f7f641670c998e",
+      "size_bytes": 7975
+    },
+    {
+      "path": "source/events/DHE/flavor_zan_l_english.yml",
+      "git_blob_sha1": "269ad263e0ca1e8de481a8bd17bf492ea94cd377",
+      "size_bytes": 11786
+    },
+    {
+      "path": "source/events/DHE/flavor_zaz_l_english.yml",
+      "git_blob_sha1": "a3ddcb46e29d5a20bf6347e3dfc06f7906ea813d",
+      "size_bytes": 7121
+    },
+    {
+      "path": "source/events/DHE/flavor_zmw_l_english.yml",
+      "git_blob_sha1": "89d1456d8f70c74f2bb5c8363cb029dbcb7d63c8",
+      "size_bytes": 9164
+    },
+    {
+      "path": "source/events/DHE/flavor_zzz_l_english.yml",
+      "git_blob_sha1": "ab1e7cf18e62b235255865d8c39242d8de08f2a7",
+      "size_bytes": 1275
+    },
+    {
+      "path": "source/events/diplomacy/border_friction_l_english.yml",
+      "git_blob_sha1": "0d6efe9e21b6ec98eedf89dc3a678b2434cf1e70",
+      "size_bytes": 1376
+    },
+    {
+      "path": "source/events/diplomacy/diplomacy_l_english.yml",
+      "git_blob_sha1": "eea6ab1af2d95546ecba6effdc6469bc944bfc22",
+      "size_bytes": 2346
+    },
+    {
+      "path": "source/events/diplomacy/espionage_events_l_english.yml",
+      "git_blob_sha1": "b2198d520e0ba50b000a0840973324412fe2c0a7",
+      "size_bytes": 7877
+    },
+    {
+      "path": "source/events/diplomacy/overextension_l_english.yml",
+      "git_blob_sha1": "bfa290d60a92331790d0633d2fa8b0721f03f9a5",
+      "size_bytes": 4530
+    },
+    {
+      "path": "source/events/diplomacy/subject_interaction_events_l_english.yml",
+      "git_blob_sha1": "9164b3bc66c385ab35632065387ef630182d3b0e",
+      "size_bytes": 20912
+    },
+    {
+      "path": "source/events/diplomacy/unionevents_l_english.yml",
+      "git_blob_sha1": "1ac6d22c0fdaf5b4ca5b1a81d8de6779d5cba08d",
+      "size_bytes": 5332
+    },
+    {
+      "path": "source/events/disasters/ambrosian_republic_l_english.yml",
+      "git_blob_sha1": "500841e5d80207845ff04f9dbab68711f0968742",
+      "size_bytes": 7008
+    },
+    {
+      "path": "source/events/disasters/aspiration_for_liberty_l_english.yml",
+      "git_blob_sha1": "c98d3be9ff4c441233898fb22c46c31b04ae888c",
+      "size_bytes": 4766
+    },
+    {
+      "path": "source/events/disasters/byzantine_succ_crisis_l_english.yml",
+      "git_blob_sha1": "bbbd7f454bfa6fb02a3946339ec8a3b5239c71e6",
+      "size_bytes": 15692
+    },
+    {
+      "path": "source/events/disasters/castilian_civil_war_l_english.yml",
+      "git_blob_sha1": "57fd0cfe4ae8037e64fe749326dad28ff7a19e18",
+      "size_bytes": 36717
+    },
+    {
+      "path": "source/events/disasters/coup_attempt_events_l_english.yml",
+      "git_blob_sha1": "3955de6d5efb5943171631a0fad25fa7f381a16c",
+      "size_bytes": 10499
+    },
+    {
+      "path": "source/events/disasters/court_and_country_l_english.yml",
+      "git_blob_sha1": "1c3d31f4ec3570f0557b7a2b7a81d82f836c11f4",
+      "size_bytes": 12448
+    },
+    {
+      "path": "source/events/disasters/crisis_of_faith_events_l_english.yml",
+      "git_blob_sha1": "9c7a538d8f5654c46b551b20ef481b1a0ea66c78",
+      "size_bytes": 8369
+    },
+    {
+      "path": "source/events/disasters/crisis_of_the_chinese_dynasty_l_english.yml",
+      "git_blob_sha1": "eeb4a950f1879479a406e6c93859279d6d325871",
+      "size_bytes": 9061
+    },
+    {
+      "path": "source/events/disasters/crisis_of_the_sayfawa_dynasty_l_english.yml",
+      "git_blob_sha1": "d004689a6f7ad64928f89821a669b5f7a6233db9",
+      "size_bytes": 7300
+    },
+    {
+      "path": "source/events/disasters/curse_of_stefan_uros_iii_l_english.yml",
+      "git_blob_sha1": "40d1d35ec05e2ed752b354440433011b8257114a",
+      "size_bytes": 3193
+    },
+    {
+      "path": "source/events/disasters/death_of_hayan_wuruk_l_english.yml",
+      "git_blob_sha1": "f7a1ea29eb7940fc50ac05763c32ae00c0218249",
+      "size_bytes": 4937
+    },
+    {
+      "path": "source/events/disasters/decline_of_empire_l_english.yml",
+      "git_blob_sha1": "779e72436f2cfa4300c246415b35b5f5732930a0",
+      "size_bytes": 9765
+    },
+    {
+      "path": "source/events/disasters/decline_of_majapahit_l_english.yml",
+      "git_blob_sha1": "9fbff48376d9c057ed9ac0f46177f6a91cec5d65",
+      "size_bytes": 8137
+    },
+    {
+      "path": "source/events/disasters/decline_of_mali_l_english.yml",
+      "git_blob_sha1": "26cab8084fa4b4b4ac6dd1eeb9f4c42c3b2b136b",
+      "size_bytes": 18165
+    },
+    {
+      "path": "source/events/disasters/disaster_ciompi_revolt_l_english.yml",
+      "git_blob_sha1": "852eb639b187ef0fb270c3a892381ba54a32f607",
+      "size_bytes": 6980
+    },
+    {
+      "path": "source/events/disasters/disaster_rise_of_the_szlachta_l_english.yml",
+      "git_blob_sha1": "18dfd8030ae50cbe53142a99e86df953b64a6a37",
+      "size_bytes": 6981
+    },
+    {
+      "path": "source/events/disasters/dissolution_of_delhi_disaster_l_english.yml",
+      "git_blob_sha1": "35404b8f77fecb58c6ae23fa2b7d9d03bb922ceb",
+      "size_bytes": 7500
+    },
+    {
+      "path": "source/events/disasters/english_civil_war_l_english.yml",
+      "git_blob_sha1": "300f09d52f45ec9a116c62cdb72ee3dff4fbefaa",
+      "size_bytes": 13267
+    },
+    {
+      "path": "source/events/disasters/french_wars_of_religion_l_english.yml",
+      "git_blob_sha1": "b89856c79857b6f89303ea5aaaf5e380bf1a63c8",
+      "size_bytes": 19656
+    },
+    {
+      "path": "source/events/disasters/hook_and_cod_wars_l_english.yml",
+      "git_blob_sha1": "1bd4720375f6216b3df2c51d80cb152bffd29a48",
+      "size_bytes": 35983
+    },
+    {
+      "path": "source/events/disasters/horde_civil_war_l_english.yml",
+      "git_blob_sha1": "c899258add767d024c710bb5ee4591d23a9d2446",
+      "size_bytes": 11679
+    },
+    {
+      "path": "source/events/disasters/muscovite_war_of_succession_l_english.yml",
+      "git_blob_sha1": "d933d0367ccbc990e9d729a3620c967465e3651f",
+      "size_bytes": 5302
+    },
+    {
+      "path": "source/events/disasters/oligarchic_capture_events_l_english.yml",
+      "git_blob_sha1": "293f9d4d611b90db9a46540d9af84712aaf26c8b",
+      "size_bytes": 6640
+    },
+    {
+      "path": "source/events/disasters/peasants_war_l_english.yml",
+      "git_blob_sha1": "85db0eea5e76ddfca728237e088d5c95cd43d8a1",
+      "size_bytes": 2590
+    },
+    {
+      "path": "source/events/disasters/reform_society_l_english.yml",
+      "git_blob_sha1": "cc630856842a46d2100b884f15bf10140a6430e7",
+      "size_bytes": 8890
+    },
+    {
+      "path": "source/events/disasters/religious_turmoil_l_english.yml",
+      "git_blob_sha1": "cfa3f951144e586cd64a64c01374118828652a45",
+      "size_bytes": 2703
+    },
+    {
+      "path": "source/events/disasters/revolution_disaster_l_english.yml",
+      "git_blob_sha1": "cfc3d009619396857800bc814c2da14e8aac447c",
+      "size_bytes": 3331
+    },
+    {
+      "path": "source/events/disasters/revolutionary_chaos_l_english.yml",
+      "git_blob_sha1": "07d17d54e8681afe78821e5082d69cedda5bd902",
+      "size_bytes": 24582
+    },
+    {
+      "path": "source/events/disasters/savonarola_l_english.yml",
+      "git_blob_sha1": "c1f9a2061a60e98842be5a37e1421b2153cbbcc9",
+      "size_bytes": 11689
+    },
+    {
+      "path": "source/events/disasters/sinicization_disaster_l_english.yml",
+      "git_blob_sha1": "b03e4ea3241e2de19bc71873a7607fbe5078041a",
+      "size_bytes": 7239
+    },
+    {
+      "path": "source/events/disasters/struggle_for_royal_power_l_english.yml",
+      "git_blob_sha1": "f937ae33e099ad2a0c38c213d29b3ae8bd973f65",
+      "size_bytes": 2241
+    },
+    {
+      "path": "source/events/disasters/succession_crisis_l_english.yml",
+      "git_blob_sha1": "a32b63c060471083c0717cf4157c05f46ee47be6",
+      "size_bytes": 11387
+    },
+    {
+      "path": "source/events/disasters/time_of_troubles_l_english.yml",
+      "git_blob_sha1": "108a969b2b6fc94aca33bf9902c51fb99f626aab",
+      "size_bytes": 16157
+    },
+    {
+      "path": "source/events/disasters/turmoil_in_brandenburg_l_english.yml",
+      "git_blob_sha1": "9b82aa864009c5b3ec3dc75d058e29cba707b97a",
+      "size_bytes": 51783
+    },
+    {
+      "path": "source/events/disasters/twilight_of_the_tsardom_l_english.yml",
+      "git_blob_sha1": "ae112f5c09dec4b4d9ab2791b7c99a6c706a0b97",
+      "size_bytes": 9724
+    },
+    {
+      "path": "source/events/disasters/war_of_the_aragonese_union_disaster_l_english.yml",
+      "git_blob_sha1": "4970f577a06012846320abe51ba636ade6579d08",
+      "size_bytes": 7389
+    },
+    {
+      "path": "source/events/disasters/war_of_the_roses_l_english.yml",
+      "git_blob_sha1": "c640c5f6f2683afba5fb7bdad7fa50ecc65a0820",
+      "size_bytes": 10688
+    },
+    {
+      "path": "source/events/earthquake_events_l_english.yml",
+      "git_blob_sha1": "d9b0f94a6cce0d9c6ff5e74ec9c10bc759014aaa",
+      "size_bytes": 8386
+    },
+    {
+      "path": "source/events/economy/banking_l_english.yml",
+      "git_blob_sha1": "2bfc571124d2f80f69bdd04e70f831c300542c76",
+      "size_bytes": 1284
+    },
+    {
+      "path": "source/events/economy/building_events_l_english.yml",
+      "git_blob_sha1": "c2709fee16372c9c81e12cc1295eba0487ea9140",
+      "size_bytes": 1183
+    },
+    {
+      "path": "source/events/economy/corruption_event_l_english.yml",
+      "git_blob_sha1": "675e60515d5a03d3008cd9a4138110e6c000d4ed",
+      "size_bytes": 17224
+    },
+    {
+      "path": "source/events/economy/industrialization_events_l_english.yml",
+      "git_blob_sha1": "fbeec416aa7f53da5eccc7aaa9520c539262c5c3",
+      "size_bytes": 15695
+    },
+    {
+      "path": "source/events/economy/market_decline_l_english.yml",
+      "git_blob_sha1": "ea6b610474b2749110bb73712ce1687525511b07",
+      "size_bytes": 911
+    },
+    {
+      "path": "source/events/economy/mercantilism_events_l_english.yml",
+      "git_blob_sha1": "5bc3918b36befc2089171371d4bd740cb2cc1814",
+      "size_bytes": 8477
+    },
+    {
+      "path": "source/events/economy/nanban_trade_l_english.yml",
+      "git_blob_sha1": "af81ee6467aa337238963bf0047cbd98815648a9",
+      "size_bytes": 8594
+    },
+    {
+      "path": "source/events/economy/prices_l_english.yml",
+      "git_blob_sha1": "fd8a15648c53546fcf16f7582d7b708500fb812d",
+      "size_bytes": 11251
+    },
+    {
+      "path": "source/events/economy/privateers_l_english.yml",
+      "git_blob_sha1": "d62eb455ff5bb69afc59d2a80e72774f6bcd6003",
+      "size_bytes": 7916
+    },
+    {
+      "path": "source/events/economy/slave_trade_l_english.yml",
+      "git_blob_sha1": "bd7deef62fc86d39b6886c160017a58ad554fd48",
+      "size_bytes": 1935
+    },
+    {
+      "path": "source/events/economy/trade_l_english.yml",
+      "git_blob_sha1": "03cef29cb59cd55a2534e381458291868ea9e1bd",
+      "size_bytes": 5854
+    },
+    {
+      "path": "source/events/estates/brahmins_estate_events_l_english.yml",
+      "git_blob_sha1": "d05b47318d7e0cc01c0b81281508d322f4c8d6ae",
+      "size_bytes": 10201
+    },
+    {
+      "path": "source/events/estates/burghers_estate_events_l_english.yml",
+      "git_blob_sha1": "9a4317f164ebb6bb7e9ea1ba5b30093ddd7ff3a8",
+      "size_bytes": 14380
+    },
+    {
+      "path": "source/events/estates/character_estates_l_english.yml",
+      "git_blob_sha1": "fb2c8bbf2a62e35e9a5635c5cb23b6d43c38b555",
+      "size_bytes": 3204
+    },
+    {
+      "path": "source/events/estates/clergy_estate_events_l_english.yml",
+      "git_blob_sha1": "265bff6708bdac5da2762b58ec74fc972c590823",
+      "size_bytes": 11725
+    },
+    {
+      "path": "source/events/estates/cossacks_estate_events_l_english.yml",
+      "git_blob_sha1": "00c9fd1aabf14f60251223e1e0a77fb459eddbf8",
+      "size_bytes": 14551
+    },
+    {
+      "path": "source/events/estates/nobles_estate_events_l_english.yml",
+      "git_blob_sha1": "6a4705e042b544bf681d0eceae5e55efaf70d7dd",
+      "size_bytes": 10823
+    },
+    {
+      "path": "source/events/expeditions/cape_route_to_india_events_l_english.yml",
+      "git_blob_sha1": "c6bc97952606ca70ae28b43165233b1b03e80700",
+      "size_bytes": 65534
+    },
+    {
+      "path": "source/events/expeditions/cartographic_survey_events_l_english.yml",
+      "git_blob_sha1": "04d3d895c97c12734de6f25fdcc73fb8ffa3961e",
+      "size_bytes": 18026
+    },
+    {
+      "path": "source/events/expeditions/circumnavigation_expedition_events_l_english.yml",
+      "git_blob_sha1": "66bba39ddce475ab3d610abdf35adf8a03f2b5dc",
+      "size_bytes": 43202
+    },
+    {
+      "path": "source/events/expeditions/expedition_succession_events_l_english.yml",
+      "git_blob_sha1": "c05d82b764acd6d3a78ed268f55423ad94c80df4",
+      "size_bytes": 1982
+    },
+    {
+      "path": "source/events/expeditions/grand_embassy_l_english.yml",
+      "git_blob_sha1": "7b7076c11255f99a7bf84748a469de658f72639c",
+      "size_bytes": 20370
+    },
+    {
+      "path": "source/events/expeditions/grand_tour_events_l_english.yml",
+      "git_blob_sha1": "50ddb2a4504a9c2a5e73cfac11f7412418a758d1",
+      "size_bytes": 65984
+    },
+    {
+      "path": "source/events/expeditions/hajj_caravan_events_l_english.yml",
+      "git_blob_sha1": "61ee795764638e3e5eab7ce72ec478960f236c3b",
+      "size_bytes": 18246
+    },
+    {
+      "path": "source/events/expeditions/mining_survey_events_l_english.yml",
+      "git_blob_sha1": "59a2f4484654566a386aa1ea6c505488ffcbba91",
+      "size_bytes": 36442
+    },
+    {
+      "path": "source/events/expeditions/pacific_crossing_events_l_english.yml",
+      "git_blob_sha1": "0f63e6f7279d9816568010ec297f29e5e38de8fd",
+      "size_bytes": 38762
+    },
+    {
+      "path": "source/events/expeditions/pilgrimage_expedition_events_l_english.yml",
+      "git_blob_sha1": "99d8ef81ec13b07512eadbcac33bc13e4072f266",
+      "size_bytes": 43079
+    },
+    {
+      "path": "source/events/expeditions/relic_expedition_events_l_english.yml",
+      "git_blob_sha1": "f118b29476b1a3b8b17f6335c1ee1b96b799645f",
+      "size_bytes": 38852
+    },
+    {
+      "path": "source/events/expeditions/treasure_fleet_events_l_english.yml",
+      "git_blob_sha1": "826f94bd460dd74eff1f014fcce90ef32a0605d1",
+      "size_bytes": 44233
+    },
+    {
+      "path": "source/events/expeditions/western_ocean_voyage_events_l_english.yml",
+      "git_blob_sha1": "c321e17979e99ff7b6ec7b94e0d3ce8767be2555",
+      "size_bytes": 18779
+    },
+    {
+      "path": "source/events/exploration/exploration_monthly_l_english.yml",
+      "git_blob_sha1": "0edaa9ba396ef00b0e834fed43a808cd1dcc8385",
+      "size_bytes": 31100
+    },
+    {
+      "path": "source/events/exploration/exploration_success_l_english.yml",
+      "git_blob_sha1": "96bfe01ef56aa1a00cafee568ea810d264234223",
+      "size_bytes": 418
+    },
+    {
+      "path": "source/events/flavor_iberian_union_l_english.yml",
+      "git_blob_sha1": "b0ba51fbc929cc31596733f1d0f5bcd18f73e6c9",
+      "size_bytes": 6534
+    },
+    {
+      "path": "source/events/free_cities_events_l_english.yml",
+      "git_blob_sha1": "2bf77493beeb522d13b2c3da79f24d35901edb87",
+      "size_bytes": 14381
+    },
+    {
+      "path": "source/events/government/devotion_events_l_english.yml",
+      "git_blob_sha1": "8a65a5e5a638e1896a9b2407fa545db38fcc632d",
+      "size_bytes": 34841
+    },
+    {
+      "path": "source/events/government/election_events_l_english.yml",
+      "git_blob_sha1": "ab27d0963fb989c9f27b3013abc82e915345349a",
+      "size_bytes": 4835
+    },
+    {
+      "path": "source/events/government/empires_l_english.yml",
+      "git_blob_sha1": "807c8bb2393c660a2566383258516f20c86fcdb4",
+      "size_bytes": 3321
+    },
+    {
+      "path": "source/events/government/government_conversion_l_english.yml",
+      "git_blob_sha1": "5ada07086f74c8d3726d41ee139dfe13a8cb9944",
+      "size_bytes": 1029
+    },
+    {
+      "path": "source/events/government/kritarchy_events_l_english.yml",
+      "git_blob_sha1": "bc4f0172f04cc62c767fc4d78b49782953f59e30",
+      "size_bytes": 423
+    },
+    {
+      "path": "source/events/government/laws_l_english.yml",
+      "git_blob_sha1": "a0cbd20a170d1f15deb76341ae16a2b518bb0692",
+      "size_bytes": 19114
+    },
+    {
+      "path": "source/events/government/military_order_events_l_english.yml",
+      "git_blob_sha1": "b2ca00d44f3bc867fb9bc25dc2368c7887771be1",
+      "size_bytes": 9167
+    },
+    {
+      "path": "source/events/government/parliaments_l_english.yml",
+      "git_blob_sha1": "6b90bc209d7d7a9f84738719c45e0e1aebf7a868",
+      "size_bytes": 41268
+    },
+    {
+      "path": "source/events/government/regency_estate_events_l_english.yml",
+      "git_blob_sha1": "214036346449c78db13673b8bc3c928edab370fb",
+      "size_bytes": 4178
+    },
+    {
+      "path": "source/events/government/regency_events_l_english.yml",
+      "git_blob_sha1": "0da03139de8fe97c7f3a55a824f846348de6ca9e",
+      "size_bytes": 8036
+    },
+    {
+      "path": "source/events/government/republic_factions_l_english.yml",
+      "git_blob_sha1": "bfd066f3abf2fce2a1ba2ab6d1a6c81e77bded62",
+      "size_bytes": 22239
+    },
+    {
+      "path": "source/events/government/republics_l_english.yml",
+      "git_blob_sha1": "f8e0c02e5be5b443bb9cf8f7efe67a39d91b8199",
+      "size_bytes": 19130
+    },
+    {
+      "path": "source/events/government/societal_values_l_english.yml",
+      "git_blob_sha1": "64aef612ebd526e185385df04df6927736d237ee",
+      "size_bytes": 159518
+    },
+    {
+      "path": "source/events/government/steppe_horde_l_english.yml",
+      "git_blob_sha1": "06dfce397a024cd6ad3efc70a6ac0e9f95f0bd77",
+      "size_bytes": 16191
+    },
+    {
+      "path": "source/events/government/succession_l_english.yml",
+      "git_blob_sha1": "77309ad1e8bd7ea7f7c78bdc865b331fbb6f3ffb",
+      "size_bytes": 11853
+    },
+    {
+      "path": "source/events/government/theocratic_flavor_l_english.yml",
+      "git_blob_sha1": "35247015d64f7c399668fca70ce8c321133ad477",
+      "size_bytes": 6034
+    },
+    {
+      "path": "source/events/government/town_rights_events_l_english.yml",
+      "git_blob_sha1": "e99513f110dce0bfd706fc7c39145d8563e7e8aa",
+      "size_bytes": 19163
+    },
+    {
+      "path": "source/events/government/tribe_flavor_l_english.yml",
+      "git_blob_sha1": "56492fd69d562bd12936aa10f4168a54f6fbd319",
+      "size_bytes": 4033
+    },
+    {
+      "path": "source/events/hre_events_l_english.yml",
+      "git_blob_sha1": "4bec5eeb204dd30d1d65a64a06f92182002c24ed",
+      "size_bytes": 15859
+    },
+    {
+      "path": "source/events/imperial_examination_events_l_english.yml",
+      "git_blob_sha1": "d0fbc3bfe65fa6c7f21953372b7d862f54101003",
+      "size_bytes": 5935
+    },
+    {
+      "path": "source/events/innovativeness_events_l_english.yml",
+      "git_blob_sha1": "768077675ea6bc66bbd36d604903618cad539614",
+      "size_bytes": 12441
+    },
+    {
+      "path": "source/events/institution_events_l_english.yml",
+      "git_blob_sha1": "c56416cda08664d5f8bb4e88a4582f4e46ffac40",
+      "size_bytes": 64404
+    },
+    {
+      "path": "source/events/jurchen_confederation_events_l_english.yml",
+      "git_blob_sha1": "3c829db079c56606c6688b11e0d5cbe38388c221",
+      "size_bytes": 12318
+    },
+    {
+      "path": "source/events/king_in_prussia_l_english.yml",
+      "git_blob_sha1": "c34e396762d1270b88213e9e616a405b87a2edc1",
+      "size_bytes": 6420
+    },
+    {
+      "path": "source/events/legatusnatus_l_english.yml",
+      "git_blob_sha1": "ce1bfd1569b299c30b86fc236db441ae999b2151",
+      "size_bytes": 1979
+    },
+    {
+      "path": "source/events/mercs_l_english.yml",
+      "git_blob_sha1": "110e8d826ba5495154fa66d49a17417cb75638a4",
+      "size_bytes": 4195
+    },
+    {
+      "path": "source/events/pirate_events_l_english.yml",
+      "git_blob_sha1": "3c365545923467214c6c25d7a78f81143684fe00",
+      "size_bytes": 9994
+    },
+    {
+      "path": "source/events/primasgermaniae_l_english.yml",
+      "git_blob_sha1": "a248f0a6cf76e04752edeb62e3c4a6559ec736c1",
+      "size_bytes": 3408
+    },
+    {
+      "path": "source/events/privilege_events_l_english.yml",
+      "git_blob_sha1": "fdf561b0b002eb794d77097776c92ba5961ee567",
+      "size_bytes": 3336
+    },
+    {
+      "path": "source/events/random_events_l_english.yml",
+      "git_blob_sha1": "2cebf73d36e3510105ac09cb8c72fe2aaae0aeeb",
+      "size_bytes": 65807
+    },
+    {
+      "path": "source/events/rebel_l_english.yml",
+      "git_blob_sha1": "7895f6590ca9c7d639453c633fc711b31e718862",
+      "size_bytes": 1270
+    },
+    {
+      "path": "source/events/religion/anglican_events_l_english.yml",
+      "git_blob_sha1": "ccf802a2b405f6d0bcedbd38b939e82435c43e75",
+      "size_bytes": 12255
+    },
+    {
+      "path": "source/events/religion/autocephalous_patriarchate_events_l_english.yml",
+      "git_blob_sha1": "c747813bbd586064def6de0cd5892c94654b5e9c",
+      "size_bytes": 3994
+    },
+    {
+      "path": "source/events/religion/buddhism_events_l_english.yml",
+      "git_blob_sha1": "98d0812250a66edd69244fbfa1b96a0f204a590e",
+      "size_bytes": 33487
+    },
+    {
+      "path": "source/events/religion/calvinist_l_english.yml",
+      "git_blob_sha1": "ed4686c9c025fb13f8d2cf4c1c2a2b0d21df18e7",
+      "size_bytes": 8861
+    },
+    {
+      "path": "source/events/religion/catholic_flavor_l_english.yml",
+      "git_blob_sha1": "d74f7a589adf099489e916f783ca45d8d32117cc",
+      "size_bytes": 16776
+    },
+    {
+      "path": "source/events/religion/church_aspects_l_english.yml",
+      "git_blob_sha1": "3f4191687d71231c18d7153100f44da7b06d3907",
+      "size_bytes": 19290
+    },
+    {
+      "path": "source/events/religion/confucian_events_l_english.yml",
+      "git_blob_sha1": "7f583676f8326babc7cb6478c2efc1d30d728808",
+      "size_bytes": 14458
+    },
+    {
+      "path": "source/events/religion/hindu_events_l_english.yml",
+      "git_blob_sha1": "e928dc38caebf576afc3e42d93b10350a1852fed",
+      "size_bytes": 40595
+    },
+    {
+      "path": "source/events/religion/holy_war_events_l_english.yml",
+      "git_blob_sha1": "26f86e0e7052b20a60756eca20daf878db8ad160",
+      "size_bytes": 19103
+    },
+    {
+      "path": "source/events/religion/hussite_flavor_l_english.yml",
+      "git_blob_sha1": "037c975ac8f8bb36773659bb27e2dc5abf8a2ec6",
+      "size_bytes": 13106
+    },
+    {
+      "path": "source/events/religion/ibadi_events_l_english.yml",
+      "git_blob_sha1": "f8747e77edb4ebe1c3875dbec493c6d5742aa1ac",
+      "size_bytes": 1616
+    },
+    {
+      "path": "source/events/religion/ikko_ikki_l_english.yml",
+      "git_blob_sha1": "b0625dbbb8c4fb7c597d2ecdcb4aadc1cbd5ba30",
+      "size_bytes": 8117
+    },
+    {
+      "path": "source/events/religion/kirishitan_l_english.yml",
+      "git_blob_sha1": "438af01112f9420517aa19457059c74a35585010",
+      "size_bytes": 9525
+    },
+    {
+      "path": "source/events/religion/lutheranism_events_l_english.yml",
+      "git_blob_sha1": "5f5240a9d21d3df5d033b805df625bdf6bbc6743",
+      "size_bytes": 21272
+    },
+    {
+      "path": "source/events/religion/mayan_events_l_english.yml",
+      "git_blob_sha1": "0097906e99b76da8b9d720a5fec359a2e046b212",
+      "size_bytes": 828
+    },
+    {
+      "path": "source/events/religion/miaphysite_flavor_l_english.yml",
+      "git_blob_sha1": "cee6e7bc8e5665c726d34f3dad911d8a59423174",
+      "size_bytes": 22073
+    },
+    {
+      "path": "source/events/religion/missionaries_l_english.yml",
+      "git_blob_sha1": "a5ee56d6e71d7995959c4f1950702c6f457c72db",
+      "size_bytes": 3536
+    },
+    {
+      "path": "source/events/religion/muslim_flavor_l_english.yml",
+      "git_blob_sha1": "b771f0e798d0c53f03770f6e7808f6e859e6853a",
+      "size_bytes": 24521
+    },
+    {
+      "path": "source/events/religion/muslim_school_events_l_english.yml",
+      "git_blob_sha1": "70239321682568d31e304e10be0e897e507d4ea8",
+      "size_bytes": 18717
+    },
+    {
+      "path": "source/events/religion/muslim_school_opinion_events_l_english.yml",
+      "git_blob_sha1": "6ac422aa6f1859083cbe7e7b5387dfeee54f5bea",
+      "size_bytes": 2729
+    },
+    {
+      "path": "source/events/religion/mysticism_vs_jurisprudence_l_english.yml",
+      "git_blob_sha1": "d1dcb43b1bc7434711524c661bf551c8439aed0f",
+      "size_bytes": 17711
+    },
+    {
+      "path": "source/events/religion/nahuatl_events_l_english.yml",
+      "git_blob_sha1": "fc79ffb75f4b71a24ddb02942c0edcd1c009e961",
+      "size_bytes": 33722
+    },
+    {
+      "path": "source/events/religion/orthodox_flavor_l_english.yml",
+      "git_blob_sha1": "cb59effd79c1480ab84c7cff6e08fcd3a5963fc1",
+      "size_bytes": 7170
+    },
+    {
+      "path": "source/events/religion/orthodox_icon_events_l_english.yml",
+      "git_blob_sha1": "a693f389bbe3af5b0d88bfb8d91f3e3b69c41a06",
+      "size_bytes": 4239
+    },
+    {
+      "path": "source/events/religion/papal_conclave_events_l_english.yml",
+      "git_blob_sha1": "a68bd4a9572092cd8e3a98842a7e41a61db78811",
+      "size_bytes": 9613
+    },
+    {
+      "path": "source/events/religion/patriarch_events_l_english.yml",
+      "git_blob_sha1": "17a9682339ae877c9c21f85d90c9fd191f4ae9f9",
+      "size_bytes": 4608
+    },
+    {
+      "path": "source/events/religion/pilgrimage_events_l_english.yml",
+      "git_blob_sha1": "b517ae2e396040ab2a9aa0078ba65795ec8ddcc6",
+      "size_bytes": 5852
+    },
+    {
+      "path": "source/events/religion/propagate_religion_events_l_english.yml",
+      "git_blob_sha1": "da0ad8f4ae22eadbe91106bfb324d1a2bcd8afc4",
+      "size_bytes": 9264
+    },
+    {
+      "path": "source/events/religion/religious_order_events_l_english.yml",
+      "git_blob_sha1": "e62b32155c1942903a2836305f5ba216f82cf54f",
+      "size_bytes": 20392
+    },
+    {
+      "path": "source/events/religion/sikhism_l_english.yml",
+      "git_blob_sha1": "8f787086d608bf60153e5ae01b07293035e0f420",
+      "size_bytes": 12478
+    },
+    {
+      "path": "source/events/religion/witch_trials_l_english.yml",
+      "git_blob_sha1": "4fd49d2dbd7fdcfd3b1d70e428b52aa579a4d176",
+      "size_bytes": 3882
+    },
+    {
+      "path": "source/events/russian_principality_events_l_english.yml",
+      "git_blob_sha1": "e9b4f4ade77e797e9a30132b371f0594ceda4bb9",
+      "size_bytes": 4994
+    },
+    {
+      "path": "source/events/sailor_event_l_english.yml",
+      "git_blob_sha1": "cda87df54bfe05ef7e9a5ff26de9cb0533709760",
+      "size_bytes": 3794
+    },
+    {
+      "path": "source/events/situations/black_death_events_l_english.yml",
+      "git_blob_sha1": "4714a8d6ca8acf62bf2446b699bd1117a98fc157",
+      "size_bytes": 25364
+    },
+    {
+      "path": "source/events/situations/colonial_revolution_events_l_english.yml",
+      "git_blob_sha1": "bd68a2f0a3f5feab7ecba3de7e796a46b6746da5",
+      "size_bytes": 14203
+    },
+    {
+      "path": "source/events/situations/columbian_exchange_events_l_english.yml",
+      "git_blob_sha1": "d3ea73a1718011a4016f67597f0fbb9fc07784a3",
+      "size_bytes": 1552
+    },
+    {
+      "path": "source/events/situations/council_of_trent_events_l_english.yml",
+      "git_blob_sha1": "11581e2d8c50ccc8b7c30c7f368f8ea5cc837b2f",
+      "size_bytes": 4651
+    },
+    {
+      "path": "source/events/situations/diseases_events_l_english.yml",
+      "git_blob_sha1": "8a5492d1d966287f062b74890bc9a39e03bb0d56",
+      "size_bytes": 491
+    },
+    {
+      "path": "source/events/situations/fall_of_delhi_events_l_english.yml",
+      "git_blob_sha1": "38a7d747d748c53e9b5ec6fa9c786ec5cea15e59",
+      "size_bytes": 20622
+    },
+    {
+      "path": "source/events/situations/golden_age_of_piracy_events_l_english.yml",
+      "git_blob_sha1": "961832ba4a1d573818878a80191e17bcdf56099b",
+      "size_bytes": 2332
+    },
+    {
+      "path": "source/events/situations/great_pestilence_events_l_english.yml",
+      "git_blob_sha1": "c9a3d4a6da211ba74d01d5cc1397e28f67f40e6c",
+      "size_bytes": 6394
+    },
+    {
+      "path": "source/events/situations/great_pirate_era_l_english.yml",
+      "git_blob_sha1": "8e3f3edca30aa40c07550ba76850afda984d9bcb",
+      "size_bytes": 13275
+    },
+    {
+      "path": "source/events/situations/guelphs_and_ghibellines_events_l_english.yml",
+      "git_blob_sha1": "50e731afbe9b13d7254806a3de37ac2bf2aa4428",
+      "size_bytes": 15585
+    },
+    {
+      "path": "source/events/situations/hundred_years_war_events_l_english.yml",
+      "git_blob_sha1": "20e582d9f320e9fab82937cd38caa00e43593292",
+      "size_bytes": 40043
+    },
+    {
+      "path": "source/events/situations/hussite_wars_events_l_english.yml",
+      "git_blob_sha1": "db1232b5332975bd532fed057f08d359b7da9be2",
+      "size_bytes": 22087
+    },
+    {
+      "path": "source/events/situations/italian_wars_events_l_english.yml",
+      "git_blob_sha1": "8890b37caf24bc543601275044c91f29d207e402",
+      "size_bytes": 19576
+    },
+    {
+      "path": "source/events/situations/little_ice_age_events_l_english.yml",
+      "git_blob_sha1": "edbae221ccaacd999be74354a115d70287afe362",
+      "size_bytes": 2384
+    },
+    {
+      "path": "source/events/situations/movment_events_l_english.yml",
+      "git_blob_sha1": "f71861c9386d5b13ed3426528299c565aa385b63",
+      "size_bytes": 1903
+    },
+    {
+      "path": "source/events/situations/nanbokuchou_l_english.yml",
+      "git_blob_sha1": "4fa54a6aa940b1ee5c2265ad1618a7d180f8c480",
+      "size_bytes": 7943
+    },
+    {
+      "path": "source/events/situations/red_turban_rebellions_events_l_english.yml",
+      "git_blob_sha1": "5625e2ce72929daeb515f36f5399ee63e0b6b3fd",
+      "size_bytes": 40541
+    },
+    {
+      "path": "source/events/situations/reformation_events_l_english.yml",
+      "git_blob_sha1": "8dcafbbb6c9dbc0f2c8f5a2903e9731f297d1300",
+      "size_bytes": 6485
+    },
+    {
+      "path": "source/events/situations/revolution_situation_events_l_english.yml",
+      "git_blob_sha1": "cef549726431d31c8ed8d5f2fa471bbab6c375d0",
+      "size_bytes": 14714
+    },
+    {
+      "path": "source/events/situations/rise_of_the_ottomans_events_l_english.yml",
+      "git_blob_sha1": "1b7097779a69d1c8580246383cc542875207ae2b",
+      "size_bytes": 35692
+    },
+    {
+      "path": "source/events/situations/rise_of_timur_events_l_english.yml",
+      "git_blob_sha1": "df31b12cc818f1d020a7c72773f3200ef69aaf6c",
+      "size_bytes": 24810
+    },
+    {
+      "path": "source/events/situations/sengoku_l_english.yml",
+      "git_blob_sha1": "25a19d89a346b733444ee25ecbcad5ab08a43683",
+      "size_bytes": 14473
+    },
+    {
+      "path": "source/events/situations/treaty_of_tordesillas_events_l_english.yml",
+      "git_blob_sha1": "a1d667d2633b377ee94bdb29751b009c1e7594d2",
+      "size_bytes": 8367
+    },
+    {
+      "path": "source/events/situations/war_of_religions_events_l_english.yml",
+      "git_blob_sha1": "e94df09e40ff6a1ad79becddc222d38e89b384fa",
+      "size_bytes": 13479
+    },
+    {
+      "path": "source/events/situations/western_schism_events_l_english.yml",
+      "git_blob_sha1": "1fe977fefb736acafd06dfb3e263fa581903fd53",
+      "size_bytes": 30516
+    },
+    {
+      "path": "source/events/thalassocracy_events_l_english.yml",
+      "git_blob_sha1": "ddd2459322db526daac9f64218865ab491f7612c",
+      "size_bytes": 1082
+    },
+    {
+      "path": "source/events/volcano_events_l_english.yml",
+      "git_blob_sha1": "f8fbb50d70fb180b41cf93e55daa062b11a810fe",
+      "size_bytes": 2959
+    },
+    {
+      "path": "source/events/winter_events_l_english.yml",
+      "git_blob_sha1": "a47aa2c1b9a9a4a47606fe1b3c999854373a783b",
+      "size_bytes": 20262
+    },
+    {
+      "path": "source/events/wokou_events_l_english.yml",
+      "git_blob_sha1": "751bf5fc27c578ed0b88f879d66efbfa79fdd881",
+      "size_bytes": 9294
+    },
+    {
+      "path": "source/expedition_types_l_english.yml",
+      "git_blob_sha1": "e671539efb724be8a8c678c9b9ac5af2b5c6f523",
+      "size_bytes": 32102
+    },
+    {
+      "path": "source/formable_countries_l_english.yml",
+      "git_blob_sha1": "f7f030c5396e2c1b826cb3c0a4c744abab34e218",
+      "size_bytes": 62220
+    },
+    {
+      "path": "source/game_concepts_l_english.yml",
+      "git_blob_sha1": "3a70baf3df7478778109d32268a9ede9b000d232",
+      "size_bytes": 300494
+    },
+    {
+      "path": "source/game_rules_l_english.yml",
+      "git_blob_sha1": "bacef7bc4d56341a6570e77e3ce2a043cc381f6c",
+      "size_bytes": 22135
+    },
+    {
+      "path": "source/general_tooltips_l_english.yml",
+      "git_blob_sha1": "0c0bda0a776ec2bf9a5074f2c82af6e60da53ded",
+      "size_bytes": 54739
+    },
+    {
+      "path": "source/generic_custom_loc_strings_l_english.yml",
+      "git_blob_sha1": "7e9479bf380a1cf4319556ea3518a6f0c58436e8",
+      "size_bytes": 218
+    },
+    {
+      "path": "source/goods_l_english.yml",
+      "git_blob_sha1": "87c5ae5368505b639a3a34a445629fbe4129a082",
+      "size_bytes": 80045
+    },
+    {
+      "path": "source/government_l_english.yml",
+      "git_blob_sha1": "d1000c16a354d03fb3d29c3456e89b712785c301",
+      "size_bytes": 144634
+    },
+    {
+      "path": "source/government_names_l_english.yml",
+      "git_blob_sha1": "276935bdaac2e42a223463eda4a640c1c6654e10",
+      "size_bytes": 55808
+    },
+    {
+      "path": "source/government_reforms_l_english.yml",
+      "git_blob_sha1": "b80740514e9096331f455bd4709dcdff7b69e934",
+      "size_bytes": 123182
+    },
+    {
+      "path": "source/hints_l_english.yml",
+      "git_blob_sha1": "1a35485df048604881845d3f67249b68ab32859e",
+      "size_bytes": 220710
+    },
+    {
+      "path": "source/historical_score_l_english.yml",
+      "git_blob_sha1": "90a803608a14d5dae0ae529d04741ef46a44c139",
+      "size_bytes": 7183
+    },
+    {
+      "path": "source/holy_sites_l_english.yml",
+      "git_blob_sha1": "f6d4ab4df0e14a602a33be35668cb6fe0ff32ee9",
+      "size_bytes": 15959
+    },
+    {
+      "path": "source/hre_circles_l_english.yml",
+      "git_blob_sha1": "fa766ca812c9debe0f1cc566d0654dc6e2583146",
+      "size_bytes": 24941
+    },
+    {
+      "path": "source/industry_types_l_english.yml",
+      "git_blob_sha1": "1e3f76d8fe26b8d96e926c583f188494b7e3ccf3",
+      "size_bytes": 6345
+    },
+    {
+      "path": "source/inheritance_contract_l_english.yml",
+      "git_blob_sha1": "7daab8787f74374fbbd8ecf9d5668965e42253ff",
+      "size_bytes": 9027
+    },
+    {
+      "path": "source/insults_l_english.yml",
+      "git_blob_sha1": "7a0688d86a485e58b864e97faa53392ef24171e8",
+      "size_bytes": 8529
+    },
+    {
+      "path": "source/interfaces_l_english.yml",
+      "git_blob_sha1": "43d4483f569dca87d5c35117337f561e059c7366",
+      "size_bytes": 735583
+    },
+    {
+      "path": "source/international_organizations_l_english.yml",
+      "git_blob_sha1": "8f22cd46085e2200e4412018f290374443e794d4",
+      "size_bytes": 120946
+    },
+    {
+      "path": "source/issue_reporter_l_english.yml",
+      "git_blob_sha1": "30d90e48d4806d40d2e892675f04336155680ae7",
+      "size_bytes": 2093
+    },
+    {
+      "path": "source/languages_desc_l_english.yml",
+      "git_blob_sha1": "158bbd81ae1d78e0406fb9412091a441c813113b",
+      "size_bytes": 2784
+    },
+    {
+      "path": "source/lateralviews_l_english.yml",
+      "git_blob_sha1": "e1eae6aefe8e6b6d5d9a0f8f63dca6a25c89ef77",
+      "size_bytes": 8392
+    },
+    {
+      "path": "source/laws_and_policies_l_english.yml",
+      "git_blob_sha1": "e9439451a1a0b66b65190fa6f4525b2ce45c96c8",
+      "size_bytes": 321195
+    },
+    {
+      "path": "source/lists_l_english.yml",
+      "git_blob_sha1": "718629658786d26a55854e2a2a2b3ea37f63cafd",
+      "size_bytes": 118826
+    },
+    {
+      "path": "source/localization_commands_l_english.yml",
+      "git_blob_sha1": "afd0452dd9bc5c486d941c1f80968a83a6ccf9f5",
+      "size_bytes": 11287
+    },
+    {
+      "path": "source/location_flavor_l_english.yml",
+      "git_blob_sha1": "17752dbfade2154cb8bc60e5a36cdeecd2f35bdd",
+      "size_bytes": 165466
+    },
+    {
+      "path": "source/location_names/location_names_adharic_l_english.yml",
+      "git_blob_sha1": "b78732ff9abf241f7943d3189d8f75cb1bf28361",
+      "size_bytes": 1322
+    },
+    {
+      "path": "source/location_names/location_names_albanian_l_english.yml",
+      "git_blob_sha1": "c331fcd8ccbe58176dff90df7a99d20c0c2ea2e4",
+      "size_bytes": 2282
+    },
+    {
+      "path": "source/location_names/location_names_arabic_l_english.yml",
+      "git_blob_sha1": "13f832b8e50e518374b37d85d403690b4daf657b",
+      "size_bytes": 32285
+    },
+    {
+      "path": "source/location_names/location_names_aragonese_l_english.yml",
+      "git_blob_sha1": "51f815f2fbf5aacdbe5552d1722f628f5fce45d6",
+      "size_bytes": 8032
+    },
+    {
+      "path": "source/location_names/location_names_aramaic_l_english.yml",
+      "git_blob_sha1": "9374a3828a51f583dcfad37c5b814ff39214e2ea",
+      "size_bytes": 666
+    },
+    {
+      "path": "source/location_names/location_names_armenian_l_english.yml",
+      "git_blob_sha1": "5090e498a99b7583a7aeb90a20afc50c8f71ac49",
+      "size_bytes": 2501
+    },
+    {
+      "path": "source/location_names/location_names_basque_l_english.yml",
+      "git_blob_sha1": "3adb5aed7cc546c412bbe874400ef32c2af51a25",
+      "size_bytes": 16687
+    },
+    {
+      "path": "source/location_names/location_names_brythonic_l_english.yml",
+      "git_blob_sha1": "1dcafaa7d9a684ba43e969aeac071a11070060a9",
+      "size_bytes": 21146
+    },
+    {
+      "path": "source/location_names/location_names_bulgarian_l_english.yml",
+      "git_blob_sha1": "2b5d047de24a8682b39daa5d53efcaf5373e630e",
+      "size_bytes": 1706
+    },
+    {
+      "path": "source/location_names/location_names_catalan_l_english.yml",
+      "git_blob_sha1": "540e55e85484c175d8877eee1180a2140bc016e8",
+      "size_bytes": 10791
+    },
+    {
+      "path": "source/location_names/location_names_central_german_l_english.yml",
+      "git_blob_sha1": "16a320d2d269bdae727c91ad315eafba188d0221",
+      "size_bytes": 548
+    },
+    {
+      "path": "source/location_names/location_names_coptic_l_english.yml",
+      "git_blob_sha1": "9907487d6e4b449abd6b4cae8527df56de1afc93",
+      "size_bytes": 1050
+    },
+    {
+      "path": "source/location_names/location_names_czech_l_english.yml",
+      "git_blob_sha1": "6b445087b0bc2d4d9ed3e41bf61874e028919ec7",
+      "size_bytes": 922
+    },
+    {
+      "path": "source/location_names/location_names_danish_l_english.yml",
+      "git_blob_sha1": "a63f8c9a4c016b8e432ca003e678f98f2a7788ac",
+      "size_bytes": 907
+    },
+    {
+      "path": "source/location_names/location_names_dutch_l_english.yml",
+      "git_blob_sha1": "91b34f1effba3e72484d0095bd1fe5af70c76787",
+      "size_bytes": 2636
+    },
+    {
+      "path": "source/location_names/location_names_east_slavic_l_english.yml",
+      "git_blob_sha1": "dda5b687a19d97085936f584403aedfb9351e479",
+      "size_bytes": 1414
+    },
+    {
+      "path": "source/location_names/location_names_english_l_english.yml",
+      "git_blob_sha1": "7355414975c4a9ec4d81a23915ecfd5e9c95656f",
+      "size_bytes": 1558
+    },
+    {
+      "path": "source/location_names/location_names_finnish_l_english.yml",
+      "git_blob_sha1": "9d3345ed27c99009e3dd9b9d6818317a40fa9421",
+      "size_bytes": 878
+    },
+    {
+      "path": "source/location_names/location_names_french_l_english.yml",
+      "git_blob_sha1": "3482d39e2dbf8b2f4254b6b53fae37d03516aec6",
+      "size_bytes": 1280
+    },
+    {
+      "path": "source/location_names/location_names_frisian_l_english.yml",
+      "git_blob_sha1": "53845a824bc109c49c95e7d1650e7116ee385939",
+      "size_bytes": 1381
+    },
+    {
+      "path": "source/location_names/location_names_gaelic_l_english.yml",
+      "git_blob_sha1": "21d1eb8c1a1d75379f62615a0a3d591e2ea63ad8",
+      "size_bytes": 18203
+    },
+    {
+      "path": "source/location_names/location_names_galician_l_english.yml",
+      "git_blob_sha1": "7c90b990aeaad9227cb1819bdd601b93d4614ece",
+      "size_bytes": 5922
+    },
+    {
+      "path": "source/location_names/location_names_gascon_l_english.yml",
+      "git_blob_sha1": "a7fe33c61183b4059b7b438c69dc5587e0d69931",
+      "size_bytes": 240
+    },
+    {
+      "path": "source/location_names/location_names_georgian_l_english.yml",
+      "git_blob_sha1": "c79984c6b41adb5c8bf38e429a6ef306f2471001",
+      "size_bytes": 924
+    },
+    {
+      "path": "source/location_names/location_names_german_l_english.yml",
+      "git_blob_sha1": "37c3a2a0bba82726b1a100de50f9cafec3bacbc9",
+      "size_bytes": 16692
+    },
+    {
+      "path": "source/location_names/location_names_greek_l_english.yml",
+      "git_blob_sha1": "138778426cbcb3d11f4115a6f7ca65b599aa145e",
+      "size_bytes": 68364
+    },
+    {
+      "path": "source/location_names/location_names_hebrew_l_english.yml",
+      "git_blob_sha1": "2682e67e22cc2e66d9c067c057b2b8a084eb6294",
+      "size_bytes": 489
+    },
+    {
+      "path": "source/location_names/location_names_hungarian_l_english.yml",
+      "git_blob_sha1": "db05507c41f71c68e0d53dee4a6aceca40fe8344",
+      "size_bytes": 5206
+    },
+    {
+      "path": "source/location_names/location_names_kashubian_l_english.yml",
+      "git_blob_sha1": "965d4c752f9bfab30ab0b782501212ce5951e8d7",
+      "size_bytes": 735
+    },
+    {
+      "path": "source/location_names/location_names_kipchak_l_english.yml",
+      "git_blob_sha1": "7bc19fdce2a3e433f9cd49107ed3702613a5c4f1",
+      "size_bytes": 659
+    },
+    {
+      "path": "source/location_names/location_names_kurdish_l_english.yml",
+      "git_blob_sha1": "671ee5e537556837bcc55e7eb112a58d6f7921e9",
+      "size_bytes": 2408
+    },
+    {
+      "path": "source/location_names/location_names_l_english.yml",
+      "git_blob_sha1": "99008c2bcd2ef74101b5f1203ed55f51a86b7e1a",
+      "size_bytes": 725129
+    },
+    {
+      "path": "source/location_names/location_names_ladino_l_english.yml",
+      "git_blob_sha1": "ba3b04a50520e596c53c316e3481a41f7c79b9c3",
+      "size_bytes": 4088
+    },
+    {
+      "path": "source/location_names/location_names_latin_l_english.yml",
+      "git_blob_sha1": "f4bd4e65517f34f118154a87cc3f7e03bf284f58",
+      "size_bytes": 61039
+    },
+    {
+      "path": "source/location_names/location_names_leonese_l_english.yml",
+      "git_blob_sha1": "1110daa1059cb097aa3fab38666e5bc48d860f17",
+      "size_bytes": 4503
+    },
+    {
+      "path": "source/location_names/location_names_lithuanian_l_english.yml",
+      "git_blob_sha1": "aed2941936e105527a5accc2f6580979268842d4",
+      "size_bytes": 1185
+    },
+    {
+      "path": "source/location_names/location_names_low_german_l_english.yml",
+      "git_blob_sha1": "599fdee1054d0c5a2145900bd87eb2d0c0d45ef7",
+      "size_bytes": 98
+    },
+    {
+      "path": "source/location_names/location_names_maghrebi_l_english.yml",
+      "git_blob_sha1": "72ddd7da81f2918752e31a68f032aa92ba1eba0f",
+      "size_bytes": 37040
+    },
+    {
+      "path": "source/location_names/location_names_mandarin_l_english.yml",
+      "git_blob_sha1": "c7fb5438b084a1826fa2423591bbf017367c49c6",
+      "size_bytes": 510
+    },
+    {
+      "path": "source/location_names/location_names_mongolian_l_english.yml",
+      "git_blob_sha1": "13b27327464cf9260f42ae3a3576f057462ca26a",
+      "size_bytes": 91
+    },
+    {
+      "path": "source/location_names/location_names_nahuatl_l_english.yml",
+      "git_blob_sha1": "418ea24935b971b160b9ed178718bfab315c4cc6",
+      "size_bytes": 96
+    },
+    {
+      "path": "source/location_names/location_names_north_italian_l_english.yml",
+      "git_blob_sha1": "12bb376fc5a1e8d0bb920ba5f7d2aeed30369430",
+      "size_bytes": 42370
+    },
+    {
+      "path": "source/location_names/location_names_norwegian_l_english.yml",
+      "git_blob_sha1": "a84ea4d833577affc1c60a73c3acbd5036071572",
+      "size_bytes": 98
+    },
+    {
+      "path": "source/location_names/location_names_novgorodian_l_english.yml",
+      "git_blob_sha1": "f68a3513d98601b835e8281516bc21c7cebd9dd4",
+      "size_bytes": 27691
+    },
+    {
+      "path": "source/location_names/location_names_occitan_l_english.yml",
+      "git_blob_sha1": "863a0068b4c0d823146815a0fd6c45dc03299ec6",
+      "size_bytes": 3950
+    },
+    {
+      "path": "source/location_names/location_names_pali_l_english.yml",
+      "git_blob_sha1": "cf5a21c0bc0ec485a037d0b3f5f4c135c462bdf6",
+      "size_bytes": 51
+    },
+    {
+      "path": "source/location_names/location_names_persian_l_english.yml",
+      "git_blob_sha1": "45203053bf15200f217867e4e08716bbfc2a5ae9",
+      "size_bytes": 126
+    },
+    {
+      "path": "source/location_names/location_names_polabian_l_english.yml",
+      "git_blob_sha1": "f5f09a8a6c3d9a192bca37a6694eafdc69baff8e",
+      "size_bytes": 1865
+    },
+    {
+      "path": "source/location_names/location_names_polish_l_english.yml",
+      "git_blob_sha1": "828a9de1e5e723d4d474a9ee821eab739175e96a",
+      "size_bytes": 38071
+    },
+    {
+      "path": "source/location_names/location_names_portuguese_l_english.yml",
+      "git_blob_sha1": "4249e85c73fbd79dbb8b0c697df740e6e1b33f2d",
+      "size_bytes": 4689
+    },
+    {
+      "path": "source/location_names/location_names_rhaetian_l_english.yml",
+      "git_blob_sha1": "7e862ccf3c158ec4150bc4db1447d93857ed2683",
+      "size_bytes": 855
+    },
+    {
+      "path": "source/location_names/location_names_romanian_l_english.yml",
+      "git_blob_sha1": "8d449462836c6c58c0b2ef7f3e57038189947bc4",
+      "size_bytes": 3661
+    },
+    {
+      "path": "source/location_names/location_names_ruthenian_belarusian_l_english.yml",
+      "git_blob_sha1": "8694e0060dabc801086ff193446006db64bd74ef",
+      "size_bytes": 4971
+    },
+    {
+      "path": "source/location_names/location_names_ruthenian_ukrainian_l_english.yml",
+      "git_blob_sha1": "f46bff71bd1a2b15f490a665aa823b9e2b9b2aec",
+      "size_bytes": 6405
+    },
+    {
+      "path": "source/location_names/location_names_scots_l_english.yml",
+      "git_blob_sha1": "5132f4eec9ecd1c37d4bc15b40d4b967adcddb38",
+      "size_bytes": 16609
+    },
+    {
+      "path": "source/location_names/location_names_serbo_croatian_l_english.yml",
+      "git_blob_sha1": "37131dd483bd60f02f712e96ffb05f4b4086217f",
+      "size_bytes": 3612
+    },
+    {
+      "path": "source/location_names/location_names_silesian_l_english.yml",
+      "git_blob_sha1": "50df8c4a500d8706e8ffee644201fbb85476c74d",
+      "size_bytes": 1291
+    },
+    {
+      "path": "source/location_names/location_names_sinhala_l_english.yml",
+      "git_blob_sha1": "051db6554233c58487a03a77f1b0cbcc30bae586",
+      "size_bytes": 103
+    },
+    {
+      "path": "source/location_names/location_names_slovak_l_english.yml",
+      "git_blob_sha1": "5877bf3d48c899ee99e15da43844eceb402ca846",
+      "size_bytes": 5184
+    },
+    {
+      "path": "source/location_names/location_names_slovene_l_english.yml",
+      "git_blob_sha1": "4c9c434bda884086163f171269f5cfd5dfe37e59",
+      "size_bytes": 1487
+    },
+    {
+      "path": "source/location_names/location_names_somali_l_english.yml",
+      "git_blob_sha1": "d8e0875fc2b87b343c20abaf48fc85bde72bd52e",
+      "size_bytes": 349
+    },
+    {
+      "path": "source/location_names/location_names_sorbian_l_english.yml",
+      "git_blob_sha1": "ee20308e115f177cf1e2cc3b680e4261da62c508",
+      "size_bytes": 1736
+    },
+    {
+      "path": "source/location_names/location_names_south_italian_l_english.yml",
+      "git_blob_sha1": "03e54148abe004179d137f99403864f183e572d6",
+      "size_bytes": 49982
+    },
+    {
+      "path": "source/location_names/location_names_spanish_l_english.yml",
+      "git_blob_sha1": "1a290d644749e395b2a3dd8cda05e47d14f8f7dd",
+      "size_bytes": 17705
+    },
+    {
+      "path": "source/location_names/location_names_swedish_l_english.yml",
+      "git_blob_sha1": "c81436ea2a7f080ba77998834f61c695a6cf60ad",
+      "size_bytes": 3775
+    },
+    {
+      "path": "source/location_names/location_names_tamazigh_l_english.yml",
+      "git_blob_sha1": "da9dfa02a941a42ea550c8bd7ad97a6fefc27acd",
+      "size_bytes": 5448
+    },
+    {
+      "path": "source/location_names/location_names_tamil_l_english.yml",
+      "git_blob_sha1": "ff17cc2efd01147f1bf5b10b0199bb07b98f693f",
+      "size_bytes": 145
+    },
+    {
+      "path": "source/location_names/location_names_turkish_l_english.yml",
+      "git_blob_sha1": "aaed036d434f82ea283d2e66144c58ac2609b58f",
+      "size_bytes": 1782
+    },
+    {
+      "path": "source/location_names/location_names_upper_german_l_english.yml",
+      "git_blob_sha1": "cf9c091ec43bc24ab0c380e3e7ac74b4ff7e64c0",
+      "size_bytes": 110
+    },
+    {
+      "path": "source/location_names/wasteland_names_l_english.yml",
+      "git_blob_sha1": "df5f2d020e3afba12d8972bed76633aa5cbac339",
+      "size_bytes": 66948
+    },
+    {
+      "path": "source/location_specific_base_modifiers_l_english.yml",
+      "git_blob_sha1": "7f3538b7c0c21f41ce790fad65d0876350ad6ea2",
+      "size_bytes": 10217
+    },
+    {
+      "path": "source/map_actions_l_english.yml",
+      "git_blob_sha1": "45fc40fa31aac673aba3edd76e378501633fca56",
+      "size_bytes": 4670
+    },
+    {
+      "path": "source/map_markers_l_english.yml",
+      "git_blob_sha1": "189693bedc8d860e55b2a3ed79baea847f3ac125",
+      "size_bytes": 5629
+    },
+    {
+      "path": "source/mercenaries_l_english.yml",
+      "git_blob_sha1": "55cc5e912dc5ccc3015aaa30ac16e6c927c7f34b",
+      "size_bytes": 563
+    },
+    {
+      "path": "source/messages_l_english.yml",
+      "git_blob_sha1": "1988f75f8ebd3a2816187aea6a5e9a95ec134237",
+      "size_bytes": 1086835
+    },
+    {
+      "path": "source/military_l_english.yml",
+      "git_blob_sha1": "8904d60b810f7c3bd6da06ebdbe6f9ee45d215e1",
+      "size_bytes": 3224
+    },
+    {
+      "path": "source/missions/generic_colonize_explore_l_english.yml",
+      "git_blob_sha1": "89327a5eb572c9be9251cf980ad2a4cef8408820",
+      "size_bytes": 7189
+    },
+    {
+      "path": "source/missions/generic_conquest_mission_events_l_english.yml",
+      "git_blob_sha1": "ef8b97f97e3c16c5cd4ce00dc0d6fe6ee18c0a53",
+      "size_bytes": 10621
+    },
+    {
+      "path": "source/missions/generic_mission_events_l_english.yml",
+      "git_blob_sha1": "4e76f5b827e7485710654ec77f3b811d6c20b09e",
+      "size_bytes": 25039
+    },
+    {
+      "path": "source/missions/generic_missions_l_english.yml",
+      "git_blob_sha1": "080d36d4acf26a82ee70ace69cf3067c2c1a3ead",
+      "size_bytes": 93490
+    },
+    {
+      "path": "source/modifier_types_l_english.yml",
+      "git_blob_sha1": "ac0e0e633742cefbbb217bdc7d0fca36fdaf8492",
+      "size_bytes": 647089
+    },
+    {
+      "path": "source/modifiers_l_english.yml",
+      "git_blob_sha1": "9135ffe93ab5fe929f8e298fc8becf0cfeaabed3",
+      "size_bytes": 2498
+    },
+    {
+      "path": "source/movements_l_english.yml",
+      "git_blob_sha1": "2d666a836898ea8d826cf636efca84e5f300bcdb",
+      "size_bytes": 5591
+    },
+    {
+      "path": "source/multiplayer_l_english.yml",
+      "git_blob_sha1": "75c8537bd548da4705da0c0839beb2ad547349ac",
+      "size_bytes": 3091
+    },
+    {
+      "path": "source/music_player_l_english.yml",
+      "git_blob_sha1": "96f3b883cdefc24a2e1ecdbc8ff240a239edfd14",
+      "size_bytes": 26042
+    },
+    {
+      "path": "source/name_structs_l_english.yml",
+      "git_blob_sha1": "ca87099a1c15de05612d86c4395132f9fcbb22f4",
+      "size_bytes": 163
+    },
+    {
+      "path": "source/offer_peace_l_english.yml",
+      "git_blob_sha1": "67c708975c7e742bdedd7ffde819250e2879bd7d",
+      "size_bytes": 41843
+    },
+    {
+      "path": "source/opinions_l_english.yml",
+      "git_blob_sha1": "fb0b3e5470ef67558bf1c695a21dbb9dc1a4b5c4",
+      "size_bytes": 63248
+    },
+    {
+      "path": "source/ordinals_l_english.yml",
+      "git_blob_sha1": "3d1a5d1426276b06a90b870400d54334773b5253",
+      "size_bytes": 9549
+    },
+    {
+      "path": "source/outliner_l_english.yml",
+      "git_blob_sha1": "f3a2e8c7ecac2bb3087b5f3da13a4a408375a9e3",
+      "size_bytes": 17334
+    },
+    {
+      "path": "source/parliament_l_english.yml",
+      "git_blob_sha1": "40aabc32c6fe156b5d50f95ae0e12e842787116e",
+      "size_bytes": 97796
+    },
+    {
+      "path": "source/pause_menu_l_english.yml",
+      "git_blob_sha1": "d44d1f7085288e261c26c059db11fa4e48d130de",
+      "size_bytes": 2099
+    },
+    {
+      "path": "source/player_profiling_l_english.yml",
+      "git_blob_sha1": "4dc904e98fd1d4870f4ffbbc03d0be1524e548f3",
+      "size_bytes": 8267
+    },
+    {
+      "path": "source/pops_l_english.yml",
+      "git_blob_sha1": "32409b7ba89419d58df87db5598cf2e34d89f323",
+      "size_bytes": 4140
+    },
+    {
+      "path": "source/privateers_l_english.yml",
+      "git_blob_sha1": "b3b892011fbfe9993b1165cd7701b902214d8dec",
+      "size_bytes": 147
+    },
+    {
+      "path": "source/province_names_l_english.yml",
+      "git_blob_sha1": "c7efc02cbaeb4d0a760c0e54334ba32f51d65aa2",
+      "size_bytes": 156644
+    },
+    {
+      "path": "source/qa_debug/qa_debug_l_english.yml",
+      "git_blob_sha1": "4b78108c340c0e60675365034f32c901f049ee92",
+      "size_bytes": 27150
+    },
+    {
+      "path": "source/qa_debug/ui_library_l_english.yml",
+      "git_blob_sha1": "0be2fbffc99c6cc4184cb1a4b40357a338a55a9f",
+      "size_bytes": 1081
+    },
+    {
+      "path": "source/rebel_l_english.yml",
+      "git_blob_sha1": "9eee7b58abc4060ba160d005ce348bc0c9b181a6",
+      "size_bytes": 28396
+    },
+    {
+      "path": "source/regencies_l_english.yml",
+      "git_blob_sha1": "cda8c63146153bb927dc62ca956a9f89e26029f5",
+      "size_bytes": 4340
+    },
+    {
+      "path": "source/region_names_l_english.yml",
+      "git_blob_sha1": "26eb1d3d07f2125017fe344a8d23e6ce2aeb8932",
+      "size_bytes": 4485
+    },
+    {
+      "path": "source/religion_l_english.yml",
+      "git_blob_sha1": "8ddba258f41d98e10fd0921eb6caa392c07507c1",
+      "size_bytes": 192157
+    },
+    {
+      "path": "source/religious_orders_l_english.yml",
+      "git_blob_sha1": "bd4f6d81ce1f26397360514947d2a77351c194e9",
+      "size_bytes": 61968
+    },
+    {
+      "path": "source/rich_presence_l_english.yml",
+      "git_blob_sha1": "516ecb5b89fb6c97d9f92c936705040ea90835d5",
+      "size_bytes": 1795
+    },
+    {
+      "path": "source/scripted_country_names_l_english.yml",
+      "git_blob_sha1": "3420f89491d6db1bf0da8089b9b2417c1b07cfcf",
+      "size_bytes": 1240
+    },
+    {
+      "path": "source/scripted_effects_l_english.yml",
+      "git_blob_sha1": "c99c6f80b405857d652e4479f4a243d2989429a1",
+      "size_bytes": 102236
+    },
+    {
+      "path": "source/scripted_geography_names_l_english.yml",
+      "git_blob_sha1": "17cfac16b10bb07945e5b89ac9c6a427c8bb1f91",
+      "size_bytes": 2867
+    },
+    {
+      "path": "source/scripted_lists_l_english.yml",
+      "git_blob_sha1": "48201dc176120da18bc2581789f3fb35c23562a6",
+      "size_bytes": 7718
+    },
+    {
+      "path": "source/scripted_relations_l_english.yml",
+      "git_blob_sha1": "f3d0262ad871c528006374c61450ea484b843503",
+      "size_bytes": 156905
+    },
+    {
+      "path": "source/scripted_triggers_l_english.yml",
+      "git_blob_sha1": "a78533ce6307f4ed63a6557d36178ff7f529fd56",
+      "size_bytes": 69462
+    },
+    {
+      "path": "source/settings_l_english.yml",
+      "git_blob_sha1": "528133f7537c21f5ee65a041d223813a830f9722",
+      "size_bytes": 29310
+    },
+    {
+      "path": "source/ship_names_l_english.yml",
+      "git_blob_sha1": "268ac1bdc45555c04e265bf06904d7ce0b737d2a",
+      "size_bytes": 9664
+    },
+    {
+      "path": "source/situations_l_english.yml",
+      "git_blob_sha1": "cba2f85705ad5d9c05f2b5cf4c268561d7ab944b",
+      "size_bytes": 142872
+    },
+    {
+      "path": "source/static_modifiers_l_english.yml",
+      "git_blob_sha1": "f2c61748a77592fc608c19e16b7c248ff1745c04",
+      "size_bytes": 249996
+    },
+    {
+      "path": "source/subject_interactions_l_english.yml",
+      "git_blob_sha1": "7d56d301500cb213748a43e1019793ac828c7045",
+      "size_bytes": 13141
+    },
+    {
+      "path": "source/terrains_l_english.yml",
+      "git_blob_sha1": "67daab51867d91e36ff11089a695d7bfd64b7fa8",
+      "size_bytes": 8914
+    },
+    {
+      "path": "source/tooltip_structs_l_english.yml",
+      "git_blob_sha1": "6d619f82a1cf002e7dd30d02c761b807672b3856",
+      "size_bytes": 28052
+    },
+    {
+      "path": "source/town_rights_l_english.yml",
+      "git_blob_sha1": "2ee8953e8225fa50edefd2e40982b8f1e7a42840",
+      "size_bytes": 21721
+    },
+    {
+      "path": "source/trade_orders_l_english.yml",
+      "git_blob_sha1": "e7149938db6103f881f81dae397962d77c338cca",
+      "size_bytes": 39556
+    },
+    {
+      "path": "source/traits_l_english.yml",
+      "git_blob_sha1": "d3be9367f90b79d9395233dcfe73bf93248527e4",
+      "size_bytes": 62147
+    },
+    {
+      "path": "source/triggers_l_english.yml",
+      "git_blob_sha1": "218887030cf452d3321baf92e9ee59f299ca94fe",
+      "size_bytes": 857156
+    },
+    {
+      "path": "source/tutorial_l_english.yml",
+      "git_blob_sha1": "f7f49776bf0ff02c039bb6142696d9a70dafc451",
+      "size_bytes": 77244
+    },
+    {
+      "path": "source/unit_abilities_l_english.yml",
+      "git_blob_sha1": "b1a443064675406cad5820ff27c049d582cac026",
+      "size_bytes": 6816
+    },
+    {
+      "path": "source/units_l_english.yml",
+      "git_blob_sha1": "57f53a404c93b7fffaadcaf85a2d68aefc21f923",
+      "size_bytes": 225515
+    },
+    {
+      "path": "source/victory_cards_l_english.yml",
+      "git_blob_sha1": "ec8bb29a6a506faad229d00b0bfa2071cf0819d7",
+      "size_bytes": 3903
+    },
+    {
+      "path": "source/war_overview_l_english.yml",
+      "git_blob_sha1": "d08ee7f6967198fda55cd8fb239450479dc5f5f8",
+      "size_bytes": 15106
+    },
+    {
+      "path": "source/work_of_art_l_english.yml",
+      "git_blob_sha1": "d18db4639538715644e77686257e1ebb8929cced",
+      "size_bytes": 1931
+    }
+  ]
+}
