@@ -258,5 +258,5 @@ Earlier conceptual discussion used broader labels such as “LocalizationUnit”
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial core entity and relationship specification. |
-| 0.1 | 2026-12-31 | DRAFT | Final semantic correction: made EvidenceLink cardinality explicit and aligned Dataset membership with the Project-level identity rule. |
 | 0.1 | 2026-12-31 | DRAFT | Added Project/Dataset context, explicit EvidenceLink traceability, strict derived-revision ownership, N01–N15 relationship rules, and strengthened acceptance criteria. |
+| 0.1 | 2026-12-31 | DRAFT | Final semantic correction: made EvidenceLink cardinality explicit and aligned Dataset membership with the Project-level identity rule. |
