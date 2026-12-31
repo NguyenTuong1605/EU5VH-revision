@@ -1,0 +1,74 @@
+schema_version: "1.0"
+document_status: Draft
+description: >
+  Initial schema for EU5VH terminology records. This schema is a project
+  convention and has not yet been wired to automated validation.
+
+controlled_statuses:
+  - Proposed
+  - Draft
+  - Pending Review
+  - Approved
+  - Deprecated
+
+required_fields:
+  - concept_id
+  - term_id
+  - english
+  - vietnamese
+  - domain
+  - source_version
+  - status
+
+fields:
+  concept_id:
+    type: string
+    description: Stable identifier for the game concept.
+  term_id:
+    type: string
+    description: Stable identifier for the English source term and sense.
+  english:
+    type: string
+    description: Exact English term or phrase as found in source.
+  vietnamese:
+    type: string
+    description: Proposed or approved Vietnamese rendering.
+  domain:
+    type: string
+    description: Primary terminology domain.
+  definition:
+    type: string
+    description: Definition grounded in source or verified game mechanics.
+  usage_rule:
+    type: string_or_object
+    description: Conditions governing use of the translation.
+  alternatives:
+    type: list
+    description: Permitted variants with explicit context conditions.
+  forbidden:
+    type: list
+    description: Rejected renderings and reasons.
+  source_keys:
+    type: list
+    description: Exact localization keys supporting the record.
+  source_version:
+    type: string
+    description: Game/source version inspected.
+  status:
+    type: controlled_status
+    description: Current review and approval state.
+  change_history:
+    type: list
+    description: Append-only record of meaningful terminology changes.
+
+approval_rules:
+  - Draft and Pending Review entries must not be presented as official standards.
+  - Approved entries require source evidence or a documented authoritative rationale.
+  - Contextual alternatives require explicit selection conditions.
+  - Changes to Approved entries require a recorded review decision.
+  - Deprecated entries must retain replacement information and history.
+
+identifier_rules:
+  - Use stable uppercase snake case identifiers.
+  - Do not encode a translation choice into concept_id.
+  - Create a distinct term_id when one English spelling represents distinct senses.
