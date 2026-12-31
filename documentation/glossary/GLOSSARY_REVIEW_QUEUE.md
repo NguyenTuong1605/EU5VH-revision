@@ -8,7 +8,11 @@
 
 | English term | Initial question | Evidence required |
 |---|---|---|
-| Subject | Is this the umbrella category for dependent countries, and which subject types exist? | All relevant subject-type keys, diplomacy UI, mechanic descriptions. |
+| Subject | Confirmed as the umbrella category for any Country subordinate to an Overlord. Which Vietnamese rendering best preserves its broad scope? | game_concept_subject and its description; inspect all subject types and diplomacy UI. |
+| Vassal / Tributary | Are these actual EU5 subject types or merely historical prose terms? Do not assume they are top-level concepts. | Search all source occurrences and inspect subject-type definitions and UI labels. |
+| Commoners | The Peasants Estate is displayed as “Commoners”, while “Peasants” is a Pop Type. What Vietnamese distinction should be used? | estate_l_english.yml keys peasants_estate / peasants_estate_desc; pops_l_english.yml key peasants. |
+| Monarchy | The government type is referenced as monarchy, but no standalone game_concept_monarchy entry was identified. | Government type definitions and UI labels. |
+| State | Appears descriptively in the Integration explanation; no standalone State concept was identified in the inspected concept file. | Inspect all occurrences and determine whether it means polity, central authority, or state apparatus. |
 | Opinion | Does this mean diplomatic opinion, personal opinion, or another score? | Keys, tooltip text, value modifiers, scope context. |
 | Authority | Is this authority, sovereign power, administrative authority, or a named score? | UI labels, tooltips, mechanics and affected entities. |
 | Control | Does this refer to territorial control, administrative reach, or another mechanic? | Keys, tooltip text, map/UI context. |

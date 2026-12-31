@@ -12,3 +12,14 @@ All entries are chronological. Do not rewrite history to conceal earlier termino
 - Recorded that no term is Approved.
 - No game localization files were modified.
 - Source-key evidence remains to be collected against EU5 localization 1.4.10.
+
+
+## 2026-12-31 — Source evidence pass 1
+
+- Inspected `source/game_concepts_l_english.yml` and domain files for estates, pops, government, diplomacy, and economy.
+- Added evidence keys for Country, Ruler, Monarch, Province, Location, Area, Region, Pop, Population, Estate, Stability, Prestige, Legitimacy, Subject, Integration, Annexation, Personal Union, and Levy.
+- Verified the hierarchy: Province groups Locations; Area groups Provinces; Region groups Areas; Location is the smallest land unit.
+- Verified that Pop is a group sharing pop type, religion, and culture, while Population is the total amount of Pops in a Location.
+- Identified a material distinction: the Peasants Estate is displayed as “Commoners”, while “Peasants” is a Pop Type. Commoners is now Pending Review; Peasants remains a separate Pop Type proposal.
+- Reclassified State, Vassal, Tributary, and Standing Army for further review. No entries were promoted to Approved.
+- No game localization files were modified.

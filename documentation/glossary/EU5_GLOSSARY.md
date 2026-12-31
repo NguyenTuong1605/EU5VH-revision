@@ -11,7 +11,7 @@ This register records provisional translations only. Definitions and contextual 
 | English term | Vietnamese proposal | Status | Note |
 |---|---|---|---|
 | Country | Quốc gia | Draft | Keep distinct from State. |
-| State | Nhà nước | Draft | Context-sensitive; verify occurrences that may refer to an administrative unit. |
+| State | — | Pending Review | No standalone State game concept was identified; “State” appears descriptively in the Integration explanation. Do not standardize as “Nhà nước” yet. |
 | Monarch | Quân vương | Draft | Person holding monarchical office; distinguish from Monarchy. |
 | Monarchy | Chế độ quân chủ | Draft | Form of government. |
 | Ruler | Người cai trị | Draft | Verify titles and character-specific contexts. |
@@ -27,26 +27,34 @@ This register records provisional translations only. Definitions and contextual 
 | Nobility | Quý tộc | Draft | Estate/group context. |
 | Clergy | Tăng lữ | Draft | Estate/group context. |
 | Burghers | Thị dân | Draft | Estate/group context. |
-| Peasants | Nông dân | Draft | Estate/group context. |
-| Pops | Dân cư | Draft | Game population units/groups; verify usage. |
+| Commoners | Chưa chốt | Pending Review | The Peasants Estate is labeled “Commoners” in the current source; translation requires a separate decision. |
+| Pops | Nhóm dân cư | Draft | A Pop is a group of people sharing pop type, religion, and culture; distinguish from total Population. |
 | Population | Dân số | Draft | Population quantity or demographic concept. |
 
 ## Diplomacy
 
 | English term | Vietnamese proposal | Status | Note |
 |---|---|---|---|
-| Vassal | Chư hầu | Draft | Do not use as a blanket translation for Subject. |
-| Tributary | Quốc gia triều cống | Draft | Verify subject type and UI label context. |
+| Subject | Quốc gia phụ thuộc | Draft | Umbrella concept: any Country subordinate to an Overlord. “Chư hầu” may be too narrow as a universal rendering. |
+
+| English term | Vietnamese proposal | Status | Note |
+|---|---|---|---|
+| Vassal | — | Pending Review | No first-class Vassal concept was established in the inspected game-concept file; do not use as a synonym for Subject by default. |
+| Tributary | — | Pending Review | No first-class Tributary concept was established in the inspected game-concept file; verify actual subject-type occurrences before proposing a canonical rendering. |
 | Personal Union | Liên minh cá nhân | Draft | Verify EU5's exact mechanic and established series terminology. |
 | Annexation | Sáp nhập | Draft | Distinguish from Integration where the mechanics differ. |
-| Integration | Hợp nhất | Draft | Provisional distinction from Annexation; requires source verification. |
+| Integration | Hợp nhất | Draft | Administrative incorporation of a conquered Location into its owner's apparatus; explicitly distinct from Annexation. Review Vietnamese wording before approval. |
 
 ## Military
 
 | English term | Vietnamese proposal | Status | Note |
 |---|---|---|---|
+| Peasants (Pop Type) | Nông dân | Draft | Pop type in pops_l_english.yml; do not confuse with the Peasants Estate, whose displayed name is Commoners. |
+
+| English term | Vietnamese proposal | Status | Note |
+|---|---|---|---|
 | Levy | Quân trưng tập | Draft | Verify whether it refers to troops, the act of raising troops, or a levy obligation. |
-| Standing Army | Quân thường trực | Draft | Distinguish from temporary or levied forces. |
+| Standing Army | Quân thường trực | Pending Review | Appears descriptively in the Manpower explanation; inspect exact usage and distinguish from regular regiments. |
 
 ## Geography and administration
 
