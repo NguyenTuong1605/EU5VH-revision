@@ -312,10 +312,10 @@ Simple and named tags:
 
 ```text
 #G 5#!
-#Y Regional Culture#! 
-#italic Saṃgha#! 
-#T [great_power_points|E]#! 
-#L one or more blockers#! 
+#Y Regional Culture#!
+#italic Saṃgha#!
+#T [great_power_points|E]#!
+#L one or more blockers#!
 ```
 
 Evidence:
@@ -329,8 +329,8 @@ Evidence:
 Parameterized tags:
 
 ```text
-#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#! 
-#TOOLTIP:SPYNETWORK_FOG,[GetDefine(...)],X $VALUE$#! 
+#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$[gold_i]#!
+#TOOLTIP:SPYNETWORK_FOG,[GetDefine(...)],X $VALUE$#!
 ```
 
 Evidence:
@@ -343,8 +343,8 @@ Nested tags occur:
 
 ```text
 #TOOLTIP:$BREAKDOWN_TAG$ #L $VAL|+=0$#! #!
-#V $NAME$: #TOOLTIP:$BREAKDOWN_TAG$ #L Subject Opinion Modifiers#!#! 
-#G #italic Low Risk[SelectLocalization(...)]#!#! 
+#V $NAME$: #TOOLTIP:$BREAKDOWN_TAG$ #L Subject Opinion Modifiers#!#!
+#G #italic Low Risk[SelectLocalization(...)]#!#!
 ```
 
 Evidence:
@@ -478,4 +478,3 @@ bracket metric is a lexical balanced-bracket count and does not interpret the fu
 EU5 function grammar. The report's historical aggregate figures should be compared
 against scanner output before being treated as reproducibly reproduced; any
 difference must be investigated rather than silently normalized.
-
