@@ -1,7 +1,7 @@
 # Localization Data Model
 
 - Document ID: EU5VH-DATA-001
-- Version: 0.3
+- Version: 0.4
 - Status: DRAFT
 - Owner: Project Owner
 - Depends on: EU5VH-GOV-001 v0.1 (APPROVED); EU5VH-TECH-001 v0.1 (APPROVED)
@@ -123,7 +123,9 @@ The fields have distinct meanings:
 
 The ambiguous `raw_value` field is removed because it duplicated an undefined notion of raw content. A content revision is not tied to one physical occurrence or one build. The same entry content may be observed in multiple builds or file locations. Lexical changes that decode to the same parsed value remain distinguishable through `lexical_hash`.
 
-The policy for deciding whether a changed lexeme creates a new SourceStringRevision, a new lexical observation of the same parsed content, or both must be versioned before implementation; the two hashes preserve the evidence needed to make that decision.
+ **Revision identity rule (accepted architecture decision):** every change to the exact `raw_lexeme` creates a new `SourceStringRevision`, even when `parsed_value` is unchanged. A source revision is therefore an immutable record of the exact lexical representation reviewed. A change to quoting, escaping, or other lexical representation must not be hidden by parsed-value equivalence.
+
+Parsed equivalence is a separate, derived relationship between two or more SourceStringRevisions whose `parsed_value` is demonstrably identical under a named parser version and decoding policy. It must record the parser/decoding-policy version and evidence used to establish equivalence. It does not merge revision identities, supersede the need for exact source binding, or automatically transfer translation approval or technical QA results from one lexical revision to another.
 
 ### 5.8 SourceObservation
 
@@ -329,7 +331,8 @@ Constraints:
 - File path, source value, and line number are provenance, not primary identity.
 - Every declaration is preserved as an EntryOccurrence.
 - Repeated keys are integrity findings; effective resolution remains unknown until verified against the actual loader.
-- A changed source content creates or references a new SourceStringRevision under a versioned equivalence policy.
+- Every change to the exact `raw_lexeme` creates a new SourceStringRevision, regardless of whether `parsed_value` changes.
+- Parsed equivalence may relate distinct SourceStringRevisions only when established under a named parser/decoding-policy version; it never collapses revision identity or automatically carries forward translation approval or technical QA.
 - An observation links a revision to each occurrence/build where it appears.
 - A translation edit creates a new TranslationRevision; approved history is not overwritten.
 - Key renames, file moves, and relocations are candidate lineage relationships requiring evidence and review.
@@ -373,7 +376,7 @@ If this model is approved and implementation is later commissioned, proceed incr
 1. Inventory source/target files and record immutable source manifests.
 2. Parse files into FileSnapshots and EntryOccurrences without collapsing duplicate declarations.
 3. Establish key uniqueness and namespace behavior from source and target evidence; do not enforce a uniqueness constraint prematurely.
-4. Create SourceStringRevisions under a documented equivalence policy and link every observation through SourceObservation.
+4. Create a new SourceStringRevision for every distinct exact `raw_lexeme`; record parsed equivalence separately under a named parser/decoding-policy version, and link every observation through SourceObservation.
 5. Import existing Vietnamese translations as unreviewed candidate TranslationRevisions; do not automatically mark them Approved.
 6. Extract technical constructs and signatures using verified grammar evidence and an approved technical-integrity corpus. Keep unsupported constructs explicit.
 7. Connect glossary concepts/terms only through stable identifiers and explicit status.
@@ -401,7 +404,7 @@ A logical model should not be distorted merely to fit an early storage choice.
 1. Does key identity remain project_id + canonical_key across all locales, namespaces, mods, and game builds, or are there loader-specific namespaces?
 2. What is the actual EU5 loader's behavior for duplicate keys within a file and across files?
 3. Can the selected parser retain raw lexemes, comments, whitespace, escapes, BOM, and reliable file-level byte spans under the v0.3 coordinate contract?
-4. What versioned equivalence policy determines whether a lexical-only change creates a new SourceStringRevision or a new observation of the same parsed content?
+4. Which versioned parser and decoding policy will establish parsed equivalence between distinct SourceStringRevisions, and what evidence is required when equivalence cannot be established?
 5. What evidence is sufficient to identify a moved/renamed file or key as a continuation?
 6. Are whole-string translation revisions sufficient initially, or is segment-level alignment required?
 7. Which nested scopes, formatting tags, and control directives require a tree representation?
@@ -437,4 +440,5 @@ Resolve these through evidence and design review before physical schema implemen
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT — superseded by proposal v0.2 | Initial conceptual and logical localization data model. Retained in Git history. |
 | 0.2 | 2026-12-31 | DRAFT — superseded by proposal v0.3 | Added SourceObservation; separated content revisions from observations; formalized duplicate occurrence policy; expanded nested technical-token representation; distinguished formatting tags from control directives; introduced versioned ExportPolicy and Generated/Validated/Released gates; incorporated source-grammar evidence with explicit confidence boundaries. |
-| 0.3 | 2026-12-31 | DRAFT | Defined lossless raw_lexeme versus decoded parsed_value and separate lexical/parsed hashes; removed ambiguous raw_value; made build provenance derivable rather than duplicated on SourceObservation; defined file-level source spans as half-open raw-byte offsets including BOM. |
+| 0.3 | 2026-12-31 | DRAFT — superseded by proposal v0.4 | Defined lossless raw_lexeme versus decoded parsed_value and separate lexical/parsed hashes; removed ambiguous raw_value; made build provenance derivable rather than duplicated on SourceObservation; defined file-level source spans as half-open raw-byte offsets including BOM. |
+| 0.4 | 2026-12-31 | DRAFT | Established that every distinct exact raw_lexeme creates a new SourceStringRevision; separated parsed equivalence from revision identity and prohibited automatic transfer of translation approval or technical QA across lexical revisions. |
