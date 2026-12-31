@@ -100,7 +100,7 @@ Project
        └── governance/QA/export records (scope unresolved)
 ```
 
-`LocalizationEntry` identity must be evaluated within a Project identity context and, only if an approved namespace policy requires it, within a Dataset or other scope. A key alone is never a universal permanent identifier. Project/entry scoping remains unresolved until the key, namespace, mod, build, and dataset uniqueness rules are evidenced.
+`LocalizationEntry` identity must include the Project context. Dataset membership is collection/provenance scope by default and is not an identity component; it may become part of identity only through an explicit, approved identity policy supported by namespace and collision evidence. A key alone is never a universal permanent identifier. Project/entry scoping remains unresolved until the key, namespace, mod, build, and dataset uniqueness rules are evidenced.
 
 ## 4. Logical data flow
 
@@ -237,4 +237,5 @@ The complete terminology list is normative across all Foundation documents.
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT | Initial storage-neutral architecture foundation. |
 | 0.1 | 2026-12-31 | DRAFT | Final editorial correction: aligned the shared manifest-lifecycle vocabulary with the governed Withdrawn state. |
+| 0.1 | 2026-12-31 | DRAFT | Final semantic correction: aligned Dataset identity treatment with the explicit Project-level rule and evidence threshold. |
 | 0.1 | 2026-12-31 | DRAFT | Clarified Project/Dataset scope, evidence relationships, independent lifecycle boundaries, shared terminology, negative-test coverage, and acceptance criteria. |
