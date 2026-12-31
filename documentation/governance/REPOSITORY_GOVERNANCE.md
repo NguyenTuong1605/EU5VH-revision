@@ -2,12 +2,12 @@
 
 - **Document ID:** EU5VH-GOV-001
 - **Version:** 0.1
-- **Status:** DRAFT
+- **Status:** APPROVED
 - **Owner:** Project Owner
 - **Applies to:** `NguyenTuong1605/EU5VH-revision`
 - **Last updated:** 2026-12-31
 
-> This document is a proposal for repository governance. It becomes authoritative only after explicit Project Owner approval and merge into the default branch. Until then, it must not be treated as an enforced policy.
+> Approved by the Project Owner on 2026-12-31. This document becomes the authoritative repository governance baseline upon merge into the default branch.
 
 ## 1. Purpose and governing principles
 
@@ -270,16 +270,16 @@ If a condition is not applicable, state why. If a condition is incomplete, the w
 
 The following are intentionally not assumed to be settled by this draft:
 
-1. Whether to enable GitHub branch protection / rulesets on `main`, and which required checks/reviews to enforce.
-2. Whether every documentation-only change requires one human approval or whether low-risk maintenance can use a delegated path.
-3. Whether release tags and versioning should follow a formal semantic-versioning policy.
-4. Whether to require a standard PR template and issue templates in a separate implementation change.
-5. Whether to define a formal security review threshold for scripts, Actions workflows, and external agent permissions.
+1. **Branch protection / rulesets:** Not required at this stage. Do not enable branch protection on `main` as part of this governance baseline. Revisit only when repository activity, contributor count, or operational risk justifies it.
+2. **Mandatory review count:** A minimum of one human review is not required for every pull request at this stage. The Project Owner may request review according to risk and scope; consequential changes remain subject to explicit Project Owner acceptance.
+3. **Release tags and versioning:** Deferred to a later governance decision.
+4. **PR and issue templates:** Deferred; introduce in a separate implementation change if they become useful.
+5. **Security review threshold:** Deferred; define before introducing higher-risk scripts, Actions workflows, or expanded external-agent permissions.
 
-These decisions should be resolved before treating this document as an enforced repository policy.
+Items 3–5 remain open for future review. Items 1–2 are resolved according to the Project Owner's decision dated 2026-12-31.
 
 ## 13. Change history
 
 | Version | Date | Status | Change |
 |---|---|---|---|
-| 0.1 | 2026-12-31 | DRAFT | Initial repository governance proposal. |
+| 0.1 | 2026-12-31 | APPROVED | Initial governance baseline; branch protection and universal mandatory PR review deferred by Project Owner decision. |
