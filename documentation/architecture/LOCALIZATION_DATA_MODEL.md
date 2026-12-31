@@ -1,7 +1,7 @@
 # Localization Data Model
 
 - Document ID: EU5VH-DATA-001
-- Version: 0.2
+- Version: 0.3
 - Status: DRAFT
 - Owner: Project Owner
 - Depends on: EU5VH-GOV-001 v0.1 (APPROVED); EU5VH-TECH-001 v0.1 (APPROVED)
@@ -437,4 +437,5 @@ Resolve these through evidence and design review before physical schema implemen
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2026-12-31 | DRAFT — superseded by proposal v0.2 | Initial conceptual and logical localization data model. Retained in Git history. |
-| 0.2 | 2026-12-31 | DRAFT | Added SourceObservation; separated content revisions from observations; formalized duplicate occurrence policy; expanded nested technical-token representation; distinguished formatting tags from control directives; introduced versioned ExportPolicy and Generated/Validated/Released gates; incorporated source-grammar evidence with explicit confidence boundaries. |
+| 0.2 | 2026-12-31 | DRAFT — superseded by proposal v0.3 | Added SourceObservation; separated content revisions from observations; formalized duplicate occurrence policy; expanded nested technical-token representation; distinguished formatting tags from control directives; introduced versioned ExportPolicy and Generated/Validated/Released gates; incorporated source-grammar evidence with explicit confidence boundaries. |
+| 0.3 | 2026-12-31 | DRAFT | Defined lossless raw_lexeme versus decoded parsed_value and separate lexical/parsed hashes; removed ambiguous raw_value; made build provenance derivable rather than duplicated on SourceObservation; defined file-level source spans as half-open raw-byte offsets including BOM. |
