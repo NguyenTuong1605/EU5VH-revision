@@ -457,3 +457,25 @@ those counts are not included in this PR. Accordingly, the file inventory and
 source examples are pinned evidence; aggregate counts remain reported survey
 results pending a reproducible scanner or independent rerun. This document
 does not claim independent parser/runtime conformance.
+
+## 12. Reproducible source scanner
+
+The lexical survey can now be reproduced from the pinned source snapshot with the
+repository-local standard-library scanner:
+
+```sh
+python3 tests/scan_grammar_evidence_v0_1.py > grammar_scan.json
+```
+
+The scanner recursively discovers `source/**/*.yml`, requires a UTF-8 BOM, parses
+one physical quoted value per declaration, and emits deterministic JSON containing
+file count, byte totals, entry count, duplicate-key count, BOM/line-ending counts,
+literal `\\n`, escaped quotes, dollar placeholders, balanced bracket expressions,
+formatting closing markers, `#indent_newline:<N>` directives, and icons.
+
+The scanner deliberately does **not** claim parser or runtime conformance. Its
+bracket metric is a lexical balanced-bracket count and does not interpret the full
+EU5 function grammar. The report's historical aggregate figures should be compared
+against scanner output before being treated as reproducibly reproduced; any
+difference must be investigated rather than silently normalized.
+
