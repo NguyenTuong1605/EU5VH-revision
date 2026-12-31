@@ -111,6 +111,8 @@ For v0.2 `QUOTE_STRUCTURE` fixtures, validation distinguishes unescaped quotes f
 quotes escaped by an odd number of preceding backslashes. It rejects missing closers,
 extra quotes, multiple quoted values, and extra text after a closed value. This lexical
 check is fixture-corpus validation only and does not claim EU5 parser conformance.
+The opening unescaped delimiter must be the first non-whitespace character in the
+field; the closing delimiter must be its last non-whitespace character.
 
 | Category | Fixture count |
 |---|---:|

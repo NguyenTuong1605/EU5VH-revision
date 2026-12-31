@@ -124,7 +124,7 @@ def analyze_quote_structure(value: str) -> dict[str, int | list[int] | bool]:
         before_open = value[:opening].strip()
         after_close = value[closing + 1:].strip()
         extra_after_close = bool(after_close)
-        valid_single_pair = not before_open.startswith('"') and not after_close
+        valid_single_pair = not before_open and not after_close
 
     return {
         "unescaped_positions": unescaped_positions,

@@ -1,5 +1,5 @@
 {
-  "command": "python3 tests/test_correction_pass.py",
+  "command": "python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json",
   "exit_code": 0,
   "status": "PASS",
   "tests": [
@@ -120,6 +120,29 @@
     {
       "id": "NEG-020",
       "test": "test_neg_020_multiple_quoted_values",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "NEG-021",
+      "test": "test_neg_021_prefix_before_opening_quote",
+      "exit_code": 0,
+      "status": "PASS"
+    }
+  ],
+  "positive_tests": [
+    {
+      "test": "test_positive_exact_outer_quoted_value",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "test_positive_escaped_inner_quotes",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "test": "test_quote_backslash_parity",
       "exit_code": 0,
       "status": "PASS"
     }

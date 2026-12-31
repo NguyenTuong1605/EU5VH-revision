@@ -268,6 +268,26 @@ class CorrectionPassTests(unittest.TestCase):
         result = self.assert_validator_rejects(mutate)
         self.assertNotEqual(result.returncode, 0)
 
+    def test_neg_021_prefix_before_opening_quote(self):
+        def mutate(corpus):
+            for case in corpus["cases"]:
+                if case["id"] == "QUOTE-004":
+                    case["input_pair"] = r'"He said \"yes\"." -> prefix "He said \"yes\"."'
+                    case["protected_tokens"] = ['\\"']
+        result = self.assert_validator_rejects(mutate)
+        self.assertIn("quote structure", result.stderr.lower())
+
+    def test_positive_exact_outer_quoted_value(self):
+        result = validator.analyze_quote_structure('"valid value."')
+        self.assertTrue(result["valid_single_pair"])
+        self.assertEqual(result["unescaped_quote_count"], 2)
+
+    def test_positive_escaped_inner_quotes(self):
+        result = validator.analyze_quote_structure(r'"He said \"yes\"."')
+        self.assertTrue(result["valid_single_pair"])
+        self.assertEqual(result["unescaped_quote_count"], 2)
+        self.assertEqual(len(result["escaped_positions"]), 2)
+
     def test_quote_backslash_parity(self):
         odd = validator.analyze_quote_structure(r'"He said \"yes\"."')
         even = validator.analyze_quote_structure(r'"He said \\"yes\\"."')
@@ -285,7 +305,7 @@ if __name__ == "__main__":
     result = unittest.TextTestRunner(verbosity=2).run(suite)
 
     if args.json_out:
-        negative_ids = [f"NEG-{index:03d}" for index in range(1, 21)]
+        negative_ids = [f"NEG-{index:03d}" for index in range(1, 22)]
         test_names = [
             "test_neg_001_version_marker",
             "test_neg_002_extra_manifest_file",
@@ -307,13 +327,17 @@ if __name__ == "__main__":
             "test_neg_018_missing_closing_quote",
             "test_neg_019_extra_quote_after_close",
             "test_neg_020_multiple_quoted_values",
+            "test_neg_021_prefix_before_opening_quote",
+            "test_positive_exact_outer_quoted_value",
+            "test_positive_escaped_inner_quotes",
+            "test_quote_backslash_parity",
         ]
         failed_test_names = {
             test.id().rsplit(".", 1)[-1]
             for test, _ in result.failures + result.errors
         }
         report = {
-            "command": "python3 tests/test_correction_pass.py",
+            "command": "python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json",
             "exit_code": 0 if result.wasSuccessful() else 1,
             "status": "PASS" if result.wasSuccessful() else "FAIL",
             "tests": [
@@ -323,7 +347,15 @@ if __name__ == "__main__":
                     "exit_code": 1 if test_name in failed_test_names else 0,
                     "status": "FAIL" if test_name in failed_test_names else "PASS",
                 }
-                for index, test_name in enumerate(test_names)
+                for index, test_name in enumerate(test_names[:21])
+            ],
+            "positive_tests": [
+                {
+                    "test": test_name,
+                    "exit_code": 1 if test_name in failed_test_names else 0,
+                    "status": "FAIL" if test_name in failed_test_names else "PASS",
+                }
+                for test_name in test_names[21:]
             ],
         }
         args.json_out.parent.mkdir(parents=True, exist_ok=True)
