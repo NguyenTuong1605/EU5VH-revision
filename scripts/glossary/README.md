@@ -1,7 +1,7 @@
 # Glossary Evidence Pass 2 scripts - DRAFT, NOT APPROVED
 
 Python 3.9+, standard library only. Requires a git clone containing the pinned
-source commit `a14427c2652454f8aa5394ec22aa91163ed1184b`. Run from the repository root:
+source commit `f00d85d3c54c3f138d0034020319c7b53dc58815`. Run from the repository root:
 
 ```bash
 python3 -I scripts/glossary/build_concordance.py   # CSV, source_manifest.csv, stats.json

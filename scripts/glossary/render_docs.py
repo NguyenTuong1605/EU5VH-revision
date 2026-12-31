@@ -19,6 +19,7 @@ with (OUT / "GLOSSARY_CONCORDANCE.csv").open(encoding="utf-8", newline="") as f:
     for r in csv.DictReader(f):
         if r["review_status"] == "REVIEWED":
             ROWS[r["term"], r["localization_key"]] = r
+            ROWS[r["term"], r["source_file"], int(r["source_line"]), r["localization_key"]] = r
 HEAD = "> **Trạng thái: DRAFT — NOT APPROVED.** Không thuật ngữ nào được phê duyệt bởi tài liệu này.\n"
 def clip(s, n=200):
     s = s.replace("|", "\\|")
@@ -30,7 +31,10 @@ def cite(term, sid=None, n=3):
     order = {"Direct": 0, "Structural": 1, "Contextual": 2, "Inference": 3}
     out = []
     for a in sorted(keys_of(term, sid), key=lambda a: order[a["evidence_type"]])[:n]:
-        r = ROWS[term, a["key"]]
+        r = ROWS.get(
+            (term, a["source_file"], int(a["source_line"]), a["key"]),
+            ROWS.get((term, a["key"]), {}),
+        )
         out.append(f"`{a['key']}` ({r['source_file'][7:].replace('_l_english.yml','')})")
     return "; ".join(out)
 def pct(a, b): return f"{a / b * 100:.2f}%" if b else "0.00%"
@@ -226,7 +230,11 @@ for g, l in GROUPS:
             ks = keys_of(t, s["sense_id"])
             if not ks: continue
             ks.sort(key=lambda a: {"Direct":0,"Structural":1,"Contextual":2}[a["evidence_type"]])
-            a = next((a for a in ks if a["key"].endswith("_desc")), ks[0]); r = ROWS[t, a["key"]]
+            a = next((a for a in ks if a["key"].endswith("_desc")), ks[0])
+            r = ROWS.get(
+                (t, a["source_file"], int(a["source_line"]), a["key"]),
+                ROWS.get((t, a["key"]), {}),
+            )
             c.append(f"| `{s['sense_id']}` | {s['concept']} | {s['vietnamese']} | `{a['key']}` · `{r['source_file']}` · {a['evidence_type']} | {clip(r['english_text'], 160)} |\n")
 c.append("""
 ## 6. Các cặp khái niệm cần phân biệt
@@ -457,7 +465,7 @@ Chi tiết: `GLOSSARY_SEMANTIC_MODEL.md`. Tóm tắt mô hình:
 | EvidenceRecord | Có loại bằng chứng, locator, hash, confidence, trạng thái Observed/Inferred/Unverified | `evidence_type` Direct/Contextual/Structural + `confidence` Cao/Trung bình + note | Tương thích một phần; cần map sang EvidenceRecord và bổ sung người thu thập/thời điểm/hash khi triển khai |
 | ReviewDecision / Approval | Quyết định trên artifact revision cụ thể; Approve/Request Changes/Reject/Defer | `review_status = REVIEWED` là phán định ban đầu một người; 0 rà soát độc lập; 0 Approved | Thiếu reviewer/rationale/timestamp; cần quy trình độc lập; quy tắc phê duyệt theo term/sense phải ghi rõ, không kế thừa Lexeme |
 | Status model | Term Draft/Pending/Approved/Deprecated; Evidence Observed/Inferred/Unverified; Binding Suggested/Confirmed/Rejected | Tài liệu Draft — Not Approved; status Foundation v0.3 giữ nguyên | Tương thích về tinh thần; cần bảng map từ vựng trạng thái khi triển khai; không tự thay đổi status |
-| Nguồn/revision/trùng key | Yêu cầu source revision bất biến, xử lý occurrence/duplicate cẩn trọng; loader behavior chưa rõ | Khóa commit `a14427c2652454f8aa5394ec22aa91163ed1184b`; 584 tệp; 0 key trùng; 253.404 entry | Tương thích; Pass 2 là chỉ mục phân tích phái sinh, không thay thế FileSnapshot/SourceStringRevision; “0 key trùng” chỉ là quan sát trên snapshot này |
+| Nguồn/revision/trùng key | Yêu cầu source revision bất biến, xử lý occurrence/duplicate cẩn trọng; loader behavior chưa rõ | Khóa commit `f00d85d3c54c3f138d0034020319c7b53dc58815`; 584 tệp; 0 key trùng; 253.404 entry | Tương thích; Pass 2 là chỉ mục phân tích phái sinh, không thay thế FileSnapshot/SourceStringRevision; “0 key trùng” chỉ là quan sát trên snapshot này |
 | Xuất/phân phối | ExportPolicy/ExportManifest hợp lệ hóa, Generated ≠ Validated ≠ Released | CSV phân tích ~36 MB trong Git; chưa có ExportManifest | Không phải export localization; quyết định phân phối CSV nên ghi hash/manifest và tách khỏi phê duyệt nội dung |
 
 **Kết luận tương thích:** tương thích **khái niệm ở mức cao**, **cơ học ở mức một phần** (Pass 2 chưa tạo record/id theo DATA-001). Không cần và không thực hiện sửa `EU5VH-DATA-001` v0.4/PR #5; các khoảng trống (Lexeme/Sense, trường ngữ cảnh cho TermBinding, quy tắc phê duyệt theo sense, map trạng thái) được nêu để Project Owner quyết định ở mục 9.
@@ -759,6 +767,21 @@ f"""- Tài liệu tham chiếu: `EU5VH-DATA-001` v0.4 (DRAFT, PR #5) — **khôn
 - Phạm vi: đề xuất mô hình đa nghĩa cho Glossary Review (Evidence Pass 2), ánh xạ sang `EU5VH-DATA-001` và quy tắc phê duyệt theo term/sense.
 - Không làm gì trong tài liệu này: không sửa `EU5VH-DATA-001`, không sửa Glossary Foundation v0.3, không sửa `.yml`, không tạo record/ID/migration, không phê duyệt thuật ngữ nào (0 Approved), không sửa PR #3/#5.
 
+Foundation `EU5VH-LDM-001/002/003/004 v0.1` đã được Project Owner phê duyệt. Trong Pass 2:
+
+| Thành phần nghiên cứu | Cách hiểu đúng |
+|---|---|
+| Lexeme | Nhãn mặt chữ tiếng Anh trong khảo sát; không phải canonical entity mới |
+| Sense | Đơn vị phân loại nghĩa phục vụ phân tích; không phải canonical entity mới |
+| `concept` | Mô tả hoặc giả thuyết về nghĩa; không mặc nhiên là Concept record |
+| `sense_id` | Mã phân loại nội bộ; không phải ID Concept hoặc Term |
+| Vietnamese proposal | Đề xuất bản dịch Draft/Inference; không phải Term đã Approved |
+| TermBinding proposal | Giả thuyết ngữ cảnh; chưa phải TermBinding đã xác nhận |
+| Evidence columns | Dữ liệu nghiên cứu ban đầu; chưa mặc nhiên là EvidenceRecord chuẩn |
+| Review status | Trạng thái khảo sát; không phải ReviewDecision hoặc Approval |
+
+Dữ liệu này có thể cung cấp đầu vào cho `SourceStringRevision`, `SourceObservation`, `Concept`, `Term`, `TermBinding`, `EvidenceRecord`, và `ReviewDecision`. PR #6 không triển khai hoặc tạo các record đó. Không có canonical entity Lexeme/Sense được thêm vào Foundation v0.1.
+
 ## 1. Mục đích
 
 Pass 2 phát hiện nhiều thuật ngữ tiếng Anh có nhiều nghĩa ngữ cảnh khác nhau (ví dụ `State` có 4 nghĩa, `Subject` có 4, `Integration` có 3). Tài liệu này định nghĩa mô hình tách **Lexeme** (mặt chữ tiếng Anh) khỏi **Concept** (nghĩa), gắn mỗi nghĩa với một **Sense** và một **Term tiếng Việt riêng**, mô tả cách **TermBinding** biểu diễn điều kiện ngữ cảnh, và xác định phạm vi của **Approved** để tránh phê duyệt lan theo Lexeme. Đồng thời tài liệu đối chiếu các khái niệm này với `EU5VH-DATA-001` v0.4 mà không thay đổi Data Model.
@@ -859,7 +882,7 @@ m.append("""
 
 | Phần của EU5VH-DATA-001 | Yêu cầu/nội dung trong DATA-001 | Pass 2 hiện tại | Mức tương thích và khoảng trống / cách xử lý đề xuất |
 |---|---|---|---|
-| File snapshot, entry, revision nguồn (§5.4–5.9, §9) | FileSnapshot, EntryOccurrence, SourceStringRevision bất biến; phân biệt raw_lexeme và parsed_value; thay đổi raw_lexeme tạo revision mới | Khóa commit `a14427c2652454f8aa5394ec22aa91163ed1184b`; đọc trực tiếp 584 tệp `.yml` qua `git show`; CSV ghi `source_file`/`source_line`/`localization_key`/`english_text` | **Tương thích một phần:** Pass 2 dùng source revision cố định và không sửa nguồn; nhưng CSV là chỉ mục phân tích phái sinh, không lưu `raw_lexeme`/`parsed_value`/span/hash từng entry và không thay thế SourceStringRevision/FileSnapshot. Khi triển khai cần gắn record theo DATA-001. |
+| File snapshot, entry, revision nguồn (§5.4–5.9, §9) | FileSnapshot, EntryOccurrence, SourceStringRevision bất biến; phân biệt raw_lexeme và parsed_value; thay đổi raw_lexeme tạo revision mới | Khóa commit `f00d85d3c54c3f138d0034020319c7b53dc58815`; đọc trực tiếp 584 tệp `.yml` qua `git show`; CSV ghi `source_file`/`source_line`/`localization_key`/`english_text` | **Tương thích một phần:** Pass 2 dùng source revision cố định và không sửa nguồn; nhưng CSV là chỉ mục phân tích phái sinh, không lưu `raw_lexeme`/`parsed_value`/span/hash từng entry và không thay thế SourceStringRevision/FileSnapshot. Khi triển khai cần gắn record theo Foundation hoặc một quyết định sau. |
 | Concept (§5.12) | `concept_id`, definition, domain, source_evidence_refs, concept_status; một khái niệm có thể có nhiều Term theo locale | `senses.tsv` mô tả concept bằng văn xuôi (`concept`), gắn `term` + `sense_id`; `annotations.tsv` dẫn key nguồn | **Tương thích khái niệm:** có thể tạo Concept cho từng sense; thiếu `concept_id` ổn định, `concept_status`, danh sách evidence_refs có cấu trúc. Một số sense là nghĩa ngôn ngữ chung (`condition`, `compound`, `topic`, `liable`) cần đánh dấu không phải thuật ngữ cơ chế. |
 | Term (§5.12) | `term_id`, `concept_id`, locale_id, preferred_form, alternatives, forbidden_forms, usage_rule, term_status, effective_from/to; một Concept có nhiều Term theo locale/ngữ cảnh | `senses.tsv` có một đề xuất `vietnamese` cho mỗi sense; `relation` ghi lưu ý/đánh đổi; Foundation v0.3 giữ trạng thái Draft/Pending (chưa map sang DATA-001) | **Tương thích một phần:** `vietnamese` là ứng viên preferred_form (locale vi); `relation` là đầu vào usage_rule; alternatives/forbidden/effective dates chưa có cấu trúc riêng; chưa có `term_id`. Bảng map status cần thống nhất (Foundation dùng `Pending Review`, DATA-001 dùng `Pending`). |
 | Lexeme / Sense (không có entity riêng trong DATA-001) | DATA-001 nhấn mạnh một mặt chữ có thể ứng nhiều Concept; surface-word matching không xác định concept identity; không định nghĩa entity Lexeme hay Sense tách biệt | Pass 2 dùng `term` làm nhãn Lexeme, `(term, sense_id)` làm Sense, `concept` mô tả nghĩa; 87 sense trên 46 nhãn; `State` 4 sense, `Subject` 4, `Integration` 3 | **Khoảng trống:** DATA-001 đủ để biểu diễn các Concept và Term theo từng concept, nhưng thiếu cách gom mặt chữ (Lexeme) và nhãn Sense phân tích. Đề xuất: coi `sense_id` là khóa phân tích nội bộ Pass 2; hoặc Project Owner quyết định bổ sung Lexeme/Sense vào glossary schema/DATA-001 ở thay đổi riêng. Không tự sửa DATA-001. |

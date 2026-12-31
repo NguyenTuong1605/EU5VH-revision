@@ -1,8 +1,8 @@
 # Source Evidence Register — Pass 1
 
-**Status:** Draft evidence record  
-**Repository baseline:** `source/` at main commit `a14427c2652454f8aa5394ec22aa91163ed1184b`  
-**Localization version:** 1.4.10 (as recorded for the source baseline)  
+**Status:** Draft evidence record
+**Repository baseline:** `source/` at main commit `f00d85d3c54c3f138d0034020319c7b53dc58815`
+**Localization version:** 1.4.10 (as recorded for the source baseline)
 **Scope:** Targeted inspection of the initial register, not an exhaustive concordance of all 584 source files.
 
 ## Confirmed concept definitions

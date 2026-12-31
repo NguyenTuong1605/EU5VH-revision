@@ -117,7 +117,7 @@ Khuyến nghị là đầu vào cho Project Owner. Các bản dịch là **Infer
 2. **Không ghi đè lịch sử:** không sửa `senses.tsv`, `annotations.tsv`, CSV hoặc bất kỳ phán định ban đầu nào. Kết quả rà soát độc lập ghi ở sổ riêng (đề xuất `scripts/glossary/independent_reviews.tsv`, **chưa tạo** vì chưa có kết quả), giữ cả phán định ban đầu và kết quả độc lập để đối chiếu.
 3. **Bằng chứng trước, phán định sau:** mỗi kết quả phải dẫn key nguồn/trích đoạn/ngữ cảnh; không suy từ mặt chữ hoặc từ bản dịch hiện có. Nếu thiếu bằng chứng, ghi `Defer` thay vì đoán.
 4. **Rà soát độc lập không phải phê duyệt thuật ngữ:** kể cả khi Confirm, chỉ có thể đề xuất Confirmed TermBinding cho sense đó; Approved thuật ngữ vẫn cần quyết định riêng theo từng term/sense và Project Owner. Không tự đổi trạng thái Foundation (vẫn Draft/Pending, 0 Approved).
-5. **Khóa phiên bản:** mọi rà soát gắn commit nguồn `a14427c2652454f8aa5394ec22aa91163ed1184b`, SHA-256 CSV `7454575ac7f5227f950ce287a11211949927bb1c216589278f1f388c07c8771f`, phiên bản `senses.tsv`/`annotations.tsv` và ngày/người thực hiện; không trộn kết quả giữa các revision.
+5. **Khóa phiên bản:** mọi rà soát gắn commit nguồn `f00d85d3c54c3f138d0034020319c7b53dc58815`, SHA-256 CSV `7454575ac7f5227f950ce287a11211949927bb1c216589278f1f388c07c8771f`, phiên bản `senses.tsv`/`annotations.tsv` và ngày/người thực hiện; không trộn kết quả giữa các revision.
 6. **Tách bạch “phán định ban đầu” và “kết quả rà soát độc lập”:** báo cáo của từng cụm phải có hai phần riêng: (a) phán định ban đầu (hiện có, giữ nguyên); (b) kết quả rà soát độc lập (hiện trống). Không thay số liệu ban đầu bằng số liệu sau rà soát.
 
 ### Bảng phân biệt
@@ -158,7 +158,7 @@ Tổng dòng đã rà soát ban đầu: 741. Ưu tiên theo 3 mức (không ph�
 | `lexeme` | Nhãn Lexeme tiếng Anh (ví dụ `State`) |
 | `independent_reviewer` | Người rà soát độc lập (định danh, không phải tác giả ban đầu) |
 | `localization_key` | Key nguồn được rà soát |
-| `source_rev` | Commit nguồn cố định `a14427c2652454f8aa5394ec22aa91163ed1184b` |
+| `source_rev` | Commit nguồn cố định `f00d85d3c54c3f138d0034020319c7b53dc58815` |
 | `initial_sense_id` | Phán định ban đầu (chép từ `annotations.tsv`, không sửa) |
 | `initial_evidence_type` | Direct/Contextual/Structural của phán định ban đầu |
 | `initial_confidence` | Cao/Trung bình của phán định ban đầu |

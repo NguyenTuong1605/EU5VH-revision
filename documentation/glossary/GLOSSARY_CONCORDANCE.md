@@ -4,7 +4,7 @@
 ## 1. Phương pháp khảo sát
 
 ```
-584 tệp source/**/*.yml  @ a14427c
+584 tệp source/**/*.yml  @ f00d85d
         │
         ▼
 Tầng 1 — Chỉ mục (tự động, toàn bộ): 40.439 dòng = entry × thuật ngữ
@@ -38,7 +38,7 @@ Loại bằng chứng: **Direct** (văn bản định nghĩa/nhãn), **Contextua
 
 ## 2. Phạm vi và phiên bản nguồn
 
-- Commit nguồn: `a14427c2652454f8aa5394ec22aa91163ed1184b` (commit ghi trong Source Evidence Register).
+- Commit nguồn: `f00d85d3c54c3f138d0034020319c7b53dc58815` (commit ghi trong Source Evidence Register).
 - Phiên bản 1.4.10: theo ghi nhận của tài liệu dự án; đợt này không tự xác minh được từ một metadata phiên bản.
 - 584/584 tệp đọc thành công; 253.404 entry; manifest kèm SHA-256 tại `scripts/glossary/source_manifest.csv`.
 - Cột `vietnamese_reference` lấy từ `Europa Universalis V Viet hoa/` cùng commit (517/584 tệp có bản tương ứng). Đây là **tham chiếu**, không phải bằng chứng nghĩa.

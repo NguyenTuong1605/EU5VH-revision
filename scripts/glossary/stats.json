@@ -1,5 +1,5 @@
 {
- "source_rev": "a14427c2652454f8aa5394ec22aa91163ed1184b",
+ "source_rev": "f00d85d3c54c3f138d0034020319c7b53dc58815",
  "files_total": 584,
  "files_ok": 584,
  "failed": [],
@@ -185,6 +185,9 @@
   }
  },
  "duplicate_keys": 0,
+ "duplicate_keys_intra_file": 0,
+ "duplicate_keys_cross_file": 0,
+ "duplicate_occurrences": 0,
  "vi_files_matched": 517,
  "terms_count": 46,
  "annotations_total": 741,

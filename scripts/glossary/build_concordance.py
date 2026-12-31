@@ -9,7 +9,7 @@ the manifest and the statistics file. Deterministic: same commit, same output.
 """
 import collections, csv, gzip, hashlib, io, json, pathlib, re, subprocess, sys
 
-SOURCE_REV = "a14427c2652454f8aa5394ec22aa91163ed1184b"
+SOURCE_REV = "f00d85d3c54c3f138d0034020319c7b53dc58815"
 VI_DIR = "Europa Universalis V Viet hoa"
 HERE = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path("documentation/glossary")
@@ -106,17 +106,108 @@ def domain_of(path):
 def git(*args):
     return subprocess.run(["git", *args], capture_output=True, check=True).stdout
 
-def parse(data):
-    entries, bad = {}, []
+MANIFEST_PATH = "documentation/technical-integrity/EU5_V1.4.10_SOURCE_MANIFEST.json"
+
+def load_source_manifest():
+    local = pathlib.Path(MANIFEST_PATH)
+    if local.is_file():
+        raw = local.read_bytes()
+    else:
+        try:
+            raw = git("show", "origin/main:" + MANIFEST_PATH)
+        except subprocess.CalledProcessError as exc:
+            raise RuntimeError(
+                "Required source manifest is unavailable: "
+                f"{MANIFEST_PATH}. Fetch/checkout origin/main or add the committed manifest."
+            ) from exc
+    try:
+        manifest = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise RuntimeError("Source manifest is not valid UTF-8 JSON") from exc
+    required = {
+        "manifest_id": "EU5VH-SOURCE-MANIFEST-001",
+        "source_commit": SOURCE_REV,
+        "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
+        "source_root": "source/",
+        "file_count": 584,
+    }
+    mismatches = {
+        k: {"expected": value, "actual": manifest.get(k)}
+        for k, value in required.items()
+        if manifest.get(k) != value
+    }
+    if mismatches:
+        raise RuntimeError(f"Source manifest mismatch: {mismatches}")
+    rows = manifest.get("files")
+    if not isinstance(rows, list):
+        raise RuntimeError("Source manifest has no file inventory")
+    return manifest, {r["path"]: r for r in rows}
+
+def verify_source_manifest(manifest, manifest_rows):
+    subprocess.run(
+        ["git", "cat-file", "-e", SOURCE_REV + "^{commit}"],
+        capture_output=True,
+        check=True,
+    )
+    tree = git("rev-parse", SOURCE_REV + "^{tree}").decode("ascii").strip()
+    if tree != manifest["source_tree_sha"]:
+        raise RuntimeError(
+            f"Source tree mismatch: expected {manifest['source_tree_sha']}, got {tree}"
+        )
+    listed = subprocess.run(
+        ["git", "ls-tree", "-r", "-z", "--full-tree", SOURCE_REV, "--", "source"],
+        capture_output=True,
+        check=True,
+    ).stdout
+    git_files = {}
+    for record in listed.split(b"\0"):
+        if not record:
+            continue
+        meta, path = record.split(b"\t", 1)
+        mode, kind, blob = meta.split(b" ", 2)
+        p = path.decode("utf-8")
+        if kind == b"blob" and p.startswith("source/") and p.endswith(".yml"):
+            git_files[p] = blob.decode("ascii")
+    if set(git_files) != set(manifest_rows):
+        missing = sorted(set(manifest_rows) - set(git_files))
+        extra = sorted(set(git_files) - set(manifest_rows))
+        raise RuntimeError(
+            f"Source inventory mismatch: missing={missing}, extra={extra}"
+        )
+    if len(git_files) != manifest["file_count"]:
+        raise RuntimeError(
+            f"Source file count mismatch: expected {manifest['file_count']}, got {len(git_files)}"
+        )
+    for path, blob in sorted(git_files.items()):
+        row = manifest_rows[path]
+        if row.get("git_blob_sha1") != blob:
+            raise RuntimeError(
+                f"Git blob SHA-1 mismatch: {path}: manifest={row.get('git_blob_sha1')} commit={blob}"
+            )
+        data = git("show", SOURCE_REV + ":" + path)
+        if len(data) != row.get("size_bytes"):
+            raise RuntimeError(f"Source byte size mismatch: {path}")
+
+def parse(data, source_file=""):
+    """Preserve every declaration as an independent occurrence."""
+    occurrences, bad = [], []
     for no, line in enumerate(data.decode("utf-8-sig").splitlines(), 1):
         m = LINE.match(line)
         if m:
-            entries.setdefault(m.group(1), (no, m.group(2)))
+            first_quote = line.find('"')
+            raw_lexeme = line[first_quote:] if first_quote >= 0 else m.group(2)
+            occurrences.append({
+                "source_file": source_file,
+                "source_line": no,
+                "localization_key": m.group(1),
+                "raw_value": m.group(2),
+                "raw_lexeme": raw_lexeme,
+            })
         else:
             s = line.strip()
             if s and not s.startswith("#") and not s.startswith("l_english:"):
                 bad.append((no, s[:120]))
-    return entries, bad
+    return occurrences, bad
 
 def match(value):
     """Return {term: [(match_type, form)]} plus the variables present."""
@@ -171,6 +262,8 @@ VI_CHECK = {
  "Ruler": ["người cai trị", "thước"], "Clergy": ["giáo sĩ", "tăng lữ"]}
 
 def main():
+    manifest_spec, manifest_rows = load_source_manifest()
+    verify_source_manifest(manifest_spec, manifest_rows)
     files = sorted(f for f in git("ls-tree", "-r", "-z", "--name-only", SOURCE_REV, "--", "source").decode().split("\0") if f.endswith(".yml"))
     vi_files = set(git("ls-tree", "-r", "-z", "--name-only", SOURCE_REV, "--", VI_DIR).decode().split("\0"))
     sense_rows = tsv("senses.tsv")
@@ -178,8 +271,13 @@ def main():
     senses = {(r["term"], r["sense_id"]): r for r in sense_rows}
     notes = {}
     for r in annotation_rows:
-        k = (r["term"], r["key"])
-        assert k not in notes, "duplicate annotation %s" % (k,)
+        required = {"term", "key", "source_file", "source_line"}
+        missing = sorted(required - set(r))
+        if missing:
+            raise RuntimeError(f"Annotation row is missing occurrence identity fields: {missing}")
+        k = (r["term"], r["source_file"], int(r["source_line"]), r["key"])
+        if k in notes:
+            raise RuntimeError(f"Duplicate annotation occurrence identity: {k}")
         assert (r["term"], r["sense_id"]) in senses, "unknown sense %s" % r
         notes[k] = r
     fields = ["term", "term_scope", "source_file", "source_line", "localization_key", "english_text", "vietnamese_reference",
@@ -192,33 +290,52 @@ def main():
                  "high_confidence_direct": 0} for t in TERMS}
     total_entries, entries_hit, unparsed, failed = 0, 0, [], []
     all_keys = collections.Counter()
+    intra_duplicate_keys = set()
+    cross_file_duplicate_keys = set()
+    duplicate_occurrences = 0
+    key_files = collections.defaultdict(set)
+    key_occurrences = collections.defaultdict(list)
     for f in files:
         data = git("show", "%s:%s" % (SOURCE_REV, f))
         try:
-            entries, bad = parse(data)
+            occurrences, bad = parse(data, f)
         except UnicodeDecodeError as e:
             failed.append([f, str(e)]); manifest.append([f, hashlib.sha256(data).hexdigest(), 0, 0, "FAILED"]); continue
         unparsed += [[f, n, s] for n, s in bad]
         vi_path = VI_DIR + "/" + f[len("source/"):]
-        vi = parse(git("show", "%s:%s" % (SOURCE_REV, vi_path)))[0] if vi_path in vi_files else {}
-        total_entries += len(entries)
+        vi_occurrences = parse(git("show", "%s:%s" % (SOURCE_REV, vi_path)), vi_path)[0] if vi_path in vi_files else []
+        vi_by_key = collections.defaultdict(list)
+        for occ in vi_occurrences:
+            vi_by_key[occ["localization_key"]].append(occ)
+        total_entries += len(occurrences)
         n_hit = 0
-        for key, (no, value) in entries.items():
-            all_keys[key] += 1
+        local_key_counts = collections.Counter(o["localization_key"] for o in occurrences)
+        for key, count in local_key_counts.items():
+            if count > 1:
+                intra_duplicate_keys.add(key)
+            all_keys[key] += count
+            key_files[key].add(f)
+        for occ in occurrences:
+            key = occ["localization_key"]
+            no = occ["source_line"]
+            value = occ["raw_value"]
+            key_occurrences[key].append(occ)
             hits, variables = match(value)
             # an annotation may also attach a term to an entry that the patterns miss
-            for (t, k) in notes:
-                if k == key and t not in hits:
+            for (t, sf, sl, k) in notes:
+                if sf == f and sl == no and k == key and t not in hits:
                     hits[t] = [("key_context", key)]
             if not hits:
                 continue
             n_hit += 1; entries_hit += 1
-            vv = vi.get(key, (0, None))[1]
+            vi_matches = vi_by_key.get(key, [])
+            vv = vi_matches[0]["raw_value"] if vi_matches else None
             vi_ref = "" if vv is None else ("(chưa dịch)" if vv == value else vv)
             for term in sorted(hits):
-                a = notes.get((term, key))
+                a = notes.get((term, f, no, key))
                 s = senses[(term, a["sense_id"])] if a else {}
-                if a: used.add((term, key))
+                if a:
+                    used.add((term, f, no, key))
                 dom = domain_of(f)
                 rows.append([term, TERMS[term][0], f, no, key, value, vi_ref,
                     "|".join(sorted({h[0] for h in hits[term]})), "|".join(sorted({h[1] for h in hits[term]})),
@@ -237,7 +354,7 @@ def main():
                         st["high_confidence_direct"] += 1
                     else:
                         st["independent_review_needed"] += 1
-        manifest.append([f, hashlib.sha256(data).hexdigest(), len(entries), n_hit, "OK"])
+        manifest.append([f, hashlib.sha256(data).hexdigest(), len(occurrences), n_hit, "OK"])
     vi_check = {}
     for term, words in VI_CHECK.items():
         done = [r[6].lower() for r in rows if r[0] == term and "visible_word" in r[7] and r[6] not in ("", "(chưa dịch)")]
@@ -245,6 +362,10 @@ def main():
             "contains": {w: sum(bool(re.search(r"(?<!\w)%s(?!\w)" % w, v)) for v in done) for w in words}}
     missing = sorted(set(notes) - used)
     assert not missing, "annotations pointing at keys absent from snapshot: %s" % missing
+    for key, files_for_key in key_files.items():
+        if len(files_for_key) > 1:
+            cross_file_duplicate_keys.add(key)
+    duplicate_occurrences = sum(len(occurrences) - 1 for occurrences in key_occurrences.values() if len(occurrences) > 1)
     rows.sort(key=lambda r: (r[0], r[2], r[3]))
     def write(path, header, body):
         with open(path, "w", encoding="utf-8", newline="") as fh:
@@ -272,6 +393,9 @@ def main():
         "entries_total": total_entries, "entries_matched": entries_hit, "rows": len(rows),
         "rows_reviewed": sum(s["reviewed"] for s in stats.values()), "unparsed_lines": unparsed,
         "vi_check": vi_check, "duplicate_keys": sum(1 for c in all_keys.values() if c > 1),
+        "duplicate_keys_intra_file": len(intra_duplicate_keys),
+        "duplicate_keys_cross_file": len(cross_file_duplicate_keys),
+        "duplicate_occurrences": duplicate_occurrences,
         "vi_files_matched": sum(1 for f in files if VI_DIR + "/" + f[7:] in vi_files),
         "terms_count": len(TERMS), "annotations_total": len(annotation_rows),
         "senses_defined": len(sense_rows), "senses_identified": len(identified_senses),
