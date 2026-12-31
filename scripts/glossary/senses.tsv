@@ -2,6 +2,7 @@
 term	sense_id	concept	vietnamese	relation
 Country	polity	Thực thể chính trị tham gia ngoại giao, có chính phủ, văn hóa và tôn giáo chính	Quốc gia	Khái niệm cơ chế. Gồm cả loại không định cư/không lãnh thổ (army based, society of pops...).
 Nation	polity_prose	Cách gọi văn xuôi cho quốc gia/dân tộc	Quốc gia (hoặc Dân tộc theo ngữ cảnh)	Có nhãn concept nhưng không có mô tả; liên kết với Country, chưa đủ bằng chứng để coi là khái niệm riêng.
+Nation	historical_homeland	Cộng đồng chính trị được nhìn nhận qua lịch sử, lãnh thổ và quê hương chung	Đất nước	Được Project Owner phê duyệt cho sense văn xuôi lịch sử/chính trị/lãnh thổ; không áp dụng cho mọi occurrence của Nation, không thay thế Country hoặc Nation trong cơ chế.
 State	polity	Thực thể nhà nước / quốc gia nói chung	Nhà nước / Quốc gia	Văn xuôi; không có concept State riêng. Thường trỏ tới cùng thực thể mà cơ chế gọi là Country.
 State	apparatus	Bộ máy quyền lực / chính quyền trung ương	Nhà nước	Đối lập với Giáo hội, đẳng cấp hoặc địa phương.
 State	condition	Trạng thái, tình trạng	Tình trạng / Trạng thái	Nghĩa thông thường, KHÔNG phải thuật ngữ chính trị.
