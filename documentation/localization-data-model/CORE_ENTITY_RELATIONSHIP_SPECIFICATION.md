@@ -2,9 +2,9 @@
 
 - **Document ID:** EU5VH-LDM-002
 - **Version:** 0.1
-- **Status:** DRAFT
+- **Status:** APPROVED
 - **Owner:** Project Owner
-- **Depends on:** EU5VH-LDM-001 v0.1 (DRAFT)
+- **Depends on:** EU5VH-LDM-001 v0.1 (APPROVED)
 - **Related proposal:** EU5VH-DATA-001 v0.4 (DRAFT; PR #5)
 - **Last updated:** 2026-12-31
 
@@ -257,6 +257,7 @@ Earlier conceptual discussion used broader labels such as “LocalizationUnit”
 
 | Version | Date | Status | Change |
 |---|---|---|---|
+| 0.1 | 2026-12-31 | APPROVED | Project Owner approved Foundation v0.1. |
 | 0.1 | 2026-12-31 | DRAFT | Initial core entity and relationship specification. |
 | 0.1 | 2026-12-31 | DRAFT | Added Project/Dataset context, explicit EvidenceLink traceability, strict derived-revision ownership, N01–N15 relationship rules, and strengthened acceptance criteria. |
 | 0.1 | 2026-12-31 | DRAFT | Final semantic correction: made EvidenceLink cardinality explicit and aligned Dataset membership with the Project-level identity rule. |
