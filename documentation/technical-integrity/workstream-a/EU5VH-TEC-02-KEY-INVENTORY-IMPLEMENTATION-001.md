@@ -2,7 +2,7 @@
 
 - **Document ID:** EU5VH-TEC-02-KEY-INVENTORY-IMPLEMENTATION-001
 - **Version:** 0.1
-- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; TESTS EXECUTED
+- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; FOLLOW-UP CORRECTION IMPLEMENTED; REVALIDATION PENDING
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
 - **Implementation candidate code/test commit:** 0d9f7c7797134cb119f183b5cd3d5f089f15b0a8
@@ -108,3 +108,24 @@ These corrections were followed by fresh Python compilation, A2 unittest executi
 ## 6. Disposition
 
 This is an implementation candidate submitted for technical review. A2-AC-07 and A2-AC-08 are supported by execution evidence at commit `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8`. Project Owner final acceptance and Independent Review disposition remain outside this execution record. No TEC-02 PASS or final Workstream A acceptance is claimed.
+
+## 7. Follow-up correction — complete inventory schema/CLI contract
+
+Following independent review comment 8276163025, the CLI validator was expanded to enforce the complete key-inventory-v0.1.schema.json contract before accepting an inventory:
+
+- All top-level required fields, types, non-empty constraints, and additionalProperties:false are enforced.
+- Snapshot required fields, SHA formats, and closed-object shape are enforced.
+- File-row required fields (path, mode, blob_sha, size_bytes, stats, parse-state fields, and records), types, and closed-object shape are enforced.
+- Record required fields, types, integer bounds, version-marker nullability, digest format/content, and closed-object shape are enforced.
+- Boolean values are explicitly rejected where JSON Schema requires integers.
+- The existing strict PASS-only parse-state contract remains in force.
+
+Added regression cases cover missing tool_version, requested_root, file mode, size_bytes, stats, and record version_marker; wrong types for representative fields; boolean-as-integer rejection; and unexpected properties at top-level and record-level.
+
+**Correction commits:**
+- Validator implementation commit: 28407b2566d36e1872da9f077a9e3962402bb86e.
+- Regression test commit / exact code-and-test tree: 6576bfc89a1dec67f42bf0d97797bc43d3a895fa.
+
+**Follow-up validation status: NOT RUN.** This assistant can update and inspect repository files but cannot execute the repository's Python/test commands in the connected GitHub environment. The earlier 14/14 A2 test result, 53/53 historical suite result, corpus/scanner checks, and representative JSON Schema validation remain historical evidence at code/test SHA 0d9f7c7797134cb119f183b5cd3d5f089f15b0a8; they do not validate these new commits. Copilot or another execution environment must rerun the required commands at 6576bfc89a1dec67f42bf0d97797bc43d3a895fa before the next independent review.
+
+No localization .yml, source baseline, manifest, A1 production inventory, A3 deliverable, or historical evidence was changed. No merge, Draft-status change, or TEC-02 PASS is claimed.
