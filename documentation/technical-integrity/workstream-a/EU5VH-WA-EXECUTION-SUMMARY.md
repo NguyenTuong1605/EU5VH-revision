@@ -1,8 +1,8 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.5
-- **Status:** DRAFT — POST-MERGE SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
+- **Version:** 0.6
+- **Status:** DRAFT — CI-02 CLOSURE SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Initial repository baseline:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
@@ -128,3 +128,42 @@ The historical Execution Verification remains tied to `81cf1c005be87372d7b39770c
   - A3 — TEC-04 CI, Parser/Runtime and UI Verification.
 - No A1/A2/A3 execution is authorized by the preparation of those draft documents. No file inventory commands are run and no new executable code or tests are implemented under this documentation correction.
 - Final Workstream A acceptance and all ORA criterion dispositions remain reserved to the Project Owner.
+
+
+## 9. CI-02 Commission Closure Synchronization — 2027-01-01
+
+This section records the bounded CI-02 workflow-dispatch workstream only. It does not revise the historical Workstream A execution evidence in Sections 1–8.
+
+- **Commission:** `EU5VH-COMMISSION-CI-02-001 v0.2` — CLOSED, COMPLETED WITH RECORDED LIMITATIONS.
+- **Closure Decision Record:** `documentation/organization/EU5VH-DEC-CI-02-001.md`.
+- **Commission closure evidence:** Project Owner disposition #8277263721 accepted Independent Review #8277247073 on PR #24.
+- **Independent Review result:** PASS WITH RECORDED LIMITATIONS.
+- **PR #24:** CLOSED / MERGED to `main`; merge commit `a09ff3ef58c28ed58845b47793cd37a9dab32d48`. Canonical workflow: `.github/workflows/a2-pinned-verification.yml`.
+- **PR #25:** CLOSED / MERGED to `verification/a2-actions-runner`; merge commit `6e76112523cde430bdb388a2b15e38da9d94f862`. Legacy workflow copy removed; historical run and artifact preserved.
+- **Fresh execution:** [run #53114434367](https://github.com/NguyenTuong1605/EU5VH-revision/actions/runs/53114434367), event `workflow_dispatch`.
+- **Workflow-definition SHA:** `a09ff3ef58c28ed58845b47793cd37a9dab32d48`.
+- **Requested target SHA:** `9f8cac5f5312be0e10f6b57012c178cc623e3d92`.
+- **Actual tested SHA:** `9f8cac5f5312be0e10f6b57012c178cc623e3d92`; exact match, clean worktree.
+- **Environment:** Ubuntu 24.04.5; Python 3.14.2; jsonschema 4.26.0.
+- **Results:** Python syntax PASS (exit 0); A2 suite 15/15 PASS (exit 0); historical correction suite 53/53 PASS (exit 0); corpus validation 49 fixtures PASS (exit 0); grammar scanner PASS (exit 0); JSON Schema Draft 2020-12 validation of 3 inventory artifacts and 1 drift report PASS (exit 0); overall exit code 0.
+- **Artifact:** ID `18390369890`, 18 files, 35,863 bytes, SHA-256 `51f64833e47939e6dc238423c71cc1a229e62cfd60c2401721d78f5411f02524`, 30-day retention, expiry `2027-01-31T08:41:01Z`. Downloaded artifact digest was independently recomputed and matched.
+- **Owner disposition:** ACCEPTED; comment [#8277263721](https://github.com/NguyenTuong1605/EU5VH-revision/pull/24#issuecomment-8277263721).
+
+### 9.1 Limitations and interpretation
+
+1. `TOOL_BEHAVIOR_TEST: NOT_RUN` remains NOT RUN.
+2. The standalone `validate-report` CLI subcommand was not independently smoke-tested; do not infer that CLI path passed from unit-level logic coverage.
+3. The grammar scanner's two unmatched closing-bracket observations on line 324 of `source/general_tooltips_l_english.yml`, key `COUNTRY_TOOLTIP_RULER_AND_HEIR`, remain documented in `EU5_LOCALIZATION_GRAMMAR_EVIDENCE.md` §12.2. This is a lexical observation, not a game-parser result; CI-02 did not repair or suppress it.
+4. Non-fatal jsonschema deprecation and GitHub Actions Node.js 20 compatibility warnings were not test failures.
+5. Corpus fixture classification (41 executable, 8 evidence-only) is not a claim that all 41 fixtures were individually executed as tests.
+
+### 9.2 Explicit non-effects
+
+- PR #22 remains OPEN / DRAFT / NOT MERGED at head `9f8cac5f5312be0e10f6b57012c178cc623e3d92`; this closure pass did not modify it.
+- No Draft-to-Ready transition or merge authorization for PR #22 is granted.
+- No final TEC-02 acceptance is granted.
+- No A1 production inventory was run or authorized.
+- No Workstream A, ORA or release acceptance is granted.
+- No localization `.yml`, source manifest, A2 implementation, test semantics, historical run or artifact was modified by this closure pass.
+
+**Workstream A remains OPEN for final acceptance.** CI-02 closure is a bounded workflow/evidence governance outcome and does not change the outstanding TEC-02, runtime/UI, A1 or ORA dispositions.
