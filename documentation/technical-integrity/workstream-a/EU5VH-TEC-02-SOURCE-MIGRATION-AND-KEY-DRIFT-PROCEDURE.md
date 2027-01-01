@@ -44,7 +44,7 @@ OLD_SOURCE_REF="<full-old-commit-sha>"
 NEW_SOURCE_REF="<full-new-commit-sha>"
 TARGET_REF="<full-target-commit-sha>"
 SOURCE_ROOT="source"
-TARGET_ROOT="localization"
+TARGET_ROOT="<confirmed-target-localization-root>"
 
 git cat-file -e "${OLD_SOURCE_REF}^{commit}"
 git cat-file -e "${NEW_SOURCE_REF}^{commit}"
@@ -117,7 +117,7 @@ The following schema defines the report for the currently reproducible **file-le
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://eu5vh.invalid/schemas/tec-02-file-inventory-report.schema.json",
+  "$id": "urn:eu5vh:schemas:tec-02-file-inventory-report:0.2",
   "title": "EU5VH TEC-02 File Inventory Comparison Report",
   "type": "object",
   "additionalProperties": false,
