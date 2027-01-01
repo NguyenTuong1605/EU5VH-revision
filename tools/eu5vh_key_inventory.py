@@ -44,6 +44,9 @@ def git(repo: Path, *args: str) -> bytes:
 def resolve_snapshot(repo: Path, commit: str) -> tuple[str, str]:
     if not HEX40_RE.fullmatch(commit):
         raise InventoryError("commit must be a full 40-character lowercase SHA-1")
+    top_level = Path(git(repo, "rev-parse", "--show-toplevel").decode("utf-8", "strict").strip()).resolve()
+    if top_level != repo.resolve():
+        raise InventoryError(f"repo path must be the Git worktree root: {top_level}")
     resolved = git(repo, "rev-parse", "--verify", f"{commit}^{{commit}}").decode("ascii").strip()
     tree = git(repo, "rev-parse", "--verify", f"{resolved}^{{tree}}").decode("ascii").strip()
     if resolved != commit:
@@ -72,6 +75,8 @@ def tree_entries(repo: Path, commit: str, root: str) -> list[dict[str, Any]]:
             continue
         if not path.lower().endswith(".yml"):
             continue
+        if mode_text not in {"100644", "100755"}:
+            raise InventoryError(f"unsupported Git file mode {mode_text}: {path}")
         content = git(repo, "cat-file", "blob", oid_text)
         entries.append({
             "path": path,
