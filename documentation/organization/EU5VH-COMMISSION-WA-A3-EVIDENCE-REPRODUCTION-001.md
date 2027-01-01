@@ -210,3 +210,20 @@ This section records the documentation corrections authorized by the Project Own
 - No execution evidence, historical artifact, test result, source file, test file, workflow, PR lifecycle state or acceptance decision was changed by this documentation pass.
 
 **Round 4 scope:** documentation-only correction. **TEC-04 final acceptance:** NOT GRANTED.
+
+
+## 13. Project Owner Decision — AC-10 Waiver — 2027-01-01
+
+**Decision:** APPROVED — AC-10 WAIVED BY PROJECT OWNER.
+
+The Project Owner explicitly approved waiver of the External Independent Review requirement for this Commission on 2027-01-01. This is a waiver of the acceptance requirement, not a finding that an independent review occurred and not a PASS disposition.
+
+- **AC-10 disposition:** WAIVED BY PROJECT OWNER.
+- **Review evidence:** The GitHub review submitted through “Review changes → Submit review → Comment” by `NguyenTuong1605` is retained as a formal COMMENT review and reference evidence only. It is not represented as an External Independent Review. Reviewer independence from PR author `TuongNguyen1605` has not been established.
+- **Rationale and accepted limitation:** The Project Owner elected to proceed without obtaining an independently authenticated external reviewer and accepted the resulting assurance limitation for this Commission.
+- **No evidence upgrade:** This waiver does not validate or upgrade any execution artifact, transcript, command result, custody claim or technical acceptance criterion.
+- **Unaffected criteria:** AC-02 remains NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE; AC-04 remains NOT VERIFIED / BLOCKED; AC-07 remains PARTIAL / NOT RE-INSPECTED; AC-11 remains subject to separate Project Owner disposition.
+- **Acceptance boundaries:** TEC-04 final acceptance, Workstream A / ORA acceptance, CI, parser/runtime, UI/in-game and release acceptance are not granted by this waiver.
+- **PR lifecycle:** No merge, close, ready-for-review or other PR lifecycle transition is authorized by this decision.
+
+This decision supersedes prior statements in this Commission that AC-10 or external review remained pending as a condition for this Commission's review gate. Historical records of the earlier pending state are retained as contemporaneous records and are not rewritten.
