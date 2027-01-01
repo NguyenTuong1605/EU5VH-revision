@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:eu5vh:schemas:key-inventory:0.1",
+  "title": "EU5VH Key Inventory v0.1",
+  "type": "object",
+  "required": [
+    "schema",
+    "tool_version",
+    "repository_url",
+    "repository_root",
+    "snapshot",
+    "requested_root",
+    "file_count",
+    "record_count",
+    "files"
+  ],
+  "properties": {
+    "schema": {
+      "const": "urn:eu5vh:schemas:key-inventory:0.1"
+    },
+    "tool_version": {
+      "type": "string"
+    },
+    "repository_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repository_root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "commit_sha",
+        "tree_sha"
+      ],
+      "properties": {
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "tree_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "requested_root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "file_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "record_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "mode",
+          "blob_sha",
+          "size_bytes",
+          "stats",
+          "records"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mode": {
+            "type": "string"
+          },
+          "blob_sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "stats": {
+            "type": "object"
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "occurrence_id",
+                "key",
+                "version_marker",
+                "occurrence",
+                "start_line",
+                "end_line",
+                "raw_value",
+                "value_sha256"
+              ],
+              "properties": {
+                "occurrence_id": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "key": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "version_marker": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "occurrence": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "start_line": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "end_line": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "raw_value": {
+                  "type": "string"
+                },
+                "value_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
