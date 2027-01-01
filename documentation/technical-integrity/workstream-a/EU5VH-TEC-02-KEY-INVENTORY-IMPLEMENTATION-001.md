@@ -31,6 +31,7 @@
 - Refuses to overwrite output files.
 - Provides structural/semantic inventory checks and a report validation command.
 - Inventory file rows record `parse_status`, `parse_errors`, and `unresolved_records`.
+- `validate_inventory()` requires all three fields, requires `parse_status == "PASS"`, and rejects non-empty `parse_errors` or `unresolved_records`. The current implementation fails closed and has no partial-inventory mode.
 - Drift reports record explicit operator-supplied path-map provenance.
 - Report validation can be run with underlying inventories and then independently recomputes classification truth.
 
@@ -58,7 +59,7 @@ The new test module currently defines tests for:
 - Worktree before validation: clean.
 - Worktree after validation: clean after generated `__pycache__` directories were removed.
 - Python syntax compilation: PASS, exit code 0.
-- A2 unittest suite: PASS, 13 tests, 0 failures, 0 errors, exit code 0.
+- A2 unittest suite: PASS, 14 tests, 0 failures, 0 errors, exit code 0.
 - Historical correction suite: PASS, 53 tests, 0 failures, 0 errors, exit code 0.
 - Corpus validation: PASS, 49 fixtures, 41 executable, 8 evidence-only, exit code 0.
 - The corpus validator reports `TOOL_BEHAVIOR_TEST: NOT_RUN`; this is not an A2 test execution.
@@ -71,6 +72,7 @@ The new test module currently defines tests for:
 - Cross-file duplicate preservation.
 - Existing-output overwrite refusal.
 - Semantic report-validator rejection of inconsistent counts, classification truth, and row shapes.
+- Strict inventory parse-contract rejection for missing/null fields and PASS-with-errors/unresolved states.
 - Explicit comment counting through a real comment fixture.
 - The suite also covers version markers, escaped quotes, multiline values, malformed records, unterminated values, invalid UTF-8, pinned Git blobs, missing keys and many-to-one path mapping.
 

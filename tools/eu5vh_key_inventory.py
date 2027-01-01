@@ -236,12 +236,22 @@ def validate_inventory(data: dict[str, Any]) -> None:
         seen_paths.add(path_value)
         if not HEX40_RE.fullmatch(str(file_item.get("blob_sha", ""))):
             raise InventoryError(f"invalid blob SHA for {path_value}")
-        if file_item.get("parse_status") not in (None, "PASS"):
-            raise InventoryError(f"invalid parse_status for {path_value}")
-        if file_item.get("parse_errors") is not None and not isinstance(file_item.get("parse_errors"), list):
-            raise InventoryError(f"invalid parse_errors for {path_value}")
-        if file_item.get("unresolved_records") is not None and not isinstance(file_item.get("unresolved_records"), list):
-            raise InventoryError(f"invalid unresolved_records for {path_value}")
+        if "parse_status" not in file_item:
+            raise InventoryError(f"missing parse_status for {path_value}")
+        if file_item["parse_status"] != "PASS":
+            raise InventoryError(f"parse_status must be PASS for {path_value}")
+        if "parse_errors" not in file_item:
+            raise InventoryError(f"missing parse_errors for {path_value}")
+        if not isinstance(file_item["parse_errors"], list):
+            raise InventoryError(f"parse_errors must be an array for {path_value}")
+        if file_item["parse_errors"]:
+            raise InventoryError(f"PASS inventory cannot contain parse_errors for {path_value}")
+        if "unresolved_records" not in file_item:
+            raise InventoryError(f"missing unresolved_records for {path_value}")
+        if not isinstance(file_item["unresolved_records"], list):
+            raise InventoryError(f"unresolved_records must be an array for {path_value}")
+        if file_item["unresolved_records"]:
+            raise InventoryError(f"PASS inventory cannot contain unresolved_records for {path_value}")
         records = file_item.get("records")
         if not isinstance(records, list):
             raise InventoryError(f"invalid records list for {path_value}")

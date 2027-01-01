@@ -5,6 +5,7 @@ import importlib.util
 import subprocess
 import tempfile
 import unittest
+import copy
 from pathlib import Path
 
 TOOL_PATH = Path(__file__).resolve().parents[1] / "tools/eu5vh_key_inventory.py"
@@ -99,6 +100,28 @@ class KeyInventoryTests(unittest.TestCase):
             output.write_text("existing", encoding="utf-8")
             with self.assertRaises(TOOL.InventoryError):
                 TOOL.write_new_json(output, {"schema": "test"})
+
+    def test_validate_inventory_requires_strict_pass_parse_contract(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo = Path(temp) / "repo"
+            repo, commit = make_repo(repo, b'\xef\xbb\xbf l_english:\nKEY:0 "value"\n')
+            inventory = TOOL.build_inventory(repo, "https://example.invalid/repo", commit, "source")
+            mutations = {
+                "missing_parse_status": lambda item: item.pop("parse_status"),
+                "missing_parse_errors": lambda item: item.pop("parse_errors"),
+                "missing_unresolved_records": lambda item: item.pop("unresolved_records"),
+                "null_parse_status": lambda item: item.__setitem__("parse_status", None),
+                "null_parse_errors": lambda item: item.__setitem__("parse_errors", None),
+                "null_unresolved_records": lambda item: item.__setitem__("unresolved_records", None),
+                "pass_with_parse_errors": lambda item: item.__setitem__("parse_errors", ["unexpected"]),
+                "pass_with_unresolved_records": lambda item: item.__setitem__("unresolved_records", [{"key": "UNRESOLVED"}]),
+            }
+            for name, mutate in mutations.items():
+                with self.subTest(name=name):
+                    candidate = copy.deepcopy(inventory)
+                    mutate(candidate["files"][0])
+                    with self.assertRaises(TOOL.InventoryError):
+                        TOOL.validate_inventory(candidate)
 
     def test_multiline_quoted_value_preserves_line_range(self):
         records, _ = TOOL.parse_localization(
