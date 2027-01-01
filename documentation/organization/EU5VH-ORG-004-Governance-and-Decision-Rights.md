@@ -2,7 +2,10 @@
 
 - **Document ID:** EU5VH-ORG-004
 - **Version:** 0.2
-- **Status:** DRAFT
+- **Status:** APPROVED
+- **Approval decision:** EU5VH-DEC-ORG-APPROVAL-001
+- **Approved by:** Project Owner
+- **Approval date:** 2027-01-01
 - **Owner:** Project Owner
 - **Commission:** EU5VH-COMMISSION-ORG-001
 - **Last updated:** 2027-01-01
