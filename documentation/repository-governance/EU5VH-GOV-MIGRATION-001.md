@@ -67,7 +67,7 @@ The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-
 - Source file fetched from commit 6a69b2bb7fec1c98dbdd0109d9dba508afec30ad.
 - Deletion verified in commit 654cbb779dfc84bcc2c5f155787244e84aa0b5cc.
 - No restoration of the former path is included.
-- Successor proposal and mapping are documentation-only artifacts.
+- The approved successor policy and this mapping are documentation-only artifacts.
 - The provision mapping was checked against the preserved GOV-001 v0.1 source text at the source revision recorded above.
 - The former §12.1 and §12.2 decisions are represented as historical decisions with future reconsideration deferred; no GitHub settings were changed.
 - Detailed glossary-field governance from former §7.2 is explicitly deferred pending an approved terminology-governance specification.
