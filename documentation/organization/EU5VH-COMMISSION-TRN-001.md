@@ -2,9 +2,9 @@
 
 - **Commission ID:** EU5VH-COMMISSION-TRN-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED (2027-01-01, xem EU5VH-DEC-TRN-002)
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval pending)
+- **Commission authority:** Project Owner
 - **Assignee:** AI Localization Partner (Claude)
 - **Repository:** `NguyenTuong1605/EU5VH-revision`
 
@@ -19,7 +19,7 @@ Tạo bản Việt hóa đúng tập key của source English v1.4.10, kế th�
 
 ## 3. Loại trừ
 - Không sửa `source/`, đặc tả kỹ thuật, corpus hoặc quy chế.
-- Không merge, không phát hành.
+- Không phát hành. Không tự merge, trừ khi Project Owner cấp quyền cho PR cụ thể (ORG-004).
 
 ## 4. Quy trình mỗi lô
 Duyệt thuật ngữ → dịch → kiểm key/biến/mã → internal cross-check → Draft PR → Project Owner đọc mẫu.
@@ -31,4 +31,4 @@ Duyệt thuật ngữ → dịch → kiểm key/biến/mã → internal cross-ch
 - Báo cáo lô ghi phạm vi, công cụ, hạn chế.
 
 ## 6. Công việc đã thực hiện trước Commission này
-PR #9, #10, #29 được thực hiện theo chỉ đạo trực tiếp của Project Owner trong phiên làm việc, ghi tại `documentation/localization/COMMISSION.md` trên các nhánh đó. Khi được duyệt, Commission này thay thế bản ghi đó.
+PR #9, #10, #29 được thực hiện theo chỉ đạo trực tiếp của Project Owner trong phiên làm việc, ghi tại `documentation/localization/COMMISSION.md` trên các nhánh đó. Commission này thay thế bản ghi đó.
