@@ -57,11 +57,11 @@ This decision:
 The following records must reflect this decision without altering historical evidence:
 
 - A2 Key Inventory Implementation Record.
-- A2 Commission status and authorization boundary.
+- A2 Commission status must remain governed by its own explicit Project Owner approval; candidate acceptance does not itself approve or commission the work.
 - Workstream A Execution Summary.
 - PR #22 description.
 
-The implementation candidate's accepted status must remain distinct from final TEC-02 acceptance.
+The implementation candidate's accepted status must remain distinct from both Commission authorization and final TEC-02 acceptance.
 
 ## 6. Decision traceability
 
