@@ -227,3 +227,21 @@ The Project Owner explicitly approved waiver of the External Independent Review 
 - **PR lifecycle:** No merge, close, ready-for-review or other PR lifecycle transition is authorized by this decision.
 
 This decision supersedes prior statements in this Commission that AC-10 or external review remained pending as a condition for this Commission's review gate. Historical records of the earlier pending state are retained as contemporaneous records and are not rewritten.
+
+
+## 14. Project Owner Disposition — AC-11 — 2027-01-01
+
+**Decision:** ACCEPTED WITH LIMITATIONS — EVIDENCE REPRODUCTION REPORT ONLY.
+
+The Project Owner has reviewed the A3 Evidence Reproduction Report and its recorded limitations and hereby completes the separate owner-disposition step required by AC-11.
+
+- **AC-11 disposition:** ACCEPTED WITH LIMITATIONS — the report is accepted as a record of the bounded reproduction attempt, owner-reported execution observations, artifact-integrity metadata and explicitly unresolved evidence gaps.
+- **Basis:** The report preserves the distinction between historical originals and fresh reproduction artifacts; identifies the unavailable historical artifact custody; does not overstate command-level verification; and keeps repository-level checks separate from CI, parser/runtime and UI/in-game verification.
+- **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE.
+- **AC-04:** NOT VERIFIED / BLOCKED. The reported command outcomes are not upgraded to independently verified reproduction results.
+- **AC-07:** PARTIAL / NOT RE-INSPECTED.
+- **AC-10:** WAIVED BY PROJECT OWNER under §13; it is not PASS and no External Independent Review is claimed.
+- **Acceptance boundary:** This disposition accepts the report as a bounded evidence record only. It does not accept TEC-04, certify the reproduction as fully verified, waive AC-02/AC-04/AC-07, or grant Workstream A / ORA, CI, parser/runtime, UI/in-game or release acceptance.
+- **Merge boundary:** This AC-11 disposition is not authorization to merge PR #31. PR lifecycle and merge require a separate decision after applicable repository and governance checks.
+
+**AC-11 is now CLOSED by Project Owner disposition.** The disposition supersedes earlier statements that AC-11 remained pending; those statements are retained as historical records of the status before this decision.
