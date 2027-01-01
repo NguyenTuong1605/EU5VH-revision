@@ -7,7 +7,7 @@
 - **Workstream:** A — Technical Readiness
 - **Initial repository baseline:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
 - **Pinned source baseline:** `f00d85d3c54c3f138d0034020319c7b53dc58815`
-- **Correction-pass commit range:** five documentation commits on this branch; see PR #18 latest head SHA for repository state (not a tested SHA).
+- **Correction-pass commit range:** six documentation-only commits after the initial PR head; see PR #18 latest head SHA for repository state (not a tested SHA).
 
 ## 1. Branch and scope
 
