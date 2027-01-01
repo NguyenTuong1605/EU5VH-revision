@@ -32,7 +32,7 @@ This Commission is strictly an integration and documentation-correction pass. It
 
 ## 2. Authorization status and scope
 
-**No execution is authorized by this draft.** Only after explicit Project Owner approval may the following bounded actions be performed:
+**Authorization and execution status:** This Commission was initially prepared as a draft. The Project Owner subsequently approved and commissioned it on 2027-01-01 (authorization evidence: PR #28 comment #8278474809). The bounded actions authorized by that approval are recorded below; execution is now **COMPLETED WITH RECORDED LIMITATIONS** as documented in Section 10.
 
 1. Re-fetch PR #22, its exact head/base refs, current `main` HEAD, merge base, changed-file list, mergeability state and relevant governance records immediately before work. Treat the SHAs above as preparation-time references, not immutable execution inputs.
 2. Fetch and compare the exact Workstream A Execution Summary from:
