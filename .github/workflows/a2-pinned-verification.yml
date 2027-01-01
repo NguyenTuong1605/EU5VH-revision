@@ -21,6 +21,19 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
+      - name: Initialize evidence directory
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/eu5vh-a2-evidence"
+          {
+            echo "repository=$GITHUB_REPOSITORY"
+            echo "workflow_ref=$GITHUB_WORKFLOW_REF"
+            echo "workflow_definition_sha=${{ github.workflow_sha }}"
+            echo "workflow_run_id=$GITHUB_RUN_ID"
+            echo "event_name=$GITHUB_EVENT_NAME"
+            echo "dispatch_ref=$GITHUB_REF"
+          } > "$RUNNER_TEMP/eu5vh-a2-evidence/dispatch.txt"
+
       - name: Validate dispatch source and target SHA
         id: validate
         shell: bash
