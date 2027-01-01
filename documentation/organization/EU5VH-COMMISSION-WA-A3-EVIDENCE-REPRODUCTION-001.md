@@ -26,7 +26,7 @@ This is an evidence-integrity pass. It does not expand the technical verificatio
 
 **Commission status: APPROVED — COMMISSIONED (Project Owner approval to establish the mandate recorded 2027-01-01). Execution authorization: PENDING — NOT AUTHORIZED.** Approval to establish/commission this mandate is distinct from approval to execute it. No artifact retrieval from an external execution host, test command, repository mutation or PR lifecycle action is authorized until the Project Owner separately grants explicit execution approval.
 
-Upon approval, the authorized work is limited to:
+Upon separate explicit Project Owner execution approval, the authorized work is limited to:
 
 1. Re-fetch the exact A3 Verification Plan v0.2, Execution Evidence Record v0.1, PR #23 state and all relevant source/target identities. Record the actual PR head and base at execution start.
 2. Obtain the original execution transcript and JSON report from the executor's original environment using an approved, read-only transfer method. Preserve original bytes; do not reconstruct or edit them.
@@ -128,7 +128,7 @@ Any scope expansion requires a separate Project Owner decision and, where needed
 
 ## 8. Reporting and decision boundaries
 
-This Commission, once approved, authorizes only the bounded artifact-integrity and three-command reproduction work described above.
+If and only when the Project Owner separately grants explicit execution approval, this Commission authorizes only the bounded artifact-integrity and three-command reproduction work described above.
 
 A reproduction PASS does not:
 - certify parser/runtime or UI/in-game behavior;
@@ -147,7 +147,7 @@ CI remains **PENDING / BLOCKED** until supported exact-SHA CI evidence is indepe
 - **Approval to execute Commission:** PENDING — NOT AUTHORIZED; requires separate explicit Project Owner approval.
 - **Artifact-custody criterion:** AC-02 PASS only upon acquisition and integrity verification of both original artifacts; otherwise NOT MET / BLOCKED.
 - **Execution status:** NOT STARTED.
-- **Repository changes:** None authorized by this draft.
+- **Repository changes:** None authorized under this Commission.
 - **PR #23 lifecycle changes:** None authorized.
 
 ---
