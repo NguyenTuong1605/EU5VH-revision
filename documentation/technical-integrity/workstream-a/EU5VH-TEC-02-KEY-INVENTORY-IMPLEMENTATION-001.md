@@ -2,10 +2,9 @@
 
 - **Document ID:** EU5VH-TEC-02-KEY-INVENTORY-IMPLEMENTATION-001
 - **Version:** 0.1
-- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; FOLLOW-UP CORRECTION IMPLEMENTED; REVALIDATION PENDING
+- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; REVALIDATION EXECUTED — INDEPENDENT REVIEW PENDING
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
-- **Implementation candidate code/test commit:** 0d9f7c7797134cb119f183b5cd3d5f089f15b0a8
 - **Baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Date:** 2027-01-01
 
@@ -35,97 +34,105 @@
 - Drift reports record explicit operator-supplied path-map provenance.
 - Report validation can be run with underlying inventories and then independently recomputes classification truth.
 
-## 3. Added regression coverage
+## 3. Regression coverage
 
-The new test module currently defines tests for:
+The test module covers:
 - key spelling, case, version markers, duplicate occurrences and protected token preservation;
 - multiline values and line ranges;
 - escaped quote handling;
-- malformed key-like records;
-- unterminated values;
+- malformed key-like records and unterminated values;
 - invalid UTF-8;
 - reading the pinned Git blob rather than mutable working-tree content;
 - source/target comparison and missing-key reporting;
-- many-to-one path-map rejection.
+- many-to-one path-map rejection;
+- cross-file duplicate preservation and existing-output overwrite refusal;
+- semantic report-validator rejection of inconsistent counts, classification truth, and row shapes;
+- strict inventory parse-contract rejection for missing/null fields and PASS-with-errors/unresolved states;
+- explicit comment counting through a real comment fixture;
+- complete inventory schema/CLI contract rejection for missing required fields, invalid types, boolean-as-integer, and unexpected properties.
 
-**Execution state: EXECUTED.** The suite was run at commit `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8` in a clean detached checkout.
+### Historical validation evidence — preserved
 
-### Validation evidence (2027-01-01)
-
-- Environment: Python `3.14.2`; Linux `6.8.0-1073-azure x86_64`.
-- Repository HEAD before/for validation: `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8`.
-- Historical validation at earlier implementation commit `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a` remains preserved; it was not used to replace the final correction validation.
-- SHA reconciliation: prior code/test evidence is preserved. Commit `8bb38d6504379c13c9c4f865b8636606fdefcd59` added report-contract corrections. Commit `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8` added strict inventory parse-contract enforcement and is the exact final code-validation SHA.
-- Worktree before validation: clean.
-- Worktree after validation: clean after generated `__pycache__` directories were removed.
+The earlier validation at code/test SHA `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8` remains historical and is not substituted for the later correction validation:
 - Python syntax compilation: PASS, exit code 0.
 - A2 unittest suite: PASS, 14 tests, 0 failures, 0 errors, exit code 0.
 - Historical correction suite: PASS, 53 tests, 0 failures, 0 errors, exit code 0.
-- Corpus validation: PASS, 49 fixtures, 41 executable, 8 evidence-only, exit code 0.
-- The corpus validator reports `TOOL_BEHAVIOR_TEST: NOT_RUN`; this is not an A2 test execution.
-- JSON Schema validator: `jsonschema 4.26.0` with Draft 2020-12; representative inventory and drift-report artifacts were structurally valid with 0 errors.
-- Representative artifact validation used temporary synthetic Git repositories and temporary `/tmp` outputs; no A1 production inventory was executed.
+- Corpus validation: PASS, 49 fixtures (41 executable, 8 evidence-only), exit code 0.
+- Grammar evidence scanner: PASS, exit code 0.
+- Representative inventory and drift-report artifacts validated against JSON Schema Draft 2020-12 using jsonschema 4.26.0.
+- The corpus validator reported `TOOL_BEHAVIOR_TEST: NOT_RUN`; this was not treated as an A2 behavior-test execution.
+- The earlier environment was Python 3.14.2 on Linux 6.8.0-1073-azure x86_64.
 
-### Added edge coverage
+### Follow-up correction commits
 
-- Key case preservation and duplicate occurrence identity.
-- Cross-file duplicate preservation.
-- Existing-output overwrite refusal.
-- Semantic report-validator rejection of inconsistent counts, classification truth, and row shapes.
-- Strict inventory parse-contract rejection for missing/null fields and PASS-with-errors/unresolved states.
-- Explicit comment counting through a real comment fixture.
-- The suite also covers version markers, escaped quotes, multiline values, malformed records, unterminated values, invalid UTF-8, pinned Git blobs, missing keys and many-to-one path mapping.
+Following review comments 8276163025 and 8276339884:
+- Validator implementation commit: `28407b2566d36e1872da9f077a9e3962402bb86e`.
+- Regression test commit / exact code-and-test commit validated by the new run: `6576bfc89a1dec67f42bf0d97797bc43d3a895fa`.
+- Implementation-record-only commit before this documentation correction: `5891c8b141452a402b44bd0e5737652bf2259928`.
 
-### Static correction pass (2027-01-01)
+The correction enforces the complete `key-inventory-v0.1.schema.json` contract in the CLI validator:
+- All top-level required fields, types, non-empty constraints, and `additionalProperties:false` are enforced.
+- Snapshot required fields, SHA formats, and closed-object shape are enforced.
+- File-row required fields, types, and closed-object shape are enforced.
+- Record required fields, types, integer bounds, version-marker nullability, digest format/content, and closed-object shape are enforced.
+- Boolean values are rejected where JSON Schema requires integers.
+- The strict PASS-only parse-state contract remains in force.
 
-A read-only source inspection identified and corrected three defects before execution:
+Negative regression cases cover missing `tool_version`, `requested_root`, file mode, `size_bytes`, `stats`, and record `version_marker`; representative wrong types; boolean-as-integer rejection; and unexpected properties.
 
-- A literal `\n` sequence had been embedded between two Python statements in the comparator, making the source syntactically invalid. It was replaced with an actual source newline.
-- Occurrence identity construction used the two-character separator `\0` rather than a NUL delimiter. Both identity construction sites now use `\0` as a Python escape sequence, producing a NUL separator at runtime.
-- The token-preservation fixture had no explicit comment line while asserting one comment and also had an outdated physical-line count. It now includes a real comment and asserts five physical lines.
+### Revalidation evidence — workflow run #1
 
-These corrections were followed by fresh Python compilation, A2 unittest execution, historical correction-suite execution and JSON Schema validation.
+The new correction was executed through GitHub Actions against the exact detached code/test commit:
+- Workflow run ID: `53108800423`.
+- Workflow: `.github/workflows/a2-pinned-verification.yml`.
+- Runner branch: `verification/a2-actions-runner`.
+- Runner setup commit: `7f34fab984bc796264dc93cb6c8ac4fc6cc89976`.
+- Checked-out commit: `6576bfc89a1dec67f42bf0d97797bc43d3a895fa`.
+- Expected SHA matched actual checked-out SHA.
+- Environment: Ubuntu 24.04.5; Python 3.14.2; jsonschema 4.26.0.
+- Python syntax compilation: PASS, exit code 0.
+- A2 unittest suite: PASS, 15/15, exit code 0.
+- Historical Correction Suite: PASS, 53/53, exit code 0.
+- Corpus validation: PASS, 49 fixtures (41 executable, 8 evidence-only), exit code 0.
+- Grammar evidence scanner: PASS, exit code 0.
+- JSON Schema Draft 2020-12 validation: PASS for 3 inventory artifacts and 1 drift report, exit code 0.
+- Overall workflow exit code: 0.
+- Workflow artifact ID: `18389472400`; 17 files; 30-day retention; stated expiry 2027-01-31.
+- Artifact SHA-256: `bff0268c64d673a5fcb0f88291b7537acd3787914be49c6f0bef3a9bc9c4af5b`.
 
-## 4. Known limitations and pending validation
+The workflow is read-only against repository content (`contents: read`) and uses temporary synthetic Git repositories for schema/CLI exercises. It did not perform an A1 production inventory or modify localization/source data. The corpus validator's `TOOL_BEHAVIOR_TEST: NOT_RUN` remains an explicit corpus-validator status; A2 behavior was exercised by the dedicated 15-test suite and synthetic-Git workflow steps.
+
+**CLI coverage limitation:** The workflow exercises inventory and compare CLI paths, and the unit suite exercises report validation logic. The `validate-report` CLI subcommand was not separately invoked as a standalone workflow smoke command. This is recorded as a coverage limitation, not represented as a PASS claim.
+
+## 4. Known limitations
 
 - The supported lexer is a bounded initial profile, not complete Paradox localization grammar coverage.
 - Non-UTF-8 Git paths are rejected; no base64 path representation is implemented.
 - Inline trailing comments after a closing quote are rejected pending source-corpus evidence.
-- The current comparator is lexical/key-coverage evidence only and does not validate translation meaning or game parser behavior.
-- The implementation has not yet been run against a representative full EU5 source/target corpus.
+- The comparator provides lexical/key-coverage evidence only and does not validate translation meaning or game parser behavior.
+- The implementation has not been run against a representative full EU5 source/target corpus.
 - No production inventory was run; A1 remains separately gated by Project Owner snapshot inputs.
-- JSON Schema structural validation is complete for representative actual artifacts; full external independent review and production-corpus validation remain outside this run.
+- Structural schema validation and synthetic tests do not prove factual extraction correctness against a production corpus.
 
-## 5. Completed validation and remaining disposition
+## 5. Validation disposition
 
-1. Python syntax compilation and the isolated unittest suite were run in a clean environment.
-2. The existing correction regression suite was run to detect integration regressions.
-3. Representative inventory and report instances were validated against the versioned JSON Schemas.
-4. Parser behavior was reviewed against representative synthetic and source-derived samples; no production A1 inventory was run.
-5. Exact environment, commands, tested SHA and exit codes are recorded in this PR thread and this implementation record.
-6. Project Owner acceptance and independent review remain required; passing execution evidence does not authorize final A2 acceptance.
+The follow-up correction at exact code/test commit `6576bfc89a1dec67f42bf0d97797bc43d3a895fa` has execution evidence from workflow run `53108800423`, with all recorded workflow steps and overall exit code 0. This closes the prior statement that the correction had not yet been executed.
 
-## 6. Disposition
+Independent Review Round 3 and Project Owner review remain required. Execution PASS is not final A2 acceptance, TEC-02 PASS, or Workstream A acceptance.
 
-This is an implementation candidate submitted for technical review. A2-AC-07 and A2-AC-08 are supported by execution evidence at commit `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8`. Project Owner final acceptance and Independent Review disposition remain outside this execution record. No TEC-02 PASS or final Workstream A acceptance is claimed.
+## 6. Historical correction record
 
-## 7. Follow-up correction — complete inventory schema/CLI contract
+The original implementation and static correction evidence remain preserved:
+- A literal `\\n` sequence between Python statements was replaced with an actual source newline.
+- Occurrence identity construction was corrected to use a Python NUL escape sequence.
+- The token-preservation fixture was corrected to include a real comment and assert five physical lines.
+- These corrections were followed by fresh syntax, A2, historical-suite and schema checks at the then-current code/test SHA.
 
-Following independent review comment 8276163025, the CLI validator was expanded to enforce the complete key-inventory-v0.1.schema.json contract before accepting an inventory:
+Earlier evidence at `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a`, `8bb38d6504379c13c9c4f865b8636606fdefcd59`, and `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8` remains historical and is not overwritten by the new workflow evidence.
 
-- All top-level required fields, types, non-empty constraints, and additionalProperties:false are enforced.
-- Snapshot required fields, SHA formats, and closed-object shape are enforced.
-- File-row required fields (path, mode, blob_sha, size_bytes, stats, parse-state fields, and records), types, and closed-object shape are enforced.
-- Record required fields, types, integer bounds, version-marker nullability, digest format/content, and closed-object shape are enforced.
-- Boolean values are explicitly rejected where JSON Schema requires integers.
-- The existing strict PASS-only parse-state contract remains in force.
+## 7. Scope and authority boundaries
 
-Added regression cases cover missing tool_version, requested_root, file mode, size_bytes, stats, and record version_marker; wrong types for representative fields; boolean-as-integer rejection; and unexpected properties at top-level and record-level.
-
-**Correction commits:**
-- Validator implementation commit: 28407b2566d36e1872da9f077a9e3962402bb86e.
-- Regression test commit / exact code-and-test tree: 6576bfc89a1dec67f42bf0d97797bc43d3a895fa.
-
-**Follow-up validation status: NOT RUN.** This assistant can update and inspect repository files but cannot execute the repository's Python/test commands in the connected GitHub environment. The earlier 14/14 A2 test result, 53/53 historical suite result, corpus/scanner checks, and representative JSON Schema validation remain historical evidence at code/test SHA 0d9f7c7797134cb119f183b5cd3d5f089f15b0a8; they do not validate these new commits. Copilot or another execution environment must rerun the required commands at 6576bfc89a1dec67f42bf0d97797bc43d3a895fa before the next independent review.
-
-No localization .yml, source baseline, manifest, A1 production inventory, A3 deliverable, or historical evidence was changed. No merge, Draft-status change, or TEC-02 PASS is claimed.
+- No localization .yml, source baseline, manifest, A1 production inventory, or A3 deliverable was changed or generated.
+- No TEC-02 PASS or final Workstream A acceptance is claimed.
+- PR #22 remains Open and Draft.
+- No merge or Draft-status change is authorized by this correction pass.
