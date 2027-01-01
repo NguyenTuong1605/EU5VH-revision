@@ -1,8 +1,8 @@
 # EU5VH-TEC-04 — Verification Plan 001
 
 - **Document ID:** EU5VH-TEC-04-VERIFICATION-PLAN-001
-- **Version:** 0.1
-- **Status:** DRAFT — PLAN PREPARED; CI LOOKUP RECORDED; TEST EXECUTION NOT STARTED
+- **Version:** 0.2
+- **Status:** DRAFT — PRE-EXECUTION CORRECTION RECORDED; ENVIRONMENT GATE OPEN; TEST EXECUTION NOT STARTED
 - **Commission:** EU5VH-COMMISSION-WA-A3-001 v0.1
 - **Plan preparation baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Prepared:** 2027-01-01
@@ -17,11 +17,30 @@ Initial plan target:
 - Repository: NguyenTuong1605/EU5VH-revision
 - Branch: main
 - Exact commit SHA: f63d01396509b0e0a678cbb28c4c616cefa80549
-- Tree identity: NOT RETURNED BY THE available commit metadata operation; must be resolved and recorded from the clean checkout before execution
+- Exact Git tree SHA: `1cfe851653215bddc4e097b2bc20db82a79f8063` (resolved from GitHub Git Commit API for the exact target commit; this identifies the immutable tree object, not a local checkout state)
 
 This target is the pre-A2-implementation baseline. It must not be substituted for a later A2 implementation commit. If the purpose of verification is to verify the A2 tool, create a new plan revision pinned to the exact A2 candidate SHA and list the new tool-specific commands. Do not silently retarget this plan.
 
 ## 3. Execution environment
+
+### 3.1 Correction-pass environment record — 2027-01-01
+
+| Field | Observed value | Evidence / disposition |
+|---|---|---|
+| Verification target commit | `f63d01396509b0e0a678cbb28c4c616cefa80549` | Exact target recorded in §2 |
+| Verification target tree | `1cfe851653215bddc4e097b2bc20db82a79f8063` | Returned by GitHub Git Commit API; immutable tree identity resolved |
+| Access surface used for this correction | GitHub Connector API | Repository metadata and file content only |
+| Local OS / version | NOT OBSERVED | No local execution host or shell session available in this correction pass |
+| Python version | NOT OBSERVED | No interpreter queried |
+| Git version | NOT OBSERVED | No local Git executable queried |
+| Checkout mode / working directory | NOT ESTABLISHED | No detached checkout created or inspected |
+| Clean / dirty state before and after | NOT OBSERVED | No working tree available to inspect |
+| EU5 game build / parser-runtime assets | NOT ASSESSED | Outside this documentation-only correction pass |
+| Test execution | NOT RUN | This pass is documentation-only and does not authorize or execute tests |
+
+**Environment gate:** OPEN / BLOCKED. The immutable target tree identity is resolved, but a real execution host must still provide a clean detached checkout and record OS, Python, Git, working directory, clean/dirty state, game build/assets availability and access boundaries before any test command. Do not infer these values from the GitHub API or this review environment.
+
+### 3.2 Required execution-host record
 
 Before execution, record:
 - operating system and version;
@@ -101,4 +120,4 @@ For GitHub CI, retain workflow/check/run identifiers and timestamps. For parser/
 
 ## 10. Execution authorization state
 
-No command or test has been run under this plan. The plan is prepared for Project Owner review/recording before execution. The target tree SHA, environment record and exact temporary JSON output path must be resolved before the first command. If the verification target changes, issue a new plan revision rather than editing the evidence identity after execution.
+No command or test has been run under this plan. The plan is prepared for Project Owner review/recording before execution. The target tree SHA is resolved in v0.2. The execution-host environment record and exact temporary JSON output path must be verified before the first command. If the verification target changes, issue a new plan revision rather than editing the evidence identity after execution.
