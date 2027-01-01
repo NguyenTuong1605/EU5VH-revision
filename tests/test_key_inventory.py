@@ -55,7 +55,8 @@ class KeyInventoryTests(unittest.TestCase):
         self.assertIn("[ROOT.GetName]", records[0]["raw_value"])
         self.assertIn("#G +1#!", records[0]["raw_value"])
         self.assertIn("@gold!", records[0]["raw_value"])
-        self.assertEqual(stats["physical_lines"], 4)
+        self.assertEqual(stats["physical_lines"], 5)
+        self.assertEqual(stats["comments"], 1)
 
     def test_multiline_quoted_value_preserves_line_range(self):
         records, _ = TOOL.parse_localization(
@@ -109,6 +110,11 @@ class KeyInventoryTests(unittest.TestCase):
             self.assertEqual(report["source_key_added"], [{"path": "source/sample.yml", "key": "KEY_B", "added_occurrences": 1}])
             self.assertEqual(report["target_key_missing"][0]["key"], "KEY_B")
             self.assertEqual(report["source_value_changed_lexical_only"][0]["key"], "KEY_A")
+            TOOL.validate_report(report)
+            invalid_report = dict(report)
+            invalid_report["counts"] = dict(report["counts"], target_files=-1)
+            with self.assertRaises(TOOL.InventoryError):
+                TOOL.validate_report(invalid_report)
 
     def test_many_to_one_path_mapping_is_rejected(self):
         sample = {
