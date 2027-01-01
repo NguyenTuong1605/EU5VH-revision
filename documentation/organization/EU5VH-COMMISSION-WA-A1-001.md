@@ -2,9 +2,9 @@
 
 - **Commission ID:** EU5VH-COMMISSION-WA-A1-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval pending)
+- **Commission authority:** Project Owner
 - **Parent Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Criterion:** TEC-02 (file-level inventory evidence)
@@ -87,7 +87,7 @@ The execution report must identify the exact repository HEAD used for the proced
 
 ## 8. Authorization boundary
 
-**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.**
+**Current status: APPROVED — COMMISSIONED.**
 
 No inventory command, fetch for this Commission, report generation or snapshot comparison is authorized by this draft. Execution begins only after explicit Project Owner approval of this Commission and its required input identities.
 
@@ -95,4 +95,11 @@ Approval of A1 does not authorize key-level tooling, source/localization edits, 
 
 ---
 
-**End of Draft Commission**
+**End of Approved Commission**
+
+
+## 9. Project Owner approval and execution gate
+
+**Decision:** APPROVED — COMMISSIONED by the Project Owner on 2027-01-01.
+
+This approval authorizes the A1 scope in this document, but does not authorize inventory execution until all six preconditions in Section 2 are explicitly approved or confirmed in the execution record. In particular, no snapshot comparison or inventory command may begin before the three immutable refs, repository roots/URLs, path mapping, execution mode, output directory and evidence-retention location are approved. These inputs remain **PENDING**. Approval of this Commission is not approval of TEC-02 criterion closure.
