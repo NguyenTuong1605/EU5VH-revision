@@ -14,7 +14,7 @@
 
 ## 1. Decision
 
-The Project Owner accepts Independent Review Round 2 with disposition **PASS WITH RECORDED LIMITATIONS** and authorizes the bounded Documentation Closure Pass.
+The Project Owner's recorded decision was to accept Independent Review Round 2 with disposition **PASS WITH RECORDED LIMITATIONS** and to authorize the bounded Documentation Closure Pass. That authorization is historical; the execution and closure status are recorded in Section 4.
 
 The authorized closure scope is limited to synchronizing:
 1. `EU5VH-COMMISSION-WA-A2-INTEGRATION-001 v0.1` authorization/execution status;
@@ -43,7 +43,7 @@ This decision:
 
 ## 4. Closure status
 
-The Documentation Closure Pass is authorized and its records are to reflect only the verified evidence above. Documentation closure is not final technical acceptance and does not supersede the separate PR lifecycle and acceptance gates.
+The bounded Documentation Closure Pass was completed within the authorized documentation-only scope. The Commission, this Decision Record and the Workstream A Execution Summary were synchronized to the verified evidence listed above. No implementation, test, localization, workflow, permission or PR lifecycle change was included. Documentation closure is not final technical acceptance and does not supersede the separate PR lifecycle and acceptance gates.
 
 **Independent Review Round 2:** ACCEPTED — PASS WITH RECORDED LIMITATIONS.  
 **AC-08:** NOT RUN / BLOCKED.  
