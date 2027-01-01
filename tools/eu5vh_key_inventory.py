@@ -329,6 +329,41 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
     }
 
 
+
+def validate_report(report: dict[str, Any]) -> None:
+    required_lists = [
+        "source_file_added", "source_file_removed", "source_file_changed",
+        "source_key_added", "source_key_removed", "source_version_marker_changed",
+        "source_value_changed_lexical_only", "target_key_missing", "target_key_extra",
+        "target_version_marker_mismatch", "target_unmapped_extra_files",
+    ]
+    if not isinstance(report, dict) or report.get("schema") != REPORT_SCHEMA:
+        raise InventoryError("unsupported report schema")
+    for field in required_lists:
+        if not isinstance(report.get(field), list):
+            raise InventoryError(f"report field {field} must be an array")
+    snapshots = report.get("snapshots")
+    if not isinstance(snapshots, dict) or set(snapshots) != {"old_source", "new_source", "target"}:
+        raise InventoryError("report snapshots must contain old_source, new_source and target")
+    for name, snapshot in snapshots.items():
+        if not isinstance(snapshot, dict):
+            raise InventoryError(f"invalid {name} snapshot")
+        if not HEX40_RE.fullmatch(str(snapshot.get("commit_sha", ""))) or not HEX40_RE.fullmatch(str(snapshot.get("tree_sha", ""))):
+            raise InventoryError(f"invalid {name} snapshot identity")
+    path_map = report.get("path_map")
+    if not isinstance(path_map, dict) or len(path_map.values()) != len(set(path_map.values())):
+        raise InventoryError("report path_map is invalid or many-to-one")
+    counts = report.get("counts")
+    if not isinstance(counts, dict) or any(not isinstance(value, int) or value < 0 for value in counts.values()):
+        raise InventoryError("report counts must be non-negative integers")
+    expected_counts = {
+        "old_source_files", "new_source_files", "target_files",
+        "old_source_occurrences", "new_source_occurrences", "target_occurrences",
+    }
+    if set(counts) != expected_counts:
+        raise InventoryError("report count fields do not match schema 0.1")
+
+
 def write_new_json(path: Path, value: dict[str, Any]) -> None:
     if path.exists():
         raise InventoryError(f"refusing to overwrite existing output: {path}")
@@ -353,16 +388,23 @@ def main(argv: list[str] | None = None) -> int:
     compare.add_argument("--target", type=Path, required=True)
     compare.add_argument("--path-map", type=Path, required=True)
     compare.add_argument("--output", type=Path, required=True)
+    validate = sub.add_parser("validate-report")
+    validate.add_argument("--report", type=Path, required=True)
     args = parser.parse_args(argv)
     try:
         if args.command == "inventory":
             result = build_inventory(args.repo, args.repo_url, args.commit, args.root)
-        else:
+        elif args.command == "compare":
             old = load_inventory(args.old)
             new = load_inventory(args.new)
             target = load_inventory(args.target)
             path_map = json.loads(args.path_map.read_text(encoding="utf-8"))
             result = compare_inventories(old, new, target, path_map)
+            validate_report(result)
+        else:
+            result = json.loads(args.report.read_text(encoding="utf-8"))
+            validate_report(result)
+            return 0
         write_new_json(args.output, result)
     except (InventoryError, OSError, json.JSONDecodeError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
