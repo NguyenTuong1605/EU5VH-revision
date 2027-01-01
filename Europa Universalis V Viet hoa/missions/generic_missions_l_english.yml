@@ -419,8 +419,8 @@
  mission_build_roads_desc: "Hệ thống đường sá mới, huyết mạch và dây thần kinh của lãnh thổ rộng lớn của chúng ta, sẽ là kết nối kinh đô với các khu định cư lân cận. Hãy mở rộng mạng lưới đường sá để cải thiện khả năng kết nối và thương mại trong khu vực!"
  mission_build_roads_tip: "@arrow_bonus_tier_2! Đi đến [capital_with_icon|e], [Player.GetCapital.GetName] và nhấp vào nút #V Xây đường#!.\n\n@arrow_bonus_tier_1! Xây một [road_with_icon|e] đến [location|e] lân cận."
  mission_task_will_be_bypassed_tt: "[mission_task|e] này sẽ bị bỏ qua"
- mission_home_region_control: "Kiểm soát khu vực"
- mission_home_region_control_desc: "Thu nhập chịu thuế lẽ ra có thể củng cố ngân khố quốc gia thường lại vuột khỏi tầm tay chúng ta. Các chấp hành viên và nhà quản lý phải thiết lập quyền lực chi phối khu vực xung quanh để củng cố ảnh hưởng của thủ đô."
+ mission_home_region_control: "Kiểm soát vùng"
+ mission_home_region_control_desc: "Thu nhập chịu thuế lẽ ra có thể củng cố ngân khố quốc gia thường lại vuột khỏi tầm tay chúng ta. Các chấp hành viên và nhà quản lý phải thiết lập quyền lực chi phối vùng xung quanh để củng cố ảnh hưởng của thủ đô."
  mission_home_region_control_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government Panel > Cabinet')] để xem [cabinet_with_icon|e] của bạn.\n\n@arrow_bonus_tier_2! Gán một [cabinet_member_with_icon|e] cho [ShowCabinetActionName('increase_control_province')] [cabinet_action|e] trên [provinces|e] trong [region_with_icon|e] của [Player.GetCapital.GetProvince.GetArea.GetRegion.GetName].\n\n@arrow_bonus_tier_1! Bạn cũng có thể xây dựng [roads_with_icon|e] từ [capital_with_icon|e] của mình để tăng [control_with_icon|e] trong [region].\n\n #italic Để tìm hiểu thêm, bạn có thể kiểm tra [Link('hints', 'selected_hint = hint_control', '@hint! $hint_control$ Hint')]."
  will_scale_with_average_home_region_control_tt: "Điều này sẽ mở rộng theo mức trung bình của chúng ta [control|e] trên khắp nhà [region|e]"
 

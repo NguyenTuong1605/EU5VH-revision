@@ -22,7 +22,7 @@
  cas_right_of_possession_decision.a: "Establish the [ShowPolicyNameWithNoTooltip('right_of_possesion')]."
  cas_right_of_possession_decision.b: "The current situation is preferable."
  cas_right_of_possession_decision.c: "Abolish the [ShowLawNameWithNoTooltip('mesta_council_law')]!"
- cas_right_of_possession_decision.c.tt: "All [ShowGoodsNameWithNoTooltip('wool')] Locations we own in [ShowRegionName('iberia_region')] will lose the [ShowModifier('merino_wool')] Modifier permanently"
+ cas_right_of_possession_decision.c.tt: "Mọi địa điểm sản xuất [ShowGoodsNameWithNoTooltip('wool')] ta sở hữu tại [ShowRegionName('iberia_region')] sẽ mất vĩnh viễn Bộ điều chỉnh [ShowModifier('merino_wool')]"
  cas_right_of_possession_decision.c.law.tt: "The [ShowLawName('mesta_council_law')] will become permanently unavailable"
 
  cas_altered_nueva_recopilacion_decision.title: "Novísima Recopilación"
@@ -37,7 +37,7 @@
  cas_spanish_cloth_industry_decision.desc: "The increased quality of our [ShowGoodsName('wool')] has also increased its reputation in other European markets and increased the demand from abroad. This could open the industry led by the [ShowLawName('mesta_council_law')] to be a very profitable export for us if we support it. Some Members of the [ShowLawNameWithNoTooltip('mesta_council_law')] are also arguing to use this quality [ShowGoodsNameWithNoTooltip('wool')] as a basis to create a [ROOT.GetCountry.GetAdjective] [ShowGoodsName('fine_cloth')] industry and establish a strong [ROOT.GetCountry.GetCulture.GetName] Cloth Industry!"
  cas_spanish_cloth_industry_decision.desc.entry: "Raw [ShowGoodsName('wool')] sold abroad enriches foreign weavers more than it enriches us. Building a [ShowGoodsName('fine_cloth')] trade on the back of the [ShowLawName('mesta_council_law')] would let us sell the finished article instead, if the council can be persuaded the extra step is worth the investment."
  cas_spanish_cloth_industry_decision.a: "Focus on the export!"
- cas_spanish_cloth_industry_decision.a.tt: "All [ShowGoodsNameWithNoTooltip('wool')] Locations we own in [ShowRegionName('iberia_region')] will receive the [ShowModifier('quality_merino_wool')] Modifier for 50 years"
+ cas_spanish_cloth_industry_decision.a.tt: "Mọi địa điểm sản xuất [ShowGoodsNameWithNoTooltip('wool')] ta sở hữu tại [ShowRegionName('iberia_region')] sẽ nhận Bộ điều chỉnh [ShowModifier('quality_merino_wool')] trong 50 năm"
  cas_spanish_cloth_industry_decision.b: "Support our domestic industry."
  cas_spanish_cloth_industry_decision.b.tt: "Unlocks the Spanish Cloth Production Methods for [ShowBuildingTypeNameWithNoTooltip('fine_cloth_guild')]."
  has_unlocked_spanish_cloth_industry: "Đã hỗ trợ ngành công nghiệp dệt may Tây Ban Nha trong sự kiện này."
@@ -269,8 +269,8 @@
  NED_UNLOCKS_UNIFIED_ADMIRALTIES_GOV_REFORM: "Mở khóa [ShowGovernmentReformName('unified_admiralty_reform')] [government_reform|e]."
  ned_unified_dutch_admiralties_decision.historical_info: "During the Dutch Revolt against the Habsburgs, the Dutch people created a confederation in which each province was allowed to retain its own interests. This confederation, though, was still plagued with factionalism, as the Statists and Orangists fought for control over the numerous provinces. It was not until the Napoleonic Era and the Batavian Republic that this whole system was abolished, leading to the Kingdom of the Netherlands as we know it."
 
- hol_ned_seven_provinces_decision.title: "The Seven Provinces"
- hol_ned_seven_provinces_decision.desc: "Although the Low Countries have been unified with a common cause, they are still divided thanks to de-jure claims and cultural differences. However, we can use this disunity to our advantage. By creating a confederation where each province has its laws and rights, whilst still having them obey the central government, we can properly ensure that each one of them is protected and can prosper on their own, allowing us to look outwards instead."
+ hol_ned_seven_provinces_decision.title: "Bảy Tỉnh"
+ hol_ned_seven_provinces_decision.desc: "Dù các xứ Đất Thấp đã được thống nhất vì chính nghĩa chung, họ vẫn chia rẽ bởi những yêu sách pháp lý và khác biệt văn hóa. Tuy vậy, ta có thể biến sự chia rẽ này thành lợi thế. Bằng cách lập nên một liên bang, nơi mỗi tỉnh có luật lệ và quyền lợi riêng mà vẫn tuân theo chính quyền trung ương, ta có thể bảo đảm từng tỉnh được che chở và tự thịnh vượng, để ta hướng tầm mắt ra bên ngoài."
  hol_ned_seven_provinces_decision.a: "Let us create this confederation."
  hol_ned_seven_provinces_decision.b: "Decentralizing is not the solution."
 

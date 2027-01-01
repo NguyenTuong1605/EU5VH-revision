@@ -39,7 +39,7 @@
 
  studium_privileges: "Studium Privileges"
  studium_privileges_desc: "This [location|e] has been recognized as a center of learning, granting it the right to maintain schools and attract scholars. Such pursuits advance [literacy|e] and [institution|e] spread, though they rarely enrich the treasury directly."
- studium_privileges_rank_tt: "Location is a [ShowLocationRankName('city')] or [ShowLocationRankName('megalopolis')]"
+ studium_privileges_rank_tt: "Địa điểm là [ShowLocationRankName('city')] hoặc [ShowLocationRankName('megalopolis')]"
 
  
 #######################################
@@ -219,11 +219,11 @@
 
  imperial_breadbasket_rights: "Giỏ bánh mì Hoàng gia"
  imperial_breadbasket_rights_granary_tt: "Có [ShowBuildingTypeName('granary')] ở cấp độ 5 trở lên"
- imperial_breadbasket_rights_rank_tt: "Location is a [ShowLocationRankName('city')] or [ShowLocationRankName('megalopolis')]"
+ imperial_breadbasket_rights_rank_tt: "Địa điểm là [ShowLocationRankName('city')] hoặc [ShowLocationRankName('megalopolis')]"
  imperial_breadbasket_rights_desc: "[location|e] này được giao nhiệm vụ cung cấp lương thực cho toàn cõi rộng lớn, kho thóc của nó được mở rộng để đáp ứng những kế hoạch đầy tham vọng của chúng ta. Ngũ cốc được vận chuyển vào và ra dưới sự giám sát của hoàng đế, nuôi sống người dân và quân đội một cách dồi dào."
 
  constantinopolitan_silk_monopoly_rights: "Độc quyền tơ lụa của [ShowLocationNameWithNoTooltip('constantinople')]"
- constantinopolitan_silk_monopoly_rights_tt: "Location is [ShowLocationName('constantinople')] with a fully expanded [raw_material|e]"
+ constantinopolitan_silk_monopoly_rights_tt: "Địa điểm là [ShowLocationName('constantinople')] với [raw_material|e] đã mở rộng tối đa"
  constantinopolitan_silk_monopoly_rights_desc: "Trong [ShowLocationName('constantinople')], việc sản xuất [ShowGoodsName('silk')] được duy trì ở tiêu chuẩn cao, một truyền thống lâu đời trải dài qua nhiều thế hệ. Các xưởng sản xuất phát triển mạnh dưới sự giám sát của hoàng đế, mặc dù tất cả hoạt động sản xuất đều tuân theo chế độ độc quyền."
 
  scholai_literacy_rights: "Đặc quyền Scholai"

@@ -25,7 +25,7 @@
  SMC_threat_of_secession: "Vào năm #W 1341#!, chúng ta sẽ có thể lựa chọn trở thành một [ShowSubjectTypeName('vassal')] của [target_country2.GetName]. Tùy thuộc vào [subject_loyalty|e] của chúng ta, việc chọn cái này thay vì cái kia có thể tốn [stability|e]"
 
  flavor_byz_ser.4.title: "Thời khắc phán xét"
- flavor_byz_ser.4.desc: "Nhiều năm đã trôi qua và [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã được các sứ giả [target_country2.GetAdjective] đến thăm nhiều lần. Mục tiêu của họ là đẩy chúng ta ra xa [target_country.GetName] và hướng về [target_country2.GetFlavorRank] ở phía nam. Tuy nhiên, chúng ta có thể nhìn thấu sự can thiệp của họ và sẽ không dễ dàng bị lung lay bởi những lời hứa suông của họ. Đây cuối cùng là quyết định của chúng ta, và bất kể chúng ta đứng về phía quốc gia nào, điều này sẽ ảnh hưởng đến khu vực [ShowRegionName('balkan_region')] trong nhiều thập kỷ tới."
+ flavor_byz_ser.4.desc: "Nhiều năm đã trôi qua và [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã được các sứ giả [target_country2.GetAdjective] đến thăm nhiều lần. Mục tiêu của họ là đẩy chúng ta ra xa [target_country.GetName] và hướng về [target_country2.GetFlavorRank] ở phía nam. Tuy nhiên, chúng ta có thể nhìn thấu sự can thiệp của họ và sẽ không dễ dàng bị lung lay bởi những lời hứa suông của họ. Đây cuối cùng là quyết định của chúng ta, và bất kể chúng ta đứng về phía quốc gia nào, điều này sẽ ảnh hưởng đến vùng [ShowRegionName('balkan_region')] trong nhiều thập kỷ tới."
  flavor_byz_ser.4.a: "Lòng trung thành của chúng tôi sẽ không bị nghi ngờ."
  flavor_byz_ser.4.b: "Cần phải có sự thay đổi."
 

@@ -469,7 +469,7 @@
  NO_PATH_AVAILABLE: "@trigger_no! There is no valid path to the target location."
  NO_TRANSPORT_SHIPS_AVAILABLE: "@trigger_no! Neither we nor our allies have any ships available to transport our troops."
  DISEASE_PRESENCE_LOCATION_TOOLTIP: "#T [DISEASE.GetNameWithNoTooltip]#!\nSự hiện diện: $PRESENCE|2R%2$\nKhả năng chống chịu: $RESISTANCE|%2$"
- DISEASE_ENDEMIC_LOCATION_TOOLTIP: "#T [DISEASE.GetNameWithNoTooltip]#!\nEndemic Area\nBase infection rate per interval: $RATE|2R%2$\nThis location's geography makes it naturally susceptible to this disease."
+ DISEASE_ENDEMIC_LOCATION_TOOLTIP: "#T [DISEASE.GetNameWithNoTooltip]#!\nKhu vực lưu hành bệnh\nTỷ lệ nhiễm cơ bản mỗi chu kỳ: $RATE|2R%2$\nĐịa lý của địa điểm này khiến nó vốn dễ nhiễm bệnh này."
  DISEASE_PRESENCE_LOCATION_TOOLTIP_SOME_POPS: "[pops|e] từ quá trình di cư ở các cấp độ khác nhau: #TOOLTIP:$BREAKDOWN_TAG$ $VAL$#!"
  INFECTION_BREAKDOWN: "Phá vỡ nhiễm trùng"
  DISEASE_PRESENCE_POP_TOOLTIP: "[POP.GetName]: [DISEASE.GetName]: $PRESENCE|%$ Sự hiện diện, $RESISTANCE|%$ Kháng cự"

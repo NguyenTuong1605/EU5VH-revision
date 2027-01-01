@@ -101,5 +101,5 @@
 
  COLONY_HELPFUL_ACTIONS_TITLE: "Helpful [cabinet_actions|e]"
  COLONY_HELPFUL_ACTIONS_CHARTER_DESC: "Three [cabinet_actions|e] commonly speed up a colonial charter:\n - Encourage Migration\n - Send People to Colonial Charter\n - Settle the Frontier\n\n#weak Click to jump straight to these actions.#!"
- COLONY_HELPFUL_ACTIONS_LOCATION_DESC: "Three [cabinet_actions|e] commonly develop a newly-colonized location:\n - Increase Control\n - Develop Province\n - Encourage Migration\n\n#weak Click to jump straight to these actions.#!"
- COLONY_HELPFUL_ACTIONS_SUBJECT_DESC: "Two [cabinet_actions|e] commonly help a colonial nation grow:\n - Send People to the Colonies\n - Develop Province\n\n#weak Click to jump straight to these actions.#!"
+ COLONY_HELPFUL_ACTIONS_LOCATION_DESC: "Ba [cabinet_actions|e] thường dùng để phát triển một địa điểm mới được lập thuộc địa:\n - Tăng quyền kiểm soát\n - Phát triển tỉnh\n - Khuyến khích di cư\n\n#weak Bấm để chuyển thẳng đến các hành động này.#!"
+ COLONY_HELPFUL_ACTIONS_SUBJECT_DESC: "Hai [cabinet_actions|e] thường giúp một quốc gia thuộc địa lớn mạnh:\n - Đưa người đến các thuộc địa\n - Phát triển tỉnh\n\n#weak Bấm để chuyển thẳng đến các hành động này.#!"

@@ -1950,7 +1950,7 @@
 
  #Rise of Timur
  STATIC_MODIFIER_NAME_timmy_wants_to_play: "Tai họa từ $central_asia$"
- STATIC_MODIFIER_DESC_timmy_wants_to_play: "Vị vua này được trời phú cho một trí tuệ uyên bác và tinh tế, đã chứng minh khả năng của mình trên chiến trường nhiều lần. Hành động của họ sẽ nhuộm đỏ đất đai của kẻ thù trong khi đế chế của họ trỗi dậy trở thành một trong những mối đe dọa lớn nhất ở [ShowSubContinentName('central_asia')], [ShowSubContinentName('middle_east')] và $india$.\n\n#Y Trong khi [modifier|e] này đang hoạt động, [locations|e] trong Khu vực Cốt lõi được chỉ định sẽ nhận được phần thưởng [ShowModifier('rot_timurs_core_region')].#!"
+ STATIC_MODIFIER_DESC_timmy_wants_to_play: "Vị vua này được trời phú cho một trí tuệ uyên bác và tinh tế, đã chứng minh khả năng của mình trên chiến trường nhiều lần. Hành động của họ sẽ nhuộm đỏ đất đai của kẻ thù trong khi đế chế của họ trỗi dậy trở thành một trong những mối đe dọa lớn nhất ở [ShowSubContinentName('central_asia')], [ShowSubContinentName('middle_east')] và $india$.\n\n#Y Trong khi [modifier|e] này đang hoạt động, [locations|e] trong Vùng Cốt lõi được chỉ định sẽ nhận được phần thưởng [ShowModifier('rot_timurs_core_region')].#!"
  STATIC_MODIFIER_NAME_rot_timurs_core_region: "Vùng trung tâm"
  STATIC_MODIFIER_NAME_rot_timur_scare: "Timur Scare"
  STATIC_MODIFIER_DESC_rot_timur_scare: "Địa điểm này đang bị bao trùm bởi nỗi kinh hoàng tột độ khi [ShowModifier('timmy_wants_to_play')] có ý định chinh phục vùng đất này và tiêu diệt bất cứ ai cản đường chúng."
