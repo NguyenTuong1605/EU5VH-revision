@@ -12,7 +12,7 @@
 
 ## 1. Purpose
 
-This decision record is prepared for the Project Owner to confirm whether to approve the five organization deliverables at version 0.2. It is not an approval until the Project Owner explicitly confirms and records the decision.
+This record documents the Project Owner's approval of the five organization deliverables at version 0.2, following explicit confirmation on 2027-01-01.
 
 ## 2. Documents proposed for approval
 
@@ -29,7 +29,7 @@ This decision record is prepared for the Project Owner to confirm whether to app
 - The Project Owner has stated that their review of the five documents is complete.
 - Independent Review is recorded as `Independent Review Unavailable`; Project Owner Review is not represented as Independent Review.
 - The Project Owner explicitly accepted RR-ORG-01, RR-ORG-02, and RR-ORG-03 for this approval cycle; see `EU5VH-ORG-ACCEPTANCE-001.md`.
-- The proposed approval must not be treated as effective while the residual-risk disposition and this decision remain pending.
+- The residual-risk disposition is recorded as accepted by the Project Owner in the linked acceptance record.
 
 ## 4. Project Owner decision
 
@@ -49,7 +49,7 @@ The Project Owner's explicit confirmation on 2027-01-01 satisfies the approval a
 - No Operational Readiness, Translation Production, scope expansion, PR merge, or release authorization is granted.
 - No Translation Production or scope expansion is authorized.
 - No PR merge or release is authorized.
-- PR #11 must be considered for merge only after the Project Owner's confirmation and approval action, followed by a separate PR-state and merge-readiness review.
+- PR #11 merge remains subject to a separate PR-state and merge-readiness review.
 
 ## 7. Traceability
 
