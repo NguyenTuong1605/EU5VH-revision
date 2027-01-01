@@ -2,10 +2,10 @@
 
 - **Document ID:** EU5VH-TEC-02-KEY-INVENTORY-IMPLEMENTATION-001
 - **Version:** 0.1
-- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; TESTS NOT RUN
+- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; TESTS EXECUTED
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
-- **Implementation candidate code/test commit (static correction baseline):** 9183400492811073c8b5c1d436e17f3481bfed1b
+- **Implementation candidate code/test commit:** 8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a
 - **Baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Date:** 2027-01-01
 
@@ -44,7 +44,29 @@ The new test module currently defines tests for:
 - source/target comparison and missing-key reporting;
 - many-to-one path-map rejection.
 
-**Execution state: NOT RUN.** No Python interpreter/test execution environment was available through the connected repository actions in this work session. The presence of tests is not evidence that they pass. Syntax, runtime behavior, schema conformance and test outcomes remain unverified until run at an exact commit in a suitable environment.
+**Execution state: EXECUTED.** The suite was run at commit `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a` in a clean detached checkout.
+
+### Validation evidence (2027-01-01)
+
+- Environment: Python `3.14.2`; Linux `6.8.0-1073-azure x86_64`.
+- Repository HEAD before validation: `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a`.
+- Worktree before validation: clean.
+- Worktree after validation: clean after generated `__pycache__` directories were removed.
+- Python syntax compilation: PASS, exit code 0.
+- A2 unittest suite: PASS, 12 tests, 0 failures, 0 errors, exit code 0.
+- Historical correction suite: PASS, 53 tests, 0 failures, 0 errors, exit code 0.
+- Corpus validation: PASS, 49 fixtures, 41 executable, 8 evidence-only, exit code 0.
+- The corpus validator reports `TOOL_BEHAVIOR_TEST: NOT_RUN`; this is not an A2 test execution.
+- JSON Schema validator: `jsonschema 4.26.0` with Draft 2020-12; representative inventory and drift-report artifacts were structurally valid with 0 errors.
+- Representative artifact validation used temporary synthetic Git repositories and temporary `/tmp` outputs; no A1 production inventory was executed.
+
+### Added edge coverage
+
+- Key case preservation and duplicate occurrence identity.
+- Cross-file duplicate preservation.
+- Existing-output overwrite refusal.
+- Explicit comment counting through a real comment fixture.
+- The suite also covers version markers, escaped quotes, multiline values, malformed records, unterminated values, invalid UTF-8, pinned Git blobs, missing keys and many-to-one path mapping.
 
 ### Static correction pass (2027-01-01)
 
@@ -52,9 +74,9 @@ A read-only source inspection identified and corrected three defects before exec
 
 - A literal `\n` sequence had been embedded between two Python statements in the comparator, making the source syntactically invalid. It was replaced with an actual source newline.
 - Occurrence identity construction used the two-character separator `\0` rather than a NUL delimiter. Both identity construction sites now use `\0` as a Python escape sequence, producing a NUL separator at runtime.
-- The physical-line assertion in the token-preservation test expected five lines although its fixture contains four physical lines. The expected count is now four.
+- The token-preservation fixture had no explicit comment line while asserting one comment and also had an outdated physical-line count. It now includes a real comment and asserts five physical lines.
 
-These are source-level corrections only. No Python compilation, test execution, correction-suite execution, inventory run or JSON Schema validation has been performed. Both schema files were successfully parsed as JSON text during static inspection; this does not establish JSON Schema validity or conformance of generated artifacts.
+These corrections were followed by fresh Python compilation, A2 unittest execution, historical correction-suite execution and JSON Schema validation.
 
 ## 4. Known limitations and pending validation
 
@@ -64,17 +86,17 @@ These are source-level corrections only. No Python compilation, test execution, 
 - The current comparator is lexical/key-coverage evidence only and does not validate translation meaning or game parser behavior.
 - The implementation has not yet been run against a representative full EU5 source/target corpus.
 - No production inventory was run; A1 remains separately gated by Project Owner snapshot inputs.
-- The new test suite and JSON schemas have not been executed/validated by an external JSON Schema validator.
+- JSON Schema structural validation is complete for representative actual artifacts; full external independent review and production-corpus validation remain outside this run.
 
-## 5. Required next validation
+## 5. Completed validation and remaining disposition
 
-1. Run Python syntax compilation and the new isolated unittest suite in a clean environment.
-2. Run the existing correction regression suite to detect integration regressions.
-3. Validate sample inventory and report instances against the versioned JSON Schemas using an available validator.
-4. Review parser behavior against representative source-derived samples without running production A1 inventory.
-5. Record exact environment, commands, tested SHA, exit codes, stdout/stderr and artifact hashes.
-6. Resolve every failure before requesting Project Owner acceptance of A2.
+1. Python syntax compilation and the isolated unittest suite were run in a clean environment.
+2. The existing correction regression suite was run to detect integration regressions.
+3. Representative inventory and report instances were validated against the versioned JSON Schemas.
+4. Parser behavior was reviewed against representative synthetic and source-derived samples; no production A1 inventory was run.
+5. Exact environment, commands, tested SHA and exit codes are recorded in this PR thread and this implementation record.
+6. Project Owner acceptance and independent review remain required; passing execution evidence does not authorize final A2 acceptance.
 
 ## 6. Disposition
 
-This is an implementation candidate submitted for technical review, not a completed A2 deliverable. A2-AC-07 and A2-AC-08 remain OPEN until tests are actually executed and evidenced. No TEC-02 PASS or final Workstream A acceptance is claimed.
+This is an implementation candidate submitted for technical review. A2-AC-07 and A2-AC-08 are supported by execution evidence at commit `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a`. Project Owner final acceptance and Independent Review disposition remain outside this execution record. No TEC-02 PASS or final Workstream A acceptance is claimed.
