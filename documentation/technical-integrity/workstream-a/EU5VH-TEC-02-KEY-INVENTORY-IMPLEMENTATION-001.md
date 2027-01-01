@@ -2,7 +2,7 @@
 
 - **Document ID:** EU5VH-TEC-02-KEY-INVENTORY-IMPLEMENTATION-001
 - **Version:** 0.1
-- **Status:** DRAFT — IMPLEMENTATION CANDIDATE; REVALIDATION EXECUTED — INDEPENDENT REVIEW PENDING
+- **Status:** APPROVED — IMPLEMENTATION CANDIDATE ACCEPTED WITH RECORDED CLI COVERAGE LIMITATION
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
 - **Baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
@@ -118,7 +118,7 @@ The workflow is read-only against repository content (`contents: read`) and uses
 
 The follow-up correction at exact code/test commit `6576bfc89a1dec67f42bf0d97797bc43d3a895fa` has execution evidence from workflow run `53108800423`, with all recorded workflow steps and overall exit code 0. This closes the prior statement that the correction had not yet been executed.
 
-Independent Review Round 3 and Project Owner review remain required. Execution PASS is not final A2 acceptance, TEC-02 PASS, or Workstream A acceptance.
+Independent Review Round 3 was completed with disposition DOCUMENTATION CORRECTION VERIFIED — PASS WITH RECORDED CLI COVERAGE LIMITATION (PR comment 8276395864). The Project Owner approved the A2 implementation candidate with that limitation (EU5VH-DEC-WA-A2-001; PR comment 8276470728). Execution PASS and candidate approval are not final TEC-02 acceptance or Workstream A acceptance.
 
 ## 6. Historical correction record
 
@@ -136,3 +136,15 @@ Earlier evidence at `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a`, `8bb38d6504379c1
 - No TEC-02 PASS or final Workstream A acceptance is claimed.
 - PR #22 remains Open and Draft.
 - No merge or Draft-status change is authorized by this correction pass.
+
+
+## 8. Project Owner decision — 2027-01-01
+
+The Project Owner approved the A2 implementation candidate subject to the recorded standalone CLI coverage limitation.
+
+- Decision Record: `EU5VH-DEC-WA-A2-001`.
+- GitHub decision comment: [8276470728](https://github.com/NguyenTuong1605/EU5VH-revision/pull/22#issuecomment-8276470728).
+- Independent Review Round 3: [8276395864](https://github.com/NguyenTuong1605/EU5VH-revision/pull/22#issuecomment-8276395864).
+- Accepted limitation: `validate-report` was not independently invoked as a standalone workflow smoke test. Unit coverage of report-validation logic does not establish CLI invocation coverage.
+
+This is candidate-level approval only. It does not declare TEC-02 PASS, authorize merge, authorize Draft-to-Ready transition, or complete Workstream A. The exact tested code/test SHA and historical evidence above remain unchanged.
