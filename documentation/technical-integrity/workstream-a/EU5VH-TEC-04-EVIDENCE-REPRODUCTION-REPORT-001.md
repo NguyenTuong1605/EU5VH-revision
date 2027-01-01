@@ -75,7 +75,7 @@ python3 tests/test_correction_pass.py --json-out /tmp/eu5vh-a3-0001-correction-p
 - **Tests:** 53/53 passed.
 - **Fresh JSON artifact path:** `/tmp/eu5vh-a3-0001-correction-pass.json`
 - **Fresh JSON size:** 47,127 bytes.
-- **Fresh JSON SHA-256:** `bdca04f599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
+- **Fresh JSON SHA-256:** `bdca04b599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
 
 The digest and size are supplied by the Project Owner. The artifact bytes were not transferred into this repository or independently re-hashed by the report author. The previously disclosed embedded `command` metadata discrepancy remains a historical comparison item; the fresh JSON content has not been independently inspected here to determine whether that discrepancy recurs.
 
@@ -143,10 +143,15 @@ Prior retrieval attempts did not obtain those original bytes from the original e
 
 ### 5.2 Fresh transcript
 
-The Project Owner reports that the full terminal transcript is present at:
-`/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`
+The previously expected path `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt` was confirmed absent in the current execution environment.
 
-**Path-identity ambiguity:** this is the exact same pathname previously recorded for the historical executor transcript. The current statement that a full transcript is present at that path does not, by itself, establish whether the bytes are the original historical transcript, a newly generated Codespaces transcript saved under the same name, or a copied file. No host/session provenance, byte size or SHA-256 for the currently present file was supplied, and the bytes were not independently acquired or inspected. Therefore the file cannot yet be assigned to either evidence period or used to satisfy AC-02.
+The current reproduction scanner transcript was reported at:
+`/tmp/1798807459466-copilot-tool-output-2581-168e4c39-0f18-4e6b-a1e8-256bd0b6f428.txt`
+
+- Reported size: 346,300 bytes.
+- Reported SHA-256: `49edda64870a83b2616decb853b2eadd9eb21d66cbc421913f012d073ff09e82`.
+
+These metadata are Project Owner-reported; the transcript bytes have not been transferred or independently re-hashed by the report author. The file is classified as a **current reproduction scanner transcript**, not the historical original transcript. It does not satisfy AC-02.
 
 ### 5.3 Comparison
 
@@ -157,7 +162,7 @@ The Project Owner reports that the full terminal transcript is present at:
 | Corpus | 49 fixtures; 41 executable / 8 evidence-only | Same totals; 21/21 baseline unchanged | MATCH — output-level |
 | Lexical scan | 584 files / 253,404 entries; two unmatched closing brackets previously recorded | 584 files / 253,404 entries; two unmatched closing brackets, attributed to same file | MATCH — summary-level |
 | Historical JSON bytes | Not acquired | Fresh JSON SHA-256 recorded separately | AC-02 remains blocked |
-| Transcript bytes | Historical original not acquired | Same pathname is now reported present; period/custody ambiguous and hash not recorded | AC-02 remains blocked |
+| Transcript bytes | Historical original not acquired | Current reproduction scanner transcript reported at corrected path with size/hash metadata; bytes not independently acquired | AC-02 remains blocked |
 
 The comparison is based on historical documentation and the newly supplied terminal results, not a byte-for-byte comparison of historical and fresh artifacts.
 
@@ -213,3 +218,36 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 **External Independent Review:** PENDING  
 **Project Owner disposition:** PENDING  
 **TEC-04 final acceptance:** NOT GRANTED
+
+
+## 10. Artifact integrity verification pass — 2027-01-01
+
+A read-only verification was subsequently reported from the Codespaces execution environment for the fresh JSON artifact:
+
+| Field | Verified/reported value |
+|---|---|
+| Path | `/tmp/eu5vh-a3-0001-correction-pass.json` |
+| File type | Regular file; JSON text data |
+| Permissions | `-rw-r--rw-` |
+| Size | 47,127 bytes |
+| SHA-256 | `bdca04b599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac` |
+| Modification time | `2027-01-01 12:40:59.799398570 +0000` |
+| Comparison to previously reported metadata | MATCH |
+| JSON parsing | NOT RUN |
+
+The size and digest match the metadata previously reported for the fresh JSON artifact. The verification report also states that `git status --short` was empty, `git diff --check` passed, and HEAD/tree remained at the pinned target. No test, correction pass or scanner was run; no file was modified, replaced, moved or recreated.
+
+**Interpretation:** MATCH establishes consistency of the currently present bytes with the expected size and SHA-256 in that execution environment. It does not establish historical provenance, custody, or identity with the historical original JSON. The verification was reported by the Project Owner; the artifact bytes have not been transferred into this report-author environment for independent re-hashing.
+
+A subsequent three-command attempt stopped at preflight because the prescribed JSON output path already existed. All three commands were BLOCKED in that attempt; no artifact was overwritten and no new transcript was captured. This preflight stop does not invalidate the earlier reported three-command execution.
+
+The corrected scanner transcript path and metadata in §5.2 are likewise a current reproduction artifact, not the historical original transcript. Its bytes have not been independently acquired or re-hashed here.
+
+### Updated dispositions
+
+- Artifact Integrity Verification Pass: **PASS WITH RECORDED LIMITATIONS**.
+- Current fresh JSON integrity metadata: **MATCH**.
+- Current reproduction scanner transcript metadata: **OWNER-REPORTED; BYTES NOT INDEPENDENTLY ACQUIRED**.
+- Historical original artifact custody (A3-ER-AC-02): **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**.
+- External Independent Review and separate Project Owner disposition: **PENDING**.
+- TEC-04 final acceptance, Workstream A / ORA acceptance and release authorization: **NOT GRANTED**.
