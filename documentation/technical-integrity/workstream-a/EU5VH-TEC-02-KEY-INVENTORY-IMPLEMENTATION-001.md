@@ -5,7 +5,7 @@
 - **Status:** DRAFT — IMPLEMENTATION CANDIDATE; TESTS NOT RUN
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
-- **Implementation candidate commit:** 24c4795744d37573b9afcbd9ad1de8fede92fd29
+- **Implementation candidate commit:** 2358251673490af3b6fa370bc40f237335fc0d6c
 - **Baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Date:** 2027-01-01
 
