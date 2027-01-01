@@ -50,8 +50,8 @@ The new test module currently defines tests for:
 
 A read-only source inspection identified and corrected three defects before execution:
 
-- A literal `\\n` sequence had been embedded between two Python statements in the comparator, making the source syntactically invalid. It was replaced with an actual source newline.
-- Occurrence identity construction used the two-character separator `\\0` rather than a NUL delimiter. Both identity construction sites now use `\\0` as a Python escape sequence, producing a NUL separator at runtime.
+- A literal `\n` sequence had been embedded between two Python statements in the comparator, making the source syntactically invalid. It was replaced with an actual source newline.
+- Occurrence identity construction used the two-character separator `\0` rather than a NUL delimiter. Both identity construction sites now use `\0` as a Python escape sequence, producing a NUL separator at runtime.
 - The physical-line assertion in the token-preservation test expected five lines although its fixture contains four physical lines. The expected count is now four.
 
 These are source-level corrections only. No Python compilation, test execution, correction-suite execution, inventory run or JSON Schema validation has been performed. Both schema files were successfully parsed as JSON text during static inspection; this does not establish JSON Schema validity or conformance of generated artifacts.
