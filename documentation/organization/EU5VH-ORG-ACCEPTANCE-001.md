@@ -2,7 +2,7 @@
 
 - **Record ID:** EU5VH-ORG-ACCEPTANCE-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER DISPOSITION
+- **Status:** APPROVED — RESIDUAL RISKS ACCEPTED BY PROJECT OWNER
 - **Owner:** Project Owner
 - **Related PR:** #11
 - **Related review/disposition:** EU5VH-DEC-ORG-FINAL-001 (PR #11 Conversation record)
@@ -37,11 +37,11 @@ The risks below are recorded for explicit Project Owner disposition. Their inclu
 
 | Risk ID | Residual risk | Consequence / evidence gap | Proposed disposition | Owner disposition |
 |---|---|---|---|---|
-| RR-ORG-01 | No independent architecture review of the five deliverables | No review by a party independent of document creation/revision is available for this approval cycle | Record `Independent Review Unavailable`; consider whether to accept the limitation or defer approval until independent review is available | PENDING |
-| RR-ORG-02 | Potential undetected blind spots | Project Owner Review and internal cross-check may not identify every architectural or governance defect | Retain traceability; allow future independent review and corrective amendment if new findings emerge | PENDING |
-| RR-ORG-03 | No third-party validation | No external reviewer has independently validated the architecture and governance corrections | Record the absence of third-party validation and reassess if scope/risk increases | PENDING |
+| RR-ORG-01 | No independent architecture review of the five deliverables | No review by a party independent of document creation/revision is available for this approval cycle | Record `Independent Review Unavailable` | RESIDUAL_RISK_ACCEPTED — Project Owner confirmed 2027-01-01 |
+| RR-ORG-02 | Potential undetected blind spots | Project Owner Review and internal cross-check may not identify every architectural or governance defect | Retain traceability; allow future independent review and corrective amendment if new findings emerge | RESIDUAL_RISK_ACCEPTED — Project Owner confirmed 2027-01-01 |
+| RR-ORG-03 | No third-party validation | No external reviewer has independently validated the architecture and governance corrections | Record the absence of third-party validation and reassess if scope/risk increases | RESIDUAL_RISK_ACCEPTED — Project Owner confirmed 2027-01-01 |
 
-**Risk ratings:** Not assigned in this record. No severity or likelihood rating is treated as Project Owner-approved.
+**Risk ratings:** Not assigned. Project Owner acceptance does not imply an unrecorded severity or likelihood rating.
 
 ## 5. Disposition controls under ORG-005 v0.2
 
@@ -51,16 +51,13 @@ In accordance with EU5VH-ORG-005 v0.2:
 - `OPEN` risks remain open and cannot be treated as accepted.
 - The Independent Review criterion may be dispositioned as `Independent Review Unavailable` only with the Project Owner's recorded decision and residual-risk treatment.
 - A completed Project Owner Review is not a substitute for Independent Review.
-- This record does not declare `READY_FOR_REVIEW`, `APPROVED`, `ACCEPTED`, or `COMMISSIONED`.
+- This record records the Project Owner's explicit residual-risk acceptance for this document-approval cycle. It does not declare Operational Readiness `READY_FOR_REVIEW`, nor authorize Translation Production or a new Commission.
 
-## 6. Project Owner disposition — pending
+## 6. Project Owner disposition — ACCEPTED
 
-The Project Owner must explicitly confirm whether RR-ORG-01, RR-ORG-02, and RR-ORG-03 are:
+On 2027-01-01, the Project Owner explicitly confirmed acceptance of RR-ORG-01, RR-ORG-02, and RR-ORG-03 as residual risks for this five-document approval cycle.
 
-1. accepted as residual risks for this document-approval cycle; or
-2. left open, requiring mitigation or independent review before approval.
-
-Until that disposition is recorded, all three risks remain `PENDING` and the acceptance record remains `DRAFT — PENDING PROJECT OWNER DISPOSITION`.
+All three risks are therefore recorded as `RESIDUAL_RISK_ACCEPTED`. This acceptance is limited to the approval cycle for ORG-001 through ORG-005 v0.2. It does not represent completion of Independent Review, does not remove the evidence gap, and does not waive future corrective action if new evidence or defects emerge.
 
 ## 7. Traceability
 
