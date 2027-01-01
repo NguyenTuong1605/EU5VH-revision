@@ -4,7 +4,7 @@
 - **Version:** 0.1
 - **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval of Commission establishment; execution approval pending)
+- **Commission authority:** Project Owner (Commission establishment APPROVED; limited execution authorization APPROVED on 2027-01-01)
 - **Parent Commission:** EU5VH-COMMISSION-WA-A3-001 v0.1
 - **Related plan:** EU5VH-TEC-04-VERIFICATION-PLAN-001 v0.2
 - **Related evidence:** EU5VH-TEC-04-EXECUTION-EVIDENCE-001 v0.1
@@ -128,7 +128,7 @@ Any scope expansion requires a separate Project Owner decision and, where needed
 
 ## 8. Reporting and decision boundaries
 
-If and only when the Project Owner separately grants explicit execution approval, this Commission authorizes only the bounded artifact-integrity and three-command reproduction work described above.
+The Project Owner granted explicit limited execution approval on 2027-01-01. That authorization covers only the bounded artifact-integrity and three-command reproduction work described above; it does not waive AC-02 or expand any other scope.
 
 A reproduction PASS does not:
 - certify parser/runtime or UI/in-game behavior;
@@ -173,7 +173,7 @@ These are Project Owner-provided execution observations. The scanner manifest se
 
 **Deliverable:** [EU5VH-TEC-04 Evidence Reproduction Report v0.1](../technical-integrity/workstream-a/EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001.md).
 
-**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact does not replace the historical original JSON. The transcript pathname now reported present is identical to the previously recorded historical path, but its byte identity and custody remain unresolved; it does not satisfy AC-02 without provenance, size and SHA-256 verification. The reproduction report has received a comment-only internal consistency review from the connected PR-author identity (PASS WITH RECORDED LIMITATIONS); this does not satisfy the independent-review gate. External Independent Review and Project Owner disposition remain pending.
+**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact does not replace the historical original JSON. The current reproduction transcript path is distinct from the previously recorded historical transcript path. The historical path `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt` was reported absent; the current reproduction transcript is `/tmp/1798807459466-copilot-tool-output-2581-168e4c39-0f18-4e6b-a1e8-256bd0b6f428.txt`. The current transcript's size and SHA-256 are Project Owner-reported, and its bytes have not been independently acquired or re-hashed. It is not the historical original and does not satisfy AC-02. The reproduction report has received a comment-only internal consistency review from the connected PR-author identity (PASS WITH RECORDED LIMITATIONS); this does not satisfy the independent-review gate. External Independent Review and Project Owner disposition remain pending.
 
 No PR #23 lifecycle change, source/test/fixture/workflow change, CI dispatch, parser/runtime/UI execution, TEC-04 final acceptance, Workstream A / ORA acceptance or release authorization is made by this record.
 
@@ -198,3 +198,15 @@ The MATCH result establishes byte-level consistency with the previously reported
 **AC-02 remains NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE.** The current reproduction scanner transcript metadata recorded in §10 is not the historical original transcript. The historical original JSON and transcript bytes have not been acquired with the required provenance and custody.
 
 This verification record does not change the scope or acceptance boundaries of the Commission. CI, parser/runtime, UI/in-game, TEC-04 final acceptance, Workstream A / ORA acceptance and release remain outside the result established here.
+
+
+## 12. Documentation Correction Pass — Round 4 — 2027-01-01
+
+This section records the documentation corrections authorized by the Project Owner after the AI-assisted independent technical review of PR #31 at head `8d5fd35a0ca52d2c511b5877f1939cf8a00dee10`.
+
+- Commission header now distinguishes approval to establish the Commission from the separately granted limited execution authorization.
+- Section 8 records that limited execution authorization was granted on 2027-01-01 and preserves its bounded scope.
+- Section 10 distinguishes the unavailable historical transcript path from the separately reported current reproduction transcript path. No identity or custody equivalence is asserted.
+- No execution evidence, historical artifact, test result, source file, test file, workflow, PR lifecycle state or acceptance decision was changed by this documentation pass.
+
+**Round 4 scope:** documentation-only correction. **TEC-04 final acceptance:** NOT GRANTED.
