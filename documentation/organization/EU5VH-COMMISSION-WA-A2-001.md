@@ -2,9 +2,9 @@
 
 - **Commission ID:** EU5VH-COMMISSION-WA-A2-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval pending)
+- **Commission authority:** Project Owner
 - **Parent Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Criterion:** TEC-02 (key-level inventory and drift)
@@ -95,7 +95,7 @@ Implementation must occur on a dedicated branch from a verified `main` baseline 
 
 ## 8. Authorization boundary
 
-**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.**
+**Current status: APPROVED — COMMISSIONED.**
 
 No code, helper script, schema validator, fixture or regression test is authorized for implementation by this draft. No inventory or source/target comparison is authorized under A2 before explicit Project Owner approval.
 
@@ -103,4 +103,11 @@ A2 approval would authorize only the tooling scope stated above. It would not it
 
 ---
 
-**End of Draft Commission**
+**End of Approved Commission**
+
+
+## 9. Project Owner approval and execution controls
+
+**Decision:** APPROVED — COMMISSIONED by the Project Owner on 2027-01-01.
+
+This approval authorizes the design, implementation and isolated testing scope in this Commission. Work must proceed on a dedicated branch and through a scoped pull request; no direct changes to `main`. Any expansion into localization content, source baselines, production data, runtime/game integration or excluded areas requires a separate Project Owner decision. Completion of A2 does not itself establish TEC-02 PASS or final Workstream A acceptance.

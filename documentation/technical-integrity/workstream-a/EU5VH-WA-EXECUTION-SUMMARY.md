@@ -122,9 +122,20 @@ The historical Execution Verification remains tied to `81cf1c005be87372d7b39770c
 - TEC-02 file-level inventory execution and concrete report validation remain pending.
 - TEC-02 key-level tooling remains NOT IMPLEMENTED and requires a separately approved Commission.
 - TEC-04 CI, parser/runtime and UI/in-game evidence remain NOT VERIFIED / NOT ESTABLISHED.
-- Three proposed follow-on Commissions are prepared separately as DRAFT — PENDING PROJECT OWNER APPROVAL:
+- Three follow-on Commissions A1–A3 were approved and commissioned by the Project Owner on 2027-01-01. Their execution gates remain:
   - A1 — TEC-02 File-level Inventory Execution.
   - A2 — TEC-02 Key-level Inventory and Drift Tooling.
   - A3 — TEC-04 CI, Parser/Runtime and UI Verification.
-- No A1/A2/A3 execution is authorized by the preparation of those draft documents. No file inventory commands are run and no new executable code or tests are implemented under this documentation correction.
+- A1 inventory execution remains blocked pending explicit approval of immutable snapshot refs, repository provenance, path mapping, execution mode and output locations. A2 tooling implementation is authorized within its bounded scope on a dedicated branch and PR. A3 verification is authorized within its bounded scope, but test execution requires a recorded verification plan identifying exact SHA, commands, layers, environment and expected evidence. No localization edits, release, residual-risk acceptance or final Workstream A acceptance is authorized.
 - Final Workstream A acceptance and all ORA criterion dispositions remain reserved to the Project Owner.
+
+
+## 9. Follow-on Commission approval — 2027-01-01
+
+Project Owner approved and commissioned the following documents:
+
+- `EU5VH-COMMISSION-WA-A1-001` — TEC-02 File-level Inventory Execution.
+- `EU5VH-COMMISSION-WA-A2-001` — TEC-02 Key-level Inventory and Drift Tooling.
+- `EU5VH-COMMISSION-WA-A3-001` — TEC-04 CI, Parser/Runtime and UI Verification.
+
+Approval is subject to each Commission's scope and controls. A1 inventory execution is gated on explicit approval of all immutable snapshot and repository inputs. A2 implementation must use a dedicated branch and PR. A3 test execution requires a recorded verification plan before any test command or runtime/UI test. These approvals do not close TEC-02 or TEC-04, accept residual risks, authorize localization production/release, or constitute final Workstream A acceptance.
