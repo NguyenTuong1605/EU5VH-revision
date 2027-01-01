@@ -2740,10 +2740,10 @@
  CANCEL_ALL_CONQUISTADOR_COMMISSIONS_DESC: "Cancel all commissioned [conquistadors|e] that are still preparing"
  NO_CONQUISTADOR_COMMISSIONS_TO_CANCEL: "No commissioned [conquistadors|e] are preparing"
 
- create_building_subject: "Tạo chủ đề Tòa nhà"
+ create_building_subject: "Tạo thuộc quốc dạng công trình"
  create_building_subject_desc: "Điều này sẽ tạo ra một [subject|e] mới ở một trong các tỉnh của chúng tôi."
 
- create_province_subject: "Tạo chủ đề"
+ create_province_subject: "Tạo thuộc quốc"
  create_province_subject_desc: "Điều này sẽ tạo ra một [subject|e] mới ở nước ngoài để kiểm soát [buildings|e] của chúng ta ở đó."
  create_province_subject_union_tt: "Is either in no [union|e], or is the [ShowSpecialStatusName('senior_partner')] of the union if there can be any"
 
