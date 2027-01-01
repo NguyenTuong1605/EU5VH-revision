@@ -2,16 +2,17 @@
 
 - Document ID: EU5VH-ROP-001
 - Version: 0.2
-- Status: DRAFT — Pending Review
+- Status: APPROVED
 - Owner: Project Owner
 - Applies to: NguyenTuong1605/EU5VH-revision
 - Parent decision: EU5VH-DEC-GOV-002
 - Development Commission: EU5VH-COMMISSION-GOV-002
 - Review Correction Commission: EU5VH-COMMISSION-GOV-003
+- Approval decision: EU5VH-DEC-GOV-003
 - Related organizational baseline: EU5VH-ORG-001 through EU5VH-ORG-005 v0.2
 - Last updated: 2027-01-01
 
-> This is a repository-level policy proposal. It is not authoritative until explicitly approved by the Project Owner and does not authorize work beyond an active Commission.
+This approved policy governs repository-level practices for the repository identified above. It does not authorize work beyond an active Commission.
 
 ## 1. Purpose and boundary
 
@@ -220,7 +221,7 @@ These items require separate evidence and Project Owner decisions. No technical 
 | End-to-end organizational workflow | EU5VH-ORG-003 |
 | Decision rights, approval, Commission, acceptance, release | EU5VH-ORG-004 |
 | Operational readiness criteria | EU5VH-ORG-005 |
-| Repository/GitHub operating practices | EU5VH-ROP-001 (this proposal; pending approval) |
+| Repository/GitHub operating practices | EU5VH-ROP-001 v0.2 (APPROVED) |
 | Localization data model and lifecycle | Applicable approved DATA specification |
 | Technical syntax/token integrity | Applicable approved technical-integrity specification |
 | Terminology governance | Applicable approved glossary/terminology policy |
@@ -232,4 +233,4 @@ In case of overlap, this policy does not override organizational authority or da
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2027-01-01 | DRAFT — Superseded Draft | Initial repository-level policy proposal under EU5VH-COMMISSION-GOV-002. |
-| 0.2 | 2027-01-01 | DRAFT — Pending Review | Project Owner Review Correction Pass: clarified Commission authority, policy/enforcement distinction, and document conflict handling under EU5VH-COMMISSION-GOV-003. |
+| 0.2 | 2027-01-01 | APPROVED | Project Owner approved v0.2 under EU5VH-DEC-GOV-003 after the bounded correction pass under EU5VH-COMMISSION-GOV-003. |
