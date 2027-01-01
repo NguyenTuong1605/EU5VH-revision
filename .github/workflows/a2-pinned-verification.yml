@@ -160,7 +160,7 @@ jobs:
               subprocess.run(["git", "-C", str(repo), "config", "user.name", "EU5VH Verification Runner"], check=True)
               file_path = repo / relative_path
               file_path.parent.mkdir(parents=True, exist_ok=True)
-              file_path.write_bytes(b"\\xef\\xbb\\xbf l_english:\\n" + value.encode("utf-8") + b"\\n")
+              file_path.write_bytes(b"\xef\xbb\xbf l_english:\n" + value.encode("utf-8") + b"\n")
               subprocess.run(["git", "-C", str(repo), "add", relative_path], check=True)
               subprocess.run(["git", "-C", str(repo), "commit", "-qm", "synthetic fixture"], check=True)
               commit = subprocess.check_output(["git", "-C", str(repo), "rev-parse", "HEAD"], text=True).strip()
@@ -169,7 +169,7 @@ jobs:
           with tempfile.TemporaryDirectory(prefix="eu5vh-a2-schema-") as temp:
               base = Path(temp)
               old_repo, old_sha = make_repo(base / "old", "source/sample.yml", 'SAMPLE:0 "old"')
-              new_repo, new_sha = make_repo(base / "new", "source/sample.yml", 'SAMPLE:0 "new"\\nADDED:0 "added"')
+              new_repo, new_sha = make_repo(base / "new", "source/sample.yml", 'SAMPLE:0 "new"\nADDED:0 "added"')
               target_repo, target_sha = make_repo(base / "target", "source/sample_vi.yml", 'SAMPLE:0 "ban dau"')
 
               def inventory(name: str, repo: Path, sha: str) -> Path:
