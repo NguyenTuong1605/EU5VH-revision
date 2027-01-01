@@ -18,9 +18,10 @@
     "target_key_missing",
     "target_key_extra",
     "target_version_marker_mismatch",
-    "target_unmapped_extra_files",
     "counts",
-    "limitations"
+    "limitations",
+    "target_file_missing",
+    "target_file_extra"
   ],
   "properties": {
     "schema": {
@@ -86,12 +87,6 @@
     "target_version_marker_mismatch": {
       "type": "array"
     },
-    "target_unmapped_extra_files": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
     "counts": {
       "type": "object",
       "required": [
@@ -131,6 +126,15 @@
       "additionalProperties": false
     },
     "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_file_missing": {
+      "type": "array"
+    },
+    "target_file_extra": {
       "type": "array",
       "items": {
         "type": "string"
