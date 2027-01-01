@@ -22,7 +22,7 @@ This report distinguishes:
 - scanner manifest identity, which identifies a distinct source snapshot and must not be conflated with the pinned test checkout;
 - lexical metrics, which do not establish EU5 game parser/runtime correctness.
 
-**Overall:** The three-command execution outcomes are recorded as Project Owner-reported observations, but the complete primary transcript bytes have not been acquired and independently inspected. Accordingly, AC-04 is **NOT VERIFIED / BLOCKED**; this report does not establish an independently verified reproduction PASS. Commission AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**. External Independent Review and Project Owner disposition remain pending. TEC-04 final acceptance is not granted.
+**Overall:** The three-command execution outcomes are recorded as Project Owner-reported observations, but the complete primary transcript bytes have not been acquired and independently inspected. Accordingly, AC-04 is **NOT VERIFIED / BLOCKED**; this report does not establish an independently verified reproduction PASS. Commission AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**. AC-10 is **WAIVED BY PROJECT OWNER** under the decision recorded in §12; AC-11 remains pending separate Project Owner disposition. TEC-04 final acceptance is not granted.
 
 ## 2. Authorization and scope
 
@@ -205,8 +205,8 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 
 ## 9. Required next decisions
 
-1. External Independent Review of this report and its evidence boundaries. The comment-only review by the connected PR-author identity is an internal consistency check and does not satisfy the independent-review gate.
-2. Project Owner disposition after review.
+1. AC-10 External Independent Review is waived by the Project Owner decision recorded in §12; no independent-review submission is claimed or implied.
+2. AC-11 remains subject to a separate Project Owner disposition.
 3. If historical artifact custody is still required to meet AC-02, provide the original historical JSON and transcript bytes through an approved transfer path with size, SHA-256 and custody metadata. A fresh reproduction cannot satisfy AC-02.
 4. Do not investigate or classify the two lexical closing-bracket findings as game syntax errors without a separately authorized, source-line-specific review or parser/runtime protocol.
 
@@ -215,8 +215,8 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 **Reproduction:** OWNER-REPORTED COMPLETE — 3/3 COMMAND OUTCOMES REPORTED; AC-04 NOT VERIFIED / BLOCKED  
 **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE  
 **Internal consistency review:** COMMENT-ONLY REVIEW BY PR-AUTHOR IDENTITY; DOES NOT SATISFY AC-10  
-**External Independent Review:** PENDING  
-**Project Owner disposition:** PENDING  
+**External Independent Review (AC-10):** WAIVED BY PROJECT OWNER  
+**AC-11 Project Owner disposition:** PENDING  
 **TEC-04 final acceptance:** NOT GRANTED
 
 
