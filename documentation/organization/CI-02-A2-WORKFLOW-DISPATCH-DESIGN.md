@@ -41,9 +41,9 @@
 
 ## 4. Legacy runner-branch copy
 
-The historical runner-branch workflow remains isolated to `verification/a2-actions-runner` and its existing path-filtered `push` trigger. The new canonical workflow on `main` is manual-dispatch-only and is guarded to require `main` as its workflow-definition ref. Thus the new manual dispatch does not invoke the legacy push trigger.
+The historical runner-branch workflow copy is being retired through a separate PR targeting `verification/a2-actions-runner`. This avoids retaining two active workflow definitions at the same path with different trigger contracts. The canonical workflow is added to `main` through the main implementation PR and is manual-dispatch-only, guarded to require `main` as its workflow-definition ref.
 
-The legacy copy is not to be edited as part of this implementation PR. Its historical run and artifact attribution remain unchanged. If the Project Owner requires physical retirement of the legacy copy, that must be handled as a separately reviewed change against the runner branch; no direct branch mutation is authorized here.
+The retirement PR deletes only the legacy workflow definition. It does not delete, rewrite or relabel the historical workflow run, logs or artifact. Both PRs remain independently reviewable; neither is merged by this implementation step.
 
 ## 5. Target and evidence boundary
 
@@ -65,7 +65,7 @@ The connected GitHub tools available during implementation expose workflow-run l
 - [ ] Exact SHA checkout and post-checkout equality assertion verified.
 - [ ] Workflow-definition SHA distinguished from tested SHA.
 - [ ] Read-only permissions and no privileged triggers verified.
-- [ ] Legacy runner-branch trigger isolation reviewed.
+- [ ] Legacy runner-branch workflow copy retired through its separate PR; historical run and artifact remain intact.
 - [ ] Existing verification commands and fixture semantics compared against the historical workflow.
 - [ ] Fresh run for the exact target SHA collected, or concrete dispatch blocker recorded.
 - [ ] Logs, exit codes, artifact identity and SHA-256 recorded.
