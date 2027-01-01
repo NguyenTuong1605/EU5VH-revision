@@ -182,7 +182,7 @@ def build_inventory(repo: Path, repo_url: str, commit: str, root: str) -> dict[s
             "stats": stats,
             "records": records,
         })
-    return {
+    result = {
         "schema": INVENTORY_SCHEMA,
         "tool_version": TOOL_VERSION,
         "repository_url": repo_url,
@@ -195,38 +195,69 @@ def build_inventory(repo: Path, repo_url: str, commit: str, root: str) -> dict[s
     }
 
 
+def validate_inventory(data: dict[str, Any]) -> None:
+    if not isinstance(data, dict) or data.get("schema") != INVENTORY_SCHEMA:
+        raise InventoryError("unsupported inventory schema")
+    if not isinstance(data.get("repository_url"), str) or not data["repository_url"]:
+        raise InventoryError("inventory repository_url is required")
+    if not isinstance(data.get("repository_root"), str) or not data["repository_root"]:
+        raise InventoryError("inventory repository_root is required")
+    snapshot = data.get("snapshot")
+    if not isinstance(snapshot, dict):
+        raise InventoryError("inventory snapshot is missing")
+    for identity in ("commit_sha", "tree_sha"):
+        if not HEX40_RE.fullmatch(str(snapshot.get(identity, ""))):
+            raise InventoryError(f"invalid inventory snapshot {identity}")
+    files = data.get("files")
+    if not isinstance(files, list) or data.get("file_count") != len(files):
+        raise InventoryError("inventory file_count/files mismatch")
+    seen_paths: set[str] = set()
+    seen_occurrences: set[str] = set()
+    record_total = 0
+    for file_item in files:
+        if not isinstance(file_item, dict) or not isinstance(file_item.get("path"), str):
+            raise InventoryError("invalid inventory file row")
+        path_value = file_item["path"]
+        if path_value in seen_paths:
+            raise InventoryError(f"duplicate inventory path: {path_value}")
+        seen_paths.add(path_value)
+        if not HEX40_RE.fullmatch(str(file_item.get("blob_sha", ""))):
+            raise InventoryError(f"invalid blob SHA for {path_value}")
+        records = file_item.get("records")
+        if not isinstance(records, list):
+            raise InventoryError(f"invalid records list for {path_value}")
+        per_key: Counter[str] = Counter()
+        for record in records:
+            if not isinstance(record, dict) or not isinstance(record.get("key"), str) or not record["key"]:
+                raise InventoryError(f"invalid occurrence record in {path_value}")
+            occurrence_id = record.get("occurrence_id")
+            if not isinstance(occurrence_id, str) or not re.fullmatch(r"[0-9a-f]{64}", occurrence_id) or occurrence_id in seen_occurrences:
+                raise InventoryError(f"invalid or duplicate occurrence_id in {path_value}")
+            seen_occurrences.add(occurrence_id)
+            per_key[record["key"]] += 1
+            if record.get("occurrence") != per_key[record["key"]]:
+                raise InventoryError(f"non-sequential occurrence ordinal for {record['key']} in {path_value}")
+            if not isinstance(record.get("start_line"), int) or not isinstance(record.get("end_line"), int) or record["start_line"] < 1 or record["end_line"] < record["start_line"]:
+                raise InventoryError(f"invalid line range for {record['key']} in {path_value}")
+            if record.get("version_marker") is not None and not isinstance(record.get("version_marker"), str):
+                raise InventoryError(f"invalid version marker for {record['key']} in {path_value}")
+            raw_value = record.get("raw_value")
+            if not isinstance(raw_value, str):
+                raise InventoryError(f"raw_value is missing for {record['key']} in {path_value}")
+            digest = hashlib.sha256(raw_value.encode("utf-8")).hexdigest()
+            if record.get("value_sha256") != digest:
+                raise InventoryError(f"value digest mismatch for {record['key']} in {path_value}")
+        record_total += len(records)
+    if data.get("record_count") != record_total:
+        raise InventoryError("inventory record_count mismatch")
+
+
 def load_inventory(path: Path) -> dict[str, Any]:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
         raise InventoryError(f"cannot read inventory {path}: {exc}") from exc
-    if not isinstance(data, dict) or data.get("schema") != INVENTORY_SCHEMA:
-        raise InventoryError(f"unsupported inventory schema: {path}")
-    files = data.get("files")
-    if not isinstance(files, list) or data.get("file_count") != len(files):
-        raise InventoryError(f"invalid file_count/files in inventory: {path}")
-    seen_paths = set()
-    actual_records = 0
-    for file_item in files:
-        if not isinstance(file_item, dict) or not isinstance(file_item.get("path"), str):
-            raise InventoryError(f"invalid file row in inventory: {path}")
-        if file_item["path"] in seen_paths:
-            raise InventoryError(f"duplicate file path in inventory: {file_item['path']}")
-        seen_paths.add(file_item["path"])
-        records = file_item.get("records")
-        if not isinstance(records, list):
-            raise InventoryError(f"invalid records list for {file_item['path']}")
-        actual_records += len(records)
-        for record in records:
-            if not isinstance(record, dict) or not isinstance(record.get("key"), str):
-                raise InventoryError(f"invalid key occurrence in {file_item['path']}")
-            if record.get("version_marker") is not None and not isinstance(record.get("version_marker"), str):
-                raise InventoryError(f"invalid version marker in {file_item['path']}")
-    if data.get("record_count") != actual_records:
-        raise InventoryError(f"record_count mismatch in inventory: {path}")
-    snapshot = data.get("snapshot")
-    if not isinstance(snapshot, dict) or not HEX40_RE.fullmatch(str(snapshot.get("commit_sha", ""))) or not HEX40_RE.fullmatch(str(snapshot.get("tree_sha", ""))):
-        raise InventoryError(f"invalid snapshot provenance in inventory: {path}")
+    validate_inventory(data)
     return data
 
 
@@ -363,7 +394,7 @@ def validate_report(report: dict[str, Any]) -> None:
         if not HEX40_RE.fullmatch(str(snapshot.get("commit_sha", ""))) or not HEX40_RE.fullmatch(str(snapshot.get("tree_sha", ""))):
             raise InventoryError(f"invalid {name} snapshot identity")
     path_map = report.get("path_map")
-    if not isinstance(path_map, dict) or len(path_map.values()) != len(set(path_map.values())):
+    if not isinstance(path_map, dict) or any(not isinstance(key, str) or not isinstance(value, str) or not value for key, value in path_map.items()) or len(path_map.values()) != len(set(path_map.values())):
         raise InventoryError("report path_map is invalid or many-to-one")
     counts = report.get("counts")
     if not isinstance(counts, dict) or any(not isinstance(value, int) or value < 0 for value in counts.values()):
