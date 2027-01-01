@@ -2,9 +2,10 @@
 
 - **Commission ID:** EU5VH-COMMISSION-WA-A2-INTEGRATION-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval pending)
+- **Approval date:** 2027-01-01
+- **Commission authority:** Project Owner (formally approved; authorization comment #8278474809)
 - **Parent Commission:** EU5VH-COMMISSION-WA-A2-READINESS-001 v0.1
 - **Related Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Workstream:** A — Technical Readiness
@@ -159,19 +160,24 @@ It does **not**:
 
 After integration and review, a separate Project Owner decision is required for PR #22 readiness or any subsequent action.
 
-## 10. Authorization record
+## 10. Authorization and execution record
 
-**Project Owner decision:** PENDING  
-**Decision date:** PENDING  
+**Project Owner decision:** APPROVED — COMMISSIONED  
+**Decision date:** 2027-01-01  
 **Authority:** Project Owner  
-**Execution status:** NOT AUTHORIZED — DRAFT ONLY
+**Authorization evidence:** PR #28 comment #8278474809  
+**Execution status:** COMPLETED WITH RECORDED LIMITATIONS; submitted for Independent Review and separate Project Owner disposition.
 
-No integration, conflict resolution, branch update, CI dispatch or PR metadata update is authorized by this draft.
+The bounded integration was executed under this Commission. The verified merge commit is `4c9503bae1d4d1408aeefadeb543fc61ffddeb92`, with parent 1 `9f8cac5f5312be0e10f6b57012c178cc623e3d92` and parent 2 `d5fd10b525fc3c7fa110ebb1fc42244abc6c2422`. The reconciled Execution Summary is v0.8. The later Section 10 provenance correction was committed as `d0b717f7da1bcfb8240bcf990ea1c6cfe1b0b429`.
+
+Exact-SHA CI dispatch against the merge commit was blocked by GitHub HTTP 403. No workflow run, tested SHA or artifact is claimed for that target; AC-08 remains NOT RUN / BLOCKED. Independent Review Round 2 (`PASS WITH RECORDED LIMITATIONS`) was accepted by the Project Owner, and this bounded Documentation Closure Pass is authorized separately.
+
+This execution record does not authorize PR #22 Ready/merge, final TEC-02 acceptance, A1 production inventory, Workstream A/ORA acceptance or release.
 
 ---
 
-**Commission status:** DRAFT — PENDING PROJECT OWNER APPROVAL  
-**PR #22 implementation-branch modification:** NOT AUTHORIZED  
+**Commission status:** APPROVED — COMMISSIONED; EXECUTION DOCUMENTATION CLOSED WITH RECORDED LIMITATIONS  
+**PR #22:** OPEN / DRAFT / NOT MERGED  
 **PR #22 Ready / merge:** NOT AUTHORIZED  
 **TEC-02 final acceptance:** NOT GRANTED  
 **A1 production inventory:** NOT AUTHORIZED  
