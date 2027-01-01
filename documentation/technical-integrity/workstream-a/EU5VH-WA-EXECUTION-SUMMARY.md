@@ -1,7 +1,7 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.6
+- **Version:** 0.7
 - **Status:** DRAFT — POST-MERGE SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
@@ -134,7 +134,7 @@ The historical Execution Verification remains tied to `81cf1c005be87372d7b39770c
 
 This section supersedes the A2 draft-status and authorization statements in the historical preparation summary above. It does not rewrite or erase the historical Workstream A execution evidence or its original SHA attribution.
 
-- **A2 Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1 — APPROVED / COMMISSIONED by the Project Owner. The Commission authorizes only the bounded key-level inventory and drift tooling scope stated in that document.
+- **A2 Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1 — DRAFT / PENDING PROJECT OWNER APPROVAL. No separate Commission approval is established by the candidate-acceptance decision.
 - **Implementation candidate:** APPROVED by the Project Owner with the recorded CLI coverage limitation, under Decision Record EU5VH-DEC-WA-A2-001 and PR comment 8276470728.
 - **Independent Review:** Round 3 completed; documentation synchronization verified PASS with the CLI coverage limitation recorded (PR comment 8276395864).
 - **PR #22:** Open / Draft at the time of this synchronization. No merge or Draft-to-Ready transition is authorized by the candidate approval.
@@ -143,4 +143,6 @@ This section supersedes the A2 draft-status and authorization statements in the 
 - **TEC-02 disposition:** Final criterion acceptance remains OPEN / reserved to the Project Owner. The bounded lexer profile, lack of representative full-corpus execution, and other limitations in the Implementation Record remain applicable.
 - **A1/A3:** This synchronization makes no change to A1 or A3 Commission scope or approval status. Their respective Commission records remain the controlling records.
 
-The A2 candidate approval is not TEC-02 PASS, final Workstream A acceptance, ORA disposition change, merge authorization, or release authorization.
+The A2 candidate approval is not Commission authorization, TEC-02 PASS, final Workstream A acceptance, ORA disposition change, merge authorization, or release authorization.
+
+**Governance clarification:** The prior synchronization text incorrectly described A2 as APPROVED / COMMISSIONED. That status was not supported by a separate explicit Commission approval and is corrected by this v0.7 record. The candidate-level Project Owner decision remains valid and unchanged.
