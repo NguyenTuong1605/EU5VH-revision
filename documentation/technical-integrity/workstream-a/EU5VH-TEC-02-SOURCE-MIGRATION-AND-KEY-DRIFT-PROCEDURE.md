@@ -1,7 +1,7 @@
 # EU5VH-TEC-02 — Source Migration and Key Drift Procedure
 
 - **Document ID:** EU5VH-TEC-02
-- **Version:** 0.2
+- **Version:** 0.3
 - **Status:** DRAFT — PARTIALLY SPECIFIED; KEY-LEVEL AUTOMATION BLOCKED
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
@@ -50,12 +50,12 @@ git cat-file -e "${OLD_SOURCE_REF}^{commit}"
 git cat-file -e "${NEW_SOURCE_REF}^{commit}"
 git cat-file -e "${TARGET_REF}^{commit}"
 
-printf 'old_commit=%s\n' "$(git rev-parse "${OLD_SOURCE_REF}^{commit}")"
-printf 'old_tree=%s\n' "$(git rev-parse "${OLD_SOURCE_REF}^{tree}")"
-printf 'new_commit=%s\n' "$(git rev-parse "${NEW_SOURCE_REF}^{commit}")"
-printf 'new_tree=%s\n' "$(git rev-parse "${NEW_SOURCE_REF}^{tree}")"
-printf 'target_commit=%s\n' "$(git rev-parse "${TARGET_REF}^{commit}")"
-printf 'target_tree=%s\n' "$(git rev-parse "${TARGET_REF}^{tree}")"
+printf 'old_commit=%s\\n' "$(git rev-parse "${OLD_SOURCE_REF}^{commit}")"
+printf 'old_tree=%s\\n' "$(git rev-parse "${OLD_SOURCE_REF}^{tree}")"
+printf 'new_commit=%s\\n' "$(git rev-parse "${NEW_SOURCE_REF}^{commit}")"
+printf 'new_tree=%s\\n' "$(git rev-parse "${NEW_SOURCE_REF}^{tree}")"
+printf 'target_commit=%s\\n' "$(git rev-parse "${TARGET_REF}^{commit}")"
+printf 'target_tree=%s\\n' "$(git rev-parse "${TARGET_REF}^{tree}")"
 
 git ls-tree -r -l --full-tree "${OLD_SOURCE_REF}" -- "${SOURCE_ROOT}" > old-source-files.txt
 git ls-tree -r -l --full-tree "${NEW_SOURCE_REF}" -- "${SOURCE_ROOT}" > new-source-files.txt
@@ -81,6 +81,12 @@ python3 tests/scan_grammar_evidence_v0_1.py
 ```
 
 This verifies the pinned manifest/source snapshot against the repository working tree. It is not a substitute for the old/new/target comparison above.
+
+### 3.1 Execution evidence distinction — 2027-01-01
+
+The Execution Verification published in PR #18 at repository HEAD `81cf1c005be87372d7b39770c54dc9d650b5ad69` includes a successful run of the pinned grammar scanner and verification of 584/584 manifest paths, sizes and Git blob identities. That run validates the pinned source-manifest/scanner layer only.
+
+It does **not** execute the Git file-inventory extraction commands in this section, produce the old/new/target inventory artifacts, or validate the file-level report schema. Accordingly, file-level procedure execution remains **NOT EXECUTED / NOT VERIFIED**. The scanner result must not be used to close this evidence gap.
 
 ## 4. File-level classification
 
@@ -243,7 +249,7 @@ This procedure does not:
 
 ## 9. TEC-02 completion status
 
-**File-level inventory:** procedure specified with reproducible Git commands and a machine-readable report contract; execution evidence is required for validation.
+**File-level inventory:** procedure specified with reproducible Git commands and a machine-readable report contract. The separate pinned scanner execution passed, but it did not execute these inventory commands; procedure execution evidence remains pending.
 
 **Key-level migration and localization drift:** NOT IMPLEMENTED and NOT VALIDATED. A separate Commission is required before adding the missing read-only utility and tests.
 
