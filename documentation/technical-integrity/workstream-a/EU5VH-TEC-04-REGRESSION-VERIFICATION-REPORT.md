@@ -1,132 +1,136 @@
 # EU5VH-TEC-04 — Regression Verification Report
 
 - **Document ID:** EU5VH-TEC-04
-- **Version:** 0.2
-- **Status:** DRAFT — HISTORICAL EXECUTION CLAIMS RECORDED; POST-CORRECTION RUN NOT VERIFIED
+- **Version:** 0.3
+- **Status:** DRAFT — EXECUTION VERIFIED AT PINNED SHA; RUNTIME AND CI EVIDENCE NOT ESTABLISHED
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Criteria:** TEC-04
 - **Owner:** Project Owner
 - **Prepared by:** AI Localization Partner
 - **Original test baseline SHA:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
-- **Correction-pass commit containing this revision:** not yet established at authoring time
-- **Post-correction test SHA:** **NOT RUN / NOT VERIFIED**
+- **Execution Verification SHA:** `81cf1c005be87372d7b39770c54dc9d650b5ad69`
 - **Report date:** 2027-01-01
 
 ## 1. Evidence boundary
 
-This report distinguishes execution claims present in the original PR #18 submission from verification performed during the current correction pass.
+This report distinguishes (a) historical test claims from the original PR #18 submission, (b) the subsequent Execution Verification performed at a pinned commit and published in PR #18, and (c) validation layers that remain outside the available evidence.
 
-The original PR submission records a test run against repository commit `edc8de61c1ee2120871a1442aed48a4c84aa814e`. It also states that the same three commands were rerun after the original four documentation files were added, but it does not identify the exact post-documentation repository HEAD SHA or provide an independently accessible execution transcript tied to that SHA.
+The Execution Verification was performed at exact repository HEAD `81cf1c005be87372d7b39770c54dc9d650b5ad69`. The published record identifies a clean detached checkout before and after testing, Python 3.14.2, all three exact commands, complete stdout/stderr transcripts, and numeric exit codes. The evidence was published in nine consecutive PR comments beginning with comment `8274314962` and ending with comment `8274318268`. The scanner stdout is split across seven consecutive comments.
 
-The current correction pass has been performed through GitHub repository file operations. No shell, local repository checkout, or Python execution environment for this repository was available to this reviewer. Consequently, no tests have been executed by this reviewer against the correction-pass commit, and no post-correction test SHA can truthfully be supplied.
+The transcript and JSON output remain temporary files in the execution environment and were not committed to the repository. Their complete textual contents were published in the PR comments. The publication did not rerun tests or modify repository files.
 
-The historical result claims below are therefore retained as claims from the submitted report, not upgraded to independently verified results.
+## 2. Execution environment and checkout identity
 
-## 2. Original submitted environment and baseline
+| Field | Recorded value |
+|---|---|
+| Repository | `NguyenTuong1605/EU5VH-revision` |
+| Branch/checkout | Detached checkout at the required exact SHA |
+| Tested HEAD | `81cf1c005be87372d7b39770c54dc9d650b5ad69` |
+| OS/kernel | `Linux 6.8.0-1073-azure x86_64` |
+| Python | `3.14.2` |
+| `git status --porcelain=v1` before tests | Empty output — clean |
+| `git status --porcelain=v1` after tests | Empty output — clean |
+| Tracked repository files changed by execution | None |
 
-The original submission records:
+The recorded identity command returned the required SHA. No commit was created by the test execution or evidence-publication step.
 
-- Python: `3.14.2`
-- OS: `Linux 6.8.0-1073-azure x86_64`
-- Repository: `NguyenTuong1605/EU5VH-revision`
-- Branch: `corrective/workstream-a-technical-readiness`
-- Initial tested HEAD: `edc8de61c1ee2120871a1442aed48a4c84aa814e`
-- Working tree at that initial HEAD: reported clean
+## 3. Execution results
 
-These environment details are not independently reproduced in this correction pass.
+### 3.1 Correction Pass suite
 
-## 3. Original submitted commands and reported results
+Exact command:
 
-The original PR #18 report states that the following commands were executed:
+```text
+python3 tests/test_correction_pass.py --json-out /tmp/eu5vh-correction-pass-negative-results.json
+```
 
-```bash
-python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json
+- **Exit code:** `0`
+- **stdout:** empty
+- **stderr:** complete unittest transcript published in PR comment `8274314962`
+- **Result:** **PASS — 53 tests run, 53 passed, 0 failed**
+- **JSON output:** `/tmp/eu5vh-correction-pass-negative-results.json`
+
+### 3.2 Corpus validation
+
+Exact command:
+
+```text
 python3 tests/validate_corpus_v0_2.py
+```
+
+- **Exit code:** `0`
+- **stdout:** complete validator output published in PR comment `8274314962`
+- **stderr:** empty
+- **Result:** **PASS**
+- **Fixture counts:** 49 total; 41 executable; 8 evidence-only
+- **Retained v0.1 baseline:** 21/21 fixture objects unchanged
+- **Important layer boundary:** validator reports `TOOL_BEHAVIOR_TEST: NOT_RUN`; it validates corpus structure and fixture assertions but does not itself execute the separate tool-behavior test suite.
+
+### 3.3 Pinned grammar scanner and manifest verification
+
+Exact command:
+
+```text
 python3 tests/scan_grammar_evidence_v0_1.py
 ```
 
-| Command | Result reported in original submission | Current verification status |
-|---|---|---|
-| `python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json` | Exit 0; 53/53 PASS | Historical claim; not rerun in this correction pass |
-| `python3 tests/validate_corpus_v0_2.py` | Exit 0; corpus validation PASS | Historical claim; not rerun in this correction pass |
-| `python3 tests/scan_grammar_evidence_v0_1.py` | Exit 0; 584/584 source files verified | Historical claim; not rerun in this correction pass |
+- **Exit code:** `0`
+- **stdout:** complete scanner JSON output published in PR comments `8274315361` through `8274317956` (seven consecutive chunks)
+- **stderr:** empty
+- **Result:** **PASS — 584/584 manifest paths, byte sizes and Git blob identities verified**
+- **Pinned source commit:** `f00d85d3c54c3f138d0034020319c7b53dc58815`
+- **Pinned source tree:** `e773aec22190b5e53a95ce136fb4d01e1f630e1b`
+- **Lexical survey:** 584 files; 22,075,727 bytes; 253,404 normal-key entries; 0 intra-file duplicate collisions; 0 cross-file duplicate collisions; 0 unclassified key lines; 2 unmatched closing brackets.
 
-The original report also claims a subsequent rerun after its initial documentation changes. Because the exact commit SHA and durable run transcript were omitted, that post-documentation rerun is **NOT independently verifiable** and must not be used as a pinned regression result.
+The scanner is a pinned manifest/source lexical-survey tool. It does not establish game parser/runtime correctness and does not perform arbitrary source/target key migration.
 
-## 4. Corpus evidence reported by the original submission
+## 4. Transcript and artifact integrity record
 
-The original report records:
+The execution record identifies these temporary artifacts:
 
-- 49 total fixtures;
-- 41 executable fixtures;
-- 8 evidence-only fixtures excluded from executable pass rates;
-- 21/21 retained v0.1 baseline fixture objects unchanged;
-- `CORPUS_VALIDATION: PASS`;
-- `TOOL_BEHAVIOR_TEST: NOT_RUN` by the corpus validator.
+- `/tmp/eu5vh-check1.stdout`
+- `/tmp/eu5vh-check1.stderr`
+- `/tmp/eu5vh-check2.stdout`
+- `/tmp/eu5vh-check2.stderr`
+- `/tmp/eu5vh-check3.stdout`
+- `/tmp/eu5vh-check3.stderr`
+- `/tmp/eu5vh-correction-pass-negative-results.json`
 
-These are reported results from the original submission. They do not establish that the corpus validator executes tool-behavior fixtures, and they have not been rerun during this correction pass.
+The published SHA-256 values are:
 
-## 5. Source evidence reported by the original submission
+| Artifact | SHA-256 |
+|---|---|
+| `eu5vh-check1.stdout` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `eu5vh-check1.stderr` | `eb649060809a7864119b0d86f07022cb0fdfd432a266cc1dba60439503464e61` |
+| `eu5vh-check2.stdout` | `b9cca671d06414feaadd20cfb99cd9233605d3f0794e360c13643eb4b5943b83` |
+| `eu5vh-check2.stderr` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `eu5vh-check3.stdout` | `49edda64870a83b2616decb853b2eadd9eb21d66cbc421913f012d073ff09e82` |
+| `eu5vh-check3.stderr` | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+| `eu5vh-correction-pass-negative-results.json` | `bdca04f599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac` |
 
-The original report records:
+These hashes and transcript contents are reported from the published execution record; the temporary files themselves are not stored in the repository. The complete transcript is accessible through the consecutive PR comments listed above.
 
-- manifest ID: `EU5VH-SOURCE-MANIFEST-001`;
-- source commit: `f00d85d3c54c3f138d0034020319c7b53dc58815`;
-- source tree SHA: `e773aec22190b5e53a95ce136fb4d01e1f630e1b`;
-- 584/584 files, byte sizes and Git blob SHA-1 identities verified;
-- total size: `22,075,727` bytes;
-- 253,404 normal-key entries;
-- 0 intra-file duplicate collisions;
-- 0 cross-file duplicate collisions;
-- 0 unclassified key lines;
-- 0 unmatched open brackets;
-- 2 unmatched close brackets.
+## 5. Historical claims versus pinned verification
 
-These remain claims attributed to the original scanner run. Scanner metrics are lexical source-survey evidence, not game-parser or runtime conformance evidence.
+The original submission reported a 53/53 correction-suite pass, corpus validation pass and 584/584 scanner verification against initial baseline `edc8de61c1ee2120871a1442aed48a4c84aa814e`. It also referred to a further rerun without recording its exact SHA. That historical post-documentation claim remains **NOT independently verifiable** and is not used as the basis for the pinned result in this report.
 
-## 6. Historical artifacts
+The later Execution Verification at `81cf1c005be87372d7b39770c54dc9d650b5ad69` is a separate, commit-identified run with a published transcript. It supersedes the earlier uncertainty for the three specified commands at that exact SHA; it does not retroactively identify the missing SHA of the historical rerun.
 
-The original report identifies these as historical artifacts:
+## 6. Test layers and limitations
 
-- `documentation/technical-integrity/evidence/eu5_localization_source_scan_f00d85d.json`;
-- `documentation/technical-integrity/EU5_LOCALIZATION_GRAMMAR_EVIDENCE.md`;
-- `documentation/technical-integrity/test_cases_v0.2.json`;
-- `documentation/technical-integrity/TEST_CORPUS_v0.2_PROPOSAL.md`.
-
-They provide baseline provenance and review context. They do not replace fresh execution against a pinned repository commit.
-
-## 7. Required post-correction verification
-
-A person with a local checkout and the repository's required source snapshot must perform the following after the correction-pass commit is available:
-
-```bash
-git rev-parse HEAD
-git status --porcelain=v1
-python3 --version
-python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json
-python3 tests/validate_corpus_v0_2.py
-python3 tests/scan_grammar_evidence_v0_1.py
-```
-
-Before execution, record the exact HEAD SHA and working-tree state. After execution, record each exit code, full relevant output, environment and artifact hashes. The report must identify the exact tested commit SHA; a branch name, base SHA or pre-change SHA is insufficient.
-
-The correction suite writes to `tests/correction_pass_negative_results.json`. Before preserving that generated output, confirm whether it is tracked and whether the command changes the working tree. Do not commit a changed historical evidence file as part of this documentation-only Commission.
-
-## 8. Test layers and limitations
-
-- The correction suite's 53 tests are distinct from corpus structural validation.
-- The corpus validator does not execute tool-behavior fixtures.
-- The scanner verifies a pinned source manifest and lexical survey; it does not validate arbitrary source-to-target key migration.
+- The correction suite is a separate 53-test execution layer.
+- Corpus validation covers 49 fixtures (41 executable, 8 evidence-only) and the retained v0.1 baseline; it reports `TOOL_BEHAVIOR_TEST: NOT_RUN`.
+- The scanner verifies the pinned source manifest and lexical source survey only.
+- The scanner reports two unmatched closing brackets. These are lexical findings and do not alone prove runtime parser failure.
 - No game executable/parser-runtime test is evidenced.
 - No localization UI, in-game integration, or runtime display test is evidenced.
-- The two unmatched closing brackets are lexical findings; they do not alone prove runtime parser failure.
-- GitHub CI status is a separate evidence layer and must be recorded as NOT VERIFIED when no check result or workflow run exists.
+- GitHub CI status/workflow evidence is **NOT VERIFIED**; the local command results are not CI results.
 
-## 9. Current disposition
+## 7. Current disposition
 
-**TEC-04 post-correction regression verification: NOT VERIFIED.**
+**Execution Verification for the three specified commands: PASS at exact SHA `81cf1c005be87372d7b39770c54dc9d650b5ad69`, based on the published execution transcript.**
 
-The original submission contains a reported 53/53 test run and reported corpus/scanner passes on the initial baseline. The exact SHA for the claimed rerun after the original documentation changes is absent. This correction pass has not run the tests and therefore cannot supply the exact post-correction SHA or certify a fresh pass.
+This is not a claim of full technical readiness. Runtime/parser/UI validation and CI evidence remain unestablished. TEC-02 key-level source/target drift remains outside this Commission and requires a separate Commission. The TEC-02 file-inventory procedure commands themselves were not executed by this test run.
 
 No result in this report authorizes source edits, localization production, integration, release, residual-risk acceptance, or a change to ORA dispositions.
