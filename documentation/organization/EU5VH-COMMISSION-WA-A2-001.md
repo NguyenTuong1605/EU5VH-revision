@@ -2,9 +2,9 @@
 
 - **Commission ID:** EU5VH-COMMISSION-WA-A2-001
 - **Version:** 0.1
-- **Status:** APPROVED — COMMISSIONED
+- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approved)
+- **Commission authority:** Project Owner (approval pending)
 - **Parent Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Criterion:** TEC-02 (key-level inventory and drift)
@@ -18,9 +18,9 @@ Design, implement and test a deterministic, read-only utility that extracts loca
 
 The tool is an evidence-generation utility. It is not a translation engine and must not modify localization content.
 
-## 2. Authorized scope
+## 2. Authorized scope — only after approval
 
-Under this approved Commission:
+Upon approval of this Commission:
 
 1. Inspect the existing repository grammar evidence, scanner, tests and relevant documentation before implementation.
 2. Produce a technical design describing accepted input forms, lexical grammar, parsing boundaries, error handling, output schema and deterministic comparison rules.
@@ -95,12 +95,12 @@ Implementation must occur on a dedicated branch from a verified `main` baseline 
 
 ## 8. Authorization boundary
 
-**Current status: APPROVED — COMMISSIONED.**
+**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.**
 
-The Project Owner approved this Commission. Execution is authorized only within Sections 2–7 and remains subject to the repository change controls and exclusions stated above.
+No new code, helper script, schema validator, fixture or regression test is authorized for implementation by this draft. The A2 implementation candidate has subsequently been accepted by the Project Owner under EU5VH-DEC-WA-A2-001; that candidate-level disposition does not, by itself, establish prior or separate Commission authorization.
 
-This Commission does not authorize a production inventory run under A1, localization edits, release, or final Workstream A acceptance. The separate Project Owner decision on the implementation candidate is recorded in EU5VH-DEC-WA-A2-001; that decision does not grant final TEC-02 acceptance, merge authorization, or Draft-to-Ready authorization.
+A2 Commission approval would authorize only the tooling scope stated above. It would not authorize a production inventory run under A1, localization edits, release, or final Workstream A acceptance. The implementation candidate decision does not grant final TEC-02 acceptance, merge authorization, or Draft-to-Ready authorization.
 
 ---
 
-**End of Approved Commission**
+**End of Draft Commission**
