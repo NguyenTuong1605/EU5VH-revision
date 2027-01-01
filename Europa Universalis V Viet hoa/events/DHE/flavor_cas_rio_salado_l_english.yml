@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_cas_rio_salado.1.title: "Mối đe dọa của [GetCountry('MOR').GetNameWithNoTooltip]"
  flavor_cas_rio_salado.1.entry: "Khúc dạo đầu Río Salado"
  flavor_cas_rio_salado.1.desc: "Những kẻ cai trị ngoại đạo của [GetCountry('MOR').GetName] đã chuẩn bị tấn công chúng ta bằng một lực lượng xâm lược ở phía nam [ShowRegionName('iberia_region')]. Điều này đe dọa nỗ lực liên tục của chúng ta nhằm giải phóng bán đảo khỏi quân xâm lược nước ngoài và củng cố quyền cai trị của [ROOT.GetCountry.GetReligion.GetAdjective] đối với [ShowRegionNameWithNoTooltip('iberia_region')]. Chúng ta nên kêu gọi bạn bè của chúng ta ở [GetCountry('POR').GetName] và chuẩn bị quân đội để đánh đuổi quân xâm lược [GetCountry('MOR').GetAdjectiveWithNoTooltip] vĩnh viễn."
@@ -17,6 +17,7 @@
  flavor_cas_rio_salado_response.34.a: "Hỗ trợ bạn bè của chúng ta ở [target_ally.GetNameWithNoTooltip]."
  flavor_cas_rio_salado_response.34.a.entry: "Hãy giúp đỡ những người bạn đồng minh của chúng ta."
  flavor_cas_rio_salado_response.34.b: "Hãy từ chối yêu cầu của họ."
+ castile_less_likely_to_conquer_portugal_tt: "[target_ally.GetName] will be far less likely to [conquer|e] [ShowAreaName('north_portugal_area')] or [ShowAreaName('south_portugal_area')]"
 
  flavor_cas_rio_salado.5.title: "[GetCountry('MOR').GetNameWithNoTooltip] được điều khiển từ [ShowRegionNameWithNoTooltip('iberia_region')]"
  flavor_cas_rio_salado.5.entry: "Trận chiến Río Salado: Morocco bị đánh đuổi khỏi bán đảo Iberia"
@@ -30,6 +31,7 @@
  flavor_cas_rio_salado.6.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_cas_rio_salado.6.a.entry: "$common_string_brilliant$"
  flavor_cas_rio_salado.6.b: "Chúng tôi không có đủ tiền."
+ variable_won_battle_of_rio_salado_tt: "The Battle of Río Salado was Won"
 
  flavor_cas_rio_salado.7.title: "Kỷ niệm chiến thắng của chúng ta"
  flavor_cas_rio_salado.7.entry: "$flavor_cas_rio_salado.7.title$"

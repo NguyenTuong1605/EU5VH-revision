@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  reformation.1.title: "Cuộc Cải cách Luther"
  reformation.1.desc: "Những suy nghĩ phản đối Giáo hội La Mã [GetUniqueInternationalOrganization('catholic_church').GetName] đang lan rộng khắp [ShowContinentName('europe')] sau khi việc bán xá tội ngày càng gia tăng, làm dấy lên những câu hỏi liên quan đến lòng tham của Giáo hội.\n\nMặc dù hiện tại những cáo buộc này vẫn còn khá chung chung, nhưng một sự việc cụ thể ở [target_location.GetName] đã khiến một nhà sư khiêm tốn tên là [target_character.GetName] viết và xuất bản một luận văn về bản chất của sự thờ phượng đích thực và bản chất của đức tin chúng ta. [target_character.GetSheHe|U] đặc biệt nhắm vào việc bán xá tội, phỉ báng chúng là tham lam và không cần thiết, cũng như tranh cãi về thẩm quyền của [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] trong việc bán sự tha thứ mà chỉ có Chúa mới có thể ban."
  reformation.1.a: "Chỉ thời gian mới có thể cho biết điều này sẽ dẫn đến điều gì."
@@ -39,3 +39,10 @@
  reformation.16.b: "Chúa chắc chắn sẽ chu cấp cho họ."
 
 
+ reformation.100.title: "The Reformation Spreads"
+ reformation.100.desc: "The teachings of Martin Luther have reached our lands. [ShowReligionName('lutheran')] pops have begun to appear among our people."
+ reformation.100.a: "This is... concerning."
+
+ reformation.200.title: "Calvinism Spreads"
+ reformation.200.desc: "The Reformed teachings of [ShowReligionName('calvinist')] have found their way into our lands. A new confession stirs among our population."
+ reformation.200.a: "This is... concerning."

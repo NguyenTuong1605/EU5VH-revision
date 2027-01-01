@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  nobles_estate_events.1.title: "Dòng dõi quý tộc"
  nobles_estate_events.1.desc: "Nhiều gia đình của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] có được vị trí hiện tại là nhờ vào hành động của tổ tiên từng phục vụ nhà nước trong thời chiến. Vì vậy, đối với hầu hết con trai của họ, cuộc sống trong quân đội là sự nghiệp duy nhất có thể hình dung được. Tuy nhiên, với sự hiện đại hóa của quân đội, các sĩ quan bình thường không còn là điều hoàn toàn bất thường nữa. Các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] hiện đã tiếp cận chúng tôi, yêu cầu chúng tôi đảm bảo điều mà họ cho là quyền của giai cấp mình. Không một người đàn ông nào có thể phục vụ với tư cách là chỉ huy trong quân đội [ROOT.GetCountry.GetAdjective] nếu không xuất thân quý tộc!"
  nobles_estate_events.1.a: "Đảm bảo quyền chỉ huy quân đội của họ."

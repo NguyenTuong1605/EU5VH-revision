@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ara.1.title: "Lãnh sự quán Biển"
  flavor_ara.1.entry: "$flavor_ara.1.title$"
  flavor_ara.1.desc: "Cơ quan bán tư pháp mới của chúng tôi, có nhiệm vụ quản lý luật hàng hải và thương mại, được gọi là Lãnh sự quán Biển. Cơ quan này trao cho các thương nhân của chúng tôi quyền giải quyết các tranh chấp thương mại mà không bị can thiệp từ các tòa án hoàng gia, và đổi lại, chúng tôi, [GetCountry('ARA').GetLongName], nhận được sự hỗ trợ tài chính."
@@ -28,14 +28,6 @@
  flavor_ara.5.desc: "Tu viện Hoàng gia Santa María de Sigena được thành lập bởi Nữ hoàng Sancha của Castile, vợ của Alfonso II của Aragon, và được xây dựng từ năm 1183 đến năm 1208. Mặc dù đã bắt đầu suy giảm về mức độ nổi tiếng và tầm quan trọng từ lâu, tu viện vẫn là một quần thể kiến trúc tráng lệ, đồng thời lưu giữ một bộ sưu tập tranh tường La Mã tuyệt đẹp. Các nữ tu đang kêu gọi chúng ta giúp đỡ gây quỹ cho tu viện, và một nghệ sĩ địa phương được biết đến với biệt danh Maestro của Sigena đã đề nghị vẽ một bức tranh bàn thờ lớn."
  flavor_ara.5.a: "Hãy quyên góp tiền cho tu viện."
  flavor_ara.5.b: "Hãy phớt lờ nó đi."
-
- flavor_ara.6.title: "Sindicat Remença"
- flavor_ara.6.entry: "$flavor_ara.6.title$"
- flavor_ara.6.desc: "Giới quý tộc ở [ROOT.GetCountry.GetLongName] đã bắt đầu thực thi nghiêm ngặt các quy tắc ràng buộc nông dân với đất đai, và điều này kết hợp với việc thực thi nghiêm ngặt hơn các quyền lãnh chúa nói chung đã dẫn đến tình trạng bất ổn trong nông dân. Những nông dân nghèo nhất ủng hộ mạnh mẽ cuộc nổi dậy công khai trong khi những người khá giả hơn lại muốn cầu xin chúng ta cải cách và chấm dứt sự lạm dụng của lãnh chúa.\n\nĐây sẽ là một cơ hội tuyệt vời để giành được sự ủng hộ của nông dân, vì chúng ta đang trong cuộc đấu tranh quyền lực liên tục với giới quý tộc. Đã có những đề xuất về việc cho phép nông dân thành lập [ShowEstatePrivilegeName('ara_sindicat_ara_remenca')], một phường hội nông dân hoặc liên minh thương mại sơ khai, điều này sẽ mang lại cho họ nhiều tự do hơn."
- flavor_ara.6.a: "Cho phép nông dân thành lập Sindicat Remença."
- ara_sindicat_ara_remenca: "Sindicat Remença"
- ara_sindicat_ara_remenca_desc: "Sindicat Remença là một phường hội nông dân hoặc liên đoàn thương mại sơ khai. Tổ chức này được thành lập lần đầu tiên tại Catalonia vào năm 1448."
- flavor_ara.6.b: "Hãy phớt lờ đám nông dân tầm thường đó."
  
  flavor_ara.7.title: "[target_character.GetNameWithNoTooltip]"
  flavor_ara.7.entry: "Baltasar Gracián"
@@ -67,7 +59,7 @@
  flavor_ara.10.a.entry: "Mời anh ta tham gia tòa án."
  flavor_ara.10.b: "Thơ của ông là một món quà dành cho nhân dân; hãy để ông ở lại [ShowLocationNameWithNoTooltip('valencia')]."
  flavor_ara.10.c: "Chúng ta không thể nuông chiều bản thân bằng những thứ xa xỉ như vậy."
- flavor_ara.10.historical_info: "Ausiàs March là một trong những nhà thơ quan trọng nhất của cái gọi là "Thế kỷ vàng của văn học Valencia". Ông là một trong những người đầu tiên sử dụng tiếng Valencia thay vì tiếng Occitan, ngôn ngữ được coi là chuẩn mực của các nghệ sĩ hát rong thời bấy giờ. Thơ của March đã ảnh hưởng sâu sắc đến các nhà thơ sau này và nổi tiếng với việc khai thác các chủ đề như tình yêu, cái chết và đạo đức."
+ flavor_ara.10.historical_info: "Ausiàs March là một trong những nhà thơ quan trọng nhất của cái gọi là "Thế kỷ vàng của văn học Valencia". Ông là một trong những người đầu tiên sử dụng tiếng Valencia thay vì tiếng Occitan, ngôn ngữ được coi là chuẩn mực của các nghệ sĩ hát rong thời bấy giờ. Thơ của March đã ảnh hưởng sâu sắc đến các nhà thơ sau này và nổi tiếng với việc khai thác các chủ đề như tình yêu, cái chết và đạo đức." 
  
  flavor_ara.11.title: "Cải tạo [target_art.GetNameWithNoTooltip]"
  flavor_ara.11.entry: "Sửa chữa Basilica del Pilar"
@@ -158,7 +150,69 @@
  flavor_ara.21.c: "Dập tắt cuộc nổi loạn."
  germanies_revolt: "Cuộc nổi dậy của người Đức"
  flavor_ara.21.historical_info: "Cuộc nổi dậy của người Đức là một cuộc nổi dậy quan trọng ở Vương quốc Valencia, một phần của Vương quốc Aragon, do các phường hội thợ thủ công lãnh đạo chống lại Charles V. Nguyên nhân là do khó khăn kinh tế, căng thẳng xã hội và sự phản đối chính quyền phong kiến và quân chủ. Các phường hội thợ thủ công bất mãn với sự thống trị kinh tế của giới quý tộc địa chủ và nạn tham nhũng trong chính phủ, cũng như sự vắng mặt của nhà vua, người đang ở Đức, tạo ra khoảng trống quyền lực và sự bất mãn với Hội đồng Hoàng gia và các quan chức địa phương."
+
+ flavor_ara.22.entry: "Coronation of our Ruler"
+ flavor_ara.22.title: "The Coronation of [target_character.GetNameWithNoTooltip]"
+ flavor_ara.22.desc: "At the seat of [ShowAreaName('aragon_area')] lies the prestigious [target_location.GetRank.GetName] of [target_location.GetName], where the ambitious [target_character.GetWomanMan] known as [target_character.GetName] was crowned by a local priest. Seeking to distance [target_character.GetHerselfHimself] from the politics of [ShowLocationName('rome')] and become a truly independent ruler who answers to no Church law, but instead rules by [target_character.GetHerHis] own divine right, [target_character.GetNameWithNoTooltip] chose this prestigious basilica as the site of [target_character.GetHerHis] coronation. The basilica in [target_location.GetNameWithNoTooltip] now makes such elaborate ceremonies possible, and will remain a key site for future coronations."
+ flavor_ara.22.a: "Crowned by God, not by the Church."
+ ara_explain_coronation_in_zaragoza_mechanic_tt: "Future [rulers|e] will gain the [ShowModifier('ara_official_coronation')] [modifier|e] as long as we own [ShowLocationName('zaragoza')]; otherwise they will gain the [ShowModifier('ara_lack_of_coronation')] [modifier|e]"
+
+ flavor_ara.23.title: "$flavor_ara.22.title$"
+ flavor_ara.23.desc: "With the ascension of [target_character.GetName] to the throne of [ROOT.GetCountry.GetName], [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] and [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] alike have gathered to witness [target_character.GetHerHis] coronation at the prestigious [target_location.GetRank.GetName] of [target_location.GetName], where [target_character.GetSheHe] pledges to uphold the laws of the [ROOT.GetCountry.GetRank.GetName], the liberties of the people, and the privileges of the estates."
+ flavor_ara.23.a: "A great occasion indeed!"
+
+ flavor_ara.24.title: "Lack of a Crown"
+ flavor_ara.24.desc: "Although [target_character.GetName] has recently inherited the [ROOT.GetCountry.GetAdjective] realm, our lack of control over [target_location.GetName] has made it impossible to crown [target_character.GetHerHim] there without the coronation being seen as illegitimate. For that reason, the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] are pressuring us to reclaim the [target_location.GetRank.GetName], so that [target_character.GetSheHe] may swear the oaths to protect their rights."
+ flavor_ara.24.a: "Let us reclaim the [target_location.GetRank.GetNameWithNoTooltip]."
+ ara_we_will_unlock_coronation_deicision_tt: "We will be able to use the [ShowDecisionName('ara_coronate_ruler')] [decision|e] when we reclaim [ShowLocationName('zaragoza')]"
  
+ flavor_ara.25.entry: "$flavor_ara.25.title$"
+ flavor_ara.25.title: "Struggles of the Union"
+ flavor_ara.25.desc: "Despite our attempts to rule [ROOT.GetCountry.GetName] with an iron fist, the estates of the [ShowGovernmentReformName('crown_aragon_reform')] have continually found ways to prevent us from strengthening the [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Claiming that their privileges protect them from our authority, they have also assembled the [ROOT.GetCountry.GetGovernment.GetCourtTitle] in an attempt to halt any progress we make toward unifying the crowns. [target_character.GetName] has recognized the current state of the union, and now plans to use every ounce of political influence [target_character.GetSheHe] possesses to take control of the situation."
+ flavor_ara.25.a: "Let us try to unify the crowns."
+ flavor_ara.25.b: "There is no need to upset the estates and the rights of the lands."
+
+ flavor_ara.26.entry: "$flavor_ara.26.title$"
+ flavor_ara.26.title: "A New Lingua Franca"
+ flavor_ara.26.desc: "The influence of the [ShowCultureName('catalan')] merchants in [ROOT.GetCountry.GetName] has slowly begun to change the dialect spoken throughout many of our holdings.\n\nTheir connections across the Mediterranean have allowed them to spread their customs and language to every port they trade with. In [ShowRegionName('italy_region')], many [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] have begun bargaining in this dialect. In [ShowAreaName('aragon_area')], much to the dismay of the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], the common folk have also begun adopting it. This has caused many among the local nobility to fear that their customs will be replaced, and they are actively resisting its spread."
+ flavor_ara.26.a: "Let us spread these new customs."
+ flavor_ara.26.b: "We will protect the rights of the local nobilities."
+ 
+ flavor_ara.27.entry: "$flavor_ara.27.title$"
+ flavor_ara.27.title: "[ShowChivalricOrderNameWithNoTooltip('order_of_the_jar')]"
+ flavor_ara.27.desc: "[target_character.GetName] has noticed the various orders of chivalry throughout [ShowContinentName('europe')] and how they have come to influence the traditions of the [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Wishing to reward members of the [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')], [target_character.GetSheHe] has taken inspiration from Sancho Garcés III and his [ShowChivalricOrderName('order_of_the_jar')], which [target_character.GetSheHe] claims to be one of the oldest orders and a symbol of the purity of the Virgin. Using this as [target_character.GetHerHis] foundation, [target_character.GetSheHe] plans to reward [target_character.GetHerHis] children with the mantle of this new order."
+ flavor_ara.27.a: "Let us celebrate this occasion!"
+ flavor_ara.27.b: "We can keep this ceremony, but it should not be forced upon the realm."
+ ara_all_our_sons_will_join_the_order_tt: "Every male [child|e] of [target_character.GetName] will join the [ShowChivalricOrderName('order_of_the_jar')] [chivalric_order|e]"
+
+ flavor_ara.28.entry: "$flavor_ara.28.title$"
+ flavor_ara.28.title: "[ShowEstatePrivilegeNameWithNoTooltip('ara_ius_maletractandi')]"
+ flavor_ara.28.desc: "With the rise of the [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], many [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] have despaired of their waning power in [ROOT.GetCountry.GetName], as the current laws and privileges no longer allow only those of their status alone to prevail. For that reason, they have approached the [ROOT.GetCountry.GetGovernment.GetCourtTitle] to establish a set of customs that would grant them near-absolute authority over the [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]. This would appease the [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], but injustice and mistreatment are bound to arise from such privileges."
+ flavor_ara.28.a: "It is best if we keep those with power satisfied."
+ flavor_ara.28.b: "The [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')] will not turn a blind eye to the common folk!"
+ ara_nobles_will_try_to_pass_privilege_tt: "Should the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] have more [estate_power|e] than the [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')], and have less than #Y 40%#! [estate_satisfaction|e], they will try to force the [ShowEstatePrivilegeName('ara_ius_maletractandi')] [privilege|e]"
+ 
+ flavor_ara.29.title: "Pressure for the [ShowEstatePrivilegeNameWithNoTooltip('ara_ius_maletractandi')]"
+ flavor_ara.29.desc: "The influence of the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] and their dissatisfaction with [target_character.GetName] have led them to pressure us into enacting the [ShowEstatePrivilegeName('ara_ius_maletractandi')]. While we can refuse their demands, doing so will almost certainly destabilize the realm."
+ flavor_ara.29.a: "We have no choice."
+ flavor_ara.29.b: "We shall not bow to their demands!"
+
+ flavor_ara.30.entry: "$flavor_ara.30.title$"
+ flavor_ara.30.title: "The Artillery Arsenal of [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_ara.30.desc: "As the use of gunpowder spreads throughout [ShowContinentName('europe')], many realms are eager to employ new forms of weaponry. In particular, [target_character.GetName] has shown great enthusiasm for assembling a powerful artillery force, seeking to defeat [target_character.GetHerHis] rivals by destroying their fortifications. Through clever trades and promises of glory, [target_character.GetSheHe] has secured a stockpile of these new siege weapons, and is now ready to march forth and conquer."
+ flavor_ara.30.a: "No walls are safe from us."
+ ara_gain_4_hounfince_in_capital: "We will receive 4 [regiments|e] of [ShowUnitDefinitionName('a_houfnice')] in [ROOT.GetCountry.GetCapital.GetName]"
+ 
+ flavor_ara.40.entry: "$flavor_ara.40.title$"
+ flavor_ara.40.title: "Higher Education in [ShowLocationNameWithNoTooltip('barcelona')]"
+ flavor_ara.40.desc: "[ShowLocationName('barcelona')] is perhaps one of the most prosperous places in all of [ROOT.GetCountry.GetName]. Despite its prosperity, however, there is a clear lack of rights guaranteeing the establishment and promotion of educational institutions. The medical school already thriving in the heart of this [target_location.GetRank.GetName] and its students have begun gathering support from the numerous guilds that line its streets, seeking recognition so that the institution may continue to serve the common folk. This movement has reached the [ROOT.GetCountry.GetGovernment.GetCourtTitle], which now voices its support for these rights, and even [target_character.GetName] is willing to grant them."
+ flavor_ara.40.a: "This will bring prosperity to [ShowLocationNameWithNoTooltip('barcelona')]."
+
+ flavor_ara.41.entry: "$flavor_ara.41.title$"
+ flavor_ara.41.title: "University of [ShowLocationNameWithNoTooltip('valencia')]"
+ flavor_ara.41.desc: "The [ShowTownRightsName('studium_privileges')] in [target_location.GetName] have allowed knowledge to flourish among both the poor and the wealthy. Despite this, those rights alone are not enough to guarantee an enduring academic legacy for the [target_location.GetRank.GetName]. To address this, the [ROOT.GetCountry.GetGovernment.GetCourtTitle], in conjunction with the [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], has funded a new [ShowBuildingTypeName('university')]. With plans to offer courses in the various languages of both the [ShowReligionGroupName('christian')] and [ShowReligionGroupName('muslim')] worlds, it will help ensure lasting prosperity for the citizens of the [target_location.GetRank.GetNameWithNoTooltip]."
+ flavor_ara.41.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
+
  flavor_ara.100.title: "Tirant lo Blanch"
  flavor_ara.100.entry: "$flavor_ara.100.title$"
  flavor_ara.100.desc: "#italic Tirant lo Blanch#!, một tiểu thuyết hiệp sĩ Valencia của [target_artist.GetName], được xuất bản vào năm [GetCurrentYear], kể về những cuộc phiêu lưu của Hiệp sĩ Tirant khi anh ta cứu [GetCountry('BYZ').GetName] khỏi [GetCountry('TUR').GetAdjective]. Nó đang trở nên nổi tiếng và được ca ngợi trong giới văn học [ShowCultureName('catalan')|U]. Chủ đề của cuốn sách khác với những câu chuyện hiệp sĩ truyền thống, nhấn mạnh tình yêu nồng nhiệt, sự châm biếm và cảm xúc con người, cùng với những mô tả sống động về cuộc sống thường nhật, mang đến một bức tranh chân thực và đôi khi cay đắng về cuộc sống."
@@ -224,6 +278,7 @@
  flavor_ara.200.desc: "[GetCountry('MLL').GetLongName], chư hầu của chúng ta, đã là một cái gai trong mắt chúng ta kể từ khi chúng được thành lập. Người cai trị của chúng, [majorca_ruler.GetName], nổi loạn và thiếu tôn trọng, các thương nhân của chúng tạo ra các liên minh thương mại với [GetCountry('GEN').GetAdjective] và các thị trường Địa Trung Hải phía Tây khác, loại trừ lợi ích của [ShowCultureName('catalan')], và việc chúng khăng khăng ký kết các hiệp ước ngoại giao với các đối thủ và kẻ thù của chúng ta trái với mệnh lệnh của chúng ta đã khiến tình hình trở nên không thể duy trì được. \n\n Chúng ta có thể sử dụng việc chúng đúc tiền riêng, mặc dù điều đó là bất hợp pháp theo luật [GetCountry('ARA').GetAdjective], để đưa [majorca_ruler.GetShortNameWithNoTooltip] ra tòa. Một khi [majorca_ruler.GetHeShe] ở Barcelona, chúng ta có thể bắt giữ [majorca_ruler.GetHimHer] và giải quyết vấn đề một lần và mãi mãi."
  flavor_ara.200.a: "Cứ tiến hành kế hoạch, gọi điện đi."
  flavor_ara.200.b: "Tôi không quan tâm đến những mưu đồ nhỏ nhặt của những kẻ tầm thường."
+ variable_tt_ara_may_seize_mallorca: "Mallorca has given us a pretext to invade them!"
  
  flavor_ara.201.title: "[GetCountry('ARA').GetAdjectiveWithNoTooltip|U] Chế độ chuyên chế"
  flavor_ara.201.desc: "Chúa tể tàn ác của chúng ta [GetCountry('ARA').GetGovernment.GetRuler.GetName] đã chính thức buộc tội [majorca_ruler.GetName] vi phạm luật [GetCountry('ARA').GetAdjective] bằng cách đúc tiền riêng của chúng ta, cố tình phớt lờ truyền thống đúc tiền cổ xưa từ vùng đất của chúng ta ở Roussillon.\n\nHọ yêu cầu [majorca_ruler.GetName] đến [target_location.GetName] để hầu tòa và bào chữa cho họ, nếu chúng ta từ chối mệnh lệnh của họ, họ đe dọa sẽ tuyên bố chúng ta là chư hầu nổi loạn."
@@ -231,6 +286,7 @@
  flavor_ara.201.b: "[GetCountry('ARA').GetGovernment.GetRuler.GetShortName] tham lam nhưng yếu đuối, việc cho [majorca_ruler.GetHimHer] một số vùng đất sẽ xoa dịu [GetCountry('ARA').GetGovernment.GetRuler.GetHimHer]."
  flavor_ara.201.b.entry: "Vị vua này tham lam nhưng yếu đuối, việc ban cho ông ta một số vùng đất sẽ xoa dịu được ông ta."
  flavor_ara.201.c: "Đây là một cái bẫy; chúng ta sẽ chuẩn bị và giải thoát bản thân khỏi tên bạo chúa."
+ flavor_ara.201.tt: "We will continue fighting for our freedom"
 
  flavor_ara.202.title: "Cạm bẫy đã sập!"
  flavor_ara.202.desc: "[majorca_ruler.GetName] đã đến [target_location.GetName] để hầu tòa vì tội [majorca_ruler.GetHisHer] và lính canh của chúng ta đã bắt giữ [majorca_ruler.GetHimHer]. Chúng ta nên làm gì với [majorca_ruler.GetHimHer]?"
@@ -271,5 +327,35 @@
  variable_tt_montserrat_free: "Montserrat miễn phí"
  variable_tt_union_of_aragon_rebels_variable: "Liên minh quân nổi dậy Aragon"
  variable_tt_war_of_the_aragonese_union_happened: "Chiến tranh Liên minh Aragon đã diễn ra."
+ aragon_ruler_brother_fleeing_tt: "The Ruler's Brother has Fled"
  variable_tt_not_war_of_the_aragonese_union_is_won: "Chiến tranh Liên minh Aragon kết thúc thắng lợi."
 
+ flavor_ara.220.title: "The Taula de Canvi de Barcelona"
+ flavor_ara.220.entry: "$flavor_ara.220.title$"
+ flavor_ara.220.desc: "The merchants and wealthy members of the [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] of [taula_bank_hq.GetName] have been expressing their need for a reliable institution that could handle money exchanges and guarantee the value of deposits. The establishment of a municipal exchange table in [taula_bank_hq.GetNameWithNoTooltip] would provide our [ROOT.GetCountry.GetFlavorRank] with a stable financial foundation and attract commerce from across the Mediterranean."
+ flavor_ara.220.historical_info: "The #italic Taula de Canvi de Barcelona#!, or Exchange Table of Barcelona, was founded in 1401 and is considered one of the oldest public banks in the world. Created the Crown of Aragon at the behest of the #italic Consell de Cent#! in Barcelona, it was quickly followed by other similar #italic Taules#! in other cities of the Kingdom, like Valencia or Girona. Its stability and reliability made it a model for later public banks across Europe."
+ flavor_ara.220.a: "A sound institution for our [ROOT.GetCountry.GetFlavorRank]!"
+ flavor_ara.220.b: "Let us promote their banking practices."
+ flavor_ara.221.title: "$flavor_ara.220.title$"
+ flavor_ara.221.desc: "We have been entrusted with the handling finances and money exchange by the [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetLongName] and the merchants of [taula_bank_hq.GetName]. Our exchange table shall provide stability and security to all who deposit with us."
+ flavor_ara.221.a: "Our ledgers are open for business."
+
+ flavor_ara.1000.entry: "$flavor_ara.1000.title$"
+ flavor_ara.1000.title: "A Compromise of Succession"
+ flavor_ara.1000.desc: "The current turmoil in [ROOT.GetCountry.GetName] has led many of the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] to seek a new ruler for the [ROOT.GetCountry.GetFlavorRank]. With several claimants vying for the throne, some from within the country itself, many believe it would be best to place a member of a foreign dynasty upon the throne instead. [trastamara_candidate.GetName] has emerged as the leading candidate, having gained the favor of all the estates while also establishing ties to past rulers. However, other families wish to invite members from both [first_country.GetName] and [second_country.GetName], believing them to be more closely aligned with their own interests."
+ flavor_ara.1000.a: "Let us prepare for this occasion."
+ flavor_ara.1000.b: "Why should we hand the throne to foreigners?"
+ ara_trigger_election_of_new_ruler_event_in_a_year_tt: "The election will take place within a year, and candidates from [first_country.GetName] and [second_country.GetName] will be eligible to participate"
+
+ flavor_ara.1001.title: "$flavor_ara.1000.title$"
+ flavor_ara.1001.desc: "The [from_country.GetGovernment.GetEstateName('nobles_estate')] of [from_country.GetName] have approached us with an opportunity for [target_character.GetName] to participate in the compromise of [election_location.GetName], due to the succession crisis within their [from_country.GetFlavorRank]. This presents a great opportunity for us, but [target_character.GetNameWithNoTooltip] might be better suited to remain in our service rather than ruling an entire nation."
+ flavor_ara.1001.a: "Let [target_character.GetHerHim] participate."
+ flavor_ara.1001.b: "We are not interested in their succession problems."
+ ara_character_will_participate_in_the_selection_of_new_aragonese_ruler_tt: "[target_character.GetName] will participate in the #Y Compromise of [election_location.GetName]#!"
+
+
+ flavor_ara.1002.title: "$flavor_ara.1000.title$"
+ flavor_ara.1002.desc: "With the preparations for the Compromise of [election_location.GetName] complete, numerous [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] families from across [ROOT.GetCountry.GetName] have gathered to voice their opinions on their preferred candidate. Yet a common sentiment favors [trastamara_candidate.GetName], who seems to have won these families' hearts through captivating words and rousing speeches. However, we still have the opportunity to overrule their preferred candidate and instead choose a more capable individual, one who may secure valuable connections with the rest of the world."
+ flavor_ara.1002.a: "[trastamara_candidate.GetNameWithNoTooltip] is the candidate the families have chosen."
+ flavor_ara.1002.b: "[first_foreign_candidate.GetNameWithNoTooltip] seems to be the most capable."
+ flavor_ara.1002.c: "The connections of [second_foreign_candidate.GetNameWithNoTooltip] could prove useful."

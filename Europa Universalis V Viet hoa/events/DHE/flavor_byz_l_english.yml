@@ -1,9 +1,10 @@
-﻿l_english: 
+﻿l_english:
  flavor_byz.1.title: "Cướp phá và tàn phá Venice"
  flavor_byz.1.entry: "$flavor_byz.1.title$"
  flavor_byz.1.desc: "Với mong muốn trả thù cho sự phản bội huyền thoại của quân Thập tự chinh, [ROOT.GetCountry.GetAdjective] quân đội đã không tha một ai khi họ đổ bộ xuống thành phố từng vĩ đại [ShowLocationName('venice')]. Nhiệm vụ của các tướng lĩnh đế quốc luôn rõ ràng: tất cả các gia đình quý tộc phải bị tước đoạt tài sản và danh dự, và những kho báu từng bị đánh cắp khỏi thành phố mà cả thế giới khao khát phải được trả lại.\n\n Khi thời điểm quân đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đổ bộ xuống Thành phố Nước đến, mọi thứ trở nên khủng khiếp hơn bất kỳ ai có thể tưởng tượng. Một đời chiến tranh không nuôi dưỡng lòng tốt trong bất kỳ ai và với các chỉ huy háo hức muốn thấy thành phố bốc cháy, [ROOT.GetCountry.GetAdjectiveWithNoTooltip] binh lính đã bắt đầu một chiến dịch tàn phá và cướp bóc kéo dài nhiều ngày đối với các nhà thờ, cung điện, và thậm chí cả kho vũ khí của Venice."
  flavor_byz.1.a: "Oderint dum metuant."
  flavor_byz.1.b: "Hãy chấm dứt nạn cướ bóc!"
+ variable_venice_acquired_peacefully_variable_tt: "[ShowLocationName('venice')] was Acquired Peacefully"
  STATIC_MODIFIER_NAME_chastening_of_venice: "Sự trừng phạt Venice"
  STATIC_MODIFIER_DESC_chastening_of_venice: "Sự cướ bóc và tàn phá mà thành phố Venice phải gánh chịu khi nằm dưới sự cai trị của Đế quốc Byzantine đã để lại dấu ấn lâu dài trên thành phố này."
 
@@ -153,13 +154,13 @@
  flavor_byz.21.title: "Bài hát phê bình"
  flavor_byz.21.entry: "$flavor_byz.21.title$"
  flavor_byz.21.desc: "Vào thời kỳ đầu [GetCountry('BYZ').GetName], nhiều người tiên phong được gọi là #italic Akritais#! đã chiến đấu để bảo vệ [ShowRegionName('anatolia_region')] khỏi những kẻ xâm lược [ShowCultureGroupName('arabian_group')]. Điều này đã dẫn đến việc sản sinh ra nhiều bài thơ hay và nhiều anh hùng vĩ đại trong văn học [ShowCultureName('greek_culture')], chẳng hạn như #italic Digenes Akritas#!."
- flavor_byz.21.historical_info: "Nhiều bài thơ trong số này được coi là khởi đầu của nền văn học Hy Lạp hiện đại, một số thậm chí còn trở thành biểu tượng của chủ nghĩa dân tộc Hy Lạp. Một trong những bài thơ đó, và có lẽ là nổi tiếng nhất, là câu chuyện về Digenes Akritas, một người lính biên phòng mang dòng máu Hy Lạp và Ả Rập, người bảo vệ Đế quốc Byzantine khỏi người Ả Rập, và thậm chí còn tiêu diệt những sinh vật thần thoại như rồng."
+ flavor_byz.21.historical_info: "Nhiều bài thơ trong số này được coi là khởi đầu của nền văn học Hy Lạp hiện đại, một số thậm chí còn trở thành biểu tượng của chủ nghĩa dân tộc Hy Lạp. Một trong những bài thơ đó, và có lẽ là nổi tiếng nhất, là câu chuyện về Digenes Akritas, một người lính biên phòng mang dòng máu Hy Lạp và Ả Rập, người bảo vệ Đế quốc Byzantine khỏi người Ả Rập, và thậm chí còn tiêu diệt những sinh vật thần thoại như rồng." 
  flavor_byz.21.a: "Hãy để những bài thơ này được cả thế giới biết đến."
 
  flavor_byz.22.title: "Bài ca Armouris"
  flavor_byz.22.entry: "$flavor_byz.22.title$"
  flavor_byz.22.desc: "Một trong những bài thơ Acritic vĩ đại nhất là của #italic Armouris Armouropoulos#!. Những cuộc phiêu lưu của ông chứa đựng một số chiến công hiển hách, chẳng hạn như chiến đấu một mình chống lại một đội quân Saracen trong \"một ngày một đêm\". Mặc dù sau đó ông bị ngã ngựa, nhưng ông đã đuổi theo kẻ đã đánh cắp ngựa của mình đến Syria, và cuối cùng ông đã chặt đứt cả hai cánh tay của hắn vì tội trộm cắp. Mặc dù được viết vào thế kỷ 11, nhưng phần lớn nội dung của nó đã bị mất. Có lẽ bây giờ chúng ta có thể cố gắng khôi phục lại một số phần của nó, ngay cả khi chúng không hoàn toàn chính xác."
- flavor_byz.22.historical_info: "$flavor_byz.21.historical_info$"
+ flavor_byz.22.historical_info: "$flavor_byz.21.historical_info$" 
  flavor_byz.22.a: "Việc đó rất đáng để nỗ lực."
  flavor_byz.22.b: "Chúng ta sẽ không làm hoen ố những tác phẩm nghệ thuật cổ kính của mình."
 
@@ -200,7 +201,7 @@
  flavor_byz.27.title: "Sự suy tàn của thời kỳ Phục Hưng [target_character.GetDynasty.GetNameWithNoTooltip]"
  flavor_byz.27.entry: "Phục hưng Palaeologan"
  flavor_byz.27.desc: "Trong quá khứ, nhiều nghệ sĩ vĩ đại đã đổ xô đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta trong một hiện tượng được gọi là [target_character.GetDynasty.GetName] Phục Hưng, nhưng những năm gần đây đã có sự suy giảm, khi những người vĩ đại chọn gia nhập các triều đình khác thay vì triều đình của chúng ta. Có lẽ [target_character.GetName] nên đầu tư để ngăn chặn sự suy giảm này."
- flavor_byz.27.historical_info: "Khi triều đại Palaiologos giành lại Constantinople, họ đã tiến hành một chiến dịch cải tạo thành phố. Điều đó đã khơi mào cho giai đoạn phát triển cuối cùng của nghệ thuật Byzantine, nơi nghệ thuật dần dần chuyển dịch khỏi nhiều phong tục Byzantine, chẳng hạn như việc các nghệ sĩ ký tên vào tác phẩm của mình, và hướng tới một phong cách khác, phong cách Palaeologos, mà sau này sẽ ảnh hưởng đến trường phái nghệ thuật Crete."
+ flavor_byz.27.historical_info: "Khi triều đại Palaiologos giành lại Constantinople, họ đã tiến hành một chiến dịch cải tạo thành phố. Điều đó đã khơi mào cho giai đoạn phát triển cuối cùng của nghệ thuật Byzantine, nơi nghệ thuật dần dần chuyển dịch khỏi nhiều phong tục Byzantine, chẳng hạn như việc các nghệ sĩ ký tên vào tác phẩm của mình, và hướng tới một phong cách khác, phong cách Palaeologos, mà sau này sẽ ảnh hưởng đến trường phái nghệ thuật Crete." 
  flavor_byz.27.a: "Hiện tại chúng tôi không có đủ kinh phí để tài trợ cho bất kỳ ai."
  flavor_byz.27.b: "Kho bạc [ROOT.GetCountry.GetAdjectiveWithNoTooltip] sẽ chi trả các khoản phí!"
  flavor_byz.27.b.entry: "Ngân quỹ của chúng ta sẽ chi trả các khoản phí!"
@@ -233,15 +234,6 @@
  flavor_byz.30.a.entry: "Chúng ta sẽ liên minh với họ."
  flavor_byz.30.b: "Các vấn đề của [target_country2.GetReligion.GetNameWithNoTooltip] không liên quan đến chúng tôi."
  flavor_byz.30.b.entry: "Những vấn đề về tín ngưỡng của họ không liên quan đến chúng ta."
-
- flavor_byz.31.title: "Cải cách [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Quân đội"
- flavor_byz.31.entry: "Cải cách quân đội Byzantine"
- flavor_byz.31.desc: "Mặc dù quân đội của chúng ta từng thống trị trong quá khứ nhờ Themata và số lượng lớn quân lính mà họ cung cấp, nhưng sự gia tăng giàu có và sự tập trung quyền lực của các vương quốc đã khiến quân đội trở thành một nghề toàn thời gian. [target_character.GetName] cùng với [target_character.GetHerHis] hội đồng đã nỗ lực hết sức để soạn thảo một tổ chức quân đội mới, một tổ chức ít phụ thuộc vào [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] để có quân lính."
- flavor_byz.31.a: "Quân đội sẽ phục vụ [target_character.GetNameWithNoTooltip]."
- flavor_byz.31.a.entry: "Quân đội sẽ phục vụ Nhà vua."
- flavor_byz.31.b: "Chúng ta không được lấn át vai trò của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
- flavor_byz.31.b.entry: "Chúng ta không được lấn át vai trò của $nobles_estate$."
- BYZ_ALL_THEMATA_PROVINCES_GAIN_NOBLE_LOYALTY: "Tất cả [ShowPopTypeName('nobles')] [pops|e] trong [locations|e] với [ShowBuildingTypeName('thema_headquarters')] lợi ích [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%] [pop_satisfaction|e]."
 
  flavor_byz.32.title: "Sự trỗi dậy của [target_character2.GetNameWithNoTooltip]"
  flavor_byz.32.entry: "Cuộc chiến nội địa lớn - Rắc rối đang rình rập"
@@ -416,7 +408,7 @@
  flavor_byz.54.title: "Giao dịch với các thương nhân [ShowCultureGroupNameWithNoTooltip('italian_group')]"
  flavor_byz.54.entry: "Đối phó với ảnh hưởng của Ý"
  flavor_byz.54.desc: "Mặc dù [ShowCultureGroupName('italian_group')] [ShowPopTypeName('burghers')] đã giúp chúng ta trong quá khứ tái lập dân số [target_location.GetName], nhưng hiện tại, rõ ràng là chúng đang lợi dụng [target_market.GetName]. Chúng ta phải đuổi chúng khỏi [target_location.GetNameWithNoTooltip] nếu không chúng sẽ tiếp tục gây ra những trò quậy phá."
- flavor_byz.54.a: "[target_location.GetNameWithNoTooltip] chỉ thuộc về [target_character.GetNameWithNoTooltip]!"
+ flavor_byz.54.a: "[target_location.GetNameWithNoTooltip] chỉ thuộc về [target_character.GetNameWithNoTooltip]!" 
  flavor_byz.54.b: "Chúng ta đừng gây ra một cuộc chiến tranh khác với các quốc gia [ShowCultureGroupNameWithNoTooltip('italian_group')]..."
  BYZ_ALL_ITALIAN_MERCHANTS_BECOME_UNHAPPY: "Tất cả [ShowCultureGroupName('italian_group')] [pops|e] đều thua [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]."
  byz_destroy_italian_quarters_tt: "[ShowBuildingTypeName('galata')] và [ShowBuildingTypeName('venetian_quarter')] [buildings|e] sẽ bị phá hủy trong [target_location.GetName]"
@@ -517,15 +509,15 @@
  flavor_byz.1000.a.entry: "Anh ấy sẽ có tất cả những gì mình cần."
  flavor_byz.1000.b: "Điều này thật quá đáng!"
  orban_goes_elsewhere.tt: "[cannon_maker.GetNameWithNoTooltip] có thể sẽ rơi vào tay kẻ thù của bạn..."
- flavor_byz.1000.historical_info: "Orbán được lịch sử ghi nhận vì đã chế tạo khẩu pháo lớn làm sụp đổ các bức tường thành Constantinople. Ban đầu, ông đề nghị phục vụ Hoàng đế Đông La Mã Constantine XI, nhưng bị từ chối - vì vậy, ông chuyển sang phục vụ người Thổ Nhĩ Kỳ..."
+ flavor_byz.1000.historical_info: "Orbán được lịch sử ghi nhận vì đã chế tạo khẩu pháo lớn làm sụp đổ các bức tường thành Constantinople. Ban đầu, ông đề nghị phục vụ Hoàng đế Đông La Mã Constantine XI, nhưng bị từ chối - vì vậy, ông chuyển sang phục vụ người Thổ Nhĩ Kỳ..." 
  great_bombard: "Xây dựng một khẩu pháo lớn"
 
  flavor_byz.1001.title: "Tai họa của Babylon"
  flavor_byz.1001.entry: "$flavor_byz.1001.title$"
- flavor_byz.1001.desc: "[cannon_maker.GetName], một [cannon_maker.GetCulture.GetName] thợ đúc sắt kiêm kỹ sư, đang tìm việc làm. [cannon_maker.GetSheHe|U] yêu cầu một mức lương cắt cổ, và đã bị từ chối bởi trận chiến [GetCountry('BYZ').GetGovernment.GetRuler.GetNameWithNoTooltip] của [GetCountry('BYZ').GetName] - thế nhưng [cannon_maker.GetNameWithNoTooltip] hứa sẽ chế tạo cho chúng ta một khẩu pháo có thể phá tan cả những bức tường thành Babylon."
+ flavor_byz.1001.desc: "[cannon_maker.GetName], một [cannon_maker.GetCulture.GetName] thợ đúc sắt kiêm kỹ sư, đang tìm việc làm. [cannon_maker.GetSheHe|U] yêu cầu một mức lương cắt cổ, và đã bị từ chối bởi trận chiến [GetCountry('BYZ').GetGovernment.GetRuler.GetNameWithNoTooltip] của [GetCountry('BYZ').GetName] - thế nhưng [cannon_maker.GetNameWithNoTooltip] hứa sẽ chế tạo cho chúng ta một khẩu pháo có thể phá tan cả những bức tường thành Babylon." 
  flavor_byz.1001.a: "Chúng ta chắc chắn có thể sử dụng cái này."
  flavor_byz.1001.b: "Thay vào đó, chúng ta hãy quảng bá cho các nhà sản xuất súng trong nước."
- flavor_byz.1001.historical_info: "$flavor_byz.1000.historical_info$"
+ flavor_byz.1001.historical_info: "$flavor_byz.1000.historical_info$" 
 
  flavor_byz.1100.title: "Tĩnh tâm"
  flavor_byz.1100.entry: "$flavor_byz.1100.title$"
@@ -552,6 +544,7 @@
  flavor_byz.1102.a: "Chúng tôi luôn kiên định ủng hộ chủ nghĩa tĩnh tâm!"
  flavor_byz.1102.b: "[target_character.GetNameWithNoTooltip] sẽ thích ngôi nhà mới của [target_character.GetHerHis] ở [target_country.GetNameWithNoTooltip]."
  flavor_byz.1102.b.entry: "Nhân vật sẽ thích ngôi nhà mới của mình ở đó."
+ variable_hesychasm_activated_variable_tt: "The Hesychast Doctrine has been Embraced"
  church_condemns_ongoing_debates_tt: "Các nhân vật quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] lên án lập trường của chúng tôi về việc bảo vệ Hesychasm"
 
 
@@ -645,7 +638,7 @@
  BYZ_DEAL_WITH_THESSALONIKI_COMMUNE: "Nếu chúng ta không đạt được [ROOT.GetVariable('thessaloniki_pop_sat').GetValue|V0%] [pop_satisfaction|e] trong [target_location.GetName] trong vòng #Y 3 năm#!, [target_location.GetProvince.GetName] sẽ #Y trỗi dậy#!."
  thessaloniki_uprising: "Những người nhiệt thành ở Thessalonica"
 
-#General Use Tooltips: 
+#General Use Tooltips:
  BYZ_DEAL_REJECTED: "#N Thỏa thuận bị từ chối.#!"
  BYZ_THE_COST_WILL_SCALE_WITH_RULERS_ADM: "Số tiền [gold|e] chúng tôi trả sẽ tỷ lệ thuận với [adm|e] của [ROOT.GetCountry.GetGovernment.GetRuler.GetName]."
  BYZ_THE_COST_WILL_SCALE_WITH_RULERS_MIL: "Số tiền [gold|e] chúng tôi trả sẽ tỷ lệ thuận với [mil|e] của [ROOT.GetCountry.GetGovernment.GetRuler.GetName]."
@@ -673,6 +666,8 @@
  flavor_byz.1503.historical_info: "Trong suốt thế kỷ 14, nhà Aydinid, một tiểu quốc Thổ Nhĩ Kỳ ở phía tây Anatolia, duy trì mối quan hệ thân thiện nhưng phức tạp với Đế quốc Byzantine. Ban đầu, họ tham gia vào một loạt các liên minh và đối đầu với người Byzantine khi lãnh thổ của họ mở rộng. Có lúc, các nhà cai trị Aydinid hợp tác với người Byzantine, đóng vai trò là lính đánh thuê hoặc thậm chí là đồng minh chống lại các tiểu quốc Thổ Nhĩ Kỳ khác và Đế quốc Ottoman đang ngày càng lớn mạnh. Tuy nhiên, sự hợp tác này thường mang tính cơ hội và thực dụng, với cả hai bên đều tìm cách tận dụng sức mạnh quân sự của nhau để cùng có lợi, chẳng hạn như tiêu diệt kẻ thù láng giềng."
  flavor_byz.1503.a: "Chúng ta phải tìm kiếm bạn bè ở bất cứ nơi nào có thể."
  flavor_byz.1503.b: "Chúng ta không quan tâm đến chuyện của những lãnh chúa nhỏ."
+ byz_tur_strongest_beylik_tt: "[GetCountry('TUR').GetName] is the Strongest Beylik"
+ byz_ayd_second_or_third_strongest_beylik_tt: "[GetCountry('AYD').GetName] is the Second or Third Strongest Beylik"
 
  # has_variable custom tooltips
  variable_tt_byz_continued_byzantine_renaissance_event: "Thời kỳ Phục hưng Byzantine hưng thịnh"

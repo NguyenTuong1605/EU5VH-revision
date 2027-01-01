@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_nap.3.title: "Phục hưng ở [ShowLocationNameWithNoTooltip('naples')]"
  flavor_nap.3.entry: "Thời kỳ Phục hưng ở Naples"
  flavor_nap.3.desc: "Thành phố lớn [ShowLocationName('naples')] đang trở thành một trong những trung tâm quan trọng nhất của thời kỳ Phục Hưng ở Ý. Nhiều người tài giỏi đang bị thu hút đến đây, và thành phố đang trở thành một trung tâm của các nghệ sĩ nổi bật mới."
@@ -176,6 +176,7 @@
  flavor_nap.250.b: "Chúng tôi sẽ không tham gia vào trò hề này!"
  flavor_nap.250.c: "Danh tiếng là trên hết. [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ từ chức và tuyên thệ."
  flavor_nap.250.c.entry: "Danh tiếng là trên hết. Người cai trị sẽ thoái vị và tuyên thệ trung thành."
+ variable_andras_was_killed_flag_tt: "Andrew of Hungary was Murdered"
 
  flavor_nap.260.title: "[luigi_durazzo.GetNameWithNoTooltip], một cái gai trong mắt chúng ta"
  flavor_nap.260.entry: "Louis, một cái gai trong mắt chúng ta."
@@ -384,11 +385,11 @@
  flavor_nap.401.title: "Cuộc nổi dậy của quần chúng ở [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
  flavor_nap_masaniello: "Cuộc nổi dậy của Masaniello"
  flavor_nap.401.desc: "Chán ngấy với chính sách thuế hà khắc của [ROOT.GetCountry.GetFlavorRank] và sự cai trị độc đoán của nó, người dân [ROOT.GetCountry.GetName] đã nổi dậy với số lượng lớn dưới sự lãnh đạo của một ngư dân [masaniello_scope.GetName] rất lôi cuốn nhưng mù chữ, người trước đây chỉ được biết đến với những chiến tích trốn thuế. Chính quyền [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle] không được lòng dân đến mức cuộc nổi dậy đã lan rộng ra nhiều vùng nông thôn, đe dọa áp đảo quân đội của chúng ta bằng số lượng đông đảo của họ."
- flavor_nap.401.historical_info: "$flavor_nap.400.historical_info$"
  flavor_nap.401.a: "Hãy đàn áp nông dân bằng vũ lực!"
  flavor_nap.401.a.tt1: "Mọi [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] [pop|e] không phải [ROOT.GetCountry.GetCulture.GetName] văn hóa trong [ShowRegionName('italy_region')] đều mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e] và tham gia [rebel_target.GetName]."
  flavor_nap.401.a.tt2: "5 [locations|e] với ít nhất [control|e] sẽ có [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] [pops|e] mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e] và tham gia [rebel_target.GetName]."
  flavor_nap.401.b: "Chúng ta sẽ đạt được thỏa thuận."
+ flavor_nap.401.historical_info: "$flavor_nap.400.historical_info$"
   
  flavor_nap.402.title: "Một nền cộng hòa mới"
  flavor_nap.402.desc: "Việc [root_naples.GetAdjective] dập tắt cuộc nổi dậy của nông dân [GetCharacter('nap_masaniello').GetName] chỉ dẫn đến thêm nhiều bất đồng. Cư dân của [republic_of_naples_capital.GetName] đã xuống đường, đuổi quân đồn trú của chúng ta và tuyên bố thành lập một nhà nước mới. Thời gian sẽ cho biết liệu cuộc nổi dậy này có mang lại kết quả gì đáng kể hay không."

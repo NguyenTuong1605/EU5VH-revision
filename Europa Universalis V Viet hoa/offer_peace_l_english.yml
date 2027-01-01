@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  OFFER_PEACE_SORT_BY_NAME: "Tên"
  OFFER_PEACE_SORT_BY_NAME_TOOLTIP: "Sắp xếp theo tên"
  OFFER_PEACE_SORT_BY_EXHAUSTION_TOOLTIP: "Sắp xếp theo mức độ kiệt sức vì chiến tranh"
@@ -81,6 +81,8 @@
  peace_humiliate_desc: "Thông qua chiến tranh và các biện pháp vũ lực, chúng ta sẽ khẳng định vị thế thống trị của mình trước các đối thủ. Sự vượt trội của chúng ta sẽ được thể hiện rõ ràng và minh bạch thông qua hiệp ước hòa bình này."
  peace_humiliate_entry: "Làm nhục [TARGET_COUNTRY.GetNameWithFlag]"
  peace_humiliate_entry_short: "Làm nhục [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ peace_humiliate_gain_political_influence_tt: "gain [political_influence|e] based on relative economic strength"
+ peace_humiliate_lose_political_influence_tt: "lose [political_influence|e] based on relative economic strength"
  #
  claim_french_throne: "Kết hợp với [GetCountry('FRA').GetNameWithNoTooltip]"
  claim_french_throne_entry: "Giành lấy Ngai vàng của [GetCountry('FRA').GetNameWithNoTooltip]"
@@ -95,7 +97,13 @@
  peace_dismantle_hre: "Tháo dỡ $hre$"
  peace_dismantle_hre_entry: "Tháo dỡ [GetUniqueInternationalOrganization('hre').GetName]"
  peace_dismantle_hre_entry_short: "Tháo dỡ [GetUniqueInternationalOrganization('hre').GetNameWithNoTooltip]"
- 
+
+ peace_destroy_autocephalous_patriarchate: "Destroy the [target_ap.GetName]"
+ peace_destroy_autocephalous_patriarchate_entry: "Destroy their $autocephalous_patriarchate$"
+ peace_destroy_autocephalous_patriarchate_entry_short: "Destroy their $autocephalous_patriarchate$"
+
+ peace_destroy_autocephalous_patriarchate_members_tt: "Every member of the [target_ap.GetName] will lose [ShowBiasValue('destroyed_my_autocephalous_patriarchate')|+=0] [opinion|e] of us and gain [ShowBiasValue('antagonism_destroyed_autocephalous_patriarchate')|+=0] [antagonism|e] toward us. Its leader will be forced to join another $autocephalous_patriarchate$ within diplomatic range, founding a new one only if none can be found"
+
  dismantle_fortifications: "Phá dỡ pháo đài"
  dismantle_fortifications_entry: "[target.GetOwner.GetFlagIcon] Phá hủy pháo đài trong [target.GetName]"
  dismantle_fortifications_entry_short: "@[target.GetOwner.GetFlag]! Phá hủy pháo đài trong [target.GetNameWithNoTooltip]"
@@ -121,10 +129,6 @@
  subjugate_natives_entry: "Chinh phục người bản địa ở [target.GetName]"
  subjugate_natives_entry_short: "Chinh phục người bản địa ở [target.GetNameWithNoTooltip]"
  
- stop_pirating_me: "Chinh phục người bản địa"
- stop_pirating_me_entry: "Chinh phục người bản địa ở [target.GetName]"
- stop_pirating_me_entry_short: "Chinh phục người bản địa ở [target.GetNameWithNoTooltip]"
- 
  steal_maps_treaty: "Hãy mang theo bản đồ"
  steal_maps_treaty_entry: "Lấy bản đồ của [target.GetName]"
  steal_maps_treaty_entry_short: "Lấy bản đồ của [target.GetNameWithNoTooltip]"
@@ -139,6 +143,10 @@
  sound_toll_exemption_entry_short: "Miễn trừ khỏi [sound_tolls|e] trong [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
  SOUND_TOLL_EXEMPTION_NO_MERCHANTS: "Không có phí thu phí âm thanh liên quan"
  SOUND_TOLL_EXEMPTION_COALITION: "Chiến tranh liên minh"
+ demand_tariff_exemption: "Demand Tariff Exemption"
+ demand_tariff_exemption_entry: "Exemption from [tariffs|e] in [TARGET_COUNTRY.GetNameWithFlag]"
+ demand_tariff_exemption_entry_short: "Exemption from [tariffs|e] in [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ DEMAND_TARIFF_EXEMPTION_NO_TARIFFS: "They do not tariff our trade"
  
  cancel_debt: "Xóa nợ"
  cancel_debt_entry: "[TARGET_COUNTRY.GetNameWithFlag] sẽ hủy bỏ [debt|e] của chúng tôi"
@@ -204,10 +212,18 @@
  peace_force_into_jurchen_confederation_entry: "$peace_force_into_jurchen_confederation$"
  peace_force_into_jurchen_confederation_entry_short: "$peace_force_into_jurchen_confederation$"
  peace_force_into_jurchen_confederation_desc: "Họ sẽ làm tốt hơn dưới sự lãnh đạo của chúng ta!"
+ peace_force_jurchen_unification: "Force to Submit"
+ peace_force_jurchen_unification_entry: "$peace_force_jurchen_unification$"
+ peace_force_jurchen_unification_entry_short: "$peace_force_jurchen_unification$"
+ peace_force_jurchen_unification_desc: "They defied our bid for unification. Now they will kneel and join us as a vassal."
  
  peace_take_over_market_center: "Chiếm lĩnh Trung tâm Thương mại"
+ peace_take_over_market_center_group: "Take Over [target_market.GetName] from [TARGET_COUNTRY.GetNameWithFlag]"
+ peace_take_over_market_center_group_short: "Take Over [target_market.GetName] from [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
  peace_take_over_market_center_entry: "Chiếm lấy Trung tâm Thương mại từ [TARGET_COUNTRY.GetNameWithFlag]"
  peace_take_over_market_center_entry_short: "Chiếm lấy Trung tâm Thương mại từ [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ peace_take_over_market_center_select_location: "Select [location|e] to move the [market|e] to:"
+ peace_take_over_market_center_no_locations: "$no_valid_locations$"
  
  execute_ruler: "Thi hành luật sư"
  execute_ruler_entry: "$execute_ruler$"
@@ -224,10 +240,21 @@
  dissolve_league_peace_deal: "Giải tán Liên minh"
  dissolve_league_peace_deal_entry: "Giải tán liên minh của họ"
  dissolve_league_peace_deal_entry_short: "Giải tán liên minh của họ"
+ SCALE_WITH_NUM_MEMBERS: "Number of [members|e]"
+
+ challenge_league_leadership_peace_treaty: "Claim League Leadership"
+ challenge_league_leadership_peace_treaty_entry: "Claim Italian League leadership"
+ challenge_league_leadership_peace_treaty_entry_short: "Claim Italian League leadership"
  
  peace_force_renounce_ilkhan_claim: "Buộc từ bỏ yêu sách [GetUniqueInternationalOrganization('ilkhanate').GetName]"
  peace_force_renounce_ilkhan_claim_entry: "Buộc một [country|e] phải từ bỏ yêu sách lãnh đạo của họ đối với [GetUniqueInternationalOrganization('ilkhanate').GetName]"
  peace_force_renounce_ilkhan_claim_entry_short: "Buộc một [country|e] phải từ bỏ yêu sách lãnh đạo của họ đối với [GetUniqueInternationalOrganization('ilkhanate').GetName]"
+
+ tun_take_over_throne: "Usurp the Throne of [TARGET_COUNTRY.GetNameWithFlag]"
+ tun_take_over_throne_entry: "Usurp the Throne of [TARGET_COUNTRY.GetNameWithFlag]"
+ tun_take_over_throne_entry_short: "$tun_take_over_throne_entry$"
+ tun_take_over_throne_desc: "The two realms shall be united under one monarch, and the [ShowDynastyName('hafsid_dynasty')] states shall be sundered no more."
+ annex_target_tun: "Target [country|e] will be [annexed|e]"
  
  force_convert: "Buộc chuyển đổi [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip] thành [COUNTRY.GetReligion.GetNameWithNoTooltip]"
  force_convert_entry: "Buộc chuyển đổi [TARGET_COUNTRY.GetNameWithFlag] thành [COUNTRY.GetReligion.GetName]"
@@ -238,6 +265,23 @@
  claim_timurid_empire_entry: "Chiếm lấy [TARGET_COUNTRY.GetNameWithFlag] Vương quốc"
  claim_timurid_empire_entry_short: "Yêu cầu [TARGET_COUNTRY.GetNameWithFlag] Vương quốc"
  claim_timurid_empire_tooltip: "Chúng ta sẽ sáp nhập và trở thành [TARGET_COUNTRY.GetNameWithFlag]"
+
+ scaligeri_victory: "Enforce Scaliger Demands"
+ scaligeri_victory_entry: "Enforce Scaliger Demands"
+ scaligeri_victory_entry_short: "$scaligeri_victory_entry$"
+ scaligeri_victory_desc: "A set of hostile countries had the gall to oppose and shrink the domains of the [ShowDynastyName('scala_dynasty')]. It is time to cull the weak!"
+ ver_milanese_demands: "$MLO_ADJ$ Demands"
+ ver_milanese_demands_entry: "$MLO_ADJ$ Demands"
+ ver_milanese_demands_entry_short: "$ver_milanese_demands_entry$"
+ ver_milanese_demands_desc: "A comprehensive set of demands in the $SCALIGER_WAR_NAME$ that are issued by the [GetCountry('MLO').GetLongName]."
+ ver_florentine_demands: "$FLO_ADJ$ Demands"
+ ver_florentine_demands_entry: "$FLO_ADJ$ Demands"
+ ver_florentine_demands_entry_short: "$ver_florentine_demands_entry$"
+ ver_florentine_demands_desc: "All that is desired by the [GetCountry('FLO').GetLongName] in the $SCALIGER_WAR_NAME$."
+ ver_venetian_demands: "$VEN_ADJ$ Demands"
+ ver_venetian_demands_entry: "$VEN_ADJ$ Demands"
+ ver_venetian_demands_entry_short: "$ver_venetian_demands_entry$"
+ ver_venetian_demands_desc: "Our demands for the $SCALIGER_WAR_NAME$."
 
  dissolve_hanseatic_league_peace_deal: "Giải tán Liên minh Hanseatic"
  dissolve_hanseatic_league_peace_deal_entry: "Giải tán Liên minh Hanseatic"
@@ -259,6 +303,11 @@
  PEACE_OFFER_SEND_MAX_WAR_SCORE: "@trigger_no! Chúng tôi không thể gửi đề nghị với tổng số điểm vượt quá điểm chiến tranh tối đa!"
  PEACE_OFFER_LIMITED_DIPLOMACY: "@trigger_no! Là một [subject|e] trung thành với [diplomacy|e] hạn chế, [COUNTRY.GetName] không thể tự mình thương lượng, thương lượng với [overlord|e] của họ."
  PEACE_OFFER_WAR_SCORE_COST: "#T $NAME$#!\n Nguyên nhân của [peace_cost|e] $VAL|V2$ là do:"
+ PEACE_OFFER_TREATY_INFO_TITLE: "#T $NAME$#!"
+ PEACE_OFFER_PROVINCE_LOCATION_WAR_SCORE_COST: "[LOCATION.GetRank.GetIcon] [LOCATION.GetName]: $VAL|V2$"
+ PEACE_OFFER_BALANCE_TOTAL: "#T $NAME$#!\nProjected [balance|e] change of $VAL|+=2$@gold_balance! is due to:"
+ PEACE_OFFER_BALANCE_LOCATION_TOTAL: "#T $NAME$#!\nProjected [balance|e] change at $CONTROL|0%$ [control|e] of $VAL|+=2$@gold_balance! is due to:"
+ PEACE_OFFER_BALANCE_LOCATION: "[LOCATION.GetRank.GetIcon] [LOCATION.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=2$#!@gold_balance!"
  PEACE_OFFER_ANTAGONISM_TAKER: "#T $NAME$#!\nĐiều này [peace_treaty|e] mang lại [COUNTRY.GetNameWithFlag] một nền tảng $VAL|-=2$[antagonism_i] đối với các quốc gia khác do:"
  PEACE_OFFER_INCDECWARSCORETOOLTIP: "[PeaceOfferWarScoreTreatyGlue.GetIncWarScoreTooltip]\n\n[PeaceOfferWarScoreTreatyGlue.GetDecWarScoreTooltip]"
  PEACE_OFFER_INCWARSCORETOOLTIP: "[PeaceOfferWarScoreTreatyGlue.GetIncWarScoreTooltip]"
@@ -283,7 +332,7 @@
  PEACE_OFFER_AI_DESIRE: "Phía bên kia mong muốn chấp nhận hiệp ước này như một lời đề nghị hòa bình."
  PEACE_OFFER_AI_DESIRE_TT_TITLE_TEXT: "AI cung cấp nhiệt độ"
  PEACE_OFFER_AI_DESIRE_REQUIRED: "Họ yêu cầu hiệp ước hòa bình này phải là một phần của lời đề nghị.\n[PeaceTreaty.GetDebugAiDesireInfo]"
- PEACE_OFFER_AI_DESIRE_ACCEPTABLE: "Họ không cần hiệp ước hòa bình này nhưng sẽ chấp nhận nó.\n[PeaceTreaty.GetDebugAiDesireInfo]"
+ PEACE_OFFER_AI_DESIRE_ACCEPTABLE: "Họ không cần hiệp ước hòa bình này nhưng sẽ chấp nhận nó.\n[PeaceTreaty.GetDebugAiDesireInfo]" 
  PEACE_OFFER_AI_DESIRE_INDIFFERENT: "Họ cảm thấy thờ ơ với hiệp ước này và muốn một điều gì đó khác."
  PEACE_OFFER_AI_DESIRE_DONT_WANT: "Họ hoàn toàn không muốn hiệp ước này hoặc không muốn nó nằm trong sự kết hợp các hiệp ước hiện tại.\n[PeaceTreaty.GetDebugAiDesireInfo]"
 
@@ -365,7 +414,7 @@
  force_revolution_entry_short: "$force_revolution_entry$"
  relative_mil_strength_tt: "[military_strength|e] của [loser.GetName] so với chúng tôi"
 
- crush_the_revolution_cb: "Đè bẹp cuộc cách mạng"
+ crush_the_revolution_cb: "Đè bẹp cuộc cách mạng" 
  crush_the_revolution_cb_desc: "Chúng ta không thể để cho một làn sóng những ý tưởng đáng khinh lan rộng khắp biên giới, nếu không chúng ta sẽ có nguy cơ đánh mất vương miện của mình."
 
  spread_the_revolution_cb: "Lan tỏa cuộc cách mạng"
@@ -416,6 +465,7 @@
  AI_DESIRE_CABINET: "Không có thành viên nội các miễn phí"
  AI_DESIRE_REACH: "Không thể với tới"
  AI_DESIRE_BORDERGORE: "Sẽ tạo ra tình trạng hỗn loạn biên giới."
+ AI_DESIRE_ANNEXATION: "Close to Annexing"
  AI_DESIRE_WARSCORE_USED: "Điểm chiến tranh đã được sử dụng"
  AI_DESIRE_REVOLTER: "Đây có phải là một cuộc nổi dậy?"
  AI_DESIRE_DOOM_REDUCTION: "Đã xóa Doom"
@@ -451,8 +501,10 @@
  claim_timurid_empire_desc: "Theo hiệp ước và theo quyền lợi, chúng ta sẽ tuyên bố mình là người thừa kế di sản vĩ đại của [GetCharacter('chg_timur_lame_borjigin').GetShortName] và tất cả những gì đã từng cúi đầu trước nó."
  dismantle_fortifications_desc: "Tường thành và các cứ điểm của họ sẽ bị phá hủy từng viên đá một, khiến họ dễ bị tổn thương trước sự phán xét trong tương lai."
  peace_dismantle_hre_desc: "[GetUniqueInternationalOrganization('hre').GetName] Bản thân [GetUniqueInternationalOrganization('hre').GetName] sẽ bị phá vỡ, vương miện của nó bị vứt bỏ và các hoàng tử của nó sẽ được tự do cai trị, thoát khỏi xiềng xích của đế chế."
+ peace_destroy_autocephalous_patriarchate_desc: "Their patriarchate shall be dissolved by treaty, its hierarchy cast down and its members left to find a new spiritual lord."
  dissolve_coalition_desc: "Liên minh những kẻ cơ hội này sẽ bị tan rã, các thành viên của chúng sẽ bị khuất phục và chia rẽ, không còn đoàn kết chống lại chúng ta nữa."
  dissolve_league_peace_deal_desc: "Liên minh của họ sẽ không còn tồn tại nữa, lý tưởng của nó tan vỡ và các thành viên buộc phải đứng riêng lẻ trong hòa bình. Điều này sẽ mang lại một sự thay đổi lớn trong cán cân quyền lực trong [GetSituationByKey('italian_wars').GetName]."
+ challenge_league_leadership_peace_treaty_desc: "Through force of arms we have proven ourselves the dominant power in Italy. The leadership of their League now passes to us while their former leader is stripped of command by right of conquest."
  dissolve_hanseatic_league_peace_deal_desc: "Liên minh Hanseatic đã lỗi thời và đang gây hại nhiều hơn lợi với ảnh hưởng của nó ở nhiều thành phố châu Âu. Tất cả các thần dân thuộc Liên minh sẽ được giải phóng."
  execute_ruler_desc: "Chúng sẽ phải trả giá đắt nhất cho sự bất tuân, được thi hành theo sắc lệnh của chúng ta để tất cả mọi người đều biết sức mạnh của chúng ta."
  peace_expand_clan_influence_desc: "Gia tộc chúng ta sẽ vươn lên cao hơn nữa, giành lấy những quyền lợi và đất đai mới bằng cách tước đoạt của những kẻ chống đối chúng ta."
@@ -470,7 +522,11 @@
  reinstate_the_monarchy_desc: "Chế độ quân chủ sẽ trỗi dậy một lần nữa, lật đổ những kẻ cách mạng tìm cách chấm dứt dòng dõi hoàng gia."
  peace_revoke_clan_autonomy_desc: "Quyền tự chủ của họ sẽ bị tước đoạt, số phận của họ một lần nữa sẽ nằm dưới sự kiểm soát của chúng ta."
  sound_toll_exemption_desc: "Các thương nhân của chúng tôi sẽ được tự do đi qua [sound_toll], không bị đánh thuế và không bị gánh nặng bởi các khoản phí quá mức."
+ demand_tariff_exemption_desc: "Our merchants shall trade in their markets free of [tariffs|e]."
  steal_pops_desc: "Người dân của họ sẽ bị cưỡng bức tái định cư trên đất của chúng ta, làm cho đất nước chúng ta mạnh lên trong khi đất nước họ suy yếu."
  subjugate_natives_desc: "Dân bản địa sẽ phải quỳ gối và chấp nhận sự thống trị của chúng ta, và đất đai của họ sẽ thuộc về chúng ta một cách hợp pháp."
  peace_take_over_market_center_desc: "Trái tim của nền kinh tế của họ sẽ thuộc về chúng ta, chiếm đoạt vì vinh quang và lợi nhuận của đất nước."
  peace_take_shogunate_desc: "Quyền lãnh đạo trong [GetUniqueInternationalOrganization('japanese_shogunate').GetName] sẽ chuyển sang tay chúng ta. Điều này sẽ báo hiệu một kỷ nguyên mới khi vận mệnh của [ShowRegionName('japan_region')] từ nay sẽ được định hình bởi sự cai trị của chúng ta."
+ return_cores_to_country_entry: "Return [SCOPE.sLocation('target').GetName] to it's rightful core owner"
+ return_cores_to_country_entry_short: "[target.GetOwner.GetFlagIconWithNoTooltip] [SCOPE.sLocation('target').GetName] will be returned to [SCOPE.sLocation('target').GetController.GetName]"
+ 

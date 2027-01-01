@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  colonial_revolution.1.title: "Không đánh thuế nếu không có sự đại diện"
  colonial_revolution.1.desc: "Kể từ khi lãnh thổ của chúng ta được thành lập, chúng ta chỉ tồn tại để làm giàu cho [target_country.GetName] nước ngoài. Thật không may, chúng ta không nhận được sự đại diện bình đẳng nào cả trong các vấn đề [target_country.GetAdjectiveWithNoTooltip] lẫn các vấn đề của chính đất nước mình. Một số người đồng hương đáng kính nhất của chúng ta, được truyền cảm hứng bởi [ShowInstitutionName('enlightenment')], đang bàn về các lựa chọn khả thi để gây áp lực buộc quốc gia chủ quyền từ bỏ quyền lực, điều này có thể leo thang thành xung đột."
  colonial_revolution.1.a: "Ý tưởng của [ShowInstitutionNameWithNoTooltip('enlightenment')] sẽ thắng thế!"

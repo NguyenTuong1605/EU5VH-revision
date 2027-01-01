@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  privateers.1.title: "Các thương nhân địa phương yêu cầu hỗ trợ"
  privateers.1.desc: "Các thương nhân và thuyền trưởng tàu buôn ở [ROOT.GetCountry.GetName] đã cử một đại diện đến chính phủ, mô tả quê hương của họ là một vùng đất ngày càng vô pháp, nơi cướp biển hoành hành và tàu thuyền, cảng biển thường xuyên bị cướp phá. Họ lập luận rằng chính phủ đã bỏ mặc họ và yêu cầu được cấp kinh phí để xây dựng hệ thống phòng thủ chống lại các mối đe dọa ngày càng tăng. Nếu yêu cầu này không được chấp thuận, nhiều người cảm thấy họ đã mất quá nhiều và sẽ chuyển hoạt động kinh doanh của mình sang nơi khác."
  privateers.1.a: "Hãy gửi cho họ bất cứ thứ gì họ cần."

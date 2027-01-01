@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_swe_dan.1.title: "Số phận của miền Nam Halland"
  flavor_swe_dan.1.entry: "$flavor_swe_dan.1.title$"
  flavor_swe_dan.1.desc: "[GetCountry('DAN').GetLongName] vẫn còn nợ, và chúng ta có tiền dư dả. Chúng ta có thể đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')] từ họ, để thống nhất đất đai của chúng ta ở Scania."

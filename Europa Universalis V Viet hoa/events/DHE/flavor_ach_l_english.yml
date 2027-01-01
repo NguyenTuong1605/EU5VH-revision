@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ach.1.title: "Chuyến bay của [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetRulerTitle]"
  flavor_ach.1.entry: "Cuộc chạy trốn của người thừa kế Epirote"
  flavor_ach.1.desc: "Sau cuộc xâm lược [target_country2.GetAdjective] của [target_country.GetName], người thừa kế hợp pháp của [target_character.GetFather.GetName], [target_character.GetShortName], đã bị [GetCharacter('byz_andronikos_iii_palaiologos').GetName] lật đổ và thay thế bởi thống đốc hiện tại [target_country2.GetAdjectiveWithNoTooltip], [GetCharacter('epi_theodoros_synadenos').GetName]. May mắn thay, [target_character.GetShortNameWithNoTooltip] đã được phe chống [target_country2.GetAdjectiveWithNoTooltip] bí mật đưa ra khỏi đất nước và đưa ra trước [target_character2.GetName]."
@@ -48,6 +48,7 @@
  flavor_ach.7.b: "Hãy đề nghị chuyển yêu cầu bồi thường cho [epirus_country.GetNameWithNoTooltip] thay vì [nikephoros_ii_orsini.GetShortNameWithNoTooltip]."
  flavor_ach.7.b.entry: "Hãy đề nghị chuyển yêu cầu bồi thường cho $EPI$ thay vì $name_nikephoros.greek_language$."
  flavor_ach.7.c: "Hiện tại vẫn còn quá rủi ro."
+ variable_orsini_in_achaea_tt: "Nikephoros Orsini Eyes Epirus"
  nikephoros_ii_orsini_revolt: "Cuộc nổi dậy Orsini"
 
  flavor_ach.8.title: "[nikephoros_ii_orsini.GetNameWithNoTooltip] Khôi phục [epirus_country.GetNameWithNoTooltip]!"
@@ -58,6 +59,7 @@
  flavor_ach.8.b: "Chúng ta sẽ chỉ duy trì quan hệ mật thiết với [nikephoros_ii_orsini.GetLastNameWithNoTooltip]."
  flavor_ach.8.b.entry: "Chúng ta sẽ chỉ duy trì quan hệ mật thiết với $Orsini$."
  flavor_ach.8.c: "Đây là cơ hội để chúng ta tấn công!"
+ variable_supported_orsini_revolt_tt: "We Supported the Orsini Revolt"
 
  flavor_ach.9.title: "Cuộc nổi dậy ở [epirus_country.GetNameWithNoTooltip]"
  flavor_ach.9.desc: "Tin khủng khiếp! [epirus_country.GetAdjective] [epirus_country.GetGovernment.GetEstateName('nobles_estate')] với sự hậu thuẫn của [ach_scope_ruler.GetName] đã phát động một cuộc nổi dậy nhằm chiếm đoạt [epirus_country.GetName] cho [nikephoros_ii_orsini.GetName]. [epi_scope_ruler.GetName] đã yêu cầu [ROOT.GetCountry.GetName] can thiệp ngay lập tức để dập tắt cuộc nổi dậy."
@@ -81,14 +83,6 @@
  flavor_ach.11.b: "Chúng ta hãy tránh can thiệp vào [byz_country.GetAdjectiveWithNoTooltip] các vấn đề nội bộ."
  flavor_ach.11.b.entry: "Chúng ta hãy tránh can thiệp vào $BYZ_ADJ$ các vấn đề nội bộ."
 
- flavor_ach.12.title: "Làm hài lòng giới tinh hoa [ShowCultureNameWithNoTooltip('greek_culture')]"
- flavor_ach.12.entry: "Dân cư Hy Lạp ở Achaea"
- flavor_ach.12.desc: "Mặc dù [GetCountry('LAT').GetAdjective] cai trị [ShowScriptedGeographyName('greece_geography')] đã chứng kiến sự suy tàn của tầng lớp tinh hoa [ShowCultureName('greek_culture')] trước đây, nhưng ở một số khu vực của [ROOT.GetCountry.GetName], các thành viên của các gia đình [ShowCultureNameWithNoTooltip('greek_culture')] lâu đời hơn vẫn duy trì được quyền lực bằng cách thỏa hiệp với [ROOT.GetCountry.GetCulture.GetName] [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Tuy nhiên, kể từ khi [GetCountry('LAT').GetLongNameWithNoTooltip] sụp đổ, các thành viên của dân chúng [ShowCultureNameWithNoTooltip('greek_culture')] ngày càng chống đối [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] hơn. \n\nTìm kiếm một triều đại ổn định hơn, [scope_ruler.GetNameWithNoTooltip] đã mời các thành viên của các gia đình [ShowCultureNameWithNoTooltip('greek_culture')] còn lại ở [ROOT.GetCountry.GetNameWithNoTooltip] đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] để tìm ra một giải pháp thỏa hiệp. Tuy nhiên, một số [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] lại thúc đẩy việc mở rộng hơn nữa quyền lực của họ đối với dân chúng [ShowCultureNameWithNoTooltip('greek_culture')], lập luận rằng một tầng lớp tinh hoa [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] mạnh hơn sẽ trấn áp tình trạng bất ổn [ShowCultureNameWithNoTooltip('greek_culture')]."
- flavor_ach.12.a: "Duy trì hiện trạng hiện tại."
- flavor_ach.12.b: "Hãy đứng về phía [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
- flavor_ach.12.b.entry: "Hãy đứng về phía $nobles_estate$ của chúng tôi."
- flavor_ach.12.c: "Hãy cố gắng đạt được thỏa hiệp với các gia đình [ShowCultureNameWithNoTooltip('greek_culture')]."
-
  flavor_ach.13.title: "Mối đe dọa của [athens_country.GetNameWithNoTooltip]"
  flavor_ach.13.entry: "Sự cai trị của người Catalan đối với Athens"
  flavor_ach.13.desc: "Mặc dù nhiều lãnh chúa [GetCountry('LAT').GetAdjective] ở [ShowScriptedGeographyName('greece_geography')] đã đề nghị hỗ trợ cho [scope_ruler.GetName] và [scope_ruler.GetHisHer] yêu sách đối với [GetCountry('LAT').GetLongNameWithNoTooltip], [athens_country.GetLongName] trong những năm gần đây ngày càng trở nên thù địch, được củng cố bởi sự hậu thuẫn của Công ty [ShowCultureName('catalan')]. Tuy nhiên, một số người bất mãn [athens_country.GetAdjectiveWithNoTooltip] [athens_country.GetGovernment.GetEstateName('nobles_estate')] đã liên hệ với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] với hy vọng nhận được sự hỗ trợ để trục xuất Công ty [ShowCultureNameWithNoTooltip('catalan')] khỏi [athens_country.GetNameWithNoTooltip], và đổi lại sẽ thể hiện lòng trung thành với [ROOT.GetCountry.GetNameWithNoTooltip]."
@@ -110,6 +104,7 @@
  flavor_ach.14.b.entry: "Bổ nhiệm một thành viên của [ShowCultureNameWithNoTooltip('french')] $nobles_estate$, nhưng thực thi các đặc quyền cho những người [ShowCultureNameWithNoTooltip('greek_culture')] trong $ATH$."
  flavor_ach.14.c: "Hãy bổ nhiệm một số [ShowCultureNameWithNoTooltip('greek_culture')] [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] để nắm quyền điều hành [athens_country.GetNameWithNoTooltip]."
  flavor_ach.14.c.entry: "Hãy bổ nhiệm một số [ShowCultureNameWithNoTooltip('greek_culture')] $nobles_estate$ để nắm quyền điều hành $ATH$."
+ variable_ach_vassalize_athens_for_reward_tt: "Athens may be Vassalized as a Reward"
 
  flavor_ach.15.title: "Sự thăng thiên của [scope_ruler.GetNameWithNoTooltip]"
  flavor_ach.15.entry: "Sự suy tàn của chế độ đế chế La Mã"
@@ -118,22 +113,13 @@
  flavor_ach.15.b: "Hãy tận dụng buổi lễ để thúc đẩy những nỗ lực khôi phục đế chế."
  flavor_ach.15.c: "Hãy tận dụng lễ đăng quang để lấy lòng các lãnh chúa trung thành."
 
- flavor_ach.16.title: "[the_pope.GetNameWithNoTooltip] Cung cấp hỗ trợ để khôi phục [GetCountry('LAT').GetLongNameWithNoTooltip]"
- flavor_ach.16.entry: "Giáo hoàng quan tâm đến việc khôi phục đế chế La Mã."
- flavor_ach.16.desc: "Sau khi chú ý đến các chiến dịch của chúng tôi ở [ShowScriptedGeographyName('greece_geography')], [the_pope.GetName] đã cử một sứ giả từ [scope_papal_states.GetName] đưa ra đề nghị hỗ trợ chúng tôi.\n\nNhận thấy yêu sách của chúng tôi về [ShowGovernmentReformName('ach_heirs_of_the_latin_empire')], [the_pope.GetShortNameWithNoTooltip] đã đề nghị hỗ trợ tài chính và chính trị của [scope_papal_states.GetNameWithNoTooltip] nếu chúng tôi đồng ý hỗ trợ [scope_papal_states.GetGovernment.GetRulerTitle] trong [the_pope.GetHisHer] nỗ lực hàn gắn quan hệ giữa các Giáo hội [ShowReligionAdjective('catholic')] và [ShowReligionAdjective('orthodox')].\n\n[the_pope.GetNameWithNoTooltip] cũng đã kêu gọi rằng nếu [constantinople_location.GetName] được giành lại, thảm kịch mà Cuộc Thập tự chinh thứ tư mang đến cho [constantinople_location.GetRank.GetName] không được lặp lại."
- flavor_ach.16.a: "Đồng ý với các yêu cầu của sứ giả [scope_papal_states.GetAdjectiveWithNoTooltip] để đổi lấy sự hỗ trợ của họ."
- flavor_ach.16.a.entry: "Đồng ý với các yêu cầu của sứ giả $PAP_ADJ$ để đổi lấy sự hỗ trợ của họ."
- flavor_ach.16.b: "Chúng ta không cần [the_pope.GetShortNameWithNoTooltip] phải thi lại [constantinople_location.GetNameWithNoTooltip]."
- flavor_ach.16.b.entry: "Chúng ta không cần anh ấy thi lại [ShowLocationNameWithNoTooltip('constantinople')]."
- lat_aggressive_conversion_policies_tt: "[the_pope.GetName] có thể yêu cầu chúng tôi áp dụng các chính sách chuyển đổi khắc nghiệt nếu chúng tôi thành lập [GetCountry('LAT').GetLongName], để đổi lấy sự hỗ trợ [the_pope.GetHisHer]"
-
  flavor_ach.17.title: "[constantinople_location.GetNameWithNoTooltip] Đã được khôi phục!"
  flavor_ach.17.entry: "Thành Constantinople đã được giành lại!"
  flavor_ach.17.desc: "Điều từng được coi là nhiệm vụ bất khả thi cuối cùng đã được hoàn thành: [constantinople_location.GetName] cuối cùng đã được giành lại! Mặc dù phần lớn [constantinople_location.GetRank.GetName] vẫn chưa hồi phục, [scope_ruler.GetName] đã thúc giục binh lính [ROOT.GetCountry.GetAdjective] thận trọng trong khi tái chiếm [constantinople_location.GetNameWithNoTooltip] để tránh gây bất ổn thêm cho dân chúng.\n\nVới phần lớn [constantinople_location.GetNameWithNoTooltip] đã được bảo đảm và cung điện Hoàng gia Blachernae bị bỏ hoang, [scope_ruler.GetNameWithNoTooltip] đã yêu cầu giới tinh hoa [ROOT.GetCountry.GetAdjectiveWithNoTooltip] nhanh chóng tuyên bố khôi phục [GetCountry('LAT').GetLongName], mặc dù các thành viên thận trọng của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã thúc giục chúng ta trước tiên phải củng cố vị trí của mình."
  flavor_ach.17.a: "Đã đến lúc chúng ta thiết lập lại quyền cai trị của mình đối với [constantinople_location.GetNameWithNoTooltip]."
  flavor_ach.17.a.entry: "Đã đến lúc chúng ta thiết lập lại quyền cai trị của mình đối với [ShowLocationNameWithNoTooltip('constantinople')]."
  flavor_ach.17.b: "Chúng ta nên củng cố vị thế của mình trước khi chính thức khôi phục đế chế."
- flavor_ach.17.c: "Cướp [constantinople_location.GetNameWithNoTooltip] để lấy hết của cải còn lại của nó!"
+ flavor_ach.17.c: "Cướp [constantinople_location.GetNameWithNoTooltip] để lấy hết của cải còn lại của nó!" 
  flavor_ach.17.c.entry: "Cướp [ShowLocationNameWithNoTooltip('constantinople')] để lấy hết của cải còn lại của nó!"
 
  

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  regencies.1.title: "Đăng quang cho nhiếp chính"
  regencies.1.desc: "Cái chết yểu của [target_previous_ruler.GetName] đã buộc [ROOT.GetCountry.GetFlavorRank] của chúng ta phải bước vào thời kỳ nhiếp chính cho đến khi tìm được người thừa kế thích hợp. $regencies.1.desc.base$"
  regencies.1.desc.fallback: "Ngai vàng đã bỏ trống một thời gian khá dài. Những ký ức về vị vua cũ của [ROOT.GetCountry.GetFlavorRank] đã phai nhạt, và vẫn chưa có dấu hiệu nào cho thấy có người thừa kế tiềm năng nào có thể lên ngôi. $regencies.1.desc.base$"
@@ -31,3 +31,7 @@
  regencies.7.desc: "Đôi khi hy vọng được tìm thấy ở những nơi không ngờ tới nhất. Kể từ khi bắt đầu thời kỳ nhiếp chính [ROOT.GetCountry.GetGovernment.GetActiveRegent.GetHerHis], [ROOT.GetCountry.GetGovernment.GetActiveRegent.GetName] đã chứng tỏ là một người cai trị xuất sắc, luôn nhận thức được nhu cầu của người dân. Thậm chí có người còn nói rằng đất nước chúng ta sẽ thịnh vượng hơn nếu [ROOT.GetCountry.GetGovernment.GetActiveRegent.GetSheHe] tiếp tục nắm quyền thêm một thời gian nữa... \n\nVới việc [ROOT.GetCountry.GetGovernment.GetHeir.GetName] sắp đến tuổi trưởng thành, điều đó hoàn toàn không thể xảy ra. Tuy nhiên, sự bất tài của [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] đã khiến hầu hết các thầy cô [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHis] tức giận, nhiều người trong số họ đã rời bỏ triều đình sau khi cố gắng kiềm chế [ROOT.GetCountry.GetGovernment.GetHeir.GetHimHer] nhưng không thành công."
  regencies.7.a: "Tôi chắc chắn là có thể làm được điều gì đó..."
  regencies.7.b: "[ROOT.GetCountry.GetGovernment.GetHeir.GetSheHe|U] không phải là người thừa kế bất tài đầu tiên."
+ regencies.8.title: "The Regency Council"
+ regencies.8.desc: "No heir to the throne has been found, and the [ROOT.GetCountry.GetFlavorRank] remains in the hands of [target_character.GetName], a cleric who can neither take the crown nor provide a successor of [target_character.GetHerHis] own.\n\nWeary of the long regency, the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] have put forward [council_candidate.GetName] to take the throne and found a new ruling line."
+ regencies.8.a: "Crown [council_candidate.GetShortNameWithNoTooltip]."
+ regencies.8.b: "The throne must wait for a rightful heir."

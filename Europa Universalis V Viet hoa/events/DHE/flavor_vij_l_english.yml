@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_vij.1.title: "Quản lý Vương quốc"
  flavor_vij.1.entry: "$flavor_vij.1.title$"
  flavor_vij.1.desc: "Dưới sự cai trị tài giỏi của [ROOT.GetCountry.GetGovernment.GetRuler.GetName], chúng tôi đã mở rộng sang phần phía nam của $india$ và hiện đang cai trị người dân [ShowCultureName('telugu')] và [ShowCultureName('tamil')] cùng ngôn ngữ riêng của họ. Để đảm bảo sự ổn định của [ROOT.GetCountry.GetFlavorRank] chúng tôi, chúng tôi nên hội nhập những người này sâu hơn vào đất nước thay vì coi họ là thần dân xa lạ. Bước đầu tiên theo hướng đó có thể là trao cho họ quyền bào chữa bằng ngôn ngữ của họ, bất kể tòa án [ShowCultureName('kannadiga')] của chúng tôi."
@@ -113,6 +113,7 @@
  flavor_vij.19.historical_info: "Mặc dù phần lớn nội dung đã bị thất lạc theo thời gian, Madhura Vijayam mô tả chi tiết cuộc đời của Kumara Kampana, con trai của Bukka Raya I, và chứa đựng những thông tin về sự sụp đổ của Vương quốc Hồi giáo Madurai. Vì lý do đó, nó không chỉ là một bài thơ mà còn là một tư liệu lịch sử. Tác phẩm được tái phát hiện vào năm 1916, cho phép nó được in ấn và xuất bản ra toàn thế giới."
  flavor_vij.19.a: "Chúng ta hoàn toàn có khả năng thực hiện nỗ lực đó."
  flavor_vij.19.b: "Bỏ tiền ra mua vài bài thơ ư? Tốn kém quá."
+ variable_vij_harihara_or_bukka_raya_conquered_madurai_flag_tt: "Madurai has been Conquered"
  
  flavor_vij.20.title: "[target_character.GetNameWithNoTooltip]"
  flavor_vij.20.entry: "Nachana Somanatha, Phiên dịch viên tòa án"

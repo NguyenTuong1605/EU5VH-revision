@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
  flavor_geo.1.title: "Sự [ShowCultureGroupNameWithNoTooltip('mongolian_group')] trục xuất"
  flavor_geo.1.entry: "Vụ trục xuất nhóm người Mông Cổ"
@@ -178,6 +178,7 @@
  flavor_geo.26.desc: "Việc [GetCountry('TIM').GetAdjective] gần đây bị ép buộc chấp nhận đức tin [ROOT.GetCountry.GetGovernment.GetRulerTitle] rõ ràng không được đa số dân chúng đón nhận một cách tích cực. Niềm tin [ROOT.GetCountry.GetReligion.GetAdjective] của chúng ta không thể dễ dàng bị lung lay bởi ảnh hưởng nước ngoài, ngay cả khi bị đe dọa bởi chiến tranh. Nhiều người cho rằng [target_character.GetName] nên từ bỏ sự cải đạo đó và thay vào đó chuẩn bị bảo vệ đức tin chân chính."
  flavor_geo.26.a: "Thực chất đó là một mưu mẹo, và nó đã đạt được mục đích của mình."
  flavor_geo.26.b: "Việc đã rồi thì thôi."
+ variable_timur_conversion_variable_tt: "Our Faith was Shaped by Timur's Conquest"
 
  flavor_geo.27.title: "[target_character2.GetNameWithNoTooltip]"
  flavor_geo.27.entry: "Giorgi Saakadze"

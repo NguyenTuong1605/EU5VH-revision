@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  mercantilism_events.1.title: "Nhập khẩu lương thực để chống nạn đói"
  mercantilism_events.1.desc: "Tình trạng thiếu lương thực gần đây ở một số vùng trên cả nước đã khiến nhiều người trong số [ROOT.GetCountry.GetAdjective] đặt câu hỏi về các chính sách thương mại ngăn cản việc nhập khẩu các mặt hàng thiết yếu. Mọi người đang kêu gọi nới lỏng các rào cản thương mại, hy vọng rằng cuộc khủng hoảng có thể được giảm nhẹ bằng cách mua lương thực từ các quốc gia giàu có hơn."
  mercantilism_events.1.a: "Trong thời điểm khó khăn này, mạng sống quan trọng hơn chính trị."

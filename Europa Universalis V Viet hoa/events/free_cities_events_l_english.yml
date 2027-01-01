@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  free_cities.1.title: "Sự tự do [ROOT.GetCountry.GetCapital.GetRank.GetNameWithNoTooltip] của [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
  free_cities.1.desc: "[ROOT.GetCountry.GetCapital.GetRank.GetNameWithNoTooltip] của [ROOT.GetCountry.GetCapital.GetName] đã được trao quyền Trực tiếp của Đế chế với tư cách là [ShowSpecialStatusName('free_city')] của [GetUniqueInternationalOrganization('hre').GetName]. Mặc dù có nhiều thành phố tự trị quan trọng trong Đế chế, [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] giờ đây có thứ gì đó vượt xa sự giàu có và quy mô của nó để bảo vệ - các quyền tự do kinh tế và chính trị được [GetUniqueInternationalOrganization('hre').GetLeaderTitle] [target_ruler.GetHerselfHimself] đảm bảo vĩnh viễn."
  free_cities.1.a: "[ROOT.GetCountry.Custom('common_string_positive')]"

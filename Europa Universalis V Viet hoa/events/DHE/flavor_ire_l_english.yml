@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ireland.10.title: "Sự châm biếm gay gắt"
  ireland.10.desc: "Thơ ca của các thi sĩ theo truyền thống được coi là một biên niên sử đáng tin cậy về [bard_country.GetCulture.GetName] lịch sử; do đó, nó có thể được khai thác để đạt được lợi ích chính trị.\n\nMột trong những thi sĩ làm việc cho [bard_ruler.GetName] đã viết một bài thơ châm biếm đặc biệt gay gắt về [neighbor_ruler.GetName], người cai trị [neighbor_ruler.GetCountry.GetName].\n\nCùng với một số lời lăng mạ hài hước và nhắm đúng mục tiêu, nó cũng đặt dòng máu của [neighbor_ruler.GetHisHer] vào nghi vấn."
  ireland.10.a: "Điều này sẽ hủy hoại danh tiếng của [neighbor_ruler.GetShortNameWithNoTooltip]!"

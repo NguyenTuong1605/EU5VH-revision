@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ayu.1.title: "Sự thành lập của $ayutthaya$"
  flavor_ayu.1.entry: "$flavor_ayu.1.title$"
  flavor_ayu.1.desc: "Sau khi thống nhất các vùng lãnh thổ [GetCountry('LAV').GetName] và [GetCountry('ADH').GetName] dưới sự cai trị của [target_ruler.GetHerHis], giờ đây [target_ruler.GetName] đã đặt [target_ruler.GetHerHis] tầm nhìn lên những tầm cao hơn. Sử dụng [target_ruler.GetHerHis] mối quan hệ mật thiết với người dân [GetCountry('SPN').GetName], [target_ruler.GetSheHe] đã đưa ra đề xuất thành lập một thành phố mới trên vùng đất xung quanh [target_location.GetName], từ đó [target_ruler.GetSheHe] nhắm đến việc cai trị tất cả các vùng lãnh thổ như một quốc gia thống nhất. Thành phố, và quốc gia mới này, sẽ được gọi là $ayutthaya$, mang lại cho nó một bản sắc [ShowCultureName('thai_culture')] riêng biệt, tách rời khỏi [ShowLanguageName('sanskrit_language')] cũ của [target_location.GetNameWithNoTooltip]."
@@ -92,4 +92,4 @@
  flavor_ayu.1003.a.entry: "$AYU$ là cường quốc đang nổi lên."
  flavor_ayu.1003.b: "[GetCountry('SUK').GetNameWithNoTooltip] có nhiều truyền thống hơn."
  flavor_ayu.1003.b.entry: "$SUK$ có nhiều truyền thống hơn."
- flavor_ayu.1003.c: "Tình hình hiện tại không có gì sai cả."
+ flavor_ayu.1003.c: "Tình hình hiện tại không có gì sai cả." 

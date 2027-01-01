@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  START_TUTORIAL_LESSON_EFFECT: "Bắt đầu bài học"
  START_TUTORIAL_LESSON_PAST_EFFECT: "Bài học đã bắt đầu"
 
@@ -11,7 +11,7 @@
  tutorial_lesson_button_refuse: "Không bao giờ!"
  tutorial_lesson_button_explain: "Hãy giải thích đi."
  tutorial_lesson_button_excellent: "Xuất sắc"
- tutorial_lesson_button_elaborate: "Kể cho tôi nghe thêm đi"
+ tutorial_lesson_button_elaborate: "Kể cho tôi nghe thêm đi" 
  tutorial_lesson_button_back: "Mặt sau"
  tutorial_lesson_button_repeat_step: "Hãy thử lại"
  tutorial_lesson_button_come_again: "Xin hãy nhắc lại"
@@ -60,24 +60,24 @@
 
 
  lesson_core_loop_0: "@caesar! Giới thiệu lối chơi"
- lesson_core_loop_0_desc: "#high Europa Universalis V#! là một trò chơi rộng lớn cho phép vô số phong cách chơi và khả năng khác nhau.\n\n Cho dù bạn tự cho mình là một kẻ chinh phục tàn nhẫn, một chính trị gia sắc sảo hay một nhà quản trị được trời phú cho tài năng như thần Midas, thì vẫn có một số nguyên tắc cơ bản mà mọi người cai trị thành công cần phải nắm vững. Hãy cùng xem xét chúng!"
+ lesson_core_loop_0_desc: "#high Europa Universalis V#! là một trò chơi rộng lớn cho phép vô số phong cách chơi và khả năng khác nhau.\n\n Cho dù bạn tự cho mình là một kẻ chinh phục tàn nhẫn, một chính trị gia sắc sảo hay một nhà quản trị được trời phú cho tài năng như thần Midas, thì vẫn có một số nguyên tắc cơ bản mà mọi người cai trị thành công cần phải nắm vững. Hãy cùng xem xét chúng!" 
 
  lesson_core_loop_1: "[gold_icon] Cân bằng"
- lesson_core_loop_1_desc: "Như chúng ta đã đề cập, [gold_with_icon|e] là một trong những nguồn tài nguyên quan trọng nhất trong trò chơi. Hầu hết các hành động đều tốn [gold], và rất thường xuyên, khả năng áp đặt ý chí của bạn với tư cách là người cai trị, cả bên ngoài và bên trong [country_with_icon|e], sẽ phụ thuộc vào sự giàu có mà bạn có thể tập trung vào tay mình. Con đường dẫn đến sự thống trị toàn cầu được lát bằng vàng và máu. \n\nHầu hết tài chính của bạn được kiểm soát từ [Link('economy', '', '@economy_panel! Balance Panel')], vì vậy hãy cùng xem xét kỹ hơn về nó."
+ lesson_core_loop_1_desc: "Như chúng ta đã đề cập, [gold_with_icon|e] là một trong những nguồn tài nguyên quan trọng nhất trong trò chơi. Hầu hết các hành động đều tốn [gold], và rất thường xuyên, khả năng áp đặt ý chí của bạn với tư cách là người cai trị, cả bên ngoài và bên trong [country_with_icon|e], sẽ phụ thuộc vào sự giàu có mà bạn có thể tập trung vào tay mình. Con đường dẫn đến sự thống trị toàn cầu được lát bằng vàng và máu. \n\nHầu hết tài chính của bạn được kiểm soát từ [Link('economy', '', '@economy_panel! Balance Panel')], vì vậy hãy cùng xem xét kỹ hơn về nó." 
  lesson_core_loop_open_balance: "Mở bảng điều khiển Cân bằng"
 
  lesson_core_loop_2: "[gold_icon] Cân bằng"
- lesson_core_loop_2_desc: "Tại đây bạn có thể tìm thấy tổng quan về [budget_with_icon|e] của mình. Sự khác biệt giữa [income_with_icon|e] và [expenses_with_icon|e] của bạn sẽ được cộng vào [treasury_with_icon|e] của bạn vào cuối mỗi tháng. Bạn có thể điều chỉnh các thanh trượt khác nhau trong bảng này để sửa đổi [balance] hàng tháng của mình. \n\nNhư chúng ta vừa thấy, sự khác biệt giữa thu nhập và chi phí hàng tháng của bạn cũng được hiển thị ở #high Thanh trên cùng#!."
+ lesson_core_loop_2_desc: "Tại đây bạn có thể tìm thấy tổng quan về [budget_with_icon|e] của mình. Sự khác biệt giữa [income_with_icon|e] và [expenses_with_icon|e] của bạn sẽ được cộng vào [treasury_with_icon|e] của bạn vào cuối mỗi tháng. Bạn có thể điều chỉnh các thanh trượt khác nhau trong bảng này để sửa đổi [balance] hàng tháng của mình. \n\nNhư chúng ta vừa thấy, sự khác biệt giữa thu nhập và chi phí hàng tháng của bạn cũng được hiển thị ở #high Thanh trên cùng#!." 
 
  lesson_core_loop_3: "[taxes_icon] Thuế"
- lesson_core_loop_3_desc: "Phần lớn của cải trong #high Europa Universalis V#! được tạo ra hàng tháng trên vùng đất bạn sở hữu: [locations_with_icon|e] của bạn.\n\nChúng ta sẽ nói về Địa điểm sau. Hiện tại, bạn có thể di chuột qua [tax_base_with_icon|e] số ở góc trên bên trái để xem thông tin chi tiết về các Địa điểm giàu nhất của bạn. Đó là nơi [gold_with_icon|e] đang được tạo ra trong [country_icon] [Player.GetLongName]."
+ lesson_core_loop_3_desc: "Phần lớn của cải trong #high Europa Universalis V#! được tạo ra hàng tháng trên vùng đất bạn sở hữu: [locations_with_icon|e] của bạn.\n\nChúng ta sẽ nói về Địa điểm sau. Hiện tại, bạn có thể di chuột qua [tax_base_with_icon|e] số ở góc trên bên trái để xem thông tin chi tiết về các Địa điểm giàu nhất của bạn. Đó là nơi [gold_with_icon|e] đang được tạo ra trong [country_icon] [Player.GetLongName]." 
 
  lesson_core_loop_4: "[taxes_icon] Thuế"
- lesson_core_loop_4_desc: "Tuy nhiên, những [gold_with_icon|e] đó không trực tiếp vào [treasury_with_icon|e] của bạn. Là Chính phủ, bạn chỉ thu được một phần nhỏ [tax_base_with_icon|e] bằng cách lấy [taxes_with_icon|e] từ [estates_with_icon|e] của mình. \n\nBạn có thể đặt mức thuế bằng cách điều chỉnh thanh trượt thuế trong bảng ngân sách. Hãy để ý xem [estate_satisfaction_with_icon|e] của họ giảm xuống như thế nào khi bạn đánh thuế họ nhiều hơn. Các điền trang không thích thuế. \n\nMức [maximum_tax_with_icon|e] mà bạn có thể đặt cho mỗi điền trang phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ quyền lực của họ. Đôi khi, bạn có thể không thể đánh thuế một điền trang cụ thể nào cả. \n\nHiện tại, chúng tôi khuyên bạn nên tự động hóa thuế của mình bằng cách nhấp vào biểu tượng @automation! #W Bánh răng#!. Điều đó sẽ đánh thuế họ với số tiền vừa đủ để giữ cho sự hài lòng của họ trên #G 50%#! [estate_satisfaction_icon] ngay khi bạn tiếp tục trò chơi."
+ lesson_core_loop_4_desc: "Tuy nhiên, những [gold_with_icon|e] đó không trực tiếp vào [treasury_with_icon|e] của bạn. Là Chính phủ, bạn chỉ thu được một phần nhỏ [tax_base_with_icon|e] bằng cách lấy [taxes_with_icon|e] từ [estates_with_icon|e] của mình. \n\nBạn có thể đặt mức thuế bằng cách điều chỉnh thanh trượt thuế trong bảng ngân sách. Hãy để ý xem [estate_satisfaction_with_icon|e] của họ giảm xuống như thế nào khi bạn đánh thuế họ nhiều hơn. Các điền trang không thích thuế. \n\nMức [maximum_tax_with_icon|e] mà bạn có thể đặt cho mỗi điền trang phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ quyền lực của họ. Đôi khi, bạn có thể không thể đánh thuế một điền trang cụ thể nào cả. \n\nHiện tại, chúng tôi khuyên bạn nên tự động hóa thuế của mình bằng cách nhấp vào biểu tượng @automation! #W Bánh răng#!. Điều đó sẽ đánh thuế họ với số tiền vừa đủ để giữ cho sự hài lòng của họ trên #G 50%#! [estate_satisfaction_icon] ngay khi bạn tiếp tục trò chơi." 
  lesson_core_loop_automate_taxes: "Tự động hóa việc tính thuế cho tất cả các bất động sản"
 
  lesson_core_loop_5: "[income_icon] Thu nhập hàng tháng"
- lesson_core_loop_5_desc: "Ngoài [taxes_with_icon|e], một nguồn quan trọng khác của [income_with_icon|e] là [minting_with_icon|e]. Bạn có thể tự do tạo ra tiền tùy thích để cân bằng ngân sách của mình, nhưng tạo ra quá nhiều sẽ gây ra [inflation_with_icon|e].\n\nBạn có thể tìm hiểu thêm về [inflation] trong [Link('hints', 'selected_hint = hint_inflation', '@hint! Inflation Hint')]."
+ lesson_core_loop_5_desc: "Ngoài [taxes_with_icon|e], một nguồn quan trọng khác của [income_with_icon|e] là [minting_with_icon|e]. Bạn có thể tự do tạo ra tiền tùy thích để cân bằng ngân sách của mình, nhưng tạo ra quá nhiều sẽ gây ra [inflation_with_icon|e].\n\nBạn có thể tìm hiểu thêm về [inflation] trong [Link('hints', 'selected_hint = hint_inflation', '@hint! Inflation Hint')]." 
  lesson_core_loop_minting: "Di chuyển các thanh trượt đúc tiền để đúc ra một số đồng Ducats sáng bóng."
  lesson_core_loop_inflation: "Hãy đảm bảo bạn không gây ra lạm phát."
 
@@ -93,12 +93,12 @@
  lesson_core_loop_7b_desc: "Tuyệt vời! Một tháng đã trôi qua, và chúng tôi đã #high Tạm dừng#! trò chơi cho bạn.\n\n Giờ bạn có thể thấy các con số đã được cập nhật và [estates_with_icon|e] của bạn đang đóng góp phần xứng đáng [taxes_with_icon|e]. Nhiều phép tính trong trò chơi này diễn ra vào cuối tháng.\n\n Hãy cùng xem [expenses_with_icon|e] bây giờ."
 
  lesson_core_loop_8: "[expenses_icon] Chi phí hàng tháng"
- lesson_core_loop_8_desc: "Nhiều hành động trong trò chơi tốn [gold_with_icon|e] ngay khi bạn thực hiện chúng. Nhưng ngay cả khi bạn không chủ động chi tiêu [gold], [budget_with_icon|e] của bạn vẫn phải chịu gánh nặng chi phí hàng tháng thường xuyên [expenses_with_icon|e]. \n\nBạn có thể chi tiêu [gold] để tăng [stability_with_icon|e] và [legitimacy_with_icon|e], hai chỉ số quan trọng nhất mà chúng ta đã thấy ở #high Thanh trên cùng#!. Chúng tôi khuyên bạn nên chi tiêu ít nhất đủ để chúng không bị giảm. \n\nChi phí [maintenance_with_icon|e] cho danh tiếng [armies_with_icon|e], [navies_with_icon|e] và [fortifications_with_icon|e] hoạt động của bạn có thể trở thành một trở ngại đáng kể đối với [budget] của bạn. Giảm [maintenance] của chúng trong thời bình là một ý tưởng hợp lý."
+ lesson_core_loop_8_desc: "Nhiều hành động trong trò chơi tốn [gold_with_icon|e] ngay khi bạn thực hiện chúng. Nhưng ngay cả khi bạn không chủ động chi tiêu [gold], [budget_with_icon|e] của bạn vẫn phải chịu gánh nặng chi phí hàng tháng thường xuyên [expenses_with_icon|e]. \n\nBạn có thể chi tiêu [gold] để tăng [stability_with_icon|e] và [legitimacy_with_icon|e], hai chỉ số quan trọng nhất mà chúng ta đã thấy ở #high Thanh trên cùng#!. Chúng tôi khuyên bạn nên chi tiêu ít nhất đủ để chúng không bị giảm. \n\nChi phí [maintenance_with_icon|e] cho danh tiếng [armies_with_icon|e], [navies_with_icon|e] và [fortifications_with_icon|e] hoạt động của bạn có thể trở thành một trở ngại đáng kể đối với [budget] của bạn. Giảm [maintenance] của chúng trong thời bình là một ý tưởng hợp lý." 
  lesson_core_loop_positive_income: "Điều chỉnh thanh trượt ngân sách để có số dư dương hàng tháng."
  
 
  lesson_core_loop_9: "[budget_icon] Tóm tắt ngân sách"
- lesson_core_loop_9_desc: "Tuyệt vời! Bạn đã hiểu những điều cơ bản về quản lý [budget_with_icon|e]. Hãy cùng tóm tắt lại một chút: \n\n$BULLET$[income_with_icon|e] và [expenses_with_icon|e] được tính vào cuối tháng. \n\n$BULLET$[gold_with_icon|e] được tạo ra trong [locations_with_icon|e] của bạn và được thu thập bởi [estates], mà bạn [tax_with_icon|e] để cung cấp nhiên liệu cho [treasury_with_icon|e]. \n\n$BULLET$[estates_with_icon|e] không đặc biệt thích bị đánh thuế. \n\n\nNhưng những [estates] này là ai, tôi nghe bạn hỏi, và tại sao chúng không tuân theo mọi ý muốn của bạn?"
+ lesson_core_loop_9_desc: "Tuyệt vời! Bạn đã hiểu những điều cơ bản về quản lý [budget_with_icon|e]. Hãy cùng tóm tắt lại một chút: \n\n$BULLET$[income_with_icon|e] và [expenses_with_icon|e] được tính vào cuối tháng. \n\n$BULLET$[gold_with_icon|e] được tạo ra trong [locations_with_icon|e] của bạn và được thu thập bởi [estates], mà bạn [tax_with_icon|e] để cung cấp nhiên liệu cho [treasury_with_icon|e]. \n\n$BULLET$[estates_with_icon|e] không đặc biệt thích bị đánh thuế. \n\n\nNhưng những [estates] này là ai, tôi nghe bạn hỏi, và tại sao chúng không tuân theo mọi ý muốn của bạn?" 
 
  lesson_estates_1: "[estates_icon] Vương miện và các điền trang"
  lesson_estates_1_desc: "[estates_with_icon|e] là một trong những trụ cột của việc cai trị ở #high Europa Universalis V#!. Họ không chỉ là nguồn gốc của [taxes_with_icon|e], mà còn có thể là những tài sản mạnh mẽ khi trung thành, hoặc kẻ thù đáng sợ khi bất trung.\n\nHãy cùng xem xét kỹ hơn về họ trong @government_panel![Link('government', 'tabcontent = estates', 'lateralview_government_entry_name')]."
@@ -118,7 +118,7 @@
  lesson_map_1: "[known_world_icon] Bản đồ"
  lesson_map_1_desc: "Thế giới của #high Europa Universalis V#! được tạo thành từ các [countries_with_icon|e] quốc gia khác nhau sở hữu [locations_with_icon|e] trên bản đồ, nơi họ khai thác tài nguyên và nhân lực cần thiết để vượt trội hơn các nước láng giềng.\n\n Nếu bạn thu nhỏ bản đồ, bạn sẽ thấy [country] tên các quốc gia xuất hiện trên bản đồ. Di chuột qua chúng sẽ hiển thị [country] chú thích, và nhấp vào chúng sẽ mở #high Bảng Quốc gia Nước ngoài#!, nơi bạn có thể tìm hiểu và tương tác với [country]."
  lesson_trigger_zoom_out: "@centerscroll! Thu nhỏ để xem các quốc gia"
- lesson_trigger_foreign_country: "Mở bảng Quốc gia bằng cách @leftclick!#high Nhấp chuột trái#! vào một Quốc gia nước ngoài"
+ lesson_trigger_foreign_country: "Mở bảng Quốc gia bằng cách @leftclick!#high Nhấp chuột trái#! vào một Quốc gia nước ngoài" 
 
  lesson_map_2: "[known_world_icon] Bản đồ"
  lesson_map_2_desc: "[countries_with_icon|e] không là gì nếu thiếu [locations_with_icon|e]. [locations] là trái tim của nền kinh tế và chính trị của bất kỳ [country] nào ở #high Europa Universalis V#!. Chúng sản xuất [goods_with_icon|e] và tạo ra [tax_base_with_icon|e], nhưng chúng cũng là nơi sinh sống của [population_with_icon|e] các loại [pop_types_with_icon|e], [religions_with_icon|e] và [cultures_with_icon|e] khác nhau. \n\n[locations] có thể có 3 [location_rank_with_icon|e]:\n$BULLET_WITH_TAB$@city! [ShowLocationRankName('city')]\n$BULLET_WITH_TAB$@town! [ShowLocationRankName('town')]\n$BULLET_WITH_TAB$@rural_settlement! [ShowLocationRankName('rural_settlement')]\n\n Các cấp bậc địa điểm khác nhau có [pop_types], [buildings_with_icon|e] và các yếu tố bổ trợ khác nhau."
@@ -179,7 +179,7 @@
  lesson_basics_map_modes: "@mapmode! Chế độ bản đồ"
  lesson_basics_map_modes_complete: "@mapmode! Chế độ bản đồ"
  lesson_basics_map_modes_desc: "Có hàng tá Chế độ Bản đồ khác nhau trong trò chơi này có thể được sử dụng để hiển thị đủ loại dữ liệu.\n\nVí dụ, bạn có thể quan tâm đến các loại [markets_with_icon|e] khác nhau trên khắp thế giới, hoặc sự phân bố của [population_with_icon|e] trong [country_with_icon|e] của bạn.\n\nBạn có thể truy cập tất cả các Chế độ Bản đồ bằng cách di chuột qua tiện ích ở cuối màn hình và chọn một Chế độ Bản đồ cụ thể. Hãy thoải mái khám phá, nhưng đừng cảm thấy cần phải làm quen với tất cả chúng ngay lập tức.\n\nHãy nhớ quay lại Chế độ Bản đồ mặc định bằng cách nhấn #high Ctrl+Q#! hoặc chọn nó từ Bảng Chế độ Bản đồ."
- lesson_basics_open_map_mode_widget: "Mở bảng Chế độ Bản đồ (được tô sáng)"
+ lesson_basics_open_map_mode_widget: "Mở bảng Chế độ Bản đồ (được tô sáng)" 
  lesson_basics_return_map_mode_widget: "Trở lại Chế độ Bản đồ Địa hình mặc định (#high Ctrl+Q#!)"
 
  lesson_road: "[road_icon] Đường"
@@ -239,7 +239,7 @@
  lesson_diplomacy_open_society: "Mở bảng điều khiển Xã hội"
  lesson_diplomacy_open_pops: "Mở tab Pops"
  lesson_diplomacy_1: "@society_panel! Xã hội"
- lesson_diplomacy_1_desc: "Trong bảng điều khiển này, bạn có thể xem và truy cập các khía cạnh hướng đến con người hơn của [country_with_icon|e]. Mục [population_with_icon|e] trong #high Thanh trên cùng#! cho bạn biết hiện có bao nhiêu người đang sống trong [country] khu vực của bạn, cũng như giá trị đó biến động như thế nào theo từng tháng.\n\nDân số của bạn được chia thành [pops_with_icon|e]: nhóm người cùng [culture_with_icon|e], [religion_with_icon|e] và [pop_type_with_icon|e] sống trong cùng [location_with_icon|e].\n\nNhư chúng ta đã thấy, mỗi [pop_type] hỗ trợ một [estate_with_icon|e] cụ thể. Ngoài ra, [pops] có mức độ [literacy_with_icon|e], mức độ [pop_satisfaction_with_icon|e], và cả [food_with_icon|e] và [pop_needs_with_icon|e] mà họ sẽ yêu cầu từ [market_with_icon|e] của họ.\n\nSự hài lòng của người dân phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ được kính trọng của [culture] và [religion] trong nước của bạn, và cả [estate_satisfaction_with_icon|e] của [estates] tương ứng của họ. Khi sự hài lòng của [pop] giảm xuống quá thấp, họ sẽ tìm cách hỗ trợ [rebellion_with_icon|e]\n\n@hint! Tìm hiểu thêm về [rebels] trong [Link('hints', 'selected_hint = hint_rebels_growing', 'Rebels Hint')]."
+ lesson_diplomacy_1_desc: "Trong bảng điều khiển này, bạn có thể xem và truy cập các khía cạnh hướng đến con người hơn của [country_with_icon|e]. Mục [population_with_icon|e] trong #high Thanh trên cùng#! cho bạn biết hiện có bao nhiêu người đang sống trong [country] khu vực của bạn, cũng như giá trị đó biến động như thế nào theo từng tháng.\n\nDân số của bạn được chia thành [pops_with_icon|e]: nhóm người cùng [culture_with_icon|e], [religion_with_icon|e] và [pop_type_with_icon|e] sống trong cùng [location_with_icon|e].\n\nNhư chúng ta đã thấy, mỗi [pop_type] hỗ trợ một [estate_with_icon|e] cụ thể. Ngoài ra, [pops] có mức độ [literacy_with_icon|e], mức độ [pop_satisfaction_with_icon|e], và cả [food_with_icon|e] và [pop_needs_with_icon|e] mà họ sẽ yêu cầu từ [market_with_icon|e] của họ.\n\nSự hài lòng của người dân phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ được kính trọng của [culture] và [religion] trong nước của bạn, và cả [estate_satisfaction_with_icon|e] của [estates] tương ứng của họ. Khi sự hài lòng của [pop] giảm xuống quá thấp, họ sẽ tìm cách hỗ trợ [rebellion_with_icon|e]\n\n@hint! Tìm hiểu thêm về [rebels] trong [Link('hints', 'selected_hint = hint_rebels_growing', 'Rebels Hint')]." 
 
  lesson_diplomacy_2: "@culture! $game_concept_culture$"
  lesson_diplomacy_2_desc: "Chúng tôi đã đề cập rằng mỗi [pop_with_icon|e] đều thuộc về một [culture_with_icon|e] cụ thể. Hãy cùng kiểm tra [Link('country_culture', '', '@society_panel! Culture Tab')]."
@@ -362,6 +362,7 @@
  lesson_admin_open_goods: "Mở tab Hàng hóa"
  lesson_admin_open_food: "Mở tab Thực phẩm"
  lesson_admin_open_buildings: "Mở tab Tòa nhà"
+ lesson_admin_open_content: "Open the Content panel"
  lesson_admin_open_missions: "Mở tab Nhiệm vụ"
  lesson_admin_has_mission_active: "Khởi động một nhiệm vụ kinh tế"
 
@@ -410,7 +411,7 @@
  ############ MILITARY ############
 
  lesson_military_open_military: "Mở bảng điều khiển Quân sự"
- lesson_military_0: "[war_icon] $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn"
+ lesson_military_0: "[war_icon] $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn" 
  lesson_military_0b: "[war_icon] $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn"
  lesson_military_0_desc: "Tiếp theo, chúng ta sẽ cùng xem $PLAYER_PLAYSTYLE_MILITARY$ Hướng dẫn! Để bắt đầu, hãy cùng xem bảng Quân sự."
  lesson_military_1: "@military_panel! Quân đội"

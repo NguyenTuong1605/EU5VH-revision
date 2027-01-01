@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  orthodox_icon_events.1.title: "Mẹ của Chúa Kitô"
  orthodox_icon_events.1.desc: "Đau buồn vì mất cả gia đình và trang trại ở vùng quê, một người đàn ông đến từ tỉnh [eleusa_church_province.GetName] bị chiến tranh tàn phá được cho là đã dành cả ngày lẫn đêm cầu nguyện trước bức tượng Eleusa của nhà thờ [eleusa_church_province.GetName]. Vì chính thành phố đang bị chiếm đóng nên nỗi buồn của ông được nhiều người [ROOT.GetCountry.GetAdjective] anh em cùng chia sẻ. Ngay ngày hôm sau, dường như bức tượng đã nghe thấy lời cầu nguyện của ông. Người dân trung thành của [eleusa_church_province.GetName] đã đồng lòng vùng lên và đánh đuổi lực lượng địch còn lại. \n Số phận tiếp theo của tỉnh dường như không rõ ràng, nhưng khi chiến tranh và sự tàn phá ám ảnh vùng nông thôn [ROOT.GetCountry.GetAdjectiveWithNoTooltip], nhiều người dân của chúng ta đang tìm đến nhà thờ để được an ủi và hỗ trợ tinh thần."
  orthodox_icon_events.1.a: "Thật kỳ diệu!"

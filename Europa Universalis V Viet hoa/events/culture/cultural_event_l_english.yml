@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  cultural_event.1.title: "Buổi biểu diễn của Commedia dell'Arte"
  cultural_event.1.desc: "Nghe đây, nghe đây! Hãy thả Pantalone, Harlequin và tất cả các nhân vật quen thuộc khác của kịch Commedia dell'Arte truyền thống ra trước công chúng không hề hay biết, và xem họ thích thú như thế nào với những trò hề và những trò quậy phá của họ. Một vở hài kịch hay có thể khiến bất cứ ai quên đi những nỗi buồn phiền và mệt mỏi của cuộc sống trong chốc lát. Hơn nữa, nó còn mang lại niềm vui tuyệt vời!"
  cultural_event.1.a: "Hãy biến điều đó thành hiện thực!"
@@ -54,3 +54,8 @@
  cultural_event.14.desc: "Bức tranh trí tuệ ngày càng mở rộng tại [ShowBuildingTypeName('university')] của [target_location.GetName] đòi hỏi rất nhiều kinh phí. Sự trỗi dậy của chủ nghĩa kinh viện, chủ nghĩa nhân văn và khao khát mới mẻ đối với các văn bản cổ điển bị lãng quên từ lâu sẽ không tự trang trải được chi phí; chúng cần ngân khố nhà nước để nuôi dưỡng chúng!\n\n [ShowBuildingTypeNameWithNoTooltip('university')] đang thiếu hụt nguồn lực đã đích thân đề nghị đưa một trong những giáo viên giỏi nhất của mình phục vụ nhà nước để đổi lấy một khoản tiền vàng lớn mà họ có thể sử dụng để thúc đẩy các hoạt động học thuật của mình. Cái giá phải trả rất cao, nhưng kiến ​​thức là vô giá, và một giáo viên giỏi có thể trở thành một [ROOT.GetCountry.GetGovernment.GetCabinetMemberTitle] người giỏi."
  cultural_event.14.a: "Những bộ óc ham học hỏi cần được nuôi dưỡng!"
  cultural_event.14.b: "Chúng ta phải từ chối cấp kinh phí cho tổ chức này."
+ cultural_event.15.title: "Unity of the [new_merged_culture.GetName] People"
+ cultural_event.15.desc: "The [unifying_country.GetLongName] has forged the peoples of the [merged_group.GetName] into a single [new_merged_culture.GetName] people, and their envoys now stand before us. They call on us to set aside our old divisions and take up the [new_merged_culture.GetName] name, that we might share in one people and one destiny. It is no small thing to shed the identity of our forefathers."
+ cultural_event.15.a: "Our people shall become [new_merged_culture.GetName]."
+ cultural_event.15.b: "We will remain who we have always been."
+ cultural_event_15_assimilation_tt: "Some of our [pops|e] from the [merged_group.GetName] cultures will become [new_merged_culture.GetName]"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  empires.1.title: "Các mối đe dọa đối với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]"
  empires.1.desc: "Cũng như hầu hết các triều đại, quốc gia chúng ta liên tục bị các đối thủ nước ngoài tấn công, những kẻ đòi quyền sở hữu đối với [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] của chúng ta. Do thiếu nguồn lực tài chính, [target_ruler.GetName] đã được khuyên nên tìm kiếm các cuộc đàm phán ngoại giao, nếu không sẽ phải đối mặt với nguy cơ diệt vong của [ROOT.GetCountry.GetFlavorRank] chúng ta."
  empires.1.a: "Hãy chiến đấu đến cùng."

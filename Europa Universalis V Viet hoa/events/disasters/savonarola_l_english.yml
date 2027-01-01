@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  savonarola.1.title: "Một nhà thuyết giáo mới nổi"
  savonarola.1.desc: "$savonarola_disaster_desc$\n\nChúng tôi nhận được một đề nghị mời vị mục sư này, [GetCharacter('flo_savonarola').GetName], đến [ROOT.GetCountry.GetCapital.GetName], với lý do rằng chúng tôi có thể thu được nhiều lợi ích từ sự hiện diện của ông ấy trong thành phố. Ít nhất, chúng tôi chắc chắn sẽ được hưởng lợi từ sức ảnh hưởng của lời nói ông ấy đối với quần chúng."
  savonarola.1.a: "Mời anh ấy vào."

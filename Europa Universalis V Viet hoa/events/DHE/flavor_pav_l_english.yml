@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_pav.1.title: "Trục xuất [expelled_ruler.GetDynasty.GetNameWithNoTooltip]"
  flavor_pav.1.entry: "Trục xuất người cai trị bị phế truất"
  flavor_pav.1.desc: "Thành phố [ROOT.GetCountry.GetCapital.GetName] đang chìm trong biển lửa khi một cuộc nổi dậy khác chống lại [expelled_ruler.GetDynasty.GetName] nổ ra. Lần này, cuộc nổi dậy do vị giáo sĩ lôi cuốn [pav_iacopo_bussolari_scope.GetName] lãnh đạo, người đã đoàn kết thành phố chống lại [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Nếu không có biện pháp gì được thực hiện, [expelled_ruler.GetName] sẽ phải bỏ chạy, có thể rơi vào vòng xoáy xấu xa của [ShowDynastyName('visconti_dynasty')]."

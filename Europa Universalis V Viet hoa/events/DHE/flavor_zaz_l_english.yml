@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_zaz.1.title: "Sự trỗi dậy của $ZAZ_ADJ$ Sich"
  flavor_zaz.1.entry: "$flavor_zaz.1.title$"
  flavor_zaz.1.desc: "Với ảnh hưởng ngày càng tăng của [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] trong [ROOT.GetCountry.GetName], vô số chiến binh, nông nô và người dân bộ lạc đã dần dần di cư đến vùng đất [ShowAreaName('zaporizhzhia_area')]. Sau khi xây dựng một số công sự trên sông Dnieper, họ hiện đang có ý định ở lại đó, hy vọng một ngày nào đó sẽ đạt được vị thế tự trị trong [ROOT.GetCountry.GetNameWithNoTooltip].\n\nCác quốc gia khác cũng đã nhận thấy điều này và hiện đang lên kế hoạch làm thế nào để tận dụng sự tuyệt vọng của Sich mới này nhằm giành quyền kiểm soát hoàn toàn khu vực."

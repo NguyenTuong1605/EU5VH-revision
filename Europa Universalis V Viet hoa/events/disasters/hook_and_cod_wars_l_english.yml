@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #Scripted Effects
  GetHookFactionInfluence: "(hiện tại: #Y [ROOT.GetCountry.MakeScope.GetVariable('hacw_hook_faction_power').GetValue]#!)"
  GetCodFactionInfluence: "(hiện tại: #Y [ROOT.GetCountry.MakeScope.GetVariable('hacw_cod_faction_power').GetValue]#!)"

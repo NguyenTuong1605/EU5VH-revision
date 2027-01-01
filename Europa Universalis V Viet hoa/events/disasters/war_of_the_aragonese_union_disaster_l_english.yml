@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  war_of_the_aragonese_union_disaster.1.title: "Công đoàn bùng cháy trở lại"
  war_of_the_aragonese_union_disaster.1.desc: "[ruler_brother.GetName] đã bị trục xuất khỏi [target_location.GetName] và bị cấm vào [ShowAreaName('catalonia_area')] và [ShowLocationName('zaragoza')] để ngăn chặn sự lây lan chất độc của hắn sang các quý tộc khác. Thay vào đó, hắn đã chế giễu mệnh lệnh của Nhà vua và triệu tập những kẻ đồng mưu đến gặp hắn bên ngoài thành phố [ShowLocationNameWithNoTooltip('zaragoza')] và cùng nhau họ đã khơi lại cuộc nổi loạn đã làm nhục [scope_alfons_iii.GetName], Liên minh Aragon #italic #!. \n\n Những lời dối trá của [ruler_brother.GetNameWithNoTooltip] đang hòa lẫn với những mối bất bình cũ mà giới quý tộc và các thành phố [GetCountry('ARA').GetAdjective] dành cho Hoàng gia để tạo thành một ngọn lửa đang nhanh chóng lan rộng khắp [ShowLocationNameWithNoTooltip('zaragoza')]."
  war_of_the_aragonese_union_disaster.1.a: "Chúng tôi sẽ không lắng nghe bất cứ ai thuộc phe nổi loạn và phản bội."

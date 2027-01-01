@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_gen.1.title: "Cộng hòa Thương gia [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_gen.1.entry: "$flavor_gen.1.title$"
  flavor_gen.1.desc: "Kể từ cuộc đảo chính của Guglielmo Boccanegra năm 1257, nhà nước [ROOT.GetCountry.GetName] có #italic Capitano del popolo#! làm người đứng đầu nhà nước. Theo thời gian, chức vụ này đã được chia thành [ShowGovernmentReformName('diarchy_republic')] với các gia đình [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] cùng nhau cai trị đất nước.\n\nTuy nhiên, #italic Capitano del popolo#! luôn là một vị trí gây tranh cãi vì nhiều [ROOT.GetCountry.GetAdjectiveWithNoTooltip] coi chính phủ hiện tại là một chế độ chuyên chế. Nhờ sự đồng thuận của công chúng ở [GetCurrentYear], sự cai trị của Chế độ lưỡng quyền cuối cùng có thể sẽ chấm dứt."
@@ -44,6 +44,7 @@
  flavor_gen.7.desc: "Mặc dù #italic Liber Gazerie#! đề cập đến thương mại, quyền sở hữu và tư pháp hình sự ở [ROOT.GetCountry.GetAdjective] Gazaria, nhưng nó chỉ mô tả chính quyền thuộc địa ở mức độ tương đối hời hợt. Với sự ra đời của #italic Statuta Gazerie#!, một bản cập nhật của khung pháp lý này, các vấn đề về quản trị và tổ chức cộng đồng ở Gazaria có thể được giải quyết. Tuy nhiên, một lần nữa, việc thực hiện và thi hành bộ luật này là một khoản đầu tư tài chính mà [ROOT.GetCountry.GetNameWithNoTooltip] phải thực hiện."
  flavor_gen.7.a: "Triển khai #italic Statuta Gazerie#!."
  flavor_gen.7.b: "Chúng ta không đủ khả năng chi trả."
+ variable_codified_liber_gazerie_tt: "The Statuta Gazariae has been Codified"
  
  flavor_gen.8.title: "Vụ phá sản của Casa San Giorgio"
  flavor_gen.8.entry: "$flavor_gen.8.title$"
@@ -56,9 +57,11 @@
  flavor_gen.9.entry: "$flavor_gen.9.title$"
  flavor_gen.9.desc: "Sự chia rẽ giữa Giáo hoàng và Hoàng đế bắt đầu từ cuối thế kỷ 11 và về mặt kỹ thuật kết thúc vào năm 1122, nhưng sự chia rẽ giữa phe Guelph và Ghibelline vẫn tồn tại ở Ý trong nhiều thế kỷ sau đó, trở thành yếu tố thường trực gây chia rẽ các thành bang và làm suy yếu nước Ý. Phe Guelph ủng hộ Giáo hoàng, trong khi phe Ghibelline ủng hộ Hoàng đế. Vào thế kỷ 15, phe Guelph chuyển sang ủng hộ Pháp khi họ bắt đầu quan tâm đến Ý."
  flavor_gen.9.a: "Hãy đứng về phía phe Guelph."
+ flavor_gen.9.a.tt: "[GetCountry('FRA').GetName] will back the [GetUniqueInternationalOrganization('guelphs_io').GetName] in the $guelphs_and_ghibellines$ Situation"
  gen_pro_guelph: "Ủng hộ Guelphs"
  gen_anti_ghibellines: "Chống lại phe Ghibelline"
  flavor_gen.9.b: "Hãy ủng hộ phe Ghibelline."
+ flavor_gen.9.c: "We shall not take sides in this conflict."
  gen_pro_ghibellines: "Ủng hộ Ghibelline"
  gen_anti_guelph: "Chống lại Guelphs"
  
@@ -92,6 +95,7 @@
  flavor_gen.14.desc: "Sự sụp đổ của [ShowLocationName('constantinople')] không chỉ là một cú sốc đối với thế giới Cơ đốc giáo mà còn là dấu chấm hết cho sự tồn tại của tham vọng thuộc địa [ROOT.GetCountry.GetAdjective] ở Biển Đen. Rõ ràng là [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Gazaria chắc chắn sẽ thất thủ trước mối đe dọa từ Thổ Nhĩ Kỳ. \n\n Vì chúng ta không có nhiều lý do để giữ thuộc địa này, nên đã xuất hiện những ý tưởng nhượng lại nó cho [target_country.GetLongName]. Mặc dù số phận của thuộc địa đã được định đoạt, nhưng nó vẫn có thể có cơ hội tồn tại dưới chủ quyền của ngân hàng."
  flavor_gen.14.a: "Chuyển nhượng Gazaria cho ngân hàng."
  flavor_gen.14.b: "Chúng ta có thể và sẽ tự mình bảo vệ Gazaria!"
+ variable_gen_had_fall_of_constantinople_tt: "[ShowLocationName('constantinople')] has Fallen"
  
  flavor_gen.15.title: "Maona của Chios và Phocaea"
  flavor_gen.15.entry: "$flavor_gen.15.title$"
@@ -106,8 +110,9 @@
  flavor_gen.16.a.entry: "$common_string_brilliant$"
  gen_has_taken_chios_from_us: "Đã cướp Chios khỏi tay chúng ta."
  flavor_gen.16.b: "Chúng ta không nên chọc giận người Hy Lạp và nên trả lại hòn đảo."
+ variable_gen_has_maona_event_tt: "The Maona of [ShowLocationName('chios')] is Established"
  gen_has_returned_chios_to_us: "Đã trả lại Chios cho chúng ta."
- 
+
  flavor_gen.17.title: "[arrigo_della_rocca.GetNameWithNoTooltip]"
  flavor_gen.17.entry: "Arrigo Della Rocca"
  flavor_gen.17.desc: "Mặc dù Corsica, bao gồm các tỉnh [ShowProvinceDefinitionName('cismonte_province')] và [ShowProvinceDefinitionName('pumonte_province')], về mặt hình thức nằm dưới chủ quyền của [ROOT.GetCountry.GetLongName], nhưng chính trị địa phương của hòn đảo Corsica theo truyền thống bị chi phối bởi năm gia tộc quý tộc. Một trong số đó là gia tộc Banda dei Fuori, gia tộc đã đưa [arrigo_della_rocca.GetName] đầy tham vọng lên nắm quyền. Ban đầu bị người Genoa bắt làm con tin sau khi cha anh bị ép phải giao anh đi, [arrigo_della_rocca.GetShortNameWithNoTooltip] đã gia nhập quân đội của [GetCountry('ARA').GetName] và kiếm sống bằng nghề lính đánh thuê. \n\n Cuối cùng, anh trở về đảo và được các gia tộc quý tộc khác bầu làm bá tước Corsica với sự ủng hộ của [GetCountry('ARA').GetAdjectiveWithNoTooltip], làm suy yếu quyền lực của [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đối với hòn đảo hơn nữa."
@@ -122,6 +127,7 @@
  anti_feudal_revolters: "Những kẻ nổi dậy chống chế độ phong kiến"
  flavor_gen.18.a: "Mong rằng những người nổi dậy sẽ đẩy lùi kẻ thù của chúng ta."
  flavor_gen.18.b: "Chúng ta cần d'Alando làm tướng!"
+ flavor_gen.18.b.entry: "We need $Sambucuccio$ $dalando_dynasty$ as our general!"
  
  flavor_gen.19.title: "Quỹ Bastia"
  flavor_gen.19.entry: "$flavor_gen.19.title$"
@@ -179,6 +185,7 @@
  flavor_gen.26.desc: "[ROOT.GetCountry.GetLongName] và [GetCountry('VEN').GetLongName] vẫn chưa giải quyết được mối thù địch lâu dài của họ, và tranh chấp về eo biển vẫn còn mới mẻ trong ký ức của những người cai trị họ.\n\n Một cuộc đối đầu mới để giành quyền kiểm soát Biển Aegean đang đến gần, và một ý tưởng bắt đầu hình thành trong giới lãnh đạo của [ROOT.GetCountry.GetNameWithNoTooltip]: Tại sao không phát động một cuộc chiến mới về [GetCountry('VEN').GetAdjectiveWithNoTooltip] lãnh thổ ở Biển Adriatic?"
  flavor_gen.26.a: "Người dũng cảm sẽ gặp may mắn!"
  flavor_gen.26.b: "Việc duy trì cuộc xung đột này có thể quá rủi ro."
+ variable_gen_war_of_straits_tt: "The War of the Straits is Underway"
  
  flavor_gen.27.title: "Cuộc vây hãm Caffa"
  flavor_gen.27.entry: "$flavor_gen.27.title$"
@@ -228,12 +235,14 @@
  flavor_gen.34.desc: "Sau lần thử đầu tiên, những người cách mạng Corsica đã tổ chức lại dưới sự lãnh đạo của [pasquale_paoli.GetName] và đang nỗ lực lần nữa để giành độc lập, giờ đây với sự ủng hộ rộng rãi hơn của quần chúng sau thất bại trước đó."
  flavor_gen.34.a: "Hãy đập tan bọn cách mạng!"
  flavor_gen.34.b: "Hãy trả lại cho họ sự độc lập."
+ variable_corsican_revolt_tt: "Corsica is in Revolt"
  
  flavor_gen.35.title: "Những rắc rối ở Corsica"
  flavor_gen.35.entry: "$flavor_gen.35.title$"
  flavor_gen.35.desc: "Cuộc cách mạng Corsica đã giành được quyền lực và lan rộng dưới sự lãnh đạo của Pasquale Paoli. Mục tiêu của những người cách mạng là thiết lập một nền Cộng hòa độc lập, do một Hội nghị Toàn dân Corsica cai trị, với các đại diện được người dân bầu chọn với nhiệm kỳ ba năm."
  flavor_gen.35.a: "Hòn đảo này là một lời nguyền hơn là một phước lành..."
  flavor_gen.35.b: "Hãy trả lại cho họ sự độc lập."
+ variable_corsican_republic_tt: "The Corsican Republic has been Proclaimed"
  can_sell_corsica_via_diplo_action: "Mở khóa Hành động Ngoại giao cho phép chúng ta bán Corsica cho một cường quốc khác.\n\n#italic Chỉ có thể sử dụng MỘT LẦN.#!"
  
  flavor_gen.36.title: "Những rắc rối ở Corsica"
@@ -263,13 +272,13 @@
  
  flavor_gen.40.title: "[artist_character.GetNameWithNoTooltip]"
  flavor_gen.40.entry: "Nhân vật nghệ sĩ"
- flavor_gen.40.desc: "[artist_character.GetName], còn được biết đến với tên #italic Il Capuccino#! vì ông từng là một tu sĩ dòng Capuchin, là một trong những họa sĩ triển vọng nhất của Genoa. Nổi tiếng với khả năng bậc thầy về ánh sáng, bóng tối và cường độ cảm xúc, tranh của Strozzi gợi lên cảm giác kịch tính và hiện thực, thu hút khán giả khắp nơi."
+ flavor_gen.40.desc: "[artist_character.GetName], còn được biết đến với tên #italic Il Capuccino#! vì ông từng là một tu sĩ dòng Capuchin, là một trong những họa sĩ triển vọng nhất của Genoa. Nổi tiếng với khả năng bậc thầy về ánh sáng, bóng tối và cường độ cảm xúc, tranh của Strozzi gợi lên cảm giác kịch tính và hiện thực, thu hút khán giả khắp nơi." 
  flavor_gen.40.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_gen.40.a.entry: "$common_string_brilliant$"
  
  flavor_gen.41.title: "[artist_character.GetNameWithNoTooltip]"
  flavor_gen.41.entry: "Nhân vật nghệ sĩ"
- flavor_gen.41.desc: "Họa sĩ có tầm nhìn [artist_character.GetName] đặt mục tiêu định nghĩa lại ranh giới của nghệ thuật, vượt qua giới hạn của sự sáng tạo và kỹ thuật. Nổi tiếng với việc sử dụng thử nghiệm các chất liệu phi truyền thống, nét vẽ táo bạo và kỹ thuật in ấn tiên tiến, các tác phẩm nghệ thuật của Castiglione khơi gợi những cách suy nghĩ mới."
+ flavor_gen.41.desc: "Họa sĩ có tầm nhìn [artist_character.GetName] đặt mục tiêu định nghĩa lại ranh giới của nghệ thuật, vượt qua giới hạn của sự sáng tạo và kỹ thuật. Nổi tiếng với việc sử dụng thử nghiệm các chất liệu phi truyền thống, nét vẽ táo bạo và kỹ thuật in ấn tiên tiến, các tác phẩm nghệ thuật của Castiglione khơi gợi những cách suy nghĩ mới." 
  flavor_gen.41.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_gen.41.a.entry: "$common_string_brilliant$"
  
@@ -281,7 +290,7 @@
  
  flavor_gen.43.title: "[artist_character.GetNameWithNoTooltip]"
  flavor_gen.43.entry: "Nhân vật nghệ sĩ"
- flavor_gen.43.desc: "[artist_character.GetName] là một họa sĩ có tầm nhìn, nổi lên như một nhân vật nổi bật thách thức các chuẩn mực thông thường và cách mạng hóa biểu hiện nghệ thuật thông qua các tác phẩm bí ẩn và giàu không khí của mình."
+ flavor_gen.43.desc: "[artist_character.GetName] là một họa sĩ có tầm nhìn, nổi lên như một nhân vật nổi bật thách thức các chuẩn mực thông thường và cách mạng hóa biểu hiện nghệ thuật thông qua các tác phẩm bí ẩn và giàu không khí của mình." 
  flavor_gen.43.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_gen.43.a.entry: "$common_string_brilliant$"
  
@@ -289,12 +298,14 @@
  flavor_gen.44.entry: "$flavor_gen.44.title$"
  flavor_gen.44.desc: "Cuộc vây hãm [ShowLocationName('kaffa')] đã gây ra nỗi đau đớn và khổ sở lớn cho người dân, nhưng đây chỉ mới là sự khởi đầu. Lực lượng vây hãm đã sử dụng những xác chết bị dịch bệnh để đẩy nhanh cuộc vây hãm và mặc dù người dân [ShowLocationName('kaffa')] đã xử lý các xác chết nhanh nhất có thể, nhưng bệnh tật vẫn lây lan sang người sống.\n\nLấy nơi trú ẩn khỏi chiến tranh, người dân từ các thuộc địa của chúng ta đã mang chính [ShowSituationName('black_death')] vào nhà cửa của chúng ta!"
  flavor_gen.44.a: "$common_string_the_end_is_nigh$"
+ variable_genoese_plague_bringer_tt: "Genoese Ships are Spreading the Plague"
  
  flavor_gen.45.title: "[sampieru_corso.GetName] phản công!"
  flavor_gen.45.entry: "Sampieru Corso phản công!"
  flavor_gen.45.desc: "[sampieru_corso.GetName] đã ngày càng mạnh lên khi sống lưu vong với sự hỗ trợ từ nước ngoài. Giờ đây, hắn đã quyết định rằng thời điểm cho một cuộc nổi dậy trên toàn đảo để giải phóng Corsica khỏi ách thống trị của chúng ta đã đến."
  flavor_gen.45.a: "Người dân Corsica lại một lần nữa trỗi dậy!"
  flavor_gen.45.a.tt: "Toàn bộ dân số [ShowCultureName('corsican')] ở [ShowProvinceDefinitionName('cismonte_province')] và [ShowProvinceDefinitionName('pumonte_province')] sẽ tham gia [corsican_independence_fighter.GetName]"
+ variable_exiled_sampieru_tt: "Sampiero Corso has been Exiled"
 
  unlocked_advance_bank_of_saint_george_tt: "Đã có $flavor_gen.46.title$ [dynamic_historical_event|e]"
  flavor_gen.46.title: "Ngân hàng Saint George"
@@ -327,3 +338,35 @@
  flavor_gen.51.desc: "Lợi dụng sự hỗn loạn do cuộc khủng hoảng kế vị của chúng ta gây ra, [GetCountry('GEN').GetLongName] đã chiếm giữ hòn đảo [ShowLocationName('chios')]. Maona của Chios và Phocaea đã đòi lại những gì họ coi là của mình, và [ShowLocationName('chios')] một lần nữa nằm dưới sự kiểm soát của [GetCountry('GEN').GetAdjectiveWithNoTooltip]."
  flavor_gen.51.desc_aegean: "Lợi dụng sự hỗn loạn do cuộc khủng hoảng kế vị của chúng ta gây ra, [GetCountry('GEN').GetLongName] đã chiếm giữ [ShowLocationName('chios')] cùng với các hòn đảo lân cận. Người Maona của Chios và Phocaea đã đòi lại những gì họ cho là thuộc về mình, và vùng biển Aegean phía đông một lần nữa nằm dưới sự kiểm soát của [GetCountry('GEN').GetAdjectiveWithNoTooltip]."
  flavor_gen.51.a: "Đây là một mất mát lớn."
+
+ flavor_gen.52.title: "The Grimaldi Bank"
+ flavor_gen.52.entry: "$flavor_gen.52.title$"
+ flavor_gen.52.desc: "The noble house of [GetDynasty('grimaldi_dynasty').GetName] has long been prominent in the affairs of [ROOT.GetCountry.GetName], their network of connections spanning the courts of Europe. Now, members of the family led by [target_character.GetName] wish to establish a formal banking house in [grimaldi_bank_hq.GetName], pooling their resources and credit to provide financial services to merchants, nobles, and monarchs alike."
+ flavor_gen.52.historical_info: "The Grimaldi were one of the great #italic alberghi#! of Genoa — powerful noble families that dominated Genoese politics and commerce. As bankers, they extended credit across Europe, providing loans to the courts of France, Castile, and the papacy. Their reach and influence were so great that the family name became synonymous with Genoese financial power during the 15th and 16th centuries."
+ flavor_gen.52.a: "Their wealth shall strengthen us."
+ flavor_gen.52.b: "Let us see what fortune brings!"
+
+ flavor_gen.53.title: "$flavor_gen.52.title$"
+ flavor_gen.53.desc: "Our banking house is now open in the heart of [GetCountry('GEN').GetName]. The coffers of nobles, merchants, and princes await our management, and we shall prove ourselves worthy of their trust."
+ flavor_gen.53.a: "The ledgers are open."
+
+ flavor_gen.54.title: "The Spinola Bank"
+ flavor_gen.54.entry: "$flavor_gen.54.title$"
+ flavor_gen.54.desc: "The [GetDynasty('spinola_dynasty').GetName] family, one of the most powerful noble families of [ROOT.GetCountry.GetName], has long wielded influence over both the [ROOT.GetCountry.GetFlavorRank]'s commerce and its politics. Their representatives now propose to consolidate their financial activities into a formal banking house in [spinola_bank_hq.GetName], offering credit and financial services that could rival the great banks of the continent."
+ flavor_gen.54.historical_info: "The Spinola were among the most distinguished of Genoa's #italic alberghi#!, the powerful noble families that shaped the republic's destiny. As bankers, they financed the Spanish Habsburgs extensively, enabling their military campaigns across Europe. Ambrogio Spinola, their most famous son, became a celebrated general in Spanish service — a career made possible by his family's vast financial resources and connections."
+ flavor_gen.54.a: "Their networks will enrich us."
+ flavor_gen.54.b: "Let their coffers grow alongside ours!"
+
+ flavor_gen.55.title: "$flavor_gen.54.title$"
+ flavor_gen.55.desc: "The [ROOT.GetCountry.GetName] banking house is now established in [GetCountry('GEN').GetName]. With our extensive connections to the courts of Europe and the great trading houses of the Mediterranean, we are well positioned to become indispensable to all who seek financial backing."
+ flavor_gen.55.a: "Wealth flows to the bold."
+
+ flavor_gen.56.title: "The Pallavicino Bank"
+ flavor_gen.56.entry: "$flavor_gen.56.title$"
+ flavor_gen.56.desc: "The [GetDynasty('pallavicini_dynasty').GetName], another of [ROOT.GetCountry.GetName]'s great noble houses, have built their fortune through trade and diplomacy. Now they seek to formalize their financial activities by establishing a banking house in [pallavicino_bank_hq.GetName], one that can channel their resources and connections into profitable ventures for both themselves and the [ROOT.GetCountry.GetFlavorRank]."
+ flavor_gen.56.historical_info: "The Pallavicino were a prominent Genoese noble family and one of the influential #italic alberghi#! of the republic. They were active in banking and trade across the Mediterranean and northern Europe, providing credit to the Spanish crown and other monarchs. Their banking activities helped sustain the flow of capital that made Genoa one of the financial capitals of early modern Europe."
+ flavor_gen.56.a: "Our wealth grows with each new bank."
+ flavor_gen.56.b: "Fortune favors the bold!"
+ flavor_gen.57.title: "$flavor_gen.56.title$"
+ flavor_gen.57.desc: "Our banking house is now open in [GetCountry('GEN').GetName]. The name of [GetDynasty('pallavicini_dynasty').GetName] has always stood for reliability and excellence, and we shall ensure that our [ROOT.GetCountry.GetFlavorRank] lives up to that reputation."
+ flavor_gen.57.a: "Prosperity is ours to claim."

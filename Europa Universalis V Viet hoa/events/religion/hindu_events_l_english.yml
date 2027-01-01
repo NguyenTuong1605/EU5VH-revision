@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  hindu_events.1.title: "Con của [ShowGodNameWithNoTooltip('surya_god')]"
  hindu_events.1.desc: "[ROOT.GetCountry.GetName|U] đã không có [ROOT.GetCountry.GetGovernment.GetHeirTitle] đủ điều kiện trong một thời gian, điều này khiến các thành viên trong gia đình [target_ruler.GetDynasty.GetName] lo lắng. [target_character.GetName], một thành viên thuộc dòng dõi chính thống, gần đây đã sinh một đứa con có thể được coi là người kế vị ngai vàng, nếu không phải vì thực tế là cô ấy chưa kết hôn.\n\nTuy nhiên, vì am hiểu các truyền thuyết của $mahabarata$, cô ấy kể lại câu chuyện về việc vị vua vĩ đại Karṇa được sinh ra từ một trinh nữ bởi chính [ShowGodName('surya_god')]. [target_ruler.GetNameWithNoTooltip] giải thích rằng cô ấy cũng đã học được thần chú mà công chúa trong truyền thuyết đã mang thai và rằng con của cô ấy, đứa con của mặt trời, được định sẵn cho những điều vĩ đại."
  hindu_events.1.a: "[ShowGodNameWithNoTooltip('surya_god')] đã ban phước cho chúng ta! Đây sẽ là sự khởi đầu của Triều đại Mặt Trời."

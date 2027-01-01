@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_vol.1.title: "Để cai trị một quốc gia nước ngoài"
  flavor_vol.1.entry: "$flavor_vol.1.title$"
  flavor_vol.1.desc: "[target_ruler.GetName] có nhiệm vụ khó khăn là cai trị một đất nước mà rất ít người cùng theo [target_ruler.GetHerHis]. Để giảm bớt những vấn đề phát sinh từ điều này, chúng ta có thể mời một số [ShowReligionAdjective('catholic')] cố vấn từ các khu vực [ShowCultureGroupName('slavic_group')] của [ShowContinentName('europe')] vốn đã theo [ShowReligionAdjectiveWithNoTooltip('catholic')]."
@@ -57,6 +57,9 @@
  flavor_vol.1002.a.entry: "Nhà vua sẽ không khuất phục trước những yêu cầu nhỏ nhặt này."
  flavor_vol.1002.b: "[target_ruler.GetNameWithNoTooltip] sẽ chuyển đổi thành [ShowReligionNameWithNoTooltip('orthodox')]."
  flavor_vol.1002.b.entry: "Thước kẻ sẽ chuyển đổi thành [ShowReligionNameWithNoTooltip('orthodox')]."
+ variable_vol_waiting_for_heir_tt: "The Succession Awaits an Heir"
+ variable_vol_heir_liubartas_tt: "Liubartas is Favored as Heir"
+ variable_vol_heir_casimir_tt: "Casimir is Favored as Heir"
 
  flavor_vol.1003.title: "Kẻ ngang bướng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
  flavor_vol.1003.entry: "$flavor_vol.1003.title$"
@@ -76,6 +79,7 @@
  flavor_vol.1100.c.entry: "$name_demetrius$ $Dedko$ đã giành được sự tin tưởng của nhà vua."
  flavor_vol.1100.d: "[ROOT.GetCountry.GetNameWithNoTooltip] thương tiếc cho [pol_the_dead_monarch.GetNameWithNoTooltip]."
  flavor_vol.1100.d.entry: "Chúng tôi thương tiếc nhà vua."
+ variable_vol_heir_dedko_tt: "Dedko is Favored as Heir"
 
  flavor_vol.1101.title: "Sự kế vị của [pol_the_dead_monarch.GetNameWithNoTooltip]"
  flavor_vol.1101.desc: "Chúng tôi nhận được tin rằng [pol_the_dead_monarch.GetName] của [GetCountry('VOL').GetName] đã chết vì bị đầu độc do âm mưu của chính [GetCountry('VOL').GetGovernment.GetEstateName('nobles_estate')] của ông ta. Do mối quan hệ dòng dõi của ông ta với [ROOT.GetCountry.GetFlavorRank] của chúng ta, giờ đây chúng ta có thể tự do hành động đối với [GetCountry('VOL').GetLongNameWithNoTooltip]."

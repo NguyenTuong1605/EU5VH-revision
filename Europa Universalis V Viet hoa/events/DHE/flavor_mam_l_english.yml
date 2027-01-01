@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_mam.1.title: "Người Thổ Nhĩ Kỳ đã chiếm Constantinople."
  flavor_mam.1.entry: "$flavor_mam.1.title$"
  flavor_mam.1.desc: "Việc quân Ottoman chiếm được Constantinople được người dân Cairo đón nhận nồng nhiệt. Sự thất bại của quân ngoại đạo quả là vinh quang, và có tin đồn về những lễ hội lớn trong thành phố. Chúng tôi đã lên kế hoạch cho một chuyến thăm trọng thể của một vị đại sứ tới Sultan Ottoman, và chúng tôi sẽ gửi tặng ông ấy những món quà tuyệt vời."
@@ -145,14 +145,6 @@
  flavor_mam.25.desc: "Vài năm qua, quyền lực chính trị của chúng ta đã bị đặt dấu hỏi. Cả [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và $mamluks$ đều tìm cách trục lợi từ sự hỗn loạn mà [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã rơi vào. Tuy nhiên, dưới sự dẫn dắt của [target_character.GetName], chúng ta đã lập lại trật tự trên toàn lãnh thổ, kiềm chế tất cả các phần tử bất hảo trong chính quyền và chấm dứt một kỷ nguyên đầy biến động!"
  flavor_mam.25.a: "Không bao giờ có bất kỳ nghi ngờ nào."
 
- flavor_mam.26.title: "Thành trì của [target_location.GetNameWithNoTooltip]"
- flavor_mam.26.entry: "Thành Citadel của Cairo"
- flavor_mam.26.title_fallback: "Thành trì của [ShowLocationNameWithNoTooltip('cairo')]"
- flavor_mam.26.desc: "Là trung tâm tri thức, khai sáng và giao thương rộng lớn giữa vùng sâu thẳm của [ShowContinentName('africa')] và Địa Trung Hải, [target_location.GetName] là trái tim đang đập của [ROOT.GetCountry.GetFlavorRank] đang phát triển của chúng ta. Thành trì này đã phục vụ nhiều thế hệ của những người cai trị lừng lẫy và uy tín nhất. [ROOT.GetCountry.Custom('GetRulerOrRegentTitle')] hiện tại của chúng ta gần đây đã được trình bày những kế hoạch đầy tham vọng để mở rộng nhiều khía cạnh khác nhau của nó, bao gồm một nhà thờ Hồi giáo-trường học mới, một hội trường tiếp kiến được mở rộng cũng như một trung tâm sản xuất Kiswah."
- flavor_mam.26.a: "Rất tốt."
- flavor_mam.26.b: "Thay vào đó, chúng ta sẽ tiết kiệm hơn."
- unlocked_ablaq_palace_tt: "Chúng tôi đã mở khóa [building|e] này thông qua '$flavor_mam.26.title_fallback$' [event|e]"
-
  flavor_mam.27.title: "Awlād al-Nās"
  flavor_mam.27.entry: "$flavor_mam.27.title$"
  flavor_mam.27.desc: "Trong bối cảnh bất ổn chính trị và trì trệ quân sự, nhiều nhà cải cách trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã đề xuất một thế hệ binh lính mới để thay thế những binh lính già cỗi và kém cỏi $mamluks$ hiện tại. Được gọi là 'Những đứa con của nhân dân', những binh lính tinh nhuệ này sẽ không phải là sản phẩm của chế độ nô lệ hay việc giải phóng nô lệ."
@@ -226,6 +218,7 @@
  flavor_mam.36.desc: "Sự đầu tư của chúng tôi vào công trình học thuật của [khaldun.GetName] đã mang lại những thành quả phi thường. Sau nhiều năm cống hiến, [khaldun.GetSheHe] đã hoàn thành $kitab_al_ibar$, một kiệt tác vượt xa mọi mong đợi. Khởi đầu là một cuốn lịch sử về các dân tộc [ShowCultureName('mozabite')], nó đã phát triển thành một cuốn lịch sử toàn cầu, nghiên cứu sự trỗi dậy và suy tàn của các nền văn minh, cũng như những khía cạnh triết học sâu sắc hơn của xã hội loài người. Những lý thuyết sâu sắc của [khaldun.GetHisHer|U] sẽ vang vọng qua nhiều thế hệ và các học giả từ khắp nơi chắc chắn sẽ tìm cách nghiên cứu các tác phẩm của ông."
  flavor_mam.36.a: "Một thành tựu huy hoàng!"
  flavor_mam.36.historical_info: "$kitab_al_ibar$ là một bách khoa toàn thư lịch sử toàn diện, không chỉ khám phá lịch sử thế giới mà còn đi sâu vào nhiều khái niệm khác nhau như sự gắn kết xã hội và động lực tác động của chính trị và tôn giáo lên xã hội. $kitab_al_ibar$ đại diện cho một trong những nỗ lực sớm nhất nhằm nghiên cứu lịch sử và xã hội một cách có hệ thống bằng phương pháp khoa học và phân tích, với những tác động lâu dài đến các lĩnh vực lịch sử, xã hội học và khoa học chính trị."
+ variable_ibn_khaldun_work_of_art_tt: "Ibn $khaldun$ has Completed $kitab_al_ibar$"
  
  flavor_mam.37.title: "Học sinh giỏi nhất của [khaldun.GetNameWithNoTooltip]"
  flavor_mam.37.entry: "Al-Maqrizi"
@@ -246,6 +239,7 @@
  flavor_mam.39.a: "Di chuyển chúng đến [ShowAreaNameWithNoTooltip('upper_egypt_area')]."
  flavor_mam.39.b: "Duy trì hiện trạng."
  flavor_mam.39.historical_info: "Vương quốc Mamluk thường xuyên di dời các bộ lạc Bedouin để duy trì quyền kiểm soát và ổn định. Bằng cách di dời các bộ lạc, người Mamluk nhằm mục đích ngăn chặn họ trở thành nguồn gốc của các cuộc nổi dậy, và để ngăn ngừa các cuộc xung đột giữa các bộ lạc thường ảnh hưởng tiêu cực đến thương mại và sự ổn định nội bộ."
+ variable_mam_relocate_bedouins_tt: "The [ShowCultureName('bedouin_culture')] Tribes are Being Relocated"
  
  flavor_mam.40.title: "Niềm tự hào của [ShowLocationNameWithNoTooltip('alexandria')]"
  flavor_mam.40.entry: "Niềm tự hào của Alexandria"
@@ -296,6 +290,7 @@
  flavor_mam.46.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng tôi đã bày tỏ lo ngại về tính liêm chính trong thương mại tại các chợ của chúng tôi, phàn nàn rằng các thương nhân không trung thực thường xuyên thao túng cân đo để lừa gạt khách hàng. Tình trạng tham nhũng này đe dọa sự thịnh vượng và uy tín của ngành thương mại của chúng tôi, và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] đang thúc giục chúng tôi thiết lập một hệ thống các quan chức chịu trách nhiệm đảm bảo các giao dịch trung thực tại chợ."
  flavor_mam.46.a: "Đầu tư vào việc thành lập văn phòng như vậy."
  flavor_mam.46.b: "Hãy bác bỏ những lời phàn nàn của họ."
+ flavor_mam.46.c: "Fold the #italic muḥtasib#! into our existing inspectorate."
  flavor_mam.46.historical_info: "Ở Ai Cập thời Mamluk, Muḥtasib là những quan chức được bổ nhiệm để giám sát tính trung thực của thị trường và đảm bảo các hoạt động thương mại công bằng. Họ theo dõi các thương nhân và trừng phạt những kẻ gian lận trong việc cân đo hàng hóa, thường đánh roi công khai để răn đe. Các Muḥtasib cũng sử dụng các cẩm nang chi tiết về các thủ đoạn phổ biến của thương nhân, giúp tăng cường khả năng phát hiện và ngăn chặn gian lận."
  
  flavor_mam.47.title: "[ShowAdvanceNameWithNoTooltip('royal_mamluks')]"
@@ -326,6 +321,7 @@
  flavor_mam.50.a.entry: "$common_string_brilliant$"
  flavor_mam.50.b: "Cấp trợ cấp cho các nhà đóng tàu và thương nhân."
  flavor_mam.50.b.tt: "Mỗi địa điểm thuộc sở hữu có [ShowBuildingTypeName('naval_supplies_workshop')] sẽ nhận được [ShowNamedValue('prosperity_severe_bonus')|+=2%] [prosperity|e]"
+ variable_mam_enable_exploration_events_tt: "Demand for Ship Supplies is Rising"
  
  flavor_mam.51.title: "Che khuất [GetCountry('POR').GetNameWithNoTooltip]"
  flavor_mam.51.entry: "Vượt mặt Bồ Đào Nha"

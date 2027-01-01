@@ -1,4 +1,6 @@
-﻿l_english: 
+﻿l_english:
+ exploration_unfunded_penalty_tt: "With no funds set aside for exploration, our explorers cannot act on this and our reputation suffers"
+
  exploration_monthly.1.title: "Thử thách trong [ROOT.GetExploration.GetArea.GetNameWithNoTooltip]"
  exploration_monthly.1.desc: "Trong nhiệm vụ tìm kiếm các tỉnh khả thi để thuộc địa hóa, chúng tôi tình cờ phát hiện ra [ROOT.GetExploration.GetLocation.GetName]. Người dân bản địa ở đây phần lớn thù địch, nhưng vùng đất này rất trù phú. Chúng tôi sẽ thu được nhiều lợi ích từ việc giao thương với tỉnh này. Mặc dù chúng tôi có thể cần phải hối lộ một hoặc hai thủ lĩnh..."
  exploration_monthly.1.a: "Hãy đưa ra một thỏa thuận công bằng với họ."

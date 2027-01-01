@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  conquest_mission_events.1.title: "Quyên góp cho nỗ lực chiến tranh"
  conquest_mission_events.1.desc: "Khi căng thẳng leo thang và nhu cầu về một kho dự trữ chiến tranh dồi dào ngày càng trở nên cấp bách, các thành viên có ảnh hưởng của [target_estate.GetName] đã tiếp cận [target_character.GetName] với một lời đề nghị hào phóng. Nhận thấy tầm quan trọng của các nỗ lực quân sự của đất nước, họ đã cam kết một khoản quyên góp đáng kể để hỗ trợ nỗ lực chiến tranh.\n\nTuy nhiên, sự hào phóng như vậy không phải là không có kỳ vọng, vì [target_estate.GetNameWithNoTooltip] tìm cách tận dụng khoản đóng góp này để giành được ảnh hưởng lớn hơn đối với các vấn đề của [ROOT.GetCountry.GetFlavorRank]."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_boh.1.title: "Sự trở lại của [ShowReligionNameWithNoTooltip('hussite')]!"
  flavor_boh.1.entry: "Sự trở lại của Hussite!"
  flavor_boh.1.desc: "Những nỗ lực nhằm duy trì hòa bình tôn giáo giữa những người theo [ShowReligionAdjective('hussite')] và [ShowReligionAdjective('catholic')] đã thất bại bất chấp mọi cố gắng của chúng ta. [jiri_z_podebrad.GetName], thủ lĩnh của phe [ShowReligionAdjectiveWithNoTooltip('hussite')], đã tập hợp một đội quân và hiện đang tiến quân về [ShowLocationName('prague')]. Ông ta có ý định tự biến mình thành [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [ROOT.GetCountry.GetName] và đảm bảo tự do tôn giáo cho những người theo [GetCharacter('boh_jan_hus').GetLastName]."
@@ -93,12 +93,6 @@
  flavor_boh.18.a.entry: "Đây là một lợi ích cho vị thế hoàng gia của chúng ta!"
  flavor_boh.18.b: "Chúng ta không nên phá vỡ hiện trạng."
 
- flavor_boh.19.title: "Quyền đánh thuế của các quận"
- flavor_boh.19.entry: "$flavor_boh.19.title$"
- flavor_boh.19.desc: "Khi ranh giới đô thị của [ShowLocationName('prague')] mở rộng, nhiều nhân vật nổi bật đứng đầu các quận khác nhau của thành phố, chẳng hạn như Malá Strana, đã lên tiếng yêu cầu quyền đánh thuế công dân sống trong ranh giới của họ.\n\nĐộng thái này chắc chắn sẽ chuyển nhiều ảnh hưởng từ kho bạc của chúng ta sang tay [ShowEstateTypeName('nobles_estate')] và do đó phải được xem xét hết sức thận trọng."
- flavor_boh.19.a: "Được rồi, hãy chấp nhận yêu cầu của họ."
- flavor_boh.19.b: "Điều đó là không thể!"
-
  flavor_boh.20.title: "Đại học [ShowLocationNameWithNoTooltip('prague')]"
  flavor_boh.20.entry: "Đại học Praha"
  flavor_boh.20.desc: "Việc truyền bá kiến thức là một mục tiêu sống còn nếu chúng ta muốn tự coi mình là một trong những người khai sáng và có học thức nhất thế giới. Việc tiến hành học tập hàn lâm, những căn phòng sôi động của một trường đại học mới và việc phổ biến trí tuệ đã trở thành những mục tiêu được giới tinh hoa của chúng ta theo đuổi nhiều nhất trong thời gian gần đây, đỉnh điểm là yêu cầu xây dựng một [ShowBuildingTypeName('university')] nhằm mục đích nuôi dưỡng và bồi dưỡng thế hệ những bộ óc xuất chúng tiếp theo!"
@@ -110,13 +104,6 @@
  flavor_boh.21.desc: "Để chứng minh cho sự quản lý tuyệt vời của [target_character.GetName] và sự thịnh vượng, giàu có của người dân chúng ta, hội đồng thành phố [target_location.GetName] đang đề xuất xây dựng một thị trấn hoàn toàn mới trong ranh giới pháp lý của thủ đô vĩ đại của chúng ta. Trong nỗ lực nâng cao vị thế của thành phố [target_location.GetNameWithNoTooltip] lên thành một đô thị lớn, nhiều cố vấn ủng hộ ý tưởng này, xây dựng một trung tâm đô thị mới với những công trình kiến trúc mới mẻ, thể hiện vinh quang và sự cần cù của người dân chúng ta!"
  flavor_boh.21.a: "Hãy xây dựng nó đi!"
  flavor_boh.21.b: "Đây không phải là cách sử dụng ngân sách lý tưởng."
-
- flavor_boh.22.title: "Đại hội đồng chung"
- flavor_boh.22.entry: "$flavor_boh.22.title$"
- flavor_boh.22.desc: "Kể từ khi lên ngôi đứng đầu [GetUniqueInternationalOrganization('hre').GetName], chúng tôi đã nhận thấy sự khác biệt rõ rệt giữa các thủ tục tư pháp của Đế chế và của chúng tôi. Khoảng cách này càng mở rộng hơn nữa do những khác biệt về văn hóa và truyền thống khi chúng tôi nỗ lực bảo vệ và hợp pháp hóa sự cai trị của mình.\n\n Trong nỗ lực củng cố vị thế và đưa người dân của chúng tôi gần gũi hơn với Đế chế, nhiều cố vấn của [target_character.GetName] đã đề xuất một đại hội đồng chung. Đại hội đồng này sẽ có sự tham gia của các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và các nhân vật đại diện từ tất cả các hoàng tử đế quốc cùng với chúng tôi, và cho phép xác nhận nhiều luật hiện hành của La Mã liên quan đến các đặc quyền của họ."
- flavor_boh.22.a: "Một bước quan trọng và cần thiết để hợp pháp hóa sự cai trị của chúng ta."
- flavor_boh.22.b: "Chúng ta không nên lẫn lộn chính sách nội bộ và chính sách đối ngoại."
- every_elector_25_opinion_tt: "Mỗi cử tri sẽ có được [ShowBiasValue('granted_joint_assembly_decrees_modifier')|+=0] ý kiến về chúng tôi"
 
  flavor_boh.23.title: "Tòa án Đất đai của [target_area.GetNameWithNoTooltip]"
  flavor_boh.23.entry: "Tòa án Đất đai Moravia"
@@ -219,14 +206,6 @@
  four_articles_desc: "Một loạt các yêu cầu do các nguyên thủ quốc gia và tôn giáo của chúng ta đưa ra nhằm chống lại những kẻ xâm lược trong các cuộc thập tự chinh của Giáo hoàng, được dựng lên trong một nỗ lực yếu ớt nhằm đàn áp đức tin của chúng ta."
  flavor_boh.36.historical_info: "Bốn Điều khoản Praha, còn được gọi là Các Điều khoản Praha, là một tập hợp các yêu cầu được đưa ra bởi những người theo Jan Hus, một nhà cải cách người Bohemia, trong Công đồng Basel vào thế kỷ 15. Những điều khoản này sau đó đã đóng một vai trò quan trọng trong phong trào Hussite, tiền thân của cuộc Cải cách Tin lành. Các điều khoản bao gồm các điều khoản như tự do rao giảng lời Chúa, lễ rước Thánh Thể, cải cách chung thể chế Giáo hội và loại trừ những người phạm tội trọng khỏi Giáo hội."
 
- flavor_boh.37.title: "Sự hiệp nhất của anh em"
- flavor_boh.37.entry: "$flavor_boh.37.title$"
- flavor_boh.37.desc: "Trong những năm qua thực hành phụng vụ [ShowReligionAdjective('hussite')], cây đức tin của chúng ta đã đâm chồi nảy lộc, nở rộ và phát triển trong đất nước. Nhiều tín hữu đổ xô đến các giáo đoàn để tham gia các nghi lễ giáo hội, được thanh tẩy và thoát khỏi sự ảnh hưởng của những kẻ dị giáo lạc lối.\n\nTuy nhiên, trong môi trường sùng đạo và tôn thờ này, ngày càng nhiều người trong chúng ta [ShowEstateTypeName('clergy_estate')] đã chuyển sang một cách giải thích cực đoan về [ShowReligionNameWithNoTooltip('hussite')], rao giảng việc loại trừ giới quý tộc và thương gia khỏi việc trở thành đại diện của Giáo hội, phụng vụ được tiến hành trong các nghi lễ đơn giản và khiêm nhường trong khi bác bỏ sự kế thừa tông đồ."
- flavor_boh.37.a: "Hãy để họ rao giảng, lời nói của họ chứa đựng sự thật."
- flavor_boh.37.b: "Chúng ta không thể để những tiếng nói này chi phối xã hội của chúng ta."
- unity_brethren_privilege: "Sự hiệp nhất của anh em"
- unity_brethren_privilege_desc: "Một phong trào cấp tiến [ShowReligionName('hussite')] tập trung vào sự tao nhã giản dị của việc thuyết giảng và thờ phượng, tập trung vào việc loại trừ những cá nhân quyền lực khỏi [ShowEstateTypeName('burghers_estate')] và [ShowEstateTypeName('nobles_estate')] đồng thời thúc đẩy tiếng mẹ đẻ và các nghi lễ đơn giản trong lễ rước lễ."
-
 
  jan_hus_executed_boh: "[GetCharacter('boh_jan_hus').GetNameWithNoTooltip] Đã thực thi"
  jan_hus_executed_pap: "[GetCharacter('boh_jan_hus').GetNameWithNoTooltip] Đã thực thi"
@@ -240,12 +219,6 @@
  flavor_boh.38.a: "Chúng ta phải cấp kinh phí cho việc tái tổ chức của [ShowLocationNameWithNoTooltip('prague')]."
  flavor_boh.38.b: "Chúng ta không đủ khả năng chi trả."
  flavor_boh.38.historical_info: "Năm 1784, Praha được thống nhất thành một thành phố duy nhất bằng cách sáp nhập bốn thị trấn hoàng gia lịch sử - Phố Cổ, Phố Mới, Malá Strana và Hradčany."
- 
- flavor_boh.39.title: "Khối thịnh vượng chung [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
- flavor_boh.39.entry: "$flavor_boh.39.title$"
- flavor_boh.39.desc: "Con đường lịch sử của chúng ta đã chứng kiến [ROOT.GetCountry.GetName] vươn lên từ một cường quốc nhỏ bé đến đỉnh cao đế quốc - trở thành một cường quốc lớn trên trường quốc tế, cai trị những vùng lãnh thổ rộng lớn và vô số quốc gia. Tuy nhiên, việc cai trị một quốc gia như vậy đòi hỏi một bàn tay vững chắc. Với nỗi lo sợ về chủ nghĩa ly khai và căng thẳng giữa các dân tộc [ROOT.GetCountry.GetFlavorRank], một số người đang đề xuất thông qua một hiến pháp mới. Họ cho rằng cần phải vượt ra ngoài những gì theo truyền thống được coi là [ROOT.GetCountry.GetNameWithNoTooltip] để thiết lập một khối thịnh vượng chung lớn hơn. Đế chế của chúng ta sẽ trải rộng trên những vùng lãnh thổ rộng lớn của [ShowContinentName('europe')], và chúng ta sẽ chiếm vị trí của mình trong số các cường quốc lớn trên thế giới."
- flavor_boh.39.a: "Thông qua hiến pháp mới."
- flavor_boh.39.b: "Giữ nguyên hiến pháp hiện hành."
  
  flavor_boh.40.title: "Mở rộng [ShowLocationNameWithNoTooltip('kutna_hora')]"
  flavor_boh.40.entry: "Mở rộng Kutná Hora"

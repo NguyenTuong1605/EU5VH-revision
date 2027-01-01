@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  nanban_trade.1.title: "Nanban Bōeki"
  nanban_trade.1.desc: "Những người nước ngoài với thái độ thô lỗ, thiếu vệ sinh và không có khả năng hiểu chữ viết [ROOT.GetCountry.GetCulture.GetLanguage.GetName] đã đổ bộ vào vùng đất [ROOT.GetCountry.GetName] từ những nơi mà họ cho là có những cái tên nực cười như [target_nanban.GetName]. Những người nước ngoài này mang theo các nhà thám hiểm, nhà truyền giáo và thương nhân, và sự hiện diện của họ đã bắt đầu ảnh hưởng đến người dân của chúng ta."

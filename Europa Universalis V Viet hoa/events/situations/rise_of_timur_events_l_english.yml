@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  rise_of_timur.1.title: "[ShowSituationNameWithNoTooltip('rise_of_timur')]"
  rise_of_timur.1.desc: "Được thúc đẩy bởi tham vọng vượt qua các Caliphate đã sụp đổ và khôi phục lại [GetCountry('MGE').GetLongName] vĩ đại, [target_character.GetName] với một nhóm nhỏ binh lính trung thành, đã đặt nền móng cho [GetCountry('TIM').GetLongName]. Mặc dù có vẻ không đáng kể vào lúc này, [GetCountry('TIM').GetGovernment.GetRulerTitle] dự định sử dụng [target_character.GetHerHis] sự hiểu biết vô song về chiến tranh và [target_character.GetHerHis] các binh lính tinh nhuệ để phát triển [GetCountry('TIM').GetFlavorRank] với hiệu quả tàn nhẫn..."
  rise_of_timur.1.a: "Chinh phục chính là sống!"

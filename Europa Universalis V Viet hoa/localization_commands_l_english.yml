@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #########################################################################################################################
  # This file exists as a future support file for content designers to know which command has to be used in what context. #
  # Also useful for customizable localization which wants to use commands as dynamic loc.                                 #
@@ -173,5 +173,5 @@
  #GetTargetCharacterAdjective: "[target_character.GetAdjective]"
  #GetTargetCharacterAdjectiveWithNoTooltip: "[target_character.GetAdjectiveWithNoTooltip]"
 
- #ShowNamedValue: "[ShowNamedValue('script value')]" #Note: chỉ hoạt động với giá trị kịch bản như SCRIPT_VALUE_KEY = <số>
- #ScriptValue: "[<scope>.MakeScope.ScriptValue('<script value>')]" #Note: hoạt động với TẤT CẢ các loại giá trị kịch bản
+ #ShowNamedValue: "[ShowNamedValue('script value')]"  #Note: only works for script value which are like SCRIPT_VALUE_KEY = <number>
+ #ScriptValue: "[<scope>.MakeScope.ScriptValue('<script value>')]"  #Note: works for ALL kind of script values

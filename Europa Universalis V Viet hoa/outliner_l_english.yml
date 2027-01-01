@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  OUTLINER_SHOWHIDE_TOOLTIP: "#T Bật/Tắt Trình phác thảo#!\nTrình phác thảo chứa thông tin truy cập nhanh và trạng thái về những thứ quan trọng như [armies|e], [navies|e], các trận chiến, các nhân vật không trung thành và nhiều hơn nữa."
  OUTLINER_SETTINGS: "#T Cấu hình Outliner#!\nMở ra một menu cho phép bạn cấu hình những gì bạn muốn thấy trong outliner của mình."
  
@@ -16,6 +16,8 @@
  OUTLINER_CATEGORY_NAME_GOVERNMENT: "Chính phủ"
  OUTLINER_CATEGORY_NAME_MISSION: "Nhiệm vụ"
  OUTLINER_CATEGORY_NAME_MARKET: "Thị trường"
+ OUTLINER_CATEGORY_NAME_FAV_MARKET: "Favorite Markets"
+ OUTLINER_CATEGORY_NAME_TRADE_ORDER: "Favorite Trade Orders"
  OUTLINER_CATEGORY_NAME_PLAYER_CONSTRUCTION: "Công trình của bạn"
  OUTLINER_CATEGORY_NAME_ESTATE_CONSTRUCTION: "Công trình xây dựng khu dân cư"
  OUTLINER_CATEGORY_NAME_ARMY_CONSTRUCTION: "Hàng đợi quân đội"
@@ -25,6 +27,7 @@
  OUTLINER_CATEGORY_NAME_DIPLOMACY: "Ngoại giao"
  OUTLINER_CATEGORY_NAME_CHARTER: "Điều lệ hiện hành"
  OUTLINER_CATEGORY_NAME_EXPLORATION: "Các cuộc thăm dò hiện tại"
+ OUTLINER_CATEGORY_NAME_EXPEDITIONS: "Current expeditions"
  OUTLINER_CATEGORY_NAME_PRIVATEER: "Những kẻ cướp biển hiện tại"
  OUTLINER_CATEGORY_NAME_AGENDA: "Nhiệm vụ"
  OUTLINER_CATEGORY_NAME_REFORMS: "Cải cách"
@@ -155,7 +158,7 @@
  OUTLINER_CATEGORY_GEOPOLITICS_EXPLORATIONS_TOOLTIP: "Bật/tắt các khám phá hiện tại"
  OUTLINER_CATEGORY_GEOPOLITICS_PRIVATEERS: "Những kẻ cướp biển hiện tại"
  OUTLINER_CATEGORY_GEOPOLITICS_PRIVATEERS_TOOLTIP: "Ẩn/Hiện các tàu cướp biển tư nhân"
- OUTLINER_TYPE_GEOPOLITICS_COLONIES: "$AMOUNT$ [colonial_charters|e] bị thực dân hóa"
+ OUTLINER_TYPE_GEOPOLITICS_COLONIES: "$AMOUNT$ [colonial_charters|e] bị thực dân hóa" 
  OUTLINER_TYPE_GEOPOLITICS_COLONIES_TOOLTIP: "Bật/tắt tất cả [colonial_charters|e]"
  OUTLINER_TYPE_GEOPOLITICS_EXPLORATIONS: "$AMOUNT$ [explorations|e] đang tiến hành"
  OUTLINER_TYPE_GEOPOLITICS_EXPLORATIONS_TOOLTIP: "Bật/tắt tất cả [explorations|e]"
@@ -166,6 +169,7 @@
  OUTLINER_ITEM_GEOPOLITICS_EXPLORATIONS_STATUS: "$PROGRESS|1G$/$TIME|1V$"
  OUTLINER_ITEM_GEOPOLITICS_PRIVATEERS_TOOLTIP: "Mở tab Privateers"
  OUTLINER_ITEM_GEOPOLITICS_PRIVATEERS_STATUS: "$POWER|2%Y$"
+ OUTLINER_OPEN_EXPEDITIONS: "Open Expeditions Tab"
 
  
  INTEGRATION_TEXT_OUTLINER: "$CURR|2Y$/$NEED$"
@@ -240,6 +244,9 @@
  MARKET_CREATING: "Tạo lập thị trường tại [LOCATION.GetNameWithNoTooltip]"
  EXPLORATION_CREATING: "Chuẩn bị cho một [exploration|e] tới [AREA.GetNameWithNoTooltip] trong [LOCATION.GetNameWithNoTooltip]"
  CONQUISTADOR_CREATING: "Chuẩn bị bắt đầu một [ShowSubjectTypeName('conquistador')] tới @area![AREA.GetName] trong @location![LOCATION.GetName]"
+ EXPEDITION_WAIT_CONSTRUCTION: "[EXPEDITION.GetNameWithNoTooltip] Waiting in [LOCATION.GetNameWithNoTooltip]"
+ EXPEDITION_WAIT_CONSTRUCTION_DETAILS_TIP: "[EXPEDITION.GetNameWithNoTooltip] is waiting here for a construction to finish before continuing its journey."
+ EXPEDITION_WAIT_CONSTRUCTION_GOODS_TIP: "Consuming $GOODS_DEMAND$"
  ROAD_TO: "[ROAD_TYPE.GetName] Đến $TO$"
  ARMY_NAVY_LEVY_IN_SHORT: "Nâng cao"
  ARMY_LEVY_IN: "Nâng [army_levy|e] trong $PROV$"
@@ -247,3 +254,14 @@
  MERCENARY_ARMY_NAVY_ARMY_RECRUIT_SHORT: "Tuyển dụng"
  MERCENARY_ARMY_RECRUIT: "Tuyển dụng [CHARACTER.GetNameWithNoTooltip] để gây quỹ cho [army|e]"
  MERCENARY_NAVY_RECRUIT: "Tuyển dụng [CHARACTER.GetNameWithNoTooltip] để gây quỹ cho [navy|e]"
+
+ CONSTRUCTION_SHORT_RECRUIT: "[SUBUNITDEFINITION.GetNameWithNoTooltip]"
+ CONSTRUCTION_SHORT_BUILD_UNIT: "[SUBUNITDEFINITION.GetNameWithNoTooltip]"
+ CONSTRUCTION_SHORT_ARMY_LEVY: "[army_levy|e]"
+ CONSTRUCTION_SHORT_NAVY_LEVY: "[navy_levy|e]"
+ CONSTRUCTION_SHORT_MERCENARY: "[mercenary|e]"
+ CONSTRUCTION_SHORT_MOVE_CAPITAL: "Moving Capital"
+ CONSTRUCTION_SHORT_CREATE_MARKET: "Creating Market"
+ CONSTRUCTION_SHORT_CANAL: "Constructing canal"
+ CONSTRUCTION_SHORT_EXPLORATION: "[AREA.GetNameWithNoTooltip]"
+ CONSTRUCTION_SHORT_CONQUISTADOR: "@area![AREA.GetNameWithNoTooltip]"

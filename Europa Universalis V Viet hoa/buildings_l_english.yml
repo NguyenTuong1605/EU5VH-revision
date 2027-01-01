@@ -1,9 +1,12 @@
-﻿l_english: 
+﻿l_english:
 
  local_governor_tt: "Nếu tổng cộng của [ShowBuildingTypeName('local_governor')] và [ShowBuildingTypeName('lieutenancy')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] nhỏ hơn [SCOPE.sCountry('actor').GetModifierValue('num_local_governors')] (Thống đốc [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('local_governor')|V], Phó thống đốc [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('lieutenancy')|V])."
  lieutenancy_tt: "Nếu tổng của [ShowBuildingTypeName('local_governor')] và [ShowBuildingTypeName('lieutenancy')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] nhỏ hơn [SCOPE.sCountry('actor').GetModifierValue('num_local_governors')] (Thống đốc: [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('local_governor')|V], Phó thống đốc: [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('lieutenancy')|V])."
+ no_naval_governor_tt: "Can build at least one [ShowBuildingTypeName('naval_governor')]"
  naval_governor_tt: "Nếu có ít hơn [SCOPE.sCountry('actor').GetModifierValue('num_naval_governors')] [ShowBuildingTypeName('naval_governor')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] (Hiện tại [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('naval_governor')|V])."
+ no_local_bailiff_tt: "Can build at least one [ShowBuildingTypeName('bailiff')]"
  local_bailiff_tt: "Nếu có ít hơn [SCOPE.sCountry('actor').GetModifierValue('num_bailiffs')] [ShowBuildingTypeName('bailiff')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] (Hiện tại [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('bailiff')|V])."
+ italian_administration_center_tt: "You may only establish one [ShowBuildingTypeName('italian_administration_center')] (Currently [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('italian_administration_center')|V])"
 
 
  colonial_category: "Các tòa nhà thuộc địa"
@@ -22,6 +25,8 @@
  naval_category_desc: "Có những tòa nhà dành riêng cho việc xây dựng [ships|e] và /or cải thiện [natural_harbor_suitability|e] của chúng ta."
  rgo_building_category: "Sản xuất nguyên liệu thô"
  rgo_building_category_desc: "Đây là những [buildings|e] cho phép chúng ta tiếp cận [raw_materials|e] mà chúng ta có thể không có đủ quyền truy cập."
+ rgo_enhancement_category: "Raw Material Enhancement"
+ rgo_enhancement_category_desc: "These are buildings that produce nothing on their own, and instead multiply the [raw_materials|e] already extracted in the location. They are staffed before other buildings, as leaving them idle wastes the output they would have multiplied."
 
  trade_company_building: "Tòa nhà Công ty Thương mại"
  satellite_trade_building: "Tòa nhà thương mại vệ tinh"
@@ -83,7 +88,9 @@
  pirate_tavern_desc: "Những quán rượu này là những điểm tụ tập sôi động và khét tiếng, nơi những người đàn ông hành động, thủy thủ và thương nhân thường lui tới. Nằm ở các cảng hải tặc quan trọng và nhiều thị trấn ven biển khác nhau, những quán rượu này đóng vai trò thiết yếu trong đời sống hải tặc. Tại đây, các thủy thủ đoàn thư giãn, tiêu xài chiến lợi phẩm vào rượu, thức ăn, giải trí và tuyển mộ thành viên mới."
  
  building_trade_hq_only_one: "Chỉ có thể xây dựng một $trade_company_headquarters$ mỗi lần."
- 
+ trade_company_home_region_tt: "Is a [ShowSubjectTypeName('trade_company')]"
+ trade_company_regions_tt: "Has a presence in this region"
+
  trade_company_headquarters: "Trụ sở Công ty Thương mại"
  trade_company_headquarters_desc: "Là nơi đặt trụ sở của bất kỳ [ShowSubjectTypeName('trade_company')] tương lai nào, $trade_company_headquarters$ đóng vai trò là căn cứ hoạt động chính cho bất kỳ hoạt động thương mại quốc tế và ở nước ngoài nào thay mặt cho đất nước."
  trade_company_garrison: "Đồn trú của Đại đội"
@@ -143,6 +150,7 @@
  
  
  granary: "Kho"
+ village_granary: "Village Granary"
  qullqa: "Qullqa"
  minting_office: "Văn phòng đúc tiền"
  port_authority: "Cơ quan quản lý cảng"
@@ -167,12 +175,18 @@
  funduq_desc: "Một công trình công cộng thường thấy ở các thành phố thương mại quan trọng, nơi các thương nhân có thể nghỉ ngơi, gặp gỡ và cất giữ hàng hóa của họ."
  fortress_granary: "Agadir"
  fortress_granary_desc: "Kho thóc cộng đồng kiên cố là công trình truyền thống được người dân Bắc Phi xây dựng. Được xây dựng trên các ngọn đồi, chúng cung cấp sự bảo vệ và các điểm phòng thủ cho các vùng đất nông nghiệp và đồng cỏ xung quanh."
+
+ grain_house: "Grain House"
+ grain_house_desc: "A separated grain storage from the normal granary, the $grain_house$ will be able to support our troops in case they need to rest in its vicinity."
  
  aqueduct_system: "Hệ thống dẫn nước"
  aqueduct_system_desc: "Thông qua các kênh dẫn nước bằng đá được bố trí cẩn thận và các đường ống dẫn nước bằng trọng lực, công trình này đảm bảo nguồn cung cấp nước ngọt ổn định. Tuy đơn giản về cấu trúc, nhưng công trình này đánh dấu bước đầu tiên hướng tới việc quản lý nước đô thị một cách có hệ thống."
 
  hippodrome: "Trường đua ngựa"
  hippodrome_desc: "Trường đua Hippodrome đứng sừng sững như trái tim của [ShowLocationName('constantinople')], nơi những cuộc đua vang dội, nghi lễ hoàng gia và ý chí của nhân dân hội tụ dưới ánh mắt của người cai trị. Tại đây, người hâm mộ và các thí sinh tranh tài không chỉ vì vinh quang trên đường đua mà còn vì ảnh hưởng trong chính vương quốc. Những tượng đài bị tịch thu từ khắp các bờ biển Địa Trung Hải tô điểm cho trục chính của nó, tuyên bố quyền lực và di sản. Tuy nhiên, đấu trường tráng lệ này không chỉ là một màn trình diễn; thực sự nó là một cái nôi của dư luận, nơi sự tán dương có thể tôn vinh một người cai trị qua nhiều thế hệ."
+
+ gymnasium_building: "Gymnasium"
+ gymnasium_building_desc: "$study_of_the_classics_desc$"
 
  #
  # Cultural Buildings
@@ -195,10 +209,10 @@
  sufi_lodge_desc: "Một nơi dành cho việc thực hành tâm linh Sufi và giáo dục về chủ nghĩa thần bí tôn giáo, một $sufi_lodge$ là trung tâm của lòng sùng kính Sufi. Được gọi bằng nhiều tên khác nhau như khānaqāh, zāwiya, ribāṭ, dargāh và takya, việc xây dựng và tài trợ cho nó thể hiện một hành động mộ đạo và là bằng chứng cho thấy sự ủng hộ đối với các hoạt động Sufi và sự lan rộng của [ShowReligionGroupName('muslim')]."
  #confucian_school_chinese: "Guānxué" #http://www.chinaknowledge.de/History/Terms/schools.html
  #confucian_school_korean: "Hyanggyo"
- confucian_school: "Trường phái Khổng giáo"
+ confucian_school: "Trường phái Khổng giáo" 
  #confucian_academy_chinese: "Shūyuàn"
  #confucian_academy_korean: "Seowon"
- confucian_academy: "Học viện Khổng giáo"
+ confucian_academy: "Học viện Khổng giáo" 
  nobility_fortifications: "Pháo đài quý tộc"
  pirate_haven: "Thiên đường cướp biển"
  rotten_borough: "Quận thối nát"
@@ -240,6 +254,8 @@
  
  local_governor: "Thống đốc địa phương"
  local_governor_desc: "Đây là trung tâm quyền lực khu vực mở rộng phạm vi ảnh hưởng của nhà nước đến những vùng đất xa xôi nhất, vượt ra ngoài phạm vi xung quanh. Khi được kết nối với thủ đô bằng mạng lưới đường bộ, chúng đóng vai trò là trung tâm quản trị và hành chính."
+ itinerant_court_seat: "Seat of the Itinerant Court"
+ itinerant_court_seat_desc: "Wherever the roaming royal court currently sits is where its authority is strongest, proximity being a source of power."
  
  local_estates: "Bất động sản địa phương"
  local_estates_desc: "Nền tảng quyền lực của giới quý tộc nằm ở khối tài sản khổng lồ của họ, chủ yếu là đất nông nghiệp mà nông dân khai thác, hoặc bằng chế độ nô dịch hoặc bằng tiền thuê đất."
@@ -468,10 +484,16 @@
  supreme_court: "Tòa án Tối cao"
  order_headquarters: "Trụ sở chính của lệnh"
  sergeantry: "Trung sĩ"
+ warrior_lodge: "Warrior Lodge"
  warrior_temple: "Đền Chiến binh"
  arts_academy: "Học viện Nghệ thuật"
  chancery: "Văn phòng Thủ tướng"
  republican_assembly: "Hội đồng Cộng hòa"
+ sacred_council: "Sacred Council"
+ temple_militia: "Temple Militia"
+ khan_ordu: "Khan's Ordu"
+ chieftain_hall: "Chieftain's Hall"
+ patrician_hall: "Patrician Hall"
  uffizi: "Uffizi"
  alhambra: "Al-Ḥamrā'"
  royal_garden: "Vườn Hoàng gia"
@@ -534,6 +556,7 @@
  archive_of_the_indies_why: "$archive_of_the_indies$ chỉ có thể được tạo ra thông qua sự kiện."
  hsa_burgtor: "Burgtor"
  hsa_burgtor_desc: "Được dựng lên ở cổng chính của thủ đô chúng ta, $hsa_burgtor$ là một minh chứng tuyệt đẹp cho chuyên môn của chúng ta trong các vấn đề phòng thủ cũng như một màn trình diễn kiến trúc Gothic đáng kinh ngạc."
+ location_owner_same_culture_group_as_us_tt: "This [location|e] has an [owner|e] whose [culture|e] shares a common [culture_group|e] with our culture"
  bodrum_castle: "Dầu mỏ"
  bodrum_castle_desc: "$bodrum_castle$ là thành trì chính [GetCountry('KNI').GetAdjective] trên đất liền của [ShowRegionName('anatolia_region')]. Nó có 4 tháp được xây dựng bởi bốn quốc gia tham gia khác nhau, Anh, Pháp, Ý và Đức, và là nơi trú ẩn cho những người theo đạo Cơ đốc trong khu vực."
  chi_macau_port: "Cảng Hiệp ước Macau"
@@ -634,6 +657,7 @@
  copenhagen_dockyard: "Xưởng đóng tàu Copenhagen"
  caravanserai: "Caravanserai"
  caravan_stop: "Điểm dừng chân cho xe caravan"
+ maghreb_palm_irrigation: "Palm Irrigation Network"
  cinque_port: "Cinque Port"
  cinque_port_desc: "Là một trong những cảng Cinque Ports cổ, xưởng đóng tàu này cung cấp sự hỗ trợ hải quân quan trọng cho vương triều để đổi lấy quyền tự trị lịch sử."
  eng_royal_forest: "Rừng Hoàng gia"
@@ -684,6 +708,7 @@
  kings_manor: "Dinh thự của Vua"
  kings_manor_desc: "Trung tâm hành chính phụ trách các vấn đề tư pháp. Được Hội đồng miền Bắc sử dụng."
  kings_manor_why: "Chỉ có thể xây dựng ở [ShowLocationName('york')] sau khi Hội đồng phía Bắc được thành lập."
+ kings_manor_cannot_destroy_tt: "The Council of the North has not been established"
  calmecac: "Calmecac"
  calmecac_desc: "#italicCalmecac#!, một trường học quý tộc, cung cấp nền giáo dục nghiêm ngặt về lịch sử, tôn giáo, chiến tranh và nhiều hơn nữa. Nằm gần Đại Đền của [ShowLocationName('tenochtitlan')], nó đóng vai trò quan trọng trong việc đào tạo giáo sĩ. Những người thường dân trẻ tuổi được giáo dục tại #italicTēlpōchcalli#!, trong khi những người lãnh đạo quý tộc tiềm năng trải qua quá trình đào tạo tại #italicCalmecac#!, thường là theo lệnh quân sự."
  telpochcalli: "Tēlpōchcalli"
@@ -816,9 +841,17 @@
  art_school_desc: "$art_school_advance_desc$"
  chancery_desc: "$chancery_advance_desc$"
 
+ provincial_chancery: "Provincial Chancery"
+ provincial_chancery_desc: "A branch office of our $chancery$ in the capital, this chancery office will both assist with our foreign diplomacy while also helping our local population in addressing their complaints."
+
 
  arts_academy_desc: "$arts_academy$ là nơi quy tụ một số nghệ sĩ và nhà văn nổi tiếng nhất trong vương quốc của chúng ta. Việc vun đắp văn hóa là một cách tuyệt vời để lại dấu ấn trong sử sách."
  republican_assembly_desc: "Trái tim của nền cộng hòa chúng ta và nền tảng của chính quyền chúng ta không gì khác hơn là $republican_assembly$, một nơi thảo luận nơi chúng ta thực thi quyền lực một cách trang nhã."
+ sacred_council_desc: "The $sacred_council$ is where the highest holy authorities of our realm gather to deliberate, render judgement, and uphold the faith, the administrative heart of a theocratic state."
+ temple_militia_desc: "The $temple_militia$ raises a permanent armed retinue from devoted laymen and warrior-clerics, a standing force loyal first to the church, second to the throne."
+ khan_ordu_desc: "The $khan_ordu$ is the great moving court rendered into stone, the seat of khanship, where decrees are issued and the unity of the horde is preserved."
+ chieftain_hall_desc: "The $chieftain_hall$ is where the great chiefs of the tribe meet, swear oaths, and bind the people to a common cause."
+ patrician_hall_desc: "The $patrician_hall$ is the seat of our merchant patriciate, where the great trading families that govern the republic gather to set policy, settle disputes, and steer the commerce of the state."
  coastal_fort_desc: "Trước mối đe dọa từ cướp biển và hạm đội thù địch ngày càng gia tăng, cần phải xây dựng một hệ thống công sự ven biển đơn giản để bảo vệ chúng ta khỏi các cuộc xâm lược."
  naval_battery_desc: "Sự phát triển tự nhiên của chiến tranh phòng thủ đã dẫn đến sự hình thành các hệ thống phòng thủ ven biển phức tạp, sẵn sàng đẩy lùi ngay cả những cuộc xâm lược mạnh nhất của đối phương."
  irrigation_systems_desc: "Việc canh tác đất đai đúng cách là chìa khóa để nuôi sống người dân và đạt được sự thịnh vượng. Việc canh tác quy mô lớn $irrigation_systems$ sẽ đảm bảo nguồn lương thực cần thiết."
@@ -837,12 +870,13 @@
 
  fortress_desc: "$fortress$ là công trình phòng thủ tiên tiến nhất, được các kỹ sư quân sự tạo ra để chống lại sức mạnh của các loại pháo binh hiện đại nhất. Chúng là những quần thể phức tạp, được tạo thành từ các pháo đài và công sự liên kết với nhau, được thiết kế để tối đa hóa hỏa lực phòng thủ."
  sergeantry_desc: "$sergeantry$ là tòa nhà nơi các trung sĩ sinh sống và huấn luyện. Trung sĩ, bắt nguồn từ tiếng Latinh #italic serviens#!, 'người hầu', là đội tùy tùng vũ trang mà các vị vua sử dụng trong hệ thống phong kiến, khiến họ trở thành những người lính chuyên nghiệp nòng cốt trong quân đội của họ."
+ warrior_lodge_desc: "The $warrior_lodge$ is a gathering place where our warriors train, recount their deeds, and prepare for the next battle. Rooted in our ancestral traditions, it serves as a local center of recruitment where [ShowUnitDefinitionName('a_war_party')] and [ShowUnitDefinitionName('a_lodge_warriors')] can be trained."
  warrior_temple_desc: "A $warrior_temple$ là tòa nhà nơi [ShowUnitDefinitionName('a_jaguar_warrior')] và [ShowUnitDefinitionName('a_eagle_warrior')], những chiến binh tinh nhuệ của các quốc gia [ShowReligionAdjective('nahuatl')], có thể được tuyển mộ."
  armory_desc: "Sự phát triển của [ShowInstitutionName('professional_armies')] đã tạo ra nhu cầu tìm kiếm các nguồn [manpower|e] mới cho [armies|e] của chúng ta. $armory$ có thể được xây dựng ở [towns_and_cities|e] để tăng cường nó." #Renaissance #Urban
  training_fields_desc: " $training_fields$ có thể được xây dựng trong [rural_location|e] như một nguồn [manpower|e] khác cho [armies|e] của chúng ta. " #Discovery #Rural
  barracks_desc: "Các $barracks$ là một cách hiệu quả hơn để tăng [manpower|e] mà chúng ta cần cho [armies|e] bằng cách thay thế $armory$ trong [towns_and_cities|e]." #Reformation #Urban
  regimental_camp_desc: " $regimental_camp$ là một cách hiệu quả hơn để tăng [manpower|e] mà chúng ta cần cho [armies|e] bằng cách thay thế $training_fields$ trong bất kỳ [rural_location|e] nào. " #Absolutism #Rural
- conscription_center_desc: " $conscription_center$ là tòa nhà hiệu quả nhất, giúp tăng [manpower|e] cần thiết cho [armies|e] của chúng ta. Nó thay thế $barracks$ trong [towns_and_cities|e] và $regimental_camp$ trong bất kỳ [rural_location|e] nào. " #Revolutions #Urban & Nông thôn
+ conscription_center_desc: " $conscription_center$ là tòa nhà hiệu quả nhất, giúp tăng [manpower|e] cần thiết cho [armies|e] của chúng ta. Nó thay thế $barracks$ trong [towns_and_cities|e] và $regimental_camp$ trong bất kỳ [rural_location|e] nào. " #Revolutions #Urban & Rural
 
  salt_collector: "Người thu gom muối"
  salt_collector_desc: "Muối đã là một phần không thể thiếu trong chế độ dinh dưỡng của con người suốt hàng thiên niên kỷ và là một mặt hàng được đánh giá cao. May mắn thay, biển có rất nhiều muối, vì vậy người ta chỉ cần lấy nước biển và để khô để chiết xuất muối. Ngoài ra, các hồ hoặc lòng sông đã khô cạn cũng là những nguồn cung cấp muối dễ dàng."
@@ -868,7 +902,7 @@
  theater_desc: "Một tòa nhà được các nghệ sĩ sử dụng để biểu diễn kịch, hòa nhạc và các tác phẩm sân khấu khác."
  toll_castle_desc: "Một pháo đài nhỏ được đặt ở hoặc rất gần đường, cầu vượt sông hoặc đèo núi, nơi một toán lính canh nhỏ có thể buộc người dân phải trả phí để được phép đi qua."
  nobility_fortifications_desc: "Những công sự cỡ trung bình này được giới quý tộc địa phương sử dụng để gây ảnh hưởng lên vùng đất tổ tiên và kiểm soát nông dân."
- rotten_borough_desc: "Đại diện cho một khu vực bầu cử quốc hội với số lượng cử tri rất nhỏ, dễ bị mua chuộc, tống tiền hoặc hối lộ để bỏ phiếu cho một ứng cử viên nhất định."
+ rotten_borough_desc: "Đại diện cho một khu vực bầu cử quốc hội với số lượng cử tri rất nhỏ, dễ bị mua chuộc, tống tiền hoặc hối lộ để bỏ phiếu cho một ứng cử viên nhất định." 
 
  noble_villa_desc: "Giới quý tộc tự hào về việc tách biệt và vượt lên trên tầng lớp bình dân. Vì vậy, họ thích sở hữu những dinh thự xa các khu đô thị lớn, nhưng những dinh thự đó vẫn phải vô cùng tráng lệ và được trang hoàng xa hoa."
  local_noble_delegation_desc: "Mặc dù thích sống xa các trung tâm đô thị để không phải chia sẻ không gian với thường dân, giới quý tộc vẫn muốn tham gia tích cực vào các sự kiện diễn ra trong các thị trấn và thành phố lớn, đặc biệt là những sự kiện liên quan đến quản trị. Do đó, không có gì lạ khi họ sở hữu dinh thự ở khắp mọi nơi mà họ có thể thu được lợi ích từ việc gây ảnh hưởng."
@@ -912,6 +946,8 @@
  dip_vatican_library_desc: "$adm_vatican_library_desc$"
  mil_vatican_library_desc: "$adm_vatican_library_desc$"
  wisselbank_desc: "Ngân hàng $amsterdam$, còn được gọi là $wisselbank$, là một ngân hàng thương mại đóng vai trò quan trọng trong việc tạo ra và bảo vệ các tiêu chuẩn tiền tệ. Là ngân hàng đầu tiên thuộc loại này, $wisselbank$ ảnh hưởng đến các ngân hàng nhà nước mới trên khắp $europe$."
+ riksbank: "Riksbank"
+ riksbank_desc: "The central national bank of $SWE$ it opperates under parliamentary oversight to ensure finantial stability and a strong currency for greater trading potential. Its presence will ensure the growth of $SWE_ADJ$ economy."
  
  entrepot_desc: "Nằm ở trung tâm của một khu chợ nhộn nhịp và sôi động, $entrepot$ là nơi tốt nhất để các hoạt động thương mại của chúng tôi phát triển mạnh."
  trading_hub_desc: "Là một điểm quan trọng trong mạng lưới thương mại của chúng tôi, $trading_hub$ là một địa điểm tuyệt vời để mua bán nhiều mặt hàng độc đáo và địa phương."
@@ -997,6 +1033,7 @@
  counting_house_desc: "$counting_house$ là một văn phòng theo dõi sổ sách tài chính của các doanh nghiệp trong thị trấn. Văn phòng này cũng xử lý các cuộc hẹn và thư từ liên quan đến việc thanh toán của các doanh nghiệp."
  minting_office_desc: "$minting_office$ là tòa nhà sản xuất chính, nơi tạo ra tiền tệ của tiểu bang. Nhiều loại kim loại khác nhau được đưa vào văn phòng để đúc thành tiền xu phục vụ công chúng."
  granary_desc: "$granary$ là một cơ sở lưu trữ giúp ngăn ngừa thực phẩm được lưu trữ bị ô nhiễm bởi chuột và các động vật khác. Nó cũng làm tăng khả năng cung cấp thực phẩm cho người dân trong thời điểm cần thiết."
+ village_granary_desc: "A modest communal store lets a farming settlement set aside part of each harvest, buffering the population against lean winters and crop failures without the need for a town. It raises local food capacity and slows food decay."
  wharf_desc: "$wharf$ là một công trình hàng hải tại cảng, nơi tàu thuyền có thể cập bến để chuyển hàng hóa và nhận bảo dưỡng, sửa chữa."
  medical_school_desc: "Với sự phát triển của $scientific_revolution$, lĩnh vực y học đang có những bước đột phá mới và phát triển về phương pháp cũng như kiến thức thu được. $medical_school$ đảm bảo rằng kiến thức này được truyền lại cho các thế hệ bác sĩ mới."
  hospital_desc: "Lịch sử của $hospital$ rất lâu đời vì nhiều nền văn minh cổ đại đã có phiên bản riêng của các cơ sở chăm sóc người bệnh. Trong thời kỳ trung cổ, $hospital$ đã phát triển hơn nữa, giờ đây nó tập trung vào việc chăm sóc sức khỏe và phục hồi cho bệnh nhân."
@@ -1014,6 +1051,7 @@
  copenhagen_dockyard_desc: "$copenhagen_dockyard$ cung cấp các tàu và thủy thủ cần thiết để đảm bảo ưu thế hải quân của chúng ta. Được xây dựng trong các cảng phù hợp của $copenhagen$, xưởng đóng tàu có thể hoạt động nhanh hơn hầu hết các đối thủ cạnh tranh khác."
  caravanserai_desc: "$caravanserai$ là những cột mốc quan trọng dọc theo Con đường Tơ lụa, cung cấp nơi nghỉ ngơi cho cả thương nhân và động vật chở hàng hóa quý giá."
  caravan_stop_desc: "$caravan_stop$ là những cột mốc quan trọng dọc theo các tuyến đường thương mại của sa mạc, cung cấp nơi nghỉ ngơi cho cả thương nhân và động vật chở hàng hóa quý giá."
+ maghreb_palm_irrigation_desc: "The $maghreb_palm_irrigation$ offer a viable form of irrigation in even the harshest deserts, especially in oases, where they can help sustain settlements in hot climates."
  seat_of_cardinal_desc: "Một giáo sĩ được thăng lên chức hồng y sẽ ban cho chúng ta ảnh hưởng đáng kể trong $catholic_church$."
  galley_barracks_desc: "$galley_barracks$ sẽ là nơi ở của những nô lệ từng chèo thuyền galley của chúng ta và cung cấp không gian để đóng tàu mới."
  uffizi_desc: "$tuscan_uffizi_desc$"
@@ -1023,6 +1061,8 @@
  ruined_great_wall_of_china_desc: "Một loạt các bức tường và công sự khổng lồ trải dài dọc biên giới của một Đế chế rộng lớn theo nhiều phần chứ không phải là một bức tường liên tục, $ruined_great_wall_of_china$ bắt đầu được xây dựng từ nhiều thế kỷ trước. Mặc dù nhiều triều đại đã sửa chữa và mở rộng nó, nhưng hàng thế kỷ bị bỏ hoang đã khiến nó bị xuống cấp nghiêm trọng và phần lớn giờ chỉ còn là những tàn tích."
  repaired_great_wall_of_china_desc: "Một hệ thống công sự được sửa chữa và bảo trì tốt sẽ bảo vệ biên giới của chúng ta trước bất kỳ cuộc xâm lược nào của ngoại quốc."
  rural_clothmaker_desc: "Một phường hội nhỏ chuyên sản xuất hàng dệt thủ công bằng nguyên liệu địa phương. Nó đóng vai trò quan trọng trong nền kinh tế địa phương, cung cấp quần áo và hàng hóa thương mại."
+ rural_glassmaker_desc: "A small rural workshop where skilled craftsmen transform locally sourced sand into glass through the art of glassblowing. The $rural_glassmaker$ supplies glass goods to local markets and provides a modest source of income for the surrounding community."
+ rural_glassmaker_maintenance: "Glassblowing Operations"
  mason_desc: "Được vận hành bởi những công nhân lành nghề chuyên cắt và tạo hình đá để xây dựng, $mason$ là yếu tố thiết yếu cho việc xây dựng các công trình bền vững và lâu dài."
  embassy_desc: "Đây là trung tâm ngoại giao và là nơi gặp gỡ của các đại diện quốc tế tiến hành đàm phán và vun đắp các liên minh tiềm năng."
  embassy_max_rank_tt: "Chỉ có thể được xây dựng tại thủ đô của một quốc gia có [country_rank|e] bằng hoặc lớn hơn của chúng ta."
@@ -1068,7 +1108,7 @@
 
  venkateswara_temple: "Đền Venkaṭeśvara"
  venkateswara_temple_desc: "Venkaṭeśvara và Tirupati đã chứng kiến sự gia tăng ảnh hưởng sau những khoản quyên góp gần đây, đưa chúng lên một tầm cao mới trong [ShowAreaName('tamil_land_area')]."
- constantinople_observatory: "Đài quan sát Taqī ad-Dīn"
+ constantinople_observatory: "Đài quan sát Taqī ad-Dīn" 
  constantinople_observatory_desc: "Đài quan sát tráng lệ này nằm trên một ngọn đồi với tầm nhìn tuyệt vời ra bầu trời đêm. Nếu nó tồn tại được lâu dài, nó có thể mang lại lợi ích to lớn cho khoa học ở [ShowReligionGroupAdjective('muslim')] vùng đất."
 
 
@@ -1152,6 +1192,8 @@
  #Portugal
  por_feitoria: "Feitoria"
  por_feitoria_desc: "Được trang bị súng và pháo đài ven biển, $por_feitoria$ có thể củng cố ảnh hưởng của chúng ta trong khu vực và cho phép các thương nhân của chúng ta giao dịch tự do hơn."
+ por_trading_post: "Portuguese Trading Post"
+ por_trading_post_desc: "A fortified trading post established by Portuguese explorers at an uninhabited or newly claimed location. Staffed by burghers who organize the local trade, it provides a foundation for Portuguese control and opens the location to Atlantic commerce."
 
  rahdar: "Rahdar"
  rahdar_desc: "Để bảo vệ các tuyến đường thương mại của [ShowRegionName('hindustan_region')], cần phải thành lập một đội tuần tra đường cao tốc. Đội này được gọi là [ShowBuildingTypeName('rahdar')], nơi những người này đảm bảo an toàn cho hoạt động thương mại trong khu vực."
@@ -1218,9 +1260,99 @@
  qalat_al_mashwar: "Qal'at al-Mashwār"
  qalat_al_mashwar_desc: "Nằm sâu trong lòng $tlemcen$ là một quần thể cung điện kiên cố và tráng lệ. Là biểu tượng của quyền lực và sự thịnh vượng địa phương, cung điện hoàng gia cũng đóng vai trò là trung tâm hành chính của triều đại đương thời. Bên cạnh vẻ đẹp vô song, nó còn đóng vai trò là công trình phòng thủ chống lại các mối đe dọa từ bên ngoài và những kẻ xâm lược đang rình rập."
 
+#Maghreb Monuments
+ monument_bou_inania_madrasa: "Bū 'Ināniyya Madrasa"
+ monument_bou_inania_madrasa_desc: "Commissioned by the Marinid sultan Abū ʿInān Fāris in the mid-fourteenth century, the Bū 'Ināniyya madrasa of Fez stands as the zenith of Marinid decorative art, its carved stucco panels, #italic zellige#! tilework, and cedar screens counted among the finest in the Islamic world. Unlike typical madrasas, it also functioned as a congregational mosque, drawing students from across the Maghreb to study Mālikī law and theology within its magnificent courtyard."
+
+ monument_chellah: "Chellah Necropolis"
+ monument_chellah_desc: "The Chellah is a Marinid royal necropolis built over the ruins of the ancient Roman city of Sala Colonia on the outskirts of Rabat, its mausolea, gardens, mosque, and #italic zāwiya#! for theological students surrounding the tombs of the dynasty's sultans and their consorts. Its walls and minarets project a vision of sanctified royal authority that the Marinid dynasty deployed to legitimize its rule across the Maghreb."
+
+ monument_dar_al_makhzen: "Dār al-Maḵzan"
+ monument_dar_al_makhzen_desc: "The Dār al-Maḵzan is the royal palace complex of the Moroccan sultan, a sprawling ensemble of reception halls, gardens, and administrative offices that embodies the authority of the #italic maḵzan#!. From its gates, the sultan's ministers dispatch orders to the provinces, receive tributary missions, and maintain the web of appointments and patronage that holds the Moroccan state together."
+
+ monument_great_mosque_algiers: "Great Mosque of Algiers"
+ monument_great_mosque_algiers_desc: "Founded in 1097 by the Almoravid governor, the Great Mosque of Algiers is the oldest standing mosque in the city, its Andalusi-influenced colonnaded prayer hall and slender minaret long serving as the spiritual anchor of the merchant community. As Algiers grew into a major corsair port, the mosque remained a link to the city's Almoravid and Andalusi heritage, where merchants prayed and arbitrated disputes under Mālikī law."
+
+ monument_hassan_tower: "Hassan Tower"
+ monument_hassan_tower_desc: "Begun by the Almohad caliph Yaʿqūb al-Manṣūr around 1195, the Hassan Tower was intended as the minaret of the largest mosque in the western Islamic world. Al-Manṣūr's death halted construction at a third of its planned height, leaving the tower and a surrounding forest of columns as a monument to the grandeur the Almohad dynasty briefly attained."
+
+ monument_kairouan_mosque: "Great Mosque of Kairouan"
+ monument_kairouan_mosque_desc: "Founded by ʿUqba ibn Nāfiʿ in 670, this mosque is the oldest in the Maghreb and one of the most revered sites in Sunni and Ibadi Islam alike. Its distinctive ribbed minaret and forest of salvaged Roman and Byzantine columns attest to a city that was for centuries the spiritual capital of North Africa, earning Kairouan the reputation of one of Islam's holiest cities."
+
+ monument_kasbah_udayas: "Kasbah of the Udayas"
+ monument_kasbah_udayas_desc: "The Kasbah of the Udayas is an Almohad fortified citadel at the mouth of the Bou Regreg river, built in the twelfth century as a #italic ribāṭ#! that grew into the urban heart of Rabat. Its elaborately carved gate commands the Atlantic approaches to the estuary, making the Udayas both a defensive stronghold and the operational base for corsair raids into Christian waters."
+
+ monument_ksar_ait_benhaddou: "Ksar Aït Benhaddou"
+ monument_ksar_ait_benhaddou_desc: "This fortified Berber village — a #italic ksar#! — stands in the pre-Saharan foothills of southern Morocco, its towers of rammed earth rising above the caravan road between the Sahara and Marrakesh. The settlement exemplifies the indigenous Amazigh #italic ksour#! tradition that sheltered and channeled the trans-Saharan gold and salt trade across the centuries."
+
+ monument_mansourah_tlemcen: "Mansūra Mosque"
+ monument_mansourah_tlemcen_desc: "The Mansūra mosque was built by the Marinid sultan Abū Yaʿqūb Yūsuf during his siege of Tlemcen between 1299 and 1307, as the centerpiece of a rival camp-city erected outside the Zayyanid walls. The sultan's death lifted the siege and the camp was abandoned, leaving the mosque and its Kutubiyya-inspired minaret as haunting ruins on the outskirts of Tlemcen."
+
+ monument_qarawiyyin: "Al-Qarawiyyīn"
+ monument_qarawiyyin_desc: "Founded in 859 by Fāṭima al-Fihrī of Kairouan, this mosque-university of Fez is the oldest continuously operating institution of higher learning in the world. Generations of Mālikī jurists and theologians trained within its precincts, making Fez an intellectual beacon rivaling Cairo and Baghdad, while its library preserves manuscripts that survive nowhere else in the western Islamic world."
+
  #Germany
  german_river_toll_castle: "Lâu đài River Toll"
  german_river_toll_castle_desc: "Một lâu đài nhỏ nằm dọc theo bờ sông giúp kiểm soát các thương nhân qua lại, đảm bảo cho nhà nước ta một phần quan trọng trong thu nhập thương mại địa phương."
 
  german_mountain_toll_castle: "Lâu đài thu phí trên núi"
  german_mountain_toll_castle_desc: "Một lâu đài nhỏ nằm trên một con đèo quan trọng giúp kiểm soát các thương nhân đi qua, đảm bảo cho nhà nước ta một phần thu nhập thương mại quan trọng trong khu vực."
+
+ #Lucca
+ walls_of_lucca: "Walls of $lucca$"
+ walls_of_lucca_desc: "The defense of the people is what matters the most for the watch. It is why these walls exist: to ensure no civilian dies."
+ silk_production_guild: "Silk Production Guild"
+ silk_production_guild_desc: "Feeding $fiber_crops$ to silkworms lets our guilds spin $silk$ of our own, freeing our realm from dependence on the long trade routes of the Silk Road."
+ silk_production_guild_maintenance: "$silk_production_guild$"
+ #Pisa
+ porto_pisano: "Porto Pisano"
+ porto_pisano_desc: "The great port of [ShowLocationName('pisa')] is the lifeblood of its owner. It is the point where the wealth of distant seas flows back into our coffers, welcoming traders and goods from all ports."
+ RECLAIMED_SARDINIAN_OUTPOSTS: "Reclaimed [ShowAreaName('sardinia_area')]"
+ ECLIPSED_GENOA: "Eclipsed [ShowLocationName('genoa')]"
+ central_bank: "Central Bank"
+ central_bank_desc: "$central_bank_advance_desc$"
+ central_bank_tt: "Must be built in our [capital|e] and cannot coexist with [ShowBuildingTypeName('wisselbank')] or [ShowBuildingTypeName('riksbank')]."
+ central_bank_maintenance: "Central Bank Operations"
+
+ sie_sienese_port: "Sienese Port"
+ sie_sienese_port_desc: "As the maritime influence of [ShowLocationName('siena')] expanded, this port was constructed to allow merchants to conduct their trade."
+
+ italian_administration_center: "Italian Administration Center"
+ italian_administration_center_desc: "A seat of Italian administrative tradition that extends the reach of governance over distant territories. Rooted in the civic institutions and legal culture of the Italian city-states, it imposes order and legitimacy on the lands it oversees."
+ italian_administration_center_maintenance: "Italian Administration Center Operations"
+ 
+
+ cas_royal_mint_of_segovia: "Royal Mint of Segovia"
+ cas_royal_mint_of_segovia_desc: "The need for modernized coinage and centralized monetary control has prompted us to establish an official royal mint for the entire realm. This institution allows us to directly control coin production, combat counterfeiting, and strengthen our grip over the economy.\n\nFor as long as the mint stands in Segovia, its owner receives the following benefits:\n[ShowAutoModifierEffect('cas_royal_mint_of_segovia_modifier')]"
+
+ adu_jewish_community: "[ShowReligionAdjectiveWithNoTooltip('judaism')] Community"
+ adu_jewish_community_desc: "Sponsored and accepted by the state, the [ShowReligionAdjective('judaism')] communities within this location are allowed to prosper."
+ adu_jewish_community_maintenance: "$adu_jewish_community$ Operations"
+
+ al_qaysariyya_market: "Al-Qaysariyya"
+ al_qaysariyya_market_desc: "$al_qaysariyya_market$ stands as one of the greatest markets in [ShowRegionName('iberia_region')], allowing us to export our goods more efficiently."
+
+
+
+ #Iberian Monuments
+ monument_palau_generalitat: "Palau de la Generalitat"
+ monument_palau_generalitat_desc: "The $monument_palau_generalitat$ is the seat of the Diputació del General, the standing committee of the Catalan Corts that administers taxation and defends the territory's laws and privileges. Its presence strengthens the hand of both the urban estates and the crown's own officers in $barcelona$."
+ monument_palau_generalitat_maintenance: "Palau de la Generalitat Operations"
+
+ monument_llotja_de_mar_barcelona: "Llotja de Mar"
+ monument_llotja_de_mar_barcelona_desc: "The $monument_llotja_de_mar_barcelona$ is the great commercial exchange of $barcelona$, where merchants of the western Mediterranean conduct their business under the same vaulted hall. Its trading floor draws ships and capital to the city's harbor, anchoring Catalan commercial dominance over the sea lanes."
+ monument_llotja_de_mar_barcelona_maintenance: "Llotja de Mar Operations"
+
+ monument_sa_llotja_de_palma: "Sa Llotja de Palma"
+ monument_sa_llotja_de_palma_desc: "Built for the merchants of $palma$, the $monument_sa_llotja_de_palma$ completes the triangle of Aragonese-Catalan sea exchanges alongside those of $barcelona$ and $valencia$. Its elegant Gothic hall handles the trade of the central Mediterranean, enriching the city's burgher estate."
+ monument_sa_llotja_de_palma_maintenance: "Sa Llotja de Palma Operations"
+
+ monument_torre_de_hercules: "Tower of Hercules"
+ monument_torre_de_hercules_desc: "The $monument_torre_de_hercules$ of [ShowLocationName('coruna')] is a working Roman lighthouse, the only one of its kind still in use, guiding ships around the treacherous rocks of the Galician coast. Its beacon extends our maritime reach along the Atlantic seaways and draws sailors to the port."
+ monument_torre_de_hercules_maintenance: "Tower of Hercules Upkeep"
+
+ monument_consulado_de_bilbao: "Consulado de Bilbao"
+ monument_consulado_de_bilbao_desc: "The $monument_consulado_de_bilbao$ is a burgher commercial tribunal that handles mercantile disputes and oversees the wool trade flowing through [ShowLocationName('bilbao')] to the markets of northern Europe. Its ordinances formalize centuries of Basque trading custom, drawing more commerce to the port."
+ monument_consulado_de_bilbao_maintenance: "Consulado de Bilbao Operations"
+
+

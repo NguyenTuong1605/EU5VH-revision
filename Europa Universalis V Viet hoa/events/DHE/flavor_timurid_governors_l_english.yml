@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_tim_governor.1.title: "Cái chết của vị lãnh đạo của chúng ta"
  flavor_tim_governor.1.desc: "Với sự qua đời của người cai trị, [target_area.GetName] hiện đang thuộc quyền quản lý hợp pháp của [target_country.GetName]. Do đó, [target_character2.GetName] đã yêu cầu người cai trị hiện tại trả lại chúng cho [target_country.GetAdjectiveWithNoTooltip]."
  flavor_tim_governor.1.a: "Nhiệm kỳ thống đốc của chúng ta đã kết thúc."

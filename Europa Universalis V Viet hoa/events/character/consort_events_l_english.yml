@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  consort_events.1.title: "Lời cầu hôn"
  consort_events.1.desc: "Các gia tộc quyền lực của [ROOT.GetCountry.GetFlavorRank] đã rất lo lắng khi chứng kiến ​​[target_ruler.GetName] để nhiều năm trôi qua [target_ruler.GetHerHim] mà vẫn chưa tìm được người để kết hôn. Cảm xúc này giờ đây đã biến thành sự thất vọng công khai vì, mặc dù [ROOT.GetCountry.GetFlavorRank] thiếu một dòng kế vị rõ ràng, [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta dường như không có kế hoạch tìm vợ/chồng cũng như [target_ruler.GetHeSheFormal] không mấy quan tâm đến những lời cầu hôn được gửi đến [target_ruler.GetHerHim]. \n\nHiện tại, tòa án đang mong đợi [ROOT.GetCountry.GetGovernment.GetRulerTitle] chấp nhận một trong những lời cầu hôn được đưa ra. Việc tiếp tục không đảm bảo được sự kế vị sẽ đặt toàn bộ đất nước vào nguy cơ. May mắn thay, một trong những gia tộc lâu đời và danh giá nhất từ ​​[origin_of_queens_family.GetName], [target_consort.GetDynasty.GetName], đã ngỏ lời gả con gái của họ cho chúng ta, cùng với một khoản hồi môn hậu hĩnh."
  consort_events.1.a: "Hãy chấp nhận lời đề nghị."

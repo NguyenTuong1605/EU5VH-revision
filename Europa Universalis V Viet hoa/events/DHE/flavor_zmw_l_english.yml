@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_zmw.1.title: "Sự trỗi dậy của $MTP$"
  flavor_zmw.1.entry: "$flavor_zmw.1.title$"
  flavor_zmw.1.desc: "Việc chúng ta bành trướng vào [ShowProvinceDefinitionName('upper_mazowe_province')] đã tạo ra một trung tâm kinh tế mới, hiện đang nằm trong tay [target_character.GetName]. Với khối tài sản tích lũy dần dần từ lợi nhuận của [ShowProvinceDefinitionNameWithNoTooltip('upper_mazowe_province')], hắn đang âm mưu thâu tóm thêm quyền lực ở [ROOT.GetCountry.GetName] và tuyên bố [target_character.GetHerselfHimself] là 'Kẻ chinh phục nhân loại'."
@@ -52,6 +52,7 @@
  flavor_zmw.1101.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_zmw.1101.a.entry: "$common_string_brilliant$"
  flavor_zmw.1101.b: "Chúng tôi không quan tâm."
+ flavor_zmw.1101.c: "A man who knows these lands belongs at our [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
 
  flavor_zmw.1200.title: "Sứ mệnh của [target_character.GetNameWithNoTooltip]"
  flavor_zmw.1200.entry: "Các nhà truyền giáo Cơ đốc ở Zimbabwe"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_pol.1.title: "Hải quân Khối Thịnh vượng chung"
  flavor_pol.1.entry: "$flavor_pol.1.title$"
  flavor_pol.1.desc: "Các cuộc giao tranh của chúng ta với các đối thủ và kẻ thù trên khắp [ShowContinentName('europe')] đã dẫn đến một yêu cầu mới. Để duy trì chủ quyền và chống lại những kẻ tìm cách thống trị người dân của chúng ta, đề xuất đã được đệ trình nhằm thành lập một lực lượng hải quân mới dưới sự chỉ huy của [ROOT.GetCountry.GetAdjective]. Khi chúng ta ủy thác các chi tiết cụ thể của vấn đề này, rõ ràng là những người ủng hộ từ phía [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] có ảnh hưởng dường như không muốn ủng hộ ý tưởng này vì chi phí phát sinh từ một dự án như vậy. May mắn thay, một thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] tên là [target_character.GetName] đã đứng ra giúp chúng ta tài trợ cho nỗ lực này."
@@ -64,6 +64,7 @@
  flavor_pol.8.b: "Chúng tôi sẽ không thỏa hiệp với những kẻ như [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]!"
  flavor_pol.8.b.entry: "Chúng tôi sẽ không thỏa hiệp với những kẻ như $nobles_estate$!"
  flavor_pol.8.historical_info: "Dưới thời John I Albert, con trai của Casimir IV, chính sách nhượng bộ cho giới quý tộc tiếp tục được duy trì. Năm 1496, Đạo luật Piotrków được ban hành. Điều này ngụ ý rằng chế độ nông nô được củng cố và được pháp luật công nhận. Nó cấm tất cả người lao động di chuyển khỏi làng của họ, ngoại trừ một lần mỗi năm. Sau đó, nó được mở rộng với quy định lao động sáu ngày một tuần. Vào thời điểm này, nông dân Ba Lan không chỉ mất hết quyền lực mà còn cả tự do. Quyền lực nằm trong tay giới quý tộc."
+ variable_rise_of_szlachta_szlachta_outcome_variable_tt: "The Szlachta have Risen in Power"
 
  flavor_pol.9.title: "[ShowEstatePrivilegeNameWithNoTooltip('nieszawa_privileges')]"
  flavor_pol.9.entry: "Đặc quyền Nieszawa"
@@ -109,12 +110,6 @@
  10_percent_of_pops_in_target_area_become_calvinist_tt: "Khoảng #Y 7%#! trong số [pops|e] của chúng tôi ở [target_area.GetName] sẽ đón nhận [ShowReligionName('calvinist')]"
  flavor_pol.15.b: "Cuốn sách này phải bị đốt đi!"
  flavor_pol.15.a: "Hấp dẫn..."
-  
- flavor_pol.16.title: "Chế độ quân chủ tuyển cử ở Ba Lan"
- flavor_pol.16.entry: "$flavor_pol.16.title$"
- flavor_pol.16.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], tự tin vào đặc quyền của mình, đã bắt đầu viện dẫn lại những tuyên bố cổ xưa của họ. Dựa vào tiền lệ lịch sử, ngày càng nhiều người trong số [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] khẳng định quyền bất khả xâm phạm của họ trong việc lựa chọn người kế vị [ROOT.GetCountry.GetFlavorRank]. Và mặc dù chúng ta muốn phản đối những tuyên bố vô lý như vậy, chúng ta không thể không nhận thấy quyền lực ngày càng tăng của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] trên cơ sở suy yếu của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Thật không may, dù muốn hay không, chúng ta sẽ phải bày tỏ sự tin tưởng vào họ trong việc bầu chọn các vị vua tương lai."
- flavor_pol.16.historical_info: "Với vô số đặc quyền trong thế kỷ 14 và 15, quyền bầu chọn người cai trị Ba Lan đã được mở rộng cho giới quý tộc Ba Lan. Ban đầu, các người thừa kế của triều đại Jagiellonian không bị tranh chấp quyền kế vị, và do đó các cuộc bầu cử chỉ là hình thức. Điều đó đã thay đổi với sự kết thúc của triều đại Jagiellonian, dẫn đến cuộc bầu cử đầu tiên mà giới quý tộc (Szlachta) phải lựa chọn từ nhiều quý tộc nước ngoài. Các cuộc bầu cử hoàng gia thực sự bắt đầu vào năm 1573 với cuộc bầu cử Henry của Valois và các vị vua kế tiếp sẽ được bầu chọn từ các ứng cử viên nước ngoài cho đến khi kết thúc Liên bang Ba Lan-Litva vào thế kỷ 18."
- flavor_pol.16.a: "Chúng ta sẽ tin tưởng vào Quốc hội!"
  
  flavor_pol.17.title: "Cuộc xung đột lớn ở phía Bắc"
  flavor_pol.17.entry: "$flavor_pol.17.title$"
@@ -130,16 +125,14 @@
  flavor_pol.18.a: "Chúng ta sẽ bảo vệ Cơ Đốc giáo."
  flavor_pol.18.historical_info: "Ba Lan và Đế quốc Ottoman xung đột vào những năm 1670 và 1680 khi người Cossack ở phần lãnh thổ Ba Lan thuộc Ukraine bị chia cắt quy phục Đế quốc Ottoman và kêu gọi sự trợ giúp của người Tatar chống lại Ba Lan. Những chiến thắng của tướng John Sobieski chỉ tạm thời ngăn chặn mối đe dọa, và vào năm 1672, Liên bang Ba Lan-Litva phải đối mặt với một cuộc xâm lược lớn từ Đế quốc Ottoman. Sự thất thủ của pháo đài biên giới quan trọng Kamieniec Podolski kéo theo Hiệp ước Buchach đầy tủi nhục. Năm 1683, Sobieski dẫn một đội quân cứu viện đến Vienna, đang bị quân Ottoman bao vây, và với tư cách là tổng tư lệnh của lực lượng đồng minh, ông đã giành được một chiến thắng vang dội, đánh dấu sự khởi đầu của việc Ottoman rút lui khỏi châu Âu."
 
- pol_stag_maybe_more: "Có thể sẽ có thêm cơ hội khác sau này."
-
  flavor_pol.19.title: "Chấm dứt tình trạng trì trệ"
  flavor_pol.19.entry: "$flavor_pol.19.title$"
  flavor_pol.19.desc: "Việc chúng ta hiện đang chia sẻ quyền lực với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của [ROOT.GetCountry.GetName] là một truyền thống lâu đời trong chính quyền của chúng ta. Một số cố vấn của chúng ta khuyên chúng ta nên nỗ lực đảo ngược tình trạng này để có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] của chúng ta, trong khi những người khác lại muốn duy trì hiện trạng."
  flavor_pol.19.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
+ pol_stag_maybe_more_tt: "There might be more chances later on"
  flavor_pol.19.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.19.historical_info: "Khi John Sobieski lên ngôi vua Ba Lan và tạo dựng danh tiếng là người cứu tinh của Vienna trong cuộc vây hãm thành phố bởi quân Ottoman năm 1683, ông cũng nhận được sự ủng hộ khá hiếm hoi từ Quốc hội Ba Lan. Tuy nhiên, sự ủng hộ này không dẫn đến sự thay đổi quyền lực giữa giới quý tộc Ba Lan và nhà vua."
 
- 
  flavor_pol.20.title: "Chấm dứt tình trạng trì trệ"
  flavor_pol.20.entry: "$flavor_pol.20.title$"
  flavor_pol.20.desc: "$flavor_pol.19.desc$"
@@ -147,18 +140,19 @@
  flavor_pol.20.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.20.historical_info: "Khi Augustus II lên ngôi vua Ba Lan năm 1697, ông đến Ba Lan với tham vọng lớn lao về một nhà nước tập trung và thống nhất giữa quê hương Sachsen của ông và Ba Lan. Tuy nhiên, những mục tiêu này đã thất bại do xung đột kéo dài và sự kháng cự của Quốc hội Ba Lan."
 
- 
  flavor_pol.21.title: "Chấm dứt tình trạng trì trệ"
  flavor_pol.21.entry: "$flavor_pol.21.title$"
  flavor_pol.21.desc: "$flavor_pol.19.desc$"
  flavor_pol.21.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
+ pol_stag_last_chance_tt: "Reform efforts may yet arise, but time is running short"
  flavor_pol.21.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.21.historical_info: "Sau khi Stanisław August Poniatowski lên ngôi vua Ba Lan năm 1764, ông đã khởi xướng một làn sóng cải cách hiến pháp, bao gồm cả kế hoạch bãi bỏ các đặc quyền cũ của giới quý tộc. Tuy nhiên, những kế hoạch này đã thất bại do sự can thiệp của Phổ và Nga, những nước đe dọa chiến tranh."
- 
+
  flavor_pol.22.title: "Chấm dứt tình trạng trì trệ"
  flavor_pol.22.entry: "$flavor_pol.22.title$"
  flavor_pol.22.desc: "$flavor_pol.19.desc$"
  flavor_pol.22.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
+ pol_stag_no_more_tt: "This is the final moment to seize the initiative"
  flavor_pol.22.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.22.historical_info: "Năm 1787, Stanislaus Poniatowski thực hiện nỗ lực thứ hai nhằm cải cách nhà nước Ba Lan, tiếp cận Nga để tìm kiếm liên minh đổi lấy sự hỗ trợ thành lập quân đội Ba Lan. Lời đề nghị này đã bị Catherine Đại đế từ chối và dẫn đến việc Ba Lan bị chia cắt sau đó."
 
@@ -260,14 +254,6 @@
  flavor_pol.36.c: "Hãy làm cho cô ta biến mất."
  target_character_2_vanishes_tt: "[target_character2.GetNameWithNoTooltip] sẽ biến mất không dấu vết..."
  ruler_gains_fertility_tt: "[target_character.GetShortNameWithNoTooltip] sẽ có cơ hội sinh con trai cao hơn"
- 
- flavor_pol.37.title: "Các Hội Bắn súng"
- flavor_pol.37.entry: "$flavor_pol.37.title$"
- flavor_pol.37.desc: "Cuộc sống thường đầy rẫy hiểm nguy và những kẻ xâm lược nước ngoài muốn chiếm đoạt vùng đất thịnh vượng của chúng ta. Để theo đuổi nỗ lực phòng thủ quê hương, nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã thành lập một hội bắn súng ở [ShowLocationName('krakow')], nhằm mục đích duy trì sự thịnh vượng và đào tạo một lực lượng dân quân thiện chiến.\n\n Khi lãnh thổ và người dân của chúng ta mở rộng, các thị trấn và thành phố mới tìm cách thành lập các hội bắn súng của riêng họ và do đó, nhiều đại diện của họ đã chính thức yêu cầu sự hỗ trợ chính thức để thành lập các hội như vậy ở mỗi thị trấn và thành phố."
- flavor_pol.37.historical_info: "Được biết đến với tên gọi Hội Gà Trống, nguồn gốc của cái tên này trong Hội Anh Em bắt nguồn từ các cuộc thi bắn súng thời kỳ đầu của họ. Ban đầu, họ sử dụng gà sống và gà trống làm mục tiêu, theo thời gian chuyển sang sử dụng các hình tượng gà trống bằng gỗ được gọi là #italic kurs#!. Sự chuyển đổi này dẫn đến việc thành lập tên gọi ban đầu, #italic Hội Anh Em Kur#!, vì #italic kur#! có nghĩa là #italic gà trống#! trong tiếng Ba Lan thông tục.\n\nVới sự ra đời của súng, sự giống nhau giữa búa cò và đầu gà trống trở nên nổi bật. Khi các xạ thủ chuẩn bị bắn bằng cách kéo búa cò về phía sau, hành động này được mô tả là "lên cò" súng, củng cố thêm sự liên kết với biệt danh gà trống."
- flavor_pol.37.a: "Bắn gà trống không phải là chuyện dễ dàng - nó đòi hỏi sự chính xác và kỹ năng!"
- flavor_pol.37.b: "Cái được thiết lập trong [ShowLocationNameWithNoTooltip('krakow')] sẽ là đủ."
- flavor_pol.37.c: "Chúng ta hãy hướng đến việc sử dụng nguồn ngân sách hiệu quả hơn..."
 
  flavor_pol.38.title: "Đảm bảo chỗ ngồi của chúng tôi tại [target_country1.GetNameWithNoTooltip]"
  flavor_pol.38.desc: "Trong khi [target_character.GetName] đang cố gắng giữ vững vị trí [target_character.GetHerHis] trên ngai vàng [target_country1.GetAdjective], rõ ràng là chúng ta sẽ cần sự trợ giúp của các quý tộc [target_country1.GetAdjectiveWithNoTooltip] quyền lực. Vị thế của họ rất thuận lợi và sự ủng hộ của họ có thể quyết định đến vị trí của chúng ta trên ngai vàng của họ. Tất cả những gì họ yêu cầu chỉ là một số đặc quyền trong lãnh địa của họ, tách biệt khỏi lãnh địa của chúng ta..."
@@ -305,20 +291,12 @@
  flavor_pol.43.a: "Họ đã nhận được sự chấp thuận của chúng tôi."
  flavor_pol.43.b: "Hãy đứng về phía giáo sĩ."
 
- flavor_pol.44.title: "Đặc quyền của Koszyce"
- flavor_pol.44.entry: "$flavor_pol.44.title$"
- flavor_pol.44.desc: "[ruler_scope.GetName] đã tiếp cận [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] để yêu cầu rằng, trong trường hợp qua đời mà không có con trai, con gái sẽ được kế vị ngai vàng. Đối với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], đây là một cơ hội tốt để nhận được thêm đặc quyền từ [ROOT.GetCountry.GetGovernment.GetRulerTitle], điều mà tất cả bọn họ đều có thể đồng ý. Với đặc quyền như vậy, thuế mà [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] phải trả sẽ được giảm và sẽ không có thêm thuế nào được thiết lập mà không có sự đồng ý của họ. Hơn nữa, bất kỳ [ROOT.GetCountry.GetGovernment.GetRulerTitle] nào trong tương lai cũng sẽ phải trả chi phí cho chuyến thăm của họ, chắc chắn là điều đáng xấu hổ đối với [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]."
- flavor_pol.44.historical_info: "Đặc quyền Koszyce được Louis I, vị vua cai trị cả Hungary và Ba Lan trong một Liên minh Cá nhân, ban cho giới quý tộc Szlachta. Nhờ đặc quyền này, quyền kế vị của một trong những cô con gái của ông được đảm bảo, nhưng đổi lại là việc tước bỏ nhiều đặc quyền của giới quý tộc, đưa Ba Lan vào con đường trở thành một "Nền dân chủ quý tộc" trong tương lai. Việc con gái ông, Jadwiga, kế vị đã dẫn đến cuộc hôn nhân sau đó với Đại công tước Litva Jogaila, dẫn đến một Liên minh Cá nhân giữa Ba Lan và Litva và sự hình thành của Liên bang Ba Lan-Litva sau này."
- flavor_pol.44.a: "Chúng tôi sẽ thực hiện đến cùng."
- flavor_pol.44.b: "Những giao dịch như vậy với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] sẽ chỉ dẫn chúng ta đến con đường tăm tối."
- flavor_pol.44.b.entry: "Những giao dịch như vậy với $nobles_estate$ sẽ chỉ dẫn chúng ta đến con đường tăm tối."
- POL_may_form_union_with_lit_at_later_date: "Với [ShowEstatePrivilegeName('privilege_of_koszyce')] được ban hành, [ROOT.GetCountry.GetName] sẽ có thể thành lập Liên minh với [GetCountry('LIT').GetName] bằng sự kiện $flavor_pol.55.title$."
-
  flavor_pol.45.title: "Một triều đại mới"
  flavor_pol.45.entry: "$flavor_pol.45.title$"
  flavor_pol.45.desc: "Sự thống nhất của [pol_country.GetLongName] và [lit_country.GetLongName] dưới một người cai trị duy nhất đã dẫn đến sự trỗi dậy của một cường quốc mới ở [ShowContinentName('europe')]. [pol_dynasty_founder.GetName] được công nhận rộng rãi là một người cai trị đáng gờm, và chắc chắn rằng con cháu của [pol_dynasty_founder.GetHisHer] sẽ được tôn trọng trong nhiều thế kỷ tới. Điều này đã mang lại cho [pol_dynasty_founder.GetShortNameWithNoTooltip] sự kính trọng và nhiều người coi [pol_dynasty_founder.GetHimHer] là người sáng lập ra một triều đại mới."
  flavor_pol.45.historical_info: "Triều đại Jagiellonian được thành lập vào năm 1386 bởi Władysław II Jagiełło với cuộc hôn nhân của ông với Nữ hoàng Jadwiga của Ba Lan, thống nhất hai vương quốc Ba Lan và Litva trong một liên minh cá nhân. Triều đại này cai trị hai quốc gia cho đến năm 1572, khi dòng dõi này tuyệt diệt và liên minh Ba Lan-Litva được cai trị bởi các vị vua được bầu chọn thông qua chế độ quân chủ tuyển cử."
  flavor_pol.45.a: "Đây là sự khởi đầu của một kỷ nguyên mới."
+ flavor_pol.45.b: "The glory of the [pol_dynasty_founder.GetDynasty.GetNameWithNoTooltip] dynasty is already well known."
 
  flavor_pol.46.title: "Lễ đính hôn bị hủy bỏ"
  flavor_pol.46.desc.a: "Chúng tôi nhận được tin buồn về cái chết không may của [dead_character.GetName]. Chúng tôi vô cùng thương tiếc trước sự mất mát này và tiếc nuối vì đã bỏ lỡ cơ hội để gắn kết hai triều đại lại với nhau hơn nữa. Không cần phải nói thêm, với sự kiện này, hôn ước giữa [polish_candidate.GetNameWithNoTooltip] và [lithuanian_candidate.GetName] đã bị hủy bỏ."
@@ -334,6 +312,10 @@
  flavor_pol.47.historical_info: "Hiệp ước Krewo được ký kết bởi Đại công tước Litva lúc bấy giờ, Jogaila, nhằm làm rõ và phê chuẩn các nghĩa vụ của ông đối với các lãnh chúa Ba Lan và Litva. Jogaila sẽ cải đạo sang Công giáo cùng với triều đình của mình và nhiều tù nhân Ba Lan sẽ được trả tự do. Jogaila cũng hứa sẽ sáp nhập các vùng đất Litva và Rus' vào vương triều Ba Lan."
  flavor_pol.47.a: "Hãy phê chuẩn hôn ước và tổ chức lễ cưới!"
  flavor_pol.47.b: "Chúng ta không đủ khả năng để làm điều đó."
+ POL_marriage_happening_tt: "The Royal Union with [GetCountry('LIT').GetName] has been Agreed"
+ POL_betrothal_initiated_tt: "A Betrothal with [GetCountry('LIT').GetName] has been Initiated"
+ POL_pol_candidate_ready_tt: "The [GetCountry('POL').GetAdjective] Marriage Candidate is Eligible to Marry"
+ POL_lit_candidate_ready_tt: "The [GetCountry('LIT').GetAdjective] Marriage Candidate is Eligible to Marry"
 
  flavor_pol.48.title: "Żupy Krakowskie"
  flavor_pol.48.entry: "$flavor_pol.48.title$"
@@ -360,13 +342,6 @@
  greater_polish_uprising: "Cuộc nổi dậy của Đại Ba Lan"
  POL_every_location_in_pomerania_wielkopolska_brandenburg: "Mọi [owned|e] [pop|e] trong các khu vực [ShowAreaName('greater_poland_area')], [ShowAreaName('pomerania_area')] và [ShowAreaName('brandenburg_area')] đều mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]."
 
- flavor_pol.51.title: "Nihil Novi"
- flavor_pol.51.entry: "$flavor_pol.51.title$"
- flavor_pol.51.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã đưa ra một đề xuất hết sức nực cười tại [ROOT.GetCountry.GetGovernment.GetParliament.GetName] gần đây. Ảo tưởng về sự [ROOT.GetCountry.GetGovernment.GetAdjective] đủ năng lực khiến họ tin rằng họ xứng đáng có quyền không bị bất kỳ luật nào được ban hành về họ mà không có sự đồng ý của họ. Thật vô lý! Tuy nhiên, nếu không có sự ủng hộ của họ, chúng ta sẽ không thể tài trợ cho các chiến dịch tiếp theo của mình. Do đó, chúng ta phải xem xét đề xuất của họ, dù nó có vẻ vô lý đến đâu. Hơn nữa, họ muốn hạn chế quyền của người dân thị trấn và cấm tự do đi lại đối với nông nô của họ. Chúng ta có thể buộc phải chấp nhận đơn kiến nghị của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
- flavor_pol.51.historical_info: "#italic Nihil novi nisi commune consensu#! là tên của một hiến pháp năm 1505 của Quốc hội Ba Lan, quy định rằng không có luật mới nào được ban hành nếu không có sự đồng thuận chung của giới quý tộc. Nó được coi là khởi đầu của nền Dân chủ Quý tộc ở Ba Lan và là một trong những nền tảng cho #italic thời kỳ Tự do Vàng sau này#!."
- flavor_pol.51.a: "Hãy để họ được hưởng những quyền nhỏ nhặt đó."
- flavor_pol.51.b: "Khi đó chúng ta sẽ không có thêm quyền lợi nào cho họ nữa."
-
  flavor_pol.52.title: "Lòng trung thành đáng ngờ trong [MOL_tag.GetNameWithNoTooltip]"
  flavor_pol.52.entry: "Lòng trung thành đáng ngờ ở Moldavia"
  flavor_pol.52.desc: "Các điệp viên của chúng ta một lần nữa đã thông báo cho chúng ta về hành vi kỳ lạ của [MOL_tag.GetAdjective] [MOL_tag.GetGovernment.GetRulerTitle]. Trong nỗ lực đảm bảo an ninh cho [POL_disloyal_vassal.GetHerselfHimself], [POL_disloyal_vassal.GetHeShe] liên tục thay đổi lòng trung thành và thề sẽ là thần dân của bất kỳ quốc gia hùng mạnh nào giáp biên giới với [POL_disloyal_vassal.GetHisHer] [MOL_tag.GetFlavorRank]. Rõ ràng là kẻ phản bội hai mặt này cần được trấn an về sức mạnh và khả năng bảo vệ [POL_disloyal_vassal.GetHimHer] của chúng ta."
@@ -382,7 +357,8 @@
 
  flavor_pol.55.title: "Lời cầu hôn"
  flavor_pol.55.entry: "$flavor_pol.55.title$"
- flavor_pol.55.desc: "Kẻ thù chung ở [POL_common_enemy.GetName] đã liên kết lợi ích của [ROOT.GetCountry.GetLongName] và [POL_partner_country.GetLongName]. Cho đến gần đây, hai quốc gia này vẫn đang trải qua câu chuyện quá quen thuộc về hai cường quốc đối địch tranh giành quyền bá chủ trong khu vực của họ. Giờ đây, với một kẻ thù có thể đánh bại bất kỳ bên nào vào bất kỳ thời điểm nào, hai quốc gia này đang xích lại gần nhau hơn bao giờ hết. Để củng cố tình trạng này, [POL_partner_country.GetAdjective] [POL_partner_country.GetGovernment.GetEstateName('nobles_estate')] đã đề xuất một cuộc hôn nhân giữa [POL_proposed_polish_candidate.GetName] và [POL_proposed_lithuanian_candidate.GetName]."
+ flavor_pol.55.desc.no_enemy: "Up until recently, the [ROOT.GetCountry.GetLongName] and the [POL_partner_country.GetLongName] were experiencing the all-too-common tale of two rival powers vying for hegemony in their local area. Now, with rivals on every side that can defeat either one at any given time, the two countries are closer than ever. To solidify this state of affairs, the [POL_partner_country.GetAdjective] [POL_partner_country.GetGovernment.GetEstateName('nobles_estate')] have proposed a marriage between [POL_proposed_polish_candidate.GetName] and [POL_proposed_lithuanian_candidate.GetName]."
+ flavor_pol.55.desc: "Kẻ thù chung ở [POL_common_enemy.GetName] đã liên kết lợi ích của [ROOT.GetCountry.GetLongName] và [POL_partner_country.GetLongName]. Cho đến gần đây, hai quốc gia này vẫn đang trải qua câu chuyện quá quen thuộc về hai cường quốc đối địch tranh giành quyền bá chủ trong khu vực của họ. Giờ đây, với một kẻ thù có thể đánh bại bất kỳ bên nào vào bất kỳ thời điểm nào, hai quốc gia này đang xích lại gần nhau hơn bao giờ hết. Để củng cố tình trạng này, [POL_partner_country.GetAdjective] [POL_partner_country.GetGovernment.GetEstateName('nobles_estate')] đã đề xuất một cuộc hôn nhân giữa [POL_proposed_polish_candidate.GetName] và [POL_proposed_lithuanian_candidate.GetName]." 
  flavor_pol.55.a: "Tất nhiên rồi!"
  flavor_pol.55.b: "Đây chỉ là biện pháp tạm thời."
  STATIC_MODIFIER_NAME_pol_blocked_from_marriage_betrothal: "Đính hôn"
@@ -520,6 +496,7 @@
  flavor_pol.1602.a: "Chúng tôi sẽ quay lại [loan_pledge.GetNameWithNoTooltip]."
  flavor_pol.1602.a.entry: "Chúng tôi sẽ quay lại [ShowLocationNameWithNoTooltip('lubica')]."
  flavor_pol.1602.b: "Hãy chấp nhận thỏa thuận hợp pháp này, thỏa thuận biện minh cho việc chúng tôi nắm giữ quyền kiểm soát vĩnh viễn."
+ variable_has_taken_pledge_of_spisz_tt: "Hungary has Pledged the Spisz Towns"
  STATIC_MODIFIER_NAME_pol_honored_agreement: "Đã tôn trọng cam kết của Thỏa thuận [ShowProvinceDefinitionName('szepes_province')]"
 
  flavor_pol.1603.title: "Số phận của khoản vay"

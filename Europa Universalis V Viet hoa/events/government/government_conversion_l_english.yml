@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  government_conversion_events.conversion_complete.title: "Sự trỗi dậy của [target_country.GetAdjectiveWithNoTooltip] [target_government_type.GetNameWithNoTooltip]"
  government_conversion_events.conversion_complete.title_fallback: "Cải cách Chính phủ"
  government_conversion_events.conversion_complete.desc: "Vài năm gần đây là thời kỳ hỗn loạn và bất ổn. Mặc dù về lâu dài, việc [target_country.GetLongName] cải tổ thành [target_government_type.GetName] là tốt nhất, nhưng nhiều người có ảnh hưởng cũ và suy đồi đã ra sức chống đối để duy trì trật tự cũ của [origin_government_type.GetName]. Tuy nhiên, [target_character.GetName] đã vượt qua được khó khăn và bãi bỏ những truyền thống cũ cản trở việc tập trung quyền lực của [target_government_type.GetNameWithNoTooltip] mới thành lập."

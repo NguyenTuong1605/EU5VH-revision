@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
  succession_desc_key: "Truyền thống của dân tộc chúng tôi kỳ vọng rằng chỉ những người phù hợp nhất và có năng lực nhất mới được lên ngôi, bất kể họ đạt được điều đó bằng cách nào. Điều này thường có nghĩa là con cháu của những người cũ [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ giết lẫn nhau cho đến khi chỉ còn một người cai trị mà không gặp phải sự phản đối nào."
  succession.1.title: "Cuộc thanh trừng các con trai của [old_ruler.GetNameWithNoTooltip]"
@@ -7,6 +7,8 @@
  succession.1.desc.a: "$succession_desc_key$$succession_desc_murder_key$"
  succession.1.desc.b: "$succession_desc_key$$succession_desc_murder_key$\n\nCuối cùng [killer_scope.GetName] đã trở thành hậu duệ cuối cùng của [old_ruler.GetName] và sắp giành lại quyền kiểm soát [ROOT.GetCountry.GetName]"
  succession.1.desc.c: "$succession_desc_key$\n\nNhưng do sóng gió của số phận, tất cả những người con trai còn lại của [old_ruler.GetName] đều chưa đủ tuổi và không đủ tư cách để cai trị"
+ succession.1.desc.c_single: "$succession_desc_key$\n\nBut due to the waves of fate, the only remaining son of [old_ruler.GetName] is underage and unfit to rule"
+ succession.1.desc.d: "$succession_desc_key$\n\nBut fate has left no son of [old_ruler.GetName] alive to take the throne. With the direct line extinguished, the succession must pass to another so the regency may finally end."
  succession.1.a: "[killer_scope.GetNameWithNoTooltip] đã được ưu tiên."
  succession.1.a.tt: "Việc loại bỏ những con đực không đủ điều kiện sẽ tiếp tục cho đến khi chỉ còn lại một con trai duy nhất."
  succession.1.b: "Ca ngợi [killer_scope.GetNameWithNoTooltip]!"
@@ -14,6 +16,7 @@
  succession.1.c.tt: "Mọi anh em của [killer_scope.GetName] đều chết. Với mỗi [character|e] bị giết, điều sau đây sẽ xảy ra:"
  succession.1.d: "Truyền thống cần được duy trì, chúng ta sẽ chờ đợi."
  succession.1.e: "Điều này thật vô lý, một thành viên khác của [old_ruler.GetDynasty.GetNameWithNoTooltip] sẽ phù hợp."
+ succession.1.f: "The bloodline has ended. Let another take the throne."
 
  succession.2.title: "Cố vấn quyền lực"
  succession.2.desc: "Sự trỗi dậy của [new_ruler.GetName] mới của chúng ta sau cái chết của [old_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] rơi vào tình trạng hỗn loạn. Các phe phái khác nhau trong nước đều đang cố gắng lấy lòng [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới, đồng thời phá hoại hoặc tiêu diệt các phe phái khác, điều này đã nhanh chóng đẩy chính phủ vào tình trạng hỗn loạn. \n\nMay mắn thay cho [ROOT.GetCountry.GetName], [usurper_scope.GetName] được kính trọng có đủ quyền lực để kiềm chế các phe phái bất mãn và trở thành người giữ họ lại với nhau trong khi [new_ruler.GetShortNameWithNoTooltip] phát triển vai trò [new_ruler.GetHisHer], mặc dù một số người lo sợ [usurper_scope.GetShortNameWithNoTooltip] sẽ không tự nguyện từ bỏ quyền lực mới khi thời điểm đến."

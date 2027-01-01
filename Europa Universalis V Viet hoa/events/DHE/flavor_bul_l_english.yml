@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_bul.1.title: "[GetCountry('KVN').GetLongNameWithNoTooltip]"
  flavor_bul.1.entry: "Công quốc Dobruja"
  flavor_bul.1.desc: "Trong những năm gần đây, sự suy yếu của chính quyền trung ương của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] đã dẫn đến sự gia tăng đáng kể ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chúng ta. Điều này thể hiện rõ nhất ở [ShowProvinceDefinitionName('north_dobruja_province')] và [ShowProvinceDefinitionName('south_dobruja_province')], nơi [target_character.GetName] cai trị gần như một lãnh chúa độc lập, chỉ huy các pháo đài, hạm đội và thương mại địa phương. Trong khi nhiều người tin rằng chúng ta nên chính thức chấp nhận họ là chư hầu và trao cho họ quyền tự trị để ngăn chặn ly khai, những người khác lại thúc giục chúng ta tái khẳng định quyền lực đang lung lay của mình đối với tỉnh này."
@@ -28,7 +28,7 @@
  flavor_bul.4.title: "Các Phúc Âm của Sa hoàng Ivan Alexander"
  flavor_bul.4.entry: "$flavor_bul.4.title$"
  flavor_bul.4.desc: "Quyết định của chúng tôi [ROOT.GetCountry.GetGovernment.GetRulerTitle] nhằm hỗ trợ sự phục hưng văn hóa của [ROOT.GetCountry.GetName] đã bắt đầu mang lại kết quả. Một cuốn sách Phúc Âm được minh họa, dành tặng cho [bul_ivan.GetName], đã được tạo ra ở [ShowLocationName('tarnovo')] bởi một tu sĩ tên là [target_artist.GetShortName] theo ủy nhiệm trực tiếp của [ROOT.GetCountry.GetGovernment.GetAdjective]. Đó là bằng chứng rõ ràng rằng bất chấp mọi thứ, chúng ta vẫn có thể tạo ra nghệ thuật xứng đáng được so sánh với chính [ShowLocationName('constantinople')]."
- flavor_bul.4.a: "Tuyệt vời!"
+ flavor_bul.4.a: "Tuyệt vời!" 
  flavor_bul.4.historical_info: ""Kinh Phúc Âm của Sa hoàng Ivan Alexander" có lẽ là tác phẩm quan trọng nhất còn sót lại từ Đế chế Bulgaria thứ hai, và là một trong những tác phẩm xuất sắc nhất được sản xuất trong cái gọi là "Thời kỳ hoàng kim thứ hai". Bản thảo này chứa toàn bộ văn bản của các sách Phúc Âm, kèm theo 366 bức tranh minh họa chi tiết phong phú."
  
  flavor_bul.5.title: "Các cuộc chiến [ROOT.GetCountry.GetAdjectiveWithNoTooltip]-[GetCountry('TUR').GetAdjectiveWithNoTooltip]"
@@ -47,6 +47,24 @@
  flavor_bul.6.b: "Lợi ích của [ROOT.GetCountry.GetFlavorRank] được đặt lên hàng đầu."
  flavor_bul.6.b.entry: "Lợi ích của vương quốc là trên hết."
  flavor_bul.6.historical_info: "Cuộc hôn nhân giữa Ivan Alexander và người vợ mới Theodora sinh ra sáu người con, trong đó có Ivan Shishman, người kế vị cha mình làm người cai trị ở Tarnovo. Người ta tin rằng Theodora đã kiên quyết ủng hộ việc con trai mình thừa kế ngai vàng chính, điều này đã tước quyền thừa kế của Ivan Sratsimir, con cả và là người con trai cuối cùng còn sống sót của người vợ trước của Ivan, Theodora xứ Wallachia. Cuộc hôn nhân này đóng vai trò quan trọng trong việc phân chia Bulgaria giữa Tarnovo và Vidin."
+
+ flavor_bul.7.title: "Empire Only in Name"
+ flavor_bul.7.entry: "$flavor_bul.7.title$"
+ flavor_bul.7.desc: "Our rulers proudly bear the title of Emperor, although to foreigners, we are no emperors — merely kings cloaked in borrowed grandeur. Foreigners argue that the title is reserved solely for the Emperors of [GetCountry('BYZ').GetName] and of the [GetUniqueInternationalOrganization('hre').GetName]. The divide between how we see ourselves and how the world sees us is a threat to the throne, and we must do our best to establish our legitimacy."
+ flavor_bul.7.a: "We shall make them recognize us!"
+ flavor_bul.7.a.tt: "Although we start as an Empire, the bonuses of our government rank are reduced to that of a Kingdom\nThere are several ways to legitimize ourselves and remove the [ShowModifier('bul_unrecognized_imperial_title')] [modifier|e] from [ROOT.GetCountry.GetName], namely:\n- Resolving the [ShowDisasterName('twilight_of_the_tsardom')] [disaster|e] while owning [ShowLocationName('constantinople')] or being a [regional_power|e]\n- Conquering [ShowLocationName('constantinople')] after the [ShowDisasterName('twilight_of_the_tsardom')] [disaster|e] has been resolved\n- Becoming a [regional_power|e] after the [ShowDisasterName('twilight_of_the_tsardom')] [disaster|e] has been resolved"
+ flavor_bul.7.historical_info: "In 1204, Bulgarian ruler Kaloyan was crowned by a Papal envoy sent by Pope Innocent III. Tensions rose during the coronation as Kaloyan was given the title of king, not emperor. According to the doctrine of the Church, the imperial title was reserved solely for the ruler of the Holy Roman Empire. Kaloyan rejected this limitation and asserted that he had been crowned as emperor. Thus, while the Bulgarian imperial title was acknowledged at home, its legitimacy was questioned abroad."
+ 
+ flavor_bul.8.title: "A Crumbling Empire"
+ flavor_bul.8.entry: "$flavor_bul.8.title$"
+ flavor_bul.8.desc: "The $twilight_of_the_tsardom.1.title$ has ended, and [ROOT.GetCountry.GetName] has recovered from decades of internal struggle. The same, however, cannot be said about [GetCountry('BYZ').GetName], which stand fractured and vulnerable. The events currently unfolding present us with a unique opportunity to strike before the empire recovers from its wounds and the moment slips from our grasp."
+ flavor_bul.8.a: "Now is the time to strike!"
+ flavor_bul.8.b: "We are not ready yet."
+ 
+ flavor_bul.9.title: "A Recognized Regional Power"
+ flavor_bul.9.entry: "$flavor_bul.9.title$"
+ flavor_bul.9.desc: "The [ROOT.GetCountry.GetAdjective] $rank_empire_bulgarian$ now stands as the undisputed regional power of the Balkans. In many ways, this moment echoes the glory of the First [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Empire, and perhaps even surpasses it. No longer must we justify our claims or assert our legitimacy before foreign skeptics. Our power speaks for itself, and the world now recognizes it."
+ flavor_bul.9.a: "Long live the $rank_empire_bulgarian$!"
  
  flavor_bul.1000.title: "Bình Minh của một Đế Chế Mới"
  flavor_bul.1000.entry: "$flavor_bul.1000.title$"

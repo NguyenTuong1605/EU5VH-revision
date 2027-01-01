@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  election.1.title: "Bầu cử tại [ROOT.GetCountry.GetNameWithNoTooltip]"
  election.1.desc: "Nhiệm kỳ của người đứng đầu nhà nước trước đây của chúng ta đã kết thúc. Do đó, đã đến lúc tiến hành một quá trình bầu cử mới trên toàn lãnh thổ. Cuộc bỏ phiếu chỉ là viên ngọc quý trên đầu vị lãnh đạo cao quý của chúng ta [ROOT.GetCountry.GetFlavorRank] khi chúng ta rất tự hào về các thủ tục được thực hiện trong lĩnh vực hành chính của mình, một trong số đó là việc bổ nhiệm một nhà lãnh đạo dựa trên năng lực và tính minh bạch về thủ tục."
  election.1.desc.junior: "Nhiệm kỳ của người đứng đầu nhà nước trước đây của chúng ta đã kết thúc. Là một quốc gia nhỏ [ShowSpecialStatusName('junior_partner')] thuộc [ROOT.GetCountry.GetDiplomacy.GetUnion.GetName], việc lựa chọn người cai trị mới nằm ngoài tầm tay của chúng ta..."
@@ -11,9 +11,9 @@
  election.2.title: "Cuộc bầu cử xổ số tại [ROOT.GetCountry.GetNameWithNoTooltip]"
  election.2.desc: "Sự ra đi đáng tiếc của [ROOT.GetCountry.GetGovernment.GetRulerTitle] buộc chúng ta phải tổ chức bầu cử. Tuy nhiên, bầu cử theo đa số phiếu dễ bị tham nhũng hoặc tệ hơn là chủ nghĩa dân túy. Sau nhiều vòng phân bổ kín, chúng ta hiện đã xác định được ai sẽ lãnh đạo [ROOT.GetCountry.GetLongName] bằng cách lựa chọn gần như ngẫu nhiên."
  election.2.a: "Xổ số đã chọn [candidate_a.GetNameWithNoTooltip] là [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
- election.3.title: "Cuộc bầu cử Capitano del Popolo"
+ election.3.title: "Cuộc bầu cử Capitano del Popolo" 
  election.3.desc: "Người tiền nhiệm [ROOT.GetCountry.GetGovernment.GetRulerTitle] không còn đủ điều kiện để cai trị [ROOT.GetCountry.GetName]. Do đó, các ứng cử viên tiềm năng đã được đề xuất để lấp đầy khoảng trống quyền lực. Một trong số đó sẽ đại diện cho [ROOT.GetCountry.GetFlavorRank]. Câu hỏi đặt ra là: đó sẽ là ai?"
- election.4.title: "Người đồng cai trị của Capitano del Popolo"
+ election.4.title: "Người đồng cai trị của Capitano del Popolo" 
  election.4.desc: "Capitano del Popolo đầu tiên đã được bầu. Tuy nhiên, tiểu bang của chúng ta cần một người giám sát [ROOT.GetCountry.GetGovernment.GetRulerTitle]. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã tập hợp lại để thảo luận về vấn đề đó..."
  election.4.a: "Bầu [candidate_a.GetNameWithNoTooltip] làm đồng nhiếp chính"
  election.4.b: "Bầu [candidate_b.GetNameWithNoTooltip] làm đồng nhiếp chính"

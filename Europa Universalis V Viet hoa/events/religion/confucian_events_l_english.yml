@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  confucian_events.1.title: "Khái niệm Shàngdì"
  confucian_events.1.desc: "Những người theo tín ngưỡng [target_location.GetDominantReligion.GetAdjective] ở [target_location.GetName] ngày càng tích hợp các nghi lễ và khái niệm của chúng tôi từ [ShowPolicyName('confucianism_policy')] vào cuộc sống hàng ngày của họ. Một xu hướng gần đây là đồng nhất khái niệm Thượng Đế với các vị thần tối cao của riêng họ. Cách giải thích này có phần không chính thống đối với các chuyên gia học giả của [ROOT.GetCountry.GetFlavorRank] chúng tôi, nhưng nó đã cho phép các tín đồ [target_location.GetDominantReligion.GetAdjectiveWithNoTooltip] tích hợp một số khái niệm, nghi lễ, hằng số và giáo lý cổ điển từ [ShowPolicyNameWithNoTooltip('confucianism_policy')] vào thần học của họ.\n\nTuy nhiên, vẫn còn một số tranh luận trong các điện thờ của [ROOT.GetCountry.GetCapital.GetName] về việc liệu đây có phải là con đường đúng đắn và phù hợp để các tín đồ [target_location.GetDominantReligion.GetNameWithNoTooltip] được hòa nhập tốt hơn vào bộ máy quan liêu của chúng tôi hay không."
  confucian_events.1.a: "Chúng ta phải dạy họ những cách thức đúng đắn!"

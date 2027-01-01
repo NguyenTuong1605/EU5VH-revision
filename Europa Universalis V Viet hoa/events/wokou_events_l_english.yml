@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  wokou_name_wako: "Wakō"
  wokou_name_waegu: "Waegu"
  wokou_name_wokou: "Wōkou"
@@ -31,7 +31,7 @@
 
  wokou_events.100.title: "Một băng cướp biển"
  wokou_events.100.desc: "Mức sống tồi tệ và sự khốn khổ là cách mô tả chính xác nhất về các hòn đảo phía tây [ShowRegionName('japan_region')]. Bất chấp những nỗ lực cao cả của chúng ta, sự kiểm soát của chúng ta ở đó rất yếu và các gia tộc địa phương không phải lúc nào cũng có thể ngăn chặn người dân địa phương tham gia vào tội phạm, dẫn đến nạn cướp biển tràn lan, ảnh hưởng không chỉ đến vùng biển nội địa của chúng ta ở [ShowProvinceDefinitionName('seto_sea')] mà còn cả vùng biển quốc tế xung quanh [ShowRegionName('korea_region')] và $china$.\n\nVấn đề này, vốn đã tồn tại cho đến nay, đã trở nên nghiêm trọng hơn khi một lãnh chúa nào đó đã tập trung quyền lực và liên kết lại để thành lập [target_country.GetLongName], những kẻ đã thiết lập căn cứ ở [target_location.GetName]."
- wokou_events.100.a: "Chúng ta hãy hy vọng mình sẽ không trở thành mục tiêu."
+ wokou_events.100.a: "Chúng ta hãy hy vọng mình sẽ không trở thành mục tiêu." 
  wokou_events.100.b: "Chúng tôi cũng ước mình có thể sống cuộc sống như vậy."
  wokou_warning_tt: "[ROOT.GetCountry.Custom('GetWokouName')] quốc gia có [ShowGovernmentReformName('pirate_brethren_reform')] [government_reform|e] và sự tồn tại của chúng trong vùng lân cận của chúng ta sẽ gây ra những điều tiêu cực [events|e] xảy ra."
 

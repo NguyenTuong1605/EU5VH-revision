@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_dan_skane_war.1.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
  flavor_dan_skane_war.1.entry: "Cuộc nổi loạn của Johan Offesson"
  flavor_dan_skane_war.1.desc: "[target_character.GetName], một trong những thành viên được kính trọng nhất của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chúng ta, đã bị phát hiện âm mưu chống lại [GetCountry('SWE').GetAdjective] Lãnh địa của [ROOT.GetCountry.GetName]. Lý do bất mãn của ông ta với Lãnh địa của chúng ta không phải là không có cơ sở, vì [target_ruler.GetName] thường xuyên bỏ bê các vấn đề của quốc gia để ưu tiên cho [GetCountry('SWE').GetCulture.GetNameWithNoTooltip] [GetCountry('SWE').GetGovernment.GetEstateName('nobles_estate')]. Với những diễn biến gần đây ở [GetCountry('DAN').GetName], có lẽ sẽ có lợi nếu chúng ta một lần nữa tuyên bố lòng trung thành của mình với quốc gia [GetCountry('DAN').GetAdjectiveWithNoTooltip]."
@@ -32,6 +32,11 @@
  flavor_dan_skane_war.6.desc: "[GetCountry('DAN').GetName] đã gửi cho chúng tôi một đề xuất mua lại quyền thống trị [GetCountry('SKE').GetName]. Chấp nhận lời đề nghị này sẽ mang lại cho chúng tôi một lượng vàng dồi dào có thể được sử dụng hiệu quả, nhưng đồng thời cũng khiến chúng tôi mất quyền tiếp cận ngay lập tức với [ShowLocationName('oresund')]."
  flavor_dan_skane_war.6.a: "Chúng tôi chấp nhận!"
  flavor_dan_skane_war.6.b: "Hãy bác bỏ đề xuất này!"
+
  flavor_dan_skane_war.7.title: "[GetCountry('SWE').GetNameWithNoTooltip] Chấp nhận lời đề nghị của chúng tôi"
  flavor_dan_skane_war.7.desc: "[GetCountry('SWE').GetName] đã chấp nhận đề nghị của chúng tôi về việc mua lại quyền cai quản đối với [GetCountry('SKE').GetName]. Mặc dù một số thủ tục vẫn đang được tiến hành, nhưng hiệp ước đã được phê chuẩn và có hiệu lực."
  flavor_dan_skane_war.7.a: "$common_string_brilliant$"
+
+ flavor_dan_skane_war.8.title: "[GetCountry('SWE').GetNameWithNoTooltip] Rejects our Offer"
+ flavor_dan_skane_war.8.desc: "[GetCountry('SWE').GetName] has rejected our offer to purchase the overlordship over [GetCountry('SKE').GetName]. This unfortunate turn of events will leave us no choice but to find other means, if we want to further pursue the acquisition of [GetCountry('SKE').GetNameWithNoTooltip]."
+ flavor_dan_skane_war.8.a: "[ROOT.GetCountry.Custom('common_string_negative')]"

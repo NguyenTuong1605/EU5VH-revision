@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
  flavor_hsa.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hsa.1.entry: "Georg Giese, thương gia Hanseatic"
@@ -66,7 +66,7 @@
 
  flavor_hsa.9.title: "[GetCharacter('bernt_notke_script').GetNameWithNoTooltip] của [ShowWorkOfArtNameWithNoTooltip('danse_macabre_art')]"
  flavor_hsa.9.entry: "Nghệ thuật Danse Macabre của Bernt Notke Script"
- flavor_hsa.9.desc: "Ai cũng biết rằng các nghệ sĩ thường khá lập dị. [GetCharacter('bernt_notke_script').GetName] là một ví dụ điển hình, thể hiện kỹ năng nghệ thuật tuyệt vời trong việc miêu tả chủ đề u ám nhất: cái chết. Thật vậy, [GetCharacter('bernt_notke_script').GetHerHis] kỹ năng đã khắc họa điệu nhảy rùng rợn của Thần Chết khi ông ta thực hiện nhiệm vụ của mình, cướp đi sinh mạng của tất cả mọi người một cách bừa bãi, từ Hoàng đế và Giáo hoàng cao quý nhất đến người nông dân thấp kém nhất. \n\n Tác phẩm được đặt tên là [ShowWorkOfArtName('danse_macabre_art')] và trải rộng hàng chục mét, minh chứng cho tâm hồn và tài năng của nghệ sĩ được khắc họa bằng mực…"
+ flavor_hsa.9.desc: "Ai cũng biết rằng các nghệ sĩ thường khá lập dị. [GetCharacter('bernt_notke_script').GetName] là một ví dụ điển hình, thể hiện kỹ năng nghệ thuật tuyệt vời trong việc miêu tả chủ đề u ám nhất: cái chết. Thật vậy, [GetCharacter('bernt_notke_script').GetHerHis] kỹ năng đã khắc họa điệu nhảy rùng rợn của Thần Chết khi ông ta thực hiện nhiệm vụ của mình, cướp đi sinh mạng của tất cả mọi người một cách bừa bãi, từ Hoàng đế và Giáo hoàng cao quý nhất đến người nông dân thấp kém nhất. \n\n Tác phẩm được đặt tên là [ShowWorkOfArtName('danse_macabre_art')] và trải rộng hàng chục mét, minh chứng cho tâm hồn và tài năng của nghệ sĩ được khắc họa bằng mực…" 
  flavor_hsa.9.a: "Chúng ta nhất định phải có nó!"
  flavor_hsa.9.b: "Hơi rùng rợn quá so với sở thích của chúng tôi."
  

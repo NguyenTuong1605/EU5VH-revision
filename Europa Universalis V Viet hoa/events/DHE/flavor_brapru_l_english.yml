@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_brapru.1.title: "Sự kết thúc của mối quan hệ kết nghĩa giữa Berlin và Kölln"
  flavor_brapru.1.entry: "$flavor_brapru.1.title$"
  flavor_brapru.1.desc: "Sông Spree đã đóng vai trò là biên giới giữa Kölln và Berlin kể từ khi chúng được thành lập, nhưng #italic Mühlendamm#!, một con đập chia đôi dòng sông Spree, đã đóng vai trò là sợi dây liên kết #italic Thành phố song sinh#! mãi mãi. Hoạt động như cặp song sinh dính liền, hai thành phố luôn che chở cho nhau và đóng vai trò là mặt trận, chống lại quyền lực của những kẻ cai trị [ROOT.GetCountry.GetFlavorRank]. Mặc dù nhiều kẻ cai trị đã cố gắng áp đặt quyền lực lên họ, nhưng họ vẫn ngoan cố chống lại mọi nỗ lực khuất phục. Giờ đây, [target_character.GetName] có phương tiện để thực thi sự hợp nhất này và chấm dứt sự tự do của hai thành phố, biến thành phố hợp nhất thành thủ đô đúng nghĩa cho quốc gia chúng ta."
@@ -33,7 +33,7 @@
 
  flavor_brapru.6.title: "[ShowPolicyNameWithNoTooltip('canton_system_policy')] của [ROOT.GetCountry.GetLongNameWithNoTooltip]"
  flavor_brapru.6.entry: "Cơ hội đầu tiên của Hệ thống Canton"
- flavor_brapru.6.desc: "Các phương pháp tuyển quân hiện tại của chúng ta không còn đáp ứng được sự tăng trưởng quân đội như mong muốn! Mỗi tháng trôi qua, ngày càng có nhiều khiếu nại về điều kiện tuyển quân vô nhân đạo được gửi đến tòa án của chúng ta. Mặc dù phục vụ [ROOT.GetCountry.GetAdjective] là nghĩa vụ tự nhiên của thần dân, nhưng những khiếu nại này có phần đúng và ít nhất thì những hoàn cảnh này cản trở việc tuyển quân một cách đáng tin cậy. Vì lý do này, các cố vấn [ROOT.GetCountry.GetGovernment.GetRulerTitle] và [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] đã soạn thảo một cuộc cải cách mới, [ShowPolicyName('canton_system_policy')]. Với hệ thống này, chúng ta có thể điều chỉnh việc tuyển quân và đảm bảo cơ sở pháp lý cho việc tuyển quân."
+ flavor_brapru.6.desc: "Các phương pháp tuyển quân hiện tại của chúng ta không còn đáp ứng được sự tăng trưởng quân đội như mong muốn! Mỗi tháng trôi qua, ngày càng có nhiều khiếu nại về điều kiện tuyển quân vô nhân đạo được gửi đến tòa án của chúng ta. Mặc dù phục vụ [ROOT.GetCountry.GetAdjective] là nghĩa vụ tự nhiên của thần dân, nhưng những khiếu nại này có phần đúng và ít nhất thì những hoàn cảnh này cản trở việc tuyển quân một cách đáng tin cậy. Vì lý do này, các cố vấn [ROOT.GetCountry.GetGovernment.GetRulerTitle] và [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] đã soạn thảo một cuộc cải cách mới, [ShowPolicyName('canton_system_policy')]. Với hệ thống này, chúng ta có thể điều chỉnh việc tuyển quân và đảm bảo cơ sở pháp lý cho việc tuyển quân." 
  flavor_brapru.6.a: "Thực hiện cải cách!"
  flavor_brapru.6.b: "Hãy dựa vào những phương pháp cũ!"
 
@@ -42,6 +42,7 @@
  flavor_brapru.7.desc: "Chúng ta đã để những vấn đề với hệ thống tuyển dụng của mình tồn đọng quá lâu và giờ đây cải cách dường như là lựa chọn duy nhất. Kế hoạch cho [ShowPolicyName('canton_system_policy')] vẫn còn đó và các cố vấn ủng hộ cải cách vẫn khuyên chúng ta nên thực hiện chính sách này để điều chỉnh việc tuyển dụng."
  flavor_brapru.7.a: "Hãy nhượng bộ trước những yêu cầu đó."
  flavor_brapru.7.b: "Hãy bỏ qua những lời phàn nàn này."
+ canton_reform_done_tt: "The Canton System Reform has been Enacted"
 
  flavor_brapru.8.title: "Cải cách của Đại Tuyển hầu"
  flavor_brapru.8.desc: "Vị lãnh đạo tài giỏi nhất của chúng ta, [target_character.GetName], đã soạn thảo nhiều kế hoạch cải cách [ROOT.GetCountry.GetLongName] thành một quốc gia hiện đại. Trong số các kế hoạch [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] có một cuộc cải cách và mở rộng quân đội triệt để, một sự cải thiện cho [ShowLocationName('berlin')], và giấc mơ về một hải quân hùng mạnh cho [ROOT.GetCountry.GetNameWithNoTooltip]. Mặc dù tất cả những điều này sẽ nâng tầm chúng ta lên hàng ngũ các quốc gia [ShowRegionName('north_german_region')], nhưng hiện tại chúng ta phải quyết định xem nên phân bổ nguồn lực của mình vào đâu."
@@ -267,7 +268,7 @@
  
  flavor_brapru.39.title: "[target_character.GetNameWithNoTooltip]"
  flavor_brapru.39.entry: "Georg Wilhelm Friedrich Hegel"
- flavor_brapru.39.desc: "[target_character.GetName] là một nhà tư tưởng xuất chúng, nổi tiếng nhờ sự phản đối chủ nghĩa nhị nguyên cố hữu của tư tưởng hiện đại. Thay vào đó, [target_character.GetLastNameWithNoTooltip] cố gắng xây dựng một triết lý nội tại dựa trên kinh nghiệm và lý trí, đối mặt với mâu thuẫn không phải như một thất bại, mà như động lực của sự phát triển. Ông cho rằng tự do và lý trí của con người không phải là thứ được ban tặng mà là thứ được giành được thông qua lịch sử."
+ flavor_brapru.39.desc: "[target_character.GetName] là một nhà tư tưởng xuất chúng, nổi tiếng nhờ sự phản đối chủ nghĩa nhị nguyên cố hữu của tư tưởng hiện đại. Thay vào đó, [target_character.GetLastNameWithNoTooltip] cố gắng xây dựng một triết lý nội tại dựa trên kinh nghiệm và lý trí, đối mặt với mâu thuẫn không phải như một thất bại, mà như động lực của sự phát triển. Ông cho rằng tự do và lý trí của con người không phải là thứ được ban tặng mà là thứ được giành được thông qua lịch sử." 
  flavor_brapru.39.a: "Tư tưởng của Ngài sẽ dẫn lối cho chúng ta!"
  flavor_brapru.39.b: "Những khái niệm trừu tượng này không phù hợp với nghệ thuật cai trị nhà nước."
  flavor_brapru.39.historical_info: "Georg Wilhelm Friedrich Hegel là một nhà duy tâm người Đức quan trọng, người đã tìm cách vượt qua những đối lập sai lầm của triết học hiện đại, chẳng hạn như xung đột giữa lý trí và cảm xúc, tự do và tất yếu, hay tâm trí và thể xác. Ông khẳng định rằng chân lý phải xuất phát từ sự phê phán nội tại của chính các ý niệm, chứ không phải từ những tiền đề áp đặt từ bên ngoài. Triết học của ông đã có tác động to lớn đến các ý tưởng triết học sau này được phát triển bởi nhiều nhà triết học mà ông đã ảnh hưởng."
@@ -324,12 +325,6 @@
  flavor_brapru.1101.a: "Hãy phớt lờ đám đông hỗn tạp."
  flavor_brapru.1101.b: "Đạt được thỏa hiệp với người dân."
 
- flavor_brapru.1200.title: "Cải cách pháp luật"
- flavor_brapru.1200.entry: "$flavor_brapru.1200.title$"
- flavor_brapru.1200.desc: "Một quốc gia như chúng ta cần phải thích ứng với những thay đổi mọi lúc. Hiện nay, một ứng cử viên đầy triển vọng đang nổi lên trong hệ thống pháp luật của chúng ta, người có thể dẫn đầu những cải cách rất cần thiết cho hệ thống pháp luật. Người này [target_character.GetName] đã làm chủ tịch của #italic Kammergericht#! và đã soạn thảo các kế hoạch cải cách hệ thống pháp luật trên toàn [ROOT.GetCountry.GetName]. Nếu chúng ta ủng hộ những nỗ lực của ông ấy, điều này có thể dẫn đến một cuộc cải cách nhanh chóng và triệt để cho đất nước chúng ta."
- flavor_brapru.1200.a: "Hãy ủng hộ các cải cách của ông ấy!"
- flavor_brapru.1200.b: "Hãy kiềm chế tham vọng của anh ta lại."
- 
  flavor_brapru.1201.title: "Hệ thống pháp luật [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_brapru.1201.entry: "$flavor_brapru.1201.title$"
  flavor_brapru.1201.desc: "Kể từ khi chúng tôi tuyển dụng [target_character.GetName], hệ thống pháp luật của chúng tôi đã trải qua những thay đổi to lớn. Giờ là lúc để hệ thống hóa những thay đổi này thành một bộ luật tiêu chuẩn, sẽ hướng dẫn tất cả các thế hệ tương lai về cách quản lý vùng đất [ROOT.GetCountry.GetName]. Điều này sẽ đảm bảo sự đối xử công bằng với tất cả thần dân của chúng tôi theo một tiêu chuẩn duy nhất, thay vì những bất thường cục bộ thường xuyên xảy ra trước đây."
@@ -380,13 +375,6 @@
  flavor_brapru.1600.desc: "Nguồn dự trữ tài chính ít ỏi khiến [ROOT.GetCountry.GetLongName] rơi vào tình thế tài chính bấp bênh, với rất ít lựa chọn khả thi trong trường hợp khẩn cấp. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] hiện đã tiếp cận chúng tôi với một đề xuất nhằm giảm bớt vấn đề này. Bằng cách trao cho họ thêm quyền đối với Tài chính Hoàng gia, họ sẽ hỗ trợ chúng tôi trong những lúc cần thiết. Tuy nhiên, đặc quyền này sẽ càng củng cố thêm sự phụ thuộc của [target_character.GetName] vào [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] của [ROOT.GetCountry.GetNameWithNoTooltip]. Hiện tại chúng tôi không còn lựa chọn nào khác ngoài việc nhượng bộ họ, nhưng chúng tôi nên cảnh giác với những cơ hội trong tương lai nhằm đảo ngược tình trạng Kreditwerks."
  flavor_brapru.1600.a: "Tăng cường sức mạnh cho Kreditwerk."
 
- flavor_brapru.1601.title: "Vụ phá sản của Kreditwerk"
- flavor_brapru.1601.entry: "$flavor_brapru.1601.title$"
- flavor_brapru.1601.desc: "Mặc dù được trao nhiều quyền hạn, Kreditwerk vẫn lâm vào cảnh nợ nần chồng chất, quản lý tài chính yếu kém ở mức độ lớn. Vì hiện nay chúng ta đang đối mặt với nguy cơ phá sản cận kề của Kreditwerk, chúng ta buộc phải đưa ra quyết định về tương lai của nó. Có nhiều phe phái hình thành trong hàng ngũ cố vấn, một số khuyên nên cải tổ Kreditwerk và đặt nó dưới sự quản lý trực tiếp của hoàng gia, trong khi những người khác đề nghị bãi bỏ hoàn toàn tổ chức này."
- flavor_brapru.1601.a: "Cải cách thể chế dưới sự cai trị của hoàng gia."
- flavor_brapru.1601.b: "Hãy loại bỏ điều ác này."
- flavor_brapru.1601.c: "Hãy cứu vãn tình hình và để nó tiếp tục."
-
  flavor_brapru_teu.1.title: "Cầm cố [ShowProvinceDefinitionNameWithNoTooltip('neumark_province')]"
  flavor_brapru_teu.1.entry: "Cầm cố tỉnh Neumark"
  flavor_brapru_teu.1.desc: "Lãnh thổ phía đông của chúng ta ở [ShowProvinceDefinitionName('neumark_province')] quá xa để chúng ta có thể kiểm soát một cách hiệu quả từ thủ đô. Bị hoành hành bởi những tên trùm cướp bóc, có lẽ sẽ có lợi nếu chúng ta bán chúng cho một thực thể khác không có lợi ích tự nhiên trong lãnh thổ của chúng ta và do đó có thể được tin tưởng."
@@ -414,6 +402,7 @@
  flavor_brapru_teu.3.b: "Hoặc có lẽ [GetCountry('POL').GetNameWithNoTooltip] sẽ tốt hơn."
  flavor_brapru_teu.3.b.entry: "Hoặc có lẽ $POL$ sẽ tốt hơn."
  flavor_brapru_teu.3.c: "Cái gì của chúng ta thì vẫn là của chúng ta."
+ variable_bought_neumark_tt: "The Neumark has been Purchased"
  TEU_sell_neumark_back_to_brandenburg: "Chúng tôi sẽ đề nghị [GetCountry('BRA').GetName] các địa điểm sau, nếu họ chấp nhận:"
  TEU_sell_neumark_back_to_poland: "Chúng tôi sẽ đề nghị [GetCountry('POL').GetName] các địa điểm sau, nếu họ chấp nhận:"
 
@@ -448,6 +437,7 @@
  flavor_brapru.1802.desc: "Thách thức của việc cai trị một đất nước không hề nhỏ. Trong khi hầu hết mọi người sẵn sàng đối mặt với những nhiệm vụ khó khăn như vậy, một số lại không thể chịu nổi áp lực. Rõ ràng, một trong những người đó là [insane_individual.GetName], vì [insane_individual.GetSheHe] đã bắt đầu có dấu hiệu suy giảm trí tuệ. Hầu hết các thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] và của các tầng lớp đã tuyên bố [insane_individual.GetHerHim] không đủ tư cách để cai trị."
  flavor_brapru.1802.a: "Chỉ có [proposed_regent.GetNameWithNoTooltip] mới có thể giúp chúng ta."
  flavor_brapru.1802.a.entry: "Chỉ có anh ấy mới có thể giúp chúng ta."
+ variable_insanity_cooldown_tt: "Mental Illness has Recently Afflicted the Dynasty"
 
  flavor_brapru.1803.title: "$flavor_brapru.1802.title$"
  flavor_brapru.1803.desc: "Chúng tôi đã nhận được tin từ thần dân của mình ở [pru_from.GetName] về những rắc rối chính trị của họ. Chính phủ của họ đã bị bỏ rơi không có người cai trị do sự suy giảm tinh thần của [insane_individual.GetName]. Trong những thời điểm đen tối đó, họ đã tìm đến người thân của mình, [proposed_regent.GetName]. Nếu [proposed_regent.GetNameWithNoTooltip] trở thành nhiếp chính, một liên minh cá nhân sẽ được hình thành, dẫn đến những rắc rối trong tương lai gần đối với chúng ta. Chúng ta có thể áp đặt nhiếp chính của riêng mình, nhưng điều đó sẽ vấp phải sự phẫn nộ ở [pru_from.GetNameWithNoTooltip]."
@@ -519,6 +509,7 @@
  flavor_brapru.2000.c: "Ưu tiên ổn định [ROOT.GetCountry.GetFlavorRank]."
  flavor_brapru.2000.c.entry: "Ưu tiên ổn định lãnh thổ."
  flavor_brapru.2000.d: "Chúng ta phải nỗ lực hiện đại hóa."
+ had_turmoil_in_brandenburg_disaster_variable_tt: "Brandenburg has had the Turmoil in Brandenburg Disaster"
  
  flavor_brapru.2001.title: "Sự đảo ngược lòng trung thành"
  flavor_brapru.2001.entry: "$flavor_brapru.2001.title$"

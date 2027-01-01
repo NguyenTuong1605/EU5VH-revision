@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  language.1.title: "Lưỡi của kẻ thù"
  language.1.desc: "Việc chúng tôi tiếp tục sử dụng [enemy_dialect.GetLanguage.GetName] làm ngôn ngữ ưu tiên trong tòa án của chúng tôi đã gây ra một số thắc mắc do mâu thuẫn hiện tại với [enemy_country.GetLongName]. Các cố vấn của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã đề xuất chúng tôi đưa ra giải pháp cho sự mâu thuẫn rõ ràng này."
  language.1.a: "Thúc đẩy việc sử dụng tiếng mẹ đẻ trong các hoạt động chính thức."

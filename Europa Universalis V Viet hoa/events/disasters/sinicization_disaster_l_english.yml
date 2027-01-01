@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   reverse_key: "Chúng ta hãy thay đổi hướng đi."
   nonsense_key: "Vớ vẩn!"
   estate_intro_paragraph: "Không có gì đáng ngạc nhiên khi các vị chức sắc [target_emperor_scope.GetAdjective] không kết bạn với những người nắm quyền lực trong nước ta. Các thế lực bên ngoài xâm lược [ROOT.GetCountry.GetFlavorRank] của chúng ta hiếm khi giữ được mối quan hệ tốt với hiện trạng đã được thiết lập."
@@ -57,3 +57,4 @@
   sinicization_disaster.100.b: "Chúng ta sẽ không khuất phục!"
   sinicization_disaster.100.c: "Những nỗ lực gây ảnh hưởng đến chúng tôi của họ thật nực cười."
   sinicization_disaster.100.d: "Chúng ta chỉ còn là một chi tiết nhỏ trong lịch sử vĩ đại của họ..."
+  sinicization_disaster.100.e: "Our sovereignty shall not be questioned!"

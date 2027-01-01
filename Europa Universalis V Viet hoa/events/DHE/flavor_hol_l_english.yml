@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_hol.1.title: "[target_location.GetNameWithNoTooltip] Đại học"
  flavor_hol.1.entry: "Đại học Leiden"
  flavor_hol.1.desc: "Việc giáo dục người dân [ROOT.GetCountry.GetCulture.GetName] là mối quan tâm lớn của nhà nước. Bộ máy chính phủ luôn cần những cá nhân có kiến thức rộng để phục vụ nhà nước với tư cách là nhà quản lý và thống đốc. Để nâng cao trình độ học vấn và năng lực của các nhà quản lý tiềm năng mới, các cố vấn của [target_character.GetName] đề xuất xây dựng một trường đại học ở [target_location.GetName]."
@@ -38,6 +38,7 @@
  flavor_hol.5.a: "Hãy cấp kinh phí cho quốc ca."
  flavor_hol.5.b: "Chúng ta không đủ khả năng chi trả."
  
+ flavor_hol.6.ottoman_trade_tt: "A [ShowReligionGroupAdjective('muslim')] power controls [ShowLocationName('constantinople')]"
  flavor_hol.6.title: "Cơn sốt hoa tulip"
  flavor_hol.6.entry: "$flavor_hol.6.title$"
  flavor_hol.6.desc: "Khi [target_country.GetName] mở rộng và kết nối [ShowSubContinentName('middle_east')] với [ShowContinentName('europe')], hoa tulip đã tìm đường từ [ShowLocationName('constantinople')] vào tay các thương nhân [ROOT.GetCountry.GetAdjective]. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã trở nên rất yêu thích loài hoa này không chỉ vì vẻ đẹp mà còn vì giá trị của nó. Sau đó, nhiều thương nhân bắt đầu mua bán và đầu cơ về giá trị của loài hoa này. Tuy nhiên, bàn tay vô hình của thị trường đã nhanh chóng chấm dứt điều đó khi giá hoa tulip sụp đổ - và cùng với đó là sự ổn định tài chính của nhiều thành viên trong [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
@@ -59,13 +60,6 @@
  flavor_hol.8.a: "Nghe có vẻ là một kế hoạch tuyệt vời!"
  ned_grand_design: "Groot Desseyn"
  flavor_hol.8.b: "Không, cộng đồng quốc tế sẽ ghét chúng ta."
-
- flavor_hol.9.title: "Fluitschip"
- flavor_hol.9.entry: "$flavor_hol.9.title$"
- flavor_hol.9.desc: "Nền kinh tế [ROOT.GetCountry.GetCulture.GetName] phát triển mạnh mẽ đã đặt ra những yêu cầu lớn đối với đội tàu thương mại của chúng ta. Vùng biển [ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] rất nông cũng có nghĩa là các tàu thương mại thông thường như tàu caravel không thể tiếp cận nhiều cảng [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Cho đến nay, điều này đã được giải quyết bằng cách sử dụng các tàu boeier nhỏ hơn, nhưng với sự hỗ trợ tài chính từ [target_character.GetName], một thương gia đến từ [ShowLocationName('hoorn')], một loại tàu mới đã được phát triển. \n Tàu fluitship hay fluyt dài hơn và có phần đuôi hình quả lê rất đặc trưng, được chế tạo để vận hành hiệu quả bởi một thủy thủ đoàn nhỏ. Vì nó có khả năng chở hàng hóa lớn hơn trong khi vẫn hoạt động tốt ở vùng biển nông của Hà Lan và di chuyển rất thuận lợi trên biển khơi, nên loại tàu này là một món quà trời cho đối với các thương gia của chúng ta."
- flavor_hol.9.a: "Đây chắc chắn là một ý tưởng hay!"
- flavor_hol.9.b: "Ý tưởng hay đấy, nhưng bây giờ chưa phải lúc. Có lẽ để sau?"
- flavor_hol.9.c: "Tôi không nghĩ ngành đóng tàu của chúng ta đã sẵn sàng cho điều này."
 
  flavor_hol.10.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hol.10.entry: "Desiderius Erasmus"
@@ -207,7 +201,7 @@
  flavor_hol.28.a: "Xây dựng ngân hàng ngoại hối."
  flavor_hol.28.b: "Chúng ta không cần nó."
  flavor_hol.28.historical_info: "Được thành lập vào năm 1609, Ngân hàng Amsterdam, hay Wisselbank, là một trong những ngân hàng thương mại đầu tiên được thành phố Amsterdam bảo trợ. Được một số người coi là ngân hàng trung ương thực sự đầu tiên, nó đóng vai trò quan trọng trong việc bảo vệ các tiêu chuẩn tiền tệ và giới thiệu loại tiền dự trữ quốc tế đầu tiên, đồng guilder ngân hàng. Wisselbank đã ảnh hưởng đến các ngân hàng nhà nước trên khắp châu Âu, nhưng sự thay đổi chính sách và các khoản nợ xấu trong Chiến tranh Anh-Hà Lan lần thứ tư đã dẫn đến việc ngân hàng này phá sản vào năm 1790. Thành phố Amsterdam nắm quyền kiểm soát vào năm 1791, và Ngân hàng Hà Lan (Nederlandsche Bank) tiếp quản nhiệm vụ phát hành tiền vào năm 1814, dẫn đến việc thanh lý Wisselbank vào năm 1819."
- 
+
  flavor_hol.29.title: "Miền Bắc [ShowInstitutionNameWithNoTooltip('renaissance')]"
  flavor_hol.29.entry: "Thời kỳ Phục hưng phương Bắc"
  flavor_hol.29.desc: "Trong khi [ShowInstitutionName('renaissance')] đang hoành hành ở phần còn lại của [ShowContinentName('europe')], [target_character.GetName] đã lên kế hoạch quảng bá các nghệ sĩ để củng cố [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] và lan tỏa hơn nữa lý tưởng của thời kỳ Phục Hưng ở Vùng đất thấp."
@@ -244,4 +238,5 @@
  flavor_hol.34.desc: "Với việc thương mại ở [ShowAreaName('baltic_area')] hiện đã được đảm bảo, chúng ta có thể bắt đầu gửi các chuyến hàng thực phẩm trở lại các nước Vùng đất thấp một cách đáng tin cậy hơn."
  flavor_hol.34.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_hol.34.a.entry: "$common_string_brilliant$"
+ variable_ned_grain_trade_start_flag_tt: "The Baltic Grain Trade is Secured"
  NED_ALL_DUTCH_POPS_BECOME_HAPPIER: "Mỗi [pop|e] là một phần của [ShowCultureGroupName('netherlandish_group')] [culture_group|e] sẽ nhận được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]."

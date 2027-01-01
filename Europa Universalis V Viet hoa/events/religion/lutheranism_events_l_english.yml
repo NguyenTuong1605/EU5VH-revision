@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  lutheranism_events.1.title: "Nhà cải cách tìm nơi trú ẩn an toàn"
  lutheranism_events.1.desc: "[reformer.GetName], một trong những nhà thần học vĩ đại của thời đại chúng ta, đã phải rời bỏ quê hương [reformer_fleeing_from_here.GetLongName] vì họ lo sợ cho sự an toàn của mình. Là một quốc gia [ShowReligionAdjective('lutheran')], nhiệm vụ của chúng ta là cung cấp nơi trú ẩn an toàn cho người đàn ông này, đồng thời việc làm đó chắc chắn sẽ củng cố vị thế của Giáo hội Nhà nước, ít nhất là miễn là nhà cải cách này đồng ý với các chính sách của chúng ta."
  lutheranism_events.1.a: "Chúng ta hãy cùng chào đón người đàn ông vĩ đại này!"

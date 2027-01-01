@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   rise_of_the_szlachta.1.title: "Sự trỗi dậy của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
   rise_of_the_szlachta.1.desc: "Những mưu đồ chính trị nội bộ thường đan xen với cuộc tìm kiếm quyền lực không ngừng nghỉ. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] luôn tự xưng là những người bảo vệ hàng đầu của vương quốc chúng ta, luôn mong muốn đặt [ROOT.GetCountry.GetName] và lợi ích của cô ấy lên hàng đầu.\n\nTuy nhiên, dường như quyền lực tuyệt đối làm tha hóa tuyệt đối và họ cũng đã trở thành nạn nhân của những tham vọng ngây thơ của mình. Họ không chỉ bác bỏ vị thế tối cao của chúng ta mà còn thẳng thừng đặt câu hỏi về tính hợp pháp của nền tảng của chúng ta!"
   rise_of_the_szlachta.1.a: "Sao chúng dám chứ?"

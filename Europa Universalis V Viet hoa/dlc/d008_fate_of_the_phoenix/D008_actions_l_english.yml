@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
  loan_icon: "Biểu tượng khoản vay"
  loan_icon_desc: "Cho vay một [ShowWorkOfArtTypeName('icon')] cho một [country|e] khác trong thời hạn #Y 10#! năm, và một khoản phí tùy thuộc vào [income|e] của họ và [art_quality|e] của [work_of_art|e]. Điều này cũng sẽ cải thiện [opinion|e] và [trust|e] giữa hai quốc gia."
@@ -8,6 +8,7 @@
  loan_icon_choose_icon: "Chọn [ShowWorkOfArtTypeName('icon')] để cho mượn"
  not_already_receiving_icon_tt: "Họ chắc hẳn chưa được cho mượn một [ShowWorkOfArtTypeName('icon')]"
  icon_not_already_loaned_tt: "Hiện tại chúng ta không được mượn cái này [ShowWorkOfArtTypeName('icon')] từ một cái khác [country|e]"
+ icon_loan_pending_tt: "We must not already have an offer to lend one of our [works_of_art|e] awaiting an answer"
 
  mend_schism: "Hàn gắn sự chia rẽ"
  mend_schism_desc: "Trong nhiều thế kỷ qua, [ShowReligionGroupName('christian')] đã bị chia rẽ. Với tất cả các trụ sở của Ngũ Giáo hội nằm dưới sự kiểm soát của chúng ta, đã đến lúc chúng ta phải phát huy ảnh hưởng của mình để hàn gắn vết sẹo đó và hòa giải các Giáo hội."

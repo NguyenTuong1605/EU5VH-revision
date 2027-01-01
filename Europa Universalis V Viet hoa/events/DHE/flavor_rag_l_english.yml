@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_rag.1000.title: "Kẻ thù ở cổng thành"
  flavor_rag.1000.entry: "$flavor_rag.1000.title$"
  flavor_rag.1000.desc: "Tin dữ đã đến với [ROOT.GetCountry.GetGovernment.GetCourtTitle]: của chúng ta. Đội quân [GetCountry('TUR').GetAdjective] hùng mạnh cuối cùng đã đến biên giới của chúng ta. Rõ ràng là [ROOT.GetCountry.GetFlavorRank] của chúng ta không bao giờ có hy vọng chống lại họ bằng vũ lực, và vì vậy một số quý tộc của chúng ta đã đưa ra một đề xuất táo bạo. Họ lập luận rằng lợi ích của [GetCountry('TUR').GetNameWithNoTooltip] và [ROOT.GetCountry.GetName] về cơ bản không xung đột, và việc công nhận quyền tối cao của họ và cống nạp hàng năm để đổi lấy sự bảo vệ và tự do có thể là cách để chúng ta tồn tại."

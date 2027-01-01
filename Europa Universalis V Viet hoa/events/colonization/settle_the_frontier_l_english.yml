@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  settle_the_frontier.1.title: "Sự mở rộng thành [target.GetNameWithNoTooltip]"
  settle_the_frontier.1.desc: "[recipient.GetName] - một thành viên dũng cảm của [ROOT.GetCountry.GetLongName] - đã mạo hiểm cùng một nhóm tình nguyện viên tiến vào vùng đất chưa được khai phá của [target.GetName]. [recipient.GetSheHe|U] và những người theo [recipient.GetHerHis] sẽ mở rộng lãnh thổ của [ROOT.GetCountry.GetFlavorRank] chúng ta."
  settle_the_frontier.1.a: "[ROOT.GetCountry.Custom('common_string_ok')]"

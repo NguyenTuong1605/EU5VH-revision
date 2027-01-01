@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_kni_pap.1.title: "Cuộc Thập tự chinh Smyrniote"
  flavor_kni_pap.1.entry: "$flavor_kni_pap.1.title$"
  flavor_kni_pap.1.desc: "Nạn cướp biển [crusade_target.GetCulture.GetName] lan rộng, với [crusade_target.GetLongName] cầm đầu, đã gây ra nhiều lo ngại cho ngành vận tải biển [ROOT.GetCountry.GetReligion.GetGroup.GetAdjective]. Tình trạng này không thể tiếp diễn. Cơ Đốc giáo sẽ không bị sỉ nhục bởi những tên cướp biển [crusade_target.GetReligion.GetAdjective] hèn hạ! Để ngăn chặn nỗi khổ này, chúng ta có thể phát động một cuộc thập tự chinh chống lại [crusade_target.GetNameWithNoTooltip], để chấm dứt sự phản bội của chúng một lần và mãi mãi."

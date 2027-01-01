@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  witch_trials.1.title: "Phép thuật"
  witch_trials.1.desc: "Người dân của thành phố [target_location.GetName] bị chiến tranh tàn phá đang tìm kiếm nguyên nhân cho những bất hạnh đã giáng xuống họ. May mắn thay, họ không tìm thấy nguyên nhân nào liên quan đến sự cai trị của chúng ta, nhưng không may thay, những gì họ tìm thấy đã gây ra khá nhiều xáo trộn. Họ cho rằng, những ảnh hưởng kéo dài của chiến tranh và việc nó dường như ảnh hưởng đến một số người nhiều hơn những người khác chỉ có thể là do những kẻ hành nghề phù thủy và ma thuật gây ra.\n\n Những lời buộc tội đã được đưa ra một cách rộng rãi, và có những nhà chức trách địa phương sẵn sàng tổ chức các phiên tòa thích hợp cho những tội ác này. Dù sao thì, các phiên tòa xét xử ma thuật cũng phải thích hợp ở [ROOT.GetCountry.GetName]."
  witch_trials.1.a: "Hãy cho phép họ tiến hành các thử nghiệm tại địa phương."

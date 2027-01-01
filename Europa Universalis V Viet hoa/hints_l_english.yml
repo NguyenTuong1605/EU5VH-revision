@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  TAB_TOOLTIP_HINTS_TITLE: "Gợi ý"
  TAB_TOOLTIP_HINTS: "#T Gợi ý#!\nBảng này chứa các gợi ý liên quan đến vị trí hiện tại của bạn trong trò chơi."
  OPEN_HINTS: "Mở gợi ý"
@@ -87,7 +87,7 @@
  hint_manpower_hint_text_2: "#T Các hành động được đề xuất:#!\n@arrow_bonus_tier_3! Nếu chúng ta dựa vào [regulars] để tiến hành chiến tranh, việc thiếu [manpower] sẽ hạn chế nghiêm trọng khả năng bổ sung [armies_with_icon|e] của chúng ta, vì vậy không nên tuyên chiến [war_with_icon|E] khi chúng ta đang thiếu nhân lực.\n@arrow_bonus_tier_2! Nếu chúng ta đang cạn kiệt nhân lực trong khi chiến tranh, hãy nghĩ đến việc sử dụng [levies_with_icon|E] hiệu quả hơn, tuyển dụng [mercenaries_with_icon|E], hoặc thậm chí xem xét kiện tụng để đòi [peace_with_icon|E]."
  hint_manpower_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! Chúng ta có thể phát triển tối đa nguồn nhân lực của quốc gia và khả năng tuyển mộ một đội quân thường trực bằng nhiều cách khác nhau [buildings_with_icon|E].\n@hint! [estate_privileges_with_icon|E] và [laws_with_icon|E] cũng có thể ảnh hưởng đến tiềm năng nhân lực của chúng ta."
  hint_manpower_diplomatic: "\"Một đội quân tinh nhuệ, thường trực gồm những người đàn ông và thanh niên tốt [GetPlayer.GetAdjectiveWithNoTooltip] có khả năng là lực lượng chiến đấu hiệu quả nhất, xét về từng người một.\""
- hint_manpower_military: "\"Việc chinh phục nên sử dụng mọi công cụ trong tầm tay. Một lực lượng quân sự hùng hậu nên tận dụng cả lính đánh thuê, quân dân và quân thường trực.\""
+ hint_manpower_military: "\"Việc chinh phục nên sử dụng mọi công cụ trong tầm tay. Một lực lượng quân sự hùng hậu nên tận dụng cả lính đánh thuê, quân dân và quân thường trực.\"" 
  hint_manpower_administrative: "\"Hãy nhớ rằng mỗi người lính hy sinh trên chiến trường là một người nông dân bớt đi phải làm việc trên đồng ruộng. Chiến tranh rất tốn kém.\""
  ###
  hint_low_stability: "Độ ổn định thấp"
@@ -251,6 +251,16 @@
  hint_trade_administrative: "\"Cốt lõi chiến lược của chúng tôi: Dự đoán đợt biến động giá tiếp theo thông qua việc tung xúc xắc và sự sắp xếp của các vì sao.\""
  hint_trade_diplomatic: "\"Một trong những trụ cột không thể thiếu của một đế chế phát triển toàn diện, thương mại có tiềm năng làm đầy kho bạc của chúng ta nhanh hơn bất cứ thứ gì khác.\""
 
+ ### Trade Orders
+ hint_trade_orders: "$game_concept_trade_orders$"
+ hint_trade_orders_hint_text: "$hint_trade_orders_hint_text_1$\n\n$hint_trade_orders_hint_text_2$\n\n$hint_trade_orders_hint_text_3$"
+ hint_trade_orders_hint_text_1: "By default, your [trade] is handled by the @automation! #W Automation#!: left alone, the Automation seeks out profitable [trades] across your [markets] on its own. [trade_orders_with_icon|E] allow you to take control of the Automation, by defining precisely the conditions under which you want it to operate: which [goods], which [markets], which priorities. Any [merchant_capacity_with_icon|e] that is not being used by an [trade_order_short] will return to the general @automation! #W Automation#!."
+ hint_trade_orders_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_3! Open the @economy_panel! [Link('trade', 'subtab = trades', 'Trading Panel')] to oversee the [trade] of one of your [markets].\n@arrow_bonus_tier_2! Create a [import_icon] #W Quick Import#! for #W Any Government Need#! and place it at the top. Whenever you have a [construction|e] shortage in that [market], the [trade_order_short] will activate and try to [import] the necessary [goods].\n@arrow_bonus_tier_1! The [trade_order_short] will stay inactive if there are no shortages, or if it does not find any [trades] that meet the criteria. You can edit the [trade_order_short] by clicking on it, to lower the minimum [trade_profit] required to operate, or to restrict the list of [markets] it can consider."
+ hint_trade_orders_hint_text_3: "#T Extra Hints:#!\n@hint! Orders higher in the list receive [merchant_capacity] first. Any [merchant_capacity] they do not use falls back to the general @automation! Automation, which will chase profit on its own.\n@hint! You can use Orders for very precise tasks, like [exporting] a specific amount of a specific [good] to a specific [market].\n@hint! You can also use the dynamic #W \"Any\"#! entries instead of adding specific [goods]. For instance, #W Any Food#! will consider all [food_raw_materials|e] available at any given time.\n\n@hint! #italic Learn more in the [Link('hints', 'selected_hint = hint_trade', 'Trade')] and [Link('hints', 'selected_hint = hint_unused_trade_capacity', 'Unused Trade Capacity')] Hints.#!"
+ hint_trade_orders_military: "\"Merchants and their ledgers bore me. Still, Trade is sometimes needed to ensure our men are well supplied with the best equipment.\""
+ hint_trade_orders_administrative: "\"Point the orders at the fattest margins and let them run day and night. I would automate my own grandmother if she turned a profit.\""
+ hint_trade_orders_diplomatic: "\"Decide our strategy once, then leave the shipping to trusted hands. A ruler who frets over every cargo has no time left to rule.\""
+
  ### Unused Trade Capacity
  hint_unused_trade_capacity: "Năng lực thương mại chưa sử dụng"
  hint_unused_trade_capacity_hint_text: "$hint_unused_trade_capacity_hint_text_1$\n\n$hint_unused_trade_capacity_hint_text_2$\n\n$hint_unused_trade_capacity_hint_text_3$"
@@ -304,7 +314,7 @@
  ### Pops demanding Goods
  hint_pops_with_needs_yellow: "Pops đòi hàng hóa"
  hint_pops_with_needs_yellow_hint_text: "$hint_pops_with_needs_yellow_hint_text_1$\n\n$hint_pops_with_needs_yellow_hint_text_2$\n\n$hint_pops_with_needs_yellow_hint_text_3$"
- hint_pops_with_needs_yellow_hint_text_1: "[pops_with_icon|e] sẽ cố gắng mua những [goods_with_icon|e] họ cần cho cuộc sống hàng ngày từ [market_with_icon|e] nguồn [location_with_icon|e] của họ. Nếu [pops] không thể mua tất cả những [goods] họ cần, [pop_satisfaction_with_icon|e] của họ sẽ giảm tương ứng. Nếu [pop_satisfaction] của họ giảm xuống dưới [ShowModifierTypeName('pop_join_rebel_threshold')] của họ, dù là do thiếu [goods] hay lý do khác, [pops] có thể bắt đầu hỗ trợ một [rebellion_with_icon|e] chống lại [government]."
+ hint_pops_with_needs_yellow_hint_text_1: "[pops_with_icon|e] sẽ cố gắng mua những [goods_with_icon|e] họ cần cho cuộc sống hàng ngày từ [market_with_icon|e] nguồn [location_with_icon|e] của họ. Nếu [pops] không thể mua tất cả những [goods] họ cần, [pop_satisfaction_with_icon|e] của họ sẽ giảm tương ứng. Nếu [pop_satisfaction] của họ giảm xuống dưới [ShowModifierTypeName('pop_join_rebel_threshold')] của họ, dù là do thiếu [goods] hay lý do khác, [pops] có thể bắt đầu hỗ trợ một [rebellion_with_icon|e] chống lại [government]." 
  hint_pops_with_needs_yellow_hint_text_2: "#T Hành động được đề xuất:#!\n@arrow_bonus_tier_3! Giữ [stability_with_icon|e], [legitimacy_with_icon|e] và [estate_satisfaction_with_icon|e] ở mức cao để ngăn chặn [rebellions].\n@arrow_bonus_tier_1! Mở rộng sản xuất [goods_with_icon|e] theo yêu cầu bằng cách xây dựng [rgo_with_icon|e] và [buildings_with_icon|e] từ @production_panel! [Link('goods_production', '', 'lateralview_goods_production_entry_name')].\n@arrow_bonus_tier_1! Nhập khẩu [goods] từ các nguồn khác [markets] chi tiêu [merchant_capacity_with_icon|e]."
  hint_pops_with_needs_yellow_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! Việc nhu cầu của công chúng không được đáp ứng không nhất thiết là đáng lo ngại, miễn là [pops] họ không nổi loạn. Nhưng nó cung cấp một cái nhìn tổng quan về sức khỏe của một [market].\n@hint! Nhu cầu của công chúng chỉ là một trong những yếu tố ảnh hưởng đến [pop_satisfaction]. Ngay cả khi tất cả các nhu cầu của họ được đáp ứng, mọi người vẫn có thể nổi loạn vì những lý do khác.\n@hint! Tìm hiểu thêm về [rebel_movements_with_icon] trong [Link('hints', 'selected_hint = hint_rebels_growing', 'Rebels Hint')]."
 
@@ -456,6 +466,12 @@
  hint_has_disloyal_subjects_administrative: "\"Các đối tượng là nguồn thu nhập bổ sung có lợi cho ngân khố của chúng ta.\nĐừng để họ nhận ra điều đó.\""
  hint_has_disloyal_subjects_military: "\"Đàn cừu sẽ lạc lối ngay khi có cơ hội. Chúng ta tốt hơn hết nên sẵn sàng thả chó săn chiến tranh ra!\""
 
+ ### Imminent independence war
+ hint_has_imminent_independence_war: "Independence War Imminent"
+ hint_has_imminent_independence_war_hint_text: "$hint_has_imminent_independence_war_hint_text_1$\n\n$hint_has_imminent_independence_war_hint_text_2$"
+ hint_has_imminent_independence_war_hint_text_1: "One or more of our [subjects_with_icon|e] leads an [GetInternationalOrganizationType('independence_movement').GetName] whose estimated chances of winning a [war|e] against us have reached the threshold at which the [AI] may decide to declare an independence war at any time."
+ hint_has_imminent_independence_war_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_3! Raise additional [armies_with_icon|e] to reduce their estimated win chance below the threshold.\n@arrow_bonus_tier_3! Consider striking first with the [ShowCasusBelliName('cb_disloyal_subject')] [casus_belli_with_icon|e] to dismantle the movement before the war begins.\n@arrow_bonus_tier_1! Improve the [subject_loyalty_with_icon|e] of the movement's members so they leave the [international_organization_with_icon|e]."
+
  ### Buildings missing inputs
  hint_has_buildings_missing_input: "Các tòa nhà thiếu dữ liệu đầu vào"
  hint_has_buildings_missing_input_hint_text: "$hint_has_buildings_missing_input_hint_text_1$\n\n$hint_has_buildings_missing_input_hint_text_2$\n\n$hint_has_buildings_missing_input_hint_text_3$"
@@ -561,11 +577,18 @@
  hint_rise_of_the_ottomans_administrative: "\"Mặc dù chúng ta chắc chắn sẽ xuất sắc trong việc chinh phục, nhưng chúng ta phải chú trọng đến nội bộ và cốt lõi của vương quốc mình. Đừng bỏ bê công việc nội bộ để theo đuổi vinh quang ở nước ngoài!\""
  hint_rise_of_the_ottomans_military: "\"Chúng ta phải tìm cách chinh phục [towns_and_cities_with_icon|e] kẻ thù của mình. Những chiến dịch này sẽ là nền tảng của quyền lực thế hệ.\""
 
+###Battle for the Strait
+
+
 ####Council of Trent
  hint_council_of_trent: "[GetSituationByKey('council_of_trent').GetNameWithNoTooltip]"
  hint_council_of_trent_hint_text: "$hint_council_of_trent_hint_text_1$\n\n$hint_council_of_trent_hint_text_2$"
  hint_council_of_trent_hint_text_1: "Trong [ShowSituationName('council_of_trent')], [GetUniqueInternationalOrganization('catholic_church').GetName] có thể thay đổi [laws_with_icon|e] hiện tại của nó và giới thiệu [policies_with_icon|e] mới cho [international_organization_with_icon|e]."
  hint_council_of_trent_hint_text_2: "#T Các tương tác có thể:#!\n@arrow_bonus_tier_3! Là một [member_with_icon|e] thành viên của [GetUniqueInternationalOrganization('catholic_church').GetName], bạn có thể đề xuất một [ShowResolutionName('policy_vote')] bằng cách sử dụng danh sách [laws] bên dưới hoặc Hội đồng Học thuyết trong [GetUniqueInternationalOrganization('catholic_church').GetName]\n@arrow_bonus_tier_2! Là một [member_with_icon|e] thành viên của [GetUniqueInternationalOrganization('catholic_church').GetName], bạn có thể bỏ phiếu cho một đề xuất [ShowResolutionName('policy_vote')]"
+
+ hint_council_of_trent_diplomatic: "$hint_advisor_salute_diplomatic$"
+ hint_council_of_trent_administrative: "$hint_advisor_salute_administrative$"
+ hint_council_of_trent_military: "$hint_advisor_salute_military$"
 
 ###Golden Age of Piracy
  hint_golden_age_of_piracy: "[GetSituationByKey('golden_age_of_piracy').GetNameWithNoTooltip]"
@@ -586,6 +609,7 @@
  hint_hundred_years_war_hint_text_2: "#T Hành động được đề xuất:#!\n@arrow_bonus_tier_3! Cả [GetCountry('FRA').GetName] và [GetCountry('ENG').GetName] đều có quyền truy cập vào [ShowGenericActionName('request_war_entry')], [ShowGenericActionName('hyw_sign_truce')] và [ShowGenericActionName('request_papal_delegates')]. Đây là những cách độc đáo để thao túng hiện trạng của cuộc xung đột hoặc thậm chí nghiêng cán cân về phía một trong hai quốc gia."
  hint_hundred_years_war_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! Là một bên tham gia vào cuộc xung đột, chúng ta có thể giành được đất đai hoặc các liên minh mạnh mẽ."
  hint_hundred_years_war_hint_text_4: "#T Các hành động được đề xuất như [subject_with_icon|e] của [GetCountry('FRA').GetName]:#!\n@arrow_bonus_tier_3! Sẽ rất khôn ngoan nếu đảm bảo [ShowGenericActionName('demand_autonomy')]. Mỗi [ShowSubjectTypeName('appanage')] có thể yêu cầu một mức độ tự chủ nhất định và được hưởng lợi rất nhiều bằng cách tận dụng tầm quan trọng của mình với tư cách là người bảo vệ vương miện [GetCountry('FRA').GetAdjectiveWithNoTooltip]."
+ hint_hundred_years_war_hint_text_5: "#T Vassal Defection#!\n@hint! Disloyal subjects of either [GetCountry('FRA').GetName] or [GetCountry('ENG').GetName] may abandon their overlord and join the opposing crown, reshaping the war. Defections become much more likely during an active war between the two crowns; in peacetime, only deeply disloyal subjects will switch sides. A subject that shares its overlord's dynasty cannot defect at all, no matter how disloyal it becomes.\n@hint! As the overlord, watch [subject_loyalty_with_icon|e] of subjects without our dynasty closely. Use [ShowGenericActionName('fra_diplomacy_with_subjects')] to shore up wavering vassals, or strengthen loyalty through opinion gifts before war breaks out. As the rival, target subjects ruled by a different dynasty and erode their loyalty over time."
 
  hint_hundred_years_war_diplomatic: "\"Hãy cho chiến tranh một cơ hội!\""
  hint_hundred_years_war_administrative: "\"Các vùng lãnh thổ hải ngoại có thể sẽ chịu thiệt hại về mặt [control_with_icon|e]. Hãy lưu tâm đến [proximity_with_icon|e] của mỗi địa điểm mới chinh phục đối với [capital_with_icon|e] của chúng ta.\""
@@ -652,6 +676,10 @@
  hint_reformation_hint_text_2: "#T Chống lại phe Cải cách:#!\n@arrow_bonus_tier_3!Sau khi bạn đã chọn [ShowPolicyName('jesuits_allowed')], hãy loại bỏ [ShowBuildingTypeName('lutheran_preachers')] và [ShowBuildingTypeName('calvinist_preachers')] [buildings_with_icon|e], việc này sẽ tốn của bạn [stability_with_icon|e]\n@arrow_bonus_tier_3! Sau khi được kích hoạt, hãy xây dựng và duy trì [ShowBuildingTypeName('jesuit_college')] để chống lại sự lan rộng của [ShowReligionName('lutheran')] và [ShowReligionName('calvinist')]"
  hint_reformation_hint_text_3: "#T Tham gia phe Cải cách:#!\n@arrow_bonus_tier_3! Khi một trong những tôn giáo mới lan rộng đến đất nước bạn, hãy đón nhận và cải đạo bằng hành động #V $embrace_the_reformation$#!\n@arrow_bonus_tier_2! Sử dụng @religion_panel! [Link('country_religion', '', '@society_panel! Religion Tab')] để cải đạo sang một tôn giáo mới [religion]"
 
+ hint_reformation_diplomatic: "$hint_advisor_salute_diplomatic$"
+ hint_reformation_administrative: "$hint_advisor_salute_administrative$"
+ hint_reformation_military: "$hint_advisor_salute_military$"
+
 ###Treaty of Tordesillas
  hint_treaty_of_tordesillas: "[GetSituationByKey('treaty_of_tordesillas').GetNameWithNoTooltip]"
  hint_treaty_of_tordesillas_hint_text: "$hint_treaty_of_tordesillas_hint_text_1$\n\n$hint_treaty_of_tordesillas_hint_text_2$"
@@ -688,11 +716,20 @@
  hint_war_of_religions_hint_text_3: "#T Nếu bạn là Lãnh đạo của một Liên minh Tôn giáo:#!\n@arrow_bonus_tier_3! Sử dụng [situation] [action|e] #V $prepare_military_escalation$#! để có được [ShowCasusBelliName('cb_religious_superiority')]\n@hint! Sau khi sử dụng, bạn có thể thực thi [ShowPeaceTreatyTypeName('religious_supremacy')] để thực thi các yêu cầu của phe phái của bạn\n@arrow_bonus_tier_2! Sử dụng [situation] [action] #V $demand_member_removal$#! để loại bỏ các quốc gia nguy hiểm khỏi [international_organization] khác trước khi [war] bùng nổ"
  hint_war_of_religions_hint_text_4: "#T Gợi ý bổ sung:#!\n@hint! Trong suốt [war] của [ShowCasusBelliName('cb_religious_superiority')] [countries] sẽ đạt được [war_exhaustion]\n@hint! Nếu #Y 80%#! trong số tất cả những người tham gia mong muốn [peace_with_icon|e] thì #Y Hiệp ước Hòa bình Westphalia#! sẽ được đạt được thay vào đó\n@hint! Điều này sẽ buộc [war] phải chấm dứt và đạt được hòa bình tôn giáo trong [GetUniqueInternationalOrganization('hre').GetNameWithNoTooltip]"
 
+ hint_war_of_religions_diplomatic: "$hint_advisor_salute_diplomatic$"
+ hint_war_of_religions_administrative: "$hint_advisor_salute_administrative$"
+ hint_war_of_religions_military: "$hint_advisor_salute_military$"
+
 ###Guelphs and Ghibellines
  hint_guelphs_and_ghibellines: "[GetSituationByKey('guelphs_and_ghibellines').GetNameWithNoTooltip]"
  hint_guelphs_and_ghibellines_hint_text: "$hint_guelphs_and_ghibellines_hint_text_1$\n\n$hint_guelphs_and_ghibellines_hint_text_2$"
  hint_guelphs_and_ghibellines_hint_text_1: "Trong [ShowSituationNameWithNoTooltip('guelphs_and_ghibellines')] [situation|e], [international_organizations_with_icon|e] [GetUniqueInternationalOrganization('guelphs_io').GetName] và [GetUniqueInternationalOrganization('ghibellines_io').GetName] cạnh tranh ảnh hưởng tới [region|e] của [ShowRegionName('italy_region')] nhân danh [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle] ([GetUniqueInternationalOrganization('guelphs_io').GetName]) hoặc [GetUniqueInternationalOrganization('hre').GetLeaderTitle] ([GetUniqueInternationalOrganization('ghibellines_io').GetName])."
  hint_guelphs_and_ghibellines_hint_text_2: "#T Nếu bạn là thành viên của một trong hai phe:#!\n@arrow_bonus_tier_3! Ép buộc một [country_with_icon|e] vào phe của bạn với sự trợ giúp của [ShowCasusBelliName('cb_gag_force_country_into_faction')] [casus_belli_with_icon|e]\n@arrow_bonus_tier_2! Hỗ trợ các thành viên trong phe của bạn giữ vững [tax_base_with_icon|e] của họ bằng các mối quan hệ ngoại giao như [alliances_with_icon|e] hoặc [guarantee_with_icon|e]\n@arrow_bonus_tier_2! Tăng [tax_base_with_icon|e] của [country]"
+ hint_guelphs_and_ghibellines_hint_text_3: "#T Potential Situation Outcomes:#!\n@hint! In case of a victory for the [GetUniqueInternationalOrganization('guelphs_io').GetName], all countries within Imperial [ShowRegionName('italy_region')] will be forced to leave the [GetUniqueInternationalOrganization('hre').GetName] and will not allowed to rejoin for 50 years.\nAdditionally, the leader of the [GetUniqueInternationalOrganization('guelphs_io').GetName] will be able to form $ITA_f$ without the requirement to own specific [locations] for 200 years.\n@hint! In case of a victory for the [GetUniqueInternationalOrganization('ghibellines_io').GetName], all countries within Imperial [ShowRegionName('italy_region')] will be forced to join the [GetUniqueInternationalOrganization('hre').GetName].\nAdditionally, the leader of the [GetUniqueInternationalOrganization('ghibellines_io').GetName] will be able to request the Kingdom of Italy Title from the [hre_emperor] at much reduced requirements for 200 years, giving them an upgrade to the kingdom [country_rank|e]."
+
+ hint_guelphs_and_ghibellines_diplomatic: "$hint_advisor_salute_diplomatic$"
+ hint_guelphs_and_ghibellines_administrative: "$hint_advisor_salute_administrative$"
+ hint_guelphs_and_ghibellines_military: "$hint_advisor_salute_military$"
 
 ###Colonial Revolution
  hint_colonial_revolution: "[GetSituationByKey('colonial_revolution').GetNameWithNoTooltip]"
@@ -700,6 +737,10 @@
  hint_colonial_revolution_hint_text_1: "Trong [ShowSituationNameWithNoTooltip('colonial_revolution')] [situation|e], thuộc địa [subjects_with_icon|e] của thế giới đấu tranh giành độc lập chống lại [overlords_with_icon|e]."
  hint_colonial_revolution_text_2: "#T Nếu bạn là một quốc gia thuộc địa: #!\n@arrow_bonus_tier_3! Hãy thành lập một liên bang thuộc địa [international_organization|e]\n@arrow_bonus_tier_2! Sử dụng [situation] [action|e] #V $seek_alliance_with_overlord_rival$#! để nhận sự giúp đỡ từ các quốc gia khác [countries_with_icon|e]\n@arrow_bonus_tier_1! Nếu đã có một liên bang thuộc địa, hãy cân nhắc tham gia."
  hint_colonial_revolution_text_3: "#T Nếu bạn là một [overlord] :#!\n@arrow_bonus_tier_3! Hãy sử dụng [situation] [action] #V $establish_goods_act$#! để kiếm thêm tiền\n@arrow_bonus_tier_2! Hãy cân nhắc sử dụng [situation] [action] #V $give_colony_representation$#! nếu một thuộc địa trở nên bất trung"
+
+ hint_colonial_revolution_diplomatic: "$hint_advisor_salute_diplomatic$"
+ hint_colonial_revolution_administrative: "$hint_advisor_salute_administrative$"
+ hint_colonial_revolution_military: "$hint_advisor_salute_military$"
 
 ###Red Turban Rebellion
  hint_red_turban_rebellions: "[GetSituationByKey('red_turban_rebellions').GetNameWithNoTooltip]"
@@ -827,6 +868,11 @@
  hint_lacks_of_rivals_administrative: "\"Kẻ thù của đối thủ chúng ta nên là bạn bè của chúng ta.\""
  hint_lacks_of_rivals_military: "\"Việc có những đối thủ xứng tầm sẽ mang lại vô số cơ hội cho những ai đủ can đảm để nắm bắt chúng.\""
 
+ hint_has_inadequate_rivals: "Inadequate Rivals"
+ hint_has_inadequate_rivals_hint_text: "$hint_has_inadequate_rivals_hint_text_1$\n\n$hint_has_inadequate_rivals_hint_text_2$"
+ hint_has_inadequate_rivals_hint_text_1: "One or more of our [rivals_with_icon|e] are no longer a [threat_with_icon|e] to us. A [rival] that poses no threat brings us no [prestige_with_icon|e] and instead costs us prestige each month, slowly eroding our standing."
+ hint_has_inadequate_rivals_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_3! Open the [rivals] selection and replace a weak [rival] with a stronger [country_with_icon|e] that genuinely threatens us. A threatening [rival] grants [prestige] and [diplomatic_reputation|e]. Replacing a [rival] costs [political_influence|e].\n@hint! Remember you can right-click the #W Alert#! to discard it."
+
 
  ### Construction missing input
  hint_control: "Sự gần gũi và khả năng kiểm soát"
@@ -844,7 +890,7 @@
  ### Crown Power
  hint_crown_power: "Crown Power"
  hint_crown_power_hint_text: "$hint_crown_power_hint_text_1$\n\n$hint_crown_power_hint_text_2$\n\n$hint_crown_power_hint_text_3$"
- hint_crown_power_hint_text_1: "[crown_power_with_icon|e] của chúng ta thể hiện tầm ảnh hưởng của Chính phủ trong phạm vi biên giới của chúng ta. Là [ShowEstateTypeName('crown_estate')], chúng ta chia sẻ tài nguyên của đất nước với [estates_with_icon|e], những người có lợi ích không phải lúc nào cũng phù hợp với chúng ta. \n\nQuyền lực Hoàng gia cao hơn sẽ giúp việc ban hành [laws_with_icon|e] mới dễ dàng hơn, cải thiện hiệu quả của [cabinet_with_icon|e] và tăng cường sự ủng hộ cơ sở của chúng ta ở [parliament_with_icon|e]. Có lẽ quan trọng hơn, Quyền lực Hoàng gia quyết định mức độ mà Nhà nước chia sẻ lợi nhuận và chi phí của [trade_with_icon|e] và [food_with_icon|e] với [estates]. \n\nQuyền lực Hoàng gia của chúng ta chủ yếu sẽ phụ thuộc vào số tiền [privileges_with_icon|e] được cấp cho [estates] và [control_with_icon|e] của [locations_with_icon|e] đông dân nhất của chúng ta."
+ hint_crown_power_hint_text_1: "[crown_power_with_icon|e] của chúng ta thể hiện tầm ảnh hưởng của Chính phủ trong phạm vi biên giới của chúng ta. Là [ShowEstateTypeName('crown_estate')], chúng ta chia sẻ tài nguyên của đất nước với [estates_with_icon|e], những người có lợi ích không phải lúc nào cũng phù hợp với chúng ta. \n\nQuyền lực Hoàng gia cao hơn sẽ giúp việc ban hành [laws_with_icon|e] mới dễ dàng hơn, cải thiện hiệu quả của [cabinet_with_icon|e] và tăng cường sự ủng hộ cơ sở của chúng ta ở [parliament_with_icon|e]. Có lẽ quan trọng hơn, Quyền lực Hoàng gia quyết định mức độ mà Nhà nước chia sẻ lợi nhuận và chi phí của [trade_with_icon|e] và [food_with_icon|e] với [estates]. \n\nQuyền lực Hoàng gia của chúng ta chủ yếu sẽ phụ thuộc vào số tiền [privileges_with_icon|e] được cấp cho [estates] và [control_with_icon|e] của [locations_with_icon|e] đông dân nhất của chúng ta." 
  hint_crown_power_hint_text_2: "#T Các hành động được đề xuất:#!\n@arrow_bonus_tier_3! Tăng cường kiểm soát trong [locations] của chúng ta bằng cách xây dựng [roads_with_icon|e] từ [capital_with_icon|e]. \n@arrow_bonus_tier_2! Thu hồi [privileges] từ [estates] mạnh nhất của chúng ta khi chúng ta có [stability_with_icon|e] cao, nhưng hãy để mắt đến [estate_satisfaction|e] của họ. Một [estate] tức giận có thể báo hiệu rắc rối trong tương lai.\n@arrow_bonus_tier_1! Tăng cường [Localize(Player.GetGovernment.GetGovernmentType.GetPowerConcept)] với [ShowCabinetActionName('strengthen_government')] [cabinet_action_with_icon|e].\n@arrow_bonus_tier_1! Xây dựng một [ShowBuildingTypeName('royal_court')] hoặc một [ShowBuildingTypeName('sergeantry')] trong [capital]."
  hint_crown_power_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! Ở mức 50% Sức mạnh Vương miện, một nửa chi phí và lợi nhuận cho [trade] và [food] sẽ được chuyển trực tiếp vào [treasury_with_icon|e], trong khi nửa còn lại sẽ được phân bổ cho [estates], theo [estate_power_with_icon|e] tương ứng của họ.\n@hint! Sức mạnh Vương miện thường rất thấp ở giai đoạn đầu của trò chơi, đặc biệt là đối với [countries] lớn hơn.\n@hint! [advances_with_icon|e] trong tương lai sẽ mở khóa thêm [buildings] và các phần thưởng khác cho [crown_power] của bạn."
 
@@ -948,7 +994,7 @@ hint_holland_military: "$hint_advisor_salute_military$"
 
 
 hint_hungary: "Lời khuyên ban đầu dành cho Hungary"
-hint_hungary_hint_text: "[Player.GetLongName] bắt đầu ở vị trí thuận lợi với tư cách là một trong những cường quốc chính trong [region|e]. Chúng ta có một [alliance_with_icon|e] với #W Ba Lan#!, #W Bosnia#! là [subject_with_icon|e] của chúng ta, và #W Croatia#! nằm trong [personal_union_with_icon|e] dưới [ruler_with_icon|e] [Player.GetGovernment.GetRuler.GetName] của chúng ta. Điều đó có nghĩa là chúng ta có thể tập trung vào việc phát triển [country_with_icon|e] của mình mà không phải lo lắng về các mối đe dọa từ bên ngoài... ít nhất là trong thời điểm hiện tại.\n\n@hint! #T Xây dựng [roads] về phía các mỏ của bạn#!\n Có các mỏ [ShowGoodsName('goods_gold')] và [ShowGoodsName('silver')] phong phú ở phía bắc của [capital_icon] [Player.GetCapital.GetName]. Tuy nhiên, chúng chưa được xây dựng đầy đủ và ở [locations] với [control_with_icon|e] thấp. Chúng ta nên tìm cách xây dựng [roads_with_icon|e] từ [Player.GetCapital.GetNameWithNoTooltip] tới những mỏ có giá trị đó, để tăng [proximity_with_icon|e] của chúng ta, và do đó [control] của chúng ta. \n\n@hint! #T Xây dựng các Hội chế tác trang sức xung quanh [capital]#!\n Do nguồn cung dồi dào, giá của [ShowGoodsNameWithNoTooltip('goods_gold')] và [ShowGoodsNameWithNoTooltip('silver')] bên trong [market_icon] [Player.GetCapital.GetMarket.GetName] cực kỳ thấp. Một [ShowBuildingTypeName('jewelry_guild')] sẽ sử dụng [ShowGoodsNameWithNoTooltip('goods_gold')] và [ShowGoodsNameWithNoTooltip('silver')] để sản xuất [ShowGoodsName('jewelry')], một mặt hàng thủ công rất có lợi nhuận, đồng thời tăng thêm giá trị cho các mỏ của chúng ta. \n\n@hint! #T Xây dựng [ShowBuildingTypeName('marketplace')] để xuất khẩu phần dư thừa của bạn #!\n Hệ thống tự động [trade_with_icon|e] sẽ [export_with_icon|e] bất kỳ phần dư thừa nào của [goods_with_icon|e], chẳng hạn như [ShowGoodsNameWithNoTooltip('jewelry')], cho các [markets_with_icon|e] khác, điều này sẽ tạo ra [trade_income_with_icon|e] và giữ cho toàn bộ chuỗi sản xuất có lợi nhuận. \n\n@hint! #T Thu hồi [ShowPolicyName('gold_export_ban')]#!\n Châu Âu thèm muốn [ShowGoodsNameWithNoTooltip('goods_gold')] của chúng ta, và việc xuất khẩu trực tiếp sẽ là một nỗ lực rất có lợi nhuận, nhưng [ShowLawName('precious_metal_distribution_law')] [law_with_icon|e] hiện tại của chúng ta cấm điều đó. Hãy cân nhắc thay đổi [policy] trong [parliament_with_icon|e] tiếp theo.\n\n@hint! #T Lắp đặt một [ShowBuildingTypeName('local_governor')]#!\n Phía đông của [country] chúng ta rất giàu có, nhưng chúng ta lại nắm giữ rất ít [control] quyền kiểm soát tài nguyên của nó. Về lâu dài, chúng ta nên hướng tới việc xây dựng một [ShowLocationRankName('city')] ở đó để đặt một [ShowBuildingTypeName('local_governor')]. Nó sẽ hoạt động như một [capital] thứ cấp, lan tỏa [proximity] đến [locations] gần đó. Hãy nhớ rằng Thống đốc Địa phương chỉ có thể được xây dựng trong một [ShowLocationRankName('city')], chúng rất tốn kém để duy trì và yêu cầu kết nối trực tiếp [road] với [capital] của chúng ta."
+hint_hungary_hint_text: "[Player.GetLongName] bắt đầu ở vị trí thuận lợi với tư cách là một trong những cường quốc chính trong [region|e]. Chúng ta có một [alliance_with_icon|e] với #W Ba Lan#!, #W Bosnia#! là [subject_with_icon|e] của chúng ta, và #W Croatia#! nằm trong [personal_union_with_icon|e] dưới [ruler_with_icon|e] [Player.GetGovernment.GetRuler.GetName] của chúng ta. Điều đó có nghĩa là chúng ta có thể tập trung vào việc phát triển [country_with_icon|e] của mình mà không phải lo lắng về các mối đe dọa từ bên ngoài... ít nhất là trong thời điểm hiện tại.\n\n@hint! #T Xây dựng [roads] về phía các mỏ của bạn#!\n Có các mỏ [ShowGoodsName('goods_gold')] và [ShowGoodsName('silver')] phong phú ở phía bắc của [capital_icon] [Player.GetCapital.GetName]. Tuy nhiên, chúng chưa được xây dựng đầy đủ và ở [locations] với [control_with_icon|e] thấp. Chúng ta nên tìm cách xây dựng [roads_with_icon|e] từ [Player.GetCapital.GetNameWithNoTooltip] tới những mỏ có giá trị đó, để tăng [proximity_with_icon|e] của chúng ta, và do đó [control] của chúng ta. \n\n@hint! #T Xây dựng các Hội chế tác trang sức xung quanh [capital]#!\n Do nguồn cung dồi dào, giá của [ShowGoodsNameWithNoTooltip('goods_gold')] và [ShowGoodsNameWithNoTooltip('silver')] bên trong [market_icon] [Player.GetCapital.GetMarket.GetName] cực kỳ thấp. Một [ShowBuildingTypeName('jewelry_guild')] sẽ sử dụng [ShowGoodsNameWithNoTooltip('goods_gold')] và [ShowGoodsNameWithNoTooltip('silver')] để sản xuất [ShowGoodsName('jewelry')], một mặt hàng thủ công rất có lợi nhuận, đồng thời tăng thêm giá trị cho các mỏ của chúng ta. \n\n@hint! #T Xây dựng [ShowBuildingTypeName('marketplace')] để xuất khẩu phần dư thừa của bạn #!\n Hệ thống tự động [trade_with_icon|e] sẽ [export_with_icon|e] bất kỳ phần dư thừa nào của [goods_with_icon|e], chẳng hạn như [ShowGoodsNameWithNoTooltip('jewelry')], cho các [markets_with_icon|e] khác, điều này sẽ tạo ra [trade_income_with_icon|e] và giữ cho toàn bộ chuỗi sản xuất có lợi nhuận. \n\n@hint! #T Thu hồi [ShowPolicyName('gold_export_ban')]#!\n Châu Âu thèm muốn [ShowGoodsNameWithNoTooltip('goods_gold')] của chúng ta, và việc xuất khẩu trực tiếp sẽ là một nỗ lực rất có lợi nhuận, nhưng [ShowLawName('precious_metal_distribution_law')] [law_with_icon|e] hiện tại của chúng ta cấm điều đó. Hãy cân nhắc thay đổi [policy] trong [parliament_with_icon|e] tiếp theo.\n\n@hint! #T Lắp đặt một [ShowBuildingTypeName('local_governor')]#!\n Phía đông của [country] chúng ta rất giàu có, nhưng chúng ta lại nắm giữ rất ít [control] quyền kiểm soát tài nguyên của nó. Về lâu dài, chúng ta nên hướng tới việc xây dựng một [ShowLocationRankName('city')] ở đó để đặt một [ShowBuildingTypeName('local_governor')]. Nó sẽ hoạt động như một [capital] thứ cấp, lan tỏa [proximity] đến [locations] gần đó. Hãy nhớ rằng Thống đốc Địa phương chỉ có thể được xây dựng trong một [ShowLocationRankName('city')], chúng rất tốn kém để duy trì và yêu cầu kết nối trực tiếp [road] với [capital] của chúng ta." 
 
 hint_hungary_diplomatic: "$hint_advisor_salute_diplomatic$"
 hint_hungary_administrative: "$hint_advisor_salute_administrative$"
@@ -1010,15 +1056,25 @@ hint_eastern_roman_empire_diplomatic: "$hint_advisor_salute_diplomatic$"
 hint_eastern_roman_empire_administrative: "$hint_advisor_salute_administrative$"
 hint_eastern_roman_empire_militrary: "$hint_advisor_salute_military$"
 
-hint_town_rights: "$game_concept_town_rights$"
+hint_town_rights: "$game_concept_town_rights$" 
 hint_town_rights_hint_text: "$hint_town_rights_hint_text_1$\n\n$hint_town_rights_hint_text_3$"
 hint_town_rights_hint_text_1: "$game_concept_town_rights_desc$"
-# hint_town_rights_hint_text_2: "#T Các hành động được đề xuất:#!\n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1!"
+# hint_town_rights_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1! "
 hint_town_rights_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! Một số Quyền lịch sử có thể tích cực, một số có thể tiêu cực. Quyền có thể bị thu hồi, nhưng hãy nhớ rằng việc đó tốn kém [stability_with_icon|e] và khiến người dân địa phương rất tức giận [pops_with_icon|e].\n@hint! Các Quyền chuyên môn hóa đi kèm với [advance_icon][ShowAdvanceName('town_rights_enable')] có thể trở thành động lực mạnh mẽ thúc đẩy hiệu quả hoạt động của các trung tâm đô thị của bạn và có thể được sử dụng để định hình cấu trúc kinh tế của [country] chúng ta về lâu dài.\n@hint! Quyền Năng suất được sử dụng tốt nhất ở những nơi có năng suất cao tự nhiên trong một ngành nhất định. Ví dụ, một [ShowBuildingTypeName('cloth_guild')] sẽ hiệu quả hơn trong việc chuyển đổi [ShowGoodsName('wool')] thành [ShowGoodsName('cloth')] nếu Len được sản xuất ở một trong những [rgo_with_icon|e] [province_with_icon|e] ngành của nó. Đó có thể là ứng cử viên hoàn hảo để cấp [ShowTownRightsName('royal_textile_rights')]."
 
 hint_town_rights_diplomatic: "$hint_advisor_salute_diplomatic$"
 hint_town_rights_administrative: "$hint_advisor_salute_administrative$"
 hint_town_rights_military: "$hint_advisor_salute_military$"
+
+hint_societal_values: "$game_concept_societal_values$"
+hint_societal_values_hint_text: "$hint_societal_values_hint_text_1$\n\n$hint_societal_values_hint_text_2$\n\n$hint_societal_values_hint_text_3$"
+hint_societal_values_hint_text_1: "Our [societal_values_with_icon|e] define the social and political structure of our [country_with_icon|e], the customs of our people and the characteristics of our legal body. Its effects can have a profound impact on how a country is played, notably through the unlocking of bespoke [government_reforms_with_icon|e].\n\nEach Societal Value is an axis with two opposite poles that can reach up to 100. A Country's position on the axis is primarily influenced by [laws|e], [estate_privileges|e], and [cabinet_actions|e], and it drifts slowly over time towards one of the two poles. However, progress towards one pole will stall at a maximum, determined by the total amount of factors pushing it in that direction. The higher a Societal Value, the more factors are needed to push it further."
+hint_societal_values_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_3! Check [societal_values] and their current trend in [Link('societal_values', '', '@government_panel! Government Panel > Values Tab')]. From there, you can also check the [government_reforms] unlocked by each Societal Value by @leftclick! #W Clicking#! on their icon.\n@arrow_bonus_tier_2! The main factors influencing [societal_values] are [laws_with_icon|e] and [estate_privileges_with_icon|e]. Be sure to keep an eye on them.\n@arrow_bonus_tier_1! If you wanted to focus on a specific Societal Value, you can also instruct the [cabinet_with_icon|e] to [ShowCabinetActionName('change_societal_values')]."
+hint_societal_values_hint_text_3: "#T Extra Hints:#!\n@hint! Remember that a Societal Value can only trend towards a maximum of 100 times its current push. For example, a monthly push of #W 0.10#! monthly means the Value will cap at #W 10.00#!.\n@hint! Societal Values also play an important role in [diplomacy|e], as [countries] with affine Societal Values will tend to have a higher [opinion|e] of each other.\n@hint! Some of the most unique [government_reforms] in later [ages|e] require one or more [societal_values]. For instance, [ShowGovernmentReformName('naval_infrastructure_act')] requires a minimum of #W 50#! into [ShowSocietyDirectionName('naval')]."
+
+hint_societal_values_diplomatic: "\"Our neighbors' goodwill is worth more than any treaty. Values they share with us will earn it freely.\""
+hint_societal_values_administrative: "\"A rich nation can outlast any enemy. Values that favor commerce deserve the first consideration.\""
+hint_societal_values_military: "\"Our rivals grow bolder with every passing year. Martial values will keep wolves from our door.\""
 
 
 # TEMPLATE FOR COPY-PASTE ####
@@ -1026,8 +1082,8 @@ hint_town_rights_military: "$hint_advisor_salute_military$"
 # hint_name: "ABC"
 # hint_name_hint_text: "$hint_name_hint_text_1$\n\n$hint_name_hint_text_2$\n\n$hint_name_hint_text_3$"
 # hint_name_hint_text_1: ""
-# hint_name_hint_text_2: "#T Các hành động được đề xuất:#!\n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1!"
-# hint_name_hint_text_3: "#T Gợi ý bổ sung:#!\n@hint! \n@hint! \n@hint!"
+# hint_name_hint_text_2: "#T Recommended Actions:#!\n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1! \n@arrow_bonus_tier_1! "
+# hint_name_hint_text_3: "#T Extra Hints:#!\n@hint! \n@hint! \n@hint! "
 
 # hint_name_diplomatic: "\"ABC\""
 # hint_name_administrative: "\"ABC\""

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_pap_holy_league.1.title: "Liên minh Thánh"
  flavor_pap_holy_league.1.entry: "$flavor_pap_holy_league.1.title$"
  flavor_pap_holy_league.1.desc: "Sự sụp đổ của [ShowLocationName('constantinople')] và sự bành trướng sau đó của [GetCountry('TUR').GetAdjective] vào [ShowRegionName('balkan_region')] đã giáng một đòn tàn khốc vào Cơ Đốc giáo. Kết quả là, nhiều người đã kêu gọi chúng ta hành động để trả đũa. Là người lãnh đạo của [GetUniqueInternationalOrganization('catholic_church').GetName], nhiệm vụ thiêng liêng của chúng ta là tập hợp các cường quốc hàng hải của [ShowRegionName('italy_region')] và Địa Trung Hải về phía mình và phát động một cuộc thập tự chinh để trục xuất những kẻ ngoại đạo khỏi [ShowContinentName('europe')] mãi mãi."

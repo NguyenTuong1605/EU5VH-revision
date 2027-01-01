@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  muslim_flavor.1.title: "$ramadan$"
  muslim_flavor.1.desc: "Sắp đến tháng thứ chín theo lịch của chúng ta và [ShowReligionGroupAdjective('muslim')] những người có đức tin trên toàn thế giới đang chuẩn bị cho một tháng ăn chay. Đây là một trong Năm Trụ Cột của [ShowReligionGroupNameWithNoTooltip('muslim')] và là farḍ (bắt buộc) đối với tất cả [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] nam và nữ trưởng thành không bị bệnh, đi du lịch hoặc mang thai. Từ bình minh đến hoàng hôn, không được ăn, không được uống, không được dùng thuốc lá và không được quan hệ tình dục. Đây là thời gian để suy ngẫm tâm linh, cải thiện bản thân, và gia tăng lòng sùng kính và thờ phượng. Không [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] ai sợ [ROOT.GetCountry.GetReligion.GetGodName] nên bỏ qua $ramadan$."
  muslim_flavor.1.a: "Đã đến lúc nhịn ăn."

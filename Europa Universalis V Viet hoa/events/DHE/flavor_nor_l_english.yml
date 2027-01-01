@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_nor.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_nor.1.entry: "Sigurd Jonsson, chính khách Na Uy"
  flavor_nor.1.desc: "[target_character.GetCulture.GetName] Quý tộc và hiệp sĩ, [target_character.GetName], là một drottsete cũ, một người có thể cai trị đất nước nhân danh [ROOT.GetCountry.GetGovernment.GetRulerTitle], và là nhiếp chính của [ROOT.GetCountry.GetName]. Ông là hậu duệ trực tiếp của gia đình hoàng gia [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cũ và là chỉ huy của Pháo đài Akershus từ năm 1440 đến năm 1445. [target_character.GetNameWithNoTooltip] là một trong những người ủng hộ hàng đầu các chính sách chống [target_country.GetAdjective] ở [ROOT.GetCountry.GetNameWithNoTooltip]."

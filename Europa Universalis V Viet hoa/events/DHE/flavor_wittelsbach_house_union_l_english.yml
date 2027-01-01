@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_wittelsbach_house_union.1.title: "Hiệp ước [ShowLocationNameWithNoTooltip('pavia')]"
  flavor_wittelsbach_house_union.1.entry: "Theo dõi Hiệp ước Pavia"
  flavor_wittelsbach_house_union.1.desc: "Mặc dù hiệp ước triều đại được ký kết năm 1329 tại [ShowLocationName('pavia')] đã ổn định quan hệ triều đại của chúng ta, nhưng vị thế của [target_ruler.GetName] đã được cải thiện kể từ đó và giờ đây chúng ta có thể cố gắng tăng cường quyền lực của mình đối với [target_character.GetName] và [GetCountry('PAL').GetName]. Điều này sẽ khiến chúng ta bị coi là một đồng minh không đáng tin cậy và một nhà lãnh đạo chuyên chế của [GetUniqueInternationalOrganization('hre').GetName]. Tôn trọng hiệp ước sẽ bảo toàn vị thế và danh tiếng ngoại giao của chúng ta và cho phép chúng ta thống nhất các nhánh của Triều đại [target_ruler.GetDynasty.GetName] một cách hòa bình trong tương lai."
@@ -39,3 +39,6 @@
  flavor_wittelsbach_house_union.6.desc: "Sự cân bằng quyền lực mong manh bên trong [GetInternationalOrganization('hre').GetName] đã thay đổi. [bavaria_country.GetName], do một nhánh của triều đại [palatine_ruler.GetDynasty] cai trị, đã bị [palatine_country.GetName] khuất phục. Sự đảo ngược này đặt ra một câu hỏi quan trọng về sự đại diện của triều đại [palatine_ruler.GetDynasty] trong [GetInternationalOrganization('hre').GetName]. Với [bavaria_country.GetName] hiện đang nằm dưới sự kiểm soát của [palatine_country.GetAdjectiveWithNoTooltip], người ta đã quyết định chuyển danh hiệu [ShowSpecialStatusName('elector')] cho [bavaria_country.GetName]."
  flavor_wittelsbach_house_union.6.a: "Hãy để [palatine_country.GetNameWithNoTooltip] chiếm vị trí xứng đáng của nó như một [ShowSpecialStatusName('elector')]."
  flavor_wittelsbach_house_union.6.a.entry: "Hãy để $PAL$ chiếm vị trí xứng đáng của nó như một [ShowSpecialStatusNameWithNoTooltip('elector')]."
+
+ variable_tt_wittelsbach_treaty_pavia_yes: "The Treaty of [ShowLocationName('pavia')] is signed"
+ variable_tt_wittelsbach_treaty_pavia_undecided: "The Treaty of [ShowLocationName('pavia')] has not been signed"

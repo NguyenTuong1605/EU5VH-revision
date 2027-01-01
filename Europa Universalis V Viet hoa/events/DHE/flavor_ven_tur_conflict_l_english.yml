@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ven_tur_conflict.1000.title: "Sự khởi đầu của một cuộc xung đột"
  flavor_ven_tur_conflict.1000.entry: "$flavor_ven_tur_conflict.1000.title$"
  flavor_ven_tur_conflict.1000.desc: "Việc thành phố [ShowLocationName('constantinople')] rơi vào tay [rising_power.GetLongName], dù không gây ra đau buồn gì cho chúng ta, nhưng đã ảnh hưởng nghiêm trọng đến các tuyến đường thương mại của chúng ta vào [ShowAreaName('black_sea_area')|U]. Thuế quan và sự can thiệp thương mại của họ đang khiến nhiều thương nhân của chúng ta tức giận, họ yêu cầu chúng ta phải hành động để bảo vệ họ bằng mọi giá.\n\nChúng ta có thể yêu cầu [rising_power.GetNameWithNoTooltip] chuyển giao một cảng thương mại khác ở Đông Địa Trung Hải cho chúng ta để bù đắp những tổn thất của chúng ta."

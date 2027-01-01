@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_lit.1.title: "Sự xuất hiện của [ShowReligionNameWithNoTooltip('lutheran')]"
  flavor_lit.1.entry: "Sự xuất hiện của Giáo hội Luther"
  flavor_lit.1.desc: "Sự xuất hiện của [ShowReligionName('lutheran')] ở [ShowContinentName('europe')] đã tạo ra những làn sóng lan tỏa khắp mọi cộng đồng [ShowReligionAdjective('catholic')]. Khi những người theo tín ngưỡng mới này bị đàn áp và buộc phải di cư, nhiều người trong số họ đã đến vùng đất của chúng ta nhờ sự giàu có của mình. Những người ưu tú về văn hóa này đã mang đến những ý tưởng mới mẻ cho [GetCountry('LIT').GetLongName], khi chúng ta đang đứng trước ngã ba đường tôn giáo giữa Đông và Tây. \n\n Khi họ định cư khắp các trung tâm đô thị của chúng ta, ngày càng có nhiều áp lực buộc chúng ta phải chấp nhận phong trào của họ và cảm thông với cuộc đấu tranh của họ, với cái giá là vị thế của chúng ta với những người hàng xóm [ShowReligionAdjectiveWithNoTooltip('catholic')] quyền lực. Chỉ có thời gian mới cho biết liệu sự nổi lên của một phong trào tôn giáo mạnh mẽ như vậy có mang lại lợi ích cho chúng ta hay không."
@@ -41,6 +41,7 @@
  flavor_lit.5.b: "[ROOT.GetCountry.GetLongNameWithNoTooltip] không cần hoàng gia nước ngoài."
  flavor_lit.5.b.entry: "Chúng ta không cần hoàng gia nước ngoài."
  lit_should_poland_accept_tt: "Nếu [GetCountry('POL').GetName] chấp nhận lời đề nghị của chúng tôi, chúng tôi có thể hưởng lợi từ việc lan rộng [institutions|e] và sự thịnh vượng."
+ lit_offer_hand_to_poland_tt: "[GetCountry('POL').GetNameWithNoTooltip] will decide how to respond: they may accept, opening the path to a peaceful union, or refuse and gain a [casus_belli|e] to press a claim on our throne"
  flavor_lit.5.historical_info: "Được biết đến chính thức với tên gọi #italicLiên minh Krewo#!, cuộc hôn nhân giữa Đại Công tước Litva Jogaila và Nữ hoàng Jadwiga của Ba Lan là đỉnh điểm của quá trình Công giáo hóa và nỗ lực ngoại giao kéo dài hàng thập kỷ, nhân danh Đại Công tước. Điều này đánh dấu sự kết thúc dứt khoát của bản sắc ngoại giáo của nhà nước Litva."
 
  flavor_lit.6.title: "Sự dao động giữa phương Đông và phương Tây"
@@ -70,6 +71,8 @@
  neighbor_catholics_receive_opinion_tt: "Tất cả các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')] đều có lợi [ShowBiasValue('recently_embraced_catholicism')|+=0] [opinion|e] cho chúng ta"
  enable_conversion_to_catholicism_tt: "Truy cập vào [ShowCabinetActionName('lit_promote_catholicism')] [cabinet_action|e]"
  flavor_lit.8.historical_info: "Lithuania, quốc gia ngoại giáo cuối cùng ở châu Âu, chính thức chấp nhận Cơ Đốc giáo vào cuối thế kỷ 14. Quá trình cải đạo bắt đầu vào năm 1387 khi Đại công tước Jogaila được rửa tội để kết hôn với Hoàng hậu Jadwiga của Ba Lan, củng cố liên minh Ba Lan-Lithuania. Sự kiện này đã khởi đầu sự lan rộng của Công giáo, mặc dù các tập tục ngoại giáo vẫn tồn tại trong một thời gian. Sau đó, Vytautas "Đại đế", anh họ của Jogaila, đã thúc đẩy quá trình Cơ Đốc hóa hơn nữa, đặc biệt là ở Samogitia, thành trì cuối cùng của ngoại giáo. Điều này đánh dấu sự kết thúc của quá trình chuyển đổi từ ngoại giáo sang Cơ Đốc giáo ở châu Âu, mặc dù các tín ngưỡng truyền thống vẫn để lại dấu ấn lâu dài trong văn hóa Lithuania."
+ variable_lit_genuine_conversion_tt: "Our Conversion to Christianity is Genuine"
+ variable_lit_pretending_to_convert_variable_tt: "Our Conversion to Christianity is a Pretense"
 
  flavor_lit.9.title: "[ShowReligionNameWithNoTooltip('catholic')] Bị phản bội"
  flavor_lit.9.entry: "Người Công giáo bị phản bội"
@@ -83,6 +86,7 @@
  flavor_lit.10.b: "Chắc chắn đó là một quyết định đúng đắn."
  target_character3_is_scorned_tt: "Điều này sẽ khiến [target_character3.GetName] rất buồn."
  flavor_lit.10.historical_info: "Trong quá trình Kitô hóa Litva vào cuối thế kỷ 14 và đầu thế kỷ 15, đất nước này suýt nữa đã chấp nhận Chính thống giáo do những động cơ chính trị phức tạp. Đại công tước Gediminas ban đầu cân nhắc việc cải đạo sang Chính thống giáo, chịu ảnh hưởng từ các quốc gia Chính thống giáo láng giềng. Tuy nhiên, nỗ lực cải đạo cuối cùng được thực hiện bởi Jogaila, người phải chịu áp lực từ mẹ mình là người Nga để kết hôn với Sofia, con gái của Hoàng tử Dmitri của Moscow. Cuộc hôn nhân này sẽ đòi hỏi Jogaila phải cải đạo sang Chính thống giáo và thậm chí có thể biến Litva thành lãnh địa của Moscow, một lựa chọn cuối cùng đã bị bác bỏ hoàn toàn."
+ variable_lit_enable_conversion_to_catholicism_variable_tt: "The Path to Catholic Conversion is Open"
 
  flavor_lit.11.title: "Bàn tay của [GetCountry('LIT').GetNameWithNoTooltip]"
  flavor_lit.11.desc.a: "Sau nhiều tuần cân nhắc với [target_character.GetHerHis] [GetCountry('LIT').GetGovernment.GetCourtTitle], [target_character.GetName] đã liên hệ với các nhà ngoại giao của chúng ta với một đề xuất thú vị. Bực bội vì những cuộc xung đột biên giới liên tục và sự cô lập về ngoại giao, [GetCountry('LIT').GetLongName] đã quyết định ôm lấy [ShowReligionName('catholic')] và thậm chí cầu hôn [target_character3.GetShortName] để thống nhất hai gia tộc chúng ta hơn nữa. Sự phát triển như vậy có thể sẽ dẫn đến việc tăng cường ảnh hưởng của chúng ta trong khu vực cốt lõi của họ..."
@@ -323,6 +327,7 @@
  flavor_lit.44.a: "Đã đến lúc phải giải quyết vấn đề tôn giáo này."
  flavor_lit.44.b: "Chúng tôi sẽ không gây hại cho cộng đồng của [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_lit.44.b.entry: "Chúng tôi sẽ không gây hại cho cộng đồng của $LIT$."
+ variable_lit_ressurection_of_romuva_paganism_flag_tt: "The [ShowReligionName('romuva')] Faith is Resurgent"
  lit_unlock_parliament_debate_to_convert_romuva_people_for_the_rest_of_the_situation_tt: "Chúng tôi sẽ mở khóa [ShowParliamentIssueTypeName('lit_measures_against_romuva')] cho phần còn lại của [ShowSituationName('reformation')] [situation|e]"
 
  flavor_lit.45.title: "Luật của [ROOT.GetCountry.GetNameWithNoTooltip]"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  diplomatic_annex.1.title: "Sáp nhập [target.GetNameWithNoTooltip]"
  diplomatic_annex.1.desc: "Việc hợp nhất [target.GetLongName] của chúng tôi đã mất khá nhiều thời gian, nhưng giờ đây khi [target.GetCapital.GetName] đã là một [ROOT.GetCountry.GetAdjective] [target.GetCapital.GetRank.GetNameWithNoTooltip], nó sẽ phát huy hết tiềm năng và giúp quốc gia chúng ta thịnh vượng hơn nữa.\n\nTuy nhiên, có những quốc gia khác không đánh giá cao sự mở rộng lãnh thổ này của chúng ta."
  diplomatic_annex.1.a: "Oderint dum metuant!"

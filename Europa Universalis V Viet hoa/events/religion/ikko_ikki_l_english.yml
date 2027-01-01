@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ikko_ikki.1.title: "$ikko_ikki$ Khởi nghĩa!"
  ikko_ikki.1.desc: "Sự bất mãn với cuộc chiến tranh triền miên đã khiến một nhóm nông dân, nhà sư và tiểu chủ đất, theo giáo phái [target_io.GetName] của [ShowReligionGroupName('buddhist')], công khai lên tiếng và chống lại sự cai trị của [target_character.GetName]. Nếu chúng ta không hành động kiên quyết và nhanh chóng trấn áp nhóm người ô hợp này, tình trạng bất ổn có thể lan rộng và làm mất ổn định đất đai của chúng ta hơn nữa."
  ikko_ikki.1.a: "Đặt chúng vào đúng vị trí!"

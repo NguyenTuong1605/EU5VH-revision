@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  republic_factions.1.title: "Hạn chế của Bang hội đối với [target_goods.GetNameWithNoTooltip]"
  republic_factions.1.desc: "Việc buôn bán [target_goods.GetName] ở [target_location.GetName] đã gây ra xung đột ở [ROOT.GetCountry.GetName]. Các thương nhân muốn tự do mua bán những mặt hàng này tin rằng các phường hội kiểm soát việc sản xuất đã trở nên quá mạnh. Theo họ, giờ đây nó không khác gì một tập đoàn độc quyền gây hại cho nền kinh tế. \n\n Mặt khác, các lãnh đạo phường hội lập luận rằng tổ chức của họ đang làm cho việc sản xuất [target_goods.GetNameWithNoTooltip] hiệu quả hơn. Cho dù chúng ta đứng về phía nào, những người phản đối chính sách của chúng ta có thể sẽ phải chịu thiệt hại, hoặc thậm chí tự phá hoại hoạt động của chính họ để chứng tỏ quan điểm."
  republic_factions.1.a: "Chúng ta phải nỗ lực ban hành luật để làm suy yếu tập đoàn độc quyền này."

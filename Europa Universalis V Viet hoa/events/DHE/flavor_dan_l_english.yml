@@ -1,9 +1,10 @@
-﻿l_english: 
+﻿l_english:
  flavor_dan.1.title: "Cửa hàng Den Anden Manddrukning"
  flavor_dan.1.entry: "$flavor_dan.1.title$"
  flavor_dan.1.desc: "Một trận lũ lụt khủng khiếp đã ập vào bờ biển của chúng ta dọc theo [ShowAreaName('north_sea_area')]! Chúng tôi đã nhận được báo cáo từ người dân địa phương, trong đó có một báo cáo của người giám sát [ShowCultureName('low_franconian')] các dự án cải tạo đất địa phương đặc biệt chi tiết: \n\n#italic 'Vào buổi tối, một cơn bão lớn và thời tiết xấu nổi lên từ phía tây nam trên biển. Gió bắt đầu thổi mạnh đến nỗi chúng tôi không thể ngủ được. Sóng dâng lên đến đê biển và lên mái nhà. Đó là một âm thanh rất đáng sợ.' #!\n\nCơn bão bất ngờ ập vào bờ biển từ [ShowLocationName('ribe')] đến [ShowLocationName('heide')] đã khiến người dân địa phương và vùng nông thôn bị tàn phá và mất hết hy vọng. Một số hòn đảo đã bị cuốn trôi hoàn toàn, không còn gì sót lại."
  flavor_dan.1.a: "Đây chắc chắn là sự trừng phạt của thần thánh!"
  flavor_dan.1.historical_info: "Trận lụt Burchardi xảy ra vào tháng 10 năm 1634 đã tàn phá bờ biển Biển Bắc của Đan Mạch và Schleswig. Do cuộc xung đột đang diễn ra trong Đế chế La Mã Thần thánh giữa người Tin lành và người Công giáo vào thời điểm đó, các đê điều bảo vệ bờ biển phía bắc Frisia đã bị hư hỏng và không thể chống chọi được với những con sóng ập đến. Trận lụt đã gây ra khoảng từ 8000 đến 15000 cái chết và để lại những hậu quả nghiêm trọng lâu dài cho khu vực, dẫn đến việc bỏ hoang đất nông nghiệp và sự biến mất của phương ngữ Nordstrand cổ của tiếng Frisia phía bắc."
+ variable_flood_follow_event_tt: "The Great Drowning has Struck"
 
  flavor_dan.2.title: "[GetCountry('PAP').GetAdjectiveWithNoTooltip] Giấy phép học đại học"
  flavor_dan.2.entry: "Đại học Copenhagen"
@@ -76,6 +77,7 @@
  flavor_dan.12.title: "[target_character.GetNameWithNoTooltip] bắt đầu thuyết giảng"
  flavor_dan.12.entry: "Hans Tausen bắt đầu thuyết giảng ở Đan Mạch"
  flavor_dan.12.desc: "Sau nhiều năm học tập tại các thị trấn như [ShowLocationName('rostock')], [ShowLocationName('wittenberg')], [ShowLocationName('kobenhavn')] và [ShowLocationName('leuven')], [target_character.GetName] đã trở về [ROOT.GetCountry.GetName]. Trong những năm học tập, anh ấy dường như đã có thiện cảm sâu sắc với các nhà Cải cách thời nay và hiện đang bắt đầu truyền bá tư tưởng của [ShowReligionName('lutheran')] ở [ROOT.GetCountry.GetNameWithNoTooltip]. \n\nSự can thiệp của [ROOT.GetCountry.GetFlavorRank] chúng ta là cần thiết nếu chúng ta muốn bảo tồn đức tin [ShowReligionAdjective('catholic')] ở [ROOT.GetCountry.GetLongNameWithNoTooltip], đồng thời sự hỗ trợ của chúng ta sẽ đảm bảo một [ShowReligionAdjectiveWithNoTooltip('lutheran')] vững chắc ở đất nước chúng ta."
+ flavor_dan.12.hans_tausen_alive.tt: "Hans Tausen is alive"
  flavor_dan.12.a: "Hãy ủng hộ những ý tưởng của anh ấy."
  flavor_dan.12.a.tt: "Nhiều [pops|e] sẽ chuyển đổi thành [ShowReligionName('lutheran')]"
  flavor_dan.12.b: "Chúng ta không thể phản bội [ShowReligionNameWithNoTooltip('catholic')]."
@@ -292,6 +294,7 @@
  flavor_dan.44.b: "Chúng ta có thể xây dựng nó với chi phí thấp hơn."
  flavor_dan.44.c: "Chúng ta nên tập trung vào những ưu tiên khác."
  flavor_dan.44.historical_info: "Nhà thờ Chúa Ba Ngôi ở Christianstad, hoàn thành vào đầu thế kỷ 17, là một ví dụ nổi bật về kiến trúc Phục Hưng ở Scandinavia. Được thiết kế bởi kiến trúc sư nổi tiếng Lorenz van Steenwinckel, nhà thờ có mặt tiền tráng lệ và các yếu tố thiết kế tinh xảo, phản ánh tham vọng kiến trúc của thời đại và nâng cao uy tín của thành phố được đặt tên theo vị vua Đan Mạch."
+ variable_dan_can_further_expand_christianstad_tt: "Christianstad may be Expanded Further"
  
  flavor_dan.46.title: "Mở rộng [ShowAdvanceNameWithNoTooltip('dan_royal_life_guards')]"
  flavor_dan.46.entry: "Mở rộng Lực lượng Cận vệ Hoàng gia"
@@ -314,6 +317,7 @@
  flavor_dan.48.b: "Hãy đề nghị anh ta phục vụ [ROOT.GetCountry.GetGovernment.GetCourtTitle] thay vào đó."
  flavor_dan.48.b.entry: "Hãy đề nghị anh ta phục vụ tòa án thay vì vậy."
  flavor_dan.48.historical_info: "Ngài Andrew Sinclair xứ Ravenscraig, được biết đến ở Đan Mạch với tên Anders Sincklar, là một người Scotland đóng vai trò quan trọng trong quân đội Đan Mạch. Ông xuất thân từ dòng dõi quý tộc và trở thành cố vấn riêng của nhà vua Đan Mạch, sứ giả đến Anh, đại tá và người nắm giữ nhiều thái ấp rộng lớn. Sinclair đóng vai trò chủ chốt trong quan hệ ngoại giao giữa Đan Mạch và Anh dưới triều đại của Christian IV."
+ variable_dan_scanian_regiment_events_tt: "The Scanian Regiments are Being Raised"
 
  flavor_dan.49.title: "[target_character.GetNameWithNoTooltip]"
  flavor_dan.49.entry: "Falk Lykke"
@@ -393,7 +397,7 @@
  flavor_dan.59.a: "[ShowLocationNameWithNoTooltip('visby')] là của chúng ta và chiến lợi phẩm rất hậu hĩnh!"
  flavor_dan.59.b: "Thay vào đó, hãy đánh thuế nặng lên họ."
  flavor_dan.59.c: "Hãy để yên như vậy."
- flavor_dan.59.historical_info: "Năm 1361, Vua Valdemar Atterdag xâm lược đảo Gotland như một phần trong nỗ lực củng cố quyền kiểm soát của Đan Mạch đối với khu vực Baltic và kiềm chế ảnh hưởng của Liên minh Hanse. Sau khi chiếm được Visby, thay vì cướp bóc, Valdemar yêu cầu người dân địa phương chất đầy vàng và các vật liệu quý khác lên tàu của ông như một khoản thanh toán cho khu định cư."
+ flavor_dan.59.historical_info: "Năm 1361, Vua Valdemar Atterdag xâm lược đảo Gotland như một phần trong nỗ lực củng cố quyền kiểm soát của Đan Mạch đối với khu vực Baltic và kiềm chế ảnh hưởng của Liên minh Hanse. Sau khi chiếm được Visby, thay vì cướp bóc, Valdemar yêu cầu người dân địa phương chất đầy vàng và các vật liệu quý khác lên tàu của ông như một khoản thanh toán cho khu định cư." 
  
  flavor_dan.60.title: "Vụ đánh chìm hạm đội kho báu"
  flavor_dan.60.entry: "$flavor_dan.60.title$"

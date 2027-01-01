@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  institution_events.1.title: "Yêu cầu về Hợp đồng chư hầu"
  institution_events.1.desc: "Luật lệ của [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã rất đơn giản trong nhiều thế kỷ. Các gia tộc thề trung thành với [ROOT.GetCountry.GetFlavorRank] và đổi lại họ được các chiến binh [ROOT.GetCountry.GetAdjective] bảo vệ.\n\nTuy nhiên, tầng lớp thượng lưu của [feudal_province.GetName] không hài lòng với một liên minh lỏng lẻo như vậy, vì họ thấy các đặc quyền và tài sản của mình không được bảo vệ. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] mong muốn một hợp đồng ràng buộc để củng cố mối quan hệ giữa họ, [target_ruler.GetName] và [ROOT.GetCountry.GetLongNameWithNoTooltip]."
  institution_events.1.a: "Ký hợp đồng chư hầu với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."

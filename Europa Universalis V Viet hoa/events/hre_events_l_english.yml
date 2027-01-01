@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  hre.privilege_revoked.intro_desc: "Vào năm của Chúa chúng ta, [GetCurrentYear], Augustus vĩ đại nhất [target_character.GetName], Hoàng đế La Mã, được Chúa đội vương miện, lại triệu tập Quốc hội của [GetUniqueInternationalOrganization('hre').GetName]."
  hre.100.title: "Quyền hạn bị thu hồi"
  hre.100.desc: "$hre.privilege_revoked.intro_desc$ Nghị viện Đế quốc đã đồng ý với một đề nghị tập trung hóa chính sách đối ngoại và chiến tranh bằng cách yêu cầu tất cả các quốc gia thành viên ký kết từ bỏ quyền tự trị của họ cho [GetUniqueInternationalOrganization('hre').GetLeaderTitle]."
@@ -85,7 +85,7 @@
  hre.910.title: "Một vị hoàng tử trong vòng kìm kẹp của kẻ ngoại đạo"
  hre.910.desc: "[enslaved_hre_member.GetName], một Hoàng tử của [GetUniqueInternationalOrganization('hre').GetName], đã bị [foreign_overlord.GetName] khuất phục — một thế lực ngoại quốc bên ngoài Đế chế và bên ngoài đức tin Cơ đốc giáo.\n\nLà [GetUniqueInternationalOrganization('hre').GetLeaderTitle], bạn có quyền và nghĩa vụ phải thách thức điều này. [GetUniqueInternationalOrganization('hre').GetName] đã sẵn sàng."
  hre.910.a: "Sự sỉ nhục đối với Đế chế này sẽ không thể không bị đáp trả. Hãy tập hợp các hoàng tử lại."
- hre.910.b: "Chúng ta thiếu sức mạnh để thách thức [foreign_overlord.GetName] vào lúc này. Sự thận trọng đòi hỏi sự kiên nhẫn."
+ hre.910.a.tt: "Every [ShowReligionGroupAdjective('christian')] member of the [GetUniqueInternationalOrganization('hre').GetName] gains [ShowBiasValue('antagonism_hre_member_under_infidel_domination')|+=0] [antagonism|e] toward [foreign_overlord.GetName]"
 
  hre.911.title: "Một vị hoàng tử rơi vào tay ngoại quốc"
  hre.911.desc: "[enslaved_hre_member.GetName], một Hoàng tử của [GetUniqueInternationalOrganization('hre').GetName], đã bị buộc phải khuất phục trước [foreign_overlord.GetName], một thế lực thuộc tôn giáo ngoại lai. [GetUniqueInternationalOrganization('hre').GetLeaderTitle] đã được thông báo về sự xúc phạm này đối với Đế chế."
@@ -106,6 +106,11 @@
  hre.15.title: "Kết thúc của [GetInternationalOrganizationType('hre').GetNameWithNoTooltip]"
  hre.15.desc: "Với sự sụp đổ của [old_emperor.GetCapital.GetName], [old_emperor_ruler.GetName] đã phải chấp nhận [old_emperor_ruler.GetHerHis] thất bại cuối cùng dưới tay lực lượng [hre_destroyer.GetAdjective]. Vào năm [GetCurrentYear], [old_emperor.GetGovernment.GetRulerTitle] từng rất danh giá đã ký [old_emperor_ruler.GetHerHis] thoái vị khỏi ngai vàng của [GetInternationalOrganizationType('hre').GetName] và giải phóng tất cả các quốc gia và quan lại của đế chế khỏi lời thề và nghĩa vụ của họ đối với đế chế. \n\n [GetInternationalOrganizationType('hre').GetNameWithNoTooltip] không còn tồn tại nữa và [hre_destroyer_ruler.GetName] sẽ mãi mãi được nhớ đến như kẻ hủy diệt nó."
  hre.15.a: "Một đế chế cuối cùng cũng được an nghỉ sau thời gian dài chờ đợi."
+
+ hre.700.title: "$secularized_electors_law$"
+ hre.700.desc: "The Imperial Diet has convened and agreed upon a monumental change to the legislation of the [GetInternationalOrganizationType('hre').GetName]. From now on, the Electorate of the [GetInternationalOrganizationType('hre').GetNameWithNoTooltip] shall be fully secularized, with no theocratic ruler holding sway over the the election the next Emperor.\n\nThis is an existential threat to our position within the Empire and we will have to decide between two options. We could secularize our country by decree and retain the position of [ShowSpecialStatusName('elector')], now as a prince of the [GetInternationalOrganizationType('hre').GetNameWithNoTooltip], or we could retain our theocratic rule and become a mere [ShowSpecialStatusName('imperial_prelate')]."
+ hre.700.a: "Let us follow the Zeitgeist and reform."
+ hre.700.b: "We refuse to adapt our government!"
 
  hre.800.title: "Lễ đăng quang của Hoàng đế"
  hre.800.desc: "Chúng ta đã lên ngôi vua của [GetInternationalOrganization('hre').GetName]! Cùng với lễ đăng quang, chúng ta cũng đã sở hữu Bảo vật Hoàng gia, biểu tượng cho sự cai trị hợp pháp của chúng ta."

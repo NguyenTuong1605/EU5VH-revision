@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_swe.1.title: "Cải cách tập trung hóa"
  flavor_swe.1.entry: "$flavor_swe.1.title$"
  flavor_swe.1.desc: "Ánh mắt chúng ta hướng về [ShowAreaName('skaneland_area')] và [ShowProvinceDefinitionName('gotland_province')] với lòng thèm khát. Chiếm lấy những vùng đất màu mỡ này sẽ giúp chúng ta kiểm soát chiến lược thương mại ở Biển Baltic và bảo vệ biên giới phía nam dễ bị tổn thương của chúng ta, chưa kể đến việc khẳng định sức mạnh của chúng ta. Có lẽ đã đến lúc chúng ta phải phá bỏ ách thống trị của [ShowCultureName('danish')] và giành lại những gì thuộc về [ROOT.GetCountry.GetName] một cách chính đáng…"
@@ -222,7 +222,7 @@
  
  flavor_swe.30.title: "[target_artist.GetNameWithNoTooltip] Xuất bản #italic $atland_eller_manheim$#!"
  flavor_swe.30.entry: "Olof Rudbeck xuất bản $atland_eller_manheim$"
- flavor_swe.30.desc: "Nhà văn uyên bác [target_artist.GetName] cuối cùng đã hoàn thành công trình cả đời của mình, #italic $atland_eller_manheim$#!, một cuốn lịch sử chi tiết tuyệt vời về nguồn gốc cao quý của [ROOT.GetCountry.GetName] với tư cách là vương quốc Atlantis bị thất lạc. Mặc dù ý tưởng này có vẻ kỳ ảo, nhưng chắc chắn một học giả nổi tiếng như vậy sẽ chỉ tường thuật những câu chuyện lịch sử chân thực nhất, và điều đó giải thích tại sao [ROOT.GetCountry.GetFlavorRank] của chúng ta lại chiếm vị trí cao như vậy trong hệ thống phân cấp các quốc gia. Bất kể tính xác thực của nó, tác phẩm này đã chứng tỏ được sự phổ biến rộng rãi."
+ flavor_swe.30.desc: "Nhà văn uyên bác [target_artist.GetName] cuối cùng đã hoàn thành công trình cả đời của mình, #italic $atland_eller_manheim$#!, một cuốn lịch sử chi tiết tuyệt vời về nguồn gốc cao quý của [ROOT.GetCountry.GetName] với tư cách là vương quốc Atlantis bị thất lạc. Mặc dù ý tưởng này có vẻ kỳ ảo, nhưng chắc chắn một học giả nổi tiếng như vậy sẽ chỉ tường thuật những câu chuyện lịch sử chân thực nhất, và điều đó giải thích tại sao [ROOT.GetCountry.GetFlavorRank] của chúng ta lại chiếm vị trí cao như vậy trong hệ thống phân cấp các quốc gia. Bất kể tính xác thực của nó, tác phẩm này đã chứng tỏ được sự phổ biến rộng rãi." 
  flavor_swe.30.historical_info: "Olof Rudbeck là một nhà thực vật học, kiến trúc sư, nhà sử học, nhà thiên văn học và nhạc sĩ, một học giả đa tài. Trên hết, ông là một người lãng mạn và yêu nước. Tác phẩm vĩ đại nhất của ông là #italic $atland_eller_manheim$#!, một cuốn lịch sử đồ sộ trong đó ông khẳng định rằng Thụy Điển thực chất là Atlantis huyền thoại. Nhờ danh tiếng xuất chúng của Rudbeck và tính chất uyên bác trong diễn ngôn của ông, tác phẩm đồ sộ này đã được đón nhận một cách đáng ngạc nhiên. Giáo sư này khẳng định rằng tất cả các nền văn hóa đều bắt nguồn từ Thụy Điển."
  flavor_swe.30.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_swe.30.a.entry: "$common_string_brilliant$"
@@ -240,14 +240,6 @@
  flavor_swe.32.historical_info: "Nhà thực vật học người Thụy Điển Carolus Linnaeus được coi là cha đẻ của ngành phân loại học hiện đại. Việc xuất bản tác phẩm "Species Plantarum" (Các loài thực vật) của ông vào năm 1753 đã đánh dấu sự khởi đầu của một kỷ nguyên phân loại và khám phá. Bản thân Linnaeus chủ yếu hoạt động ở Thụy Điển, hăng hái lập danh mục hệ thực vật của Bắc Âu, nhưng các học trò của ông được cử đi khắp thế giới. Daniel Solander thậm chí còn tháp tùng thuyền trưởng James Cook trong chuyến hành trình vòng quanh thế giới đầu tiên nổi tiếng của ông."
  flavor_swe.32.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_swe.32.a.entry: "$common_string_brilliant$"
- 
- flavor_swe.33.title: "Đánh giá lại chủ nghĩa chuyên chế"
- flavor_swe.33.entry: "$flavor_swe.33.title$"
- flavor_swe.33.desc: "[ROOT.GetCountry.GetName|U] đang trên bờ vực sụp đổ. Chính quyền hiện tại [ROOT.GetCountry.GetGovernment.GetActiveRegentTitle] có số người phản đối ngang bằng với số người ủng hộ, với các nhóm xuất hiện mỗi ngày để ủng hộ các ứng cử viên đối thủ. Đã có quá nhiều sự can thiệp của nước ngoài vào [ROOT.GetCountry.GetAdjectiveWithNoTooltip] quyền cai trị đến nỗi chúng ta cảm thấy mình giống một quốc gia bù nhìn hơn là một quốc gia vĩ đại, và người dân thuộc mọi tầng lớp công khai bất bình trước gánh nặng áp đảo của chế độ cai trị tuyệt đối. \n\nViệc duy trì quyền kiểm soát hoàn toàn có thể là một sai lầm chết người của [ROOT.GetCountry.GetGovernment.GetActiveRegentTitle]. Chúng ta phải chuẩn bị cho sự phản đối dữ dội đối với bất kỳ lựa chọn nào chúng ta đưa ra."
- flavor_swe.33.historical_info: "Cái chết của Charles XII, người không có con, đã để lại em gái ông, Ulrika Eleonora, trên ngôi vị Nữ hoàng. Vị Thủ tướng kiên định theo chủ nghĩa nghị viện, Arvid Horn, ngay lập tức nắm bắt cơ hội này để lật đổ chế độ chuyên chế và củng cố quyền lực của Quốc hội. Mặc dù khuynh hướng dân chủ của ông có phần đáng khen ngợi, nhưng hành động của ông đã hoàn toàn làm mất ổn định Thụy Điển và biến quốc gia này thành con rối của các thế lực nước ngoài trong 50 năm tiếp theo. Cái gọi là "Thời đại Tự do" này cũng chứng kiến giới quý tộc giành lại được một phần vị thế đã mất. Tuy nhiên, nữ hoàng trẻ tuổi không thấy có lựa chọn nào khác rõ ràng mà không làm phật lòng người dân vốn đã mệt mỏi vì chiến tranh."
- flavor_swe.33.a: "Hãy từ bỏ chủ nghĩa chuyên chế."
- swe_age_of_freedom_always: "Đây là một cuộc cải cách đã được ấn định và không thể bị hủy bỏ theo ý muốn."
- flavor_swe.33.b: "Hãy giữ chặt dây cương..."
  
  flavor_swe.34.title: "Cải cách thương mại của vùng Hats"
  flavor_swe.34.entry: "$flavor_swe.34.title$"
@@ -311,6 +303,7 @@
  flavor_swe.42.entry: "Mikael Agricola, Cha đẻ của ngành công nghiệp Phần Lan"
  flavor_swe.42.desc: "Với việc chúng ta đón nhận Cải cách, đã đến lúc dịch Kinh Thánh sang ngôn ngữ [ShowDialectName('finnish_dialect')] nữa. Điều này sẽ mang lại lợi ích to lớn trong việc tạo ra một nền văn hóa [ShowCultureName('finnish')] thống nhất trong đất nước chúng ta. \n\n 'Hãy học ngay bây giờ, hỡi người già và người trẻ, những người có tấm lòng tươi mới, các điều răn của Đức Chúa Trời và tâm trí, để các ngươi biết ngôn ngữ [ShowDialectNameWithNoTooltip('finnish_dialect')].'"
  flavor_swe.42.historical_info: "Mikael Agricola sinh ra ở Nyland và học ở Vyborg trước khi trở thành Giám mục của Åbo. Ông được ghi nhận là Cha đẻ của ngôn ngữ Phần Lan viết, đã viết cuốn sách đầu tiên, một bảng chữ cái và sách Giáo lý, và một cuốn sách cầu nguyện trước khi dịch Tân Ước sang tiếng Phần Lan."
+ flavor_swe.42.agricola_alive.tt: "Mikael Agricola is alive"
  flavor_swe.42.a: "Bắt đầu in #italic Abckiria#!."
  flavor_swe.42.tt: "[ShowCultureName('tavastian')], [ShowCultureName('savonian')] và [ShowCultureName('kvens')] giờ sẽ tự coi mình là [ShowCultureName('finnish')]."
  flavor_swe.42.b: "Điều này không liên quan gì đến chúng tôi."
@@ -346,9 +339,9 @@
  flavor_swe.47.entry: "$flavor_swe.47.title$"
  flavor_swe.47.desc: "[ROOT.GetCountry.GetGovernment.GetRuler.GetName] từ lâu đã có xung đột với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], và họ đã chán ngấy sự cai trị của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer]. Họ sẵn sàng ủng hộ anh trai của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer], [pretender.GetName], để trở thành [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của [#7# vĩ đại]."
  flavor_swe.47.historical_info: "Erik XIV của Thụy Điển, một vị vua đầy tham vọng và trí tuệ, đã trở thành nạn nhân của chính sự hoang tưởng và hành vi thất thường của mình. Ban đầu được ca ngợi vì những cải cách và nỗ lực củng cố chế độ quân chủ Thụy Điển, những năm cuối đời của ông lại bị đánh dấu bởi sự nghi ngờ và bạo lực. Vụ thảm sát Sture năm 1567, khi ông ra lệnh giết hại các quý tộc nổi tiếng, đã khiến triều đình quay lưng lại với ông. Những cáo buộc về sự bất ổn tâm thần và sự mất lòng tin trong giới quý tộc và người thân cuối cùng đã dẫn đến việc ông bị phế truất vào năm 1568, do chính các anh em ruột của ông gây ra. Erik đã trải qua phần đời còn lại trong cảnh giam cầm, một lời nhắc nhở bi thảm về việc quyền lực không được kiểm soát có thể hủy hoại người nắm giữ nó như thế nào."
- flavor_swe.47.a: "[ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer|U] anh trai sẽ tốt hơn."
- flavor_swe.47.a.entry: "Anh trai cậu ấy sẽ khỏe hơn."
- flavor_swe.47.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetHeShe|U] là [ROOT.GetCountry.GetGovernment.GetRulerTitle]!"
+ flavor_swe.47.a: "[ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer|U] anh trai sẽ tốt hơn." 
+ flavor_swe.47.a.entry: "Anh trai cậu ấy sẽ khỏe hơn." 
+ flavor_swe.47.b: "[ROOT.GetCountry.GetGovernment.GetRuler.GetHeShe|U] là [ROOT.GetCountry.GetGovernment.GetRulerTitle]!" 
  flavor_swe.47.b.entry: "Ông ta là người cai trị!"
 
  flavor_swe.48.title: "Việc phong thánh cho [birgitta_scope_for_ui.GetNameWithNoTooltip]"
@@ -373,13 +366,13 @@
  flavor_swe.50.a: "#italic Tänka fritt är stort men tänka rätt är större!#!"
  flavor_swe.50.b: "Giáo dục không phải là ưu tiên hàng đầu."
 
- flavor_swe.51.title: "[target_artist.GetNameWithNoTooltip]"
+ flavor_swe.51.title: "[target_artist.GetNameWithNoTooltip]" 
  flavor_swe.51.entry: "Carl Michael Bellman"
  flavor_swe.51.desc: "Một giọng ca mới đã xuất hiện trong đời sống văn hóa của quốc gia chúng ta. [target_artist.GetName], một nhà thơ và nhạc sĩ tài năng, đã chinh phục khán giả bằng những bài hát dí dỏm, u sầu và chân thành, miêu tả cuộc sống của cả [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')]. Các tác phẩm của ông, pha trộn giữa hài hước và nỗi buồn, đã trở nên phổ biến rộng rãi trong các quán rượu và cung điện hoàng gia. Khi danh tiếng của ông lan rộng, chúng ta phải quyết định làm thế nào để đón nhận tài năng nghệ thuật đang lên này."
  flavor_swe.51.historical_info: "Carl Michael Bellman là một nhà thơ, nhạc sĩ và nhà soạn nhạc người Thụy Điển thế kỷ 18, nổi tiếng nhất với những miêu tả sống động và thường hài hước về cuộc sống ở Stockholm. Các tác phẩm của ông, đặc biệt là "Những bức thư của Fredman" và "Những bài hát của Fredman", pha trộn giữa châm biếm, u sầu và niềm vui, nắm bắt cuộc sống thường nhật của cả thường dân và quý tộc. Được tôn vinh là thi sĩ quốc gia của Thụy Điển, ảnh hưởng của Bellman đối với âm nhạc và văn học Thụy Điển vẫn còn sâu sắc cho đến ngày nay."
  flavor_swe.51.a: "#italic Nâng chén rượu đầy tràn lên môi!#!"
  
- flavor_swe.52.title: "#italic Systema Naturae#!"
+ flavor_swe.52.title: "#italic Systema Naturae#!" 
  flavor_swe.52.entry: "$flavor_swe.52.title$"
  flavor_swe.52.desc: "Một nhà thực vật học [ShowCultureName('swedish')] đã nghĩ ra một hệ thống mới thông minh để phân loại các dạng sống khác nhau. Hệ thống này, được gọi là 'danh pháp nhị thức', sử dụng sự kết hợp giữa [ShowLanguageName('latin_language')] và thuật ngữ cổ [ShowLanguageName('greek_language')] để phân loại thực vật và động vật các loại thành các danh mục gọn gàng. Vì đội thám hiểm của chúng ta thường xuyên mang về những loại thảo mộc và sinh vật mới mà chúng ta chưa từng gặp trước đây, hệ thống mới này giúp việc phân loại và hiểu những khám phá bí ẩn này trở nên dễ dàng hơn."
  flavor_swe.52.historical_info: "Carl von Linné, hay còn gọi là Linnaeus, là một nhà thực vật học, bác sĩ và động vật học người Thụy Điển thế kỷ 18, người đã phát triển hệ thống phân loại sinh học hiện đại. Tác phẩm Systema Naturae của ông đã giới thiệu hệ thống danh pháp nhị thức, một phương pháp vẫn được sử dụng cho đến ngày nay để đặt tên và phân loại các sinh vật sống. Thông qua những chuyến đi và nghiên cứu sâu rộng, ông đã nâng cao danh tiếng của Thụy Điển trong giới khoa học và đặt nền móng cho ngành phân loại học hiện đại."
@@ -387,7 +380,7 @@
  flavor_swe.52.b: "Điều này không làm chúng tôi quan tâm."
 
  
- flavor_swe.53.title: "Các Luật của [target_character.GetNameWithNoTooltip]"
+ flavor_swe.53.title: "Các Luật của [target_character.GetNameWithNoTooltip]" 
  flavor_swe.53.entry: "Landslag của Magnus Eriksson"
  flavor_swe.53.desc: "Trong nỗ lực thống nhất và hiện đại hóa khuôn khổ pháp lý của xã hội chúng ta, [target_character.GetName] đã ban hành một bộ luật toàn diện được gọi là Luật Quốc gia của [target_character.GetShortNameWithNoTooltip]. Luật này thay thế các luật tỉnh cũ bằng một hệ thống pháp luật tiêu chuẩn hóa, củng cố quyền lực của [ROOT.GetCountry.GetGovernment.GetAdjective] và thúc đẩy sự công bằng trên toàn quốc. Tuy nhiên, trong khi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] hoan nghênh sự rõ ràng về pháp luật, một số lãnh chúa địa phương lại phản đối sự xói mòn các đặc quyền địa phương. Chúng ta sẽ thực hiện cải cách pháp luật này như thế nào?"
  flavor_swe.53.historical_info: "Bộ luật "Landslag" của Magnus Eriksson, được ban hành năm 1341, là nỗ lực đầu tiên của Thụy Điển nhằm thống nhất hệ thống pháp luật bằng cách thay thế các luật lệ địa phương cũ bằng một bộ luật tiêu chuẩn hóa. Nó củng cố quyền lực hoàng gia, thúc đẩy các hoạt động xét xử công bằng hơn và cải thiện tính nhất quán pháp lý trên toàn vương quốc. Mặc dù đã hiện đại hóa nền quản trị, nó vẫn vấp phải sự phản kháng từ các lãnh chúa địa phương, những người không muốn từ bỏ các đặc quyền truyền thống của họ."
@@ -395,14 +388,14 @@
  flavor_swe.53.b: "Hãy giữ cho [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] luôn vui vẻ!"
  flavor_swe.53.b.entry: "Hãy giữ cho $nobles_estate$ luôn vui vẻ!"
  
- flavor_swe.54.title: "Vụ ám sát [target_character.GetNameWithNoTooltip]"
+ flavor_swe.54.title: "Vụ ám sát [target_character.GetNameWithNoTooltip]" 
  flavor_swe.54.entry: "Anckarström ám sát Gustav III"
  flavor_swe.54.desc: "Tại một buổi dạ hội hóa trang hoành tráng, [target_character.GetName] của chúng ta đã bị trúng đạn của một kẻ ám sát. [target_character.GetNameWithNoTooltip], nổi tiếng với [target_character.GetHisHer] những cải cách khai sáng và sự cai trị mạnh mẽ, đã tạo ra nhiều kẻ thù trong số [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] do [target_character.GetHisHer] sự tập trung quyền lực. Âm mưu chống lại [target_character.GetHimHer], do các thành viên bất mãn của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] cầm đầu, giờ đã thành hiện thực, đẩy [ROOT.GetCountry.GetFlavorRank] vào tình trạng bất ổn chính trị. Chúng ta sẽ ứng phó với cuộc khủng hoảng này như thế nào?"
  flavor_swe.54.historical_info: "Vụ ám sát Gustav III diễn ra vào ngày 16 tháng 3 năm 1792, trong một buổi dạ hội hóa trang ở Stockholm, nơi ông bị bắn bởi Jacob Johan Anckarström, một quý tộc bất mãn có liên quan đến một âm mưu rộng lớn hơn chống lại nhà vua. Gustav III, nổi tiếng với chủ nghĩa chuyên chế khai sáng và tập trung quyền lực, đã tạo ra nhiều kẻ thù trong giới quý tộc, những người bất mãn với các cải cách của ông. Mặc dù sống sót sau cuộc tấn công ban đầu, ông đã qua đời vì vết thương hai tuần sau đó, dẫn đến sự hỗn loạn chính trị và sự thay đổi trong chính quyền Thụy Điển."
  flavor_swe.54.a: "Hãy trừng trị nghiêm khắc những kẻ âm mưu!"
  flavor_swe.54.b: "Hứa hẹn cải cách."
 
- flavor_swe.55.title: "[GetCountry('HSA').GetAdjectiveWithNoTooltip] Nắm bắt [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Thương mại"
+ flavor_swe.55.title: "[GetCountry('HSA').GetAdjectiveWithNoTooltip] Nắm bắt [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Thương mại" 
  flavor_swe.55.entry: "$HSA_ADJ$ Nắm bắt $SWE_ADJ$ Thương mại"
  flavor_swe.55.desc: "Sự thống trị của [GetCountry('HSA').GetLongName] từng mang lại sự ổn định kinh tế, nhưng giờ đây lại gây ra bất hòa ở các thị trấn và cảng của [ROOT.GetCountry.GetName]. Đã đến lúc phải quyết định ai sẽ định hình tương lai thương mại của chúng ta: các thương nhân nước ngoài, người bản địa [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], hay sự cân bằng giữa cả hai."
  flavor_swe.55.historical_info: "Liên minh Hanseatic có sự hiện diện ở Visby, Stockholm và Kalmar, kiểm soát phần lớn hoạt động thương mại. Vua Eric của Pomerania, người trị vì Thụy Điển từ năm 1396 đến năm 1434, đã cố gắng hạn chế ảnh hưởng của họ."
@@ -421,7 +414,7 @@
  flavor_swe.56.b: "Thời gian sẽ chứng minh điều này là đúng đắn!"
  STATIC_MODIFIER_NAME_silver_based_coinage: "Tiền xu làm từ bạc"
  
- flavor_swe.57.title: "Người dân rừng xanh"
+ flavor_swe.57.title: "Người dân rừng xanh" 
  flavor_swe.57.entry: "$flavor_swe.57.title$"
  flavor_swe.57.desc: "Đối mặt với áp lực dân số và sức hút của cơ hội, một lượng lớn cư dân rừng từ [ShowAreaName('finland_area')] đã bắt đầu định cư tại các vùng rừng của [ROOT.GetCountry.GetName] chính thống. Nổi tiếng với chuyên môn về nông nghiệp đốt nương làm rẫy, những người định cư [ShowCultureName('finnish')] này mang đến cả những kỹ năng quý giá và những phong tục lạ lẫm cho vùng đất của chúng ta. Trong khi một số người hoan nghênh bản chất cần cù của họ, những người khác lại coi họ là những kẻ ngoại lai làm xáo trộn lối sống truyền thống. [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] phải quyết định cách xử lý cuộc di cư ngày càng tăng này."
  flavor_swe.57.historical_info: "Cả vua Charles IX và vua Gustavus Adolphus đều tích cực khuyến khích việc di cư của người Phần Lan sống trong rừng vào vương quốc của họ. Đây không phải là một sự kiện ngẫu nhiên; mà là một chính sách có chủ đích nhằm thiết lập các khu định cư ở các vùng lãnh thổ phía bắc, phía đông và phía tây dân cư thưa thớt, từ đó phát triển các vùng ngoại vi này."
@@ -429,14 +422,14 @@
  flavor_swe.57.b: "Việc này phải được ngăn chặn!"
  STATIC_MODIFIER_NAME_slash_and_burn_foresting: "Lâm nghiệp đốt nương làm rẫy"
 
- flavor_swe.58.title: "Có thể xảy ra vi phạm bản quyền"
+ flavor_swe.58.title: "Có thể xảy ra vi phạm bản quyền" 
  flavor_swe.58.entry: "$flavor_swe.58.title$"
  flavor_swe.58.desc: "Những thủy thủ chuyên nghiệp dũng cảm đang xin phép [ROOT.GetCountry.GetGovernment.GetAdjective] để tấn công tàu của kẻ thù. Hoạt động từ cảng [ShowLocationName('utlandet')], họ có thể dẫn tàu của mình quấy rối tàu thuyền của kẻ thù ở Biển Baltic và Biển Bắc. Các hoạt động thành công có thể làm đầy kho bạc [ROOT.GetCountry.GetGovernment.GetAdjective] và gieo rắc nỗi sợ hãi cho kẻ thù, nhưng các phương pháp được đề xuất làm mờ ranh giới giữa tính hợp pháp và sự vô pháp..."
  flavor_swe.58.historical_info: "Lars Gathenhielm, thường được biết đến với biệt danh Lasse i Gatan, là một cướp biển Thụy Điển hoạt động trong Chiến tranh Bắc Âu vĩ đại, dưới sự ủy nhiệm của hoàng gia Gothenburg. Mặc dù chính thức nhắm mục tiêu vào tàu địch, đặc biệt là tàu buôn Đan Mạch, nhưng hành động của ông thường nghiêng về cướp biển. Được một số người ca ngợi như một anh hùng dân tộc và bị những người khác khinh miệt như một tên cướp biển khét tiếng, ông đã trở thành một nhân vật huyền thoại trong lịch sử hải quân Thụy Điển."
  flavor_swe.58.a: "Cấp Giấy phép cướp biển."
  flavor_swe.58.b: "Điều này thật thấp hèn!"
 
- flavor_swe.59.title: "#italic Sau đó là Swänska Argus#!"
+ flavor_swe.59.title: "#italic Sau đó là Swänska Argus#!" 
  flavor_swe.59.entry: "$flavor_swe.59.title$"
  flavor_swe.59.desc: "Ở trung tâm [ShowLocationName('stockholm')], một tờ báo tuần mới có tên #italic Then Swänska Argus#! đang ngày càng được ưa chuộng. Với sự dí dỏm và rõ ràng, ấn phẩm này phê phán những truyền thống lỗi thời và đề cao tư duy lý tính, sự ôn hòa và ngôn ngữ bản địa [ROOT.GetCountry.GetCulture.GetDialect.GetName]. Ảnh hưởng của nó lan rộng, truyền cảm hứng cho các nhà cải cách và các nhà ngôn ngữ học đồng thời khéo léo định hình tương lai của vương quốc. Liệu chúng ta có nên ủng hộ tiếng nói mạnh mẽ của sự tiến bộ này?"
  flavor_swe.59.historical_info: "Được xuất bản năm 1732 bởi Olof von Dalin, #italic Then Swänska Argus#! đánh dấu một bước ngoặt trong lịch sử văn học Thụy Điển. Được viết bằng một phong cách sống động và dễ hiểu, nó đề cao lý tưởng Khai sáng và giúp hiện đại hóa ngôn ngữ Thụy Điển. Ấn phẩm này nhanh chóng trở thành một ngọn hải đăng văn hóa, định hình dư luận và ảnh hưởng đến nhiều thế hệ nhà tư tưởng Thụy Điển."
@@ -444,11 +437,17 @@
  flavor_swe.59.a.entry: "Hãy ủng hộ tầm nhìn này cho một cộng đồng hiện đại!"
  flavor_swe.59.b: "Chúng ta cần kiểm duyệt báo chí!"
 
+ flavor_swe.60.title: "Sveriges Riksbank"
+ flavor_swe.60.entry: "$flavor_swe.60.title$"
+ flavor_swe.60.desc: "The lessons of recent years have shown us the dangers of unregulated private banking. Following the collapse of earlier attempts to establish a stable monetary system, the time has come to found a proper state bank for [ROOT.GetCountry.GetName]. A national bank under the supervision of the Riksdag would provide a reliable currency and secure the financial foundation of our [ROOT.GetCountry.GetFlavorRank]."
+ flavor_swe.60.historical_info: "Founded in 1668, #italic Sveriges Riksbank#! is the world's oldest central bank still in operation. Its origins lie in the collapse of #italic Stockholms Banco#! in 1664, which had issued more banknotes than it could cover — triggering the first documented hyperinflation in European history. The Riksbank was established under parliamentary oversight to prevent such disasters, making it a pioneer in central banking."
+ flavor_swe.60.a: "The Riksdag shall be its guardian."
+ flavor_swe.60.b: "We do not need it"
 
 
 
  
- #flavor_swe.XXX.title: ""
+ #flavor_swe.XXX.title: "" 
  #flavor_swe.XXX.desc: ""
  #flavor_swe.XXX.historical_info: ""
  #flavor_swe.XXX.a: ""

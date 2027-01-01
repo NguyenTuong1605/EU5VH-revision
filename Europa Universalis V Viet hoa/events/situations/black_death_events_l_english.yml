@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  black_death.1.title: "[ShowSituationNameWithNoTooltip('black_death')] trong [GetDisease('bubonic_plague').GetOrigin.GetNameWithNoTooltip]"
  black_death.1.desc: "Chúng tôi nhận được tin tức đáng lo ngại từ [GetDisease('bubonic_plague').GetOrigin.GetName], như chúng tôi vừa nhận được báo cáo sau đây từ đó.\n\nThan ôi! tàu của chúng tôi vào cảng, nhưng trong số một nghìn thủy thủ chỉ có mười người sống sót. Chúng tôi về đến nhà; họ hàng và hàng xóm của chúng tôi từ khắp nơi đến thăm chúng tôi. Khốn khổ thay cho chúng tôi vì chúng tôi đã gieo rắc cái chết cho họ! Trong khi chúng tôi nói chuyện với họ, trong khi họ ôm hôn chúng tôi, chúng tôi đã phát tán chất độc từ môi mình. Trở về nhà, họ lại nhanh chóng lây nhiễm cho cả gia đình, những người này sau ba ngày đều gục ngã và được chôn cất trong một ngôi mộ chung. Các linh mục và bác sĩ đến thăm người bệnh trở về nhà trong tình trạng ốm yếu, và chẳng mấy chốc cũng nằm trong số những người đã chết. Ôi cái chết! Cái chết tàn nhẫn, cay đắng, vô đạo đức! Nó phá vỡ mối dây tình cảm và chia cắt cha mẹ, anh chị em, vợ chồng. Than khóc cho nỗi khốn khổ của mình, chúng tôi sợ phải bỏ chạy, nhưng chúng tôi không dám ở lại."
  black_death.1.a: "Chuột!"
@@ -52,6 +52,7 @@
  black_death.1003.desc: "[target_portrait_character.GetName] đã che giấu các triệu chứng trong một thời gian. Nhưng than ôi, trên giường bệnh, rõ ràng là họ cũng đã mắc phải căn bệnh khủng khiếp này, căn bệnh đang ám ảnh [ROOT.GetCountry.GetFlavorRank].\n\n Giờ đây không thể làm gì nhiều cho [target_portrait_character.GetHerHim] nữa, chỉ có bóng tối đang chờ đợi, cho [target_portrait_character.GetHerHim] và cho chúng ta."
  black_death.1003.a: "Hãy yên nghỉ..."
  black_death.1003.b: "Hãy tập hợp tất cả các bác sĩ trong thủ đô lại!"
+ black_death.1003.c: "There is nothing we can do..."
 
  black_death.1004.t: "Cái chết khủng khiếp"
  black_death.1004.desc: "Dân làng từ khắp nơi [target_location.GetName] đã bắt đầu tổ chức các nỗ lực để bịt kín các lỗ hổng trên mặt đất, nơi phát sinh khí độc dịch bệnh, bịt kín một cách có hệ thống các khe hở lớn nhỏ trên khắp vùng đất của họ.\n\nDân làng chắc chắn rằng điều này sẽ khắc phục được vấn đề, nhưng các chuyên gia ở [ROOT.GetCountry.GetCapital.GetName] cảnh báo rằng điều này chỉ làm tổn hại đến chất lượng đất của khu vực."

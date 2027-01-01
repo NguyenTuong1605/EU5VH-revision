@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 flavor_pue.101.title: "Những con đường Chaco"
  flavor_pue.101.entry: "$flavor_pue.101.title$"
@@ -28,6 +28,7 @@ flavor_pue.105.title: "Tái định cư của [ShowLocationNameWithNoTooltip('ts
 flavor_pue.105.desc: "Sau khi đến tái định cư [ShowLocationName('tse_bitai')], [our_ruler.GetName] cùng với các thành viên của các khu định cư [ShowCultureGroupName('puebloan_group')] thuộc [ROOT.GetCountry.GetName] đã tranh luận về việc chỉ định nơi này làm thủ đô chính mới. Mặc dù [ROOT.GetCountry.GetCapital.GetName] từ lâu đã phục vụ bộ tộc chúng ta kể từ khi tổ tiên chúng ta di cư khỏi [ShowLocationNameWithNoTooltip('tse_bitai')], nhưng sự trở lại gần đây của chúng ta đã làm dấy lên cuộc tranh luận về việc liệu nơi này có nên một lần nữa đóng vai trò là khu định cư chính cho người dân của chúng ta hay không. Mặc dù việc tái định cư [ShowLocationNameWithNoTooltip('tse_bitai')] vẫn đang diễn ra sôi nổi, nhưng vẫn còn những nỗi lo sợ cũ rằng những trận hạn hán khắc nghiệt đã buộc tổ tiên chúng ta phải bỏ chạy có thể tái diễn và gây ra một sự sụp đổ khác."
 flavor_pue.105.a: "Nơi này sẽ lại trở thành chỗ ngồi của chúng ta."
 flavor_pue.105.b: "Sẽ tốt hơn nếu [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] vẫn là nơi đặt trụ sở của [ROOT.GetCountry.GetNameWithNoTooltip]."
+ variable_pue_mesa_verde_returned_tt: "Mesa Verde has been Resettled"
 
 flavor_pue.106.title: "Đoàn tụ [ShowCultureGroupNameWithNoTooltip('puebloan_group')]"
  flavor_pue.106.entry: "Đoàn tụ người Pueblo"

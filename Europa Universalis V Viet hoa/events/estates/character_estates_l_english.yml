@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  character_estates.1.title: "[target_character.GetNameWithNoTooltip] Mất hết tài sản"
  character_estates.1.desc: "Sau một loạt các khoản đầu tư thua lỗ, [target_character.GetName] đã trở nên trắng tay. Là một thành viên của tòa án chúng tôi, [target_character.GetHeShe] đã gửi cho chúng tôi một lời cầu xin tuyệt vọng rằng chúng tôi hãy hỗ trợ tài chính cho [target_character.GetHimHer] để giúp [target_character.GetHimHer] vực dậy, nếu không [target_character.GetHeShe] sẽ phải sống những ngày [target_character.GetHisHer] lang thang trên đường phố."
  character_estates.1.a: "Tài sản cá nhân không phải là mối quan tâm của chúng tôi."

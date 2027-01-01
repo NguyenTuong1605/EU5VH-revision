@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_kie.1.title: "[ShowLocationNameWithNoTooltip('kyiv')] Học viện Văn hóa"
  flavor_kie.1.entry: "Học viện Kyiv-Mohyla"
  flavor_kie.1.desc: "Để bảo tồn những trụ cột của lịch sử và truyền thống [ShowCultureName('ruthenian')], [target_ruler.GetName] đã đề xuất với [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của [ShowLocationName('kyiv')] tài trợ cho một [ShowBuildingTypeName('university')] mới ở [target_location.GetRank.GetName]. [ShowLocationNameWithNoTooltip('kyiv')] Bratstvo dự kiến sẽ là nơi đặt trung tâm học tập này, mở ra cơ hội cho nhiều công dân trong [ROOT.GetCountry.GetName] và nước ngoài được học về lịch sử của [target_location.GetRank.GetNameWithNoTooltip]. \n\n Điều này chắc chắn sẽ củng cố [ShowRegionName('ruthenia_region')], nhưng đồng thời, đó sẽ là một nỗ lực tốn kém. Có lẽ [target_ruler.GetNameWithNoTooltip] nên để một [ShowBuildingTypeNameWithNoTooltip('university')] như vậy được xây dựng dần dần theo thời gian, mà không cần bất kỳ sự bảo trợ nào từ [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  nahuatl_events.1.title: "Điềm Xấu"
  nahuatl_events.1.desc: "Sau khi nghiên cứu kỹ lưỡng bầu trời và các lịch liên quan, [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng tôi đều nhất trí rằng mọi thứ đều cho thấy những thời kỳ khó khăn và rắc rối đang ở phía trước. Trong khi [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng chuẩn bị cho những gì sắp xảy ra, nhiều người sẽ cố gắng cứu mình khỏi những thời điểm tồi tệ bằng cách đổ máu của chính mình."
  nahuatl_events.1.a: "Ye ica otopan tlamaceuhque."

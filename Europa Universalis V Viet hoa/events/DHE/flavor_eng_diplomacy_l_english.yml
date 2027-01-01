@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_eng_diplomacy_success: "Những nỗ lực ngoại giao của chúng ta dường như đã thành công."
  flavor_eng_diplomacy_failure: "Những nỗ lực ngoại giao của chúng ta dường như đã vô ích."
@@ -162,12 +162,12 @@
  flavor_eng_diplomacy.1600.tt3: "Robert Shirley được thêm vào với tư cách là [character|e] và vẫn ở trong [target_root_country.GetName]"
  flavor_eng_diplomacy.1600.historical_info: "Robert Shirley là một nhà ngoại giao và nhà thám hiểm người Anh, nổi tiếng với những chuyến đi đến Trung Đông. Ông đóng vai trò quan trọng trong việc thiết lập quan hệ giữa Anh và Đế quốc Safavid của Ba Tư. Ông trở thành cố vấn và nhà ngoại giao đáng tin cậy của Shah và giúp hiện đại hóa quân đội Ba Tư, dẫn đến việc Safavid trở thành một thế lực ngang tầm với kẻ thù truyền kiếp của họ, Đế quốc Ottoman."
 
- flavor_eng_diplomacy.1601.title: "Những cải cách của Rouzbeh-e Shirazi"
- flavor_eng_diplomacy.1601.desc: "Chúng tôi đang được nhà chiến lược quân sự và nhà ngoại giao [robert_shirley.GetName] đến thăm, người đã đưa ra một đề xuất thực sự hấp dẫn. [robert_shirley.GetSheHe] đề xuất việc chia sẻ những tiến bộ quân sự và [robert_shirley.GetHisHer] đồng bào của chúng ta đảm nhận trách nhiệm quan trọng là huấn luyện lại đội quân hùng mạnh của chúng ta để chống lại tham vọng bành trướng của [GetCountry('TUR').GetName]. \n\n Đổi lại, chúng ta phải cung cấp một nơi trú ẩn an toàn cho những kẻ dị giáo tiến hành công việc của chúng, chắc chắn là một nỗ lực nhằm xâm phạm quan hệ thương mại của chúng ta với phương Đông."
- flavor_eng_diplomacy.1601.a: "Một điều ác cần thiết."
- flavor_eng_diplomacy.1601.tt1: "Robert Shirley được thêm vào với tư cách là [character|e]"
- STATIC_MODIFIER_NAME_modernizer: "Người hiện đại hóa"
- flavor_eng_diplomacy.1601.tt2: "Ông ấy sẽ cung cấp thêm các quyền lợi nếu được bổ nhiệm vào vị trí [cabinet|e]"
- flavor_eng_diplomacy.1601.tt3: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ không hài lòng khi thấy một kẻ dị giáo phục vụ tại triều đình"
- flavor_eng_diplomacy.1601.b: "Không cần những lời khuyên không được yêu cầu."
- enable_european_militia_reform: "Cấp quyền truy cập vào [ShowGovernmentReformName('european_militia_reform')] [government_reform|e]"
+flavor_eng_diplomacy.1601.title: "Những cải cách của Rouzbeh-e Shirazi"
+flavor_eng_diplomacy.1601.desc: "Chúng tôi đang được nhà chiến lược quân sự và nhà ngoại giao [robert_shirley.GetName] đến thăm, người đã đưa ra một đề xuất thực sự hấp dẫn. [robert_shirley.GetSheHe] đề xuất việc chia sẻ những tiến bộ quân sự và [robert_shirley.GetHisHer] đồng bào của chúng ta đảm nhận trách nhiệm quan trọng là huấn luyện lại đội quân hùng mạnh của chúng ta để chống lại tham vọng bành trướng của [GetCountry('TUR').GetName]. \n\n Đổi lại, chúng ta phải cung cấp một nơi trú ẩn an toàn cho những kẻ dị giáo tiến hành công việc của chúng, chắc chắn là một nỗ lực nhằm xâm phạm quan hệ thương mại của chúng ta với phương Đông."
+flavor_eng_diplomacy.1601.a: "Một điều ác cần thiết."
+flavor_eng_diplomacy.1601.tt1: "Robert Shirley được thêm vào với tư cách là [character|e]"
+STATIC_MODIFIER_NAME_modernizer: "Người hiện đại hóa"
+flavor_eng_diplomacy.1601.tt2: "Ông ấy sẽ cung cấp thêm các quyền lợi nếu được bổ nhiệm vào vị trí [cabinet|e]"
+flavor_eng_diplomacy.1601.tt3: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ không hài lòng khi thấy một kẻ dị giáo phục vụ tại triều đình"
+flavor_eng_diplomacy.1601.b: "Không cần những lời khuyên không được yêu cầu."
+enable_european_militia_reform: "Cấp quyền truy cập vào [ShowGovernmentReformName('european_militia_reform')] [government_reform|e]"

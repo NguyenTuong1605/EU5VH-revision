@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  legatusnatus.1.title: "Legatus Natus"
  legatusnatus.1.entry: "$legatusnatus.1.title$"
  legatusnatus.1.desc: "[home_ruler.GetName] từ lâu đã vinh dự được làm đại diện cho [pope_ruler.GetName] - [ShowGovernmentReformName('legatus_natus')] - phía bắc dãy Alps.\n Danh hiệu cao quý như vậy đòi hỏi một mức độ trang trọng nhất định và chúng ta không thể để uy tín hay mối quan hệ của mình với [GetCountry('PAP').GetGovernment.GetRulerTitle] xuống quá thấp."

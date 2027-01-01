@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  red_turban_rebellions.1.title: "[ShowSituationNameWithNoTooltip('red_turban_rebellions')]"
  red_turban_rebellions.1.desc: "Năm 1328, nhà nước [target_country.GetName] chứng kiến một cuộc xung đột phe phái lớn giữa những người ủng hộ các lãnh chúa [target_country.GetCulture.GetName] và một nhóm tín đồ [ShowPolicyName('confucianism_policy')] đóng tại [ShowCultureGroupName('chinese_group')], kết thúc bằng chiến thắng cho [target_ruler.GetName]. Tuy nhiên, đây chỉ là hạt giống đặt nền móng cho một cơn bão sắp tới.\n\n Việc thiếu an ninh và niềm tin vào [target_country.Custom('GetRulerOrRegentTitle')], cũng như thuế má hà khắc, sự mất ổn định trong nhà nước và thiên tai, đã khiến thần dân [target_country.GetAdjectiveWithNoTooltip] phẫn nộ trước [target_country.GetGovernment.GetRulerTitle]. Một nhà sư [ShowReligionAdjective('mahayana')], [target_character.GetName], đã tập hợp những người phản đối cách đối xử của [target_country.GetFlavorRank] với [ShowCultureGroupNameWithNoTooltip('chinese_group')]. Vì vậy, [ShowSituationName('red_turban_rebellions')] bắt đầu..."
  red_turban_rebellions.1.a: "Chỉ là một cuộc nổi dậy nhỏ. Rồi chúng cũng sẽ biết vị trí của mình thôi."
@@ -56,6 +56,7 @@
  red_turban_rebellions.21.a: "Chúng ta sẽ nghiền nát chúng!"
  noble_enemies_to_the_mandate: "Những kẻ thù cao quý của Thiên mệnh"
  red_turban_rebellions.21.b: "Việc ban cho họ một số đặc quyền có thể chấm dứt âm mưu của họ."
+ red_turban_rebellions.21.c: "The plotters no longer threaten us."
  red_turban_rebellions.22.title: "Quy tắc được hỗ trợ của [target_character.GetNameWithNoTooltip]"
  red_turban_rebellions.22.desc: "Với nền độc lập mới giành được từ [from_country.GetName], [target_country.GetLongName] hiện đang tự đi theo con đường riêng dưới sự dẫn dắt của [target_character.GetName]. Nhiều người dân của chúng tôi có vẻ lạc quan về sự cai trị của [target_character.GetHerHis] và đã thề trung thành tuyệt đối trong việc tham gia [ShowSituationName('red_turban_rebellions')]."
  red_turban_rebellions.22.a: "Chỉ khi đoàn kết, chúng ta mới có thể vượt qua mọi khó khăn!"

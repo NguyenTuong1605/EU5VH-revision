@@ -1,18 +1,10 @@
-﻿l_english: 
+﻿l_english:
  
  flavor_jap.1.title: "Luật [ShowPolicyNameWithNoTooltip('sakoku_enabled')]"
  flavor_jap.1.entry: "Luật Sakoku"
  flavor_jap.1.desc: "Quyết định tự cô lập mình khỏi thế giới bên ngoài thông qua [ShowPolicyName('sakoku_enabled')] cho đến nay đã thành công trong việc giúp chúng ta dễ dàng hơn trong việc thực thi quyền kiểm soát đối với dân chúng. Tuy nhiên, rõ ràng là chúng ta đang tự cản trở chính mình trong việc lan truyền các ý tưởng và phát minh mới. Khi thế giới xung quanh chúng ta đang bắt đầu toàn cầu hóa, chúng ta thấy các nước láng giềng được hưởng lợi từ sự tiếp xúc với các quốc gia khác, trong khi chúng ta lại phải vật lộn. Có lẽ đã đến lúc chúng ta cần xem xét lại chính sách của mình?"
  flavor_jap.1.a: "Tiếp tục tuân theo luật [ShowPolicyNameWithNoTooltip('sakoku_enabled')]."
  flavor_jap.1.b: "Bỏ luật [ShowPolicyNameWithNoTooltip('sakoku_enabled')]."
-
- flavor_jap.2.title: "Rangaku"
- flavor_jap.2.entry: "$flavor_jap.2.title$"
- flavor_jap.2.desc: "Các thương nhân [target_country.GetAdjective] đã có mặt trên đảo Dejima ở [target_location.GetName] được một thời gian, và việc liên lạc giữa người dân của chúng ta và vùng đất biệt lập này được kiểm soát chặt chẽ. Mặc dù vậy, hai nền văn hóa của chúng ta vẫn không thể tránh khỏi việc nhận thấy những nét tương đồng của nhau. Người dân [target_country.GetAdjectiveWithNoTooltip] dường như biết những điều mà chúng ta không biết, đặc biệt là trong y học, nhưng cũng cả trong khoa học, sản xuất và kỹ thuật cơ khí. Một số công dân giàu có của chúng ta thậm chí còn chọn sử dụng bác sĩ phẫu thuật [target_country.GetAdjectiveWithNoTooltip] trong vùng đất biệt lập, thay vì dựa vào các bác sĩ địa phương. \n\n Rõ ràng là có rất nhiều điều có thể học hỏi được từ việc tăng cường tương tác với những vị khách đến từ phương Tây này, nếu chúng ta sẵn sàng mạo hiểm mở cửa các tỉnh của mình cho họ nhiều hơn một chút."
- flavor_jap.2.a: "Hãy mở rộng kiến thức cho các tỉnh thành của chúng ta."
- flavor_jap.2.a.entry: "Hãy mở cửa các tỉnh thành của chúng ta để họ có thể tiếp cận kiến thức của chúng ta."
- flavor_jap.2.a.tt: "Mở khóa [ShowGovernmentReformName('jap_rangaku')] [government_reform|e]"
- flavor_jap.2.b: "Hãy tiếp tục đóng cửa các tỉnh của chúng ta."
  
  flavor_jap.3.title: "Con tàu phương Tây bị đắm"
  flavor_jap.3.entry: "$flavor_jap.3.title$"
@@ -117,12 +109,14 @@
  flavor_jap.103.b.entry: "Tạm thời bỏ qua Ashikaga $name_tadayoshi$."
  flavor_jap.103.c: "Loại bỏ [kou_no_moronao.GetNameWithNoTooltip] và bổ nhiệm [ask_tadayoshi.GetNameWithNoTooltip] làm Shitsuji."
  flavor_jap.103.c.entry: "Xóa $Kou$ không $name_moronao$ và bổ nhiệm Ashikaga $name_tadayoshi$ làm Shitsuji."
+ variable_jap_tadayoshi_may_rebel_tt: "Ashikaga Tadayoshi may Rebel"
 
  flavor_jap.104.title: "[ask_tadayoshi.GetNameWithNoTooltip] Các khiếm khuyết đối với [GetCountry('STC').GetLongNameWithNoTooltip]"
  flavor_jap.104.entry: "Tadayoshi đào tẩu sang Tòa án phía Nam."
  flavor_jap.104.desc: "Mặc dù [our_ruler.GetName] bị trục xuất [ask_tadayoshi.GetName] khỏi [ROOT.GetCountry.GetGovernment.GetCourtTitle] vì âm mưu ám sát [kou_no_moronao.GetName], ông ta vẫn giữ được các đồng minh chính trị. Vô cùng bất mãn với việc [our_ruler.GetNameWithNoTooltip] tiếp tục cai trị, [ask_tadayoshi.GetNameWithNoTooltip] đã bỏ trốn [ROOT.GetCountry.GetCapital.GetName] cùng những người ủng hộ mình đến [GetCountry('STC').GetLongName] để hỗ trợ [stc_ruler.GetName]. Biết [ask_tadayoshi.GetNameWithNoTooltip] là một cá nhân quyền lực, nhiều quan chức trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã thúc giục [our_ruler.GetNameWithNoTooltip] không nên hành động trắng trợn trước sự phản bội của [ask_tadayoshi.GetShortNameWithNoTooltip], và thay vào đó khuyên nên thận trọng trong việc thực hiện các hành động tiếp theo chống lại [GetCountry('STC').GetLongNameWithNoTooltip]."
  flavor_jap.104.a: "Chúng ta nên cảnh giác với [GetCountry('STC').GetLongNameWithNoTooltip] bây giờ khi [ask_tadayoshi.GetNameWithNoTooltip] đã bỏ trốn."
  flavor_jap.104.a.entry: "Chúng ta nên cảnh giác với $STC$ bây giờ khi Ashikaga $name_tadayoshi$ đã bỏ trốn."
+ variable_tadayoshi_to_south_court_tt: "Ashikaga Tadayoshi Defected to the Southern Court"
  south_court_will_become_stronger: "[ask_tadayoshi.GetName] sẽ đưa nhiều đồng minh của mình đến [GetCountry('STC').GetLongName], khích lệ họ."
 
  flavor_jap.105.title: "[ask_tadayoshi.GetNameWithNoTooltip] Đến nơi"
@@ -138,6 +132,7 @@
  flavor_jap.106.a.entry: "Chúng ta phải luôn cảnh giác với $YMN$."
  flavor_jap.106.b: "Chúng ta sẽ nhanh chóng ra tay tiêu diệt chúng!"
  flavor_jap.106.tt: "[GetCountry('YMN').GetLongName] giờ sẽ hỗ trợ [GetCountry('STC').GetLongName] trong [GetCountry('STC').GetCapital.GetNameWithNoTooltip]."
+ variable_supports_northern_court_tt: "The Clan Supports the Northern Court"
 
  flavor_jap.107.title: "Một sự thỏa hiệp để phục tùng"
  flavor_jap.107.entry: "$flavor_jap.107.title$"
@@ -158,6 +153,7 @@
  flavor_jap.111.desc: "Một trong những cải cách đầu tiên nhằm củng cố bộ máy quan liêu của [ROOT.GetCountry.GetFlavorRank] là việc thành lập hệ thống hội đồng Kanrei mới. Thông qua hệ thống cải cách này, [our_ruler.GetName] hy vọng những người [ShowSpecialStatusName('shugo_daimyo')] quyền lực sẽ có tiếng nói trong việc quản lý [ShowRegionName('japan_region')], đồng thời làm sâu sắc thêm mối quan hệ giữa [ROOT.GetCountry.GetFlavorRank] và các gia tộc."
  flavor_jap.111.a: "Hội đồng này sẽ giúp hỗ trợ [ROOT.GetCountry.GetGovernment.GetRulerTitle] quyền lực đối với [ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')]."
  flavor_jap.111.a.entry: "Hội đồng này sẽ giúp củng cố quyền lực của ông ấy đối với [ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')]."
+ variable_jap_integrating_the_shugo_tt: "The Shugo are Being Integrated"
 
  flavor_jap.112.title: "Việc đưa các gia tộc hùng mạnh vào Hội đồng Kanrei"
  flavor_jap.112.entry: "$flavor_jap.112.title$"
@@ -170,6 +166,7 @@
  flavor_jap.113.desc: "Mặc dù ban đầu hội đồng Kanrei được thành lập với ba gia tộc hùng mạnh được bổ nhiệm vào hội đồng, một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất [our_ruler.GetName] mở rộng nó. Bằng cách bổ nhiệm một số gia tộc yếu hơn vào Shukurō Kaigi (hội đồng trưởng lão), điều đó sẽ đảm bảo các [ShowSpecialStatusName('shugo_daimyo')] khác có tiếng nói mạnh mẽ hơn trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đồng thời cũng kiểm soát được [ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')] người đứng đầu đang nắm quyền."
  flavor_jap.113.a: "Thu nạp một số gia tộc yếu hơn vào Shukurō Kaigi."
  flavor_jap.113.b: "Chúng ta không thể mạo hiểm làm cho các gia tộc này mạnh lên hơn nữa."
+ variable_kanrei_council_shugo_dominant_family_tt: "A Dominant Family Leads the Kanrei Council"
 
  flavor_jap.114.title: "Samurai-Dokoro"
  flavor_jap.114.entry: "$flavor_jap.114.title$"
@@ -178,6 +175,7 @@
  flavor_jap.114.a.entry: "Trao chức vụ cho $IMG$."
  flavor_jap.114.b: "Tận dụng quyền lực lớn hơn tại văn phòng với [replacement_clan.GetNameWithNoTooltip]."
  flavor_jap.114.b.entry: "Tận dụng quyền lực lớn hơn của gia tộc để kiểm soát văn phòng."
+ variable_jap_shukuro_kaigi_expanded_clans_tt: "The Shukurō Kaigi has been Expanded"
 
  flavor_jap.115.title: "Hội đồng Kanrei xây dựng tình thân giữa các thành viên"
  flavor_jap.115.entry: "$flavor_jap.115.title$"
@@ -197,6 +195,7 @@
  flavor_jap.121.a: "Kẻ bất lương [GetCountry('SBA').GetNameWithNoTooltip] phải bị hạ bệ."
  flavor_jap.121.a.entry: "Kẻ bất lương $SBA$ phải bị hạ bệ."
  flavor_jap.121.b: "Thay vào đó, chúng ta sẽ tự mình giải quyết việc này."
+ variable_may_attack_shiba_for_free_tt: "The Shugo Coalition Opposes the Shiba"
  shugo_lords_will_join_and_prestige: "[summoned_shugo_one.GetName], [summoned_shugo_two.GetName] và [summoned_shugo_three.GetName] sẽ đạt được [ShowNamedValue('prestige_extreme_bonus')|+] [prestige|e] và tham gia cùng chúng tôi [war|E] chống lại [GetCountry('SBA').GetName]"
 
  flavor_jap.122.title: "[chosen_kanrei_leader.GetNameWithNoTooltip] và Hội đồng Kanrei"
@@ -206,12 +205,14 @@
  flavor_jap.122.a.entry: "Hiện tại, người lãnh đạo sẽ tiếp tục dẫn dắt."
  flavor_jap.122.b: "[new_major_kanrei_member.GetNameWithNoTooltip] sẽ đảm nhận vị trí của [GetCountry('SBA').GetNameWithNoTooltip] trong hội đồng."
  flavor_jap.122.b.entry: "Người lãnh đạo sẽ đảm nhận vị trí của $SBA$ trong hội đồng."
+ variable_jap_recently_won_against_shiba_tt: "We have Recently Defeated the Shiba"
 
  flavor_jap.123.title: "Sự gia tăng quyền lực trừng phạt"
  flavor_jap.123.entry: "$flavor_jap.123.title$"
  flavor_jap.123.desc: "Sự sụp đổ của [GetCountry('SBA').GetName] đã tạo ra những làn sóng lan tỏa khắp [ShowRegionName('japan_region')], báo hiệu rằng [ROOT.GetCountry.GetFlavorRank] sẵn sàng áp dụng các biện pháp trừng phạt để xử lý bất kỳ hành vi gây rối nào trong số thần dân của mình. Mặc dù các gia tộc trước đây đã hành động sai trái, nhưng họ không sợ bất kỳ hậu quả nào từ [ROOT.GetCountry.GetFlavorRank] cho đến bây giờ.\n\nMặc dù bản chất trừng phạt mới được tìm thấy có thể làm giảm tham vọng của một số [ShowSpecialStatusName('shugo_daimyo')], nhưng nó cũng mang theo một số sự ngờ vực đối với [our_ruler.GetName]."
  flavor_jap.123.a: "[ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')] sẽ học cách cẩn trọng hơn với quyền lực của [our_ruler.GetNameWithNoTooltip]."
  flavor_jap.123.a.entry: "[ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')] sẽ học cách cẩn trọng hơn với quyền lực của mình."
+ variable_jap_growth_of_punitive_actions_tt: "The Kanrei's Punitive Authority is Growing"
 
  flavor_jap.130.title: "Hợp pháp hóa Quy tắc [ROOT.GetCountry.GetGovernment.GetAdjective]"
  flavor_jap.130.entry: "$flavor_jap.130.title$"
@@ -219,6 +220,7 @@
  flavor_jap.130.a: "Hãy làm theo lời khuyên của [kanrei_council_leader.GetNameWithNoTooltip] và tham gia."
  flavor_jap.130.a.entry: "Hãy làm theo lời khuyên của người lãnh đạo và tham gia tích cực."
  flavor_jap.130.b: "Từ chối tham gia vào hệ thống phân cấp quyền lực trong triều đình cổ xưa."
+ variable_jap_founding_kanrei_member_tt: "We are a Founding Member of the Kanrei Council"
 
  flavor_jap.131.title: "Sắc lệnh giảm một nửa thuế"
  flavor_jap.131.entry: "$flavor_jap.131.title$"
@@ -301,6 +303,7 @@
  flavor_jap.144.desc: "Trong những năm gần đây, sự xuất hiện ngày càng nhiều của các thương nhân Nanban#! trên bờ biển của chúng ta đã gây ra tranh cãi giữa một số người dân địa phương [ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')] cũng như các nhân vật trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Tuy nhiên, một nhân vật gần đây đã thu hút sự chú ý đặc biệt của [our_ruler.GetName]. Được các thương nhân Nanban gọi là [jesuit_francis_xavier.GetName], ông đã đến [arrival_location.GetName] và với tư cách là một người có đức tin, ông hy vọng sẽ truyền bá giáo lý của mình [ShowReligionName('catholic')] khắp [ShowRegionName('japan_region')]."
  flavor_jap.144.a: "Hãy cho phép anh ấy ở lại."
  flavor_jap.144.b: "Ngăn chặn mọi nỗ lực cải đạo dân chúng."
+ variable_nanban_trade_tt: "The Nanban Trade has Begun"
 
  flavor_jap.145.title: "[ShowWorkOfArtNameWithNoTooltip('shokoku_ji')] Đền thờ"
  flavor_jap.145.entry: "Xây dựng $shokoku_ji$"

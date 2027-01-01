@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  primasgermaniae.1.title: "Primas Germaniae"
  primasgermaniae.1.entry: "$primasgermaniae.1.title$"
  primasgermaniae.1.desc: "Từ thế kỷ thứ mười, [target_country.GetGovernment.GetRulerTitle] của [target_country.GetName] đã nắm giữ danh hiệu cao quý [ShowGovernmentReformName('primas_germaniae')] - [ShowReligionAdjective('catholic')] [target_country.GetGovernment.GetRulerTitle] quan trọng nhất trong toàn bộ [GetUniqueInternationalOrganization('hre').GetName].\n\nĐương nhiên, danh hiệu như vậy sẽ gây ra sự ghen tị giữa các hoàng tử khác của Đế chế... Người cai trị của chúng ta, [home_ruler.GetName], phải cẩn trọng và không để $game_concept_prestige$ của chúng ta tụt xuống quá thấp, nếu không chúng ta có thể mất danh hiệu này!"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_hab.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hab.1.entry: "Johann Ribi von Lenzburg"
@@ -47,19 +47,6 @@
  flavor_hab.7.a: "Điều này sẽ có lợi cho cả chúng ta và đế chế."
  flavor_hab.7.b: "Nghe có vẻ đây là một ý tưởng tồi."
 
- flavor_hab.8.title: "Phong trào cải cách của [ShowLocationNameWithNoTooltip('melk')]"
- flavor_hab.8.entry: "Cải cách tu viện Melk"
- flavor_hab.8.desc: "Một số thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] chúng tôi đã gặp nhau tại khu vực [ShowLocationName('melk')] để thảo luận về sự suy giảm liên tục của văn hóa tu viện ở [ROOT.GetCountry.GetName]. Với ngày càng nhiều lời phàn nàn, rõ ràng là các tu viện của chúng ta đang rất cần cải cách. Nếu chúng ta hành động nhanh chóng, chúng ta có thể được coi là một tấm gương sáng về cải cách [ROOT.GetCountry.GetReligion.GetAdjective]."
- flavor_hab.8.a: "Tiến hành các cải cách."
- flavor_hab.8.b: "Các phương pháp hiện tại vẫn ổn."
-
- flavor_hab.9.title: "Hiệp ước [ShowLocationNameWithNoTooltip('vienna')]"
- flavor_hab.9.entry: "Hiệp ước Vienna"
- flavor_hab.9.desc: "Sau các cuộc đàm phán kéo dài với phái đoàn của Giáo hoàng, cuối cùng chúng tôi đã đạt được một điểm thỏa đáng, đại diện cho lợi ích của cả [ROOT.GetCountry.GetName] và [GetCountry('PAP').GetName]. Sau nhiều thế kỷ thù địch và nghi ngờ giữa [GetUniqueInternationalOrganization('hre').GetName] và [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle], đây có thể là một bước ngoặt trong quan hệ của chúng ta, thiết lập nền tảng thân thiện giữa chúng ta."
- flavor_hab.9.a: "Hãy ký hiệp ước!"
- flavor_hab.9.b: "Chúng ta không cần sự giúp đỡ của [GetUniqueInternationalOrganization('catholic_church').GetLeaderTitle]."
- flavor_hab.9.b.entry: "Chúng ta không cần sự giúp đỡ của Giáo hoàng."
-
  flavor_hab.10.title: "Những công dân hào phóng của [ShowLocationNameWithNoTooltip('graz')]"
  flavor_hab.10.entry: "Tranh tường Nhà thờ Graz"
  flavor_hab.10.desc: "Trong thời điểm khó khăn, người dân [ShowLocationName('graz')] đã tặng cho [ShowBuildingTypeName('cathedral')] địa phương một bức bích họa tuyệt đẹp, do [target_artist.GetName] sáng tạo. Mặc dù thời điểm đó đã qua, [target_artist.GetNameWithNoTooltip] giờ đây có thể công bố dự án của mình một cách trọn vẹn. Bức bích họa này sẽ đứng đó như một kỷ niệm về những gian khổ mà người dân [ROOT.GetCountry.GetName] đã phải chịu đựng và vượt qua."
@@ -86,14 +73,6 @@
  flavor_hab.13.b: "[target_character_2.GetNameWithNoTooltip] sẽ cải thiện nền kinh tế của chúng ta thông qua ngoại giao!"
  flavor_hab.13.b.entry: "Nhân vật này sẽ thúc đẩy nền kinh tế của chúng ta thông qua ngoại giao!"
 
- flavor_hab.14.title: "Những cuộc đấu tranh của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]"
- flavor_hab.14.entry: "$flavor_hab.14.title$"
- flavor_hab.14.desc: "Các đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đã tiếp cận [target_ruler.GetName] để nhờ giúp đỡ cải thiện tình hình khó khăn hiện tại do những căng thẳng kéo dài của chiến tranh. Mặc dù chúng ta không mấy quan tâm đến ý kiến của những người nông dân này, nhưng không thể phủ nhận rằng chúng ta cần đảm bảo sự hợp tác của họ để đóng thuế và hỗ trợ quân sự cần thiết. Bằng cách ban hành một bộ luật quy định nghĩa vụ của họ đối với chủ đất, chúng ta có thể điều chỉnh mối quan hệ giữa hai bên và đảm bảo sự hợp tác pháp lý, giúp giải quyết các tranh chấp trong tương lai dễ dàng hơn."
- flavor_hab.14.a: "Hãy trao cho họ đặc quyền đó."
- flavor_hab.14.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] dám đòi hỏi điều gì từ chúng ta sao?"
- flavor_hab.14.b.entry: "$peasants_estate$ dám đòi hỏi điều gì từ chúng ta sao?"
- flavor_hab.14.historical_info: "#italicTractatus de iuribus incorporalibus#! là một bộ luật được Hoàng đế Leopold I ký năm 1679. Những luật này đảm bảo sự bảo vệ pháp lý tốt hơn cho nông dân Áo và cho phép họ đưa ra tòa những hành vi vi phạm và ngược đãi của giới quý tộc có trách nhiệm. Mặc dù tình hình mới có lợi cho cả nông dân và hoàng đế, nhưng sự thành công của nó không đồng đều và không được thực thi đầy đủ ở tất cả các vùng đất của Áo ở mức độ như nhau."
-
  flavor_hab.15.title: "Nhật ký #italic Wiennerische#!"
  flavor_hab.15.entry: "$flavor_hab.15.title$"
  flavor_hab.15.desc: "Một cư dân của [ShowLocationName('vienna')] kiêm nhà xuất bản đã sáng lập một tờ báo. Với lời hứa sẽ tường thuật mọi sự kiện đáng chú ý xảy ra ở [ShowLocationNameWithNoTooltip('vienna')] và trên thế giới mà không thêm thắt lời văn hoa mỹ, ông đang tranh giành một khoản tài trợ chính thức từ [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi để nhận được danh tiếng, sự công nhận và ưu ái."
@@ -117,14 +96,6 @@
  flavor_hab.17.a.tt: "Người dân [ShowReligionAdjectiveWithNoTooltip('lutheran')] của [ShowAreaNameWithNoTooltip('salzburg_area')] sẽ di cư đến các quốc gia khác."
  flavor_hab.17.b: "Chúng ta không thể để mất những người đó."
  flavor_hab.17.historical_info: "Do sự bất mãn chung với sự cai trị của Tổng giám mục-Hoàng tử, đa số người dân Salzburg đã hướng về phong trào Cải cách ngay sau khi 95 luận đề được công bố. Mặc dù những sự ủng hộ này thường bùng lên trong thời kỳ bất ổn, chính quyền Salzburg vẫn đàn áp và trục xuất nhiều người Tin lành. Sắc lệnh di cư được ban hành cho toàn bộ lãnh thổ do Giám mục Salzburg quản lý năm 1731 đã tái khẳng định lập trường thù địch và trục xuất 20.000 người Tin lành khỏi khu vực này."
-
- flavor_hab.18.title: "[ShowGovernmentReformNameWithNoTooltip('geheime_kabinettskanzlei')]"
- flavor_hab.18.entry: "Geheime Kabinettskanzlei"
- flavor_hab.18.desc: "Hoạt động gián điệp có thể là một nghề không đáng tin cậy, đặc biệt là khi chúng ta phải dựa vào các mối liên hệ trực tiếp với các cá nhân. Các quốc gia khác đã thiết lập các thể chế để đáp ứng những nhu cầu này và giờ đây chúng ta nên tự tạo ra một trong những Phòng Đen đó. [ShowGovernmentReformName('geheime_kabinettskanzlei')] sẽ thực hiện công việc của họ dưới vỏ bọc một bưu điện, giúp họ dễ dàng tiếp cận thư từ lưu thông qua đất nước chúng ta."
- flavor_hab.18.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
- flavor_hab.18.a.entry: "$common_string_alright$"
- flavor_hab.18.b: "Trí thông minh là một thứ vô dụng."
- flavor_hab.18.historical_info: "Văn phòng Nội các Bí mật (Geheime Kabinettskanzlei) được thành lập năm 1711 với tên gọi là Phòng Đen, đặt trụ sở tại cung điện Hofburg ở Vienna. Vì lý do bí mật, tên gọi của văn phòng này đã được thay đổi nhiều lần trước khi được biết đến với tên gọi Geheime Kabinettskanzlei. Văn phòng này tồn tại cho đến năm 1848, khi nó bị giải thể sau các cuộc Cách mạng làm rung chuyển Đế quốc Áo."
 
  flavor_hab.19.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hab.19.entry: "Hoàng tử Eugene xứ Savoy"
@@ -156,7 +127,7 @@
 
  flavor_hab.23.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hab.23.entry: "Klemens von Metternich"
- flavor_hab.23.desc: "[target_character.GetName] đã gây ấn tượng với chúng tôi trong suốt thời gian phục vụ [ROOT.GetCountry.GetName]. Mặc dù chỉ mới gia nhập Bộ Ngoại giao của chúng tôi vài năm trước, nhưng tài năng và kỹ năng của anh ấy đã thể hiện rõ ràng và nhiều cố vấn của chúng tôi đều đồng ý rằng anh ấy chắc chắn sẽ đạt được những thành tựu lớn. Quyết tâm bảo vệ sự cai trị của chúng ta trước những mối đe dọa được cho là có thật và cả những mối đe dọa tiềm tàng chắc chắn sẽ giúp ích cho chúng ta."
+ flavor_hab.23.desc: "[target_character.GetName] đã gây ấn tượng với chúng tôi trong suốt thời gian phục vụ [ROOT.GetCountry.GetName]. Mặc dù chỉ mới gia nhập Bộ Ngoại giao của chúng tôi vài năm trước, nhưng tài năng và kỹ năng của anh ấy đã thể hiện rõ ràng và nhiều cố vấn của chúng tôi đều đồng ý rằng anh ấy chắc chắn sẽ đạt được những thành tựu lớn. Quyết tâm bảo vệ sự cai trị của chúng ta trước những mối đe dọa được cho là có thật và cả những mối đe dọa tiềm tàng chắc chắn sẽ giúp ích cho chúng ta." 
  flavor_hab.23.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_hab.23.a.entry: "$common_string_brilliant$"
 
@@ -238,7 +209,7 @@
  
  flavor_hab.35.title: "Cuộc nổi dậy của nông dân ở [ShowLocationNameWithNoTooltip('salzburg')]"
  flavor_hab.35.entry: "Cuộc nổi dậy của nông dân ở Salzburg"
- flavor_hab.35.desc: "Những người nông dân bị cho là bị áp bức ở [ShowLocationName('salzburg')], gánh chịu gánh nặng thuế tăng cao, đã nổi dậy. Địa hình đồi núi của [ShowLocationNameWithNoTooltip('salzburg')] đã trở thành chiến trường khi hàng ngàn người dân bất mãn thách thức giới tinh hoa địa phương, những người mà họ đổ lỗi cho những khó khăn của mình. Được dẫn dắt bởi những người thợ mỏ giàu kinh nghiệm và được hỗ trợ bởi tầng lớp thấp hơn của [ShowLocationNameWithNoTooltip('salzburg')], quân nổi dậy dự kiến sẽ tiến về pháo đài Hohensalzburg. Tình hình đã leo thang, và chúng ta phải hành động dứt khoát để lập lại trật tự — nếu không sẽ có nguy cơ mất quyền kiểm soát vùng đất này."
+ flavor_hab.35.desc: "Những người nông dân bị cho là bị áp bức ở [ShowLocationName('salzburg')], gánh chịu gánh nặng thuế tăng cao, đã nổi dậy. Địa hình đồi núi của [ShowLocationNameWithNoTooltip('salzburg')] đã trở thành chiến trường khi hàng ngàn người dân bất mãn thách thức giới tinh hoa địa phương, những người mà họ đổ lỗi cho những khó khăn của mình. Được dẫn dắt bởi những người thợ mỏ giàu kinh nghiệm và được hỗ trợ bởi tầng lớp thấp hơn của [ShowLocationNameWithNoTooltip('salzburg')], quân nổi dậy dự kiến sẽ tiến về pháo đài Hohensalzburg. Tình hình đã leo thang, và chúng ta phải hành động dứt khoát để lập lại trật tự — nếu không sẽ có nguy cơ mất quyền kiểm soát vùng đất này." 
  flavor_hab.35.a: "Hãy thương lượng với họ và đề nghị bồi thường."
  flavor_hab.35.b: "Dập tắt cuộc nổi dậy bằng mọi giá!"
  hab_salzburger_peasant_revolt: "Cuộc nổi dậy của nông dân Salzburg"
@@ -248,7 +219,8 @@
  flavor_hab.36.entry: "$flavor_hab.36.title$"
  flavor_hab.36.desc: "Phản ứng mạnh tay của chúng ta đối với cuộc nổi dậy của nông dân ở [ShowLocationName('salzburg')] chỉ càng làm trầm trọng thêm tình hình. Có báo cáo cho biết nông dân, thợ mỏ và nông dân bất mãn ở các vùng lân cận đã bắt đầu tập hợp lại để ủng hộ cuộc nổi dậy. Điều bắt đầu như một cuộc nổi dậy cục bộ giờ đã bùng phát thành một cuộc nổi dậy khu vực, đe dọa làm bất ổn toàn bộ khu vực."
  flavor_hab.36.a: "Rất tốt..."
- 
+ variable_hab_peasant_rebels_joining_tt: "The Salzburg Peasants are Joining the Rebel Cause"
+
  flavor_hab.37.title: "Đại cử tri đoàn tái khẳng định [ROOT.GetCountry.GetAdjectiveWithNoTooltip] chế độ Hoàng đế"
  flavor_hab.37.entry: "$flavor_hab.37.title$"
  flavor_hab.37.desc: "Việc thành lập Đại cử tri đoàn đã khiến cuộc bầu cử Hoàng đế trở nên phức tạp hơn, vì giờ đây chúng ta cần chủ động tranh thủ sự ủng hộ của từng cử tri thông qua ngoại giao, liên minh, đặc quyền, ban tặng đất đai và nhiều nhượng bộ khác. Mặc dù quy trình bầu cử Đại cử tri đoàn đã được chính thức hóa thông qua Sắc lệnh Vàng vừa được thông qua, [austria_first_emperor.GetName] vẫn giành lại được vương miện hoàng đế của [GetUniqueInternationalOrganization('hre').GetName]. Sự kiện trọng đại này củng cố vị thế của [ROOT.GetCountry.GetAdjective] như một thế lực thống trị ở [ShowContinentName('europe')] và mở ra một kỷ nguyên mới về uy tín và ảnh hưởng cho triều đại của chúng ta."
@@ -261,12 +233,13 @@
  flavor_hab.38.a: "Ngôi mộ này sẽ truyền cảm hứng cho các thế hệ mai sau!"
  flavor_hab.38.b: "Nỗ lực này quá tốn kém."
  flavor_hab.38.historical_info: "Lăng mộ của Hoàng đế Frederick III là một trong những tác phẩm nghệ thuật quan trọng nhất của thời kỳ cuối Trung cổ. Nằm trong khu vực dàn hợp xướng của Nhà thờ Thánh Stephen ở Vienna, công trình được hoàn thành sau khi Hoàng đế qua đời vào năm 1513 theo lệnh của con trai ông, Maximilian I. Được làm bằng đá cẩm thạch Adnet từ Salzburg, thiết kế hoành tráng của lăng mộ phản ánh sự uy nghi đế quốc của Frederick và di sản trường tồn của nhà Habsburg."
+ variable_austria_first_emperor_variable_tt: "The First Holy Roman Emperor has Reigned"
  
  flavor_hab.39.title: "Reichstürkenhilfe"
  flavor_hab.39.entry: "$flavor_hab.39.title$"
  flavor_hab.39.desc: "Khi chúng ta đối mặt với đám quân ngoại đạo [GetCountry('TUR').GetAdjective], [target_ruler.GetName] đang cân nhắc triệu tập Nghị viện Hoàng gia và kêu gọi các hoàng tử và thành phố của [GetUniqueInternationalOrganization('hre').GetName] đóng góp tiền bạc và quân đội để bảo vệ biên giới và giữ gìn đức tin."
  flavor_hab.39.a: "Triệu tập Quốc hội và yêu cầu viện trợ."
- flavor_hab.39.b: "Chúng ta sẽ tự mình vượt qua nó."
+ flavor_hab.39.b: "Chúng ta sẽ tự mình vượt qua nó." 
  flavor_hab.39.historical_info: "Trong lịch sử, #italic Reichstürkenhilfe#! là một loại thuế do Hoàng đế La Mã Thần thánh đánh vào để chống lại người Thổ Ottoman trong quá trình bành trướng về phía tây của họ. Sau khi Constantinople thất thủ vào năm 1453, mối đe dọa từ Ottoman trở thành một vấn đề cấp bách đối với Đế chế. Tại nhiều kỳ họp Quốc hội Hoàng gia, chẳng hạn như những kỳ họp được tổ chức ở Frankfurt, Nuremberg và Regensburg, Hoàng đế Frederick III và sau đó là Charles V đã tìm kiếm sự chấp thuận về kinh phí và quân đội để bảo vệ Đế chế. Tuy nhiên, những đóng góp này thường bị trì hoãn, không đầy đủ hoặc bị từ chối hoàn toàn."
  
  flavor_hab.40.title: "Đức Mẹ Frauenstein"
@@ -289,6 +262,7 @@
  flavor_hab.42.a: "Ông ấy là một người chính trực và cần được trả tự do!"
  flavor_hab.42.b: "Chúng ta không thể mạo hiểm làm phật lòng giới tinh hoa..."
  flavor_hab.42.historical_info: "Siebenbürger đóng vai trò quan trọng trong việc phơi bày tham nhũng và nhiều vụ bê bối liên quan đến biển thủ và hối lộ trong giới quan chức thành phố. Mặc dù kiên quyết, ông vẫn bị các đối thủ quyền lực tìm cách làm mất uy tín, thậm chí còn cầu viện đến Hoàng đế Maximilian I. Sau khi Maximilian qua đời, tình trạng hỗn loạn chính trị tiếp diễn và Siebenbürger vướng vào các tranh chấp phe phái. Khi Ferdinand I lên nắm quyền, Siebenbürger và các thành viên hội đồng khác bị buộc tội vượt quá thẩm quyền và bị xử tử."
+ variable_siebenburger_trial_tt: "Martin Siebenbürger Awaits Trial"
 
  flavor_hab.43.title: "Một thương gia có tầm ảnh hưởng"
  flavor_hab.43.entry: "$flavor_hab.43.title$"
@@ -360,6 +334,7 @@
  flavor_hab.52.a: "Hãy tiến hành một cuộc tái thiết quy mô lớn các bức tường thành."
  flavor_hab.52.b: "Yêu cầu một cải tiến nhỏ."
  flavor_hab.52.c: "Hệ thống phòng thủ hiện tại là đủ."
+ variable_hab_fortify_vienna_variable_tt: "[ShowLocationName('vienna')] is to be Fortified after the Siege"
  
  flavor_hab.53.title: "Phá bỏ những bức tường của [ShowLocationNameWithNoTooltip('vienna')]"
  flavor_hab.53.entry: "Phá bỏ các bức tường thành Vienna"
@@ -405,6 +380,7 @@
  
  flavor_hab.59.title: "Mở rộng [ShowWorkOfArtNameWithNoTooltip('hofburg')]"
  flavor_hab.59.entry: "Mở rộng cung điện Hofburg"
+ flavor_hab.59.requirement_tt: "The $hofburg$ is located in [ShowLocationName('vienna')]"
  flavor_hab.59.desc: "[target_ruler.GetName] đã phát triển niềm đam mê sưu tầm những vật phẩm quý hiếm và độc đáo, từ những bản thảo tinh xảo và di vật vô giá đến những hiện vật khác thường. Tuy nhiên, niềm đam mê mới này đã mang đến một vấn đề cấp bách — đơn giản là không có không gian phù hợp nào trong [ShowWorkOfArtName('hofburg')] để chứa bộ sưu tập ngày càng lớn và danh giá này. Để giải quyết vấn đề này, người ta đã đề xuất mở rộng [ShowWorkOfArtNameWithNoTooltip('hofburg')] với những đại sảnh và phòng trưng bày tráng lệ có thể chứa đựng những kho báu này."
  flavor_hab.59.a: "Mở rộng $hofburg$ để bảo tồn những kho báu này."
  flavor_hab.59.b: "Chúng ta còn nhiều việc cấp bách hơn cần chi tiêu."
@@ -430,13 +406,7 @@
  flavor_hab.62.a: "Không tiếc tiền!"
  flavor_hab.62.b: "Đây không phải là lúc để phù phiếm."
  flavor_hab.62.historical_info: "Vương miện Hoàng gia Áo ban đầu được chế tác cho Hoàng đế Rudolf II vào năm 1602. Vương miện kết hợp nghệ thuật thời Phục Hưng với các biểu tượng truyền thống của quyền lực đế quốc, có hình mũ giám mục để phản ánh quyền lực thần thánh của Hoàng đế La Mã Thần thánh. Mặc dù ban đầu được làm làm vương miện cá nhân cho Rudolf, nhưng sau đó nó trở thành vương miện chính thức của Đế quốc Áo vào năm 1804 dưới thời Hoàng đế Francis II sau khi Đế quốc La Mã Thần thánh tan rã."
- 
- flavor_hab.64.title: "Thể chế hóa [ShowAdvanceNameWithNoTooltip('geheimrat')]"
- flavor_hab.64.entry: "Thể chế hóa chuột Geheimer"
- flavor_hab.64.desc: "Mặc dù việc thành lập [ShowAdvanceName('geheimrat')] gần đây của chúng tôi đã được hoan nghênh rộng rãi, một số người tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi đang tự hỏi liệu việc thành lập không chính thức này có đủ hay không. Họ lập luận rằng có lẽ, nó nên được thể chế hóa như một phần không thể thiếu trong các chính sách của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')], đảm bảo rằng chỉ những cá nhân đáng tin cậy và có năng lực nhất mới có ảnh hưởng đến các vấn đề của [ROOT.GetCountry.GetFlavorRank]."
- flavor_hab.64.a: "Hãy thể chế hóa nó!"
- flavor_hab.64.a.tt: "Mở khóa các sự kiện về những nhân vật quan trọng từng là thành viên của [ShowGovernmentReformName('hab_geheimer_rat')]."
- flavor_hab.64.b: "Hình thức hiện tại của nó đáp ứng tốt mục đích đề ra."
+
  
  flavor_hab.65.title: "Vị tông đồ xứ Styria"
  flavor_hab.65.entry: "$flavor_hab.65.title$"
@@ -536,6 +506,7 @@
  flavor_hab.79.a: "Hãy cùng nhau rèn nên chiếc chuông chiến thắng này!"
  flavor_hab.79.b: "Nguồn lực của chúng ta nên được sử dụng vào những lĩnh vực khác hiệu quả hơn."
  flavor_hab.79.historical_info: "Chuông Pummerin, chiếc chuông lớn của Nhà thờ Thánh Stephen, được đúc vào năm 1705 từ những khẩu pháo Ottoman thu được trong cuộc vây hãm Vienna lần thứ hai năm 1683. Với những họa tiết trang trí baroque cầu kỳ, chiếc chuông là một tác phẩm nghệ thuật tuyệt vời. Tuy nhiên, dù vẻ ngoài tráng lệ, chất lượng âm thanh của nó lại được đánh giá là kém thành công, một khuyết điểm được cho là do kích thước và trọng lượng khổng lồ của nó."
+ variable_hab_church_bell_variable_tt: "A Grand Bell is to be Commissioned for [ShowWorkOfArtName('st_stephens_cathedral')]"
  
  flavor_hab.80.title: "König Ottokars Glück und Ende"
  flavor_hab.80.entry: "$flavor_hab.80.title$"
@@ -572,7 +543,7 @@
  flavor_hab.84.desc: "Sự bất mãn đã bùng phát ở [ShowAreaName('slovakia_area')] khi [target_character.GetName], một quý tộc quyền lực, lãnh đạo cuộc nổi dậy vũ trang chống lại sự cai trị của chúng ta. Những yêu cầu của ông ta về tự do tôn giáo và quyền tự trị lớn hơn nhận được sự ủng hộ của nhiều người bất mãn với chính sách tập trung hóa và sự đàn áp đạo Tin Lành trong khu vực. Các báo cáo cho thấy [target_character.GetLastNameWithNoTooltip] đã liên minh với [GetCountry('TUR').GetName], khiến cuộc nổi dậy này trở thành mối đe dọa nghiêm trọng đối với quyền lực đế quốc."
  flavor_hab.84.a: "Không ai được phép thách thức sự cai trị của chúng ta!"
  bocskai_uprising: "Cuộc nổi dậy của Bocskai"
- flavor_hab.84.a.tt: "Tất cả [ShowPopTypeName('nobles')] và Tin Lành [pops|e] ở [ShowAreaName('slovakia_area')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [bocskai_uprising_scope.GetName]"
+ flavor_hab.84.a.tt: "Tất cả [ShowPopTypeName('nobles')] và Tin Lành [pops|e] ở [ShowAreaName('slovakia_area')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [bocskai_uprising_scope.GetName]" 
  flavor_hab.84.b: "Chúng ta nên nhượng bộ trước những yêu cầu của họ."
  flavor_hab.84.b.tt: "Chúng ta sẽ thua [ShowNamedValue('control_severe_penalty')|+=2%] [control|e] trên tất cả [owned|e] [locations|e] trong [ShowAreaName('slovakia_area')]"
  flavor_hab.84.historical_info: "Cuộc nổi dậy Bocskai là một cuộc nổi loạn quan trọng chống lại sự cai trị của nhà Habsburg ở Hungary, xuất phát từ sự bất mãn với việc tập trung hóa quyền lực và sự đàn áp người Tin lành. Stephen Bocskai, với sự hỗ trợ từ lực lượng Ottoman và Transylvania, đã giành được thắng lợi về quân sự, buộc Hoàng đế Rudolf II phải đàm phán và nhượng bộ một số yêu cầu của phe nổi dậy."
@@ -581,10 +552,11 @@
  flavor_hab.85.entry: "Cuộc nổi dậy của Bethlen"
  flavor_hab.85.desc: "Bất chấp những nỗ lực trước đây của chúng ta nhằm duy trì hòa bình ở Hungary, sự bất mãn vẫn tiếp tục âm ỉ. [target_character.GetName], một quý tộc đầy tham vọng và lôi cuốn, được truyền cảm hứng từ cuộc nổi dậy trước đó của [bocskai.GetName], đã công khai nổi dậy, tập hợp [ShowCultureName('hungarian')] những người Tin lành và những người [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] bất mãn chống lại sự cai trị của chúng ta."
  flavor_hab.85.a: "Dập tắt cuộc nổi dậy."
- flavor_hab.85.a.tt: "Tất cả [ShowPopTypeName('nobles')] và Tin Lành [pops|e] ở [ShowAreaName('slovakia_area')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [bethlen_uprising_scope.GetName]"
+ flavor_hab.85.a.tt: "Tất cả [ShowPopTypeName('nobles')] và Tin Lành [pops|e] ở [ShowAreaName('slovakia_area')] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [bethlen_uprising_scope.GetName]" 
  bethlen_uprising: "Cuộc nổi dậy của Bethlen"
  flavor_hab.85.b: "Đàm phán một thỏa thuận hòa bình."
  flavor_hab.85.historical_info: "Bethlen phản đối nỗ lực của nhà Habsburg nhằm áp đặt Công giáo ở Hungary. Ông được bầu làm Vua Hungary và quân đội của ông đã chiếm được nhiều vùng lãnh thổ quan trọng, thậm chí còn đe dọa Vienna. Cuộc xung đột cuối cùng dẫn đến Hiệp ước Nikolsburg năm 1621, trong đó trao quyền tự do tôn giáo và nhượng bộ chính trị cho giới quý tộc Hungary để đổi lấy việc Bethlen từ bỏ quyền thừa kế ngai vàng Hungary."
+ variable_hab_bethlen_uprising_tt: "Bethlen's Uprising is Imminent"
  
  flavor_hab.86.title: "[target_character.GetLastNameWithNoTooltip] Chiến tranh giành độc lập"
  flavor_hab.86.entry: "Cuộc nổi dậy của Rákóczi"
@@ -595,6 +567,7 @@
  flavor_hab.85.b.tt: "Chúng ta sẽ thua [ShowNamedValue('control_ultimate_penalty')|+=2%] [control|e] trên tất cả [owned|e] [locations|e] trong [ShowAreaName('slovakia_area')]"
  flavor_hab.86.b: "Hãy đề nghị họ một giải pháp thỏa hiệp."
  flavor_hab.86.historical_info: "Cuộc chiến tranh giành độc lập của Rákóczi là một cuộc nổi dậy lớn do Francis II Rákóczi lãnh đạo chống lại sự cai trị của nhà Habsburg ở Hungary. Bắt nguồn từ sự bất mãn với chính sách hà khắc của Hoàng đế Leopold I và những khó khăn kinh tế, xã hội kéo dài, cuộc nổi dậy đã nhận được sự ủng hộ rộng rãi từ giới quý tộc và nông dân Hungary. Mặc dù đạt được những thành công ban đầu, cuộc nổi dậy cuối cùng đã thất bại."
+ variable_hab_rakoczi_uprising_tt: "Rákóczi's Uprising is Imminent"
  
  flavor_hab.88.title: "Sứ mệnh tôn giáo của [target_character.GetLastNameWithNoTooltip]"
  flavor_hab.88.entry: "Sứ mệnh tôn giáo của Primož Trubar"
@@ -729,7 +702,7 @@
  flavor_hab.1003.desc_default: "Các cố vấn của chúng tôi đã phát hiện ra $forgery_desc_generic$"
  flavor_hab.1003.a: "Chúng ta có những học giả là có lý do."
 
- flavor_hab.1004.title: "Các giấy tờ đều hoàn hảo"
+ flavor_hab.1004.title: "Các giấy tờ đều hoàn hảo" 
  flavor_hab.1004.desc: "Ngay cả sau khi kiểm tra kỹ lưỡng, các giấy tờ do phái đoàn [target_ruler.GetDynasty.GetName] trình bày đều có vẻ hoàn hảo. Dựa trên bằng chứng này, chúng tôi không còn lựa chọn nào khác ngoài việc chấp nhận yêu cầu của họ và cấp cho họ những quyền này."
  flavor_hab.1004.a: "Một vị Đại Công tước mới của đế chế đã ra đời!"
 
@@ -748,12 +721,6 @@
  flavor_hab.1007.entry: "$flavor_hab.1007.title$"
  flavor_hab.1007.desc: "Các cố vấn của [target_emperor.GetName] đã hoàn tất việc kiểm tra và bày tỏ nghi ngờ về tính xác thực của các tuyên bố của chúng tôi. Tuy nhiên, bản giả mạo này đủ tốt để không thể hoàn toàn bác bỏ. Mặc dù [target_emperor.GetNameWithNoTooltip] từ chối [target_emperor.GetHerHis] phê duyệt hoàn toàn các đặc quyền hợp pháp của chúng tôi, [target_emperor.GetHeShe] đã nhượng bộ một số yêu cầu của chúng tôi."
  flavor_hab.1007.a: "Tạm thời thế là đủ rồi."
-
- flavor_hab.1008.title: "Quyền lực tối cao (Privilegium Maius) nằm trong tay chúng ta"
- flavor_hab.1008.entry: "$flavor_hab.1008.title$"
- flavor_hab.1008.desc: "Giờ đây, khi đã được bầu vào vị trí [GetUniqueInternationalOrganization('hre').GetLeaderTitle], cuối cùng chúng ta có thể sửa chữa sai lầm nghiêm trọng mà những người tiền nhiệm của chúng ta ở vị trí [GetUniqueInternationalOrganization('hre').GetLeaderTitle] đã gây ra. Là người lãnh đạo của [GetUniqueInternationalOrganization('hre').GetName], giờ đây chúng ta có thể ban tặng những đặc quyền mà triều đại [target_ruler.GetDynasty.GetName] xứng đáng được hưởng."
- flavor_hab.1008.a: "Đã đến lúc sửa chữa sai lầm này."
- flavor_hab.1008.privilegium_not_granted_tt: "Quyền Privilegium Maius vẫn chưa được cấp."
  
  flavor_hab.1009.title: "Nội quy nhà mới"
  flavor_hab.1009.entry: "$flavor_hab.1009.title$"
@@ -761,6 +728,8 @@
  flavor_hab.1009.a: "Xây dựng các quy tắc chính thức cho ngôi nhà."
  flavor_hab.1009.b: "Tránh mọi thỏa thuận chính thức."
  flavor_hab.1009.historical_info: "Bộ luật Gia tộc Rudolfine, được ban hành năm 1364, nhằm điều chỉnh việc cùng nhau cai trị các vùng đất của nhà Habsburg giữa Rudolf IV và các anh em của ông, Albrecht III và Leopold III. Mặc dù trao cho tất cả nam giới nhà Habsburg các tước hiệu và trách nhiệm ngang nhau, bộ luật này cũng dành cho người anh cả, Rudolf IV, những đặc quyền đặc biệt trong việc đại diện bên ngoài và thu thuế. Những quy định này tạo ra một sự cân bằng quyền lực mong manh, cuối cùng chỉ tồn tại cho đến khi các vùng đất của nhà Habsburg được phân chia theo Hiệp ước Neuberg năm 1379."
+ variable_privilegium_maius_granted_tt: "The Privilegium Maius has been Granted"
+ variable_privilegium_maius_accepted_tt: "The Privilegium Maius has been Accepted by the Empire"
 
  flavor_hab.1100.title: "Thủ đô của [ROOT.GetCountry.GetLongNameWithNoTooltip]"
  flavor_hab.1100.desc: "Với cái chết của [target_old_ruler.GetName], chúng ta đang ở vị thế có thể chuyển trung tâm quyền lực vào các vùng lãnh thổ cốt lõi của mình. Một thủ đô mới có thể cho phép chúng ta tập trung vào khu vực này và phát triển nó thành một trung tâm quyền lực thực sự cho triều đại của chúng ta."
@@ -814,6 +783,7 @@
  flavor_hab.1301.desc: "Nhà nhân văn học và nhà thơ nổi tiếng [target_character.GetName] đã tiếp cận [target_ruler.GetName] với đề xuất mở rộng [ShowBuildingTypeName('university')] bằng một trường cao đẳng chuyên về nghiên cứu nhân văn. Trường nhân văn này có thể giúp chúng ta thu hút thêm nhiều nghệ sĩ tài năng đến [ROOT.GetCountry.GetName] và thể hiện sự tận tâm của chúng ta đối với lý tưởng nhân văn."
  flavor_hab.1301.a: "Một kế hoạch tuyệt vời!"
  flavor_hab.1301.b: "Ý tưởng thật nực cười."
+ variable_habsburg_renaissance_prince_tt: "The Habsburg Renaissance Patronage is Established"
 
  flavor_hab.1302.title: "Theuerdank của [target_ruler.GetNameWithNoTooltip]"
  flavor_hab.1302.entry: "Theuerdank"
@@ -835,7 +805,7 @@
  flavor_hab.1400.desc: "Chúng tôi đã nhận được tin tức về một cuộc gặp gỡ đáng ngờ giữa một số người của chúng tôi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ở [ShowAreaName('austria_area')]. Một trong những người tham gia, trung thành với [target_ruler.GetName], đã thông báo cho chúng tôi về âm mưu của họ, sử dụng [target_pretender.GetName] để thúc đẩy các yêu cầu của riêng họ."
  flavor_hab.1400.a: "Hành vi thật đáng ghê tởm."
  mailberger_noble_rebels: "Mailberger Bund"
- mailberger_noble_rebels_joining: "Tất cả [ShowPopTypeName('nobles')] [pops|e] trong [ShowAreaName('austria_area')] đều thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [target_mailberger_noble_rebels.GetName]."
+ mailberger_noble_rebels_joining: "Tất cả [ShowPopTypeName('nobles')] [pops|e] trong [ShowAreaName('austria_area')] đều thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [target_mailberger_noble_rebels.GetName]." 
 
  flavor_hab.1401.title: "Sự quan tâm của [target_rebel.GetNameWithNoTooltip] đối với $mailberger_noble_rebels$"
  flavor_hab.1401.entry: "Ulrich von Eyczing tuyên bố ủng hộ phe nổi dậy."
@@ -931,6 +901,7 @@
  flavor_hab.1605.b.tt: "Điều này sẽ làm cho dân số của chúng ta theo dõi [ShowReligionNameWithNoTooltip('lutheran')] hài lòng."
  flavor_hab.1605.c: "Chúng ta nên loại bỏ dòng Tên."
  flavor_hab.1605.c.tt: "Điều này sẽ khiến dân số của chúng ta theo dõi [ShowReligionNameWithNoTooltip('lutheran')] rất vui."
+ variable_jesuit_colleges_sponsored_tt: "The Jesuit Colleges have been Sponsored"
 
  flavor_hab.1606.title: "Phản ứng ngược [ShowReligionAdjectiveWithNoTooltip('catholic')]"
  flavor_hab.1606.entry: "Đức Giáo hoàng và Tây Ban Nha không hài lòng về việc Dòng Tên từ chối."
@@ -938,13 +909,7 @@
  flavor_hab.1606.a: "Hãy khuất phục trước ý muốn của họ và cho phép Dòng Tên quay trở lại [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_hab.1606.a.entry: "Hãy nhượng bộ trước ý muốn của họ và cho phép dòng Tên trở lại đất nước chúng ta."
  flavor_hab.1606.b: "Chúng tôi từ chối yêu cầu của họ."
-
- flavor_hab.1607.title: "Hội đồng [ShowBuildingTypeNameWithNoTooltip('monastery')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
- flavor_hab.1607.entry: "Hội đồng Tu viện Áo"
- flavor_hab.1607.desc: "Với việc cuộc Cải cách lan đến đất nước chúng ta, nó cũng gây ra những hậu quả nghiêm trọng cho tổ chức [ShowBuildingTypeName('monastery')] của chúng ta. [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang phàn nàn về việc thiếu thành viên mới trong các tòa nhà [ShowBuildingTypeNameWithNoTooltip('monastery')] và tình trạng tài chính tuyệt vọng mà họ đang gặp phải. Chúng ta có thể thành lập một hội đồng để nắm quyền quản lý [ShowBuildingTypeNameWithNoTooltip('monastery')] với hy vọng giải quyết được vấn đề."
- flavor_hab.1607.a: "Cải cách cấu trúc [ShowBuildingTypeNameWithNoTooltip('monastery')]."
- flavor_hab.1607.a.tt: "Mở khóa [ShowProductionMethodName('hab_reformed_monastery_maintenance')] cho tất cả [ShowBuildingTypeNameWithNoTooltip('monastery')] tòa nhà trong nước ta."
- flavor_hab.1607.b: "Họ sẽ phải tự thích nghi thôi."
+ variable_jesuit_colleges_rejected_tt: "The Jesuit Colleges have been Rejected"
 
  flavor_hab.1608.title: "Lời thú tội Bohemia"
  flavor_hab.1608.entry: "$flavor_hab.1608.title$"
@@ -962,6 +927,7 @@
  flavor_hab.1609.a: "Hãy kiên quyết thúc đẩy việc cải đạo sang Công giáo."
  flavor_hab.1609.b: "Hãy truyền bá đức tin chân chính bằng các biện pháp hòa bình."
  flavor_hab.1609.c: "Hãy tập trung vào sự đoàn kết hơn là tôn giáo."
+ variable_hab_enable_recatholicization_tt: "The Catholic Faction has been Backed in the Imperial Diet"
 
  flavor_hab.1700.title: "Ngân hàng dành cho [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_hab.1700.entry: "$flavor_hab.1700.title$"
@@ -989,6 +955,7 @@
  flavor_hab.1801.desc: "Các khoản đầu tư của chúng tôi vào những người thợ dệt ở [ShowProvinceDefinitionName('muhlviertel_province')] đã rất thành công! Ngành [ShowBuildingTypeName('cloth_manufactory')] đã được thành lập đang phát triển mạnh mẽ trong khu vực và chắc chắn rằng những ngành công nghiệp này sẽ mang lại lợi ích cho nền kinh tế của chúng ta trong những năm tới."
  flavor_hab.1801.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_hab.1801.a.entry: "$common_string_brilliant$"
+ variable_hab_push_for_muhlviertel_textile_industry_tt: "The [ShowProvinceDefinitionName('muhlviertel_province')] Textile Industry is Being Promoted"
 
  flavor_hab.1802.title: "Ngành công nghiệp dệt may thất bại của [ShowLocationNameWithNoTooltip('linz')]"
  flavor_hab.1802.entry: "Thất bại trong sản xuất dệt may Mühlviertel"
@@ -1010,6 +977,7 @@
  flavor_hab.1901.a.entry: "$common_string_brilliant$"
  flavor_hab.1901.b: "[target_mentor.GetNameWithNoTooltip] là đủ rồi."
  flavor_hab.1901.b.entry: "Chỉ cần người hướng dẫn là đủ rồi."
+ variable_samuel_oppenheimer_hired_tt: "Samuel Oppenheimer has been Hired as Court Banker"
 
  flavor_hab.1902.title: "Sự hỗ trợ chiến tranh của [target_character.GetNameWithNoTooltip]"
  flavor_hab.1902.entry: "Ngân hàng của triều đình tài trợ trong thời chiến."
@@ -1050,6 +1018,7 @@
  flavor_hab.2101.b: "Một chút vàng chắc chắn sẽ khiến họ im miệng."
  flavor_hab.2101.c: "Họ có thể muốn được nhắc nhở về người [ROOT.GetCountry.GetGovernment.GetRulerTitle] của họ là ai."
  flavor_hab.2101.c.entry: "Có lẽ họ cần được nhắc nhở về người cai trị của họ là ai."
+ variable_hab_reforms_of_enlightenment_tt: "The Reforms of Enlightenment have been Enacted"
 
  flavor_hab.2102.title: "Không có phản ứng tiêu cực nào đối với các cuộc cải cách."
  flavor_hab.2102.entry: "$flavor_hab.2102.title$"
@@ -1123,12 +1092,15 @@
  flavor_hab.2401.title: "Một khúc dạo đầu [GetCountry('HAB').GetAdjectiveWithNoTooltip]"
  flavor_hab.2401.desc: "Một đề xuất bất ngờ đã đến từ [GetCountry('HAB').GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle]:: một cuộc hôn nhân giữa [austrian_ruler.GetName] và [target_princess.GetName], con gái của [bohemian_ruler.GetName]. Người Áo nói về sự hòa giải, đề xuất rằng một cuộc hôn nhân như vậy sẽ khôi phục hòa bình và ổn định giữa các vương quốc của chúng ta sau nhiều năm ngờ vực. Tuy nhiên, nhiều người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta nghi ngờ mục đích thực sự của họ là giành lại ảnh hưởng đối với [ROOT.GetCountry.GetName], thậm chí có thể đặt nền móng cho tham vọng triều đại của họ. Những người ủng hộ đề xuất lập luận rằng một liên minh mạnh mẽ với [GetCountry('HAB').GetNameWithNoTooltip] có thể bảo vệ [ROOT.GetCountry.GetNameWithNoTooltip] khỏi các mối đe dọa từ bên ngoài, trong khi những người phản đối cảnh báo rằng nó có thể dẫn đến sự thống trị của [GetCountry('HAB').GetAdjectiveWithNoTooltip] đối với vương quốc của chúng ta."
  flavor_hab.2401.a: "Cuộc hôn nhân này có thể phục vụ lợi ích của chúng ta."
+ flavor_hab.2401.a.contingency_tt: "The marriage and diplomatic benefits will only occur if both prospective spouses remain eligible when the marriage is arranged."
  flavor_hab.2401.b: "Chúng ta không thể tin tưởng vào ý định của họ."
  
  flavor_hab.2402.title: "[GetCountry('BOH').GetNameWithNoTooltip] Chấp nhận đề xuất của chúng tôi"
  flavor_hab.2402.entry: "Phản hồi tích cực"
- flavor_hab.2402.desc: "[GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] đã chấp nhận đề nghị liên minh hôn nhân của chúng tôi, kết hợp [austrian_ruler.GetName] với [target_princess.GetName]. Cuộc hôn nhân này đã thắp lên hy vọng rằng ảnh hưởng của [ROOT.GetCountry.GetAdjective] có thể một ngày nào đó được khôi phục ở [GetCountry('BOH').GetNameWithNoTooltip], thậm chí có thể dẫn đến việc triều đại của chúng tôi giành lại ngai vàng. Hiện tại, sự kết hợp này là một bước tiến tới hòa bình và thịnh vượng chung giữa các vương quốc của chúng ta."
+ flavor_hab.2402.valid.desc: "The [GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] has accepted our proposal for a dynastic marriage. The planned union between [austrian_ruler.GetName] and a[target_princess.GetName] can now be solemnized, promising closer ties between our two realms and renewed [ROOT.GetCountry.GetAdjective] influence in [GetCountry('BOH').GetNameWithNoTooltip]."
+ flavor_hab.2402.failed.desc: "Although the [GetCountry('BOH').GetAdjective] [GetCountry('BOH').GetGovernment.GetCourtTitle] previously agreed to our marriage proposal, the arrangement can no longer proceed. One of the prospective spouses is no longer available, or some other impediment stands in the way of their union. Our hopes of bringing the two sides together through marriage have fallen apart."
  flavor_hab.2402.a: "Một sự kiện trọng đại!"
+ flavor_hab.2402.b: "The marriage can no longer take place."
  
  flavor_hab.2403.title: "[GetCountry('BOH').GetNameWithNoTooltip] Từ chối đề xuất của chúng tôi"
  flavor_hab.2403.entry: "Phản hồi tiêu cực"
@@ -1172,14 +1144,14 @@
 
 #converted Events Loc
 
-# flavor_hab.21.title: "Cuộc nổi dậy của nông dân ở Áo"
-# flavor_hab.21.desc: "Những năm 1620 được đặc trưng bởi mùa đông dài và lạnh giá, mùa xuân đến muộn và mùa hè lạnh và ẩm ướt, dẫn đến mất mùa và giá ngũ cốc tăng mạnh. Trong bầu không khí căng thẳng gia tăng đó, một hiện tượng khí hậu khắc nghiệt bất thường đã xảy ra. Năm 1626, vào tuần cuối cùng của tháng 5, giữa thời kỳ sinh trưởng, mùa đông quay trở lại. Nhiệt độ giảm xuống khiến các hồ và sông đóng băng và cây cối rụng lá. Sự trở lại bất ngờ của mùa đông gây ra sự hoảng loạn và lo lắng trong số những người nông dân, những người không thể nhớ nổi mình từng trải qua sự tàn phá mùa màng khủng khiếp như vậy. Sự kiện này, kết hợp với sự đàn áp tàn bạo đối với những người theo đạo Tin lành, đã dẫn đến cuộc nổi dậy của phần lớn nông dân theo đạo Tin lành ở Thượng Áo, những người đã cam kết trung thành với Bavaria. Sau những trận chiến ác liệt, nông dân bị đánh bại, và năm 1628, đất nước lại rơi vào tay hoàng đế."
-# flavor_hab.21.a: "Chúng phải bị nghiền nát."
+# flavor_hab.21.title: "Peasant Revolt in Austria"
+# flavor_hab.21.desc: "The 1620s were characterized by long and cold winters, late springs and cold and wet summers, leading to crop-failure and sharp increases in grain prices. Into this atmosphere of enhanced tension broke a climatic event of unusual severity. In 1626, during the last week of May, in the middle of the vegetation period, winter returned. The temperature fell so that lakes and rivers froze and trees shed their leaves. The unexpected return of winter caused panic and anxiety among the peasants who could not remember ever experiencing such destruction of their fields. This event, combined with the brutal persecution of Protestants, led the mainly Protestant peasants of Upper Austria, pledged to Bavaria, to revolt. The peasants were defeated after heavy fighting, and in 1628 the country passed into the hands of the emperor again."
+# flavor_hab.21.a: "They must be crushed"
  
-# flavor_hab.22.title: "Cuộc nổi dậy của giới quý tộc ở Hungary"
-# flavor_hab.22.desc: "Trải qua nhiều cuộc xung đột, dòng họ cầm quyền Habsburg ở Hungary đã thiết lập một khuôn mẫu sau đây trong việc đối xử với giới quý tộc của họ. Trong thời kỳ chiến tranh với nước ngoài, giới quý tộc được ban cho những đặc quyền mà sau đó nhà vua cố gắng thu hồi ngay khi hòa bình lập lại. Điều này, đương nhiên, thường gây ra các cuộc nổi dậy. Theo khuôn mẫu này, thuế và nghĩa vụ quân sự đã được áp đặt lên giới quý tộc sau chiến thắng quyết định của Hungary trước người Thổ Nhĩ Kỳ năm 1699. Nhưng, khi Áo gây chiến với Pháp năm 1703, giới quý tộc lại nổi dậy một lần nữa và buộc Hoàng đế Charles V phải khôi phục lại hệ thống đặc quyền cũ cho giới quý tộc, trong Hiệp ước Szatmar năm 1711."
-# flavor_hab.22.a: "Họ nên biết vị trí của mình."
-# flavor_hab.22.b: "Hãy nhượng bộ thêm"
-# hungarian_nobles: "Cuộc nổi dậy của giới quý tộc Hungary"
-# hungarian_nobles_joining: "Tất cả [ShowCultureName('hungarian')] [pops|e] sẽ tham gia [hungarian_nobles.GetName]"
- 
+# flavor_hab.22.title: "Noble Revolt in Hungary"
+# flavor_hab.22.desc: "As struggles came and went the ruling family of Hungary, the Habsburgs, had established the following pattern in treating their nobility. During times of foreign war, nobles were granted rights which the crown then tried to recall as soon as peace came. This, naturally, often triggered revolts. Following this pattern, taxes and military drafts were imposed upon the nobles after Hungary's decisive victory over the Turks in 1699. But, when Austria went to war with France in 1703, the nobles revolted once again, and forced the Emperor Charles V to restore the old system of noble privileges, in the Peace of Szatmar of 1711."
+# flavor_hab.22.a: "They should learn their place"
+# flavor_hab.22.b: "Give more concessions"
+# hungarian_nobles: "Hungarian Nobles Uprising"
+# hungarian_nobles_joining: "All [ShowCultureName('hungarian')] [pops|e] will join [hungarian_nobles.GetName]"
+

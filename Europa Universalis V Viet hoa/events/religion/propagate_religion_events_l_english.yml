@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  propagate_religion_events.1.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Các nhà giao dịch tại [target_location.GetNameWithNoTooltip]"
  propagate_religion_events.1.desc: "[target_country.GetAdjective] [ShowReligionGroupAdjective('muslim')] Các thương nhân ngày càng trở nên phổ biến ở các cảng của chúng ta, và chúng ta đã quen với họ và tôn giáo của họ. Đặc biệt ở [target_location.GetName], những thương nhân này đã trở nên phổ biến đến mức họ đã cảm thấy như một phần không thể thiếu của dân cư địa phương.\n\nGần đây, một số thương nhân này đã tiếp cận [ROOT.GetCountry.GetGovernment.GetCourtTitle], yêu cầu được phép xây dựng một khu định cư riêng của họ, ngay bên ngoài [target_location.GetNameWithNoTooltip] chính quyền."
  propagate_religion_events.1.a: "Điều này chỉ mang lại kết quả tốt đẹp."
@@ -18,7 +18,7 @@
  propagate_religion_events.4.title: "Phép lạ"
  propagate_religion_events.4.desc: "Một học giả [target_character.GetWomanMan] từ [target_country.GetName] được cho là đã chữa khỏi một căn bệnh hiểm nghèo cho một số người dân ở [target_location.GetName]. Người dân địa phương đều rất ấn tượng và đã chọn theo tín ngưỡng của vị hiền triết này để [target_character.GetHerHis] Thượng đế có thể bảo vệ họ trong tương lai."
  propagate_religion_events.4.a: "Đây là một dấu hiệu tốt."
- propagate_religion_events.4.b: "Chúng ta hãy mời [target_character.GetWomanMan] này đến [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]."
+ propagate_religion_events.4.b: "Chúng ta hãy mời [target_character.GetWomanMan] này đến [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]." 
 
  propagate_religion_events.5.title: "Nhà thờ Hồi giáo được thành lập vào năm [target_location.GetNameWithNoTooltip]"
  propagate_religion_events.5.desc: "Những tín đồ [target_location.GetDominantReligion.GetAdjective] của [target_location.GetName] đã thiết lập một nơi mới để làm nhà thờ Hồi giáo của họ. Nhà thờ Hồi giáo là trung tâm mới rõ ràng của cộng đồng và có khả năng sẽ thu hút nhiều người hơn đến định cư ở đây. Nó cũng sẽ tạo điều kiện thuận lợi cho việc cải đạo người dân địa phương trong toàn khu vực. \n\n Có dấu hiệu rõ ràng cho thấy nhà thờ Hồi giáo mới này một phần được tài trợ bởi nhiều thương nhân [target_country.GetAdjective] đang hoạt động trong khu vực, và trong chính phủ của chúng ta, một số người lo ngại rằng điều này có thể dẫn đến ảnh hưởng không đáng có đối với họ và tôn giáo của họ."

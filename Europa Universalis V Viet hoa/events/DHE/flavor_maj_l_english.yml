@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  
  flavor_maj.1.title: "Sách Các Vua"
  flavor_maj.1.entry: "$flavor_maj.1.title$"
@@ -92,6 +92,7 @@
  flavor_maj.13.b: "Nước sạch cho người dân."
  flavor_maj.13.c: "Đây chỉ là một khoản chi tiêu phù phiếm, chúng ta không cần đến nó."
  flavor_maj.13.historical_info: "Với hồ nước trũng cùng các điện thờ và kênh dẫn nước, khu phức hợp này tượng trưng cho núi Meru và đại dương vũ trụ trong vũ trụ học Hindu-Phật giáo. Nơi đây được sử dụng cho các nghi lễ thanh tẩy và phản ánh sự coi trọng tính thiêng liêng của nước trong thời kỳ Đế chế Majapahit."
+ variable_maj_had_temples_event_variable_tt: "Our Temples have been Restored"
 
  flavor_maj.14.title: "Candi Surawana"
  flavor_maj.14.entry: "$flavor_maj.14.title$"
