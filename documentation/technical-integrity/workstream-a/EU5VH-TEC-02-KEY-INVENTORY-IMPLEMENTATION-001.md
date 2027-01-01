@@ -5,7 +5,7 @@
 - **Status:** DRAFT — IMPLEMENTATION CANDIDATE; TESTS NOT RUN
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
-- **Implementation candidate commit:** 6fe0c8c84685b821a8d0324a550152950bc0a048
+- **Implementation candidate code/test commit (static correction baseline):** 9183400492811073c8b5c1d436e17f3481bfed1b
 - **Baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Date:** 2027-01-01
 
@@ -45,6 +45,16 @@ The new test module currently defines tests for:
 - many-to-one path-map rejection.
 
 **Execution state: NOT RUN.** No Python interpreter/test execution environment was available through the connected repository actions in this work session. The presence of tests is not evidence that they pass. Syntax, runtime behavior, schema conformance and test outcomes remain unverified until run at an exact commit in a suitable environment.
+
+### Static correction pass (2027-01-01)
+
+A read-only source inspection identified and corrected three defects before execution:
+
+- A literal `\\n` sequence had been embedded between two Python statements in the comparator, making the source syntactically invalid. It was replaced with an actual source newline.
+- Occurrence identity construction used the two-character separator `\\0` rather than a NUL delimiter. Both identity construction sites now use `\\0` as a Python escape sequence, producing a NUL separator at runtime.
+- The physical-line assertion in the token-preservation test expected five lines although its fixture contains four physical lines. The expected count is now four.
+
+These are source-level corrections only. No Python compilation, test execution, correction-suite execution, inventory run or JSON Schema validation has been performed. Both schema files were successfully parsed as JSON text during static inspection; this does not establish JSON Schema validity or conformance of generated artifacts.
 
 ## 4. Known limitations and pending validation
 
