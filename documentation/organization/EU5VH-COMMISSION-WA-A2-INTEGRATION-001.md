@@ -149,7 +149,7 @@ Any stop condition requiring scope expansion must be returned to the Project Own
 
 ## 9. Decision boundaries
 
-This Commission, if approved, authorizes only the bounded documentation reconciliation and integration of current `main` into PR #22 as described above.
+This Commission authorizes only the bounded documentation reconciliation and integration of current `main` into PR #22 as described above. The Project Owner approval and execution status are recorded in Section 10.
 
 It does **not**:
 - authorize PR #22 Ready or merge into `main`;
