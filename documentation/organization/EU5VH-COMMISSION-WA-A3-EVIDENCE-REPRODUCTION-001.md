@@ -26,7 +26,7 @@ This is an evidence-integrity pass. It does not expand the technical verificatio
 
 **Commission status: APPROVED — COMMISSIONED. Execution authorization: APPROVED — LIMITED EXECUTION (Project Owner approval recorded 2027-01-01).** The Project Owner explicitly authorized the three exact commands in Verification Plan v0.2 to proceed despite AC-02 remaining NOT MET / BLOCKED because the historical original artifacts were unavailable. This authorization did not waive AC-02, permit substitution of fresh artifacts for historical originals, or expand the command scope.
 
-Upon separate explicit Project Owner execution approval, the authorized work is limited to:
+Under the Project Owner's approved limited execution authorization, the authorized work was limited to:
 
 1. Re-fetch the exact A3 Verification Plan v0.2, Execution Evidence Record v0.1, PR #23 state and all relevant source/target identities. Record the actual PR head and base at execution start.
 2. Obtain the original execution transcript and JSON report from the executor's original environment using an approved, read-only transfer method. Preserve original bytes; do not reconstruct or edit them.
