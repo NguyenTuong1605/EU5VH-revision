@@ -173,6 +173,6 @@ These are Project Owner-provided execution observations. The scanner manifest se
 
 **Deliverable:** [EU5VH-TEC-04 Evidence Reproduction Report v0.1](../technical-integrity/workstream-a/EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001.md).
 
-**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact does not replace the historical original JSON. The transcript pathname now reported present is identical to the previously recorded historical path, but its byte identity and custody remain unresolved; it does not satisfy AC-02 without provenance, size and SHA-256 verification. The reproduction report is submitted for Independent Review; Project Owner disposition remains pending.
+**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact does not replace the historical original JSON. The transcript pathname now reported present is identical to the previously recorded historical path, but its byte identity and custody remain unresolved; it does not satisfy AC-02 without provenance, size and SHA-256 verification. The reproduction report has received a comment-only internal consistency review from the connected PR-author identity (PASS WITH RECORDED LIMITATIONS); this does not satisfy the independent-review gate. External Independent Review and Project Owner disposition remain pending.
 
 No PR #23 lifecycle change, source/test/fixture/workflow change, CI dispatch, parser/runtime/UI execution, TEC-04 final acceptance, Workstream A / ORA acceptance or release authorization is made by this record.
