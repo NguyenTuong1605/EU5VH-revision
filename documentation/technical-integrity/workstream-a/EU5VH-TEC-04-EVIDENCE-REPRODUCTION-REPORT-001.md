@@ -146,7 +146,7 @@ Prior retrieval attempts did not obtain those original bytes from the original e
 The Project Owner reports that the full terminal transcript is present at:
 `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`
 
-Its bytes, size and SHA-256 were not supplied in the record available to this report author and were not independently acquired or inspected. The path is recorded as a Codespace-host artifact location only. Do not confuse it with acquisition of the historical transcript from the earlier executor host.
+**Path-identity ambiguity:** this is the exact same pathname previously recorded for the historical executor transcript. The current statement that a full transcript is present at that path does not, by itself, establish whether the bytes are the original historical transcript, a newly generated Codespaces transcript saved under the same name, or a copied file. No host/session provenance, byte size or SHA-256 for the currently present file was supplied, and the bytes were not independently acquired or inspected. Therefore the file cannot yet be assigned to either evidence period or used to satisfy AC-02.
 
 ### 5.3 Comparison
 
@@ -157,7 +157,7 @@ Its bytes, size and SHA-256 were not supplied in the record available to this re
 | Corpus | 49 fixtures; 41 executable / 8 evidence-only | Same totals; 21/21 baseline unchanged | MATCH — output-level |
 | Lexical scan | 584 files / 253,404 entries; two unmatched closing brackets previously recorded | 584 files / 253,404 entries; two unmatched closing brackets, attributed to same file | MATCH — summary-level |
 | Historical JSON bytes | Not acquired | Fresh JSON SHA-256 recorded separately | AC-02 remains blocked |
-| Historical transcript bytes | Not acquired | New transcript path reported; hash not recorded | AC-02 remains blocked |
+| Transcript bytes | Historical original not acquired | Same pathname is now reported present; period/custody ambiguous and hash not recorded | AC-02 remains blocked |
 
 The comparison is based on historical documentation and the newly supplied terminal results, not a byte-for-byte comparison of historical and fresh artifacts.
 
