@@ -5,7 +5,7 @@
 - **Status:** DRAFT — IMPLEMENTATION CANDIDATE; TESTS EXECUTED
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
-- **Implementation candidate code/test commit:** 8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a
+- **Implementation candidate code/test commit:** 8bb38d6504379c13c9c4f865b8636606fdefcd59
 - **Baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Date:** 2027-01-01
 
@@ -47,12 +47,14 @@ The new test module currently defines tests for:
 - source/target comparison and missing-key reporting;
 - many-to-one path-map rejection.
 
-**Execution state: EXECUTED.** The suite was run at commit `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a` in a clean detached checkout.
+**Execution state: EXECUTED.** The suite was run at commit `8bb38d6504379c13c9c4f865b8636606fdefcd59` in a clean detached checkout.
 
 ### Validation evidence (2027-01-01)
 
 - Environment: Python `3.14.2`; Linux `6.8.0-1073-azure x86_64`.
-- Repository HEAD before validation: `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a`.
+- Repository HEAD before/for validation: `8bb38d6504379c13c9c4f865b8636606fdefcd59`.
+- Historical validation at earlier implementation commit `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a` remains preserved; it was not used to replace the final correction validation.
+- SHA reconciliation: commit `0029ec317ba18cfccfdbc60101d562b5cdf2bf49` was the prior PR head. Commit `8bb38d6504379c13c9c4f865b8636606fdefcd59` contains the A2 code/test/schema corrections and is the exact code-validation SHA.
 - Worktree before validation: clean.
 - Worktree after validation: clean after generated `__pycache__` directories were removed.
 - Python syntax compilation: PASS, exit code 0.
@@ -103,4 +105,4 @@ These corrections were followed by fresh Python compilation, A2 unittest executi
 
 ## 6. Disposition
 
-This is an implementation candidate submitted for technical review. A2-AC-07 and A2-AC-08 are supported by execution evidence at commit `8b12d8467f4fea3c761fed85addcbdbbf6fc0a3a`. Project Owner final acceptance and Independent Review disposition remain outside this execution record. No TEC-02 PASS or final Workstream A acceptance is claimed.
+This is an implementation candidate submitted for technical review. A2-AC-07 and A2-AC-08 are supported by execution evidence at commit `8bb38d6504379c13c9c4f865b8636606fdefcd59`. Project Owner final acceptance and Independent Review disposition remain outside this execution record. No TEC-02 PASS or final Workstream A acceptance is claimed.
