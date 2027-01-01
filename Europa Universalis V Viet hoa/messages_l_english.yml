@@ -3725,7 +3725,7 @@
  #
  PERFORM_fortify_key_location_ACTION_SETUP: "When a [country|e] performs [ShowGenericActionName('fortify_key_location')] during the [ShowSituationName('italian_wars')] [situation|e]."
  PERFORM_fortify_key_location_ACTION_HEADER: "$MESSENGER$"
- PERFORM_fortify_key_location_ACTION_TITLE: "Fortify Key Location!"
+ PERFORM_fortify_key_location_ACTION_TITLE: "Củng cố địa điểm trọng yếu!"
  PERFORM_fortify_key_location_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] are fortifying a strategic location."
  PERFORM_fortify_key_location_ACTION_LOG: "Fortified a key location."
  PERFORM_fortify_key_location_ACTION_BTN1: "OK"
@@ -3735,7 +3735,7 @@
  #
  WE_PERFORM_fortify_key_location_ACTION_SETUP: "When we perform [ShowGenericActionName('fortify_key_location')] during the [ShowSituationName('italian_wars')] [situation|e]."
  WE_PERFORM_fortify_key_location_ACTION_HEADER: "$MESSENGER$"
- WE_PERFORM_fortify_key_location_ACTION_TITLE: "Location Fortified!"
+ WE_PERFORM_fortify_key_location_ACTION_TITLE: "Đã củng cố địa điểm!"
  WE_PERFORM_fortify_key_location_ACTION_EFFECTS: "We are fortifying a strategic location."
  WE_PERFORM_fortify_key_location_ACTION_LOG: "We fortified a key location."
  WE_PERFORM_fortify_key_location_ACTION_BTN1: "OK"
@@ -3745,7 +3745,7 @@
  #
  OTHER_PERFORMS_fortify_key_location_ACTION_SETUP: "When a [country|e] performs [ShowGenericActionName('fortify_key_location')] during the [ShowSituationName('italian_wars')] [situation|e]."
  OTHER_PERFORMS_fortify_key_location_ACTION_HEADER: "$MESSENGER$"
- OTHER_PERFORMS_fortify_key_location_ACTION_TITLE: "Key Location Fortified!"
+ OTHER_PERFORMS_fortify_key_location_ACTION_TITLE: "Địa điểm trọng yếu đã được củng cố!"
  OTHER_PERFORMS_fortify_key_location_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] are fortifying a strategic location."
  OTHER_PERFORMS_fortify_key_location_ACTION_LOG: "[SCOPE.sCountry('actor').GetName] fortified a key location."
  OTHER_PERFORMS_fortify_key_location_ACTION_BTN1: "OK"
@@ -4086,7 +4086,7 @@
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_MAP: ""
  #
  PERFORM_rot_declare_conquest_ambition_ACTION: "Tham vọng chinh phục của [target.GetName] đã được tuyên bố!"
- PERFORM_rot_declare_conquest_ambition_ACTION_SETUP: "Khi một quốc gia tuyên bố một khu vực nào đó là tham vọng chinh phục của họ."
+ PERFORM_rot_declare_conquest_ambition_ACTION_SETUP: "Khi một quốc gia tuyên bố một vùng nào đó là tham vọng chinh phục của họ."
  PERFORM_rot_declare_conquest_ambition_ACTION_HEADER: "$MESSENGER$"
  PERFORM_rot_declare_conquest_ambition_ACTION_TITLE: "Tham vọng chinh phục đã được tuyên bố!"
  PERFORM_rot_declare_conquest_ambition_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã tuyên bố [SCOPE.sRegion('target').GetName] là tham vọng chinh phục của họ!"
@@ -4096,7 +4096,7 @@
  PERFORM_rot_declare_conquest_ambition_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_rot_declare_conquest_ambition_ACTION_MAP: ""
  #
- WE_PERFORM_rot_declare_conquest_ambition_ACTION_SETUP: "Khi chúng ta tuyên bố một khu vực nào đó là tham vọng chinh phục của mình."
+ WE_PERFORM_rot_declare_conquest_ambition_ACTION_SETUP: "Khi chúng ta tuyên bố một vùng nào đó là tham vọng chinh phục của mình."
  WE_PERFORM_rot_declare_conquest_ambition_ACTION_HEADER: "$MESSENGER$"
  WE_PERFORM_rot_declare_conquest_ambition_ACTION_TITLE: "Tham vọng chinh phục được tuyên bố"
  WE_PERFORM_rot_declare_conquest_ambition_ACTION_EFFECTS: "$EFFECT$"
@@ -14914,7 +14914,7 @@ EDUCATION_CHANGED_MAP: ""
 
  PERFORM_set_province_capital_ACTION_SETUP: "When we set a new [province_capital|e]."
  PERFORM_set_province_capital_ACTION_HEADER: "$MESSENGER$"
- PERFORM_set_province_capital_ACTION_TITLE: "New Province Capital!"
+ PERFORM_set_province_capital_ACTION_TITLE: "Thủ phủ tỉnh mới!"
  PERFORM_set_province_capital_ACTION_EFFECTS: "$EFFECT$"
  PERFORM_set_province_capital_ACTION_LOG: "We designated [SCOPE.sLocation('target').GetName] as the province capital."
  PERFORM_set_province_capital_ACTION_BTN1: "OK"

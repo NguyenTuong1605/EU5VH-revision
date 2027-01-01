@@ -54,7 +54,7 @@
  twilight_of_the_tsardom.10.c: "Do not take a side in this conflict."
  
  bul_restore_the_realms_unity: "Restore the Realm's Unity"
- bul_restore_the_realms_unity_desc: "Areas that were once an integral part of the [GetCountry('BUL').GetFlavorRank] have slipped away from our control, and are no longer subject to the authority of the throne. If we are to survive this twilight, we must ensure their reunification with the homeland. By force, if need be..."
+ bul_restore_the_realms_unity_desc: "Những khu vực từng là một phần không thể tách rời của [GetCountry('BUL').GetFlavorRank] đã tuột khỏi tầm kiểm soát của ta, không còn phục tùng ngai vàng. Nếu muốn sống sót qua buổi hoàng hôn này, ta phải bảo đảm chúng được đoàn tụ với đất mẹ. Bằng vũ lực, nếu cần..."
  bul_reassert_our_authority: "Reassert Our Authority"
  bul_reassert_our_authority_desc: "The internal weakness of [GetCountry('BUL').GetName] has emboldened many elites across the [GetCountry('BUL').GetFlavorRank], who now defy our authority and rule their lands as if they answered to no one. We must prevent further fragmentation of the realm by reasserting control over their territories and forcing them to bend the knee once again."
  bul_push_for_diplomatic_reintegration: "Push For Diplomatic Reintegration"

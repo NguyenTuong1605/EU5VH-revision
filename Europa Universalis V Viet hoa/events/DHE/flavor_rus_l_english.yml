@@ -201,7 +201,7 @@
  
  flavor_rus.27.title: "Cuộc nổi dậy Pugatchev"
  flavor_rus.27.entry: "$flavor_rus.27.title$"
- flavor_rus.27.desc: "Sự bất mãn lan rộng với những điều kiện khắc nghiệt mà [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] phải đối mặt và sự phản đối chung đối với bất kỳ nỗ lực hiện đại hóa và đa dạng hóa nền kinh tế nào đã châm ngòi cho một cuộc nổi dậy ở khu vực [ShowRegionName('ural_region')]. Được dẫn dắt bởi một thủ lĩnh nổi loạn lôi cuốn tên là [yemelyan_pugatchev.GetName], ông ta hứa hẹn sẽ bãi bỏ chế độ nông nô, giảm thuế và chấm dứt các cuộc cải cách hành chính."
+ flavor_rus.27.desc: "Sự bất mãn lan rộng với những điều kiện khắc nghiệt mà [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] phải đối mặt và sự phản đối chung đối với bất kỳ nỗ lực hiện đại hóa và đa dạng hóa nền kinh tế nào đã châm ngòi cho một cuộc nổi dậy ở vùng [ShowRegionName('ural_region')]. Thủ lĩnh cuộc nổi dậy, một người đầy lôi cuốn tên là [yemelyan_pugatchev.GetName], hứa sẽ bãi bỏ chế độ nông nô, giảm thuế và chấm dứt các cuộc cải cách hành chính."
  flavor_rus.27.a: "Quần chúng đang hành động."
  pugatchev_uprising: "Cuộc nổi dậy Pugatchev"
  pugatchev_uprising_tt: "Nhiều [pops|e] sau đó [ShowRegionName('ural_region')] tham gia [pugatchev_uprising.GetName]"

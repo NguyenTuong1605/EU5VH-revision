@@ -99,7 +99,7 @@
  italian_wars.100.a: "Fortius quo fidelius!"
  italian_wars.100.b: "Our sovereignty is unquestionable!"
  demand_vassalization_from_members_tt: "As the victorious League leader, we will demand vassalization from our fellow members"
- league_locations_owned_desc: "Locations owned by our League"
+ league_locations_owned_desc: "Địa điểm do Liên minh của ta sở hữu"
  iw_send_aid_tt: "Chúng tôi sẽ lựa chọn hỗ trợ người được chọn [country|e] thông qua một mã thông báo [manpower|e] hoặc [gold|e]"
 
  italian_wars.200.desc: "Cuộc chiến tranh Ý được mong đợi từ lâu cuối cùng đã kết thúc. Với sự tan rã của tất cả các liên minh nước ngoài tìm cách khuất phục đất nước chúng ta, hòa bình và thịnh vượng đã trở lại bán đảo của chúng ta. Con đường đã được mở ra cho sự vươn lên của chúng ta với tư cách là những người chủ thực sự của [ShowRegionName('italy_region')]."

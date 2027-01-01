@@ -546,7 +546,7 @@
  keep_as_territory_OUTCOME: "[LOCATION.GetName] has been integrated as a territory of [COUNTRY.GetName]."
  province_definition_population: "Dân số tỉnh"
  area_population: "Dân số khu vực"
- region_population: "Dân số khu vực"
+ region_population: "Dân số vùng"
  sub_continent_population: "Dân số tiểu lục địa"
  continent_population: "Dân số lục địa"
  capital_movement: "Di chuyển vốn"

@@ -161,7 +161,7 @@
  INCOMING_OFFER_TITLE_request_circle_infrastructure_expansion: "$request_circle_infrastructure_expansion$"
  request_circle_infrastructure_expansion_timeout_tt: "No country has used the  $request_circle_infrastructure_expansion$ [diplomatic_action|e] in the last 2 years"
 
- request_new_circle_titles: "Elevate Country in Circle"
+ request_new_circle_titles: "Nâng tước vị Quốc gia trong Đế quốc khu"
  request_new_circle_titles_desc: "Demand the elevation of our country within our Imperial Circle."
  request_new_circle_titles_act: "$request_new_circle_titles_desc$"
  request_new_circle_titles_effect_text: "[SCOPE.sCountry('actor').GetName] demand the elevation of their country."

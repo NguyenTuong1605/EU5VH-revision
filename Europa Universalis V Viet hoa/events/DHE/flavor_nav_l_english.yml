@@ -56,7 +56,7 @@
  flavor_nav.6.d: "We should instead look towards the future."
 
  flavor_nav.7.title: "The Disputed Borderlands"
- flavor_nav.7.entry: "Division of the Border Regions"
+ flavor_nav.7.entry: "Phân chia các vùng biên giới"
  flavor_nav.7.desc: "Although relations between [ROOT.GetCountry.GetName] and [cas_country.GetName] have been hostile in the past, the rulers of [cas_country.GetNameWithNoTooltip] have never sought a full conquest of the [ROOT.GetCountry.GetFlavorRank]. However, in the borderlands of [ShowProvinceDefinitionName('biscay_province')], [ShowProvinceDefinitionName('gipuzkoa_province')], and [ShowProvinceDefinitionName('alava_province')], tensions have been mounting between the more powerful local families for some time over the region's poorly defined borders.\n\nWhile representatives for [cas_country.GetNameWithNoTooltip] and [our_ruler.GetName] have worked towards resolving the border disputes, the outbreak of the [ShowDisasterNameWithNoTooltip('castilian_civil_war')] in [cas_country.GetNameWithNoTooltip] has greatly stalled further negotiations, resulting in even more strife between the prominent regional dynasties.\n\nWith [cas_country.GetNameWithNoTooltip] now mired in internal conflict, representatives from these local families have petitioned [our_ruler.GetNameWithNoTooltip] to launch an invasion to claim the disputed lands."
  flavor_nav.7.a: "These territorial disputes, if not resolved, will likely continue to anger the [ROOT.GetCountry.GetAdjectiveWithNoTooltip] families."
  flavor_nav.7.b: "Suspend any further diplomatic talks: we must ensure our claim to the region stands!"

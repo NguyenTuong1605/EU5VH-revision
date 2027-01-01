@@ -34,7 +34,7 @@
  AI_DISPOSITION_RIVALS: "Đối thủ"
  AI_DISPOSITION_INDIFFERENT: "Vô tư"
  AI_DISPOSITION_FRIENDLY: "Friendly"
- AI_DISPOSITION_SELF: "Your Country"
+ AI_DISPOSITION_SELF: "Quốc gia của bạn"
 
  # AI disposition descriptions (tooltip body for each disposition)
  AI_DISPOSITION_ALARMED_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi bạn là mối đe dọa hiện hữu và có khả năng sẽ tìm kiếm các liên minh phòng thủ hoặc thực hiện hành động phủ đầu chống lại bạn."
@@ -84,7 +84,7 @@
  AI_DISPOSITION_RIVALS_MAPMODE_TITLE: "[COUNTRY.GetName] coi bạn là đối thủ"
  AI_DISPOSITION_INDIFFERENT_MAPMODE_TITLE: "[COUNTRY.GetName] thờ ơ"
  AI_DISPOSITION_FRIENDLY_MAPMODE_TITLE: "[COUNTRY.GetName] is Friendly toward you"
- AI_DISPOSITION_NO_PLAYER_COUNTRY: "Countries have no disposition toward you because you are not playing as a country."
+ AI_DISPOSITION_NO_PLAYER_COUNTRY: "Các quốc gia không có thiên hướng nào với bạn vì bạn không chơi quốc gia nào."
 
  # Disposition reason text (dynamic "why" lines appended to _DESC in GetDispositionToPlayerDesc)
  AI_DISPOSITION_REASON_ECO: "Nền kinh tế của bạn lớn hơn nhiều so với nền kinh tế của họ."

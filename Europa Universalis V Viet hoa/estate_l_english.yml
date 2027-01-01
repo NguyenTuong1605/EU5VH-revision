@@ -331,7 +331,7 @@
 #Papacy
 
  powerful_italian_families: "Gia đình [ShowCultureGroupNameWithNoTooltip('italian_group')] quyền lực"
- powerful_italian_families.tt: "Thủ đô của chúng ta KHÔNG nằm trong Khu vực [ShowRegionNameWithNoTooltip('italy_region')]"
+ powerful_italian_families.tt: "Thủ đô của chúng ta KHÔNG nằm trong Vùng [ShowRegionNameWithNoTooltip('italy_region')]"
  powerful_italian_families_desc: "Tình trạng hỗn loạn và bất tuân ở thành phố [ShowLocationName('rome')] và các điền trang [ShowCultureGroupName('italian_group')] khác đã gia tăng đáng kể sau khi [GetCountry('PAP').GetGovernment.GetRulerTitle] chuyển triều đình đến [ShowLocationName('avignon')]. Giờ đây, những vùng lãnh thổ đó nằm dưới sự kiểm soát của các gia đình quyền lực người Ý như Colonna và [ShowDynastyName('orsini_dynasty')], những người gần như hoàn toàn độc lập với [GetCountry('PAP').GetGovernment.GetRulerTitle]."
 
  french_cardinals: "[ShowCultureGroupNameWithNoTooltip('french_group')] Hồng y"

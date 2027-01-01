@@ -1697,7 +1697,7 @@
  MODIFIER_TYPE_DESC_abandon_colonial_charter_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] từ bỏ một [colonial_charter|e]."
  MODIFIER_TYPE_NAME_capital_movement_cost_modifier: "Chi phí vốn di chuyển"
  MODIFIER_TYPE_DESC_capital_movement_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần phải di chuyển một [capital|e]."
- MODIFIER_TYPE_NAME_set_province_capital_cost_modifier: "Set Province Capital Cost"
+ MODIFIER_TYPE_NAME_set_province_capital_cost_modifier: "Chi phí đặt Thủ phủ tỉnh"
  MODIFIER_TYPE_DESC_set_province_capital_cost_modifier: "This impacts how much it [costs|e] to set a [province_capital|e]."
  MODIFIER_TYPE_NAME_create_market_cost_modifier: "Tạo ra chi phí thị trường"
  MODIFIER_TYPE_DESC_create_market_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để tạo ra một [market|e] mới."
@@ -4898,7 +4898,7 @@
  MODIFIER_TYPE_NAME_can_raise_crusader_levies: "Can Raise Crusader Levies"
  MODIFIER_TYPE_DESC_can_raise_crusader_levies: "This lets us raise crusader levies from a religious order's holdings."
 
- MODIFIER_TYPE_NAME_characters_use_country_coa: "Country Coat-of-Arms"
+ MODIFIER_TYPE_NAME_characters_use_country_coa: "Quốc huy"
  MODIFIER_TYPE_DESC_characters_use_country_coa: "[characters|e] at our court display the [country|e] coat-of-arms on their portraits rather than that of their own [dynasty|e]."
 
  MODIFIER_TYPE_NAME_enable_doom: "Số phận"

@@ -301,7 +301,7 @@
  ALERT_BEING_ANNEXED_DISLOYAL: "#TBị Sáp Nhập#!\nChúng ta [overlord|e] $OVERLORD$ đã bắt đầu [annex|e] chúng ta.\n\nTuy nhiên, chừng nào chúng ta còn là [disloyal_subject|e] thì họ sẽ không tiến bộ. Nếu họ thành công, trò chơi sẽ kết thúc!\n\nChúng ta có thể tuyên chiến [war|e] với họ bằng [ShowCasusBelliName('cb_resist_annexation')] [casus_belli|e] của chúng ta!\n\n"
  ALERT_ANNEXING_DISLOYAL_SUBJECT_TITLE: "Sáp nhập thần dân bất trung"
  ALERT_ANNEXING_DISLOYAL_SUBJECT: "Chúng tôi đang cố gắng [annex|e] một [subject|e], nhưng chừng nào chúng vẫn còn là [disloyal_subject|e] thì chúng tôi sẽ không đạt được tiến bộ. Đây là sự lãng phí nguồn lực đáng tiếc.\n$SUBJECTS$\n\n"
- ALERT_ANNEXING_STALLED_LOW_OPINION_TITLE: "Annexing Countries with low opinion of us"
+ ALERT_ANNEXING_STALLED_LOW_OPINION_TITLE: "Đang sáp nhập các quốc gia có thiện cảm thấp với ta"
  ALERT_ANNEXING_STALLED_LOW_OPINION: "We are attempting to [annex|e] a [country|e], but while they have insufficient opinion of us, we will not make progress. This is a tragic waste of resources.\n$COUNTRIES$\n\n"
  ALERT_HAS_BAD_ACTORS_TITLE: "Diễn viên tồi"
  ALERT_HAS_BAD_ACTORS: "Chúng ta hiện đang là mục tiêu của một số hoạt động bất chính. Chúng ta nên thử sử dụng phản gián để triệt phá nó!"

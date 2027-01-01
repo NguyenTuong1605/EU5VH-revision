@@ -153,7 +153,7 @@
  timurs_demands_at: "Tất cả [target_country.GetAdjective] [subjects|e] trong [ShowRegionName('anatolia_region')] trở thành một [ShowSubjectTypeName('tributary')] của [from_country.GetName]"
 
  rise_of_timur.1031.title: "[from_country.GetAdjectiveWithNoTooltip] Mối đe dọa"
- rise_of_timur.1031.desc: "Sự bành trướng của [from_country.GetName] dường như không thể ngăn cản, và giờ đây chúng đã gõ cửa nhà chúng ta. Tham vọng của chúng trải rộng khắp khu vực [ShowRegionName('anatolia_region')], và chúng dường như không quan tâm đến những khó khăn mà chính chúng ta đã phải trải qua để trở thành cường quốc [ShowCultureGroupName('turkic_group')] nổi bật nhất trong khu vực, vì chúng muốn giành lấy danh hiệu đó cho riêng mình. Nếu chúng ta không liên minh với chúng và nhường vị trí của mình cho chúng, chắc chắn chúng sẽ cố gắng cưỡng chế điều đó bằng sức mạnh quân sự của mình."
+ rise_of_timur.1031.desc: "Sự bành trướng của [from_country.GetName] dường như không thể ngăn cản, và giờ đây chúng đã gõ cửa nhà chúng ta. Tham vọng của chúng trải rộng khắp vùng [ShowRegionName('anatolia_region')], và chúng dường như không quan tâm đến những khó khăn mà chính chúng ta đã phải trải qua để trở thành cường quốc [ShowCultureGroupName('turkic_group')] nổi bật nhất trong khu vực, vì chúng muốn giành lấy danh hiệu đó cho riêng mình. Nếu chúng ta không liên minh với chúng và nhường vị trí của mình cho chúng, chắc chắn chúng sẽ cố gắng cưỡng chế điều đó bằng sức mạnh quân sự của mình."
  rise_of_timur.1031.a: "Tuân thủ là điều có lợi nhất cho chúng ta."
  rise_of_timur.1031.a.tt: "Nếu chúng ta quỳ gối, [from_country.GetName] sẽ áp đặt những điều sau đây lên chúng ta:"
  rise_of_timur.1031.b: "Sự kiêu ngạo của họ không có giới hạn."

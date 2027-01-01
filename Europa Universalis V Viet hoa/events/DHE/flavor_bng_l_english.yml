@@ -60,7 +60,7 @@
 
  flavor_bng.10.title: "Ưu tiên [ShowRegionNameWithNoTooltip('bengal_region')]"
  flavor_bng.10.entry: "Ưu tiên khu vực Bengal"
- flavor_bng.10.desc: "Vùng đất của khu vực [ShowRegionName('bengal_region')] rất giàu tài nguyên. [target_character.GetName] và [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] mong muốn khai thác những tài nguyên đó, tạo ra các thành phố mới và thiết lập [ROOT.GetCountry.GetName] trở thành bá chủ kinh tế."
+ flavor_bng.10.desc: "Đất đai ở vùng [ShowRegionName('bengal_region')] rất giàu tài nguyên. [target_character.GetName] và [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] mong muốn khai thác những tài nguyên đó, tạo ra các thành phố mới và thiết lập [ROOT.GetCountry.GetName] trở thành bá chủ kinh tế."
  flavor_bng.10.a: "Chúng ta hãy bắt đầu quá trình mở rộng vào bên trong."
  flavor_bng.10.b: "Chúng ta hiện đang ở trong một vị thế kinh tế tốt."
 
