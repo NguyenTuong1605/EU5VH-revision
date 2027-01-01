@@ -2,7 +2,7 @@
 
 - Record ID: EU5VH-GOV-MIGRATION-001
 - Version: 0.2
-- Status: DRAFT — Pending Review
+- Status: APPROVED
 - Source artifact: EU5VH-GOV-001 — Repository Governance v0.1
 - Source path: documentation/governance/REPOSITORY_GOVERNANCE.md
 - Source revision: 6a69b2bb7fec1c98dbdd0109d9dba508afec30ad
@@ -11,10 +11,11 @@
 - Commission: EU5VH-COMMISSION-GOV-002
 - Review Correction Commission: EU5VH-COMMISSION-GOV-003
 - Decision: EU5VH-DEC-GOV-002
+- Approval decision: EU5VH-DEC-GOV-003
 
 ## 1. Purpose
 
-This record documents the controlled disposition of the former EU5VH-GOV-001 v0.1. The source document is preserved in Git history and is not restored at its former path. This record does not approve the successor policy.
+This record documents the controlled disposition of the former EU5VH-GOV-001 v0.1. The source document is preserved in Git history and is not restored at its former path. The Project Owner approved the successor policy EU5VH-ROP-001 v0.2 under EU5VH-DEC-GOV-003.
 
 ## 2. Migration principles
 
@@ -59,7 +60,7 @@ This record documents the controlled disposition of the former EU5VH-GOV-001 v0.
 
 This migration does not reproduce former role definitions, organizational lifecycle, decision rights, or release authority. Those subjects are already defined by ORG-001–ORG-005 v0.2. The successor proposal provides repository-level procedures and references those organizational controls.
 
-The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-ROP-001 v0.2 remains a proposal until separately approved.
+The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-ROP-001 v0.2 is the approved repository operating policy, effective under EU5VH-DEC-GOV-003.
 
 ## 5. Verification
 
@@ -76,4 +77,4 @@ The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-
 | Version | Date | Status | Change |
 |---|---|---|---|
 | 0.1 | 2027-01-01 | DRAFT — Superseded Draft | Initial provision-level migration record under EU5VH-COMMISSION-GOV-002. |
-| 0.2 | 2027-01-01 | DRAFT — Pending Review | Project Owner Review Correction Pass: clarified historical decisions, separation-of-duties mapping, commission-dependent role allocation, and deferred glossary controls under EU5VH-COMMISSION-GOV-003. |
+| 0.2 | 2027-01-01 | APPROVED | Project Owner approved the corrected migration record v0.2 under EU5VH-DEC-GOV-003. |
