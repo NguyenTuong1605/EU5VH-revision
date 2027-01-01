@@ -65,7 +65,7 @@ The comparison model distinguishes two questions:
 - SOURCE_FILE_ADDED, SOURCE_FILE_REMOVED, SOURCE_FILE_CHANGED;
 - SOURCE_KEY_ADDED, SOURCE_KEY_REMOVED;
 - SOURCE_VERSION_MARKER_CHANGED;
-- SOURCE_DUPLICATE_OCCURRENCE_ADDED, SOURCE_DUPLICATE_OCCURRENCE_REMOVED;
+- occurrence-count increases/decreases per path and key; duplicate occurrences remain separate records and are never collapsed;
 - SOURCE_VALUE_CHANGED as a raw lexical change only.
 
 **New-source-to-target coverage**
@@ -85,7 +85,7 @@ Target values are not compared for semantic equivalence. Raw value digests may b
 - Use explicit schema and tool versions.
 - Use canonical JSON serialization (UTF-8, sorted object keys, stable arrays, no timestamps inside content-derived identity).
 - Separate run metadata (timestamp, operator, invocation) from content-derived inventory identity.
-- Derive occurrence identity from snapshot identity, path bytes, line range, key, marker and ordinal; never from a mutable array index alone.
+- Derive occurrence identity from commit/tree identity, blob identity, path, line range, key, marker, occurrence ordinal and raw-value digest; never from a mutable array index alone.
 
 ## 4. Input and output contracts
 
