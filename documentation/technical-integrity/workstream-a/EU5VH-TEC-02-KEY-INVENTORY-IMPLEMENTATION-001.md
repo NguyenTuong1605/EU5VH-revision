@@ -1,7 +1,7 @@
 # EU5VH-TEC-02 — Key Inventory Implementation Record
 
 - **Document ID:** EU5VH-TEC-02-KEY-INVENTORY-IMPLEMENTATION-001
-- **Version:** 0.2
+- **Version:** 0.3
 - **Status:** APPROVED — IMPLEMENTATION CANDIDATE ACCEPTED WITH RECORDED CLI COVERAGE LIMITATION
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
@@ -148,3 +148,8 @@ The Project Owner approved the A2 implementation candidate subject to the record
 - Accepted limitation: `validate-report` was not independently invoked as a standalone workflow smoke test. Unit coverage of report-validation logic does not establish CLI invocation coverage.
 
 This is candidate-level approval only. It does not declare TEC-02 PASS, authorize merge, authorize Draft-to-Ready transition, or complete Workstream A. The exact tested code/test SHA and historical evidence above remain unchanged.
+
+
+## 9. Commission authorization clarification — 2027-01-01
+
+The Project Owner decision recorded in EU5VH-DEC-WA-A2-001 accepts the implementation candidate only. It does not constitute approval or commissioning of EU5VH-COMMISSION-WA-A2-001 v0.1. The Commission remains **DRAFT — PENDING PROJECT OWNER APPROVAL** unless and until a separate explicit Commission approval is recorded. This distinction is preserved notwithstanding the candidate-level acceptance. No merge, Draft-to-Ready transition, TEC-02 final acceptance or Workstream A final acceptance is implied.
