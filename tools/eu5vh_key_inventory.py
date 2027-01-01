@@ -330,7 +330,7 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
         source_file = new_files.get(source_path)
         target_file = next((item for item in target["files"] if item["path"] == target_path), None)
         if target_file is None:
-            target_missing.append({"source_path": source_path, "target_path": target_path})
+            target_file_missing.append({"source_path": source_path, "target_path": target_path})
             continue
         source_keys = Counter(row["key"] for row in source_file["records"])
         target_keys = Counter(row["key"] for row in target_file["records"])
@@ -356,10 +356,11 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
         "source_key_removed": source_removed,
         "source_version_marker_changed": source_marker_changed,
         "source_value_changed_lexical_only": source_value_changed,
-        "target_file_missing": target_file_missing,\n        "target_file_extra": target_file_extra,\n        "target_key_missing": target_missing,
+        "target_file_missing": target_file_missing,
+        "target_file_extra": target_file_extra,
+        "target_key_missing": target_missing,
         "target_key_extra": target_extra,
         "target_version_marker_mismatch": target_marker_mismatch,
-
         "counts": {
             "old_source_files": len(old_files),
             "new_source_files": len(new_files),
@@ -377,19 +378,22 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
     }
 
 
-
 def validate_report(report: dict[str, Any]) -> None:
     required_lists = [
         "source_file_added", "source_file_removed", "source_file_changed",
         "source_key_added", "source_key_removed", "source_version_marker_changed",
-        "source_value_changed_lexical_only", "target_key_missing", "target_key_extra",
-        "target_version_marker_mismatch", "target_unmapped_extra_files",
+        "source_value_changed_lexical_only", "target_file_missing", "target_file_extra",
+        "target_key_missing", "target_key_extra", "target_version_marker_mismatch",
     ]
     if not isinstance(report, dict) or report.get("schema") != REPORT_SCHEMA:
         raise InventoryError("unsupported report schema")
+    if not isinstance(report.get("tool_version"), str):
+        raise InventoryError("report tool_version is required")
     for field in required_lists:
         if not isinstance(report.get(field), list):
             raise InventoryError(f"report field {field} must be an array")
+    if not isinstance(report.get("limitations"), list):
+        raise InventoryError("report limitations must be an array")
     snapshots = report.get("snapshots")
     if not isinstance(snapshots, dict) or set(snapshots) != {"old_source", "new_source", "target"}:
         raise InventoryError("report snapshots must contain old_source, new_source and target")
@@ -402,7 +406,7 @@ def validate_report(report: dict[str, Any]) -> None:
     if not isinstance(path_map, dict) or any(not isinstance(key, str) or not isinstance(value, str) or not value for key, value in path_map.items()) or len(path_map.values()) != len(set(path_map.values())):
         raise InventoryError("report path_map is invalid or many-to-one")
     counts = report.get("counts")
-    if not isinstance(counts, dict) or any(not isinstance(value, int) or value < 0 for value in counts.values()):
+    if not isinstance(counts, dict) or any(not isinstance(value, int) or isinstance(value, bool) or value < 0 for value in counts.values()):
         raise InventoryError("report counts must be non-negative integers")
     expected_counts = {
         "old_source_files", "new_source_files", "target_files",
