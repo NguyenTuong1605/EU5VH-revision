@@ -1,7 +1,7 @@
 # EU5VH-TEC-02 — Key Inventory Implementation Record
 
 - **Document ID:** EU5VH-TEC-02-KEY-INVENTORY-IMPLEMENTATION-001
-- **Version:** 0.1
+- **Version:** 0.2
 - **Status:** APPROVED — IMPLEMENTATION CANDIDATE ACCEPTED WITH RECORDED CLI COVERAGE LIMITATION
 - **Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Implementation branch:** commission/wa-a2-key-inventory
