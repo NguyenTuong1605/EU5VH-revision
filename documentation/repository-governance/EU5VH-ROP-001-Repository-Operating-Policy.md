@@ -52,6 +52,7 @@ The exact directory layout may evolve through a separately reviewed change. This
 - Work is proposed through pull requests; do not use main as a working branch.
 - A change is integrated only after its PR is merged by an authorized actor.
 - These are policy requirements, not a claim that GitHub branch protection technically enforces them.
+- Policy compliance and technical enforcement are distinct. A rule is technically enforced only when the relevant configuration and its operation are evidenced; a written policy alone does not establish enforcement.
 
 ### 4.2 Branch naming
 
@@ -146,7 +147,8 @@ Reports identify source revision, generation date, scope, tool/version where rel
 
 Agent roles, responsibility assignment, and decision rights are governed by ORG-002. The following rules apply specifically to repository execution:
 
-- Each repository task references a written Commission or an authorized issue with equivalent scope controls.
+- Each repository task must reference a valid written Commission or an explicit Project Owner authorization that grants execution authority for the defined scope.
+- An issue may describe, track, and constrain work, but an issue alone does not create or replace Commission authority.
 - The task record identifies permitted paths, prohibited paths, base branch, dependencies, evidence, deliverables, and acceptance criteria.
 - Assign one owner per deliverable and avoid concurrent edits to the same file or branch.
 - Agents inspect only repository resources available through granted access and within task scope.
@@ -222,7 +224,7 @@ These items require separate evidence and Project Owner decisions. No technical 
 | Technical syntax/token integrity | Applicable approved technical-integrity specification |
 | Terminology governance | Applicable approved glossary/terminology policy |
 
-In case of overlap, this policy does not override organizational authority or data/technical semantics. Conflicts are reported for Project Owner disposition rather than resolved by silently changing an approved baseline.
+In case of overlap, this policy does not override organizational authority or data/technical semantics. The document specifically governing a subject controls within its defined scope, subject to higher-level authority and explicit decision rights. A newer date or version number alone does not establish precedence. If scope, authority, or version applicability does not resolve a conflict, report it for Project Owner disposition; do not silently select, reconcile, or amend an approved baseline.
 
 ## 14. Change history
 
