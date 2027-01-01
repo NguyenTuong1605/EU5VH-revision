@@ -2,7 +2,7 @@
 
 - **Report ID:** EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001
 - **Version:** 0.1
-- **Status:** OWNER-REPORTED REPRODUCTION OBSERVATIONS RECORDED; AC-04 NOT VERIFIED / BLOCKED; EXTERNAL INDEPENDENT REVIEW PENDING
+- **Status:** OWNER-REPORTED REPRODUCTION OBSERVATIONS RECORDED; AC-04 NOT VERIFIED / BLOCKED; AC-10 WAIVED BY PROJECT OWNER
 - **Commission:** EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001 v0.1
 - **Plan:** EU5VH-TEC-04-VERIFICATION-PLAN-001 v0.2
 - **Prior evidence record:** EU5VH-TEC-04-EXECUTION-EVIDENCE-001 v0.1
@@ -179,7 +179,7 @@ The comparison is based on historical documentation and the newly supplied termi
 | AC-07 Metadata discrepancy | PARTIAL / NOT RE-INSPECTED | Historical discrepancy retained; fresh JSON content and embedded command metadata have not been independently re-inspected |
 | AC-08 Repository integrity | OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED | Exact HEAD/tree unchanged; diff checks and clean state reported, but primary execution records not independently verified |
 | AC-09 Evidence separation | PASS | Corpus behavior, lexical, CI, parser/runtime and UI layers distinguished |
-| AC-10 Independent review | NOT MET — EXTERNAL REVIEW PENDING | Comment-only consistency review by the connected PR-author identity does not satisfy the independent-review gate; a genuinely independent reviewer is still required |
+| AC-10 Independent review | WAIVED BY PROJECT OWNER | Project Owner waiver approved 2027-01-01; the formal COMMENT review by `NguyenTuong1605` is retained as reference evidence only and is not represented as an independent review |
 | AC-11 Owner disposition | PENDING | Separate Project Owner disposition required |
 
 ## 7. Layered verification disposition
@@ -266,3 +266,22 @@ This section records the documentation corrections authorized by the Project Own
 - The command-level outcomes in Section 4 and layered observations in Section 7 remain explicitly attributed to Project Owner-provided records. This correction does not upgrade their evidence strength.
 
 No source, test, fixture, workflow, execution artifact or PR lifecycle state was changed. No new test or scanner was run. No historical evidence was reconstructed or replaced. TEC-04 final acceptance remains NOT GRANTED.
+
+
+## 12. Project Owner Decision — AC-10 Waiver — 2027-01-01
+
+**Decision:** APPROVED — AC-10 WAIVED BY PROJECT OWNER.
+
+The Project Owner explicitly approved waiver of the External Independent Review requirement for Commission `EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001` on 2027-01-01. This changes the criterion's disposition to WAIVED; it does not convert AC-10 to PASS and does not claim that an independent review took place.
+
+- The GitHub review submitted through “Review changes → Submit review → Comment” by `NguyenTuong1605` is recorded as a formal COMMENT review and reference evidence only.
+- The reviewer identity is not established as independent from PR author `TuongNguyen1605`; the review is not classified as External Independent Review.
+- The Project Owner accepts the assurance limitation arising from proceeding without an independently authenticated external reviewer.
+- AC-02 remains NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE.
+- AC-04 remains NOT VERIFIED / BLOCKED.
+- AC-07 remains PARTIAL / NOT RE-INSPECTED.
+- AC-11 remains PENDING separate Project Owner disposition.
+- CI, parser/runtime, UI/in-game, TEC-04 final acceptance, Workstream A / ORA acceptance and release authorization remain unestablished or not granted.
+- No PR lifecycle transition or merge is authorized by this waiver.
+
+This decision supersedes the prior current-status statements in this report that described AC-10 / External Independent Review as pending. The Round 4 section is retained as an accurate historical record of the status at that time.
