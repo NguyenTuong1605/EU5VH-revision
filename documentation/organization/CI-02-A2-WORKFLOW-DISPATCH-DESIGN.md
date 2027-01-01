@@ -9,7 +9,8 @@
 - **Initial target SHA:** `9f8cac5f5312be0e10f6b57012c178cc623e3d92`
 - **Main implementation PR:** [#24](https://github.com/NguyenTuong1605/EU5VH-revision/pull/24) — Draft/Open, targets `main`.
 - **Legacy workflow retirement PR:** [#25](https://github.com/NguyenTuong1605/EU5VH-revision/pull/25) — Draft/Open, targets `verification/a2-actions-runner`.
-- **Implementation PR head:** `65f66c57746dd526be3342fe49e6c33490a7b440`.
+- **Workflow implementation commit (PR #24):** `65f66c57746dd526be3342fe49e6c33490a7b440`.
+- **Documentation correction commit:** `72dd0eca3311b95ad08d62b6b601ed12412fc66e` (updates the implementation commit reference; the PR head advances when this correction is committed).
 - **Legacy retirement PR head:** `4e5edf327a417e383d50ae9c4b023d94a519e819`.
 
 ## 1. Current-state findings
