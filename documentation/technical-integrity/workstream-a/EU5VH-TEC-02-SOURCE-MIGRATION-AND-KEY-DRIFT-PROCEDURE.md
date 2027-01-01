@@ -50,12 +50,12 @@ git cat-file -e "${OLD_SOURCE_REF}^{commit}"
 git cat-file -e "${NEW_SOURCE_REF}^{commit}"
 git cat-file -e "${TARGET_REF}^{commit}"
 
-printf 'old_commit=%s\\n' "$(git rev-parse "${OLD_SOURCE_REF}^{commit}")"
-printf 'old_tree=%s\\n' "$(git rev-parse "${OLD_SOURCE_REF}^{tree}")"
-printf 'new_commit=%s\\n' "$(git rev-parse "${NEW_SOURCE_REF}^{commit}")"
-printf 'new_tree=%s\\n' "$(git rev-parse "${NEW_SOURCE_REF}^{tree}")"
-printf 'target_commit=%s\\n' "$(git rev-parse "${TARGET_REF}^{commit}")"
-printf 'target_tree=%s\\n' "$(git rev-parse "${TARGET_REF}^{tree}")"
+printf 'old_commit=%s\n' "$(git rev-parse "${OLD_SOURCE_REF}^{commit}")"
+printf 'old_tree=%s\n' "$(git rev-parse "${OLD_SOURCE_REF}^{tree}")"
+printf 'new_commit=%s\n' "$(git rev-parse "${NEW_SOURCE_REF}^{commit}")"
+printf 'new_tree=%s\n' "$(git rev-parse "${NEW_SOURCE_REF}^{tree}")"
+printf 'target_commit=%s\n' "$(git rev-parse "${TARGET_REF}^{commit}")"
+printf 'target_tree=%s\n' "$(git rev-parse "${TARGET_REF}^{tree}")"
 
 git ls-tree -r -l --full-tree "${OLD_SOURCE_REF}" -- "${SOURCE_ROOT}" > old-source-files.txt
 git ls-tree -r -l --full-tree "${NEW_SOURCE_REF}" -- "${SOURCE_ROOT}" > new-source-files.txt
@@ -118,12 +118,12 @@ This explicit stop condition prevents a manual or unverified process from being 
 
 ## 6. Report contract (JSON Schema)
 
-The following schema defines the report for the currently reproducible **file-level** comparison. It deliberately records key-level comparison as unavailable rather than accepting unsupported key-level result claims.
+The following schema defines the report contract for the specified **file-level** comparison. It deliberately records key-level comparison as unavailable rather than accepting unsupported key-level result claims.
 
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:eu5vh:schemas:tec-02-file-inventory-report:0.2",
+  "$id": "urn:eu5vh:schemas:tec-02-file-inventory-report:0.3",
   "title": "EU5VH TEC-02 File Inventory Comparison Report",
   "type": "object",
   "additionalProperties": false,
