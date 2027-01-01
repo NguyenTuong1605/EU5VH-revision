@@ -35,7 +35,7 @@ This record documents the controlled disposition of the former EU5VH-GOV-001 v0.
 | §2.1 Project Owner | REFERENCE | Decision authority is governed by ORG-001, ORG-002 and ORG-004; not duplicated. |
 | §2.2 ChatGPT role | REFERENCE / PARTIAL RETAIN | Organizational responsibility is governed by ORG-002. Repository execution constraints move to ROP-001 §8. |
 | §2.3 Copilot role | REFERENCE / PARTIAL RETAIN | Role assignment is governed by ORG-002. Repository-scoped execution safeguards move to ROP-001 §8. |
-| §2.4 Separation of duties | REFERENCE / PARTIAL RETAIN | Organizational separation of duties and review independence are governed by ORG-002 and ORG-004. Repository-specific controls against self-approval/self-merge and role-scoped execution are retained in ROP-001 §§6/8. |
+| §2.4 Separation of duties | REFERENCE / PARTIAL RETAIN | Organizational separation of duties and review independence are governed by ORG-002 and ORG-004. Organizational separation of duties and review independence are governed by ORG-002 and ORG-004. Repository-specific controls on agent merge authority and role-scoped execution are retained in ROP-001 §§6/8. |
 | §3 Artifact lifecycle and status vocabulary | REFERENCE | Status semantics are governed by ORG-004; ROP-001 does not redefine lifecycle states. |
 | §4 Repository and branch strategy | RETAIN / REVISE | Repository-specific branch and dependency rules move to ROP-001 §§3–4. Technical enforcement is not claimed. |
 | §5 Commit convention | RETAIN / REVISE | Commit message and history practices move to ROP-001 §5. |
