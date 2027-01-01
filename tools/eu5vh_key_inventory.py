@@ -130,15 +130,14 @@ def parse_localization(data: bytes, path: str) -> tuple[list[dict[str, Any]], di
 
         key = match.group(1)
         marker = match.group(2)
-        value_parts = [match.group(3)]
-        combined = "\n".join(value_parts)
+        combined = match.group(3)
         close_at = next((i for i, char in enumerate(combined) if char == '"' and not is_escaped(combined, i)), None)
 
         while close_at is None and index + 1 < len(lines):
+            if index == start_index:
+                combined += lines[index][len(first):]
             index += 1
-            continuation = lines[index].rstrip("\r\n")
-            value_parts.append(continuation)
-            combined = "\n".join(value_parts)
+            combined += lines[index]
             close_at = next((i for i, char in enumerate(combined) if char == '"' and not is_escaped(combined, i)), None)
 
         if close_at is None:
