@@ -7,7 +7,7 @@
 - Source path: documentation/governance/REPOSITORY_GOVERNANCE.md
 - Source revision: 6a69b2bb7fec1c98dbdd0109d9dba508afec30ad
 - Deletion commit on main: 654cbb779dfc84bcc2c5f155787244e84aa0b5cc
-- Successor proposal: EU5VH-ROP-001 v0.2
+- Successor policy: EU5VH-ROP-001 v0.2 (APPROVED)
 - Commission: EU5VH-COMMISSION-GOV-002
 - Review Correction Commission: EU5VH-COMMISSION-GOV-003
 - Decision: EU5VH-DEC-GOV-002
