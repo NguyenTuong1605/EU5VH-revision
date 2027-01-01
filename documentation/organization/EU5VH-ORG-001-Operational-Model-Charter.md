@@ -1,15 +1,16 @@
 # EU5VH-ORG-001 — Operational Model Charter
 
-- **Document ID:** EU5VH-ORG-001
-- **Version:** 0.2
-- **Status:** APPROVED
-- **Approval decision:** EU5VH-DEC-ORG-APPROVAL-001
-- **Approved by:** Project Owner
-- **Approval date:** 2027-01-01
-- **Owner:** Project Owner
-- **Commission:** EU5VH-COMMISSION-ORG-001
-- **Applies to:** Toàn bộ hoạt động EU5VH
-- **Last updated:** 2027-01-01
+- Document ID: EU5VH-ORG-001
+- Version: 0.3
+- Status: DRAFT — Pending Review
+- Previous approved version: 0.2
+- Approval decision for v0.2: EU5VH-DEC-ORG-APPROVAL-001
+- Amendment Commission: EU5VH-COMMISSION-GOV-002
+- Owner: Project Owner
+- Applies to: Toàn bộ hoạt động EU5VH
+- Last updated: 2027-01-01
+
+> Draft amendment limited to correcting the repository-policy reference. Version 0.2 remains the last approved version until this amendment is explicitly reviewed and approved.
 
 ## 1. Mục đích
 
@@ -26,7 +27,7 @@ Dự án có hai chủ thể chủ đạo:
 
 Automated Tooling là năng lực thực thi của mô hình, không phải chủ thể sở hữu quyền quyết định.
 
-**Copilot Coding Agent** là công cụ thực thi repository tùy chọn. Vai trò này chỉ được kích hoạt trong một Commission rõ ràng, tuân theo Repository Governance, không tự approve, merge, Commission hoặc mở rộng phạm vi. Khi không được sử dụng, AI Localization Partner vẫn thực hiện phân tích, thiết kế và chuẩn bị tài liệu trong giới hạn truy cập được cấp.
+**Copilot Coding Agent** là công cụ thực thi repository tùy chọn. Vai trò này chỉ được kích hoạt trong một Commission rõ ràng, tuân theo **Repository Operating Policy** (khi được Project Owner phê duyệt), không tự approve, merge, Commission hoặc mở rộng phạm vi. Khi không được sử dụng, AI Localization Partner vẫn thực hiện phân tích, thiết kế và chuẩn bị tài liệu trong giới hạn truy cập được cấp.
 
 ## 3. Sáu chức năng logic
 
@@ -58,7 +59,6 @@ Các chức năng này không tạo thành sáu nhân sự độc lập.
 Điều lệ áp dụng cho kiến trúc, source, thuật ngữ, bản dịch, QA, tích hợp, phát hành và bảo trì EU5VH.
 
 Điều lệ không:
-
 - thay đổi Data Model hiện hành;
 - tự động mở rộng phạm vi dịch thuật;
 - chuyển quyền quyết định cho AI hoặc công cụ;
@@ -71,3 +71,10 @@ Các chức năng này không tạo thành sáu nhân sự độc lập.
 - Mỗi thay đổi có phạm vi, bằng chứng và trạng thái.
 - Translation Production được ưu tiên sau khi nền tảng được chứng minh.
 - Bản phát hành có thể nghiệm thu kỹ thuật, ngữ nghĩa và trong game.
+
+## 7. Change history
+
+| Version | Date | Status | Change |
+|---|---|---|---|
+| 0.2 | 2027-01-01 | APPROVED | Approved organizational baseline under EU5VH-DEC-ORG-APPROVAL-001. |
+| 0.3 | 2027-01-01 | DRAFT — Pending Review | Narrow amendment: replace obsolete Repository Governance reference with Repository Operating Policy reference. No other organizational provision changed. |
