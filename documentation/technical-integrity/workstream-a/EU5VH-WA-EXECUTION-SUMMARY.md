@@ -1,7 +1,7 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.8
+- **Version:** 0.9
 - **Status:** DRAFT — CI-02 AND A2 SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
@@ -189,3 +189,17 @@ This section preserves the historical A2 synchronization record and reconciles i
 - **A1/A3:** no scope or approval change is made. A1 production inventory and A3 parser/runtime/UI expansion remain outside this integration.
 
 The A2 Commission status is approved and commissioned only for the corresponding A2 Commission scope. It does not grant final TEC-02 acceptance, Workstream A or ORA acceptance, localization changes, production inventory authorization, PR merge authorization, release authorization or Draft-to-Ready transition.
+
+
+## 11. Integration Review and Documentation Closure — 2027-01-01
+
+- **Integration Commission:** `EU5VH-COMMISSION-WA-A2-INTEGRATION-001 v0.1` — APPROVED — COMMISSIONED; bounded execution documentation closed with recorded limitations.
+- **Independent Review Round 2:** PASS WITH RECORDED LIMITATIONS; comment-only review `6582851103`, anchored to PR #22 HEAD `d0b717f7da1bcfb8240bcf990ea1c6cfe1b0b429`.
+- **Project Owner disposition:** ACCEPTED Independent Review Round 2 and authorized the bounded Documentation Closure Pass on 2027-01-01. Decision Record: `EU5VH-DEC-WA-A2-INTEGRATION-001`.
+- **Documentation Closure Pass:** synchronized the Integration Commission authorization/execution record, created the separate Project Owner Decision Record, and advanced this Execution Summary from v0.8 to v0.9. Historical evidence and original SHA attribution are preserved.
+- **AC-08 — exact-SHA CI:** NOT RUN / BLOCKED. GitHub returned HTTP 403 for dispatch against merge SHA `4c9503bae1d4d1408aeefadeb543fc61ffddeb92`. No workflow run, actual tested SHA or artifact is claimed.
+- **A2 tests:** NOT RERUN during Independent Review Round 2 or this documentation-only closure pass.
+- **PR #22:** OPEN / DRAFT / NOT MERGED. No Ready transition or merge authorization is granted.
+- **TEC-02 final acceptance:** NOT GRANTED. Workstream A / ORA final acceptance, A1 production inventory and release authorization remain outside this decision.
+
+This documentation closure records governance disposition and verified provenance only. It does not convert AC-08 to PASS, establish missing test evidence, or grant final technical acceptance.
