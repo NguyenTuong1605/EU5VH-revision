@@ -9,6 +9,7 @@ import importlib.util
 import io
 import json
 import re
+import shlex
 import subprocess
 import sys
 import tempfile
@@ -46,6 +47,24 @@ def run_json_command(args: list[str]) -> subprocess.CompletedProcess:
     )
 
 
+def build_invocation_metadata(
+    argv: list[str],
+    executable: str,
+    working_directory: Path,
+    json_out: Path | None,
+) -> dict:
+    resolved_cwd = working_directory.resolve()
+    resolved_output = json_out.resolve() if json_out is not None else None
+    return {
+        "command": shlex.join([executable, *argv]),
+        "working_directory": str(resolved_cwd),
+        "json_output_path": str(json_out) if json_out is not None else None,
+        "json_output_path_resolved": (
+            str(resolved_output) if resolved_output is not None else None
+        ),
+    }
+
+
 def manifest_temp_copy(temp: Path) -> tuple[Path, Path]:
     temp_root = temp
     (temp_root / "source").mkdir(parents=True)
@@ -60,6 +79,32 @@ def manifest_temp_copy(temp: Path) -> tuple[Path, Path]:
 
 
 class CorrectionPassTests(unittest.TestCase):
+    def test_invocation_metadata_records_actual_command_and_output_path(self):
+        with tempfile.TemporaryDirectory() as td:
+            working_directory = Path(td)
+            output_path = Path("evidence output/report.json")
+            argv = [
+                "tests/test_correction_pass.py",
+                "--json-out",
+                str(output_path),
+            ]
+            metadata = build_invocation_metadata(
+                argv, "/usr/bin/python3", working_directory, output_path
+            )
+            self.assertEqual(
+                shlex.split(metadata["command"]),
+                ["/usr/bin/python3", *argv],
+            )
+            self.assertEqual(
+                metadata["working_directory"], str(working_directory.resolve())
+            )
+            self.assertEqual(metadata["json_output_path"], str(output_path))
+            self.assertEqual(
+                metadata["json_output_path_resolved"],
+                str((working_directory / output_path).resolve()),
+            )
+
+
     def test_neg_001_version_marker(self):
         kind, key, line, marker = scanner.classify_key_line('COUNTRY_NAME:0 "England"')
         self.assertEqual((kind, key, marker), ("version_marker", "COUNTRY_NAME", "0"))
@@ -744,7 +789,9 @@ if __name__ == "__main__":
         "PASS" if corpus_process.returncode == 0 else "FAIL"
     )
     report = {
-        "command": "python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json",
+        **build_invocation_metadata(
+            sys.argv, sys.executable, Path.cwd(), args.json_out
+        ),
         "result_categories": {
             "CORPUS_VALIDATION": {
                 "test_result": corpus_result,
