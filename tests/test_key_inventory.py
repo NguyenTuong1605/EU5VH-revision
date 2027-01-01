@@ -43,6 +43,7 @@ class KeyInventoryTests(unittest.TestCase):
         slash_quote = bytes([92, 34])
         data = (
             b'\xef\xbb\xbf l_english:\n'
+            b'# explanatory comment\n'
             + b'KEY:0 "Text [ROOT.GetName] #G +1#! @gold! '
             + slash_quote + b'quoted' + slash_quote + b'\\n"\n'
             + b'KEY: "Second occurrence"\n'
@@ -55,8 +56,49 @@ class KeyInventoryTests(unittest.TestCase):
         self.assertIn("[ROOT.GetName]", records[0]["raw_value"])
         self.assertIn("#G +1#!", records[0]["raw_value"])
         self.assertIn("@gold!", records[0]["raw_value"])
-        self.assertEqual(stats["physical_lines"], 4)
+        self.assertEqual(stats["physical_lines"], 5)
         self.assertEqual(stats["comments"], 1)
+
+    def test_key_case_is_preserved_and_duplicates_are_distinct(self):
+        records, _ = TOOL.parse_localization(
+            b'CaseKey: "first"\ncasekey: "second"\nCaseKey: "third"\n',
+            "source/case.yml",
+        )
+        self.assertEqual([row["key"] for row in records], ["CaseKey", "casekey", "CaseKey"])
+        self.assertEqual([row["occurrence"] for row in records], [1, 1, 2])
+        self.assertEqual(records[0]["occurrence_id"] != records[2]["occurrence_id"], True)
+
+    def test_cross_file_duplicate_occurrences_remain_separate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo = Path(temp) / "repo"
+            repo.mkdir()
+            git(repo, "init", "-q")
+            git(repo, "config", "user.email", "test@example.invalid")
+            git(repo, "config", "user.name", "EU5VH Test")
+            (repo / "source").mkdir()
+            (repo / "source" / "a.yml").write_bytes(b'\xef\xbb\xbf l_english:\nDUP:0 "first"\n')
+            (repo / "source" / "b.yml").write_bytes(b'\xef\xbb\xbf l_english:\nDUP:0 "second"\n')
+            git(repo, "add", "source/a.yml", "source/b.yml")
+            git(repo, "commit", "-qm", "fixture")
+            commit = git(repo, "rev-parse", "HEAD")
+            inventory = TOOL.build_inventory(repo, "https://example.invalid/repo", commit, "source")
+            rows = [
+                row
+                for file_item in inventory["files"]
+                for row in file_item["records"]
+            ]
+            self.assertEqual([row["key"] for row in rows], ["DUP", "DUP"])
+            self.assertEqual(
+                len({row["occurrence_id"] for row in rows}),
+                2,
+            )
+
+    def test_write_new_json_refuses_overwrite(self):
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp) / "existing.json"
+            output.write_text("existing", encoding="utf-8")
+            with self.assertRaises(TOOL.InventoryError):
+                TOOL.write_new_json(output, {"schema": "test"})
 
     def test_multiline_quoted_value_preserves_line_range(self):
         records, _ = TOOL.parse_localization(
