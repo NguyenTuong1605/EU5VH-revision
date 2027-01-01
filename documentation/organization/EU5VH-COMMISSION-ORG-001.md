@@ -9,7 +9,7 @@
 - **Approved by:** Project Owner
 - **Được phê duyệt:** 2027-01-01
 - **Evidence:** [EU5VH-DEC-ORG-001](./EU5VH-DEC-ORG-001.md)
-- **Operational charter:** EU5VH-ORG-001 v0.1 — APPROVED WITH LIMITATIONS; EU5VH-ORG-001 v0.2 — DRAFT
+- **Operational charter:** EU5VH-ORG-001 v0.1 — APPROVED WITH LIMITATIONS; EU5VH-ORG-001 v0.2 — initially prepared as DRAFT and subsequently APPROVED under EU5VH-DEC-ORG-APPROVAL-001 (2027-01-01)
 - **Execution authorization:** Authorized to prepare documentation deliverables only; no approval or release authority
 - **Phạm vi:** Operationalization của mô hình vận hành EU5VH
 - **Correction Commission:** EU5VH-COMMISSION-ORG-001-CORRECTION-001
