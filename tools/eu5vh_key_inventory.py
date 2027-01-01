@@ -209,75 +209,131 @@ def build_inventory(repo: Path, repo_url: str, commit: str, root: str) -> dict[s
 
 
 def validate_inventory(data: dict[str, Any]) -> None:
-    if not isinstance(data, dict) or data.get("schema") != INVENTORY_SCHEMA:
+    """Validate the complete inventory-v0.1 schema contract and semantic invariants.
+
+    This intentionally mirrors the checked-in Draft 2020-12 schema so that
+    CLI-loaded inventories receive the same required-field/type gate without
+    depending on an optional third-party JSON Schema package.
+    """
+    def require_fields(value: dict[str, Any], required: set[str], context: str) -> None:
+        missing = sorted(required - value.keys())
+        if missing:
+            raise InventoryError(f"{context} missing required fields: {', '.join(missing)}")
+
+    def reject_extra_fields(value: dict[str, Any], allowed: set[str], context: str) -> None:
+        extra = sorted(value.keys() - allowed)
+        if extra:
+            raise InventoryError(f"{context} contains unsupported fields: {', '.join(extra)}")
+
+    def require_string(value: Any, context: str, *, nonempty: bool = False) -> None:
+        if not isinstance(value, str) or (nonempty and not value):
+            raise InventoryError(f"{context} must be {'a non-empty ' if nonempty else 'a '}string")
+
+    def require_integer(value: Any, context: str, *, minimum: int = 0) -> None:
+        if isinstance(value, bool) or not isinstance(value, int) or value < minimum:
+            raise InventoryError(f"{context} must be an integer >= {minimum}")
+
+    top_required = {
+        "schema", "tool_version", "repository_url", "repository_root",
+        "snapshot", "requested_root", "file_count", "record_count", "files",
+    }
+    top_allowed = top_required
+    if not isinstance(data, dict):
+        raise InventoryError("inventory must be an object")
+    require_fields(data, top_required, "inventory")
+    reject_extra_fields(data, top_allowed, "inventory")
+    if data["schema"] != INVENTORY_SCHEMA:
         raise InventoryError("unsupported inventory schema")
-    if not isinstance(data.get("repository_url"), str) or not data["repository_url"]:
-        raise InventoryError("inventory repository_url is required")
-    if not isinstance(data.get("repository_root"), str) or not data["repository_root"]:
-        raise InventoryError("inventory repository_root is required")
-    snapshot = data.get("snapshot")
+    require_string(data["tool_version"], "inventory tool_version")
+    require_string(data["repository_url"], "inventory repository_url", nonempty=True)
+    require_string(data["repository_root"], "inventory repository_root", nonempty=True)
+    require_string(data["requested_root"], "inventory requested_root", nonempty=True)
+
+    snapshot = data["snapshot"]
     if not isinstance(snapshot, dict):
-        raise InventoryError("inventory snapshot is missing")
+        raise InventoryError("inventory snapshot must be an object")
+    require_fields(snapshot, {"commit_sha", "tree_sha"}, "inventory snapshot")
+    reject_extra_fields(snapshot, {"commit_sha", "tree_sha"}, "inventory snapshot")
     for identity in ("commit_sha", "tree_sha"):
-        if not HEX40_RE.fullmatch(str(snapshot.get(identity, ""))):
+        if not isinstance(snapshot[identity], str) or not HEX40_RE.fullmatch(snapshot[identity]):
             raise InventoryError(f"invalid inventory snapshot {identity}")
-    files = data.get("files")
-    if not isinstance(files, list) or data.get("file_count") != len(files):
+
+    require_integer(data["file_count"], "inventory file_count", minimum=1)
+    require_integer(data["record_count"], "inventory record_count")
+    files = data["files"]
+    if not isinstance(files, list) or not files:
+        raise InventoryError("inventory files must be a non-empty array")
+    if data["file_count"] != len(files):
         raise InventoryError("inventory file_count/files mismatch")
+
+    file_required = {
+        "path", "mode", "blob_sha", "size_bytes", "stats", "parse_status",
+        "parse_errors", "unresolved_records", "records",
+    }
     seen_paths: set[str] = set()
     seen_occurrences: set[str] = set()
     record_total = 0
-    for file_item in files:
-        if not isinstance(file_item, dict) or not isinstance(file_item.get("path"), str):
-            raise InventoryError("invalid inventory file row")
+    for file_index, file_item in enumerate(files):
+        context = f"inventory files[{file_index}]"
+        if not isinstance(file_item, dict):
+            raise InventoryError(f"{context} must be an object")
+        require_fields(file_item, file_required, context)
+        reject_extra_fields(file_item, file_required, context)
+        require_string(file_item["path"], f"{context}.path", nonempty=True)
         path_value = file_item["path"]
         if path_value in seen_paths:
             raise InventoryError(f"duplicate inventory path: {path_value}")
         seen_paths.add(path_value)
-        if not HEX40_RE.fullmatch(str(file_item.get("blob_sha", ""))):
+        require_string(file_item["mode"], f"{context}.mode")
+        if not isinstance(file_item["blob_sha"], str) or not HEX40_RE.fullmatch(file_item["blob_sha"]):
             raise InventoryError(f"invalid blob SHA for {path_value}")
-        if "parse_status" not in file_item:
-            raise InventoryError(f"missing parse_status for {path_value}")
+        require_integer(file_item["size_bytes"], f"{context}.size_bytes")
+        if not isinstance(file_item["stats"], dict):
+            raise InventoryError(f"{context}.stats must be an object")
         if file_item["parse_status"] != "PASS":
             raise InventoryError(f"parse_status must be PASS for {path_value}")
-        if "parse_errors" not in file_item:
-            raise InventoryError(f"missing parse_errors for {path_value}")
-        if not isinstance(file_item["parse_errors"], list):
-            raise InventoryError(f"parse_errors must be an array for {path_value}")
-        if file_item["parse_errors"]:
-            raise InventoryError(f"PASS inventory cannot contain parse_errors for {path_value}")
-        if "unresolved_records" not in file_item:
-            raise InventoryError(f"missing unresolved_records for {path_value}")
-        if not isinstance(file_item["unresolved_records"], list):
-            raise InventoryError(f"unresolved_records must be an array for {path_value}")
-        if file_item["unresolved_records"]:
-            raise InventoryError(f"PASS inventory cannot contain unresolved_records for {path_value}")
-        records = file_item.get("records")
+        if not isinstance(file_item["parse_errors"], list) or file_item["parse_errors"]:
+            raise InventoryError(f"PASS inventory requires an empty parse_errors array for {path_value}")
+        if not isinstance(file_item["unresolved_records"], list) or file_item["unresolved_records"]:
+            raise InventoryError(f"PASS inventory requires an empty unresolved_records array for {path_value}")
+
+        records = file_item["records"]
         if not isinstance(records, list):
             raise InventoryError(f"invalid records list for {path_value}")
         per_key: Counter[str] = Counter()
-        for record in records:
-            if not isinstance(record, dict) or not isinstance(record.get("key"), str) or not record["key"]:
-                raise InventoryError(f"invalid occurrence record in {path_value}")
-            occurrence_id = record.get("occurrence_id")
+        record_required = {
+            "occurrence_id", "key", "version_marker", "occurrence",
+            "start_line", "end_line", "raw_value", "value_sha256",
+        }
+        for record_index, record in enumerate(records):
+            record_context = f"{context}.records[{record_index}]"
+            if not isinstance(record, dict):
+                raise InventoryError(f"{record_context} must be an object")
+            require_fields(record, record_required, record_context)
+            reject_extra_fields(record, record_required, record_context)
+            require_string(record["key"], f"{record_context}.key", nonempty=True)
+            occurrence_id = record["occurrence_id"]
             if not isinstance(occurrence_id, str) or not re.fullmatch(r"[0-9a-f]{64}", occurrence_id) or occurrence_id in seen_occurrences:
                 raise InventoryError(f"invalid or duplicate occurrence_id in {path_value}")
             seen_occurrences.add(occurrence_id)
             per_key[record["key"]] += 1
-            if record.get("occurrence") != per_key[record["key"]]:
+            require_integer(record["occurrence"], f"{record_context}.occurrence", minimum=1)
+            if record["occurrence"] != per_key[record["key"]]:
                 raise InventoryError(f"non-sequential occurrence ordinal for {record['key']} in {path_value}")
-            if not isinstance(record.get("start_line"), int) or not isinstance(record.get("end_line"), int) or record["start_line"] < 1 or record["end_line"] < record["start_line"]:
+            require_integer(record["start_line"], f"{record_context}.start_line", minimum=1)
+            require_integer(record["end_line"], f"{record_context}.end_line", minimum=1)
+            if record["end_line"] < record["start_line"]:
                 raise InventoryError(f"invalid line range for {record['key']} in {path_value}")
-            if record.get("version_marker") is not None and not isinstance(record.get("version_marker"), str):
+            marker = record["version_marker"]
+            if marker is not None and not isinstance(marker, str):
                 raise InventoryError(f"invalid version marker for {record['key']} in {path_value}")
-            raw_value = record.get("raw_value")
-            if not isinstance(raw_value, str):
-                raise InventoryError(f"raw_value is missing for {record['key']} in {path_value}")
+            raw_value = record["raw_value"]
+            require_string(raw_value, f"{record_context}.raw_value")
             digest = hashlib.sha256(raw_value.encode("utf-8")).hexdigest()
-            if record.get("value_sha256") != digest:
+            if not isinstance(record["value_sha256"], str) or not re.fullmatch(r"[0-9a-f]{64}", record["value_sha256"]) or record["value_sha256"] != digest:
                 raise InventoryError(f"value digest mismatch for {record['key']} in {path_value}")
         record_total += len(records)
-    if data.get("record_count") != record_total:
+    if data["record_count"] != record_total:
         raise InventoryError("inventory record_count mismatch")
 
 
