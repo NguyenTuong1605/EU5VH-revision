@@ -5,7 +5,7 @@
 ## Đã làm
 - Key khái niệm nhóm 1; key còn tiếng Anh có chứa thuật ngữ viết hoa.
 - Đổi "khu vực" thành "vùng" ở key giao diện, cơ chế và cạnh [ShowRegionName].
-- Một phiên AI khác rà 220 key; các phát hiện trong phạm vi đã được sửa theo đánh giá của người thực hiện. Các sửa sau rà soát chưa được rà lại.
+- Internal cross-check (không phải Independent Review theo ORG-002/003): một phiên AI phụ rà 220 key; các phát hiện trong phạm vi đã được sửa theo đánh giá của người thực hiện. Các sửa sau rà soát chưa được rà lại.
 
 ## Chưa làm
 - Rà toàn bộ key dùng thuật ngữ viết thường trong câu văn.

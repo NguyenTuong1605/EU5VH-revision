@@ -88,7 +88,7 @@
  game_concept_decaying_modifier: "Bộ điều chỉnh phân rã"
  game_concept_decaying_modifier_desc: "Các yếu tố điều chỉnh suy yếu giống như [modifiers|e] thông thường, nhưng tác dụng của chúng dần dần suy yếu khi gần hết hạn. Điều này tạo ra những thay đổi tạm thời và mờ dần theo thời gian."
 
- game_concept_overseas: "Nước ngoài"
+ game_concept_overseas: "Hải ngoại"
  game_concept_overseas_desc: "Đây là một [location|e] không có kết nối đất liền với [capital|e] của một [country|e], nằm trên một [continent|e] khác và không nằm trên một [#5# liền kề]."
 
  game_concept_goods_demand: "Nhu cầu hàng hóa"
@@ -102,7 +102,7 @@
  game_concept_production_methods: "Phương pháp sản xuất"
  game_concept_production_method_desc: "Đây là điều có thể thay đổi trong [building|e] để thay đổi [goods|e] yêu cầu về hiệu suất và /or khả năng thực hiện của chính tòa nhà."
 
- game_concept_ruler: "Cái thước kẻ"
+ game_concept_ruler: "Người cai trị"
  game_concept_ruler_s: "Người cai trị"
  game_concept_rulers: "Người cai trị"
  game_concept_ruler_desc: "Mỗi [country|E] có thể có một [character|E] làm người cai trị. Tùy thuộc vào [government_type|e], họ có thể cai trị suốt đời hoặc trong một khoảng thời gian nhất định trước khi bị thay thế. [traits|E] của người cai trị ảnh hưởng đến toàn bộ [country|e], và [adm|e], [mil|e], và [dip|e] có tác động trực tiếp đến hiệu quả của [cabinet|e]. \n\nNhững người cai trị tương lai được lựa chọn bởi [heir_selection|e]. Mặc dù không có [adult] hợp pháp, [government] thay vào đó được cai trị bởi một [regent|e]."
@@ -822,8 +822,8 @@
  game_concept_population_growth_desc: "Tăng trưởng dân số của [pops|e] ở [location|e] có liên quan đến số người sinh ra trong một tháng so với số người chết. Thiếu [food|e], sự lây lan của dịch bệnh, [siege|e] hoặc các thảm họa khác có thể làm tăng số người chết."
 
 
- game_concept_pop: "Nhạc pop"
- game_concept_pops: "Bố"
+ game_concept_pop: "Nhóm dân cư"
+ game_concept_pops: "Nhóm dân cư"
  game_concept_pop_desc: "Một Pop là một nhóm [people|e] gồm những [pop_type|e], [religion|e] và [culture|e] giống nhau. Họ có nhu cầu về nhiều [goods|e] khác nhau, và [pop_satisfaction|e] của họ ảnh hưởng đến [location|e] môi trường sống của họ."
 
  game_concept_upper_class: "Tầng lớp thượng lưu"
@@ -870,7 +870,7 @@
  game_concept_prosperity_desc: "Thịnh vượng thể hiện mức độ giàu có và nguồn lực của một [location|e]. Thịnh vượng tích cực làm tăng [development|e] của [location] theo thời gian và khiến nó có nhiều khả năng thu hút [migration|e] hơn.\n\nSự thịnh vượng tăng lên một cách tự nhiên theo thời gian, nhưng sẽ giảm đi do [pop_satisfaction|e], [diseases|e], [sieges|e], [occupation|e], [blockades|e] thấp, hoặc nếu [location] bị [looted|e] bởi kẻ thù [army|e]. Thịnh vượng tiêu cực có thể gây ra hậu quả tàn khốc cho [population|e] của [location]."
  game_concept_development: "Phát triển"
  game_concept_development_desc: "Sự phát triển thể hiện mức độ canh tác đất đai và mức độ sử dụng đất của những người [pops|e] sống trên đó. Mức độ phát triển càng cao, càng nhiều người có thể sinh sống trên đó và càng có thể khai thác được nhiều hơn."
- game_concept_control: "Điều khiển"
+ game_concept_control: "Kiểm soát"
  game_concept_control_desc: "Quyền kiểm soát mà [owner|e] của [location|e] có sẽ quyết định [tax_base|e], [army_levies|e] và [navy_levies|e] có sẵn trong [location]. Nó cũng ảnh hưởng đến tốc độ của [promotion|e], [assimilation|e] và [conversion|e], cũng như số lượng [manpower|e] và [sailors|e] hàng tháng mà nó cung cấp. Quyền kiểm soát của một Vị trí sẽ từ từ thay đổi về phía [max_control|e] của nó, có nghĩa là Quyền kiểm soát sẽ từ từ giảm nếu nó ở trên mức Tối đa, hoặc từ từ tăng nếu nó ở dưới mức đó. \n\n Có một số [buildings|e] làm tăng quyền kiểm soát Tối đa, nhưng chủ yếu nó phụ thuộc vào [proximity|e] đến [capital|e] của [country|e]. Việc vạch ra một tuyến đường thông qua [roads|e] hoặc [maritime_presence|e] dọc theo bờ biển của chúng ta sẽ làm tăng [proximity|e], làm tăng [max_control] của [location]."
 
  game_concept_max_control: "Kiểm soát tối đa"
@@ -1485,11 +1485,11 @@
  game_concept_supportrebels: "Ủng hộ phe nổi dậy" 
  game_concept_support_rebels: "Ủng hộ phe nổi dậy" 
  game_concept_supportrebels_desc: "Đây là khi một [country|e] quyết định hỗ trợ một nhóm [rebels|e] ở một [country] khác, với hy vọng rằng nếu [rebels] giành chiến thắng thì chính phủ mới sẽ thân thiện với họ."
- game_concept_great_power: "Sức mạnh vĩ đại"
+ game_concept_great_power: "Cường quốc"
  game_concept_great_powers: "Cường quốc"
  game_concept_great_power_desc: "Một [great_power] là một [country|e] quốc gia mà thông qua [advances|e], [population|e], diện tích đất đai, [development|e] và các yếu tố khác đã vươn lên trở thành một trong những quốc gia hùng mạnh nhất thế giới, và do đó có được khả năng ảnh hưởng đến các quốc gia khác chỉ bằng cách thể hiện sức mạnh của mình.\n\nCác [countries] có [great_power_score|e] cao nhất sẽ trở thành [great_powers]. Tổng số cường quốc thay đổi tùy thuộc vào [great_power_score|e] của cường quốc hàng đầu so với các cường quốc còn lại.\n\n[subjects|e] và [countries] các quốc gia đang đấu tranh giành độc lập có thể không trở thành cường quốc."
- game_concept_regional_power: "Regional Power"
- game_concept_regional_powers: "Regional Powers"
+ game_concept_regional_power: "Cường quốc khu vực"
+ game_concept_regional_powers: "Cường quốc khu vực"
  game_concept_regional_power_desc: "A [regional_power] is a [country|e] that has accumulated enough [great_power_points|e] to dominate its region but has not yet reached [great_power|e] status.\n\nA [regional_power] earns half the bonuses of a [great_power] — extra [diplomatic_capacity|e], [diplomats|e], [power_projection|e], [prestige|e], and [ShowModifierTypeName('mercenary_range')] — but its #T Enforce Peace, Intervene in Wars, and Threaten War#! anywhere in the world actions are limited to [countries|e] whose capital lies in an adjacent [region|e]."
  game_concept_normal_power: "Công suất bình thường"
  game_concept_normal_power_desc: "Một [normal_power] là một [country|e] không phải là một [great_power|e]."
@@ -1648,7 +1648,7 @@
  game_concept_owner_desc: "[country|e] được công nhận là có quyền sở hữu hợp pháp đối với [location|e]. Ngay cả khi [controller|e] hiện tại có thể là một quốc gia khác."
  game_concept_controller: "Bộ điều khiển"
  game_concept_controlled: "Được kiểm soát"
- game_concept_controls: "Điều khiển"
+ game_concept_controls: "Kiểm soát"
  game_concept_controller_desc: "[country|e] hiện có thể thực hiện quyền lực thực tế đối với [location|e].\n\nThông thường, đây là [owner|e], nhưng trong một [war|e] điều này có thể trở thành [enemy|e] nếu [location] trở thành [occupied|e]."
  game_concept_rgo_pops: "Người lao động hoặc nô lệ"
  game_concept_rgo_pops_desc: "Đây là những [pop_types|e] có thể hoạt động thu thập [raw_materials|e].\n\n$BULLET_WITH_TAB$[ShowPopTypeName('laborers')]\n$BULLET_WITH_TAB$[ShowPopTypeName('slaves')]"

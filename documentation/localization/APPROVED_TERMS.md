@@ -26,5 +26,11 @@
 | 2 | Annexation / Annex | Sáp nhập | Approved | 2027-01-01 |
 | 2 | Integration / Integrate | Hợp nhất | Approved | 2027-01-01 |
 | 2 | Guarantee | Bảo đảm | Approved | 2027-01-01 |
+| Sửa gấp | Ruler | Người cai trị | Approved | 2027-01-01 |
+| Sửa gấp | Pops | Nhóm dân cư | Approved | 2027-01-01 |
+| Sửa gấp | Control | Kiểm soát | Approved | 2027-01-01 |
+| Sửa gấp | Great Power | Cường quốc | Approved | 2027-01-01 |
+| Sửa gấp | Regional Power | Cường quốc khu vực | Approved | 2027-01-01 |
+| Sửa gấp | Overseas | Hải ngoại | Approved | 2027-01-01 |
 
 Phạm vi: tên khái niệm game. Lời văn kể chuyện được dùng "đất nước", "nước", "khu vực" theo nghĩa thông thường (Project Owner xác nhận ngày 2027-01-01, gồm cả "khu vực").
