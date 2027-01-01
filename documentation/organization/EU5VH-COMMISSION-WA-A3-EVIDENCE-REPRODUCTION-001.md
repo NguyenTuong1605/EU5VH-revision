@@ -167,12 +167,12 @@ The Project Owner authorized the three exact Verification Plan v0.2 commands to 
 - Grammar lexical scan: exit code 0; 584 files, 253,404 entries; 2 unmatched closing brackets attributed to `source/general_tooltips_l_english.yml`, with no exact line/text location supplied.
 - Fresh JSON artifact: 47,127 bytes; SHA-256 `bdca04f599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
 - Final target HEAD/tree unchanged and working tree/diff checks reported clean.
-- Full transcript path reported in the Codespaces host: `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`; its bytes and SHA-256 have not been independently acquired or recorded in this report.
+- Full transcript path reported in the Codespaces host: `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`. This is the same pathname previously recorded for the historical transcript; whether the currently present bytes are historical, newly generated, or copied is unresolved. Size, SHA-256 and host/session provenance have not been independently acquired or recorded.
 
 These are Project Owner-provided execution observations. The scanner manifest separately identifies source commit `f00d85d3c54c3f138d0034020319c7b53dc58815` and tree `e773aec22190b5e53a95ce136fb4d01e1f630e1b`; those scanner-source identities are not the pinned test checkout identity.
 
 **Deliverable:** [EU5VH-TEC-04 Evidence Reproduction Report v0.1](../technical-integrity/workstream-a/EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001.md).
 
-**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact and new Codespaces transcript path do not replace the historical original artifacts. The reproduction report is submitted for Independent Review; Project Owner disposition remains pending.
+**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact does not replace the historical original JSON. The transcript pathname now reported present is identical to the previously recorded historical path, but its byte identity and custody remain unresolved; it does not satisfy AC-02 without provenance, size and SHA-256 verification. The reproduction report is submitted for Independent Review; Project Owner disposition remains pending.
 
 No PR #23 lifecycle change, source/test/fixture/workflow change, CI dispatch, parser/runtime/UI execution, TEC-04 final acceptance, Workstream A / ORA acceptance or release authorization is made by this record.
