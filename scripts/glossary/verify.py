@@ -22,9 +22,17 @@ csv.field_size_limit(10**8)
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 OUT = ROOT / "documentation/glossary"
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+from occurrence_stats import duplicate_statistics
 MANIFEST_PATH = "documentation/technical-integrity/EU5_V1.4.10_SOURCE_MANIFEST.json"
 EXPECTED_SOURCE_REV = "f00d85d3c54c3f138d0034020319c7b53dc58815"
 EXPECTED_SOURCE_TREE = "e773aec22190b5e53a95ce136fb4d01e1f630e1b"
+EXPECTED_FILE_COUNT = 584
+EXPECTED_ANNOTATION_COUNT = 741
+EXPECTED_SENSE_COUNT = 87
+FIXTURE_MODE = False
+WORKERS = 8
 
 
 class VerificationError(RuntimeError):
@@ -60,7 +68,7 @@ def load_source_manifest(manifest_path=None):
         "source_commit": EXPECTED_SOURCE_REV,
         "source_tree_sha": EXPECTED_SOURCE_TREE,
         "source_root": "source/",
-        "file_count": 584,
+        "file_count": EXPECTED_FILE_COUNT,
     }
     mismatches = {
         key: {"expected": value, "actual": manifest.get(key)}
@@ -353,24 +361,14 @@ def recompute_source_candidates(git_files, source_archive_root=None):
                     "|".join(sorted({hit[0] for hit in hits[term]})),
                     "|".join(sorted({hit[1] for hit in hits[term]})),
                 ))
-    intra_keys = set()
-    for occ in occurrences:
-        local = [
-            row for row in occurrences
-            if row["source_file"] == occ["source_file"]
-            and row["localization_key"] == occ["localization_key"]
-        ]
-        if len(local) > 1:
-            intra_keys.add((occ["source_file"], occ["localization_key"]))
-    cross_keys = {key for key, files in key_files.items() if len(files) > 1}
-    duplicate_occurrences = sum(count - 1 for count in key_counts.values() if count > 1)
+    duplicate_stats = duplicate_statistics(occurrences)
     return {
         "occurrences": occurrences,
         "bad_lines": bad_lines,
         "candidate_rows": candidate_rows,
-        "intra_duplicate_keys": len(intra_keys),
-        "cross_duplicate_keys": len(cross_keys),
-        "duplicate_occurrences": duplicate_occurrences,
+        "intra_duplicate_keys": duplicate_stats["duplicate_keys_intra_file"],
+        "cross_duplicate_keys": duplicate_stats["duplicate_keys_cross_file"],
+        "duplicate_occurrences": duplicate_stats["duplicate_occurrences"],
         "entries_matched": len(entries_matched),
     }
 
@@ -405,27 +403,14 @@ def recompute_source_candidates_parallel(git_files, source_archive_root, workers
         bad_lines.extend(result["bad_lines"])
         candidate_rows.update(result["candidate_rows"])
         entries_matched += result["entries_matched"]
-    intra_keys = set()
-    for occ in occurrences:
-        key_counts[occ["localization_key"]] += 1
-        key_files[occ["localization_key"]].add(occ["source_file"])
-        local_counts[(occ["source_file"], occ["localization_key"])] += 1
-    for (source_file, key), count in local_counts.items():
-        if count > 1:
-            intra_keys.add((source_file, key))
-    cross_keys = {
-        key for key, files in key_files.items() if len(files) > 1
-    }
-    duplicate_occurrences = sum(
-        count - 1 for count in key_counts.values() if count > 1
-    )
+    duplicate_stats = duplicate_statistics(occurrences)
     return {
         "occurrences": occurrences,
  "bad_lines": bad_lines,
         "candidate_rows": candidate_rows,
-        "intra_duplicate_keys": len(intra_keys),
-        "cross_duplicate_keys": len(cross_keys),
-        "duplicate_occurrences": duplicate_occurrences,
+        "intra_duplicate_keys": duplicate_stats["duplicate_keys_intra_file"],
+        "cross_duplicate_keys": duplicate_stats["duplicate_keys_cross_file"],
+        "duplicate_occurrences": duplicate_stats["duplicate_occurrences"],
         "entries_matched": entries_matched,
     }
 
@@ -433,15 +418,26 @@ def recompute_source_candidates_parallel(git_files, source_archive_root, workers
 def verify_annotations(recomputed):
     annotations = read_tsv("annotations.tsv")
     senses = read_tsv("senses.tsv")
-    if len(annotations) != 741:
+    if len(annotations) != EXPECTED_ANNOTATION_COUNT:
         raise VerificationError(
-            f"annotation count changed: expected=741 actual={len(annotations)}"
+            f"annotation count changed: "
+            f"expected={EXPECTED_ANNOTATION_COUNT} actual={len(annotations)}"
         )
-    if len(senses) != 87:
+    if len(senses) != EXPECTED_SENSE_COUNT:
         raise VerificationError(
-            f"sense count changed: expected=87 actual={len(senses)}"
+            f"sense count changed: "
+            f"expected={EXPECTED_SENSE_COUNT} actual={len(senses)}"
         )
     sense_keys = {(row["term"], row["sense_id"]) for row in senses}
+    occurrence_index = collections.defaultdict(list)
+    for occurrence in recomputed["occurrences"]:
+        occurrence_index[
+            (
+                occurrence["source_file"],
+                occurrence["source_line"],
+                occurrence["localization_key"],
+            )
+        ].append(occurrence)
     seen = set()
     for row in annotations:
         required = {
@@ -469,11 +465,12 @@ def verify_annotations(recomputed):
                 f"annotation references unknown sense: "
                 f"{row['term']}/{row['sense_id']}"
             )
-        matches = [
-            occ for occ in recomputed["occurrences"]
-            if occ["source_file"] == row["source_file"]
-            and occ["source_line"] == int(row["source_line"])
-            and occ["localization_key"] == row["key"]
+        matches = occurrence_index[
+            (
+                row["source_file"],
+                int(row["source_line"]),
+                row["key"],
+            )
         ]
         if len(matches) != 1:
             raise VerificationError(
@@ -647,6 +644,89 @@ def verify_csv_and_stats(recomputed, file_sha256, source_archive_root=None):
     }
 
 
+GENERATED_MARKDOWN = (
+    "GLOSSARY_CONCORDANCE.md",
+    "GLOSSARY_EVIDENCE_REPORT.md",
+    "GLOSSARY_REVIEW_RECOMMENDATIONS.md",
+    "GLOSSARY_SEMANTIC_MODEL.md",
+)
+
+
+def verify_generated_markdown(stats):
+    for name in GENERATED_MARKDOWN:
+        path = OUT / name
+        if not path.is_file():
+            raise VerificationError(f"generated Markdown artifact missing: {name}")
+        text = path.read_text(encoding="utf-8")
+        if not text.strip():
+            raise VerificationError(f"generated Markdown artifact empty: {name}")
+        if "a14427c2652454f8aa5394ec22aa91163ed1184b" in text:
+            raise VerificationError(
+                f"stale source revision in generated Markdown: {name}"
+            )
+        if stats.get("source_rev") not in text:
+            raise VerificationError(
+                f"pinned source revision missing from generated Markdown: {name}"
+            )
+
+    required_aggregates = {
+        "584": str(stats.get("files_total")),
+        "253404": str(stats.get("entries_total")),
+        "40439": str(stats.get("rows")),
+        "741": str(stats.get("annotations_total")),
+        "630": str(stats.get("rows_independent_review_needed")),
+    }
+    if not FIXTURE_MODE:
+        pass
+    concordance = (OUT / "GLOSSARY_CONCORDANCE.md").read_text(
+        encoding="utf-8"
+    )
+    report = (OUT / "GLOSSARY_EVIDENCE_REPORT.md").read_text(
+        encoding="utf-8"
+    )
+    combined = concordance + "\n" + report
+    if FIXTURE_MODE:
+        fixture_expected = (
+            f"Files: {stats['files_total']}",
+            f"Entries: {stats['entries_total']}",
+            f"Rows: {stats['rows']}",
+            f"Reviewed: {stats['rows_reviewed']}",
+            f"Annotations: {stats['annotations_total']}",
+            f"CSV SHA-256: {stats['csv_sha256']}",
+        )
+        missing = [value for value in fixture_expected if value not in combined]
+        if missing:
+            raise VerificationError(
+                f"generated Markdown aggregate mismatch, missing={missing}"
+            )
+        return {
+            "artifacts": list(GENERATED_MARKDOWN),
+            "required_count": len(GENERATED_MARKDOWN),
+        }
+    expected_strings = (
+        stats["source_rev"],
+        str(stats["files_total"]),
+        str(stats["entries_total"]),
+        f"{stats['entries_total']:,}".replace(",", "."),
+        str(stats["rows"]),
+        f"{stats['rows']:,}".replace(",", "."),
+        str(stats["rows_reviewed"]),
+        f"{stats['rows_reviewed']:,}".replace(",", "."),
+        str(stats["annotations_total"]),
+        str(stats["rows_independent_review_needed"]),
+        stats["csv_sha256"],
+    )
+    missing = [value for value in expected_strings if value not in combined]
+    if missing:
+        raise VerificationError(
+            f"generated Markdown aggregate mismatch, missing={missing}"
+        )
+    return {
+        "artifacts": list(GENERATED_MARKDOWN),
+        "required_count": len(GENERATED_MARKDOWN),
+    }
+
+
 def verify():
     manifest, manifest_rows = load_source_manifest()
     git_files, file_sha256 = verify_source_snapshot(manifest, manifest_rows)
@@ -656,7 +736,7 @@ def verify():
         with tarfile.open(fileobj=__import__("io").BytesIO(archive.stdout), mode="r:") as tar:
             tar.extractall(archive_root)
         recomputed = recompute_source_candidates_parallel(
-            git_files, archive_root, workers=8
+            git_files, archive_root, workers=WORKERS
         )
         annotations, senses = verify_annotations(recomputed)
         csv_report = verify_csv_and_stats(
@@ -664,6 +744,7 @@ def verify():
         )
 
     stats = json.loads((HERE / "stats.json").read_text(encoding="utf-8"))
+    markdown_report = verify_generated_markdown(stats)
     if stats.get("annotations_total") != len(annotations):
         raise VerificationError(
             f"stats annotations_total mismatch: "
@@ -687,11 +768,47 @@ def verify():
         f" duplicate_intra={recomputed['intra_duplicate_keys']}"
         f" duplicate_cross={recomputed['cross_duplicate_keys']}"
         f" duplicate_occurrences={recomputed['duplicate_occurrences']}"
+        f" generated_markdown={markdown_report['required_count']}"
     )
     return 0
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--repo-root", type=pathlib.Path)
+    parser.add_argument("--manifest-path", type=pathlib.Path)
+    parser.add_argument("--source-rev")
+    parser.add_argument("--source-tree")
+    parser.add_argument("--source-file-count", type=int)
+    parser.add_argument("--annotation-count", type=int)
+    parser.add_argument("--sense-count", type=int)
+    parser.add_argument("--fixture-mode", action="store_true")
+    parser.add_argument("--workers", type=int, default=8)
+    args = parser.parse_args()
+
+    if args.repo_root:
+        ROOT = args.repo_root.resolve()
+        HERE = ROOT / "scripts/glossary"
+        OUT = ROOT / "documentation/glossary"
+    if args.manifest_path:
+        MANIFEST_PATH = str(
+            args.manifest_path.resolve()
+        )
+    if args.source_rev:
+        EXPECTED_SOURCE_REV = args.source_rev
+    if args.source_tree:
+        EXPECTED_SOURCE_TREE = args.source_tree
+    if args.source_file_count:
+        EXPECTED_FILE_COUNT = args.source_file_count
+    if args.annotation_count is not None:
+        EXPECTED_ANNOTATION_COUNT = args.annotation_count
+    if args.sense_count is not None:
+        EXPECTED_SENSE_COUNT = args.sense_count
+    FIXTURE_MODE = args.fixture_mode
+    WORKERS = args.workers
+
     try:
         raise SystemExit(verify())
     except VerificationError as exc:

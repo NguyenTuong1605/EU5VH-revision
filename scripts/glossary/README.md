@@ -32,6 +32,45 @@ does not exist in the snapshot.
 confidence/evidence breakdowns, independent-review counters, CSV size and SHA-256) and is
 cross-checked against the CSV and the TSV judgements by `verify.py`.
 
+## Duplicate-occurrence semantics
+
+The pipeline uses three explicit definitions for declarations with the same
+localization key:
+
+- **`duplicate_keys_intra_file`**: the number of `(source_file, key)` pairs
+  for which that file contains more than one declaration.
+- **`duplicate_keys_cross_file`**: the number of distinct key names declared
+  in more than one source file.
+- **`duplicate_occurrences`**: the total excess declaration count, calculated
+  as `sum(max(0, global_occurrence_count_for_key - 1))`.
+
+These are deliberately independent: if two files each declare `KEY` twice,
+the result is 2 intra-file pairs, 1 cross-file key name, and 2 excess
+occurrences. The builder and verifier use the shared
+`occurrence_stats.py` implementation; the source parser never discards a
+declaration or infers loader precedence.
+
+## Indexed verification and performance
+
+Production candidate and annotation verification uses maps built in one pass:
+
+- source occurrences are grouped once by `(source_file, source_line, key)`
+- duplicate keys use one-pass key/count and key-file indexes
+- generated Markdown artifacts are checked as required pipeline outputs
+- no full source-occurrence list is scanned once per annotation
+
+The result is linear-time `O(N)` indexing for source/annotation counters, plus
+`O(C)` candidate-set storage; parallel file recomputation preserves one indexed
+result per source file. Absolute timing is environment-dependent; the pipeline
+test includes a 10,000/100,000-occurrence scaling control rather than a brittle
+wall-clock threshold.
+
+Run the production-path suite:
+
+```bash
+python3 -I scripts/glossary/test_pipeline.py
+```
+
 ## CSV distribution status (pending Project Owner decision)
 
 `GLOSSARY_CONCORDANCE.csv` (~36 MB, LF, SHA-256 recorded in `stats.json`) is currently kept

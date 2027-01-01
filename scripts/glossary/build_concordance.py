@@ -13,6 +13,9 @@ SOURCE_REV = "f00d85d3c54c3f138d0034020319c7b53dc58815"
 VI_DIR = "Europa Universalis V Viet hoa"
 HERE = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path("documentation/glossary")
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+from occurrence_stats import duplicate_statistics
 
 # term -> (scope, visible-text regex, concept-link / $game_concept_*$ name regex)
 TERMS = {
@@ -290,9 +293,6 @@ def main():
                  "high_confidence_direct": 0} for t in TERMS}
     total_entries, entries_hit, unparsed, failed = 0, 0, [], []
     all_keys = collections.Counter()
-    intra_duplicate_keys = set()
-    cross_file_duplicate_keys = set()
-    duplicate_occurrences = 0
     key_files = collections.defaultdict(set)
     key_occurrences = collections.defaultdict(list)
     for f in files:
@@ -311,8 +311,6 @@ def main():
         n_hit = 0
         local_key_counts = collections.Counter(o["localization_key"] for o in occurrences)
         for key, count in local_key_counts.items():
-            if count > 1:
-                intra_duplicate_keys.add(key)
             all_keys[key] += count
             key_files[key].add(f)
         for occ in occurrences:
@@ -362,10 +360,9 @@ def main():
             "contains": {w: sum(bool(re.search(r"(?<!\w)%s(?!\w)" % w, v)) for v in done) for w in words}}
     missing = sorted(set(notes) - used)
     assert not missing, "annotations pointing at keys absent from snapshot: %s" % missing
-    for key, files_for_key in key_files.items():
-        if len(files_for_key) > 1:
-            cross_file_duplicate_keys.add(key)
-    duplicate_occurrences = sum(len(occurrences) - 1 for occurrences in key_occurrences.values() if len(occurrences) > 1)
+    duplicate_stats = duplicate_statistics(
+        occ for occs in key_occurrences.values() for occ in occs
+    )
     rows.sort(key=lambda r: (r[0], r[2], r[3]))
     def write(path, header, body):
         with open(path, "w", encoding="utf-8", newline="") as fh:
@@ -393,9 +390,9 @@ def main():
         "entries_total": total_entries, "entries_matched": entries_hit, "rows": len(rows),
         "rows_reviewed": sum(s["reviewed"] for s in stats.values()), "unparsed_lines": unparsed,
         "vi_check": vi_check, "duplicate_keys": sum(1 for c in all_keys.values() if c > 1),
-        "duplicate_keys_intra_file": len(intra_duplicate_keys),
-        "duplicate_keys_cross_file": len(cross_file_duplicate_keys),
-        "duplicate_occurrences": duplicate_occurrences,
+        "duplicate_keys_intra_file": duplicate_stats["duplicate_keys_intra_file"],
+        "duplicate_keys_cross_file": duplicate_stats["duplicate_keys_cross_file"],
+        "duplicate_occurrences": duplicate_stats["duplicate_occurrences"],
         "vi_files_matched": sum(1 for f in files if VI_DIR + "/" + f[7:] in vi_files),
         "terms_count": len(TERMS), "annotations_total": len(annotation_rows),
         "senses_defined": len(sense_rows), "senses_identified": len(identified_senses),
