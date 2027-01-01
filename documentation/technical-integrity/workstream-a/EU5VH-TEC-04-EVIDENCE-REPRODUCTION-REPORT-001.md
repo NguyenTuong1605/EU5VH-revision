@@ -2,7 +2,7 @@
 
 - **Report ID:** EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001
 - **Version:** 0.1
-- **Status:** REPRODUCTION REPORTED COMPLETE — PASS WITH RECORDED LIMITATIONS; INDEPENDENT REVIEW PENDING
+- **Status:** REPRODUCTION REPORTED COMPLETE — PASS WITH RECORDED LIMITATIONS; INTERNAL CONSISTENCY REVIEW PASS; EXTERNAL INDEPENDENT REVIEW PENDING
 - **Commission:** EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001 v0.1
 - **Plan:** EU5VH-TEC-04-VERIFICATION-PLAN-001 v0.2
 - **Prior evidence record:** EU5VH-TEC-04-EXECUTION-EVIDENCE-001 v0.1
@@ -174,7 +174,7 @@ The comparison is based on historical documentation and the newly supplied termi
 | AC-07 Metadata discrepancy | PARTIAL / NOT RE-INSPECTED | Historical discrepancy retained; fresh JSON content not independently inspected |
 | AC-08 Repository integrity | PASS — OWNER-REPORTED | Exact HEAD/tree unchanged; diff checks and clean state reported |
 | AC-09 Evidence separation | PASS | Corpus behavior, lexical, CI, parser/runtime and UI layers distinguished |
-| AC-10 Independent review | PENDING | This report awaits Independent Review |
+| AC-10 Independent review | PARTIAL — EXTERNAL REVIEW PENDING | Comment-only consistency review was submitted by the connected PR-author identity; a genuinely independent reviewer is still required |
 | AC-11 Owner disposition | PENDING | Separate Project Owner disposition required |
 
 ## 7. Layered verification disposition
@@ -200,7 +200,7 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 
 ## 9. Required next decisions
 
-1. Independent Review of this report and its evidence boundaries.
+1. External Independent Review of this report and its evidence boundaries. The comment-only review by the connected PR-author identity is an internal consistency check and does not satisfy the independent-review gate.
 2. Project Owner disposition after review.
 3. If historical artifact custody is still required to meet AC-02, provide the original historical JSON and transcript bytes through an approved transfer path with size, SHA-256 and custody metadata. A fresh reproduction cannot satisfy AC-02.
 4. Do not investigate or classify the two lexical closing-bracket findings as game syntax errors without a separately authorized, source-line-specific review or parser/runtime protocol.
@@ -209,6 +209,7 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 
 **Reproduction:** REPORTED COMPLETE — 3/3 COMMANDS PASS WITH RECORDED LIMITATIONS  
 **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE  
-**Independent Review:** PENDING  
+**Internal consistency review:** PASS WITH RECORDED LIMITATIONS (comment-only; PR-author identity)  
+**External Independent Review:** PENDING  
 **Project Owner disposition:** PENDING  
 **TEC-04 final acceptance:** NOT GRANTED
