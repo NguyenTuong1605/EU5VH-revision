@@ -180,7 +180,7 @@ The comparison is based on historical documentation and the newly supplied termi
 | AC-08 Repository integrity | OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED | Exact HEAD/tree unchanged; diff checks and clean state reported, but primary execution records not independently verified |
 | AC-09 Evidence separation | PASS | Corpus behavior, lexical, CI, parser/runtime and UI layers distinguished |
 | AC-10 Independent review | WAIVED BY PROJECT OWNER | Project Owner waiver approved 2027-01-01; the formal COMMENT review by `NguyenTuong1605` is retained as reference evidence only and is not represented as an independent review |
-| AC-11 Owner disposition | PENDING | Separate Project Owner disposition required |
+| AC-11 Owner disposition | ACCEPTED WITH LIMITATIONS — CLOSED | Project Owner accepted this report as a bounded evidence record only; no TEC-04 or downstream acceptance |
 
 ## 7. Layered verification disposition
 
