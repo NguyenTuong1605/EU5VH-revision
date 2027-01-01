@@ -285,3 +285,21 @@ The Project Owner explicitly approved waiver of the External Independent Review 
 - No PR lifecycle transition or merge is authorized by this waiver.
 
 This decision supersedes the prior current-status statements in this report that described AC-10 / External Independent Review as pending. The Round 4 section is retained as an accurate historical record of the status at that time.
+
+
+## 13. Project Owner Disposition — AC-11 — 2027-01-01
+
+**Decision:** ACCEPTED WITH LIMITATIONS — EVIDENCE REPRODUCTION REPORT ONLY.
+
+The Project Owner has reviewed this report and completes the separate owner-disposition step required by AC-11.
+
+- **AC-11 disposition:** ACCEPTED WITH LIMITATIONS. The report is accepted as a bounded record of the reproduction attempt, owner-reported execution observations, artifact-integrity metadata and explicitly unresolved evidence gaps.
+- The report's distinction between historical original artifacts and fresh reproduction artifacts is retained.
+- **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE.
+- **AC-04:** NOT VERIFIED / BLOCKED; owner-reported command outcomes are not upgraded to independently verified reproduction results.
+- **AC-07:** PARTIAL / NOT RE-INSPECTED.
+- **AC-10:** WAIVED BY PROJECT OWNER; not PASS, and no External Independent Review is claimed.
+- This disposition does not accept TEC-04, establish full reproduction verification, waive AC-02/AC-04/AC-07, or grant CI, parser/runtime, UI/in-game, Workstream A / ORA or release acceptance.
+- This disposition does not authorize PR #31 merge or any PR lifecycle transition. Merge requires a separate decision after applicable repository and governance checks.
+
+**AC-11: CLOSED — PROJECT OWNER DISPOSITION RECORDED.** This decision supersedes earlier statements that AC-11 remained pending; those statements remain as historical records of the status before this decision.
