@@ -7,7 +7,7 @@
 - Source path: documentation/governance/REPOSITORY_GOVERNANCE.md
 - Source revision: 6a69b2bb7fec1c98dbdd0109d9dba508afec30ad
 - Deletion commit on main: 654cbb779dfc84bcc2c5f155787244e84aa0b5cc
-- Successor proposal: EU5VH-ROP-001 v0.1
+- Successor proposal: EU5VH-ROP-001 v0.2
 - Commission: EU5VH-COMMISSION-GOV-002
 - Review Correction Commission: EU5VH-COMMISSION-GOV-003
 - Decision: EU5VH-DEC-GOV-002
@@ -59,7 +59,7 @@ This record documents the controlled disposition of the former EU5VH-GOV-001 v0.
 
 This migration does not reproduce former role definitions, organizational lifecycle, decision rights, or release authority. Those subjects are already defined by ORG-001–ORG-005 v0.2. The successor proposal provides repository-level procedures and references those organizational controls.
 
-The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-ROP-001 v0.1 remains a proposal until separately approved.
+The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-ROP-001 v0.2 remains a proposal until separately approved.
 
 ## 5. Verification
 
