@@ -1,0 +1,124 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import importlib.util
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+TOOL_PATH = Path(__file__).resolve().parents[1] / "tools/eu5vh_key_inventory.py"
+SPEC = importlib.util.spec_from_file_location("eu5vh_key_inventory", TOOL_PATH)
+TOOL = importlib.util.module_from_spec(SPEC)
+assert SPEC and SPEC.loader
+SPEC.loader.exec_module(TOOL)
+
+
+def git(repo: Path, *args: str) -> str:
+    result = subprocess.run(
+        ["git", "-C", str(repo), *args],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        check=True,
+    )
+    return result.stdout.strip()
+
+
+def make_repo(root: Path, file_content: bytes) -> tuple[Path, str]:
+    repo = root
+    repo.mkdir(parents=True)
+    git(repo, "init", "-q")
+    git(repo, "config", "user.email", "test@example.invalid")
+    git(repo, "config", "user.name", "EU5VH Test")
+    (repo / "source").mkdir()
+    (repo / "source" / "sample.yml").write_bytes(file_content)
+    git(repo, "add", "source/sample.yml")
+    git(repo, "commit", "-qm", "fixture")
+    return repo, git(repo, "rev-parse", "HEAD")
+
+
+class KeyInventoryTests(unittest.TestCase):
+    def test_preserves_keys_markers_duplicates_and_tokens(self):
+        data = (
+            b'\xef\xbb\xbf l_english:\n'
+            b'KEY:0 "Text [ROOT.GetName] #G +1#! @gold! \\"quoted\\"\\n"\n'
+            b'KEY: "Second occurrence"\n'
+            b'lower_key:12 "Value"\n'
+        )
+        records, stats = TOOL.parse_localization(data, "source/sample.yml")
+        self.assertEqual([row["key"] for row in records], ["KEY", "KEY", "lower_key"])
+        self.assertEqual([row["version_marker"] for row in records], ["0", None, "12"])
+        self.assertEqual([row["occurrence"] for row in records], [1, 2, 1])
+        self.assertIn("[ROOT.GetName]", records[0]["raw_value"])
+        self.assertIn("#G +1#!", records[0]["raw_value"])
+        self.assertIn("@gold!", records[0]["raw_value"])
+        self.assertEqual(stats["physical_lines"], 4)
+
+    def test_multiline_quoted_value_preserves_line_range(self):
+        records, _ = TOOL.parse_localization(
+            b'LONG:0 "first physical line\nsecond line"\n',
+            "source/multiline.yml",
+        )
+        self.assertEqual(records[0]["start_line"], 1)
+        self.assertEqual(records[0]["end_line"], 2)
+        self.assertEqual(records[0]["raw_value"], "first physical line\nsecond line")
+
+    def test_escaped_quote_does_not_close_value(self):
+        records, _ = TOOL.parse_localization(
+            b'QUOTE:0 "before \\"inside\\" after"\n',
+            "source/quotes.yml",
+        )
+        self.assertIn('"inside"', records[0]["raw_value"])
+
+    def test_malformed_key_like_line_fails_closed(self):
+        with self.assertRaises(TOOL.InventoryError):
+            TOOL.parse_localization(b'BROKEN:0 no-quote\n', "source/bad.yml")
+
+    def test_unterminated_quote_fails_closed(self):
+        with self.assertRaises(TOOL.InventoryError):
+            TOOL.parse_localization(b'BROKEN:0 "no close\n', "source/bad.yml")
+
+    def test_invalid_utf8_fails_closed(self):
+        with self.assertRaises(TOOL.InventoryError):
+            TOOL.parse_localization(b'KEY:0 "\xff"\n', "source/bad.yml")
+
+    def test_reads_pinned_git_blob_not_mutable_worktree(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo, commit = make_repo(
+                Path(temp) / "repo",
+                b'\xef\xbb\xbf l_english:\nKEY:0 "committed"\n',
+            )
+            (repo / "source" / "sample.yml").write_text('KEY:0 "working tree changed"\n', encoding="utf-8")
+            inventory = TOOL.build_inventory(repo, "https://example.invalid/repo", commit, "source")
+            self.assertEqual(inventory["record_count"], 1)
+            self.assertEqual(inventory["files"][0]["records"][0]["raw_value"], "committed")
+            self.assertEqual(inventory["snapshot"]["commit_sha"], commit)
+
+    def test_compare_uses_explicit_path_mapping_and_reports_missing_key(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            old_repo, old_sha = make_repo(base / "old", b'KEY_A:0 "old"\n')
+            new_repo, new_sha = make_repo(base / "new", b'KEY_A:0 "new"\nKEY_B:0 "added"\n')
+            target_repo, target_sha = make_repo(base / "target", b'KEY_A:0 "traduit"\n')
+            old = TOOL.build_inventory(old_repo, "old", old_sha, "source")
+            new = TOOL.build_inventory(new_repo, "new", new_sha, "source")
+            target = TOOL.build_inventory(target_repo, "target", target_sha, "source")
+            report = TOOL.compare_inventories(old, new, target, {"source/sample.yml": "source/sample.yml"})
+            self.assertEqual(report["source_key_added"], [{"key": "KEY_B", "added_occurrences": 1}])
+            self.assertEqual(report["target_key_missing"][0]["key"], "KEY_B")
+            self.assertEqual(report["source_value_changed_lexical_only"][0]["key"], "KEY_A")
+
+    def test_many_to_one_path_mapping_is_rejected(self):
+        sample = {
+            "schema": TOOL.INVENTORY_SCHEMA,
+            "snapshot": {"commit_sha": "a" * 40, "tree_sha": "b" * 40},
+            "files": [{"path": "a.yml", "records": []}, {"path": "b.yml", "records": []}],
+            "record_count": 0,
+        }
+        with self.assertRaises(TOOL.InventoryError):
+            TOOL.compare_inventories(sample, sample, sample, {"a.yml": "target.yml", "b.yml": "target.yml"})
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
