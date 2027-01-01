@@ -152,7 +152,10 @@ def parse_localization(data: bytes, path: str) -> tuple[list[dict[str, Any]], di
         occurrence_counts[key] += 1
         ordinal = occurrence_counts[key]
         value_digest = hashlib.sha256(raw_value.encode("utf-8")).hexdigest()
+        identity_source = "\\0".join([path, str(start_index + 1), str(index + 1), key, marker or "", str(ordinal), value_digest])
+        occurrence_id = hashlib.sha256(identity_source.encode("utf-8")).hexdigest()
         records.append({
+            "occurrence_id": occurrence_id,
             "key": key,
             "version_marker": marker,
             "occurrence": ordinal,
@@ -261,21 +264,31 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
     source_file_removed = sorted(old_paths - new_path_set)
     source_file_changed = sorted(path for path in old_paths & new_path_set if old_files[path]["blob_sha"] != new_files[path]["blob_sha"])
 
-    old_records, new_records, target_records = records_by_key(old["files"]), records_by_key(new["files"]), records_by_key(target["files"])
+    old_records: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    new_records: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for file_item in old["files"]:
+        for record in file_item["records"]:
+            old_records.setdefault((file_item["path"], record["key"]), []).append(record)
+    for file_item in new["files"]:
+        for record in file_item["records"]:
+            new_records.setdefault((file_item["path"], record["key"]), []).append(record)
+
     source_added, source_removed, source_value_changed, source_marker_changed = [], [], [], []
-    for key in sorted(set(old_records) | set(new_records)):
-        old_rows, new_rows = old_records.get(key, []), new_records.get(key, [])
+    for path_key in sorted(set(old_records) | set(new_records)):
+        source_path, key = path_key
+        old_rows = sorted(old_records.get(path_key, []), key=lambda row: row["occurrence"])
+        new_rows = sorted(new_records.get(path_key, []), key=lambda row: row["occurrence"])
         old_count, new_count = len(old_rows), len(new_rows)
         if new_count > old_count:
-            source_added.append({"key": key, "added_occurrences": new_count - old_count})
+            source_added.append({"path": source_path, "key": key, "added_occurrences": new_count - old_count})
         elif old_count > new_count:
-            source_removed.append({"key": key, "removed_occurrences": old_count - new_count})
+            source_removed.append({"path": source_path, "key": key, "removed_occurrences": old_count - new_count})
         for ordinal in range(min(old_count, new_count)):
             before, after = old_rows[ordinal], new_rows[ordinal]
             if before["version_marker"] != after["version_marker"]:
-                source_marker_changed.append({"key": key, "old": before["version_marker"], "new": after["version_marker"], "old_path": before["path"], "new_path": after["path"]})
+                source_marker_changed.append({"path": source_path, "key": key, "occurrence": ordinal + 1, "old": before["version_marker"], "new": after["version_marker"]})
             if before["value_sha256"] != after["value_sha256"]:
-                source_value_changed.append({"key": key, "old_path": before["path"], "new_path": after["path"], "old_value_sha256": before["value_sha256"], "new_value_sha256": after["value_sha256"]})
+                source_value_changed.append({"path": source_path, "key": key, "occurrence": ordinal + 1, "old_value_sha256": before["value_sha256"], "new_value_sha256": after["value_sha256"]})
 
     target_missing, target_extra, target_marker_mismatch = [], [], []
     for source_path, target_path in sorted(path_map.items()):
