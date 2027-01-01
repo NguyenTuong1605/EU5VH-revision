@@ -2,15 +2,15 @@
 
 - Document ID: EU5VH-ORG-001
 - Version: 0.3
-- Status: DRAFT — Pending Review
+- Status: APPROVED
 - Previous approved version: 0.2
-- Approval decision for v0.2: EU5VH-DEC-ORG-APPROVAL-001
+- Approval decision: EU5VH-DEC-ORG-APPROVAL-002
 - Amendment Commission: EU5VH-COMMISSION-GOV-002
 - Owner: Project Owner
 - Applies to: Toàn bộ hoạt động EU5VH
 - Last updated: 2027-01-01
 
-> Draft amendment limited to correcting the repository-policy reference. Version 0.2 remains the last approved version until this amendment is explicitly reviewed and approved.
+> Version 0.3 is approved as a narrow amendment correcting the repository-policy reference. It supersedes version 0.2 as the current approved version; no other organizational provision is amended.
 
 ## 1. Mục đích
 
@@ -76,5 +76,5 @@ Các chức năng này không tạo thành sáu nhân sự độc lập.
 
 | Version | Date | Status | Change |
 |---|---|---|---|
-| 0.2 | 2027-01-01 | APPROVED | Approved organizational baseline under EU5VH-DEC-ORG-APPROVAL-001. |
-| 0.3 | 2027-01-01 | DRAFT — Pending Review | Narrow amendment: replace obsolete Repository Governance reference with Repository Operating Policy reference. No other organizational provision changed. |
+| 0.2 | 2027-01-01 | APPROVED — Superseded | Approved organizational baseline under EU5VH-DEC-ORG-APPROVAL-001. |
+| 0.3 | 2027-01-01 | APPROVED — Current | Narrow amendment approved under EU5VH-DEC-ORG-APPROVAL-002: replace obsolete Repository Governance reference with Repository Operating Policy reference. No other organizational provision changed. |
