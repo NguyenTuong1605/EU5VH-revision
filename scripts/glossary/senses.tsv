@@ -1,0 +1,89 @@
+# DRAFT - NOT APPROVED. Hand judgements for EU5VH Glossary Evidence Pass 2.
+term	sense_id	concept	vietnamese	relation
+Country	polity	Thực thể chính trị tham gia ngoại giao, có chính phủ, văn hóa và tôn giáo chính	Quốc gia	Khái niệm cơ chế. Gồm cả loại không định cư/không lãnh thổ (army based, society of pops...).
+Nation	polity_prose	Cách gọi văn xuôi cho quốc gia/dân tộc	Quốc gia (hoặc Dân tộc theo ngữ cảnh)	Có nhãn concept nhưng không có mô tả; liên kết với Country, chưa đủ bằng chứng để coi là khái niệm riêng.
+State	polity	Thực thể nhà nước / quốc gia nói chung	Nhà nước / Quốc gia	Văn xuôi; không có concept State riêng. Thường trỏ tới cùng thực thể mà cơ chế gọi là Country.
+State	apparatus	Bộ máy quyền lực / chính quyền trung ương	Nhà nước	Đối lập với Giáo hội, đẳng cấp hoặc địa phương.
+State	condition	Trạng thái, tình trạng	Tình trạng / Trạng thái	Nghĩa thông thường, KHÔNG phải thuật ngữ chính trị.
+State	compound	Thành phần của từ ghép (city-state, state religion, imperial states)	Theo từ ghép (thành bang, quốc giáo...)	Không tách 'state' để dịch riêng.
+Ruler	office	Nhân vật đứng đầu một Country, bất kể chính thể (trọn đời hoặc theo nhiệm kỳ)	Người cai trị	Rộng hơn Monarch: cộng hòa và thần quyền cũng có Ruler.
+Monarch	office	Người giữ ngôi vị quân chủ	Quân vương	Gắn với chính thể Monarchy; không đồng nghĩa Ruler hay King.
+Monarchy	government_type	Loại chính thể dựa trên chủ quyền cá nhân không phân chia	Chế độ quân chủ	Một government_type, ngang hàng Republic, Theocracy, Steppe Horde, Tribe.
+Monarchy	named_realm	Một nền quân chủ / triều đình cụ thể	Nền quân chủ / Vương triều	Chỉ thực thể lịch sử, không phải loại chính thể.
+King	title	Tước hiệu vua của một nhân vật	Vua	Tước hiệu, không phải khái niệm cơ chế; không dùng thay Monarch/Ruler.
+Subject	dependency	Country lệ thuộc một Overlord; quy tắc tùy Subject Type	Quốc gia phụ thuộc	Khái niệm bao trùm Vassal, Tributary, March, Dominion, Fiefdom...
+Subject	people	Thần dân của một người cai trị	Thần dân	Nghĩa khác hẳn khái niệm ngoại giao.
+Subject	topic	Chủ đề, đối tượng được bàn tới	Chủ đề / Đề tài	Nghĩa thông thường.
+Subject	liable	'subject to': phải chịu, tùy thuộc	Phải chịu / Tùy thuộc	Cấu trúc ngữ pháp, không phải thuật ngữ.
+Vassal	subject_type	Loại Subject phổ biến nhất: quản lãnh thổ thay Overlord, nộp phí, theo chiến tranh	Chư hầu	Là MỘT Subject Type; không đồng nghĩa Subject.
+Vassal	feudal_prose	Chư thần/lãnh chúa phụ thuộc theo nghĩa lịch sử	Chư hầu / Lãnh chúa phụ thuộc	Có thể chỉ cá nhân, không phải một Country.
+Tributary	subject_type	Loại Subject phải nộp cống định kỳ, giữ nhiều quyền tự chủ hơn Vassal	Nước triều cống	Một Subject Type riêng; không dịch là 'chư hầu'.
+Tributary	cống_attr	Tính từ: thuộc việc triều cống	(thuộc) triều cống	Chỉ quan hệ/đoàn sứ, không phải quốc gia.
+Tributary	river	Phụ lưu của sông	Phụ lưu	Đồng tự khác nghĩa (địa lý).
+Overlord	superior	Country có một hay nhiều Subject; có thể lồng nhiều tầng	Tông chủ (Nước tông chủ)	Quan hệ đối ứng với Subject, không riêng với Vassal.
+Personal Union	shared_ruler	Liên hiệp do các Country có chung người cai trị	Liên hiệp cá nhân	Gắn với concept Union (không phải Alliance). Mô tả cơ chế nằm ở game_concept_union_desc.
+Annexation	absorb_subject	Overlord tiếp quản hoàn toàn Subject; Subject ngừng tồn tại	Sáp nhập	Khái niệm cơ chế cấp Country.
+Annexation	territorial	Thôn tính/sáp nhập lãnh thổ hay quốc gia nói chung	Sáp nhập / Thôn tính	Không nhất thiết qua quan hệ Subject.
+Integration	location_status	Đưa Location bị chinh phục vào bộ máy quản lý (trạng thái Integrated)	Hợp nhất	Cấp Location; khác Annexation (cấp Country). Nằm trong thang colonized/conquered/integrated/core.
+Integration	annex_prose	Văn xuôi dùng 'integration' để chỉ việc sáp nhập một thực thể	Sáp nhập	CHỒNG LẤN với Annexation: phải đọc ngữ cảnh.
+Integration	general	Hòa nhập/kết hợp theo nghĩa thông thường	Hội nhập / Tích hợp / Kết hợp	Không phải trạng thái lãnh thổ.
+Location	map_unit	Đơn vị đất nhỏ nhất, thuộc một Province	Địa điểm	Location < Province < Area < Region.
+Province	map_unit	Nhóm Location cùng chủ sở hữu; đơn vị chia lương thực và trưng quân	Tỉnh	Phụ thuộc chủ sở hữu, không chỉ là ranh giới địa lý.
+Area	map_unit	Nhóm Province, thuộc một Region	Khu vực	Không hoán đổi với Region.
+Region	map_unit	Nhóm Area, thuộc một Subcontinent	Vùng	Không hoán đổi với Area.
+Location	generic	Nơi chốn/địa điểm nói chung	Nơi / Địa điểm	Văn xuôi.
+Area	generic	Vùng/nơi/lĩnh vực theo nghĩa thông thường	Vùng / Nơi (tránh 'Khu vực' nếu dễ nhầm)	Không phải cấp Area trên bản đồ.
+Region	generic	Vùng đất nói chung	Vùng / Miền	Văn xuôi.
+Pop	pop_group	Nhóm người cùng Pop Type, Religion và Culture	Nhóm dân cư	Đơn vị; khác Population (tổng số).
+Population	total	Tổng lượng Pop sống tại một Location (mở rộng: dân số nói chung)	Dân số	Đại lượng, không phải một nhóm.
+Pop Type / Social Class	pop_type	Phân loại xã hội của Pop (hiển thị: 'Social Class')	Tầng lớp xã hội	Khác Estate (nhóm quyền lực chính trị).
+Estate	interest_group	Nhóm lợi ích đặc biệt có quyền lực chính trị, mức hài lòng và đặc quyền	Đẳng cấp	Gồm Crown, Nobility, Clergy, Burghers, Commoners, Dhimmi, Tribes, Cossacks.
+Estate	property	Điền trang, tài sản đất đai	Điền trang	Nghĩa khác hẳn Đẳng cấp.
+Nobility	estate	Tên hiển thị của Estate quý tộc	Quý tộc (Đẳng cấp Quý tộc khi cần phân biệt)	Cặp với Pop Type Nobles.
+Nobility	group_prose	Giới quý tộc nói chung	Giới quý tộc	Văn xuôi; có thể không chỉ Estate.
+Noble	pop_type	Pop Type quý tộc	Quý tộc	Khác Estate Nobility về cấp khái niệm.
+Noble	person_adj	Một người quý tộc / tính từ 'quý tộc'	(người) quý tộc / quý phái	Văn xuôi.
+Clergy	estate	Tên hiển thị của Estate tăng lữ	Tăng lữ	Pop Type cùng gốc hiển thị là Clerics.
+Clergy	group_prose	Giới giáo sĩ nói chung (kể cả Pop)	Giới tăng lữ / Giáo sĩ	Cần biết đối tượng là Estate hay Pop.
+Cleric	pop_type	Pop Type giáo sĩ	Giáo sĩ	Key là 'clergy' nhưng hiển thị 'Clerics'.
+Cleric	person	Một giáo sĩ cá nhân	Giáo sĩ	Nhân vật, không phải Pop.
+Burghers	estate_and_pop	Tầng lớp thương nhân, thợ thủ công đô thị (cả Estate lẫn Pop Type)	Thị dân	Cùng nhãn tiếng Anh cho Estate và Pop Type; phân biệt bằng key.
+Commoners	estate	Tên hiển thị của Estate tầng đáy xã hội (key nội bộ peasants_estate)	Bình dân	Không đồng nhất với Pop Type Peasants: Commoners rộng hơn.
+Commoners	social_prose	Thường dân, người không thuộc quý tộc	Thường dân / Dân thường	Văn xuôi.
+Peasants	pop_type	Pop Type dân thường, phần lớn làm nông tự cấp	Nông dân	Không phải tên hiển thị của Estate.
+Peasants	social_prose	Nông dân theo nghĩa lịch sử	Nông dân	Văn xuôi.
+Levy	unit	Đơn vị quân do Pop cung cấp khi được gọi (Army/Naval Levy)	Quân trưng tập	Một loại Regiment; không hồi quân; khác quân thường trực.
+Levy	tax_prose	Đánh thuế / thu (động từ 'levy')	Đánh thuế / Thu	Nghĩa tài chính, không phải quân sự.
+Regiment	unit	Đơn vị cấu thành Army; thuộc levy, mercenary hoặc regular	Trung đoàn	Cấp đơn vị, không đồng nghĩa Levy.
+Standing Army	permanent_force	Lực lượng thường trực do Regular Regiment hợp thành	Quân thường trực	Đối lập với Levy. Không có concept riêng; nội dung trùng với Regular Army.
+Regular Army	permanent_force	Quân đội thường trực của một Country, không tính Levy	Quân đội chính quy	Liên kết với Standing Army.
+Stability	mechanic	Chỉ số hòa bình nội bộ của Country (âm: hỗn loạn; dương: yên ổn)	Ổn định	Chỉ số riêng, không gộp với Legitimacy/Prestige.
+Legitimacy	mechanic	Mức độ sự cai trị được dân và các đẳng cấp chấp nhận	Chính danh	Một dạng Government Power, song song Republican Tradition, Devotion, Horde Unity, Tribal Cohesion.
+Prestige	mechanic	Mức độ một Country được coi trọng; ảnh hưởng văn hóa và ngoại giao	Uy tín	Đối ngoại, khác Legitimacy (đối nội).
+Stability	general	Sự ổn định nói chung	Sự ổn định	Văn xuôi.
+Legitimacy	general	Tính chính đáng của một yêu sách/người	Tính chính danh	Văn xuôi, cùng gốc nghĩa.
+Prestige	general	Danh tiếng/vẻ danh giá nói chung	Uy tín / Danh tiếng	Văn xuôi.
+Opinion	relation_score	Mức một Country (hoặc nhóm) thích/ghét đối tượng khác	Thiện cảm	Điểm số quan hệ; khác Trust.
+Opinion	viewpoint	Ý kiến, quan điểm của người	Ý kiến / Quan điểm	Không phải điểm số.
+Trust	relation_score	Khả năng tin rằng bên kia sẽ hành xử trung thực	Tin cậy	Điểm số riêng, KHÔNG gộp với Opinion.
+Trust	general	Lòng tin / đáng tin nói chung	Lòng tin / Tin cẩn	Văn xuôi.
+Authority	named_score	Chỉ số có tên riêng (vd Papal Authority)	Quyền uy (Quyền uy Giáo hoàng)	Cơ chế riêng của từng tổ chức/tôn giáo.
+Authority	central_rule	Chính quyền / quyền cai trị	Chính quyền / Quyền cai trị	Văn xuôi chính trị.
+Authority	right_to_command	Thẩm quyền, uy quyền đối với người/vùng	Thẩm quyền / Uy quyền	Không phải chỉ số.
+Power	estate_crown	Quyền lực chính trị của Estate/Crown	Quyền lực (đẳng cấp / vương quyền)	Chỉ số chính trị.
+Power	great_power	Cường quốc (quốc gia có hạng)	Cường quốc	'Power' ở đây là một quốc gia, không phải sức mạnh.
+Power	strength	Sức mạnh/năng lực (quân sự, hải quân, đối kháng)	Sức mạnh / Lực	Gồm cả chỉ số như privateer power.
+Power	political_prose	Quyền lực cai trị nói chung	Quyền lực	Văn xuôi.
+Control	location_value	Mức kiểm soát của chủ sở hữu trên Location (tối đa phụ thuộc Proximity)	Độ kiểm soát	Chỉ số; khác việc ai đang chiếm giữ Location.
+Control	controller	Ai đang nắm/chiếm giữ một nơi (controller)	Kiểm soát / Chiếm giữ	Location có owner và controller riêng biệt.
+Control	general	Kiểm soát, chi phối, điều hành nói chung	Kiểm soát / Chi phối	Văn xuôi/động từ.
+Proximity	mechanic	Độ gần về hành chính tới thủ đô; suy giảm theo địa hình/hạ tầng; quyết định Control tối đa	Độ tiếp cận	Đầu vào của Control, không phải Control.
+Proximity	general	Sự gần gũi (địa lý/quan hệ)	Sự gần gũi / Kề cận	Văn xuôi.
+Religion	mechanic	Hệ tín ngưỡng thuộc một Religion Group	Tôn giáo	Khái niệm cơ chế có định nghĩa.
+Faith	religion_synonym	Một tôn giáo cụ thể (tín đồ, cộng đồng)	Tôn giáo / Tín ngưỡng	Trỏ tới cùng đối tượng với Religion. Faith có nhãn concept nhưng không có mô tả riêng.
+Faith	belief	Đức tin, niềm tin của con người	Đức tin	Sắc thái văn xuôi.
+Industry	promotion_system	Ngành sản xuất được khuyến khích trong một Area (Industry Promotion)	Ngành sản xuất	Hệ thống cơ chế: mỗi industry gồm một tập goods.
+Industry	trade_branch	Một ngành nghề/ngành kinh tế lịch sử	Ngành / Nghề	Văn xuôi; thận trọng với 'công nghiệp' trước thời công nghiệp hóa.
+Industry	diligence	Sự cần cù	Sự cần mẫn	Nghĩa khác.
+Core	territorial_status	Location là phần không tách rời của một Country	Lãnh thổ cốt lõi	Bậc cao nhất trong thang trạng thái hợp nhất; không đồng nghĩa owned/integrated.
+Core	general	Nòng cốt, trọng tâm, cốt lõi (không phải lãnh thổ)	Nòng cốt / Cốt lõi	Nghĩa thông thường.

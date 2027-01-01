@@ -1,0 +1,743 @@
+# DRAFT - NOT APPROVED. Hand judgements for EU5VH Glossary Evidence Pass 2.
+term	key	source_file	source_line	sense_id	evidence_type	confidence	note
+Country	game_concept_country	source/game_concepts_l_english.yml	42	polity	Direct	Cao
+Country	game_concept_country_desc	source/game_concepts_l_english.yml	47	polity	Direct	Cao
+Country	anti_piracy_agreement_relation_desc	source/scripted_relations_l_english.yml	1390	polity	Contextual	Cao
+Country	sc_swiss_culture_and_geography_tt	source/laws_and_policies_l_english.yml	2167	polity	Contextual	Cao
+Country	NOT_FIRST_IS_REAL_COUNTRY_TRIGGER	source/triggers_l_english.yml	4735	polity	Contextual	Cao
+Country	flavor_dan.1100.desc	source/events/DHE/flavor_dan_l_english.yml	488	polity	Contextual	Cao
+Country	eng_royal_society_decision.desc.entry	source/decisions/flavor_decisions_eng_l_english.yml	107	polity	Contextual	Cao
+Nation	game_concept_nation	source/game_concepts_l_english.yml	45	polity_prose	Contextual	Trung bình
+Nation	ai_cautious_desc	source/ai_personalities_l_english.yml	17	polity_prose	Contextual	Trung bình
+Nation	OTHER_PERFORMS_create_allied_pirate_nation_ACTION_TITLE	source/messages_l_english.yml	4774	polity_prose	Contextual	Trung bình
+Nation	flavor_plc.1003.desc	source/events/DHE/flavor_plc_l_english.yml	183	polity_prose	Contextual	Trung bình
+Nation	diplomatic_status_warning_tooltip	source/diplomatic_status_l_english.yml	60	polity_prose	Contextual	Trung bình
+Nation	flavor_oma.10.desc	source/events/DHE/flavor_oma_l_english.yml	81	polity_prose	Contextual	Trung bình
+Nation	societal_values.807.desc	source/events/government/societal_values_l_english.yml	380	polity_prose	Contextual	Trung bình
+Nation	republicanism_policy_desc	source/laws_and_policies_l_english.yml	75	polity_prose	Contextual	Trung bình
+State	hook_and_cod_wars.100.desc.e	source/events/disasters/hook_and_cod_wars_l_english.yml	215	polity	Contextual	Trung bình
+State	flavor_tim.9.desc	source/events/DHE/flavor_tim_l_english.yml	66	polity	Contextual	Trung bình
+State	flavor_chi.54.desc	source/events/DHE/flavor_chi_l_english.yml	363	polity	Contextual	Trung bình
+State	flavor_hab.2500.desc	source/events/DHE/flavor_hab_l_english.yml	1112	polity	Contextual	Trung bình
+State	flavor_cas.1101.desc	source/events/DHE/flavor_cas_l_english.yml	1123	polity	Contextual	Trung bình
+State	decline_of_mali.14.b	source/events/disasters/decline_of_mali_l_english.yml	91	polity	Contextual	Trung bình
+State	flavor_mfa.4.desc	source/events/DHE/flavor_mfa_l_english.yml	33	polity	Contextual	Trung bình
+State	qa_debug.10.d	source/qa_debug/qa_debug_l_english.yml	127	polity	Contextual	Trung bình
+State	flavor_brapru_teu.4.desc	source/events/DHE/flavor_brapru_l_english.yml	410	polity	Contextual	Trung bình
+State	game_concept_integration_desc	source/game_concepts_l_english.yml	1151	apparatus	Contextual	Trung bình
+State	nobles_estate_desc	source/estate_l_english.yml	3	apparatus	Contextual	Trung bình
+State	flavor_swe.60.desc	source/events/DHE/flavor_swe_l_english.yml	442	apparatus	Contextual	Trung bình
+State	most_holy_synod_policy_desc	source/laws_and_policies_l_english.yml	273	apparatus	Contextual	Trung bình
+State	flavor_tur.124.historical_info	source/events/DHE/flavor_tur_l_english.yml	956	apparatus	Contextual	Trung bình
+State	fra_taille_tax_decision.historical_info	source/decisions/flavor_decisions_fra_l_english.yml	8	apparatus	Contextual	Trung bình
+State	flavor_cas.2602.historical_info	source/events/DHE/flavor_cas_l_english.yml	1460	apparatus	Contextual	Trung bình
+State	flavor_fra.2034.desc_royalist	source/events/DHE/flavor_fra_l_english.yml	682	apparatus	Contextual	Trung bình
+State	cartographic_survey_expedition_historical_info	source/expedition_types_l_english.yml	114	apparatus	Contextual	Trung bình
+State	election.1.desc.junior	source/events/government/election_events_l_english.yml	4	apparatus	Contextual	Trung bình
+State	catholic_flavor.3.desc	source/events/religion/catholic_flavor_l_english.yml	13	condition	Contextual	Cao
+State	standardized_relazioni_reform_desc	source/government_reforms_l_english.yml	601	condition	Contextual	Cao
+State	flavor_pap_holy_league.7.historical_info	source/events/DHE/flavor_pap_holy_league_l_english.yml	36	compound	Contextual	Cao
+State	cape_route_to_india_events.16.historical_info	source/events/expeditions/cape_route_to_india_events_l_english.yml	161	compound	Contextual	Cao
+State	hre.15.desc	source/events/hre_events_l_english.yml	107	compound	Contextual	Cao
+State	adapt_religion_for_ruler	source/character_interactions_l_english.yml	13	compound	Contextual	Cao
+Ruler	game_concept_ruler	source/game_concepts_l_english.yml	105	office	Direct	Cao
+Ruler	game_concept_ruler_desc	source/game_concepts_l_english.yml	108	office	Direct	Cao
+Ruler	republic_desc	source/government_names_l_english.yml	1198	office	Direct	Cao
+Ruler	theocracy_desc	source/government_names_l_english.yml	1199	office	Direct	Cao
+Ruler	flavor_sco.106.a.entry	source/events/DHE/flavor_sco_l_english.yml	343	office	Contextual	Cao
+Ruler	break_subject_union_desc	source/country_interactions_l_english.yml	183	office	Contextual	Cao
+Ruler	flavor_ach.14.desc	source/events/DHE/flavor_ach_l_english.yml	100	office	Contextual	Cao
+Ruler	flavor_tim_governor.1.title	source/events/DHE/flavor_timurid_governors_l_english.yml	2	office	Contextual	Cao
+Ruler	offer_support_heir_desc_to_unknown	source/scripted_relations_l_english.yml	902	office	Contextual	Cao
+Ruler	hook_and_cod_wars.100.desc.a	source/events/disasters/hook_and_cod_wars_l_english.yml	211	office	Contextual	Cao
+Ruler	flavor_nav.50.historical_info	source/events/DHE/flavor_nav_l_english.yml	171	office	Contextual	Cao
+Monarch	game_concept_monarch	source/game_concepts_l_english.yml	113	office	Structural	Cao
+Monarch	monarchy_desc	source/government_names_l_english.yml	1197	office	Structural	Cao
+Monarch	royal_court_desc	source/buildings_l_english.yml	835	office	Contextual	Trung bình
+Monarch	six_livres_policy_desc	source/laws_and_policies_l_english.yml	752	office	Contextual	Trung bình
+Monarch	union_economic_law_desc	source/laws_and_policies_l_english.yml	2287	office	Contextual	Trung bình
+Monarch	flavor_nav.20.historical_info	source/events/DHE/flavor_nav_l_english.yml	141	office	Contextual	Trung bình
+Monarch	flavor_eng.92.desc	source/events/DHE/flavor_eng_l_english.yml	676	office	Contextual	Trung bình
+Monarch	STATIC_MODIFIER_NAME_BYZ_out_of_monarchs_favor	source/static_modifiers_l_english.yml	1593	office	Contextual	Trung bình
+Monarch	flavor_zmw.1100.historical_info	source/events/DHE/flavor_zmw_l_english.yml	47	office	Contextual	Trung bình
+Monarch	flavor_eng.207.title	source/events/DHE/flavor_eng_l_english.yml	1755	office	Contextual	Trung bình
+Monarchy	monarchy	source/government_names_l_english.yml	1177	government_type	Direct	Cao
+Monarchy	monarchy_desc	source/government_names_l_english.yml	1197	government_type	Direct	Cao
+Monarchy	rot_reform_into_monarchy	source/actions_l_english.yml	928	government_type	Contextual	Cao
+Monarchy	authoritarianism_policy_desc	source/laws_and_policies_l_english.yml	77	government_type	Contextual	Cao
+Monarchy	separation_of_powers_desc	source/advances_l_english.yml	1517	government_type	Contextual	Cao
+Monarchy	flavor_hab.69.historical_info	source/events/DHE/flavor_hab_l_english.yml	441	named_realm	Contextual	Trung bình
+Monarchy	flavor_hun.270.desc	source/events/DHE/flavor_hun_l_english.yml	106	named_realm	Contextual	Trung bình
+Monarchy	spa_visigothic_inheritance_desc	source/advances_l_english.yml	3787	named_realm	Contextual	Trung bình
+Monarchy	flavor_eng.14.historical_info	source/events/DHE/flavor_eng_l_english.yml	119	named_realm	Contextual	Trung bình
+Monarchy	flavor_cas.137.historical_info	source/events/DHE/flavor_cas_l_english.yml	958	named_realm	Contextual	Trung bình
+Monarchy	french_centralized_monarchy	source/government_reforms_l_english.yml	20	named_realm	Contextual	Trung bình
+King	flavor_hab.2300.historical_info	source/events/DHE/flavor_hab_l_english.yml	1068	title	Contextual	Cao
+King	eng_austere_monastic_life_decision.historical_info	source/decisions/flavor_decisions_eng_l_english.yml	43	title	Contextual	Cao
+King	flavor_nap.231.desc	source/events/DHE/flavor_nap_l_english.yml	124	title	Contextual	Cao
+King	flavor_por.29.historical_info	source/events/DHE/flavor_por_l_english.yml	184	title	Contextual	Cao
+King	flavor_cas.19.historical_info	source/events/DHE/flavor_cas_l_english.yml	133	title	Contextual	Cao
+King	flavor_ayu.9.historical_info	source/events/DHE/flavor_ayu_l_english.yml	59	title	Contextual	Cao
+King	fuero_real_town_rights_desc	source/town_rights_l_english.yml	174	title	Contextual	Cao
+King	flavor_eng.134.historical_info	source/events/DHE/flavor_eng_l_english.yml	1074	title	Contextual	Cao
+King	flavor_bos.3.title	source/events/DHE/flavor_bos_l_english.yml	18	title	Contextual	Cao
+King	tallinn_desc	source/location_flavor_l_english.yml	160	title	Contextual	Cao
+Subject	game_concept_subject	source/game_concepts_l_english.yml	1936	dependency	Direct	Cao
+Subject	game_concept_subject_desc	source/game_concepts_l_english.yml	1940	dependency	Direct	Cao
+Subject	vassal_desc	source/subject_interactions_l_english.yml	22	dependency	Direct	Cao
+Subject	fiefdom_desc	source/subject_interactions_l_english.yml	8	dependency	Direct	Cao
+Subject	march_desc	source/subject_interactions_l_english.yml	10	dependency	Direct	Cao
+Subject	colonial_nation_desc	source/subject_interactions_l_english.yml	4	dependency	Direct	Cao
+Subject	WE_PERFORM_demand_silver_tribute_ACTION_SETUP	source/messages_l_english.yml	7650	dependency	Contextual	Cao
+Subject	theocracy_subject_cannot_convert_tt	source/religion_l_english.yml	47	dependency	Contextual	Cao
+Subject	NOT_THIRD_NUM_LOCATIONS_OWNED_OR_OWNED_BY_SUBJECTS_OR_BELOW_TRIGGER	source/triggers_l_english.yml	4422	dependency	Contextual	Cao
+Subject	RIVALS_DIFFERENT_SUBJECT_STATUS_SELF	source/diplomacy_l_english.yml	3157	dependency	Contextual	Cao
+Subject	CUSTOM_SEARCH_FILTER_DIPLO_SUBJECT_CAT_DESC	source/lists_l_english.yml	1121	dependency	Contextual	Cao
+Subject	NO_POSSIBLE_R_SUBJECT_TYPES	source/interfaces_l_english.yml	3645	dependency	Contextual	Cao
+Subject	game_concept_non_sovereign_subject	source/game_concepts_l_english.yml	1942	dependency	Contextual	Cao
+Subject	flavor_cas.2606.desc	source/events/DHE/flavor_cas_l_english.yml	1486	dependency	Contextual	Cao
+Subject	STATIC_MODIFIER_DESC_subject_territory_connectivity	source/static_modifiers_l_english.yml	396	dependency	Contextual	Cao
+Subject	hint_has_disloyal_subjects_hint_text_1	source/hints_l_english.yml	461	dependency	Contextual	Cao
+Subject	diplomatic_status_receiving_appanage_grant_admin_autonomy_tooltip	source/scripted_relations_l_english.yml	418	dependency	Contextual	Cao
+Subject	flavor_tur.145.desc	source/events/DHE/flavor_tur_l_english.yml	1129	people	Contextual	Trung bình
+Subject	flavor_luc.1001.b	source/events/DHE/flavor_luc_l_english.yml	43	people	Contextual	Trung bình
+Subject	zabt_system_policy_desc	source/laws_and_policies_l_english.yml	974	people	Contextual	Trung bình
+Subject	flavor_chi.57.desc	source/events/DHE/flavor_chi_l_english.yml	388	people	Contextual	Trung bình
+Subject	STATIC_MODIFIER_DESC_printing_boom	source/static_modifiers_l_english.yml	1010	topic	Contextual	Cao
+Subject	sinicization_disaster.2.desc	source/events/disasters/sinicization_disaster_l_english.yml	14	topic	Contextual	Cao
+Subject	flavor_glh.3.desc_direct_appeal_to_khan	source/events/DHE/flavor_glh_l_english.yml	20	liable	Contextual	Cao
+Vassal	vassal	source/subject_interactions_l_english.yml	21	subject_type	Direct	Cao
+Vassal	vassal_desc	source/subject_interactions_l_english.yml	22	subject_type	Direct	Cao
+Vassal	tributary_desc	source/subject_interactions_l_english.yml	42	subject_type	Contextual	Cao
+Vassal	OFFER_vassalTITLE	source/diplomacy_l_english.yml	1664	subject_type	Contextual	Cao
+Vassal	CANCEL_vassal_DESC	source/diplomacy_l_english.yml	1681	subject_type	Contextual	Cao
+Vassal	flavor_sale_of_lusatia.1102.desc	source/events/DHE/flavor_sale_of_lusatia_l_english.yml	35	subject_type	Contextual	Cao
+Vassal	subject_interaction_events.18.desc	source/events/diplomacy/subject_interaction_events_l_english.yml	74	subject_type	Contextual	Cao
+Vassal	subject_interaction_events.15.title	source/events/diplomacy/subject_interaction_events_l_english.yml	57	subject_type	Contextual	Cao
+Vassal	mission_improve_relations_with_vassal_desc	source/missions/generic_missions_l_english.yml	120	subject_type	Contextual	Cao
+Vassal	rus_paid_vassal_tribute	source/events/DHE/flavor_rus_l_english.yml	150	subject_type	Contextual	Cao
+Vassal	cancel_guarantee_vassal_independence_happened_title	source/scripted_relations_l_english.yml	1368	subject_type	Contextual	Cao
+Vassal	societal_values.1803.title	source/events/government/societal_values_l_english.yml	779	subject_type	Contextual	Cao
+Vassal	societal_values.1809.desc	source/events/government/societal_values_l_english.yml	809	subject_type	Contextual	Cao
+Vassal	samanta_desc	source/subject_interactions_l_english.yml	28	subject_type	Contextual	Cao
+Vassal	maha_samanta_desc	source/subject_interactions_l_english.yml	30	subject_type	Contextual	Cao
+Vassal	flavor_liv.1.desc	source/events/DHE/flavor_liv_l_english.yml	4	feudal_prose	Contextual	Trung bình
+Vassal	flavor_ath.6.desc	source/events/DHE/flavor_ath_l_english.yml	38	feudal_prose	Contextual	Trung bình
+Vassal	assizes_of_romania_policy_desc	source/laws_and_policies_l_english.yml	680	feudal_prose	Contextual	Trung bình
+Vassal	ask_shugo_system_desc	source/advances_l_english.yml	7119	feudal_prose	Contextual	Trung bình
+Vassal	otm_christian_conversion_desc	source/advances_l_english.yml	7229	feudal_prose	Contextual	Trung bình
+Vassal	flavor_ara.201.desc	source/events/DHE/flavor_ara_l_english.yml	284	feudal_prose	Contextual	Trung bình
+Vassal	flavor_kor.1.desc	source/events/DHE/flavor_kor_l_english.yml	4	feudal_prose	Contextual	Trung bình
+Tributary	tributary	source/subject_interactions_l_english.yml	41	subject_type	Direct	Cao
+Tributary	tributary_desc	source/subject_interactions_l_english.yml	42	subject_type	Direct	Cao
+Tributary	tributary_overlord_opinion	source/opinions_l_english.yml	308	subject_type	Contextual	Cao
+Tributary	flavor_mos.9.desc	source/events/DHE/flavor_mos_l_english.yml	65	subject_type	Contextual	Cao
+Tributary	trust_declined_tribute_offer	source/opinions_l_english.yml	282	subject_type	Contextual	Cao
+Tributary	treasure_fleet_expedition_outcome_overview	source/expedition_types_l_english.yml	31	subject_type	Contextual	Cao
+Tributary	flavor_cas.2500.historical_info	source/events/DHE/flavor_cas_l_english.yml	1413	subject_type	Contextual	Cao
+Tributary	gra_banu_nasr_desc	source/advances_l_english.yml	3352	subject_type	Contextual	Cao
+Tributary	STATIC_MODIFIER_NAME_chi_supporting_tributary_system	source/static_modifiers_l_english.yml	1814	subject_type	Contextual	Cao
+Tributary	sinicization_disaster.7.title	source/events/disasters/sinicization_disaster_l_english.yml	39	subject_type	Contextual	Cao
+Tributary	subject_income_revolutions_advance_desc	source/advances_l_english.yml	1595	cống_attr	Contextual	Trung bình
+Tributary	flavor_kor.36.desc	source/events/DHE/flavor_kor_l_english.yml	243	cống_attr	Contextual	Trung bình
+Tributary	flavor_chi.109.title	source/events/DHE/flavor_chi_l_english.yml	728	cống_attr	Contextual	Trung bình
+Tributary	monument_dar_al_makhzen_desc	source/buildings_l_english.yml	1271	cống_attr	Contextual	Trung bình
+Tributary	central_african_group_desc	source/culture_groups_l_english.yml	399	river	Contextual	Cao
+Overlord	game_concept_overlord	source/game_concepts_l_english.yml	1946	superior	Direct	Cao
+Overlord	game_concept_overlord_desc	source/game_concepts_l_english.yml	1949	superior	Direct	Cao
+Overlord	diplomatic_status_receiving_agitate_for_liberty_tooltip	source/scripted_relations_l_english.yml	42	superior	Contextual	Cao
+Overlord	subject_pays_pradhana_maha_samanta	source/economy_l_english.yml	658	superior	Contextual	Cao
+Overlord	manufacturing_center_desc	source/advances_l_english.yml	7920	superior	Contextual	Cao
+Overlord	MODIFIER_TYPE_NAME_loyalty_to_overlord	source/modifier_types_l_english.yml	652	superior	Contextual	Cao
+Overlord	fiefdom_desc	source/subject_interactions_l_english.yml	8	superior	Contextual	Cao
+Overlord	offer_agitate_for_liberty_desc	source/scripted_relations_l_english.yml	13	superior	Contextual	Cao
+Overlord	ACTION_merge_colonies_PERFORMED_ON_US_SETUP	source/messages_l_english.yml	7703	superior	Contextual	Cao
+Personal Union	game_concept_personal_union	source/game_concepts_l_english.yml	1285	shared_ruler	Structural	Trung bình	Không có _desc riêng cho Personal Union.
+Personal Union	game_concept_personal_unions	source/game_concepts_l_english.yml	1286	shared_ruler	Structural	Trung bình	Không có _desc riêng cho Personal Union.
+Personal Union	POL_accept_betrothal	source/events/DHE/flavor_pol_l_english.yml	366	shared_ruler	Contextual	Cao
+Personal Union	flavor_nap.301.desc	source/events/DHE/flavor_nap_l_english.yml	219	shared_ruler	Contextual	Cao
+Personal Union	flavor_brapru.1803.desc	source/events/DHE/flavor_brapru_l_english.yml	443	shared_ruler	Contextual	Cao
+Personal Union	PEACE_TREATY_UNION	source/diplomacy_l_english.yml	1311	shared_ruler	Contextual	Cao
+Personal Union	dau_sale_of_viennois_tt	source/events/DHE/flavor_fra_dau_l_english.yml	21	shared_ruler	Contextual	Cao
+Personal Union	flavor_iberian_union.2.desc	source/events/flavor_iberian_union_l_english.yml	9	shared_ruler	Contextual	Cao
+Personal Union	PEACE_TREATY_BLOCKED_NO_UNION_CB	source/diplomacy_l_english.yml	1354	shared_ruler	Contextual	Cao
+Personal Union	POL_accept_marriage	source/events/DHE/flavor_pol_l_english.yml	365	shared_ruler	Contextual	Cao
+Personal Union	turmoil_in_brandenburg.1102.desc	source/events/disasters/turmoil_in_brandenburg_l_english.yml	227	shared_ruler	Contextual	Cao
+Personal Union	NOR_scenario_desc	source/player_profiling_l_english.yml	69	shared_ruler	Contextual	Cao
+Personal Union	pol_privilege_of_koszyce_decision.historical_info	source/decisions/flavor_decisions_pol_l_english.yml	14	shared_ruler	Contextual	Cao
+Personal Union	flavor_fra.2104.desc	source/events/DHE/flavor_fra_l_english.yml	755	shared_ruler	Contextual	Cao
+Personal Union	flavor_plc.18.historical_info	source/events/DHE/flavor_plc_l_english.yml	135	shared_ruler	Contextual	Cao
+Annexation	game_concept_annexation	source/game_concepts_l_english.yml	2359	absorb_subject	Direct	Cao
+Annexation	game_concept_annexation_desc	source/game_concepts_l_english.yml	2364	absorb_subject	Direct	Cao
+Annexation	ORG_CANT_ANNEX	source/diplomacy_l_english.yml	563	absorb_subject	Contextual	Cao
+Annexation	diplomatic_status_annex_target_tooltip	source/diplomatic_status_l_english.yml	76	absorb_subject	Contextual	Cao
+Annexation	ANNEX_SPEED_CONTRIBUTION_TT_INTERNATIONAL_ORGANIZATION	source/international_organizations_l_english.yml	80	absorb_subject	Contextual	Cao
+Annexation	ANNEX_TARGET_CIVIL_WAR_PENALTY	source/diplomacy_l_english.yml	1584	absorb_subject	Contextual	Cao
+Annexation	monthly_events_about_annexation_tt	source/missions/generic_missions_l_english.yml	98	absorb_subject	Contextual	Cao
+Annexation	diplomatic_status_annex_tooltip	source/diplomatic_status_l_english.yml	74	absorb_subject	Contextual	Cao
+Annexation	AUTOMATE_DIPLO_ANNEX_SUBJECTS_TOOLTIP	source/interfaces_l_english.yml	9100	absorb_subject	Contextual	Cao
+Annexation	frustrate_annexation	source/government_l_english.yml	863	absorb_subject	Contextual	Cao
+Annexation	dlh_demand_annexation_of_other_bengali_subjects_tt	source/events/DHE/flavor_dlh_l_english.yml	458	absorb_subject	Contextual	Cao
+Annexation	rtr_annex_all_loyalists_at	source/events/situations/red_turban_rebellions_events_l_english.yml	184	absorb_subject	Contextual	Cao
+Annexation	maha_samanta_desc	source/subject_interactions_l_english.yml	30	absorb_subject	Contextual	Cao
+Annexation	horde_civil_war.4.desc	source/events/disasters/horde_civil_war_l_english.yml	20	territorial	Contextual	Trung bình
+Annexation	rtr_get_annexed_tt	source/events/situations/red_turban_rebellions_events_l_english.yml	186	territorial	Contextual	Trung bình
+Annexation	flavor_ven.69.historical_info	source/events/DHE/flavor_ven_l_english.yml	432	territorial	Contextual	Trung bình
+Annexation	devotion_events.8.desc	source/events/government/devotion_events_l_english.yml	31	territorial	Contextual	Trung bình
+Annexation	flavor_gra.19.desc	source/events/DHE/flavor_gra_l_english.yml	100	territorial	Contextual	Trung bình
+Annexation	rtr_demand_complete_annexation_desc	source/offer_peace_l_english.yml	365	territorial	Contextual	Trung bình
+Integration	game_concept_integration	source/game_concepts_l_english.yml	1145	location_status	Direct	Cao
+Integration	game_concept_integration_desc	source/game_concepts_l_english.yml	1151	location_status	Direct	Cao
+Integration	game_concept_integration_status_list	source/game_concepts_l_english.yml	1142	location_status	Direct	Cao
+Integration	oma_zanzibar_integration	source/government_l_english.yml	1388	location_status	Contextual	Trung bình
+Integration	qa_debug.27.title	source/qa_debug/qa_debug_l_english.yml	334	location_status	Contextual	Trung bình
+Integration	qa_debug.27.desc	source/qa_debug/qa_debug_l_english.yml	335	location_status	Contextual	Trung bình
+Integration	diplomatic_annex.1.desc	source/events/diplomacy/diplomacy_l_english.yml	3	annex_prose	Contextual	Trung bình
+Integration	flavor_fra.1102.desc	source/events/DHE/flavor_fra_l_english.yml	284	annex_prose	Contextual	Trung bình
+Integration	flavor_fra.1102.title	source/events/DHE/flavor_fra_l_english.yml	282	annex_prose	Contextual	Trung bình
+Integration	rtr_demand_complete_annexation_desc	source/offer_peace_l_english.yml	365	annex_prose	Contextual	Trung bình
+Integration	flavor_dan.1200.slv.tt	source/events/DHE/flavor_dan_l_english.yml	505	annex_prose	Contextual	Trung bình
+Integration	STATIC_MODIFIER_NAME_dan_integrating_scania	source/static_modifiers_l_english.yml	2538	annex_prose	Contextual	Trung bình
+Integration	kgs_sahel_sudan_trade	source/advances_l_english.yml	4774	general	Contextual	Trung bình
+Integration	par_the_opera_obsession_desc	source/advances_l_english.yml	3929	general	Contextual	Trung bình
+Integration	kbo_pop_promote_action_action	source/government_l_english.yml	1179	general	Contextual	Trung bình
+Integration	PERFORM_add_bureaucracy_action_ACTION_TITLE	source/messages_l_english.yml	14795	general	Contextual	Trung bình
+Integration	personality_events.14.desc	source/events/character/personality_events_l_english.yml	56	general	Contextual	Trung bình
+Integration	flavor_vij.1.desc	source/events/DHE/flavor_vij_l_english.yml	4	general	Contextual	Trung bình
+Integration	societal_values.2322.title	source/events/government/societal_values_l_english.yml	1321	general	Contextual	Trung bình
+Location	game_concept_location	source/game_concepts_l_english.yml	141	map_unit	Direct	Cao
+Location	game_concept_location_desc	source/game_concepts_l_english.yml	143	map_unit	Direct	Cao
+Province	game_concept_province	source/game_concepts_l_english.yml	132	map_unit	Direct	Cao
+Province	game_concept_province_desc	source/game_concepts_l_english.yml	134	map_unit	Direct	Cao
+Area	game_concept_area	source/game_concepts_l_english.yml	161	map_unit	Direct	Cao
+Area	game_concept_area_desc	source/game_concepts_l_english.yml	163	map_unit	Direct	Cao
+Region	game_concept_region	source/game_concepts_l_english.yml	181	map_unit	Direct	Cao
+Region	game_concept_region_desc	source/game_concepts_l_english.yml	183	map_unit	Direct	Cao
+Location	FOREIGN_PROVINCES_REST	source/international_organizations_l_english.yml	475	map_unit	Contextual	Cao
+Location	search_filter_location_has_no_town_rights_desc	source/lists_l_english.yml	875	map_unit	Contextual	Cao
+Location	NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER	source/triggers_l_english.yml	5289	map_unit	Contextual	Cao
+Location	WAR_GOAL_ALLOWED_LOCATIONS_ALLOWED	source/diplomacy_l_english.yml	2857	map_unit	Contextual	Cao
+Location	game_concept_province_desc	source/game_concepts_l_english.yml	134	map_unit	Contextual	Cao
+Location	THIRD_HAS_ANY_RGO_OF_GOODS_METHOD_TRIGGER	source/triggers_l_english.yml	3031	map_unit	Contextual	Cao
+Location	BUILD_BUILDING	source/interfaces_l_english.yml	5396	map_unit	Contextual	Cao
+Location	BUILD_COST_BREAKDOWNS_DET	source/interfaces_l_english.yml	5325	map_unit	Contextual	Cao
+Location	OTHER_PERFORMS_fortify_key_location_ACTION_LOG	source/messages_l_english.yml	3750	map_unit	Contextual	Cao
+Location	flavor_cas.1500.desc	source/events/DHE/flavor_cas_l_english.yml	1193	generic	Contextual	Trung bình
+Location	plantation_buildings_advance_desc	source/advances_l_english.yml	721	generic	Contextual	Trung bình
+Location	htk_clan_spread_desc	source/advances_l_english.yml	7149	generic	Contextual	Trung bình
+Province	shugo_province_name	source/lists_l_english.yml	1585	map_unit	Contextual	Cao
+Province	game_concept_buying_food_desc	source/game_concepts_l_english.yml	996	map_unit	Contextual	Cao
+Province	mission_food_investment_tip	source/missions/generic_missions_l_english.yml	416	map_unit	Contextual	Cao
+Province	aclla_distribution_desc_specific	source/character_interactions_l_english.yml	178	map_unit	Contextual	Cao
+Province	province_food_percentage	source/lists_l_english.yml	1566	map_unit	Contextual	Cao
+Province	industrialization_events.12.desc	source/events/economy/industrialization_events_l_english.yml	57	map_unit	Contextual	Cao
+Province	flavor_eng.240.desc_industrial_region	source/events/DHE/flavor_eng_l_english.yml	2040	map_unit	Contextual	Cao
+Province	colonial_charter.1.desc	source/events/colonization/colonial_charter_l_english.yml	3	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	game_concept_horde_unity_desc	source/game_concepts_l_english.yml	1209	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	centralized_bureaucracy_policy_desc	source/laws_and_policies_l_english.yml	546	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	flavor_swe.29.historical_info	source/events/DHE/flavor_swe_l_english.yml	219	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Province	exploration_monthly.1.desc	source/events/exploration/exploration_monthly_l_english.yml	5	map_unit	Contextual	Trung bình	Văn xuôi; có thể là tỉnh nói chung.
+Area	PEACE_TREATY_SELECT_AREA	source/diplomacy_l_english.yml	1266	map_unit	Contextual	Cao
+Area	GREAT_POWER_AREA_BREAKDOWN_HEADER	source/diplomacy_l_english.yml	99	map_unit	Contextual	Cao
+Area	flavor_ven_tur_conflict.1100.entry	source/events/DHE/flavor_ven_tur_conflict_l_english.yml	27	map_unit	Contextual	Cao
+Area	game_concept_industry_promotion_desc	source/industry_types_l_english.yml	24	map_unit	Contextual	Cao
+Area	lutheranism_events.10.desc	source/events/religion/lutheranism_events_l_english.yml	40	generic	Contextual	Trung bình
+Area	flavor_sco.7.desc	source/events/DHE/flavor_sco_l_english.yml	46	generic	Contextual	Trung bình
+Area	flavor_gen_tun.2.desc	source/events/DHE/flavor_gen_tun_l_english.yml	10	generic	Contextual	Trung bình
+Area	flavor_eng.181.historical_info	source/events/DHE/flavor_eng_l_english.yml	1552	generic	Contextual	Trung bình
+Area	MAPMODE_VICTORY_CARDS	source/interfaces_l_english.yml	7232	generic	Contextual	Trung bình
+Area	qa_debug.8.desc	source/qa_debug/qa_debug_l_english.yml	102	generic	Contextual	Trung bình
+Region	qa_debug.8.desc	source/qa_debug/qa_debug_l_english.yml	102	map_unit	Contextual	Trung bình
+Region	flavor_swe.57.desc	source/events/DHE/flavor_swe_l_english.yml	419	generic	Contextual	Trung bình
+Region	STATIC_MODIFIER_DESC_gujarat_cotton_base	source/location_specific_base_modifiers_l_english.yml	95	generic	Contextual	Trung bình
+Region	delhi_situation.4.desc	source/events/situations/fall_of_delhi_events_l_english.yml	23	generic	Contextual	Trung bình
+Region	vivaro_alpine_drailles_desc	source/advances_l_english.yml	4402	generic	Contextual	Trung bình
+Region	permic_group_desc	source/culture_groups_l_english.yml	409	generic	Contextual	Trung bình
+Region	delhi_situation.10.desc	source/events/situations/fall_of_delhi_events_l_english.yml	51	generic	Contextual	Trung bình
+Region	flavor_mei.180.b	source/events/DHE/flavor_mei_l_english.yml	145	generic	Contextual	Trung bình
+Region	generic_colonize_explore_BUTTON_DETAILS	source/missions/generic_colonize_explore_l_english.yml	8	generic	Contextual	Trung bình
+Pop	game_concept_pop	source/game_concepts_l_english.yml	825	pop_group	Direct	Cao
+Pop	game_concept_pop_desc	source/game_concepts_l_english.yml	827	pop_group	Direct	Cao
+Pop	RIVALS_NO_POP_COUNTRIES	source/diplomacy_l_english.yml	3159	pop_group	Contextual	Cao
+Pop	game_pop_needs_breakdown_struct	source/tooltip_structs_l_english.yml	333	pop_group	Contextual	Cao
+Pop	expel_people_action_progress_tooltip	source/government_l_english.yml	1134	pop_group	Contextual	Cao
+Pop	game_concept_political_power_desc	source/game_concepts_l_english.yml	658	pop_group	Contextual	Cao
+Pop	religion_population_in_country_greater_than	source/triggers_l_english.yml	291	pop_group	Contextual	Cao
+Pop	NOT_THIRD_CULTURE_POPULATION_TRIGGER	source/triggers_l_english.yml	1973	pop_group	Contextual	Cao
+Pop	flavor_hun.360.b.tt	source/events/DHE/flavor_hun_l_english.yml	185	pop_group	Contextual	Cao
+Pop	MODIFIER_TYPE_NAME_local_pop_assimilation_speed	source/modifier_types_l_english.yml	242	pop_group	Contextual	Cao
+Pop	POPCOUNT	source/diplomacy_l_english.yml	2942	pop_group	Contextual	Cao
+Pop	every_pop_25_satisfaction_gain_tt	source/events/DHE/flavor_chi_l_english.yml	160	pop_group	Contextual	Cao
+Population	game_concept_population	source/game_concepts_l_english.yml	2099	total	Direct	Cao
+Population	game_concept_population_desc	source/game_concepts_l_english.yml	2101	total	Direct	Cao
+Population	DIPLOREASON_TOTAL_POPULATION	source/diplomacy_l_english.yml	942	total	Contextual	Cao
+Population	flavor_fra.13.desc	source/events/DHE/flavor_fra_l_english.yml	91	total	Contextual	Cao
+Population	flavor_hab.1605.a.tt	source/events/DHE/flavor_hab_l_english.yml	899	total	Contextual	Cao
+Population	furs_de_valencia_town_rights_desc	source/town_rights_l_english.yml	186	total	Contextual	Cao
+Population	hint_rebels_growing_diplomatic	source/hints_l_english.yml	224	total	Contextual	Cao
+Population	kbo_pop_promote_action_action_progress_tooltip	source/government_l_english.yml	1183	total	Contextual	Cao
+Population	colonial_charter.8.desc	source/events/colonization/colonial_charter_l_english.yml	32	total	Contextual	Cao
+Population	societal_values.2207.desc	source/events/government/societal_values_l_english.yml	1172	total	Contextual	Cao
+Pop Type / Social Class	game_concept_pop_type	source/game_concepts_l_english.yml	848	pop_type	Direct	Cao
+Pop Type / Social Class	game_concept_pop_types	source/game_concepts_l_english.yml	849	pop_type	Direct	Cao
+Pop Type / Social Class	game_concept_pop_type_upper_desc	source/game_concepts_l_english.yml	850	pop_type	Contextual	Cao
+Pop Type / Social Class	POP_TYPES_OF	source/interfaces_l_english.yml	5013	pop_type	Contextual	Cao
+Pop Type / Social Class	ENCYCLOPEDIA_PAGE_POP_TYPES	source/encyclopedia_l_english.yml	34	pop_type	Contextual	Cao
+Pop Type / Social Class	LOCATION_POPULATION_GROWTH_INFO_DISTRIBUTION	source/interfaces_l_english.yml	4646	pop_type	Contextual	Cao
+Estate	game_concept_estate	source/game_concepts_l_english.yml	930	interest_group	Direct	Cao
+Estate	game_concept_estates	source/game_concepts_l_english.yml	931	interest_group	Direct	Cao
+Estate	game_concept_estate_desc	source/game_concepts_l_english.yml	934	interest_group	Direct	Cao
+Estate	game_concept_political_power_desc	source/game_concepts_l_english.yml	658	interest_group	Direct	Cao
+Estate	oligarchic_capture.1.desc	source/events/disasters/oligarchic_capture_events_l_english.yml	4	interest_group	Contextual	Cao
+Estate	flavor_por.47.desc	source/events/DHE/flavor_por_l_english.yml	306	interest_group	Contextual	Cao
+Estate	ESTATE_RELIGION_CHANGED_HERETIC_TITLE	source/messages_l_english.yml	2536	interest_group	Contextual	Cao
+Estate	hint_unhappy_estates_administrative	source/hints_l_english.yml	78	interest_group	Contextual	Cao
+Estate	hint_pol_military	source/hints_l_english.yml	976	interest_group	Contextual	Cao
+Estate	game_estate_satisfaction_struct	source/tooltip_structs_l_english.yml	125	interest_group	Contextual	Cao
+Estate	fra_fouage_tax_CATEGORY	source/laws_and_policies_l_english.yml	2017	interest_group	Contextual	Cao
+Estate	lesson_estates_5_desc	source/tutorial_l_english.yml	116	interest_group	Contextual	Cao
+Estate	societal_values.2105.desc	source/events/government/societal_values_l_english.yml	1094	interest_group	Contextual	Cao
+Estate	mission_fund_construction_projects_desc	source/missions/generic_missions_l_english.yml	490	interest_group	Contextual	Cao
+Estate	flavor_tre.2.desc	source/events/DHE/flavor_tre_l_english.yml	12	property	Contextual	Cao
+Estate	revised_geoponika_hippiatrika_desc	source/government_reforms_l_english.yml	873	property	Contextual	Cao
+Estate	russian_principality_events.2.desc	source/events/russian_principality_events_l_english.yml	4	property	Contextual	Cao
+Nobility	nobles_estate	source/estate_l_english.yml	2	estate	Direct	Cao
+Nobility	award_knighthood_from_order_desc	source/religious_orders_l_english.yml	258	estate	Contextual	Cao
+Nobility	flavor_hab.66.desc	source/events/DHE/flavor_hab_l_english.yml	421	group_prose	Contextual	Trung bình
+Nobility	noble_villa_desc	source/buildings_l_english.yml	907	group_prose	Contextual	Trung bình
+Nobility	flavor_pol.19.historical_info	source/events/DHE/flavor_pol_l_english.yml	134	group_prose	Contextual	Trung bình
+Nobility	nax_naxian_sea_knights_advance_desc	source/advances_l_english.yml	2929	group_prose	Contextual	Trung bình
+Nobility	flavor_hab.43.historical_info	source/events/DHE/flavor_hab_l_english.yml	272	group_prose	Contextual	Trung bình
+Nobility	hun_strengthened_towns_desc	source/advances_l_english.yml	3221	group_prose	Contextual	Trung bình
+Nobility	pol_brief_discussion_desc	source/artists_l_english.yml	871	group_prose	Contextual	Trung bình
+Nobility	flavor_mos.93.historical_info	source/events/DHE/flavor_mos_l_english.yml	776	group_prose	Contextual	Trung bình
+Nobility	grand_tour_expedition_historical_info	source/expedition_types_l_english.yml	78	group_prose	Contextual	Trung bình
+Noble	nobles	source/pops_l_english.yml	2	pop_type	Direct	Cao
+Noble	nobles_desc	source/pops_l_english.yml	11	pop_type	Direct	Cao
+Noble	game_concept_upper_class_desc	source/game_concepts_l_english.yml	830	pop_type	Direct	Cao
+Noble	search_filter_pop_is_nobles_name	source/lists_l_english.yml	997	pop_type	Contextual	Cao
+Noble	flavor_ven.81.desc	source/events/DHE/flavor_ven_l_english.yml	519	person_adj	Contextual	Trung bình
+Noble	rise_of_the_szlachta_nobles_ascendant	source/disasters_l_english.yml	240	person_adj	Contextual	Trung bình
+Noble	country_history_PAP	source/country_history_l_english.yml	99	person_adj	Contextual	Trung bình
+Noble	flavor_gen.52.historical_info	source/events/DHE/flavor_gen_l_english.yml	345	person_adj	Contextual	Trung bình
+Noble	imperial_court_desc	source/religion_l_english.yml	570	person_adj	Contextual	Trung bình
+Noble	flavor_fra.1002.desc.eng.a	source/events/DHE/flavor_fra_l_english.yml	202	person_adj	Contextual	Trung bình
+Noble	flavor_ser.260.historical_info	source/events/DHE/flavor_ser_l_english.yml	239	person_adj	Contextual	Trung bình
+Noble	meritocracy_desc	source/advances_l_english.yml	166	person_adj	Contextual	Trung bình
+Noble	PERFORM_sacrifice_noble_blood_ACTION_TITLE	source/messages_l_english.yml	11602	person_adj	Contextual	Trung bình
+Noble	lieutenancy_advance_desc	source/advances_l_english.yml	3803	person_adj	Contextual	Trung bình
+Noble	a_eagle_warrior_desc	source/units_l_english.yml	943	person_adj	Contextual	Trung bình
+Clergy	clergy_estate	source/estate_l_english.yml	4	estate	Direct	Cao
+Clergy	clergy_desc	source/pops_l_english.yml	12	group_prose	Contextual	Trung bình
+Clergy	crisis_of_faith.101.desc	source/events/disasters/crisis_of_faith_events_l_english.yml	45	group_prose	Contextual	Trung bình
+Clergy	united_faith_desc	source/advances_l_english.yml	6709	group_prose	Contextual	Trung bình
+Clergy	STATIC_MODIFIER_DESC_iberian_culture_mudejar_physicians	source/static_modifiers_l_english.yml	3018	group_prose	Contextual	Trung bình
+Clergy	crisis_of_faith.7.desc.not_ready	source/events/disasters/crisis_of_faith_events_l_english.yml	71	group_prose	Contextual	Trung bình
+Clergy	mai_city_and_archbishop_desc	source/advances_l_english.yml	7457	group_prose	Contextual	Trung bình
+Clergy	flavor_hun.230.desc	source/events/DHE/flavor_hun_l_english.yml	86	group_prose	Contextual	Trung bình
+Clergy	monastic_reformation_movement_desc	source/laws_and_policies_l_english.yml	1775	group_prose	Contextual	Trung bình
+Clergy	MODIFIER_TYPE_NAME_global_clergy_max_literacy	source/modifier_types_l_english.yml	1112	group_prose	Contextual	Trung bình
+Clergy	AUTO_MODIFIER_NAME_state_religion_clergy_ratio	source/auto_modifiers_l_english.yml	53	group_prose	Contextual	Trung bình
+Clergy	lutheranism_events.15.desc	source/events/religion/lutheranism_events_l_english.yml	67	group_prose	Contextual	Trung bình
+Cleric	clergy	source/pops_l_english.yml	3	pop_type	Direct	Cao
+Cleric	MODIFIER_TYPE_DESC_invite_foreign_cleric_cost_modifier	source/modifier_types_l_english.yml	1715	person	Contextual	Trung bình
+Cleric	opinion_pap_reassign_cleric_positive	source/opinions_l_english.yml	252	person	Contextual	Trung bình
+Cleric	qa_debug.1003.e	source/qa_debug/qa_debug_l_english.yml	156	person	Contextual	Trung bình
+Cleric	WE_PERFORM_invite_foreign_cleric_ACTION_TITLE	source/messages_l_english.yml	12400	person	Contextual	Trung bình
+Cleric	regencies.8.desc	source/events/government/regency_events_l_english.yml	35	person	Contextual	Trung bình
+Cleric	dreams_of_the_orchard_desc	source/artists_l_english.yml	763	person	Contextual	Trung bình
+Cleric	STATIC_MODIFIER_DESC_witch_doctor	source/static_modifiers_l_english.yml	1004	person	Contextual	Trung bình
+Cleric	eng_order_of_the_garter_clergy_policy_desc	source/laws_and_policies_l_english.yml	306	person	Contextual	Trung bình
+Burghers	burghers_estate	source/estate_l_english.yml	6	estate_and_pop	Direct	Cao
+Burghers	burghers	source/pops_l_english.yml	4	estate_and_pop	Direct	Cao
+Burghers	burghers_estate_desc	source/estate_l_english.yml	7	estate_and_pop	Direct	Cao
+Burghers	burghers_desc	source/pops_l_english.yml	13	estate_and_pop	Direct	Cao
+Burghers	ask_burghers_for_loan_desc	source/actions_l_english.yml	388	estate_and_pop	Contextual	Cao
+Burghers	societal_values.2003.b	source/events/government/societal_values_l_english.yml	875	estate_and_pop	Contextual	Cao
+Burghers	SUBVENTION_BURGHER_ENTRY	source/economy_l_english.yml	126	estate_and_pop	Contextual	Cao
+Burghers	mrk_atlas_caravan_terminus_desc	source/advances_l_english.yml	4646	estate_and_pop	Contextual	Cao
+Burghers	societal_values.109.desc	source/events/government/societal_values_l_english.yml	35	estate_and_pop	Contextual	Cao
+Burghers	qa_debug.1002.f	source/qa_debug/qa_debug_l_english.yml	147	estate_and_pop	Contextual	Cao
+Burghers	STATIC_MODIFIER_NAME_burghers_in_power	source/static_modifiers_l_english.yml	243	estate_and_pop	Contextual	Cao
+Burghers	demand_burgher_donations_hw_action_desc	source/events/situations/hussite_wars_events_l_english.yml	43	estate_and_pop	Contextual	Cao
+Burghers	CIVILWAR_FACTION_burghers_estate_NAME	source/rebel_l_english.yml	402	estate_and_pop	Contextual	Cao
+Burghers	spl_the_spoletine_silk_desc	source/advances_l_english.yml	4077	estate_and_pop	Contextual	Cao
+Commoners	peasants_estate	source/estate_l_english.yml	8	estate	Direct	Cao
+Commoners	peasants_estate_desc	source/estate_l_english.yml	9	estate	Direct	Cao
+Commoners	peasants_in_administration	source/estate_l_english.yml	633	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	increase_peasant_satisfaction_from_ikko_ikki	source/actions_l_english.yml	284	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	ask_commoners_for_stability	source/actions_l_english.yml	390	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	ask_commoners_for_stability_desc	source/actions_l_english.yml	391	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	rein_in_peasants	source/actions_l_english.yml	1357	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	STATIC_MODIFIER_NAME_matters_of_the_peasants_modifier	source/static_modifiers_l_english.yml	2472	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	PERFORM_ask_commoners_for_stability_ACTION_TITLE	source/messages_l_english.yml	14867	estate	Structural	Trung bình	Gắn với Estate qua key/cơ chế.
+Commoners	sumo_desc	source/advances_l_english.yml	2480	social_prose	Contextual	Trung bình
+Commoners	peasants_hunting_grounds_desc	source/buildings_l_english.yml	925	social_prose	Contextual	Trung bình
+Commoners	personality_events.41.desc	source/events/character/personality_events_l_english.yml	162	social_prose	Contextual	Trung bình
+Commoners	pirate_haven_desc	source/buildings_l_english.yml	922	social_prose	Contextual	Trung bình
+Commoners	flavor_ara.9.desc	source/events/DHE/flavor_ara_l_english.yml	49	social_prose	Contextual	Trung bình
+Commoners	nanban_trade.10.b	source/events/economy/nanban_trade_l_english.yml	53	social_prose	Contextual	Trung bình
+Commoners	flavor_ser.60.desc	source/events/DHE/flavor_ser_l_english.yml	74	social_prose	Contextual	Trung bình
+Commoners	bah_karimis_desc	source/advances_l_english.yml	6413	social_prose	Contextual	Trung bình
+Commoners	flavor_fra.1162.desc	source/events/DHE/flavor_fra_l_english.yml	406	social_prose	Contextual	Trung bình
+Commoners	culture_greek.13.desc	source/events/culture/culture_greek_events_l_english.yml	86	social_prose	Contextual	Trung bình
+Commoners	flavor_gen.32.desc	source/events/DHE/flavor_gen_l_english.yml	223	social_prose	Contextual	Trung bình
+Commoners	flavor_boh.51.desc	source/events/DHE/flavor_boh_l_english.yml	301	social_prose	Contextual	Trung bình
+Commoners	flavor_hab.21.b	source/events/DHE/flavor_hab_l_english.yml	120	social_prose	Contextual	Trung bình
+Commoners	flavor_hun.230.desc	source/events/DHE/flavor_hun_l_english.yml	86	social_prose	Contextual	Trung bình
+Commoners	flavor_ned.22.desc	source/events/DHE/flavor_ned_l_english.yml	143	social_prose	Contextual	Trung bình
+Commoners	flavor_hab.45.historical_info	source/events/DHE/flavor_hab_l_english.yml	288	social_prose	Contextual	Trung bình
+Commoners	flavor_cas.1800.b	source/events/DHE/flavor_cas_l_english.yml	1242	social_prose	Contextual	Trung bình
+Commoners	flavor_tur.197.desc	source/events/DHE/flavor_tur_l_english.yml	1560	social_prose	Contextual	Trung bình
+Commoners	qa_debug.1003.h	source/qa_debug/qa_debug_l_english.yml	159	social_prose	Contextual	Trung bình
+Commoners	flavor_boh.52.desc	source/events/DHE/flavor_boh_l_english.yml	307	social_prose	Contextual	Trung bình
+Commoners	hussite_flavor.4.desc	source/events/religion/hussite_flavor_l_english.yml	19	social_prose	Contextual	Trung bình
+Commoners	upper_bergregal_desc	source/town_rights_l_english.yml	130	social_prose	Contextual	Trung bình
+Commoners	societal_values.2314.desc	source/events/government/societal_values_l_english.yml	1281	social_prose	Contextual	Trung bình
+Peasants	peasants	source/pops_l_english.yml	7	pop_type	Direct	Cao
+Peasants	peasants_desc	source/pops_l_english.yml	14	pop_type	Direct	Cao
+Peasants	game_concept_lower_class_desc	source/game_concepts_l_english.yml	833	pop_type	Direct	Cao
+Peasants	MODIFIER_TYPE_NAME_peasants_estate_cannot_marry	source/modifier_types_l_english.yml	1415	pop_type	Contextual	Trung bình
+Peasants	PROVINCE_AVAILABLE_PEASANTS_TT_TITLE	source/interfaces_l_english.yml	5219	pop_type	Contextual	Trung bình
+Peasants	plague_satisfaction_and_spread_tt	source/events/situations/black_death_events_l_english.yml	49	pop_type	Contextual	Trung bình
+Peasants	every_pop_25_satisfaction_gain_tt	source/events/DHE/flavor_chi_l_english.yml	160	pop_type	Contextual	Trung bình
+Peasants	peasant_elective_desc	source/government_l_english.yml	144	pop_type	Contextual	Trung bình
+Peasants	flavor_hun.360.b.tt	source/events/DHE/flavor_hun_l_english.yml	185	pop_type	Contextual	Trung bình
+Peasants	flavor_kor.26.historical_info	source/events/DHE/flavor_kor_l_english.yml	177	social_prose	Contextual	Trung bình
+Peasants	mol_the_great_military_reforms_desc	source/advances_l_english.yml	3271	social_prose	Contextual	Trung bình
+Peasants	ikko_ikki.1.desc	source/events/religion/ikko_ikki_l_english.yml	3	social_prose	Contextual	Trung bình
+Peasants	flavor_eng.54.historical_info	source/events/DHE/flavor_eng_l_english.yml	435	social_prose	Contextual	Trung bình
+Peasants	flavor_dan.63.desc	source/events/DHE/flavor_dan_l_english.yml	424	social_prose	Contextual	Trung bình
+Peasants	russian_principality_events.2.desc	source/events/russian_principality_events_l_english.yml	4	social_prose	Contextual	Trung bình
+Peasants	peasant_owns_their_food_desc	source/estate_l_english.yml	239	social_prose	Contextual	Trung bình
+Peasants	flavor_gen.18.desc	source/events/DHE/flavor_gen_l_english.yml	126	social_prose	Contextual	Trung bình
+Peasants	flavor_hun.160.desc	source/events/DHE/flavor_hun_l_english.yml	45	social_prose	Contextual	Trung bình
+Peasants	hussite_flavor.10.desc	source/events/religion/hussite_flavor_l_english.yml	57	social_prose	Contextual	Trung bình
+Peasants	flavor_fra.532.desc	source/events/DHE/flavor_fra_l_english.yml	1477	social_prose	Contextual	Trung bình
+Peasants	flavor_hab.57.desc	source/events/DHE/flavor_hab_l_english.yml	367	social_prose	Contextual	Trung bình
+Peasants	peasant_connections_advance	source/advances_l_english.yml	253	social_prose	Contextual	Trung bình
+Levy	game_concept_levy	source/game_concepts_l_english.yml	1552	unit	Direct	Cao
+Levy	game_concept_levy_desc	source/game_concepts_l_english.yml	1554	unit	Direct	Cao
+Levy	game_concept_army_levy	source/game_concepts_l_english.yml	1541	unit	Direct	Cao
+Levy	game_concept_army_levy_desc	source/game_concepts_l_english.yml	1543	unit	Direct	Cao
+Levy	a_feudal_levy_desc	source/units_l_english.yml	949	unit	Direct	Cao
+Levy	OUTLINER_CATEGORY_MILITARY_RAISE_LEVIES_TOOLTIP	source/outliner_l_english.yml	108	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	MILITARY_OBJECTIVE_TYPE_ACTION_raise_land_levies	source/interfaces_l_english.yml	3149	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	MILITARY_OBJECTIVE_TYPE_NAME_raise_navy_levies	source/interfaces_l_english.yml	3153	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	hint_has_unraised_levies_in_war	source/hints_l_english.yml	522	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	ALERT_HAS_UNRAISED_LEVIES_TITLE	source/alerts_l_english.yml	290	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	LOCATION_SPECIFIC_LOBBY_DESCRIPTION	source/core_l_english.yml	357	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	slave_soldiers_desc	source/advances_l_english.yml	5023	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	zamanitchka_voyska_desc	source/laws_and_policies_l_english.yml	539	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	mll_torres_costaneres_desc	source/advances_l_english.yml	3606	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	grand_embassy.14.desc	source/events/expeditions/grand_embassy_l_english.yml	118	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	english_civil_war.258.desc	source/events/disasters/english_civil_war_l_english.yml	51	unit	Contextual	Cao	Hành động 'raise levies' dịch là 'trưng tập quân'.
+Levy	flavor_kor.26.historical_info	source/events/DHE/flavor_kor_l_english.yml	177	tax_prose	Contextual	Cao
+Regiment	game_concept_regiment	source/game_concepts_l_english.yml	478	unit	Direct	Cao
+Regiment	game_concept_regiment_desc	source/game_concepts_l_english.yml	480	unit	Direct	Cao
+Regiment	TEMPLATE_SUB_UNIT_SUB	source/interfaces_l_english.yml	3937	unit	Contextual	Cao
+Regiment	TEMPLATE_SUB_UNIT_ADD_10	source/interfaces_l_english.yml	3934	unit	Contextual	Cao
+Regiment	CFCS_UNIT_DETAIL	source/units_l_english.yml	1704	unit	Contextual	Cao
+Regiment	REGIMENT_BUILT_TITLE	source/messages_l_english.yml	1375	unit	Contextual	Cao
+Regiment	ESTATE_REGIMENTS_RECALLED_TITLE	source/messages_l_english.yml	2554	unit	Contextual	Cao
+Regiment	scottish_highlander_advance	source/advances_l_english.yml	6173	unit	Contextual	Cao
+Regiment	press_estate_private_regiments_action_desc	source/actions_l_english.yml	365	unit	Contextual	Cao
+Regiment	platoon_fire_desc	source/advances_l_english.yml	7549	unit	Contextual	Cao
+Regiment	a_light_camelry_5_desc	source/units_l_english.yml	747	unit	Contextual	Cao
+Regiment	game_concept_regular_regiment_desc	source/game_concepts_l_english.yml	472	unit	Contextual	Cao
+Standing Army	game_concept_regular_regiment_desc	source/game_concepts_l_english.yml	472	permanent_force	Direct	Cao
+Standing Army	game_concept_manpower_desc	source/game_concepts_l_english.yml	200	permanent_force	Direct	Cao
+Standing Army	mamluk_government_desc	source/government_reforms_l_english.yml	377	permanent_force	Contextual	Cao
+Standing Army	large_army_policy	source/laws_and_policies_l_english.yml	526	permanent_force	Contextual	Cao
+Standing Army	flavor_rus.71.desc	source/events/DHE/flavor_rus_l_english.yml	567	permanent_force	Contextual	Cao
+Standing Army	combined_arms_advance_reformation_desc	source/advances_l_english.yml	951	permanent_force	Contextual	Cao
+Standing Army	institution_events.51.desc.fallback	source/events/institution_events_l_english.yml	62	permanent_force	Contextual	Cao
+Standing Army	a_mamluk_unit_traditions_desc	source/units_l_english.yml	2801	permanent_force	Contextual	Cao
+Standing Army	flavor_son.4.desc	source/events/DHE/flavor_son_l_english.yml	25	permanent_force	Contextual	Cao
+Standing Army	lat_the_golden_gate_customs_house_advance_desc	source/advances_l_english.yml	2927	permanent_force	Contextual	Cao
+Regular Army	game_concept_regular_army	source/game_concepts_l_english.yml	575	permanent_force	Direct	Cao
+Regular Army	game_concept_regular_army_desc	source/game_concepts_l_english.yml	576	permanent_force	Direct	Cao
+Regular Army	game_concept_regular_regiment	source/game_concepts_l_english.yml	468	permanent_force	Direct	Cao
+Regular Army	game_concept_regular_regiment_desc	source/game_concepts_l_english.yml	472	permanent_force	Direct	Cao
+Regular Army	UNIT_STRENGTH_ITEM_ARMY_REGULARS	source/interfaces_l_english.yml	1827	permanent_force	Contextual	Cao
+Regular Army	target_regular_army_size_simple	source/interfaces_l_english.yml	8015	permanent_force	Contextual	Cao
+Regular Army	SUBUNITCOUNT_ARMY_REGULARS	source/units_l_english.yml	2606	permanent_force	Contextual	Cao
+Regular Army	army_heavy_infantry_desc	source/units_l_english.yml	528	permanent_force	Contextual	Cao
+Regular Army	flavor_pol.27.desc	source/events/DHE/flavor_pol_l_english.yml	187	permanent_force	Contextual	Cao
+Regular Army	cro_reliance_on_adriatic_desc	source/advances_l_english.yml	2753	permanent_force	Contextual	Cao
+Regular Army	kah_adrar_ifoghas_desc	source/advances_l_english.yml	4591	permanent_force	Contextual	Cao
+Stability	game_concept_stability	source/game_concepts_l_english.yml	1057	mechanic	Direct	Cao
+Stability	game_concept_stability_desc	source/game_concepts_l_english.yml	1059	mechanic	Direct	Cao
+Stability	STABILITY_DECAY_CURRENT_VALUE	source/economy_l_english.yml	446	mechanic	Contextual	Cao
+Stability	STABILITY_DECAY	source/economy_l_english.yml	447	mechanic	Contextual	Cao
+Stability	MODIFIER_TYPE_DESC_stability_decay	source/modifier_types_l_english.yml	163	mechanic	Contextual	Cao
+Stability	STABILITY_INVESTMENT_SUMMARY	source/interfaces_l_english.yml	4381	mechanic	Contextual	Cao
+Legitimacy	game_concept_legitimacy	source/game_concepts_l_english.yml	1198	mechanic	Direct	Cao
+Legitimacy	game_concept_legitimacy_desc	source/game_concepts_l_english.yml	1200	mechanic	Direct	Cao
+Legitimacy	game_concept_government_power_desc	source/game_concepts_l_english.yml	1215	mechanic	Direct	Cao
+Legitimacy	clergy_estate_events.2.desc	source/events/estates/clergy_estate_events_l_english.yml	29	mechanic	Contextual	Cao
+Legitimacy	flavor_tur.64.desc	source/events/DHE/flavor_tur_l_english.yml	453	mechanic	Contextual	Cao
+Legitimacy	opinion_low_legitimacy	source/events/diplomacy/subject_interaction_events_l_english.yml	116	mechanic	Contextual	Cao
+Legitimacy	STATIC_MODIFIER_NAME_fra_hyw_contested_succession	source/static_modifiers_l_english.yml	1335	mechanic	Contextual	Cao
+Legitimacy	decline_of_mali.7.desc	source/events/disasters/decline_of_mali_l_english.yml	44	mechanic	Contextual	Cao
+Legitimacy	flavor_mam.24.desc	source/events/DHE/flavor_mam_l_english.yml	138	mechanic	Contextual	Cao
+Prestige	game_concept_prestige	source/game_concepts_l_english.yml	1063	mechanic	Direct	Cao
+Prestige	game_concept_prestige_desc	source/game_concepts_l_english.yml	1065	mechanic	Direct	Cao
+Prestige	italian_renaissance_culture.22.b	source/events/culture/culture_italian_events_l_english.yml	113	mechanic	Contextual	Cao
+Prestige	cape_route_to_india_expedition_low_morale_prestige_tt	source/expedition_types_l_english.yml	73	mechanic	Contextual	Cao
+Prestige	holy_war.9.a.no_seat_tt	source/events/religion/holy_war_events_l_english.yml	44	mechanic	Contextual	Cao
+Prestige	societal_values.201.title	source/events/government/societal_values_l_english.yml	51	mechanic	Contextual	Cao
+Stability	flavor_jap.11.desc	source/events/DHE/flavor_jap_l_english.yml	68	general	Contextual	Trung bình
+Stability	cth_sufet_rule_desc	source/advances_l_english.yml	4995	general	Contextual	Trung bình
+Stability	country_history_ZMW	source/country_history_l_english.yml	133	general	Contextual	Trung bình
+Stability	nanbokuchou.2.a	source/events/situations/nanbokuchou_l_english.yml	16	general	Contextual	Trung bình
+Stability	hs_tokugawa_desc	source/historical_score_l_english.yml	38	general	Contextual	Trung bình
+Stability	flavor_eng.19.desc	source/events/DHE/flavor_eng_l_english.yml	165	general	Contextual	Trung bình
+Stability	revolutionary_chaos.1001.desc	source/events/disasters/revolutionary_chaos_l_english.yml	116	general	Contextual	Trung bình
+Stability	laws.0030.desc	source/events/government/laws_l_english.yml	142	general	Contextual	Trung bình
+Legitimacy	byz_porphyrogennetos_court_policy_desc	source/laws_and_policies_l_english.yml	1813	general	Contextual	Trung bình
+Legitimacy	tfl_mulay_ali_emirate_desc	source/advances_l_english.yml	4744	general	Contextual	Trung bình
+Legitimacy	mlo_visconti_struggle	source/events/DHE/flavor_mlo_l_english.yml	310	general	Contextual	Trung bình
+Legitimacy	sc_commission_dynastic_history_desc	source/disasters_l_english.yml	35	general	Contextual	Trung bình
+Legitimacy	chg_sons_of_chagatai_desc	source/advances_l_english.yml	6619	general	Contextual	Trung bình
+Legitimacy	artist_events.14.title	source/events/character/artist_events_l_english.yml	77	general	Contextual	Trung bình
+Prestige	flavor_ven.58.desc	source/events/DHE/flavor_ven_l_english.yml	360	general	Contextual	Trung bình
+Prestige	mll_escola_cartografica_desc	source/advances_l_english.yml	3588	general	Contextual	Trung bình
+Prestige	mod_palazzo_ducale_desc	source/advances_l_english.yml	3927	general	Contextual	Trung bình
+Prestige	punish_chinese_expedition_foes_desc	source/offer_peace_l_english.yml	520	general	Contextual	Trung bình
+Prestige	flavor_ven.90.desc	source/events/DHE/flavor_ven_l_english.yml	588	general	Contextual	Trung bình
+Prestige	empires.5.desc	source/events/government/empires_l_english.yml	20	general	Contextual	Trung bình
+Prestige	firoz_minar_desc	source/artists_l_english.yml	1315	general	Contextual	Trung bình
+Prestige	order_of_lebrel_blanco_desc	source/laws_and_policies_l_english.yml	1606	general	Contextual	Trung bình
+Prestige	flavor_tur.79.historical_info	source/events/DHE/flavor_tur_l_english.yml	575	general	Contextual	Trung bình
+Prestige	flavor_brapru_teu.4.desc	source/events/DHE/flavor_brapru_l_english.yml	410	general	Contextual	Trung bình
+Opinion	game_concept_opinion	source/game_concepts_l_english.yml	1239	relation_score	Direct	Cao
+Opinion	game_concept_opinion_desc	source/game_concepts_l_english.yml	1243	relation_score	Direct	Cao
+Opinion	game_concept_cultural_opinion_desc	source/game_concepts_l_english.yml	272	relation_score	Direct	Cao
+Opinion	MODIFIER_TYPE_NAME_ai_opinion_bias	source/modifier_types_l_english.yml	3609	relation_score	Contextual	Cao
+Opinion	AUTOMATE_DIPLO_SEND_GIFTS_TOOLTIP	source/interfaces_l_english.yml	9092	relation_score	Contextual	Cao
+Opinion	improve_cultural_view_effect_text_past	source/country_interactions_l_english.yml	564	relation_score	Contextual	Cao
+Opinion	DIPLOREASON_TARGET_OPINION	source/diplomacy_l_english.yml	747	relation_score	Contextual	Cao
+Opinion	DIPLOREASON_OPINION	source/diplomacy_l_english.yml	746	relation_score	Contextual	Cao
+Opinion	search_filter_country_only_negative_opinion_name	source/lists_l_english.yml	653	relation_score	Contextual	Cao
+Opinion	OPINION_TYPE_TRIGGER	source/triggers_l_english.yml	3999	relation_score	Contextual	Cao
+Opinion	opinion_improvement_passive_list_who_tt	source/diplomatic_status_l_english.yml	111	relation_score	Contextual	Cao
+Opinion	PERFORM_reduce_our_cultural_view_ACTION_SETUP	source/messages_l_english.yml	8784	relation_score	Contextual	Cao
+Opinion	excommunicate_tt	source/religion_l_english.yml	116	relation_score	Contextual	Cao
+Opinion	WE_PERFORM_improve_our_cultural_view_ACTION_SETUP	source/messages_l_english.yml	8774	relation_score	Contextual	Cao
+Opinion	formalize_relations_desc	source/country_interactions_l_english.yml	601	relation_score	Contextual	Cao
+Opinion	reduce_our_cultural_view_choose_culture	source/actions_l_english.yml	239	relation_score	Contextual	Cao
+Opinion	every_elector_25_opinion_tt	source/decisions/flavor_decisions_various_l_english.yml	146	relation_score	Contextual	Cao
+Opinion	opinion_opinion_influenced	source/opinions_l_english.yml	521	relation_score	Contextual	Cao
+Opinion	anti_piracy_policy_dt	source/laws_and_policies_l_english.yml	891	relation_score	Contextual	Cao
+Opinion	state_piracy_policy_dt	source/laws_and_policies_l_english.yml	883	relation_score	Contextual	Cao
+Opinion	mission_restore_province_desc	source/missions/generic_missions_l_english.yml	87	relation_score	Contextual	Cao
+Opinion	rus_intellectual_movements_decision.desc	source/decisions/flavor_decisions_rus_l_english.yml	273	viewpoint	Contextual	Cao
+Opinion	ajj_islamic_absorption_desc	source/advances_l_english.yml	4757	viewpoint	Contextual	Cao
+Opinion	tunisian_maliki_hanafi_synthesis_desc	source/advances_l_english.yml	4937	viewpoint	Contextual	Cao
+Opinion	hab_tractatus_incorporalibus_decision.desc	source/decisions/flavor_decisions_hab_l_english.yml	24	viewpoint	Contextual	Cao
+Trust	game_concept_trust	source/game_concepts_l_english.yml	1479	relation_score	Direct	Cao
+Trust	game_concept_trust_desc	source/game_concepts_l_english.yml	1482	relation_score	Direct	Cao
+Trust	game_concept_opinion_desc	source/game_concepts_l_english.yml	1243	relation_score	Direct	Cao
+Trust	formalize_relations_desc	source/country_interactions_l_english.yml	601	relation_score	Contextual	Cao
+Trust	form_closer_bond_iroquois_desc	source/country_interactions_l_english.yml	610	relation_score	Contextual	Cao
+Trust	flavor_kor.12.b.entry	source/events/DHE/flavor_kor_l_english.yml	83	general	Contextual	Trung bình
+Trust	red_turban_rebellions.12.desc	source/events/situations/red_turban_rebellions_events_l_english.yml	33	general	Contextual	Trung bình
+Trust	institute_governmental_purges_desc	source/situations_l_english.yml	991	general	Contextual	Trung bình
+Trust	flavor_cas.2501.b	source/events/DHE/flavor_cas_l_english.yml	1419	general	Contextual	Trung bình
+Trust	flavor_tur.96.no_silent_service.desc	source/events/DHE/flavor_tur_l_english.yml	705	general	Contextual	Trung bình
+Trust	lon_maragato_arrieros_desc	source/advances_l_english.yml	3697	general	Contextual	Trung bình
+Trust	corruption_event.4.desc	source/events/economy/corruption_event_l_english.yml	12	general	Contextual	Trung bình
+Trust	crisis_of_the_chinese_dynasty.9.desc	source/events/disasters/crisis_of_the_chinese_dynasty_l_english.yml	56	general	Contextual	Trung bình
+Trust	mission_create_cabinet_desc	source/missions/generic_missions_l_english.yml	355	general	Contextual	Trung bình
+Authority	game_concept_papal_authority_desc	source/game_concepts_l_english.yml	2008	named_score	Direct	Cao
+Authority	cc_papal_authority	source/religion_l_english.yml	956	named_score	Direct	Cao
+Authority	papal_authority_weak_penalty_tt	source/scripted_effects_l_english.yml	67	named_score	Direct	Cao
+Authority	rise_of_the_szlachta.8.desc	source/events/disasters/disaster_rise_of_the_szlachta_l_english.yml	43	central_rule	Contextual	Trung bình
+Authority	reduced_from_military_obligations_desc	source/estate_l_english.yml	264	central_rule	Contextual	Trung bình
+Authority	flavor_bul.1.historical_info	source/events/DHE/flavor_bul_l_english.yml	11	central_rule	Contextual	Trung bình
+Authority	flavor_bos.2.desc	source/events/DHE/flavor_bos_l_english.yml	13	central_rule	Contextual	Trung bình
+Authority	country_history_ARM	source/country_history_l_english.yml	212	central_rule	Contextual	Trung bình
+Authority	flavor_mlo.35.desc	source/events/DHE/flavor_mlo_l_english.yml	204	central_rule	Contextual	Trung bình
+Authority	flavor_cas.2606.desc	source/events/DHE/flavor_cas_l_english.yml	1486	central_rule	Contextual	Trung bình
+Authority	dop_office_of_the_eristavi_desc	source/laws_and_policies_l_english.yml	1068	right_to_command	Contextual	Trung bình
+Authority	flavor_cas.1900.desc	source/events/DHE/flavor_cas_l_english.yml	1263	right_to_command	Contextual	Trung bình
+Authority	flavor_ara.219.a	source/events/DHE/flavor_ara_l_english.yml	319	right_to_command	Contextual	Trung bình
+Authority	sengoku.2.b	source/events/situations/sengoku_l_english.yml	14	right_to_command	Contextual	Trung bình
+Authority	flavor_byz.1102.desc	source/events/DHE/flavor_byz_l_english.yml	543	right_to_command	Contextual	Trung bình
+Authority	pilgrimage_expedition_events.2.historical_info	source/events/expeditions/pilgrimage_expedition_events_l_english.yml	15	right_to_command	Contextual	Trung bình
+Authority	muslim_school_events.2.desc	source/events/religion/muslim_school_events_l_english.yml	7	right_to_command	Contextual	Trung bình
+Authority	flavor_mam.3.desc	source/events/DHE/flavor_mam_l_english.yml	18	right_to_command	Contextual	Trung bình
+Authority	societal_values.1108.desc	source/events/government/societal_values_l_english.yml	587	right_to_command	Contextual	Trung bình
+Authority	crisis_of_the_sayfawa_dynasty.6.b.desc	source/events/disasters/crisis_of_the_sayfawa_dynasty_l_english.yml	32	right_to_command	Contextual	Trung bình
+Authority	flavor_glh.1.desc	source/events/DHE/flavor_glh_l_english.yml	4	right_to_command	Contextual	Trung bình
+Authority	hussite_wars.4.b.desc	source/events/situations/hussite_wars_events_l_english.yml	100	right_to_command	Contextual	Trung bình
+Authority	hussite_wars.4.c.desc	source/events/situations/hussite_wars_events_l_english.yml	101	right_to_command	Contextual	Trung bình
+Authority	flavor_sco.200.title	source/events/DHE/flavor_sco_l_english.yml	386	right_to_command	Contextual	Trung bình
+Power	game_concept_estate_power_desc	source/game_concepts_l_english.yml	1338	estate_crown	Direct	Cao
+Power	game_concept_crown_power_desc	source/game_concepts_l_english.yml	1340	estate_crown	Direct	Cao
+Power	game_concept_political_power_desc	source/game_concepts_l_english.yml	658	estate_crown	Direct	Cao
+Power	MODIFIER_TYPE_NAME_local_cossacks_estate_power	source/modifier_types_l_english.yml	1324	estate_crown	Direct	Cao
+Power	MODIFIER_TYPE_NAME_global_crown_estate_power	source/modifier_types_l_english.yml	1355	estate_crown	Direct	Cao
+Power	game_concept_great_power_desc	source/game_concepts_l_english.yml	1490	great_power	Direct	Cao
+Power	NOT_THIRD_great_power_ranking_TRIGGER	source/triggers_l_english.yml	8822	great_power	Direct	Cao
+Power	flavor_hol.6.ottoman_trade_tt	source/events/DHE/flavor_hol_l_english.yml	41	great_power	Direct	Cao
+Power	iwl_confederation_founding_desc	source/advances_l_english.yml	4724	great_power	Direct	Cao
+Power	bucentaur_desc	source/artists_l_english.yml	1108	strength	Contextual	Trung bình
+Power	crown_aragon_reform_desc	source/government_reforms_l_english.yml	353	strength	Contextual	Trung bình
+Power	increase_naval_spending_desc	source/parliament_l_english.yml	176	strength	Contextual	Trung bình
+Power	NOT_THIRD_LOCATION_PRIVATEER_POWER_TRIGGER	source/triggers_l_english.yml	2927	strength	Contextual	Trung bình
+Power	flavor_eng.13.desc	source/events/DHE/flavor_eng_l_english.yml	102	strength	Contextual	Trung bình
+Power	eng_factory_working_conditions_decision.b	source/decisions/flavor_decisions_eng_l_english.yml	91	strength	Contextual	Trung bình
+Power	flavor_rus.9.desc	source/events/DHE/flavor_rus_l_english.yml	63	political_prose	Contextual	Trung bình
+Power	zamindar_tax_privilege_desc	source/estate_l_english.yml	790	political_prose	Contextual	Trung bình
+Power	STATIC_MODIFIER_DESC_civil_war_pretender_victor	source/static_modifiers_l_english.yml	2854	political_prose	Contextual	Trung bình
+Power	wokou_events.100.desc	source/events/wokou_events_l_english.yml	33	political_prose	Contextual	Trung bình
+Power	flavor_vij.25.desc	source/events/DHE/flavor_vij_l_english.yml	155	political_prose	Contextual	Trung bình
+Power	flavor_hab.99.historical_info	source/events/DHE/flavor_hab_l_english.yml	649	political_prose	Contextual	Trung bình
+Power	flavor_mor.29.desc	source/events/DHE/flavor_mor_l_english.yml	160	political_prose	Contextual	Trung bình
+Power	flavor_tur.138.historical_info	source/events/DHE/flavor_tur_l_english.yml	1072	political_prose	Contextual	Trung bình
+Power	flavor_kor.20.common_introduction	source/events/DHE/flavor_kor_l_english.yml	130	political_prose	Contextual	Trung bình
+Power	aachen_cathedral_desc	source/artists_l_english.yml	1483	political_prose	Contextual	Trung bình
+Power	MEX_f_desc	source/formable_countries_l_english.yml	174	political_prose	Contextual	Trung bình
+Power	devolution_of_powers_policy	source/laws_and_policies_l_english.yml	98	political_prose	Contextual	Trung bình
+Power	decline_of_mali.15.desc	source/events/disasters/decline_of_mali_l_english.yml	97	political_prose	Contextual	Trung bình
+Power	delhi_situation.1.title	source/events/situations/fall_of_delhi_events_l_english.yml	5	political_prose	Contextual	Trung bình
+Power	flavor_jap.102.desc	source/events/DHE/flavor_jap_l_english.yml	94	political_prose	Contextual	Trung bình
+Power	flavor_nov.107.desc	source/events/DHE/flavor_nov_l_english.yml	234	political_prose	Contextual	Trung bình
+Power	flavor_chi.91.desc	source/events/DHE/flavor_chi_l_english.yml	583	political_prose	Contextual	Trung bình
+Power	parliaments.31.desc	source/events/government/parliaments_l_english.yml	144	political_prose	Contextual	Trung bình
+Power	swedish_caps	source/events/DHE/flavor_swe_l_english.yml	257	political_prose	Contextual	Trung bình
+Control	game_concept_control	source/game_concepts_l_english.yml	873	location_value	Direct	Cao
+Control	game_concept_control_desc	source/game_concepts_l_english.yml	874	location_value	Direct	Cao
+Control	flavor_cas.2304.a.tt	source/events/DHE/flavor_cas_l_english.yml	1363	location_value	Direct	Cao
+Control	hint_control_hint_text_1	source/hints_l_english.yml	880	location_value	Direct	Cao
+Control	game_concept_location_desc	source/game_concepts_l_english.yml	143	controller	Structural	Cao
+Control	NOT_none_controler_equal	source/triggers_l_english.yml	367	controller	Structural	Cao
+Control	WAR_SCORE_99_DESC	source/interfaces_l_english.yml	1462	controller	Structural	Cao
+Control	flavor_ven_tur_conflict.1100.entry	source/events/DHE/flavor_ven_tur_conflict_l_english.yml	27	controller	Structural	Cao
+Control	flavor_kni.17.historical_info	source/events/DHE/flavor_kni_l_english.yml	102	controller	Structural	Cao
+Control	institution_events.153.a	source/events/institution_events_l_english.yml	250	general	Contextual	Trung bình
+Control	ENG_f_desc	source/formable_countries_l_english.yml	17	general	Contextual	Trung bình
+Control	cape_route_to_india_events.14.desc	source/events/expeditions/cape_route_to_india_events_l_english.yml	134	general	Contextual	Trung bình
+Control	nobles_mining_law_desc	source/laws_and_policies_l_english.yml	1094	general	Contextual	Trung bình
+Control	flavor_lat.5.title	source/events/DHE/flavor_lat_restored_l_english.yml	20	general	Contextual	Trung bình
+Control	gbs_henna_export_desc	source/advances_l_english.yml	4677	general	Contextual	Trung bình
+Control	WE_PERFORM_control_the_food_market_ACTION_SETUP	source/messages_l_english.yml	10864	general	Contextual	Trung bình
+Control	flavor_dan_corfitz_ulfeldt_flight_common	source/events/DHE/flavor_dan_corfitz_ulfeldt_l_english.yml	18	general	Contextual	Trung bình
+Control	turmoil_in_brandenburg.6.title	source/events/disasters/turmoil_in_brandenburg_l_english.yml	56	general	Contextual	Trung bình
+Control	img_supreme_ruler_of_tokaido	source/advances_l_english.yml	7158	general	Contextual	Trung bình
+Control	colonial_revolution.1.a.tt	source/events/situations/colonial_revolution_events_l_english.yml	5	general	Contextual	Trung bình
+Control	flavor_por.11.desc	source/events/DHE/flavor_por_l_english.yml	67	general	Contextual	Trung bình
+Control	IRE_f_desc	source/formable_countries_l_english.yml	25	general	Contextual	Trung bình
+Control	flavor_pap.5.desc	source/events/DHE/flavor_pap_l_english.yml	23	general	Contextual	Trung bình
+Control	offer_deny_market_access_desc_to_unknown	source/scripted_relations_l_english.yml	130	general	Contextual	Trung bình
+Control	control_of_the_borderlands	source/estate_l_english.yml	573	general	Contextual	Trung bình
+Control	muscovite_succession_war.17.b	source/events/disasters/muscovite_war_of_succession_l_english.yml	7	general	Contextual	Trung bình
+Control	turmoil_in_brandenburg_desc	source/disasters_l_english.yml	335	general	Contextual	Trung bình
+Control	german_river_toll_castle_desc	source/buildings_l_english.yml	1296	general	Contextual	Trung bình
+Control	rise_of_the_ottomans.600.historical_info	source/events/situations/rise_of_the_ottomans_events_l_english.yml	197	general	Contextual	Trung bình
+Control	flavor_dan_corfitz_ulfeldt.7.desc	source/events/DHE/flavor_dan_corfitz_ulfeldt_l_english.yml	37	general	Contextual	Trung bình
+Proximity	game_concept_proximity	source/game_concepts_l_english.yml	882	mechanic	Direct	Cao
+Proximity	game_concept_proximity_desc	source/game_concepts_l_english.yml	883	mechanic	Direct	Cao
+Proximity	MODIFIER_TYPE_NAME_lakes_proximity_impact	source/modifier_types_l_english.yml	5247	mechanic	Contextual	Cao
+Proximity	MODIFIER_TYPE_NAME_mesa_wasteland_proximity_impact	source/modifier_types_l_english.yml	5265	mechanic	Contextual	Cao
+Proximity	ROAD_BUILDER_PROXIMITY_SOURCES_HEADER	source/interfaces_l_english.yml	8566	mechanic	Contextual	Cao
+Proximity	lesson_mapmodes_2_desc	source/tutorial_l_english.yml	172	mechanic	Contextual	Cao
+Proximity	lesson_basics_proximity_mapmode_2	source/tutorial_l_english.yml	174	mechanic	Contextual	Cao
+Proximity	PROXIMITY_ADJACENT_DISTANCE_TEXT	source/general_tooltips_l_english.yml	669	mechanic	Contextual	Cao
+Proximity	PROX_SPEED_MODIFIER	source/interfaces_l_english.yml	770	mechanic	Contextual	Cao
+Proximity	PROXIMITY_ADJACENT_NAME	source/general_tooltips_l_english.yml	670	mechanic	Contextual	Cao
+Proximity	hint_control_hint_text_1	source/hints_l_english.yml	880	mechanic	Contextual	Cao
+Proximity	search_filter_location_is_proximity_source_desc	source/lists_l_english.yml	1023	mechanic	Contextual	Cao
+Proximity	trading_links_desc	source/advances_l_english.yml	6907	general	Contextual	Trung bình
+Proximity	fate_of_the_phoenix.7.desc	source/dlc/d008_fate_of_the_phoenix/D008_disasters_l_english.yml	51	general	Contextual	Trung bình
+Proximity	flavor_mor.14.desc	source/events/DHE/flavor_mor_l_english.yml	59	general	Contextual	Trung bình
+Proximity	court_eunuchs_bureaucracy_desc	source/dlc/d008_fate_of_the_phoenix/D008_government_l_english.yml	41	general	Contextual	Trung bình
+Proximity	russian_group_desc	source/culture_groups_l_english.yml	106	general	Contextual	Trung bình
+Proximity	state_of_clerics_desc	source/advances_l_english.yml	1888	general	Contextual	Trung bình
+Proximity	flavor_dan.3.desc	source/events/DHE/flavor_dan_l_english.yml	18	general	Contextual	Trung bình
+Proximity	narrows_desc	source/terrains_l_english.yml	72	general	Contextual	Trung bình
+Proximity	flavor_por.41.desc	source/events/DHE/flavor_por_l_english.yml	270	general	Contextual	Trung bình
+Proximity	flavor_fra_dau.100.desc	source/events/DHE/flavor_fra_dau_l_english.yml	4	general	Contextual	Trung bình
+Proximity	centralized_bureaucracy_policy_desc	source/laws_and_policies_l_english.yml	546	general	Contextual	Trung bình
+Religion	game_concept_religion	source/game_concepts_l_english.yml	210	mechanic	Direct	Cao
+Religion	game_concept_religion_desc	source/game_concepts_l_english.yml	213	mechanic	Direct	Cao
+Religion	change_religion	source/religion_l_english.yml	40	mechanic	Direct	Cao
+Religion	qa_debug.3.desc	source/qa_debug/qa_debug_l_english.yml	12	mechanic	Contextual	Cao
+Religion	NOT_HAS_ANY_CONVERTABLE_POPS_TRIGGER	source/triggers_l_english.yml	9263	mechanic	Contextual	Cao
+Religion	AI_DESIRE_DIFFERENT_RELIGION	source/offer_peace_l_english.yml	483	mechanic	Contextual	Cao
+Religion	qa_debug.3005.title	source/qa_debug/qa_debug_l_english.yml	54	mechanic	Contextual	Cao
+Religion	lesson_diplomacy_7	source/tutorial_l_english.yml	259	mechanic	Contextual	Cao
+Religion	OTHER_PERFORMS_join_the_league_war_ACTION_SETUP	source/messages_l_english.yml	5116	mechanic	Contextual	Cao
+Faith	western_schism.1300.a.tt	source/events/situations/western_schism_events_l_english.yml	105	religion_synonym	Contextual	Trung bình
+Faith	relic_expedition_events.3.desc_hebron	source/events/expeditions/relic_expedition_events_l_english.yml	55	religion_synonym	Contextual	Trung bình
+Faith	d008_orthodox_events.7.desc	source/dlc/d008_fate_of_the_phoenix/D008_orthodox_events_l_english.yml	34	religion_synonym	Contextual	Trung bình
+Faith	flavor_boh.7.a	source/events/DHE/flavor_boh_l_english.yml	37	religion_synonym	Contextual	Trung bình
+Faith	flavor_chi.13.desc	source/events/DHE/flavor_chi_l_english.yml	98	religion_synonym	Contextual	Trung bình
+Faith	game_concept_faith	source/game_concepts_l_english.yml	211	religion_synonym	Contextual	Trung bình
+Faith	fortified_towns_desc	source/advances_l_english.yml	8181	belief	Contextual	Trung bình
+Faith	heir_any_religion_desc	source/laws_and_policies_l_english.yml	345	belief	Contextual	Trung bình
+Faith	western_schism_11_12_common_string	source/events/situations/western_schism_events_l_english.yml	49	belief	Contextual	Trung bình
+Faith	societal_values.409.a	source/events/government/societal_values_l_english.yml	192	belief	Contextual	Trung bình
+Faith	STATIC_MODIFIER_DESC_dev_heretics_tolerated	source/static_modifiers_l_english.yml	2268	belief	Contextual	Trung bình
+Faith	STATIC_MODIFIER_DESC_tolerant_court_modifier	source/static_modifiers_l_english.yml	1091	belief	Contextual	Trung bình
+Faith	tax_exemption_desc	source/estate_l_english.yml	231	belief	Contextual	Trung bình
+Faith	arabia_cradle_of_islam_desc	source/advances_l_english.yml	5454	belief	Contextual	Trung bình
+Faith	nick_defender_of_the_faith	source/character_names_l_english.yml	2122	belief	Contextual	Trung bình
+Faith	liturgical_mural_art_desc	source/estate_l_english.yml	581	belief	Contextual	Trung bình
+Faith	flavor_eng.103.desc	source/events/DHE/flavor_eng_l_english.yml	805	belief	Contextual	Trung bình
+Faith	expulsion_of_heathens_policy_desc	source/laws_and_policies_l_english.yml	188	belief	Contextual	Trung bình
+Faith	hre.902.desc_lutheran	source/events/hre_events_l_english.yml	54	belief	Contextual	Trung bình
+Faith	culture_religion_events.21.title	source/events/culture/culture_religion_events_l_english.yml	64	belief	Contextual	Trung bình
+Faith	art_key_holy_leader_portrait_desc	source/artists_l_english.yml	886	belief	Contextual	Trung bình
+Industry	game_concept_industry_promotion_desc	source/industry_types_l_english.yml	24	promotion_system	Direct	Cao
+Industry	PROMOTE_INDUSTRY_HEADER	source/industry_types_l_english.yml	27	promotion_system	Direct	Cao
+Industry	INDUSTRY_SLOT_STATS_TT_TEXT	source/industry_types_l_english.yml	34	promotion_system	Contextual	Cao
+Industry	MODIFIER_TYPE_NAME_grant_industry_promotion_cost_modifier	source/modifier_types_l_english.yml	204	promotion_system	Contextual	Cao
+Industry	AREA_SORT_BY_INDUSTRY_TAX_BASE	source/lists_l_english.yml	184	promotion_system	Contextual	Cao
+Industry	NOT_industry_type_equal	source/triggers_l_english.yml	806	promotion_system	Contextual	Cao
+Industry	NOT_THIRD_IS_IN_PROMOTED_INDUSTRY_AREA_TRIGGER	source/triggers_l_english.yml	2775	promotion_system	Contextual	Cao
+Industry	expand_gathering_operations	source/parliament_l_english.yml	136	promotion_system	Contextual	Cao
+Industry	ara_zaragoza_industry	source/advances_l_english.yml	3406	trade_branch	Contextual	Trung bình
+Industry	flavor_eng.231.historical_info	source/events/DHE/flavor_eng_l_english.yml	1967	trade_branch	Contextual	Trung bình
+Industry	flavor_mei.1.desc	source/events/DHE/flavor_mei_l_english.yml	4	trade_branch	Contextual	Trung bình
+Industry	bur_rich_soil_of_burgundy_desc	source/advances_l_english.yml	5973	trade_branch	Contextual	Trung bình
+Industry	iberian_culture.29.a	source/events/culture/culture_iberian_events_l_english.yml	167	trade_branch	Contextual	Trung bình
+Industry	fine_cloth_workshop_desc	source/buildings_l_english.yml	385	trade_branch	Contextual	Trung bình
+Industry	STATIC_MODIFIER_NAME_ven_murano_glass_industry	source/events/DHE/flavor_ven_l_english.yml	89	trade_branch	Contextual	Trung bình
+Industry	hint_unprofitable_buildings_diplomatic	source/hints_l_english.yml	241	trade_branch	Contextual	Trung bình
+Industry	italian_renaissance_culture.1.desc	source/events/culture/culture_italian_events_l_english.yml	3	trade_branch	Contextual	Trung bình
+Industry	flavor_ned.17.entry	source/events/DHE/flavor_ned_l_english.yml	104	trade_branch	Contextual	Trung bình
+Industry	flavor_eng.111.historical_info	source/events/DHE/flavor_eng_l_english.yml	879	trade_branch	Contextual	Trung bình
+Industry	ned_shipbuilding_industry	source/government_reforms_l_english.yml	410	trade_branch	Contextual	Trung bình
+Industry	eng_coke_smelting_decision.a	source/decisions/flavor_decisions_eng_l_english.yml	99	trade_branch	Contextual	Trung bình
+Industry	TRADE_POLICY_STRATEGY_MERCANTILIST_DESC	source/trade_orders_l_english.yml	384	trade_branch	Contextual	Trung bình
+Industry	flavor_ned_paper_industry_title	source/events/DHE/flavor_ned_l_english.yml	158	trade_branch	Contextual	Trung bình
+Industry	iberian_culture.9.desc	source/events/culture/culture_iberian_events_l_english.yml	52	diligence	Contextual	Trung bình
+Core	game_concept_core	source/game_concepts_l_english.yml	1608	territorial_status	Direct	Cao
+Core	game_concept_cores	source/game_concepts_l_english.yml	1609	territorial_status	Direct	Cao
+Core	game_concept_core_desc	source/game_concepts_l_english.yml	1612	territorial_status	Direct	Cao
+Core	game_concept_integration_status_list	source/game_concepts_l_english.yml	1142	territorial_status	Direct	Cao
+Core	STATIC_MODIFIER_NAME_sold_core_territory	source/static_modifiers_l_english.yml	2827	territorial_status	Contextual	Cao
+Core	LOST_CORE_DECLINING_MAP	source/messages_l_english.yml	1746	territorial_status	Contextual	Cao
+Core	VICTORYCARD_FLAVOR	source/messages_l_english.yml	7718	territorial_status	Contextual	Cao
+Core	hundred_years_war.200.tt.a	source/events/situations/hundred_years_war_events_l_english.yml	176	territorial_status	Contextual	Cao
+Core	PEACE_TREATY_REVOKE_CORE	source/diplomacy_l_english.yml	1287	territorial_status	Contextual	Cao
+Core	integration_core_info	source/general_tooltips_l_english.yml	418	territorial_status	Contextual	Cao
+Core	republics.30.desc	source/events/government/republics_l_english.yml	117	territorial_status	Contextual	Cao
+Core	qa_debug.27.desc	source/qa_debug/qa_debug_l_english.yml	335	territorial_status	Contextual	Cao
+Core	CORES_CATEGORY	source/offer_peace_l_english.yml	59	territorial_status	Contextual	Cao
+Core	flavor_kni.2002.desc	source/events/DHE/flavor_kni_l_english.yml	211	general	Contextual	Trung bình
+Core	ira_the_qizilbash_desc	source/advances_l_english.yml	6675	general	Contextual	Trung bình
+Core	a_arquebusiers_desc	source/units_l_english.yml	962	general	Contextual	Trung bình
+Core	novi_fori_desc	source/estate_l_english.yml	806	general	Contextual	Trung bình
+Core	pie_ordinanza_piedmontese_desc	source/advances_l_english.yml	4132	general	Contextual	Trung bình
+Core	red_turban_rebellions.4.desc	source/events/situations/red_turban_rebellions_events_l_english.yml	13	general	Contextual	Trung bình
+Core	weapon_manufactory_desc	source/buildings_l_english.yml	991	general	Contextual	Trung bình
+Core	flavor_por.35.desc	source/events/DHE/flavor_por_l_english.yml	230	general	Contextual	Trung bình
+Core	flavor_flo.50.desc	source/events/DHE/flavor_flo_l_english.yml	208	general	Contextual	Trung bình
+Core	tur_new_order_army_decision.historical_info	source/decisions/flavor_decisions_tur_l_english.yml	83	general	Contextual	Trung bình
+Core	mission_army_mercenaries_desc	source/missions/generic_missions_l_english.yml	58	general	Contextual	Trung bình
+Core	freedom_of_interpretation_desc	source/estate_l_english.yml	370	general	Contextual	Trung bình
+Core	flavor_tur.50.desc	source/events/DHE/flavor_tur_l_english.yml	345	general	Contextual	Trung bình

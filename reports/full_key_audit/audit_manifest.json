@@ -1,0 +1,39 @@
+{
+  "repository": "NguyenTuong1605/EU5VH-revision",
+  "branch": "main",
+  "commit_sha": "a14427c2652454f8aa5394ec22aa91163ed1184b",
+  "generated_at": "2026-12-31T06:11:23.042329+00:00",
+  "source_version": "EU5 v1.4.10",
+  "viet_version": "EU5 v1.2.4",
+  "script_version": "1.0.0",
+  "counts": {
+    "source_files_read": 584,
+    "viet_files_read": 518,
+    "common_files": 517,
+    "source_only_files": 67,
+    "viet_only_files": 1,
+    "identical_blob_files": 50,
+    "changed_blob_files": 467,
+    "source_unique_keys_analyzed": 253404,
+    "viet_unique_keys_analyzed": 220970,
+    "missing_keys": 27651,
+    "extra_keys": 2468,
+    "candidate_pairs": 4753,
+    "candidate_high": 1002,
+    "candidate_medium": 2342,
+    "candidate_low": 1409,
+    "technical_mismatch_rows": 6300,
+    "duplicate_key_records": 0,
+    "parse_error_files": 0
+  },
+  "read_errors": [],
+  "duplicate_keys": [],
+  "limitations": [
+    "Regex line parser; not a full EU5/YAML parser.",
+    "Values are compared while preserving exact technical tokens.",
+    "Old Vietnamese values cannot be directly compared to new English values as reliable translation evidence.",
+    "Candidate pairs are restricted to the same relative file.",
+    "Candidate similarity is not proof of rename or replacement.",
+    "No localization content was changed."
+  ]
+}
