@@ -2,7 +2,7 @@
 
 - **Document ID:** EU5VH-TEC-04-VERIFICATION-PLAN-001
 - **Version:** 0.1
-- **Status:** DRAFT — PLAN PREPARED; EXECUTION NOT STARTED
+- **Status:** DRAFT — PLAN PREPARED; CI LOOKUP RECORDED; TEST EXECUTION NOT STARTED
 - **Commission:** EU5VH-COMMISSION-WA-A3-001 v0.1
 - **Plan preparation baseline:** f63d01396509b0e0a678cbb28c4c616cefa80549
 - **Prepared:** 2027-01-01
@@ -17,7 +17,7 @@ Initial plan target:
 - Repository: NguyenTuong1605/EU5VH-revision
 - Branch: main
 - Exact commit SHA: f63d01396509b0e0a678cbb28c4c616cefa80549
-- Tree identity: TO BE RESOLVED AND RECORDED BEFORE EXECUTION
+- Tree identity: NOT RETURNED BY THE available commit metadata operation; must be resolved and recorded from the clean checkout before execution
 
 This target is the pre-A2-implementation baseline. It must not be substituted for a later A2 implementation commit. If the purpose of verification is to verify the A2 tool, create a new plan revision pinned to the exact A2 candidate SHA and list the new tool-specific commands. Do not silently retarget this plan.
 
@@ -42,11 +42,11 @@ The following existing commands are proposed for this baseline:
 
 | Layer | Exact command | Expected evidence |
 |---|---|---|
-| Correction regression suite | python3 tests/test_correction_pass.py --json-out <new-dedicated-temp-json-path> | Full stdout/stderr, exit code, test count and JSON artifact hash |
+| Correction regression suite | python3 tests/test_correction_pass.py --json-out /tmp/eu5vh-a3-0001-correction-pass.json (first confirm the path does not exist) | Full stdout/stderr, exit code, test count and JSON artifact hash |
 | Corpus validation | python3 tests/validate_corpus_v0_2.py | Full stdout/stderr, exit code, fixture totals and validator disposition |
 | Pinned source scanner | python3 tests/scan_grammar_evidence_v0_1.py | Full stdout/stderr, exit code, manifest/source identity and lexical findings |
 
-The JSON output path must be new and must not overwrite any existing artifact. Commands are run separately and their exact results recorded. The corpus validator's TOOL_BEHAVIOR_TEST: NOT_RUN remains a distinct result; do not represent corpus validation as a behavior-test pass.
+The JSON output path is fixed as /tmp/eu5vh-a3-0001-correction-pass.json; confirm it does not exist before execution and never overwrite an existing artifact. Commands are run separately and their exact results recorded. The corpus validator's TOOL_BEHAVIOR_TEST: NOT_RUN remains a distinct result; do not represent corpus validation as a behavior-test pass.
 
 ## 5. GitHub CI evidence
 
@@ -58,6 +58,14 @@ For the exact target SHA, inspect:
 - timestamps, conclusions and links to run/check evidence.
 
 Classify separately: no workflow, disabled workflow, no run, queued/in-progress, failed, cancelled, skipped and successful. Empty results are NOT VERIFIED, not PASS. Do not enable workflows or change repository settings under A3.
+
+### 5.1 Initial CI lookup — 2027-01-01
+
+For the exact target commit f63d01396509b0e0a678cbb28c4c616cefa80549, the connected GitHub metadata lookup returned:
+- Combined commit statuses: empty array.
+- Push-event workflow runs for the exact SHA: empty array.
+
+Disposition: **CI NOT VERIFIED**. Empty status/run collections do not establish that no workflow exists, that workflows are disabled, or that CI passed. Workflow-definition and enablement inspection remains pending.
 
 ## 6. Parser/runtime feasibility
 
