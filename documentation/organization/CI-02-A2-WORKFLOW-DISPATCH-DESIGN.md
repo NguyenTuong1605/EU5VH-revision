@@ -1,12 +1,16 @@
 # CI-02 — A2 Verification Workflow Dispatch Design
 
 - **Commission:** `EU5VH-COMMISSION-CI-02-001 v0.1`
-- **Status:** Implementation design
+- **Status:** IMPLEMENTATION SUBMITTED — DRAFT PRs #24/#25 — PENDING INDEPENDENT REVIEW
 - **Date:** 2027-01-01
 - **Repository:** `NguyenTuong1605/EU5VH-revision`
 - **Default branch baseline:** `main` at `f63d01396509b0e0a678cbb28c4c616cefa80549`
 - **Implementation branch:** `commission/ci-02-a2-workflow-dispatch-impl`
 - **Initial target SHA:** `9f8cac5f5312be0e10f6b57012c178cc623e3d92`
+- **Main implementation PR:** [#24](https://github.com/NguyenTuong1605/EU5VH-revision/pull/24) — Draft/Open, targets `main`.
+- **Legacy workflow retirement PR:** [#25](https://github.com/NguyenTuong1605/EU5VH-revision/pull/25) — Draft/Open, targets `verification/a2-actions-runner`.
+- **Implementation PR head:** `318668c11795a0187a79fd0210063dd3c998f4fa`.
+- **Legacy retirement PR head:** `4e5edf327a417e383d50ae9c4b023d94a519e819`.
 
 ## 1. Current-state findings
 
@@ -59,7 +63,9 @@ The connected GitHub tools available during implementation expose workflow-run l
 
 ## 7. Review checklist
 
-- [ ] Canonical workflow exists on `main` after PR merge.
+- [ ] Independent Review of PR #24 and PR #25 completed.
+- [ ] PR #24 merged to `main` and canonical workflow confirmed on default branch.
+- [ ] PR #25 merged to `verification/a2-actions-runner` and legacy copy confirmed retired.
 - [ ] Required `target_sha` input and malformed-SHA rejection verified.
 - [ ] Default-branch dispatch guard verified.
 - [ ] Exact SHA checkout and post-checkout equality assertion verified.
