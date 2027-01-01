@@ -2,7 +2,7 @@
 
 - **Report ID:** EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001
 - **Version:** 0.1
-- **Status:** REPRODUCTION REPORTED COMPLETE — PASS WITH RECORDED LIMITATIONS; INTERNAL CONSISTENCY REVIEW PASS; EXTERNAL INDEPENDENT REVIEW PENDING
+- **Status:** OWNER-REPORTED REPRODUCTION OBSERVATIONS RECORDED; AC-04 NOT VERIFIED / BLOCKED; EXTERNAL INDEPENDENT REVIEW PENDING
 - **Commission:** EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001 v0.1
 - **Plan:** EU5VH-TEC-04-VERIFICATION-PLAN-001 v0.2
 - **Prior evidence record:** EU5VH-TEC-04-EXECUTION-EVIDENCE-001 v0.1
@@ -22,7 +22,7 @@ This report distinguishes:
 - scanner manifest identity, which identifies a distinct source snapshot and must not be conflated with the pinned test checkout;
 - lexical metrics, which do not establish EU5 game parser/runtime correctness.
 
-**Overall:** REPOSITORY-LEVEL REPRODUCTION PASS WITH RECORDED LIMITATIONS. Commission AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**. Independent Review and Project Owner disposition remain pending. TEC-04 final acceptance is not granted.
+**Overall:** The three-command execution outcomes are recorded as Project Owner-reported observations, but the complete primary transcript bytes have not been acquired and independently inspected. Accordingly, AC-04 is **NOT VERIFIED / BLOCKED**; this report does not establish an independently verified reproduction PASS. Commission AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**. External Independent Review and Project Owner disposition remain pending. TEC-04 final acceptance is not granted.
 
 ## 2. Authorization and scope
 
@@ -170,16 +170,16 @@ The comparison is based on historical documentation and the newly supplied termi
 
 | Criterion | Disposition | Basis |
 |---|---|---|
-| AC-01 Target identity | PASS — OWNER-REPORTED | Exact commit/tree and checkout reported |
+| AC-01 Target identity | OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED | Exact commit/tree and checkout reported; primary execution evidence not independently verified |
 | AC-02 Original artifact custody | NOT MET / BLOCKED | Historical original JSON and transcript bytes not acquired |
-| AC-03 Environment provenance | PASS — OWNER-REPORTED | Codespaces OS, Python, Git, workdir supplied |
-| AC-04 Exact command reproduction | PASS — OWNER-REPORTED WITH TRANSCRIPT QUALIFICATION | Three exact commands reported executed; complete transcript bytes not inspected here |
-| AC-05 No overwrite | PASS — OWNER-REPORTED | Prescribed path absence guard reported passed |
+| AC-03 Environment provenance | OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED | Codespaces OS, Python, Git and workdir supplied; host records not independently verified |
+| AC-04 Exact command reproduction | NOT VERIFIED / BLOCKED | Three exact commands are reported executed, but complete primary transcript bytes and command/exit-code evidence have not been acquired and independently inspected |
+| AC-05 No overwrite | OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED | Prescribed path absence guard reported passed; primary execution evidence not independently verified |
 | AC-06 Result comparison | PARTIAL | Summary-level comparison possible; historical original bytes unavailable |
-| AC-07 Metadata discrepancy | PARTIAL / NOT RE-INSPECTED | Historical discrepancy retained; fresh JSON content not independently inspected |
-| AC-08 Repository integrity | PASS — OWNER-REPORTED | Exact HEAD/tree unchanged; diff checks and clean state reported |
+| AC-07 Metadata discrepancy | PARTIAL / NOT RE-INSPECTED | Historical discrepancy retained; fresh JSON content and embedded command metadata have not been independently re-inspected |
+| AC-08 Repository integrity | OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED | Exact HEAD/tree unchanged; diff checks and clean state reported, but primary execution records not independently verified |
 | AC-09 Evidence separation | PASS | Corpus behavior, lexical, CI, parser/runtime and UI layers distinguished |
-| AC-10 Independent review | PARTIAL — EXTERNAL REVIEW PENDING | Comment-only consistency review was submitted by the connected PR-author identity; a genuinely independent reviewer is still required |
+| AC-10 Independent review | NOT MET — EXTERNAL REVIEW PENDING | Comment-only consistency review by the connected PR-author identity does not satisfy the independent-review gate; a genuinely independent reviewer is still required |
 | AC-11 Owner disposition | PENDING | Separate Project Owner disposition required |
 
 ## 7. Layered verification disposition
@@ -212,9 +212,9 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 
 ---
 
-**Reproduction:** REPORTED COMPLETE — 3/3 COMMANDS PASS WITH RECORDED LIMITATIONS  
+**Reproduction:** OWNER-REPORTED COMPLETE — 3/3 COMMAND OUTCOMES REPORTED; AC-04 NOT VERIFIED / BLOCKED  
 **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE  
-**Internal consistency review:** PASS WITH RECORDED LIMITATIONS (comment-only; PR-author identity)  
+**Internal consistency review:** COMMENT-ONLY REVIEW BY PR-AUTHOR IDENTITY; DOES NOT SATISFY AC-10  
 **External Independent Review:** PENDING  
 **Project Owner disposition:** PENDING  
 **TEC-04 final acceptance:** NOT GRANTED
@@ -251,3 +251,18 @@ The corrected scanner transcript path and metadata in §5.2 are likewise a curre
 - Historical original artifact custody (A3-ER-AC-02): **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**.
 - External Independent Review and separate Project Owner disposition: **PENDING**.
 - TEC-04 final acceptance, Workstream A / ORA acceptance and release authorization: **NOT GRANTED**.
+
+
+## 11. Documentation Correction Pass — Round 4 — 2027-01-01
+
+This section records the documentation corrections authorized by the Project Owner following the AI-assisted independent technical review of PR #31 at head `8d5fd35a0ca52d2c511b5877f1939cf8a00dee10`.
+
+- AC-04 is reclassified as **NOT VERIFIED / BLOCKED** because the complete primary transcript bytes and command/exit-code evidence were not acquired and independently inspected. The reported command outcomes remain Project Owner-reported observations; they are not represented as independently verified results.
+- AC-01, AC-03, AC-05 and AC-08 are classified **OWNER-REPORTED — NOT INDEPENDENTLY VERIFIED**.
+- AC-07 remains **PARTIAL / NOT RE-INSPECTED**.
+- AC-10 remains **NOT MET — EXTERNAL REVIEW PENDING**.
+- AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**; AC-11 remains **PENDING**.
+- The historical transcript path and the distinct current reproduction transcript path are kept separate. Current transcript metadata remain Project Owner-reported; its bytes have not been independently acquired or re-hashed.
+- The command-level outcomes in Section 4 and layered observations in Section 7 remain explicitly attributed to Project Owner-provided records. This correction does not upgrade their evidence strength.
+
+No source, test, fixture, workflow, execution artifact or PR lifecycle state was changed. No new test or scanner was run. No historical evidence was reconstructed or replaced. TEC-04 final acceptance remains NOT GRANTED.
