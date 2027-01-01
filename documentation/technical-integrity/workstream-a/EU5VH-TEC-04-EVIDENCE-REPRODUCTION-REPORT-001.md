@@ -53,7 +53,7 @@ These execution-host observations are recorded from the Project Owner-provided t
 ### 3.2 Environment
 
 Project Owner-provided preflight:
-- OS: Ubuntu 22.04-based GitHub Codespaces host; Linux kernel 6.8.0-1073-azure, x86_64.
+- OS/host: GitHub Codespaces; Linux kernel 6.8.0-1073-azure, build string `#82~22.04.1-Ubuntu`, x86_64. The distribution release file was not supplied, so the exact Ubuntu release is NOT VERIFIED.
 - Python: 3.14.2.
 - Git: 2.56.0.
 - Working directory: `/workspaces/EU5VH-revision`.
