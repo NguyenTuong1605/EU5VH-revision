@@ -1,8 +1,8 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.3
-- **Status:** DRAFT — PINNED EXECUTION EVIDENCE PUBLISHED; TEC-02 AND RUNTIME/CI GAPS REMAIN
+- **Version:** 0.4
+- **Status:** DRAFT — SYNCHRONIZED WITH TEC-02 v0.4; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Initial repository baseline:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
@@ -12,22 +12,24 @@
 ## 1. Branch and scope
 
 - Branch: `corrective/workstream-a-technical-readiness`
-- PR: #18 — Open, Draft, Unmerged at the time of this update
+- PR: #18 — Open, Unmerged; live Draft/Ready state is tracked by GitHub PR metadata
 - Execution Verification checkout: exact SHA `81cf1c005be87372d7b39770c54dc9d650b5ad69`
 - Execution working tree: reported clean before and after tests
 - Python: `3.14.2`
 - OS/kernel: `Linux 6.8.0-1073-azure x86_64`
-- Permitted scope: documentation-only synchronization of TEC-02/TEC-04 and the Workstream A issue register/summary.
+- Permitted scope: documentation-only synchronization of TEC-02/TEC-04 and the Workstream A issue register/summary. The Project Owner has approved the bounded documentation changes with limitations; this is not final Workstream A acceptance.
 - No key-level implementation or scope expansion is authorized.
 
 ## 2. Correction-pass documentation state
 
 The four Workstream A deliverables are maintained as follows:
 
-- **TEC-02 v0.3**
-  - Specifies reproducible Git commands for immutable source/target file inventory extraction.
-  - Defines deterministic file/path/blob classifications and a JSON Schema report contract.
-  - Explicitly distinguishes the pinned scanner execution from execution of the specified old/new/target inventory procedure.
+- **TEC-02 v0.4**
+  - Specifies reproducible file-level Git inventory commands against immutable old-source, new-source and target snapshots.
+  - Defines two repository execution modes: a shared Git object database containing all required commits, or separate inventory runs in each owning repository followed by artifact comparison.
+  - Separates read-only access to Git snapshots from report-artifact output, requiring a dedicated new output directory and refusing to reuse an existing directory.
+  - Defines the v0.4 JSON Schema contract, requires `key_inventory.separate_commission_required`, and constrains classification/blob-field presence. The schema does not prove blob/path provenance, path uniqueness, count arithmetic, or classification truth.
+  - Explicitly distinguishes the pinned scanner execution from execution of the specified old/new/target inventory procedure; the latter and concrete report-schema validation remain NOT EXECUTED.
   - Keeps arbitrary-snapshot key-level extraction/comparison NOT IMPLEMENTED and outside the current Commission.
 - **TEC-04 v0.3**
   - Records the exact Execution Verification SHA, environment, clean checkout state, three commands, exit codes, observed counts and transcript publication references.
@@ -36,8 +38,8 @@ The four Workstream A deliverables are maintained as follows:
 - **Technical Issue Register v0.3**
   - Closes TEC-I-007 only for the previously missing execution-evidence gap.
   - Keeps TEC-I-005 (key-level tooling), TEC-I-001 (actual file-inventory procedure execution), and TEC-I-004 (runtime/UI evidence) open or pending as stated.
-- **Workstream A Execution Summary v0.3**
-  - Synchronizes the above evidence and outstanding limitations.
+- **Workstream A Execution Summary v0.4**
+  - Synchronizes the current TEC-02 v0.4 procedure boundary, schema limitations, execution gap, pinned TEC-04 evidence, and outstanding issues.
 
 ## 3. Pinned Execution Verification results
 
@@ -72,15 +74,15 @@ The execution record reports no tracked file changes and a clean working tree be
 - No translation or terminology production.
 - No game integration, runtime/UI test, release, publication or distribution.
 - No residual-risk acceptance.
-- No merge action or PR status change.
+- No merge action.
 - No implementation of key-level TEC-02.
 
 ## 6. Required next actions
 
-1. Project Owner to review the synchronized four deliverables and decide whether the documentation-only partial response is acceptable.
+1. Project Owner review of the bounded documentation changes is recorded as APPROVED WITH LIMITATIONS; final Workstream A acceptance remains pending.
 2. If full TEC-02 closure is required, issue a separate Commission for read-only arbitrary-Git-tree key extraction, source/target comparison, schema validation and regression tests.
 3. Execute the specified file-level inventory procedure with approved immutable old-source, new-source and target snapshots; validate a concrete report instance.
 4. Obtain separate evidence for CI and, if required, game/parser-runtime and UI/in-game validation.
 5. Reassess the affected ORA criteria only after the relevant evidence is complete.
 
-**Workstream A is not fully validated or ready for final acceptance.** The pinned three-command Execution Verification is now documented, but it does not close TEC-02 file-level procedure execution, TEC-02 key-level automation, runtime/UI validation, or CI evidence. All four deliverables remain DRAFT pending Project Owner review.
+**Workstream A is not fully validated or ready for final acceptance.** The bounded documentation changes have received Project Owner approval with limitations, but the pinned three-command Execution Verification does not close TEC-02 file-level procedure execution, TEC-02 key-level automation, runtime/UI validation, or CI evidence. All four deliverables remain DRAFT pending completion of the outstanding evidence and a separate final acceptance decision.
