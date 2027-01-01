@@ -1,18 +1,21 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.4
-- **Status:** DRAFT — SYNCHRONIZED WITH TEC-02 v0.4; FINAL WORKSTREAM ACCEPTANCE PENDING
+- **Version:** 0.5
+- **Status:** DRAFT — POST-MERGE SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Initial repository baseline:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
+- **Post-merge main commit:** `39556907c11b8df057a6133ae1cac66ecd7e891e`
 - **Pinned source baseline:** `f00d85d3c54c3f138d0034020319c7b53dc58815`
 - **Execution Verification SHA:** `81cf1c005be87372d7b39770c54dc9d650b5ad69`
 
 ## 1. Branch and scope
 
-- Branch: `corrective/workstream-a-technical-readiness`
-- PR: #18 — Open, Unmerged; live Draft/Ready state is tracked by GitHub PR metadata
+- Historical execution branch: `corrective/workstream-a-technical-readiness`
+- PR: #18 — CLOSED / MERGED (Squash and merge)
+- Merge commit: `39556907c11b8df057a6133ae1cac66ecd7e891e`
+- Post-merge verification: `main` points to the merge commit; all four expected Workstream A deliverables were fetched from `main` and matched the reviewed scope.
 - Execution Verification checkout: exact SHA `81cf1c005be87372d7b39770c54dc9d650b5ad69`
 - Execution working tree: reported clean before and after tests
 - Python: `3.14.2`
@@ -38,8 +41,8 @@ The four Workstream A deliverables are maintained as follows:
 - **Technical Issue Register v0.3**
   - Closes TEC-I-007 only for the previously missing execution-evidence gap.
   - Keeps TEC-I-005 (key-level tooling), TEC-I-001 (actual file-inventory procedure execution), and TEC-I-004 (runtime/UI evidence) open or pending as stated.
-- **Workstream A Execution Summary v0.4**
-  - Synchronizes the current TEC-02 v0.4 procedure boundary, schema limitations, execution gap, pinned TEC-04 evidence, and outstanding issues.
+- **Workstream A Execution Summary v0.5**
+  - Corrects the stale PR #18 lifecycle, records the Squash merge commit and post-merge file verification, and preserves the historical evidence boundaries and outstanding issues.
 
 ## 3. Pinned Execution Verification results
 
@@ -74,15 +77,54 @@ The execution record reports no tracked file changes and a clean working tree be
 - No translation or terminology production.
 - No game integration, runtime/UI test, release, publication or distribution.
 - No residual-risk acceptance.
-- No merge action.
+- PR #18 was merged only after explicit Project Owner authorization; the merge did not expand the technical execution scope.
 - No implementation of key-level TEC-02.
 
 ## 6. Required next actions
 
-1. Project Owner review of the bounded documentation changes is recorded as APPROVED WITH LIMITATIONS; final Workstream A acceptance remains pending.
+1. The bounded PR #18 documentation changes were approved with limitations at the reviewed earlier SHA and subsequently merged under explicit Project Owner authorization. This does not constitute final Workstream A acceptance.
 2. If full TEC-02 closure is required, issue a separate Commission for read-only arbitrary-Git-tree key extraction, source/target comparison, schema validation and regression tests.
 3. Execute the specified file-level inventory procedure with approved immutable old-source, new-source and target snapshots; validate a concrete report instance.
 4. Obtain separate evidence for CI and, if required, game/parser-runtime and UI/in-game validation.
 5. Reassess the affected ORA criteria only after the relevant evidence is complete.
 
 **Workstream A is not fully validated or ready for final acceptance.** The bounded documentation changes have received Project Owner approval with limitations, but the pinned three-command Execution Verification does not close TEC-02 file-level procedure execution, TEC-02 key-level automation, runtime/UI validation, or CI evidence. All four deliverables remain DRAFT pending completion of the outstanding evidence and a separate final acceptance decision.
+
+
+## 7. Post-Merge Verification — 2027-01-01
+
+PR #18 was merged into `main` by **Squash and merge** after explicit Project Owner authorization.
+
+| Item | Verified state |
+|---|---|
+| PR | #18 — CLOSED / MERGED |
+| Merge method | Squash and merge |
+| Merge commit | `39556907c11b8df057a6133ae1cac66ecd7e891e` |
+| Main branch | Points to the merge commit at the time of post-merge verification |
+| Expected deliverables | All four Workstream A files present on `main` |
+| Scope integrity | No localization `.yml`, source, fixtures, scripts, tests, manifest or historical evidence changed by the merge |
+| Test execution during merge / post-merge verification | None |
+| CI at merge commit | NOT VERIFIED |
+
+The four files fetched from `main` matched the expected Workstream A deliverables:
+
+1. TEC-02 Source Migration and Key Drift Procedure v0.4 — DRAFT.
+2. TEC-04 Regression Verification Report v0.3 — DRAFT.
+3. Technical Issue Register v0.3 — DRAFT.
+4. Workstream A Execution Summary v0.4 as merged — DRAFT; this v0.5 revision corrects its post-merge lifecycle record.
+
+The historical Execution Verification remains tied to `81cf1c005be87372d7b39770c54dc9d650b5ad69`. It is not reattributed to the merge commit. The post-merge file verification establishes repository state and expected-file presence only; it is not a test run, CI result, runtime verification, or criterion PASS.
+
+## 8. Current post-merge disposition and next work
+
+- PR #18 is merged; its historical review, comments, commit identities and test transcripts remain unchanged.
+- Workstream A remains OPEN for final acceptance.
+- TEC-02 file-level inventory execution and concrete report validation remain pending.
+- TEC-02 key-level tooling remains NOT IMPLEMENTED and requires a separately approved Commission.
+- TEC-04 CI, parser/runtime and UI/in-game evidence remain NOT VERIFIED / NOT ESTABLISHED.
+- Three proposed follow-on Commissions are prepared separately as DRAFT — PENDING PROJECT OWNER APPROVAL:
+  - A1 — TEC-02 File-level Inventory Execution.
+  - A2 — TEC-02 Key-level Inventory and Drift Tooling.
+  - A3 — TEC-04 CI, Parser/Runtime and UI Verification.
+- No A1/A2/A3 execution is authorized by the preparation of those draft documents. No file inventory commands are run and no new executable code or tests are implemented under this documentation correction.
+- Final Workstream A acceptance and all ORA criterion dispositions remain reserved to the Project Owner.
