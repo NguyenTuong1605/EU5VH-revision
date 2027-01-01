@@ -1,70 +1,67 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.2
-- **Status:** DRAFT — CORRECTION PASS DOCUMENTATION UPDATED; VALIDATION INCOMPLETE
+- **Version:** 0.3
+- **Status:** DRAFT — PINNED EXECUTION EVIDENCE PUBLISHED; TEC-02 AND RUNTIME/CI GAPS REMAIN
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Initial repository baseline:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
 - **Pinned source baseline:** `f00d85d3c54c3f138d0034020319c7b53dc58815`
-- **Correction-pass commit range:** six documentation-only commits after the initial PR head; see PR #18 latest head SHA for repository state (not a tested SHA).
+- **Execution Verification SHA:** `81cf1c005be87372d7b39770c54dc9d650b5ad69`
 
 ## 1. Branch and scope
 
 - Branch: `corrective/workstream-a-technical-readiness`
-- PR: #18 — open, draft, unmerged at the time of correction-pass review
-- Starting HEAD: `c12baa60077855689ad67728845da2d3826fe4b6`
-- Starting base: `edc8de61c1ee2120871a1442aed48a4c84aa814e`
-- Permitted scope: documentation-only correction to TEC-02/TEC-04 and associated Workstream A register/summary.
-- No local checkout or command-execution environment was available to this reviewer.
+- PR: #18 — Open, Draft, Unmerged at the time of this update
+- Execution Verification checkout: exact SHA `81cf1c005be87372d7b39770c54dc9d650b5ad69`
+- Execution working tree: reported clean before and after tests
+- Python: `3.14.2`
+- OS/kernel: `Linux 6.8.0-1073-azure x86_64`
+- Permitted scope: documentation-only synchronization of TEC-02/TEC-04 and the Workstream A issue register/summary.
+- No key-level implementation or scope expansion is authorized.
 
-## 2. Correction-pass changes
+## 2. Correction-pass documentation state
 
-The following existing deliverables were revised on the existing PR branch:
+The four Workstream A deliverables are maintained as follows:
 
-- `EU5VH-TEC-02-SOURCE-MIGRATION-AND-KEY-DRIFT-PROCEDURE.md` v0.2:
-  - adds exact Git commands for immutable commit/tree resolution and file-level inventory extraction;
-  - defines deterministic file/path/blob classifications;
-  - includes a JSON Schema report contract for file-level results;
-  - explicitly states that key-level arbitrary-snapshot extraction/comparison is not implemented by the existing pinned scanner;
-  - records that key-level automation requires a separate Commission before code is added.
-- `EU5VH-TEC-04-REGRESSION-VERIFICATION-REPORT.md` v0.2:
-  - separates original submitted test claims from current verification;
-  - records the missing SHA for the original claimed post-documentation rerun;
-  - states that post-correction tests were not run and their SHA is NOT VERIFIED.
-- `EU5VH-TEC-ISSUE-REGISTER-001.md` v0.2:
-  - records the open key-level tooling gap, missing historical rerun SHA, and need for a fresh local execution.
-- `EU5VH-WA-EXECUTION-SUMMARY.md` v0.2:
-  - records the correction-pass boundaries and non-acceptance status.
+- **TEC-02 v0.3**
+  - Specifies reproducible Git commands for immutable source/target file inventory extraction.
+  - Defines deterministic file/path/blob classifications and a JSON Schema report contract.
+  - Explicitly distinguishes the pinned scanner execution from execution of the specified old/new/target inventory procedure.
+  - Keeps arbitrary-snapshot key-level extraction/comparison NOT IMPLEMENTED and outside the current Commission.
+- **TEC-04 v0.3**
+  - Records the exact Execution Verification SHA, environment, clean checkout state, three commands, exit codes, observed counts and transcript publication references.
+  - Distinguishes the correction suite, corpus validation and pinned scanner as separate evidence layers.
+  - Records the historical unpinned rerun as not independently verifiable without confusing it with the later pinned run.
+- **Technical Issue Register v0.3**
+  - Closes TEC-I-007 only for the previously missing execution-evidence gap.
+  - Keeps TEC-I-005 (key-level tooling), TEC-I-001 (actual file-inventory procedure execution), and TEC-I-004 (runtime/UI evidence) open or pending as stated.
+- **Workstream A Execution Summary v0.3**
+  - Synchronizes the above evidence and outstanding limitations.
 
-No new executable code, scripts, tests, fixtures, source files, manifest changes or localization changes were added.
+## 3. Pinned Execution Verification results
 
-## 3. Test evidence status
+All three commands were reported executed at exact HEAD `81cf1c005be87372d7b39770c54dc9d650b5ad69` in a clean detached checkout. The complete stdout/stderr record was published in nine consecutive PR comments, from `8274314962` through `8274318268`. No tests were rerun during publication.
 
-The original PR #18 submission reported the following commands against initial baseline `edc8de61c1ee2120871a1442aed48a4c84aa814e`:
+| Verification layer | Command | Result | Exit code |
+|---|---|---|---:|
+| Correction suite | `python3 tests/test_correction_pass.py --json-out /tmp/eu5vh-correction-pass-negative-results.json` | 53/53 PASS | 0 |
+| Corpus validation | `python3 tests/validate_corpus_v0_2.py` | PASS; 49 fixtures, 41 executable, 8 evidence-only; 21/21 baseline objects unchanged | 0 |
+| Pinned source scanner | `python3 tests/scan_grammar_evidence_v0_1.py` | PASS; 584/584 paths, sizes and blob identities verified | 0 |
 
-| Command | Original reported result | Current correction-pass result |
+The execution record reports no tracked file changes and a clean working tree before and after tests. Temporary transcript files and JSON output remained in `/tmp` and were not committed.
+
+## 4. Criterion evidence assessment
+
+| Criterion / layer | Current evidence state | Limitation / disposition |
 |---|---|---|
-| `python3 tests/test_correction_pass.py --json-out tests/correction_pass_negative_results.json` | 53/53 PASS, exit 0 | NOT RUN by this reviewer |
-| `python3 tests/validate_corpus_v0_2.py` | PASS, exit 0 | NOT RUN by this reviewer |
-| `python3 tests/scan_grammar_evidence_v0_1.py` | 584/584 source files verified, exit 0 | NOT RUN by this reviewer |
-
-The original PR description claims a second run after its documentation changes but does not identify the exact tested SHA. That claim is not independently verifiable as a commit-pinned result.
-
-**Post-correction tested SHA: NOT AVAILABLE — tests not run.**
-
-The GitHub connector was used to inspect and update repository files; it did not execute the repository's Python commands. CI status/workflow evidence must be checked separately and must not be described as PASS without actual check results.
-
-## 4. Criterion assessment
-
-| Criterion | Evidence state | Review recommendation |
-|---|---|---|
-| TEC-02 — file-level inventory procedure | Procedure and schema specified; commands not executed in this correction pass | PARTIAL — do not recommend full PASS |
-| TEC-02 — key-level source/target drift | Existing scanner lacks required capability; no new code authorized | OPEN — separate Commission required |
-| TEC-04 — original regression run | Historical run claims recorded at initial SHA | Historical evidence only |
-| TEC-04 — post-documentation/post-correction rerun | Exact SHA absent / no current execution | OPEN — execution required |
-
-These are technical review recommendations, not Project Owner approval, criterion disposition, or ORA status changes.
+| TEC-02 — file-level inventory procedure | Procedure and schema specified | The old/new/target inventory commands and concrete report-schema validation were not part of the three-command Execution Verification; execution remains pending |
+| TEC-02 — key-level source/target drift | Not implemented or validated | OPEN — separate Commission required |
+| TEC-04 — correction suite | Pinned execution reported PASS at exact SHA | 53/53 tests; does not establish game runtime correctness |
+| TEC-04 — corpus validation | Pinned execution reported PASS | 49 fixtures; corpus validator reports TOOL_BEHAVIOR_TEST: NOT_RUN |
+| TEC-04 — source scanner | Pinned manifest verification reported PASS | 584/584 source identities; lexical survey only, not parser/runtime conformance |
+| Runtime/parser/UI | No evidence | OPEN / NOT TESTED |
+| GitHub CI | No verified status/workflow evidence recorded here | NOT VERIFIED; inspect separately |
 
 ## 5. Explicit exclusions honored
 
@@ -75,13 +72,15 @@ These are technical review recommendations, not Project Owner approval, criterio
 - No translation or terminology production.
 - No game integration, runtime/UI test, release, publication or distribution.
 - No residual-risk acceptance.
-- No merge action.
+- No merge action or PR status change.
+- No implementation of key-level TEC-02.
 
 ## 6. Required next actions
 
-1. Project Owner to review the four revised deliverables and decide whether the documentation-only partial response is acceptable as an interim record.
-2. Commission a separate read-only key inventory/comparison utility and tests if full key-level TEC-02 closure is required.
-3. Run the three existing validation commands in a real checkout after the final correction-pass commit; record the exact SHA, clean/dirty state, environment, exit codes and outputs.
-4. Reassess TEC-02 and TEC-04 only after their respective evidence gaps are addressed.
+1. Project Owner to review the synchronized four deliverables and decide whether the documentation-only partial response is acceptable.
+2. If full TEC-02 closure is required, issue a separate Commission for read-only arbitrary-Git-tree key extraction, source/target comparison, schema validation and regression tests.
+3. Execute the specified file-level inventory procedure with approved immutable old-source, new-source and target snapshots; validate a concrete report instance.
+4. Obtain separate evidence for CI and, if required, game/parser-runtime and UI/in-game validation.
+5. Reassess the affected ORA criteria only after the relevant evidence is complete.
 
-**Workstream A is not fully validated.** This correction pass improves the documentary reproducibility of file-level inventory comparison and makes the remaining key-level and execution gaps explicit. It does not close TEC-02 or establish a fresh TEC-04 pass.
+**Workstream A is not fully validated or ready for final acceptance.** The pinned three-command Execution Verification is now documented, but it does not close TEC-02 file-level procedure execution, TEC-02 key-level automation, runtime/UI validation, or CI evidence. All four deliverables remain DRAFT pending Project Owner review.
