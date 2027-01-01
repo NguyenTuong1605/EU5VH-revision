@@ -10,4 +10,4 @@
 | 1 | Subcontinent | Tiểu lục địa | Approved | 2027-01-01 |
 | 1 | Continent | Lục địa | Approved | 2027-01-01 |
 
-Phạm vi: tên khái niệm game. Lời văn kể chuyện được dùng "đất nước", "nước", "khu vực" theo nghĩa thông thường (cách áp dụng cho "khu vực" đang chờ Project Owner xác nhận).
+Phạm vi: tên khái niệm game. Lời văn kể chuyện được dùng "đất nước", "nước", "khu vực" theo nghĩa thông thường (Project Owner xác nhận ngày 2027-01-01, gồm cả "khu vực").
