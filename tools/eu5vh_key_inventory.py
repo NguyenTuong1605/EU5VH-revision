@@ -156,7 +156,7 @@ def parse_localization(data: bytes, path: str) -> tuple[list[dict[str, Any]], di
         occurrence_counts[key] += 1
         ordinal = occurrence_counts[key]
         value_digest = hashlib.sha256(raw_value.encode("utf-8")).hexdigest()
-        identity_source = "\\0".join([path, str(start_index + 1), str(index + 1), key, marker or "", str(ordinal), value_digest])
+        identity_source = "\0".join([path, str(start_index + 1), str(index + 1), key, marker or "", str(ordinal), value_digest])
         occurrence_id = hashlib.sha256(identity_source.encode("utf-8")).hexdigest()
         records.append({
             "occurrence_id": occurrence_id,
@@ -180,7 +180,7 @@ def build_inventory(repo: Path, repo_url: str, commit: str, root: str) -> dict[s
     for entry in entries:
         records, stats = parse_localization(entry["content"], entry["path"])
         for record in records:
-            identity_source = "\\0".join([commit_sha, tree_sha, entry["blob_sha"], entry["path"], str(record["start_line"]), str(record["end_line"]), record["key"], record["version_marker"] or "", str(record["occurrence"]), record["value_sha256"]])
+            identity_source = "\0".join([commit_sha, tree_sha, entry["blob_sha"], entry["path"], str(record["start_line"]), str(record["end_line"]), record["key"], record["version_marker"] or "", str(record["occurrence"]), record["value_sha256"]])
             record["occurrence_id"] = hashlib.sha256(identity_source.encode("utf-8")).hexdigest()
         files.append({
             "path": entry["path"],
@@ -333,7 +333,8 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
             if before["value_sha256"] != after["value_sha256"]:
                 source_value_changed.append({"path": source_path, "key": key, "occurrence": ordinal + 1, "old_value_sha256": before["value_sha256"], "new_value_sha256": after["value_sha256"]})
 
-    target_file_missing, target_file_extra = [], sorted(target_paths - mapped_targets)\n    target_missing, target_extra, target_marker_mismatch = [], [], []
+    target_file_missing, target_file_extra = [], sorted(target_paths - mapped_targets)
+    target_missing, target_extra, target_marker_mismatch = [], [], []
     for source_path, target_path in sorted(path_map.items()):
         source_file = new_files.get(source_path)
         target_file = next((item for item in target["files"] if item["path"] == target_path), None)
