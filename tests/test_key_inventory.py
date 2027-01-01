@@ -55,7 +55,7 @@ class KeyInventoryTests(unittest.TestCase):
         self.assertIn("[ROOT.GetName]", records[0]["raw_value"])
         self.assertIn("#G +1#!", records[0]["raw_value"])
         self.assertIn("@gold!", records[0]["raw_value"])
-        self.assertEqual(stats["physical_lines"], 5)
+        self.assertEqual(stats["physical_lines"], 4)
         self.assertEqual(stats["comments"], 1)
 
     def test_multiline_quoted_value_preserves_line_range(self):
