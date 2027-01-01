@@ -1,0 +1,3 @@
+scope,file_path,line_number,issue_type,key_candidate,raw_line,detail
+VI,events/DHE/flavor_fra_l_english.yml,106,malformed_unquoted_value,flavor_fra.14.title," flavor_fra.14.title: Mạng lưới của ""[target_character.GetNameWithNoTooltip]"" # Charles-François de Broglie",Key declaration value does not begin with a double quote; line was not counted as a valid entry.
+VI,events/DHE/flavor_fra_l_english.yml,113,malformed_unquoted_value,flavor_fra.15.title," flavor_fra.15.title: Sự nổi lên của ""[target_character.GetNameWithNoTooltip]"" # André-Hercule de Fleury",Key declaration value does not begin with a double quote; line was not counted as a valid entry.

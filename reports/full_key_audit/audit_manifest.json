@@ -1,21 +1,48 @@
 {
+  "audit_id": "EU5VH-AUDIT-CORRECTION-001",
   "repository": "NguyenTuong1605/EU5VH-revision",
-  "base_commit": "576b48bda660036453a518524054caaa74c581a8",
-  "branch": "audit/full-repository-audit-v1.4.10",
-  "audit_timestamp": "2027-01-01T00:20:50.015857",
-  "source_directory": "D:\\EU5VH\\EU5VH-revision\\source",
-  "target_directory": "D:\\EU5VH\\EU5VH-revision\\Europa Universalis V Viet hoa",
-  "tool_version": "1.0",
-  "parser": "Custom Paradox Localization Parser",
+  "base_commit": "f69fceed3a027a1ce13df3a7ca60b3e3963a27ba",
+  "branch": "audit/full-repository-audit-correction-1",
+  "parent_audit_branch": "audit/full-repository-audit-v1.4.10",
+  "parent_audit_commit": "f69fceed3a027a1ce13df3a7ca60b3e3963a27ba",
+  "generated_at": "2027-01-01T02:36:25.664112+00:00",
+  "tool_version": "2.0-corrected",
+  "parser": "LocalizationParser (R-01 corrected line-oriented parser)",
+  "identity_model": "composite(relative_posix_file_path, exact_key) + occurrence_index (R-02)",
+  "corrections_applied": [
+    "R-01",
+    "R-02",
+    "R-03",
+    "R-04"
+  ],
+  "inputs": {
+    "source_root": "source",
+    "target_root": "Europa Universalis V Viet hoa",
+    "source_inventory_digest_sha256": "2924fa984f53e06ef05784c61d074f4f9a258f838e9ac802ba5e9818c8d8b594",
+    "target_inventory_digest_sha256": "d8dad92ed055520c3a91ba2796e95bd2f23f206197fecf9b576df3706986f4f9",
+    "source_files": 584,
+    "target_files": 518
+  },
   "configuration": {
-    "threshold_rename": 0.7,
-    "technical_categories": [
-      "scope_variable",
-      "format_tag",
-      "icon",
-      "escaped_quote",
-      "newline",
-      "dollar_placeholder"
+    "source_grammar_evidence_expected_entries": 253404,
+    "rename_score_threshold": 0.65,
+    "rename_score_formula": "0.70*name_similarity + 0.20*value_similarity + 0.10*file_score",
+    "rename_similarity": "lowercase character-trigram Jaccard",
+    "rename_candidate_domain": [
+      "same-file key trigram Jaccard >= 0.5",
+      "cross-file exact raw value equality",
+      "cross-file lowercase key equality"
+    ],
+    "technical_token_types": [
+      "SCOPE_VARIABLE",
+      "DOLLAR_PLACEHOLDER",
+      "FORMAT_TAG",
+      "FORMAT_TAG_CLOSE",
+      "FORMAT_DIRECTIVE",
+      "ICON",
+      "ESCAPED_QUOTE",
+      "NEWLINE",
+      "BRACKET_STRUCTURE"
     ]
   },
   "file_counts": {
@@ -25,30 +52,152 @@
     "files_source_only": 67,
     "files_vi_only": 1
   },
-  "key_counts": {
-    "total_source_keys": 31183,
-    "total_vi_keys": 30455,
-    "matched_keys": 30414,
-    "matched_unchanged": 24186,
-    "matched_source_changed": 6228,
-    "source_only_keys": 769,
-    "vi_only_keys": 41
+  "source_manifest_verification": {
+    "manifest_path": "documentation/technical-integrity/EU5_V1.4.10_SOURCE_MANIFEST.json",
+    "available": true,
+    "manifest_id": "EU5VH-SOURCE-MANIFEST-001",
+    "file_count_matches": true,
+    "path_set_matches": true,
+    "git_blob_matches": 584,
+    "git_blob_mismatches": 0,
+    "expected_total_lf_bytes": 22075727,
+    "observed_total_lf_bytes": 22075727,
+    "all_match": true,
+    "line_ending_normalization": "CRLF normalized to LF to match Git blob content"
+  },
+  "parsing": {
+    "source": {
+      "files": 584,
+      "valid_entries": 253404,
+      "parse_issues": 0,
+      "files_with_parse_issues": 0,
+      "issue_types": {},
+      "entries_with_unescaped_inner_quotes": 15,
+      "entries_with_trailing_comment": 10705,
+      "files_with_utf8_bom": 584,
+      "line_ending_counts": {
+        "CRLF": 584
+      }
+    },
+    "target": {
+      "files": 518,
+      "valid_entries": 220968,
+      "parse_issues": 2,
+      "files_with_parse_issues": 1,
+      "issue_types": {
+        "malformed_unquoted_value": 2
+      },
+      "entries_with_unescaped_inner_quotes": 305,
+      "entries_with_trailing_comment": 7243,
+      "files_with_utf8_bom": 518,
+      "line_ending_counts": {
+        "CRLF": 518
+      }
+    },
+    "excluded_malformed_target_declarations": 2,
+    "sensitivity_note": "Malformed unquoted target declarations are excluded from valid entries; treating the 2 observed lines as raw entries would move 2 rows from missing to matched changed, which is not applied."
+  },
+  "identity_reconciliation": {
+    "source_occurrences": 253404,
+    "target_occurrences": 220968,
+    "source_composite_groups": 253404,
+    "target_composite_groups": 220968,
+    "matched_composite_groups": 218459,
+    "matched_occurrence_pairs": 218459,
+    "matched_unchanged_occurrences": 105359,
+    "matched_source_changed_occurrences": 113100,
+    "matched_unchanged_composite_groups": 105359,
+    "matched_source_changed_composite_groups": 113100,
+    "source_only_composite_groups": 34945,
+    "target_only_composite_groups": 2509,
+    "source_only_occurrences": 34945,
+    "target_only_occurrences": 2509,
+    "source_excess_occurrences_in_matched_composites": 0,
+    "target_excess_occurrences_in_matched_composites": 0,
+    "partial_count_mismatch_composites": 0,
+    "source_within_file_duplicate_groups": 0,
+    "source_within_file_duplicate_extra_occurrences": 0,
+    "target_within_file_duplicate_groups": 0,
+    "target_within_file_duplicate_extra_occurrences": 0,
+    "source_cross_file_key_reuse": 0,
+    "target_cross_file_key_reuse": 0,
+    "cross_file_same_key_file_move_candidates": 174
   },
   "classification_totals": {
-    "matched_unchanged": 24186,
-    "matched_source_changed": 6228,
-    "source_only": 769,
-    "vi_only": 41,
-    "potential_renames": 0
+    "matched_unchanged_occurrences": 105359,
+    "matched_source_changed_occurrences": 113100,
+    "source_only_composite_occurrences": 34945,
+    "vi_only_composite_occurrences": 2509,
+    "missing_rows_total": 34945,
+    "extra_rows_total": 2509,
+    "potential_renames": 353,
+    "same_key_cross_file_relationships": 174,
+    "parse_issues": 2,
+    "duplicate_analysis_rows": 0
   },
-  "technical_mismatch_totals": {
-    "SCOPE_VARIABLE": 45,
-    "NEWLINE": 14,
-    "DOLLAR_PLACEHOLDER": 15,
-    "ESCAPED_QUOTE": 1,
-    "FORMAT_TAG": 2
+  "technical_token_review": {
+    "finding_rows_total": 4853,
+    "entries_with_findings": 4116,
+    "missing_extra_rows": 4805,
+    "order_only_rows": 48,
+    "by_category": {
+      "BRACKET_STRUCTURE": 5,
+      "DOLLAR_PLACEHOLDER": 835,
+      "ESCAPED_QUOTE": 3,
+      "FORMAT_DIRECTIVE": 1,
+      "FORMAT_TAG": 358,
+      "FORMAT_TAG_CLOSE": 315,
+      "ICON": 53,
+      "NEWLINE": 250,
+      "SCOPE_VARIABLE": 3033
+    },
+    "by_difference_type": {
+      "EXTRA_IN_TARGET": 408,
+      "MISSING_AND_EXTRA_IN_TARGET": 2197,
+      "MISSING_IN_TARGET": 2195,
+      "ORDER_DIFFERENCE": 48,
+      "STRUCTURE_DIFFERENCE": 5
+    },
+    "by_severity": {
+      "HIGH": 4502,
+      "INFO": 48,
+      "MEDIUM": 303
+    },
+    "note": "Exact token multiset/order differences are review findings, not automatic translation defects; source drift and language order may explain differences."
+  },
+  "rename_replacement_candidates": {
+    "candidate_rows": 353,
+    "unique_best_rows": 351,
+    "tied_best_rows": 2,
+    "confidence_counts": {
+      "HIGH": 26,
+      "LOW": 248,
+      "MEDIUM": 79
+    },
+    "score_threshold": 0.65,
+    "manual_verification_required": "YES for all rows"
+  },
+  "cross_file_key_relationships": {
+    "same_key_file_move_candidates": 174
+  },
+  "parse_issues": {
+    "source_rows": 0,
+    "target_rows": 2,
+    "total_rows": 2
+  },
+  "report_data_rows": {
+    "01_FILE_CLASSIFICATION.csv": 585,
+    "02_MISSING_KEYS.csv": 34945,
+    "03_EXTRA_KEYS.csv": 2509,
+    "04_RENAMED_REPLACED_CANDIDATES.csv": 353,
+    "05_TECHNICAL_MISMATCHES.csv": 4853,
+    "06_MANUAL_REVIEW_QUEUE.csv": 5382,
+    "09_CROSS_FILE_KEY_RELATIONSHIPS.csv": 174,
+    "10_DUPLICATE_ANALYSIS.csv": 0,
+    "11_PARSE_ISSUES.csv": 2
   },
   "output_files": [
+    "00_EXECUTIVE_SUMMARY.md",
     "01_FILE_CLASSIFICATION.csv",
     "02_MISSING_KEYS.csv",
     "03_EXTRA_KEYS.csv",
@@ -56,14 +205,45 @@
     "05_TECHNICAL_MISMATCHES.csv",
     "06_MANUAL_REVIEW_QUEUE.csv",
     "07_SYNC_RECOMMENDATIONS.md",
+    "08_PARSER_AND_METHOD_LIMITATIONS.md",
+    "09_CROSS_FILE_KEY_RELATIONSHIPS.csv",
+    "10_DUPLICATE_ANALYSIS.csv",
+    "11_PARSE_ISSUES.csv",
     "audit_manifest.json"
   ],
+  "consistency_checks": {
+    "source_entries_match_grammar_evidence": true,
+    "source_file_arithmetic": true,
+    "source_occurrence_reconciliation": true,
+    "target_occurrence_reconciliation": true,
+    "matched_pair_split": true,
+    "missing_rows_match_reconciliation": true,
+    "extra_rows_match_reconciliation": true,
+    "source_within_file_duplicates_zero_as_grammar_evidence": true,
+    "source_cross_file_key_reuse_zero_as_grammar_evidence": true,
+    "rename_candidates_manual_verification_flagged": true,
+    "rename_candidates_from_unmatched_sets": true,
+    "cross_file_rows_are_different_paths": true,
+    "parse_issue_rows_match_parser_issues": true,
+    "technical_category_counts_sum_to_total": true,
+    "technical_rows_exclude_unchanged_pairs": true,
+    "source_manifest_all_match": true
+  },
   "known_limitations": [
-    "Parser may not capture all Paradox localization syntax edge cases",
-    "Rename detection uses simple string similarity; may miss complex renames",
-    "Technical integrity checks use regex patterns; may not capture nested structures perfectly",
-    "Vietnamese localization is v1.2.4 vs source v1.4.10; version gap affects all comparisons",
-    "No game parser validation - technical checks are syntactic only"
+    "Lexical/structural audit only; no EU5 runtime parser or in-game validation.",
+    "Malformed target declarations are reported and excluded from valid entries; sensitivity noted.",
+    "Unescaped internal quotes handled by line-ending-quote heuristic; runtime acceptance unverified.",
+    "Version gap v1.2.4 vs v1.4.10 affects value and token comparisons.",
+    "Token comparison is exact-identity lexical; not all differences are translation defects.",
+    "Rename detection is heuristic and limited to documented candidate domain; all candidates require manual verification.",
+    "Cross-file same-key relationships are candidates, not confirmed file moves.",
+    "Duplicates are preserved; no global key uniqueness assumption."
   ],
-  "audit_status": "COMPLETED"
+  "audit_status": "CORRECTED_AUDIT_COMPLETED_WITH_LIMITATIONS",
+  "corrections_summary": {
+    "R-01": "Corrected parser handles indented entries, key syntax, quoted strings/escaped and observed unescaped internal quotes, comments, headers; malformed/unsupported reported separately.",
+    "R-02": "Composite identity (file_path + key) with occurrence_index; every occurrence preserved; within-file duplicates and cross-file reuse/file moves reported separately.",
+    "R-03": "Full reconciliation recalculated; token differences compared by type, exact identity, multiset and order with review-only classification for differences.",
+    "R-04": "Rename/replacement candidates rerun on corrected unmatched sets with evidence, confidence and manual verification flag."
+  }
 }

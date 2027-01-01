@@ -1,48 +1,66 @@
-# EU5VH Synchronization Recommendations
+# EU5VH Synchronization Recommendations (Corrected Audit)
 
-**Audit Date:** 2027-01-01T00:20:50.015697
-**Source Baseline:** English v1.4.10 (D:\EU5VH\EU5VH-revision\source)
-**Target:** Vietnamese v1.2.4 (D:\EU5VH\EU5VH-revision\Europa Universalis V Viet hoa)
-**Commit:** 576b48bda660036453a518524054caaa74c581a8
+**Generated (UTC):** 2027-01-01T02:36:25.664112+00:00
+**Source baseline:** `source/` English v1.4.10
+**Target:** `Europa Universalis V Viet hoa/` legacy Vietnamese v1.2.4
+**Correction scope:** R-01 parser, R-02 composite identity, R-03 full re-audit,
+R-04 rename/replacement candidates
+**Base commit:** `f69fceed3a027a1ce13df3a7ca60b3e3963a27ba`
 
-## Summary
+## Corrected Summary
 
-- Source files: 584
-- Vietnamese files: 518
-- Total source keys: 31183
-- Total Vietnamese keys: 30455
-- Matched keys: 30414
-- Source-only (missing): 769
-- Vietnamese-only (extra): 41
-- Technical mismatches: 77
-- Potential renames: 0
+- Source files: 584 | Vietnamese files: 518
+- Source valid entries: 253,404
+- Vietnamese valid entries: 220,968
+- Matched composite pairs: 218,459
+- Matched unchanged: 105,359
+- Matched source changed: 113,100
+- Missing from Vietnamese (source-only occurrences): 34,945
+- Extra in Vietnamese (target-only occurrences): 2,509
+- Technical token review findings: 4,853
+- Rename/replacement candidates: 353
+- Same-key cross-file move candidates: 174
+- Malformed target declarations: 2
+- Duplicates: source within-file 0,
+  target within-file 0,
+  source cross-file reuse 0,
+  target cross-file reuse 0
 
 ## Recommendations by Category
 
-### 1. Safe Candidates for Synchronization
-Keys that exist in both with identical source values (24186 keys). These can be safely synchronized as the Vietnamese translation already matches the source.
+### 1. Matched Unchanged
+Exact raw values are equal for 105,359 occurrence pairs.
+This is a reconciliation fact only; it does not approve release or semantic
+quality.
 
-### 2. Candidates Requiring Manual Semantic Review
-Keys with source value changes (6228 keys). The English source has changed since the Vietnamese translation was made. Each requires manual review to determine if the Vietnamese translation needs updating.
+### 2. Matched Source Changed
+113,100 matched composite keys have differing raw
+source/target values. Review against v1.4.10 change semantics; do not overwrite
+translations automatically.
 
-### 3. Candidates Requiring Technical Correction
-Technical integrity mismatches (77 issues across 30414 matched keys). These must be corrected before or during synchronization to preserve game functionality.
-Categories:
-  - SCOPE_VARIABLE: 45
-  - DOLLAR_PLACEHOLDER: 15
-  - NEWLINE: 14
-  - FORMAT_TAG: 2
-  - ESCAPED_QUOTE: 1
+### 3. Technical Token Review
+4,853 token review findings across 4,116 entries.
+4,805 are missing/extra multiset differences;
+48 are order-only informational differences. These are
+not all translation defects; inspect `05_TECHNICAL_MISMATCHES.csv` and
+`06_MANUAL_REVIEW_QUEUE.csv`.
 
-### 4. Potentially Obsolete Entries
-Vietnamese-only keys (41 keys). These may be from an older version, renamed keys, or deleted content. Each requires investigation before removal.
+### 4. Source-Only (Needs Translation or File-Move Verification)
+34,945 source-only occurrences. Two target-side
+malformed declarations are flagged separately; 174 keys
+also appear in different target files and may be file-move candidates rather
+than missing translations.
 
-### 5. New Source Entries Requiring Translation
-Source-only keys (769 keys). These are new keys in v1.4.10 that have no Vietnamese translation. All require new translation work.
+### 5. Target-Only (Possible Obsolete / Relocated Entries)
+2,509 target-only occurrences; investigate
+provenance and cross-file relationships before removal.
 
-### 6. Entries That Must Not Be Automatically Modified
-- Keys with technical integrity mismatches (require manual fix)
-- Potential renames (require verification)
-- Vietnamese-only keys (require provenance analysis)
-- Any key with ambiguous evidence
+### 6. Rename / Replacement Candidates
+353 heuristic candidates; all require manual verification
+and none are approved renames. Tied-best rows: 2.
 
+### 7. Entries That Must Not Be Automatically Modified
+- Any key with technical findings, malformed declarations, rename candidates,
+  non-matching path relationships, duplicates, or ambiguous evidence.
+- Do not auto-synchronize, auto-rename, auto-delete, or overwrite duplicate
+  occurrences.
