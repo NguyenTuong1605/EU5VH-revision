@@ -1,7 +1,7 @@
-# EU5VH-GOV-001 — Controlled Migration Record
+# EU5VH-GOV-MIGRATION-001 — Controlled Migration Record
 
 - Record ID: EU5VH-GOV-MIGRATION-001
-- Version: 0.1
+- Version: 0.2
 - Status: DRAFT — Pending Review
 - Source artifact: EU5VH-GOV-001 — Repository Governance v0.1
 - Source path: documentation/governance/REPOSITORY_GOVERNANCE.md
@@ -9,6 +9,7 @@
 - Deletion commit on main: 654cbb779dfc84bcc2c5f155787244e84aa0b5cc
 - Successor proposal: EU5VH-ROP-001 v0.1
 - Commission: EU5VH-COMMISSION-GOV-002
+- Review Correction Commission: EU5VH-COMMISSION-GOV-003
 - Decision: EU5VH-DEC-GOV-002
 
 ## 1. Purpose
@@ -74,5 +75,5 @@ The former GOV-001 text remains historical evidence of the v0.1 approval. EU5VH-
 
 | Version | Date | Status | Change |
 |---|---|---|---|
-| 0.1 | 2027-01-01 | DRAFT — Pending Review | Initial provision-level migration record under EU5VH-COMMISSION-GOV-002. |
-| 0.1 (review correction pass) | 2027-01-01 | DRAFT — Pending Review | Clarified historical Project Owner decisions, separation-of-duties mapping, commission-dependent role allocation, and deferred glossary controls under EU5VH-COMMISSION-GOV-003. |
+| 0.1 | 2027-01-01 | DRAFT — Superseded Draft | Initial provision-level migration record under EU5VH-COMMISSION-GOV-002. |
+| 0.2 | 2027-01-01 | DRAFT — Pending Review | Project Owner Review Correction Pass: clarified historical decisions, separation-of-duties mapping, commission-dependent role allocation, and deferred glossary controls under EU5VH-COMMISSION-GOV-003. |
