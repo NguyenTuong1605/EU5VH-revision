@@ -30,6 +30,9 @@
 - Does not compare translated target values for semantic equivalence.
 - Refuses to overwrite output files.
 - Provides structural/semantic inventory checks and a report validation command.
+- Inventory file rows record `parse_status`, `parse_errors`, and `unresolved_records`.
+- Drift reports record explicit operator-supplied path-map provenance.
+- Report validation can be run with underlying inventories and then independently recomputes classification truth.
 
 ## 3. Added regression coverage
 
@@ -53,7 +56,7 @@ The new test module currently defines tests for:
 - Worktree before validation: clean.
 - Worktree after validation: clean after generated `__pycache__` directories were removed.
 - Python syntax compilation: PASS, exit code 0.
-- A2 unittest suite: PASS, 12 tests, 0 failures, 0 errors, exit code 0.
+- A2 unittest suite: PASS, 13 tests, 0 failures, 0 errors, exit code 0.
 - Historical correction suite: PASS, 53 tests, 0 failures, 0 errors, exit code 0.
 - Corpus validation: PASS, 49 fixtures, 41 executable, 8 evidence-only, exit code 0.
 - The corpus validator reports `TOOL_BEHAVIOR_TEST: NOT_RUN`; this is not an A2 test execution.
@@ -65,6 +68,7 @@ The new test module currently defines tests for:
 - Key case preservation and duplicate occurrence identity.
 - Cross-file duplicate preservation.
 - Existing-output overwrite refusal.
+- Semantic report-validator rejection of inconsistent counts, classification truth, and row shapes.
 - Explicit comment counting through a real comment fixture.
 - The suite also covers version markers, escaped quotes, multiline values, malformed records, unterminated values, invalid UTF-8, pinned Git blobs, missing keys and many-to-one path mapping.
 

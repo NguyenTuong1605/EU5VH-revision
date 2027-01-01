@@ -138,6 +138,9 @@ class KeyInventoryTests(unittest.TestCase):
             self.assertEqual(inventory["record_count"], 1)
             self.assertEqual(inventory["files"][0]["records"][0]["raw_value"], "committed")
             self.assertEqual(inventory["snapshot"]["commit_sha"], commit)
+            self.assertEqual(inventory["files"][0]["parse_status"], "PASS")
+            self.assertEqual(inventory["files"][0]["parse_errors"], [])
+            self.assertEqual(inventory["files"][0]["unresolved_records"], [])
 
     def test_compare_uses_explicit_path_mapping_and_reports_missing_key(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -157,6 +160,33 @@ class KeyInventoryTests(unittest.TestCase):
             invalid_report["counts"] = dict(report["counts"], target_files=-1)
             with self.assertRaises(TOOL.InventoryError):
                 TOOL.validate_report(invalid_report)
+            TOOL.validate_report(report, old, new, target)
+
+    def test_report_validator_rejects_inconsistent_counts_and_classifications(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            old_repo, old_sha = make_repo(base / "old", b'KEY_A:0 "old"\n')
+            new_repo, new_sha = make_repo(base / "new", b'KEY_A:0 "new"\nKEY_B:0 "added"\n')
+            target_repo, target_sha = make_repo(base / "target", b'KEY_A:0 "target"\n')
+            old = TOOL.build_inventory(old_repo, "old", old_sha, "source")
+            new = TOOL.build_inventory(new_repo, "new", new_sha, "source")
+            target = TOOL.build_inventory(target_repo, "target", target_sha, "source")
+            report = TOOL.compare_inventories(old, new, target, {"source/sample.yml": "source/sample.yml"})
+
+            invalid_counts = dict(report)
+            invalid_counts["counts"] = dict(report["counts"], new_source_occurrences=999)
+            with self.assertRaises(TOOL.InventoryError):
+                TOOL.validate_report(invalid_counts, old, new, target)
+
+            invalid_classification = dict(report)
+            invalid_classification["target_file_extra"] = ["source/unmapped.yml"]
+            with self.assertRaises(TOOL.InventoryError):
+                TOOL.validate_report(invalid_classification, old, new, target)
+
+            invalid_row_shape = dict(report)
+            invalid_row_shape["source_key_added"] = [{"path": "source/sample.yml", "key": "KEY_B"}]
+            with self.assertRaises(TOOL.InventoryError):
+                TOOL.validate_report(invalid_row_shape)
 
     def test_many_to_one_path_mapping_is_rejected(self):
         sample = {

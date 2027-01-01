@@ -8,6 +8,7 @@
     "tool_version",
     "snapshots",
     "path_map",
+    "path_map_provenance",
     "source_file_added",
     "source_file_removed",
     "source_file_changed",
@@ -56,6 +57,27 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "path_map_provenance": {
+      "type": "object",
+      "required": [
+        "source",
+        "requirement",
+        "entry_count"
+      ],
+      "properties": {
+        "source": {
+          "const": "operator_supplied"
+        },
+        "requirement": {
+          "const": "explicit_one_to_one"
+        },
+        "entry_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
     },
     "source_file_added": {
       "type": "array"
@@ -146,7 +168,10 @@
       "type": "object",
       "required": [
         "commit_sha",
-        "tree_sha"
+        "tree_sha",
+        "file_count",
+        "record_count",
+        "file_paths"
       ],
       "properties": {
         "commit_sha": {
@@ -156,6 +181,22 @@
         "tree_sha": {
           "type": "string",
           "pattern": "^[0-9a-f]{40}$"
+        },
+        "file_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "record_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "file_paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
         }
       },
       "additionalProperties": false

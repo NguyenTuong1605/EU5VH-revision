@@ -188,6 +188,9 @@ def build_inventory(repo: Path, repo_url: str, commit: str, root: str) -> dict[s
             "blob_sha": entry["blob_sha"],
             "size_bytes": entry["size_bytes"],
             "stats": stats,
+            "parse_status": "PASS",
+            "parse_errors": [],
+            "unresolved_records": [],
             "records": records,
         })
     result = {
@@ -233,6 +236,12 @@ def validate_inventory(data: dict[str, Any]) -> None:
         seen_paths.add(path_value)
         if not HEX40_RE.fullmatch(str(file_item.get("blob_sha", ""))):
             raise InventoryError(f"invalid blob SHA for {path_value}")
+        if file_item.get("parse_status") not in (None, "PASS"):
+            raise InventoryError(f"invalid parse_status for {path_value}")
+        if file_item.get("parse_errors") is not None and not isinstance(file_item.get("parse_errors"), list):
+            raise InventoryError(f"invalid parse_errors for {path_value}")
+        if file_item.get("unresolved_records") is not None and not isinstance(file_item.get("unresolved_records"), list):
+            raise InventoryError(f"invalid unresolved_records for {path_value}")
         records = file_item.get("records")
         if not isinstance(records, list):
             raise InventoryError(f"invalid records list for {path_value}")
@@ -353,11 +362,29 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
             if source_markers != target_markers:
                 target_marker_mismatch.append({"source_path": source_path, "target_path": target_path, "key": key, "source_markers": dict(source_markers), "target_markers": dict(target_markers)})
 
+    def report_snapshot(inventory: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "commit_sha": inventory["snapshot"]["commit_sha"],
+            "tree_sha": inventory["snapshot"]["tree_sha"],
+            "file_count": inventory["file_count"],
+            "record_count": inventory["record_count"],
+            "file_paths": sorted(item["path"] for item in inventory["files"]),
+        }
+
     return {
         "schema": REPORT_SCHEMA,
         "tool_version": TOOL_VERSION,
-        "snapshots": {"old_source": old["snapshot"], "new_source": new["snapshot"], "target": target["snapshot"]},
+        "snapshots": {
+            "old_source": report_snapshot(old),
+            "new_source": report_snapshot(new),
+            "target": report_snapshot(target),
+        },
         "path_map": dict(sorted(path_map.items())),
+        "path_map_provenance": {
+            "source": "operator_supplied",
+            "requirement": "explicit_one_to_one",
+            "entry_count": len(path_map),
+        },
         "source_file_added": source_file_added,
         "source_file_removed": source_file_removed,
         "source_file_changed": source_file_changed,
@@ -387,7 +414,21 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
     }
 
 
-def validate_report(report: dict[str, Any]) -> None:
+def build_expected_report(
+    old: dict[str, Any],
+    new: dict[str, Any],
+    target: dict[str, Any],
+    path_map: dict[str, str],
+) -> dict[str, Any]:
+    return compare_inventories(old, new, target, path_map)
+
+
+def validate_report(
+    report: dict[str, Any],
+    old: dict[str, Any] | None = None,
+    new: dict[str, Any] | None = None,
+    target: dict[str, Any] | None = None,
+) -> None:
     required_lists = [
         "source_file_added", "source_file_removed", "source_file_changed",
         "source_key_added", "source_key_removed", "source_version_marker_changed",
@@ -411,9 +452,25 @@ def validate_report(report: dict[str, Any]) -> None:
             raise InventoryError(f"invalid {name} snapshot")
         if not HEX40_RE.fullmatch(str(snapshot.get("commit_sha", ""))) or not HEX40_RE.fullmatch(str(snapshot.get("tree_sha", ""))):
             raise InventoryError(f"invalid {name} snapshot identity")
+        for count_field in ("file_count", "record_count"):
+            if not isinstance(snapshot.get(count_field), int) or isinstance(snapshot.get(count_field), bool) or snapshot[count_field] < 0:
+                raise InventoryError(f"invalid {name} snapshot {count_field}")
+        file_paths = snapshot.get("file_paths")
+        if not isinstance(file_paths, list) or any(not isinstance(path, str) or not path for path in file_paths):
+            raise InventoryError(f"invalid {name} snapshot file_paths")
+        if len(file_paths) != snapshot["file_count"] or len(file_paths) != len(set(file_paths)):
+            raise InventoryError(f"{name} snapshot file_paths/count mismatch")
     path_map = report.get("path_map")
     if not isinstance(path_map, dict) or any(not isinstance(key, str) or not isinstance(value, str) or not value for key, value in path_map.items()) or len(path_map.values()) != len(set(path_map.values())):
         raise InventoryError("report path_map is invalid or many-to-one")
+    provenance = report.get("path_map_provenance")
+    if (
+        not isinstance(provenance, dict)
+        or provenance.get("source") != "operator_supplied"
+        or provenance.get("requirement") != "explicit_one_to_one"
+        or provenance.get("entry_count") != len(path_map)
+    ):
+        raise InventoryError("report path_map_provenance is inconsistent")
     counts = report.get("counts")
     if not isinstance(counts, dict) or any(not isinstance(value, int) or isinstance(value, bool) or value < 0 for value in counts.values()):
         raise InventoryError("report counts must be non-negative integers")
@@ -423,6 +480,93 @@ def validate_report(report: dict[str, Any]) -> None:
     }
     if set(counts) != expected_counts:
         raise InventoryError("report count fields do not match schema 0.1")
+    if counts["old_source_files"] != snapshots["old_source"]["file_count"]:
+        raise InventoryError("old_source_files count does not match snapshot")
+    if counts["new_source_files"] != snapshots["new_source"]["file_count"]:
+        raise InventoryError("new_source_files count does not match snapshot")
+    if counts["target_files"] != snapshots["target"]["file_count"]:
+        raise InventoryError("target_files count does not match snapshot")
+    if counts["old_source_occurrences"] != snapshots["old_source"]["record_count"]:
+        raise InventoryError("old_source_occurrences count does not match snapshot")
+    if counts["new_source_occurrences"] != snapshots["new_source"]["record_count"]:
+        raise InventoryError("new_source_occurrences count does not match snapshot")
+    if counts["target_occurrences"] != snapshots["target"]["record_count"]:
+        raise InventoryError("target_occurrences count does not match snapshot")
+
+    if old is not None:
+        if old["snapshot"] != {
+            "commit_sha": snapshots["old_source"]["commit_sha"],
+            "tree_sha": snapshots["old_source"]["tree_sha"],
+        }:
+            raise InventoryError("old_source snapshot provenance mismatch")
+        if old["file_count"] != snapshots["old_source"]["file_count"] or old["record_count"] != snapshots["old_source"]["record_count"]:
+            raise InventoryError("old_source snapshot counts mismatch")
+        if sorted(item["path"] for item in old["files"]) != snapshots["old_source"]["file_paths"]:
+            raise InventoryError("old_source snapshot file_paths mismatch")
+    if new is not None:
+        if new["snapshot"] != {
+            "commit_sha": snapshots["new_source"]["commit_sha"],
+            "tree_sha": snapshots["new_source"]["tree_sha"],
+        }:
+            raise InventoryError("new_source snapshot provenance mismatch")
+        if new["file_count"] != snapshots["new_source"]["file_count"] or new["record_count"] != snapshots["new_source"]["record_count"]:
+            raise InventoryError("new_source snapshot counts mismatch")
+        if sorted(item["path"] for item in new["files"]) != snapshots["new_source"]["file_paths"]:
+            raise InventoryError("new_source snapshot file_paths mismatch")
+    if target is not None:
+        if target["snapshot"] != {
+            "commit_sha": snapshots["target"]["commit_sha"],
+            "tree_sha": snapshots["target"]["tree_sha"],
+        }:
+            raise InventoryError("target snapshot provenance mismatch")
+        if target["file_count"] != snapshots["target"]["file_count"] or target["record_count"] != snapshots["target"]["record_count"]:
+            raise InventoryError("target snapshot counts mismatch")
+        if sorted(item["path"] for item in target["files"]) != snapshots["target"]["file_paths"]:
+            raise InventoryError("target snapshot file_paths mismatch")
+
+    string_fields = (
+        "source_file_added", "source_file_removed", "source_file_changed",
+        "target_file_extra",
+    )
+    for field in string_fields:
+        if any(not isinstance(value, str) or not value for value in report[field]):
+            raise InventoryError(f"report field {field} contains invalid values")
+
+    exact_row_specs = {
+        "source_key_added": ("path", "key", "added_occurrences"),
+        "source_key_removed": ("path", "key", "removed_occurrences"),
+        "source_version_marker_changed": ("path", "key", "occurrence", "old", "new"),
+        "source_value_changed_lexical_only": ("path", "key", "occurrence", "old_value_sha256", "new_value_sha256"),
+        "target_file_missing": ("source_path", "target_path"),
+        "target_key_missing": ("source_path", "target_path", "key", "missing_occurrences"),
+        "target_key_extra": ("source_path", "target_path", "key", "extra_occurrences"),
+        "target_version_marker_mismatch": ("source_path", "target_path", "key", "source_markers", "target_markers"),
+    }
+    for field, required_keys in exact_row_specs.items():
+        for row in report[field]:
+            if not isinstance(row, dict) or set(row) != set(required_keys):
+                raise InventoryError(f"report field {field} has an invalid row shape")
+            for key in required_keys:
+                if key in {"source_markers", "target_markers"}:
+                    if not isinstance(row[key], dict):
+                        raise InventoryError(f"report field {field} contains invalid {key}")
+                    continue
+                if key in {"old", "new"}:
+                    if row[key] is not None and not isinstance(row[key], str):
+                        raise InventoryError(f"report field {field} contains invalid {key}")
+                    continue
+                if isinstance(row[key], str) and not row[key]:
+                    raise InventoryError(f"report field {field} contains empty {key}")
+                if key in {"occurrence", "added_occurrences", "removed_occurrences", "missing_occurrences", "extra_occurrences"}:
+                    if not isinstance(row[key], int) or isinstance(row[key], bool) or row[key] < 1:
+                        raise InventoryError(f"report field {field} contains invalid {key}")
+                if isinstance(row[key], (dict, list)):
+                    raise InventoryError(f"report field {field} contains null {key}")
+    if old is not None and new is not None and target is not None:
+        expected = build_expected_report(old, new, target, path_map)
+        for field in required_lists:
+            if report[field] != expected[field]:
+                raise InventoryError(f"report classification truth mismatch: {field}")
 
 
 def write_new_json(path: Path, value: dict[str, Any]) -> None:
@@ -451,6 +595,9 @@ def main(argv: list[str] | None = None) -> int:
     compare.add_argument("--output", type=Path, required=True)
     validate = sub.add_parser("validate-report")
     validate.add_argument("--report", type=Path, required=True)
+    validate.add_argument("--old", type=Path)
+    validate.add_argument("--new", type=Path)
+    validate.add_argument("--target", type=Path)
     args = parser.parse_args(argv)
     try:
         if args.command == "inventory":
@@ -464,7 +611,12 @@ def main(argv: list[str] | None = None) -> int:
             validate_report(result)
         else:
             result = json.loads(args.report.read_text(encoding="utf-8"))
-            validate_report(result)
+            old = load_inventory(args.old) if args.old else None
+            new = load_inventory(args.new) if args.new else None
+            target = load_inventory(args.target) if args.target else None
+            if (old is None) != (new is None) or (new is None) != (target is None):
+                raise InventoryError("validate-report requires --old, --new and --target together")
+            validate_report(result, old, new, target)
             return 0
         write_new_json(args.output, result)
     except (InventoryError, OSError, json.JSONDecodeError) as exc:

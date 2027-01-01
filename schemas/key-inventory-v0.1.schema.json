@@ -69,6 +69,9 @@
           "blob_sha",
           "size_bytes",
           "stats",
+          "parse_status",
+          "parse_errors",
+          "unresolved_records",
           "records"
         ],
         "properties": {
@@ -89,6 +92,15 @@
           },
           "stats": {
             "type": "object"
+          },
+          "parse_status": {
+            "const": "PASS"
+          },
+          "parse_errors": {
+            "type": "array"
+          },
+          "unresolved_records": {
+            "type": "array"
           },
           "records": {
             "type": "array",

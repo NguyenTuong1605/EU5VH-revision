@@ -101,12 +101,15 @@ The schema must require:
 - repository URL/provenance label, repository root and snapshot commit/tree;
 - requested root and enumerated path/object metadata;
 - per-file parse status and per-occurrence key, marker, path, line range, raw value representation and digest;
+- per-file `parse_status`, `parse_errors`, and `unresolved_records`;
 - duplicate occurrence records;
-- explicit path-map provenance;
+- explicit path-map provenance, including operator-supplied source and `explicit_one_to_one` requirement;
 - classifications and count summaries;
 - parse errors and unresolved records.
 
 Schema validation and semantic verification are separate. Schema validity alone does not prove Git provenance, correct extraction, unique paths, count arithmetic or truthful classifications.
+
+Report semantic verification must independently check classification truth against the underlying old-source, new-source and target inventories when those inventories are supplied. It must also verify count arithmetic and snapshot totals, mapping coverage, target-file extra/missing classification, classification-row shapes and valid values. Structural-only validation remains insufficient.
 
 ## 5. Failure policy
 
