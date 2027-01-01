@@ -184,7 +184,7 @@ This section preserves the historical A2 synchronization record and reconciles i
 - **PR branch HEAD before integration:** `9f8cac5f5312be0e10f6b57012c178cc623e3d92`.
 - **Verified `main` HEAD for integration:** `d5fd10b525fc3c7fa110ebb1fc42244abc6c2422`.
 - **Common merge base:** `f63d01396509b0e0a678cbb28c4c616cefa80549`.
-- **Integration provenance:** a non-fast-forward merge commit is being created in accordance with `EU5VH-COMMISSION-WA-A2-INTEGRATION-001 v0.1`; the original PR branch HEAD and verified `main` HEAD remain separate merge parents.
+- **Integration provenance:** completed by non-fast-forward merge commit `4c9503bae1d4d1408aeefadeb543fc61ffddeb92` in accordance with `EU5VH-COMMISSION-WA-A2-INTEGRATION-001 v0.1`. Its first parent is the original PR #22 branch HEAD `9f8cac5f5312be0e10f6b57012c178cc623e3d92`; its second parent is the verified `main` HEAD `d5fd10b525fc3c7fa110ebb1fc42244abc6c2422`. The reconciled Execution Summary in this merge commit is version `0.8`.
 - **TEC-02 disposition:** Final criterion acceptance remains NOT GRANTED. The bounded lexer profile, lack of representative full-corpus execution and recorded CLI limitations remain applicable.
 - **A1/A3:** no scope or approval change is made. A1 production inventory and A3 parser/runtime/UI expansion remain outside this integration.
 
