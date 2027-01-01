@@ -1,7 +1,7 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.5
+- **Version:** 0.6
 - **Status:** DRAFT — POST-MERGE SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
@@ -115,7 +115,7 @@ The four files fetched from `main` matched the expected Workstream A deliverable
 
 The historical Execution Verification remains tied to `81cf1c005be87372d7b39770c54dc9d650b5ad69`. It is not reattributed to the merge commit. The post-merge file verification establishes repository state and expected-file presence only; it is not a test run, CI result, runtime verification, or criterion PASS.
 
-## 8. Current post-merge disposition and next work
+## 8. Historical post-merge disposition and next work
 
 - PR #18 is merged; its historical review, comments, commit identities and test transcripts remain unchanged.
 - Workstream A remains OPEN for final acceptance.
@@ -128,3 +128,19 @@ The historical Execution Verification remains tied to `81cf1c005be87372d7b39770c
   - A3 — TEC-04 CI, Parser/Runtime and UI Verification.
 - No A1/A2/A3 execution is authorized by the preparation of those draft documents. No file inventory commands are run and no new executable code or tests are implemented under this documentation correction.
 - Final Workstream A acceptance and all ORA criterion dispositions remain reserved to the Project Owner.
+
+
+## 9. A2 Commission and implementation candidate — status synchronization (2027-01-01)
+
+This section supersedes the A2 draft-status and authorization statements in the historical preparation summary above. It does not rewrite or erase the historical Workstream A execution evidence or its original SHA attribution.
+
+- **A2 Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1 — APPROVED / COMMISSIONED by the Project Owner. The Commission authorizes only the bounded key-level inventory and drift tooling scope stated in that document.
+- **Implementation candidate:** APPROVED by the Project Owner with the recorded CLI coverage limitation, under Decision Record EU5VH-DEC-WA-A2-001 and PR comment 8276470728.
+- **Independent Review:** Round 3 completed; documentation synchronization verified PASS with the CLI coverage limitation recorded (PR comment 8276395864).
+- **PR #22:** Open / Draft at the time of this synchronization. No merge or Draft-to-Ready transition is authorized by the candidate approval.
+- **Exact execution SHA:** `6576bfc89a1dec67f42bf0d97797bc43d3a895fa`; workflow run `53108800423`. Execution evidence remains attributed only to that SHA.
+- **Accepted limitation:** The `validate-report` CLI subcommand was not independently invoked as a standalone workflow smoke test. Report-validation logic has unit coverage, but standalone CLI invocation coverage is not established.
+- **TEC-02 disposition:** Final criterion acceptance remains OPEN / reserved to the Project Owner. The bounded lexer profile, lack of representative full-corpus execution, and other limitations in the Implementation Record remain applicable.
+- **A1/A3:** This synchronization makes no change to A1 or A3 Commission scope or approval status. Their respective Commission records remain the controlling records.
+
+The A2 candidate approval is not TEC-02 PASS, final Workstream A acceptance, ORA disposition change, merge authorization, or release authorization.
