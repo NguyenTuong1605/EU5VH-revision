@@ -123,6 +123,34 @@ class KeyInventoryTests(unittest.TestCase):
                     with self.assertRaises(TOOL.InventoryError):
                         TOOL.validate_inventory(candidate)
 
+    def test_validate_inventory_enforces_complete_schema_contract(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo = Path(temp) / "repo"
+            repo, commit = make_repo(repo, b'\xef\xbb\xbf l_english:\nKEY:0 "value"\n')
+            inventory = TOOL.build_inventory(repo, "https://example.invalid/repo", commit, "source")
+
+            mutations = {
+                "missing_tool_version": lambda item: item.pop("tool_version"),
+                "missing_requested_root": lambda item: item.pop("requested_root"),
+                "missing_file_mode": lambda item: item["files"][0].pop("mode"),
+                "missing_file_size": lambda item: item["files"][0].pop("size_bytes"),
+                "missing_file_stats": lambda item: item["files"][0].pop("stats"),
+                "missing_version_marker": lambda item: item["files"][0]["records"][0].pop("version_marker"),
+                "wrong_tool_version_type": lambda item: item.__setitem__("tool_version", 1),
+                "wrong_file_mode_type": lambda item: item["files"][0].__setitem__("mode", 100644),
+                "wrong_file_size_type": lambda item: item["files"][0].__setitem__("size_bytes", "2"),
+                "wrong_stats_type": lambda item: item["files"][0].__setitem__("stats", []),
+                "wrong_occurrence_type": lambda item: item["files"][0]["records"][0].__setitem__("occurrence", True),
+                "extra_top_level_field": lambda item: item.__setitem__("unexpected", True),
+                "extra_record_field": lambda item: item["files"][0]["records"][0].__setitem__("unexpected", True),
+            }
+            for name, mutate in mutations.items():
+                with self.subTest(name=name):
+                    candidate = copy.deepcopy(inventory)
+                    mutate(candidate)
+                    with self.assertRaises(TOOL.InventoryError):
+                        TOOL.validate_inventory(candidate)
+
     def test_multiline_quoted_value_preserves_line_range(self):
         records, _ = TOOL.parse_localization(
             b'LONG:0 "first physical line\nsecond line"\n',
