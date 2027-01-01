@@ -2,9 +2,9 @@
 
 - **Commission ID:** EU5VH-COMMISSION-WA-A3-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval pending)
+- **Commission authority:** Project Owner
 - **Parent Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Criterion:** TEC-04
@@ -100,7 +100,7 @@ If a test requires unavailable proprietary assets, a game installation, credenti
 
 ## 8. Authorization boundary
 
-**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.**
+**Current status: APPROVED — COMMISSIONED.**
 
 No test command, CI mutation, parser/runtime test, UI/in-game test or environment modification is authorized by this draft. Execution begins only after explicit Project Owner approval of this Commission and the applicable verification plan.
 
@@ -108,4 +108,11 @@ Approval of A3 does not authorize code changes, localization production, release
 
 ---
 
-**End of Draft Commission**
+**End of Approved Commission**
+
+
+## 9. Project Owner approval and verification-plan gate
+
+**Decision:** APPROVED — COMMISSIONED by the Project Owner on 2027-01-01.
+
+This approval authorizes the bounded feasibility assessment and verification scope in this Commission. Before running any test command or performing parser/runtime or UI/in-game testing, the executor must publish or record the verification plan required by Section 7, including exact target SHA, commands, layers, environment and expected evidence. Tests not covered by that plan are not authorized. Unavailable proprietary assets, game installation, credentials, permissions or hardware remain blockers; no simulated PASS is permitted. Approval does not establish TEC-04 PASS or final Workstream A acceptance.
