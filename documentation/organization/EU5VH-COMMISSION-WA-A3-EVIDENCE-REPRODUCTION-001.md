@@ -24,7 +24,7 @@ This is an evidence-integrity pass. It does not expand the technical verificatio
 
 ## 2. Authorization status and scope
 
-**Commission status: APPROVED — COMMISSIONED (Project Owner approval to establish the mandate recorded 2027-01-01). Execution authorization: PENDING — NOT AUTHORIZED.** Approval to establish/commission this mandate is distinct from approval to execute it. No artifact retrieval from an external execution host, test command, repository mutation or PR lifecycle action is authorized until the Project Owner separately grants explicit execution approval.
+**Commission status: APPROVED — COMMISSIONED. Execution authorization: APPROVED — LIMITED EXECUTION (Project Owner approval recorded 2027-01-01).** The Project Owner explicitly authorized the three exact commands in Verification Plan v0.2 to proceed despite AC-02 remaining NOT MET / BLOCKED because the historical original artifacts were unavailable. This authorization did not waive AC-02, permit substitution of fresh artifacts for historical originals, or expand the command scope.
 
 Upon separate explicit Project Owner execution approval, the authorized work is limited to:
 
@@ -144,15 +144,35 @@ CI remains **PENDING / BLOCKED** until supported exact-SHA CI evidence is indepe
 
 - **Approval to establish Commission:** APPROVED by Project Owner on 2027-01-01.
 - **Commission status:** APPROVED — COMMISSIONED.
-- **Approval to execute Commission:** PENDING — NOT AUTHORIZED; requires separate explicit Project Owner approval.
-- **Artifact-custody criterion:** AC-02 PASS only upon acquisition and integrity verification of both original artifacts; otherwise NOT MET / BLOCKED.
-- **Execution status:** NOT STARTED.
+- **Approval to execute Commission:** APPROVED — LIMITED EXECUTION by Project Owner on 2027-01-01, including explicit permission to proceed while AC-02 remained blocked.
+- **Artifact-custody criterion:** AC-02 remains NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE; fresh artifacts do not satisfy it.
+- **Execution status:** Three-command reproduction reported complete; see Evidence Reproduction Report v0.1. Independent Review and Project Owner disposition remain pending.
 - **Repository changes:** None authorized under this Commission.
 - **PR #23 lifecycle changes:** None authorized.
 
 ---
 
 **Commission status:** APPROVED — COMMISSIONED  
-**Execution authorization:** PENDING — NOT AUTHORIZED / NOT STARTED  
+**Execution authorization:** APPROVED — LIMITED EXECUTION; three commands reported complete  
 **TEC-04 final acceptance:** NOT GRANTED  
 **Workstream A / ORA acceptance:** NOT GRANTED
+
+
+## 10. Execution and evidence-reproduction record — 2027-01-01
+
+The Project Owner authorized the three exact Verification Plan v0.2 commands to proceed despite the historical original artifacts remaining unavailable. The new Codespaces execution record reports:
+- Exact target commit `f63d01396509b0e0a678cbb28c4c616cefa80549` and tree `1cfe851653215bddc4e097b2bc20db82a79f8063`.
+- Correction regression suite: PASS, 53/53.
+- Corpus validation: PASS, 49 fixtures (41 executable-classified, 8 evidence-only); `TOOL_BEHAVIOR_TEST: NOT_RUN`.
+- Grammar lexical scan: exit code 0; 584 files, 253,404 entries; 2 unmatched closing brackets attributed to `source/general_tooltips_l_english.yml`, with no exact line/text location supplied.
+- Fresh JSON artifact: 47,127 bytes; SHA-256 `bdca04f599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
+- Final target HEAD/tree unchanged and working tree/diff checks reported clean.
+- Full transcript path reported in the Codespaces host: `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`; its bytes and SHA-256 have not been independently acquired or recorded in this report.
+
+These are Project Owner-provided execution observations. The scanner manifest separately identifies source commit `f00d85d3c54c3f138d0034020319c7b53dc58815` and tree `e773aec22190b5e53a95ce136fb4d01e1f630e1b`; those scanner-source identities are not the pinned test checkout identity.
+
+**Deliverable:** [EU5VH-TEC-04 Evidence Reproduction Report v0.1](../technical-integrity/workstream-a/EU5VH-TEC-04-EVIDENCE-REPRODUCTION-REPORT-001.md).
+
+**AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact and new Codespaces transcript path do not replace the historical original artifacts. The reproduction report is submitted for Independent Review; Project Owner disposition remains pending.
+
+No PR #23 lifecycle change, source/test/fixture/workflow change, CI dispatch, parser/runtime/UI execution, TEC-04 final acceptance, Workstream A / ORA acceptance or release authorization is made by this record.
