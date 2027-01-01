@@ -15,7 +15,9 @@ This record captures the acceptance evidence and residual-risk disposition requi
 
 ## 2. Deliverables in scope
 
-| Document | Version | Current status at preparation | Acceptance decision |
+The table below is a historical snapshot from initial preparation before the separate Project Owner approval decision `EU5VH-DEC-ORG-APPROVAL-001` became effective. It is not the current document status.
+
+| Document | Version | Status snapshot at initial preparation (before approval) | Acceptance disposition at initial preparation |
 |---|---:|---|---|
 | EU5VH-ORG-001 — Operational Model Charter | 0.2 | DRAFT | PENDING |
 | EU5VH-ORG-002 — Role & Responsibility Matrix | 0.2 | DRAFT | PENDING |
