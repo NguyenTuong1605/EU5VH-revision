@@ -40,11 +40,13 @@ def make_repo(root: Path, file_content: bytes) -> tuple[Path, str]:
 
 class KeyInventoryTests(unittest.TestCase):
     def test_preserves_keys_markers_duplicates_and_tokens(self):
+        slash_quote = bytes([92, 34])
         data = (
             b'\xef\xbb\xbf l_english:\n'
-            b'KEY:0 "Text [ROOT.GetName] #G +1#! @gold! \\"quoted\\"\\n"\n'
-            b'KEY: "Second occurrence"\n'
-            b'lower_key:12 "Value"\n'
+            + b'KEY:0 "Text [ROOT.GetName] #G +1#! @gold! '
+            + slash_quote + b'quoted' + slash_quote + b'\\n"\n'
+            + b'KEY: "Second occurrence"\n'
+            + b'lower_key:12 "Value"\n'
         )
         records, stats = TOOL.parse_localization(data, "source/sample.yml")
         self.assertEqual([row["key"] for row in records], ["KEY", "KEY", "lower_key"])
