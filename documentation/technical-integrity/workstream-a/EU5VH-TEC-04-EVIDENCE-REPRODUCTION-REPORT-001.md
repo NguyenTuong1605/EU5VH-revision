@@ -22,7 +22,7 @@ This report distinguishes:
 - scanner manifest identity, which identifies a distinct source snapshot and must not be conflated with the pinned test checkout;
 - lexical metrics, which do not establish EU5 game parser/runtime correctness.
 
-**Overall:** The three-command execution outcomes are recorded as Project Owner-reported observations, but the complete primary transcript bytes have not been acquired and independently inspected. Accordingly, AC-04 is **NOT VERIFIED / BLOCKED**; this report does not establish an independently verified reproduction PASS. Commission AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**. AC-10 is **WAIVED BY PROJECT OWNER** under the decision recorded in §12; AC-11 remains pending separate Project Owner disposition. TEC-04 final acceptance is not granted.
+**Overall:** The three-command execution outcomes are recorded as Project Owner-reported observations, but the complete primary transcript bytes have not been acquired and independently inspected. Accordingly, AC-04 is **NOT VERIFIED / BLOCKED**; this report does not establish an independently verified reproduction PASS. Commission AC-02 remains **NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE**. AC-10 is **WAIVED BY PROJECT OWNER** under §12; AC-11 is **CLOSED — ACCEPTED WITH LIMITATIONS** under §13. This report-level disposition does not grant TEC-04 acceptance. TEC-04 final acceptance is not granted.
 
 ## 2. Authorization and scope
 
@@ -193,7 +193,7 @@ The comparison is based on historical documentation and the newly supplied termi
 | GitHub CI | PENDING / BLOCKED | Not exercised by this Commission |
 | EU5 parser/runtime | NOT TESTED / BLOCKED | No game parser/runtime execution |
 | UI / in-game rendering | NOT TESTED / BLOCKED | No game UI execution |
-| TEC-04 overall acceptance | NOT ESTABLISHED | Separate evidence and Project Owner disposition required |
+| TEC-04 overall acceptance | NOT ESTABLISHED | AC-11 report disposition is complete, but AC-02/AC-04/AC-07 remain unresolved and TEC-04 acceptance is not granted |
 | Workstream A / ORA acceptance | NOT ESTABLISHED | Outside this report's authority |
 | Release authorization | NOT GRANTED | Outside scope |
 
@@ -206,7 +206,7 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 ## 9. Required next decisions
 
 1. AC-10 External Independent Review is waived by the Project Owner decision recorded in §12; no independent-review submission is claimed or implied.
-2. AC-11 remains subject to a separate Project Owner disposition.
+2. AC-11 is closed by the Project Owner disposition recorded in §13; this does not grant TEC-04 acceptance.
 3. If historical artifact custody is still required to meet AC-02, provide the original historical JSON and transcript bytes through an approved transfer path with size, SHA-256 and custody metadata. A fresh reproduction cannot satisfy AC-02.
 4. Do not investigate or classify the two lexical closing-bracket findings as game syntax errors without a separately authorized, source-line-specific review or parser/runtime protocol.
 
@@ -216,7 +216,7 @@ This report itself is a separate documentation deliverable on the A3 evidence-re
 **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE  
 **Internal consistency review:** COMMENT-ONLY REVIEW BY PR-AUTHOR IDENTITY; DOES NOT SATISFY AC-10  
 **External Independent Review (AC-10):** WAIVED BY PROJECT OWNER  
-**AC-11 Project Owner disposition:** PENDING  
+**AC-11 Project Owner disposition:** ACCEPTED WITH LIMITATIONS — CLOSED  
 **TEC-04 final acceptance:** NOT GRANTED
 
 
