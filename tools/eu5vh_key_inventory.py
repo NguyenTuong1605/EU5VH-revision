@@ -104,6 +104,7 @@ def parse_localization(data: bytes, path: str) -> tuple[list[dict[str, Any]], di
     lines = text.splitlines(keepends=True)
     records: list[dict[str, Any]] = []
     stats = {"physical_lines": len(lines), "comments": 0, "blank_lines": 0}
+    occurrence_counts: Counter[str] = Counter()
     index = 0
     while index < len(lines):
         start_index = index
@@ -148,7 +149,8 @@ def parse_localization(data: bytes, path: str) -> tuple[list[dict[str, Any]], di
             raise InventoryError(f"{path}:{start_index + 1}: unsupported trailing syntax after closing quote")
 
         raw_value = combined[:close_at]
-        ordinal = 1 + sum(1 for item in records if item["key"] == key)
+        occurrence_counts[key] += 1
+        ordinal = occurrence_counts[key]
         value_digest = hashlib.sha256(raw_value.encode("utf-8")).hexdigest()
         records.append({
             "key": key,
