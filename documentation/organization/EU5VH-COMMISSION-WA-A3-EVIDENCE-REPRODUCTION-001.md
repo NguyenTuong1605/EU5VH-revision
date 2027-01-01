@@ -1,0 +1,156 @@
+# EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001 — A3 Execution Evidence Integrity and Reproduction
+
+- **Commission ID:** EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001
+- **Version:** 0.1
+- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Date prepared:** 2027-01-01
+- **Commission authority:** Project Owner (approval of Commission establishment; execution approval pending)
+- **Parent Commission:** EU5VH-COMMISSION-WA-A3-001 v0.1
+- **Related plan:** EU5VH-TEC-04-VERIFICATION-PLAN-001 v0.2
+- **Related evidence:** EU5VH-TEC-04-EXECUTION-EVIDENCE-001 v0.1
+- **Workstream:** A — Technical Readiness
+- **Criterion:** TEC-04
+- **Repository:** `NguyenTuong1605/EU5VH-revision`
+- **Evidence PR:** [#23](https://github.com/NguyenTuong1605/EU5VH-revision/pull/23)
+- **Pinned execution target commit:** `f63d01396509b0e0a678cbb28c4c616cefa80549`
+- **Pinned execution target tree:** `1cfe851653215bddc4e097b2bc20db82a79f8063`
+- **Evidence-documentation commit:** `102444d3a0650299ef06538dc079e72f8a80c9a1`
+
+## 1. Purpose
+
+Improve the integrity and reproducibility of the A3 repository-level execution evidence by independently obtaining the reported primary artifacts, recording cryptographic digests, and reproducing only the three commands already authorized by the bounded A3 execution decision and listed in Verification Plan v0.2.
+
+This is an evidence-integrity pass. It does not expand the technical verification layers and does not convert repository-level results into parser/runtime, UI/in-game or CI evidence.
+
+## 2. Authorization status and scope
+
+**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.** Approval to establish this Commission is not approval to execute it. No artifact retrieval from an external execution host, test command, repository mutation or PR lifecycle action is authorized until the Project Owner separately approves this Commission.
+
+Upon approval, the authorized work is limited to:
+
+1. Re-fetch the exact A3 Verification Plan v0.2, Execution Evidence Record v0.1, PR #23 state and all relevant source/target identities. Record the actual PR head and base at execution start.
+2. Obtain the original execution transcript and JSON report from the executor's original environment using an approved, read-only transfer method. Preserve original bytes; do not reconstruct or edit them.
+3. Record for each acquired artifact its original path, transfer method, byte size, SHA-256 digest, acquisition timestamp and custodian. If original bytes cannot be obtained, mark them UNAVAILABLE; do not treat a filename, reported byte count or copied excerpt as artifact verification.
+4. Independently verify that the target commit and tree identities are exactly:
+   - commit: `f63d01396509b0e0a678cbb28c4c616cefa80549`;
+   - tree: `1cfe851653215bddc4e097b2bc20db82a79f8063`.
+5. On a clean detached checkout of that exact commit/tree, record OS, Python, Git, working directory, clean/dirty state before and after, and the availability of required repository objects.
+6. Reproduce only these three commands, separately and without modification, as listed in Verification Plan v0.2:
+   - `python3 tests/test_correction_pass.py --json-out /tmp/eu5vh-a3-0001-correction-pass.json`
+   - `python3 tests/validate_corpus_v0_2.py`
+   - `python3 tests/scan_grammar_evidence_v0_1.py`
+7. Before the first command, verify that `/tmp/eu5vh-a3-0001-correction-pass.json` does not exist. Never overwrite an existing artifact. If the path exists, stop and return for a separately approved plan correction; do not silently select a different output path.
+8. Capture exact command lines, exit codes, complete stdout/stderr, generated artifacts and SHA-256 digests. Preserve the JSON report's embedded command metadata discrepancy as an explicit comparison point; do not edit the report to make it agree.
+9. Compare independently reproduced results with the executor-reported outcomes in Execution Evidence Record v0.1. Explain any discrepancy without rewriting historical evidence or attributing new results to the old execution.
+10. Inspect the final checkout state and verify that no tracked or untracked repository changes remain attributable to the reproduction, except external evidence artifacts explicitly listed in the report.
+11. Produce a reproduction report and submit it for Independent Review and a separate Project Owner disposition.
+
+## 3. Evidence integrity protocol
+
+### 3.1 Original artifacts
+
+The prior execution report identifies:
+- JSON report: `/tmp/eu5vh-a3-0001-correction-pass.json`, reported size 47,127 bytes;
+- combined transcript: `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`.
+
+These paths and the reported size are discovery leads only. They do not establish that the original bytes are currently accessible or authentic. The executor must provide the original files from the original execution environment, or the report must state that they could not be acquired.
+
+### 3.2 Reproduction environment
+
+Use a clean detached checkout at the exact target commit and verify the exact Git tree before executing commands. Record environment details from the actual host; do not inherit the earlier executor's environment report as if it described the new host.
+
+The reproduction must not change source files, tests, fixtures, plans, workflows, repository settings or Git history. Generated outputs must remain outside the repository.
+
+### 3.3 Result comparison
+
+Compare:
+- command identity and ordering;
+- exit code;
+- test/fixture/file/entry counts reported by each command;
+- relevant warnings and lexical findings;
+- JSON output content and embedded metadata;
+- complete transcript integrity;
+- final repository state.
+
+A matching result is a reproduced result for the exact target commit/tree only. It does not independently prove game parser/runtime or UI behavior.
+
+## 4. Acceptance criteria
+
+- **A3-ER-AC-01 — Target identity:** Exact commit and tree are independently verified before execution.
+- **A3-ER-AC-02 — Original artifact custody:** Original transcript and JSON report are acquired as bytes and their size/SHA-256/custody are recorded, or explicitly classified UNAVAILABLE.
+- **A3-ER-AC-03 — Environment provenance:** Actual reproduction host and clean detached checkout state are recorded.
+- **A3-ER-AC-04 — Exact command reproduction:** Only the three commands listed in Section 2 are run, with complete output and exit-code evidence.
+- **A3-ER-AC-05 — No overwrite:** The prescribed JSON output path is confirmed absent before execution; an existing path is a STOP condition.
+- **A3-ER-AC-06 — Result comparison:** Reproduced results are compared with, but never substituted for, the historical executor-reported results.
+- **A3-ER-AC-07 — Metadata discrepancy:** The previously disclosed embedded command-path discrepancy is explicitly checked and retained as observed.
+- **A3-ER-AC-08 — Repository integrity:** No source, test, fixture, plan, workflow, settings or history changes are introduced; final checkout cleanliness is recorded.
+- **A3-ER-AC-09 — Evidence separation:** Repository tests, corpus validation, lexical scanner, CI, parser/runtime and UI/in-game retain distinct dispositions.
+- **A3-ER-AC-10 — Independent review:** The reproduction report and primary evidence receive a documented Independent Review.
+- **A3-ER-AC-11 — Owner disposition:** Results are submitted for separate Project Owner acceptance; the executor does not self-dispose TEC-04.
+
+## 5. Deliverables
+
+1. Original JSON report and transcript, if retrievable, preserved without modification.
+2. Artifact integrity manifest containing original path, acquisition method, byte size, SHA-256 and custody details.
+3. Reproduction environment and exact target commit/tree record.
+4. Fresh transcript for the three authorized commands.
+5. Fresh JSON report and its SHA-256, if the prescribed output path is available.
+6. Comparison matrix mapping historical executor-reported results to independently reproduced results.
+7. A3 Evidence Reproduction Report with discrepancies, blockers and scope-integrity findings.
+8. Independent Review record and separate Project Owner disposition.
+
+## 6. Explicit exclusions
+
+- Any command or test beyond the three exact commands in Section 2.
+- Changing command arguments, test selection, fixture contents or output destination without a separately approved plan revision.
+- Source code, test, fixture, helper script, schema, manifest, localization `.yml`, glossary or production artifact changes.
+- CI workflow dispatch, workflow-definition changes, repository settings, permissions, branch protection or rulesets.
+- Parser/runtime, game installation, UI/in-game or proprietary asset testing.
+- New test harnesses, helper scripts or fixtures.
+- Rewriting historical reports, transcripts, comments, review records or artifact claims.
+- PR #23 Ready/Draft/merge/close transitions or any other PR lifecycle change.
+- TEC-04 final acceptance, Workstream A / ORA acceptance, residual-risk acceptance or release authorization.
+
+## 7. Stop conditions
+
+Stop and report without improvising if:
+
+1. The pinned commit or tree cannot be verified exactly.
+2. A clean detached checkout cannot be established.
+3. The original artifacts cannot be obtained; record the limitation and continue only with separately approved reproduction steps if otherwise feasible.
+4. The prescribed JSON output path already exists.
+5. Any command requires a source/test/fixture modification or additional dependency/configuration change outside the approved scope.
+6. Any command fails, hangs, produces unexpected side effects or modifies repository content; preserve outputs and do not attempt an unapproved repair.
+7. The PR head or evidence baseline changes in a way that makes the report's references ambiguous.
+8. A result cannot be independently verified from primary output; classify it NOT VERIFIED rather than infer success.
+
+Any scope expansion requires a separate Project Owner decision and, where needed, a new Commission or plan revision.
+
+## 8. Reporting and decision boundaries
+
+This Commission, once approved, authorizes only the bounded artifact-integrity and three-command reproduction work described above.
+
+A reproduction PASS does not:
+- certify parser/runtime or UI/in-game behavior;
+- establish CI PASS or replace missing exact-SHA CI evidence;
+- erase the prior JSON metadata discrepancy or lexical findings;
+- grant TEC-04 final acceptance;
+- grant Workstream A / ORA acceptance;
+- authorize PR #23 merge, release or residual-risk acceptance.
+
+CI remains **PENDING / BLOCKED** until supported exact-SHA CI evidence is independently established. Parser/runtime and UI/in-game remain **PENDING / BLOCKED** until valid game build/assets and bounded protocols are available.
+
+## 9. Authorization record
+
+- **Approval to establish Commission:** ACCEPTED by Project Owner on 2027-01-01.
+- **Approval to execute Commission:** PENDING — requires separate explicit Project Owner approval.
+- **Execution status:** NOT STARTED.
+- **Repository changes:** None authorized by this draft.
+- **PR #23 lifecycle changes:** None authorized.
+
+---
+
+**Commission status:** DRAFT — PENDING PROJECT OWNER APPROVAL  
+**Execution:** NOT AUTHORIZED / NOT STARTED  
+**TEC-04 final acceptance:** NOT GRANTED  
+**Workstream A / ORA acceptance:** NOT GRANTED
