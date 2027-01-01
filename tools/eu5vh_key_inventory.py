@@ -193,6 +193,8 @@ def build_inventory(repo: Path, repo_url: str, commit: str, root: str) -> dict[s
         "record_count": sum(len(item["records"]) for item in files),
         "files": files,
     }
+    validate_inventory(result)
+    return result
 
 
 def validate_inventory(data: dict[str, Any]) -> None:
