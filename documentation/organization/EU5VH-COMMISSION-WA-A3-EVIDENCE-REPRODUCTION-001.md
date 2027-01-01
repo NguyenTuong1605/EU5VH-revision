@@ -165,9 +165,9 @@ The Project Owner authorized the three exact Verification Plan v0.2 commands to 
 - Correction regression suite: PASS, 53/53.
 - Corpus validation: PASS, 49 fixtures (41 executable-classified, 8 evidence-only); `TOOL_BEHAVIOR_TEST: NOT_RUN`.
 - Grammar lexical scan: exit code 0; 584 files, 253,404 entries; 2 unmatched closing brackets attributed to `source/general_tooltips_l_english.yml`, with no exact line/text location supplied.
-- Fresh JSON artifact: 47,127 bytes; SHA-256 `bdca04f599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
+- Fresh JSON artifact: 47,127 bytes; SHA-256 `bdca04b599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
 - Final target HEAD/tree unchanged and working tree/diff checks reported clean.
-- Full transcript path reported in the Codespaces host: `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt`. This is the same pathname previously recorded for the historical transcript; whether the currently present bytes are historical, newly generated, or copied is unresolved. Size, SHA-256 and host/session provenance have not been independently acquired or recorded.
+- The previously expected transcript path `/tmp/1798805920550-copilot-tool-output-845-a690d99e-be93-4668-93b6-72ecaf463008.txt` was subsequently confirmed absent in the current execution environment. The current reproduction scanner transcript was reported at `/tmp/1798807459466-copilot-tool-output-2581-168e4c39-0f18-4e6b-a1e8-256bd0b6f428.txt`, size 346,300 bytes, SHA-256 `49edda64870a83b2616decb853b2eadd9eb21d66cbc421913f012d073ff09e82`. These are Project Owner-reported metadata; the bytes have not been transferred or independently re-hashed here. This is classified as a current reproduction scanner transcript, not the historical original transcript, and does not satisfy AC-02.
 
 These are Project Owner-provided execution observations. The scanner manifest separately identifies source commit `f00d85d3c54c3f138d0034020319c7b53dc58815` and tree `e773aec22190b5e53a95ce136fb4d01e1f630e1b`; those scanner-source identities are not the pinned test checkout identity.
 
@@ -176,3 +176,25 @@ These are Project Owner-provided execution observations. The scanner manifest se
 **AC-02:** NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. The fresh JSON artifact does not replace the historical original JSON. The transcript pathname now reported present is identical to the previously recorded historical path, but its byte identity and custody remain unresolved; it does not satisfy AC-02 without provenance, size and SHA-256 verification. The reproduction report has received a comment-only internal consistency review from the connected PR-author identity (PASS WITH RECORDED LIMITATIONS); this does not satisfy the independent-review gate. External Independent Review and Project Owner disposition remain pending.
 
 No PR #23 lifecycle change, source/test/fixture/workflow change, CI dispatch, parser/runtime/UI execution, TEC-04 final acceptance, Workstream A / ORA acceptance or release authorization is made by this record.
+
+
+## 11. Artifact Integrity Verification Pass — 2027-01-01
+
+A subsequent read-only integrity check was performed in the Codespaces execution environment against the existing fresh JSON artifact:
+
+- Path: `/tmp/eu5vh-a3-0001-correction-pass.json`
+- File type: regular file; JSON text data.
+- Reported permissions: `-rw-r--rw-`.
+- Actual size reported by `stat` / `wc -c`: 47,127 bytes.
+- Actual SHA-256 reported by `sha256sum`: `bdca04b599b764872ab396e589ab37ca488ea452880151b2324a84bcb11e0aac`.
+- Modification time: `2027-01-01 12:40:59.799398570 +0000`.
+- Comparison with the previously recorded expected size and digest: MATCH.
+- JSON parsing: NOT RUN.
+- Git status, `git diff --check`, HEAD and tree checks: PASS; no repository changes.
+- No tests, correction pass or scanner were run during this integrity pass; no artifact was changed, moved or recreated.
+
+The MATCH result establishes byte-level consistency with the previously reported metadata in the execution environment. It does not establish original historical provenance, transfer custody, or that this fresh JSON is the historical original. The previous preflight attempt stopped because this output path already existed; none of the three commands ran during that attempt.
+
+**AC-02 remains NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE.** The current reproduction scanner transcript metadata recorded in §10 is not the historical original transcript. The historical original JSON and transcript bytes have not been acquired with the required provenance and custody.
+
+This verification record does not change the scope or acceptance boundaries of the Commission. CI, parser/runtime, UI/in-game, TEC-04 final acceptance, Workstream A / ORA acceptance and release remain outside the result established here.
