@@ -37,7 +37,7 @@ This record documents the Project Owner's approval of the five organization deli
 >
 > This approval applies only to the five organization documents identified above. It does not constitute Operational Readiness approval, Translation Production Commission, approval of DATA-002 changes, authorization to modify localization files, PR merge authorization, or release authorization.
 
-**Proposed decision:** PENDING — not effective.
+**Decision:** APPROVED — effective upon the Project Owner's explicit confirmation recorded on 2027-01-01.
 
 ## 5. Approval evidence
 
