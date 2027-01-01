@@ -2,9 +2,9 @@
 
 - **Commission ID:** EU5VH-COMMISSION-CI-02-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
-- **Commission authority:** Project Owner (approval pending)
+- **Commission authority:** Project Owner
 - **Parent context:** Workstream A — TEC-02 / A2 verification evidence
 - **Related Commission:** EU5VH-COMMISSION-WA-A2-001 v0.1
 - **Repository:** `NguyenTuong1605/EU5VH-revision`
@@ -97,12 +97,12 @@ Any need to change repository permissions, branch protection, secrets, A2 implem
 
 ## 8. Authorization boundary
 
-**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.**
+**Current status: APPROVED — COMMISSIONED.**
 
-This draft authorizes no workflow modification, commit, PR creation, dispatch, test execution or repository-setting change. Work may begin only after explicit Project Owner approval of this Commission.
+The Project Owner has explicitly approved Commission `EU5VH-COMMISSION-CI-02-001 v0.1` on 2027-01-01. The authorized scope is limited to the workflow-dispatch enhancement, its dedicated reviewable PR, and the bounded verification run described in this Commission.
 
-Approval of this Commission, if granted, will authorize only the workflow-dispatch enhancement and the bounded verification run described above. It will not authorize changing PR #22 from Draft to Ready, merging PR #22, accepting TEC-02, or declaring Workstream A complete. Those remain separate Project Owner decisions.
+All exclusions, stop conditions, change controls, acceptance criteria and evidence requirements in this Commission remain binding. Approval does not authorize changing PR #22 from Draft to Ready, merging PR #22, accepting TEC-02, changing repository settings, or declaring Workstream A complete. Those remain separate Project Owner decisions.
 
 ---
 
-**End of Draft Commission**
+**End of Approved Commission**
