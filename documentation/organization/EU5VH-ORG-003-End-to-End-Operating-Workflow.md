@@ -1,7 +1,7 @@
 # EU5VH-ORG-003 — End-to-End Operating Workflow
 
 - **Document ID:** EU5VH-ORG-003
-- **Version:** 0.1
+- **Version:** 0.2
 - **Status:** DRAFT
 - **Owner:** Project Owner
 - **Commission:** EU5VH-COMMISSION-ORG-001
@@ -19,6 +19,8 @@ Source / Requirement
   -> Project Owner Approval
   -> Commission
   -> Implementation
+  -> Internal Cross-check
+  -> Independent Review hoặc Independent Review Unavailable disposition
   -> Review & Regression
   -> Game Integration Testing
   -> Acceptance
@@ -53,6 +55,8 @@ Automated tooling kiểm tra:
 
 Một kết quả PASS chỉ là bằng chứng kiểm tra kỹ thuật.
 
+Technical validation có thể chạy song song với semantic and terminology review. Việc đặt technical validation trước trong sơ đồ workflow là thứ tự quy trình đề xuất, không tạo quan hệ phụ thuộc bắt buộc.
+
 ### 2.5 Semantic and terminology review
 
 Rà soát:
@@ -62,6 +66,16 @@ Rà soát:
 - tính nhất quán thuật ngữ;
 - lịch sử và đặc thù game;
 - đọc mượt và phù hợp giao diện.
+
+Semantic and terminology review được thực hiện độc lập với technical validation. Mỗi lớp phải hoàn tất hoặc có residual-risk disposition trước acceptance.
+
+### 2.5.1 Internal Cross-check
+
+AI hoặc Copilot thực hiện kiểm tra nội bộ trên output do họ tạo hoặc triển khai. Internal cross-check không phải Independent Review.
+
+### 2.5.2 Independent Review
+
+Conditional Independent Reviewer phải không tham gia tạo hoặc thực thi output được đánh giá. Nếu không có điều kiện độc lập, ghi `Independent Review Unavailable` kèm residual risk và đề xuất disposition cho Project Owner.
 
 ### 2.6 Approval
 

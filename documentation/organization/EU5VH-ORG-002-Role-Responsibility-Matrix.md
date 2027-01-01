@@ -1,7 +1,7 @@
 # EU5VH-ORG-002 — Role & Responsibility Matrix
 
 - **Document ID:** EU5VH-ORG-002
-- **Version:** 0.1
+- **Version:** 0.2
 - **Status:** DRAFT
 - **Owner:** Project Owner
 - **Commission:** EU5VH-COMMISSION-ORG-001
@@ -9,21 +9,33 @@
 
 ## 1. Ma trận trách nhiệm
 
-| Hoạt động | Project Owner | AI Localization Partner | Automated Tooling |
-|---|---|---|---|
-| Định hướng chiến lược | A/R | C | I |
-| Quyết định kiến trúc | A | R/C | — |
-| Phê duyệt tài liệu | A | C | — |
-| Commission công việc | A | C | — |
-| Phân tích source và cơ chế game | I | A/R | C |
-| Dịch và hiệu đính | I | A/R | C |
-| Quản trị Glossary | A | R | C |
-| Kiểm tra kỹ thuật hàng loạt | I | A/R | R |
-| Independent review | C | R/A | C |
-| Kiểm thử trong game | A/R | C | — |
-| Nghiệm thu và phát hành | A/R | C | C |
+| Hoạt động | Project Owner | AI Localization Partner | Copilot Coding Agent | Automated Tooling | Conditional Independent Reviewer |
+|---|---|---|---|---|---|
+| Định hướng chiến lược | A | R/C | I | — | C |
+| Quyết định kiến trúc | A | R | C | — | C |
+| Phê duyệt tài liệu | A | C | C | — | C |
+| Commission công việc | A | C | I | — | C |
+| Phân tích source và cơ chế game | I | A/R | C | R/C | C |
+| Dịch và hiệu đính | I | A/R | C | C | C |
+| Quản trị Glossary | A | R | C | C | C |
+| Kiểm tra kỹ thuật hàng loạt | I | A/R | C | R | C |
+| Internal cross-check | I | R | R nếu được giao | R/C | C |
+| Independent Review | I | C | C | C | A/R |
+| Independent Review unavailable | I | R để ghi residual risk | C | C | N/A |
+| Kiểm thử trong game | A/R | C | C nếu được ủy quyền | C | C |
+| Nghiệm thu và phát hành | A/R | C | C | C | C |
 
-**Chú thích:** A = Accountable, R = Responsible, C = Consulted, I = Informed.
+**Chú thích:** A = Accountable, R = Responsible, C = Consulted, I = Informed. `A/R` chỉ cho thấy accountability và responsibility chuyên môn, không trao quyền phê duyệt ngoài cột Project Owner.
+
+## 1.1 Phân tách review
+
+- **Internal Cross-check:** chủ thể tham gia tạo hoặc triển khai output thực hiện kiểm tra nội bộ. Kết quả hỗ trợ phát hiện lỗi nhưng không thay thế Independent Review.
+- **Independent Review:** do Conditional Independent Reviewer thực hiện. Reviewer không được tham gia tạo, sửa hoặc thực thi output được review.
+- Nếu không có reviewer độc lập, trạng thái phải ghi `Independent Review Unavailable`, kèm residual risk, evidence gap và recommendation cho Project Owner. Nội dung chưa thể được coi là approved hoặc accepted chỉ dựa trên internal cross-check.
+
+## 1.2 Copilot Coding Agent
+
+Copilot Coding Agent là công cụ thực thi repository được ủy quyền trong phạm vi Commission. Copilot có thể chỉnh sửa documentation hoặc file được Commission rõ ràng, nhưng không được tự approve, merge, Commission hoặc mở rộng scope.
 
 ## 2. Project Owner
 

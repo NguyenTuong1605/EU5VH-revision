@@ -1,23 +1,49 @@
 # EU5VH-ORG-004 — Governance & Decision Rights
 
 - **Document ID:** EU5VH-ORG-004
-- **Version:** 0.1
+- **Version:** 0.2
 - **Status:** DRAFT
 - **Owner:** Project Owner
 - **Commission:** EU5VH-COMMISSION-ORG-001
 - **Last updated:** 2027-01-01
 
-## 1. Lifecycle
+## 1. Trạng thái theo loại đối tượng
 
-| Trạng thái | Ý nghĩa | Quyền chuyển tiếp |
-|---|---|---|
-| IDEA | Ý tưởng chưa cam kết | Project Owner hoặc AI có thể phân tích |
-| DRAFT | Bản đề xuất cần xem xét | Project Owner review |
-| PENDING | Đang chờ quyết định | Project Owner quyết định hoặc yêu cầu revise |
-| APPROVED | Project Owner đã chấp nhận | Có thể dùng làm baseline hoặc tạo Commission |
-| COMMISSIONED | Công việc có thẩm quyền thực thi | Owner hoặc agent thực hiện trong scope |
-| IMPLEMENTED | Công việc đã được chuẩn bị hoặc tạo ra | AI/independent reviewer kiểm định |
-| VALIDATED | Tiêu chí acceptance đã kiểm tra và evidence đã ghi nhận | Chỉ Project Owner quyết định acceptance/release |
+ORG-004 không định nghĩa lifecycle tổng hợp hoặc lifecycle engine. Trạng thái được áp dụng độc lập theo loại đối tượng.
+
+### 1.1 Document và Decision
+
+| Trạng thái | Ý nghĩa |
+|---|---|
+| IDEA | Ý tưởng hoặc option chưa cam kết |
+| DRAFT | Bản đề xuất cần xem xét |
+| PENDING | Đang chờ Project Owner quyết định |
+| APPROVED | Project Owner đã chấp nhận tài liệu hoặc yêu cầu |
+
+### 1.2 Commission và Execution
+
+| Trạng thái | Ý nghĩa |
+|---|---|
+| COMMISSIONED | Project Owner đã cấp thẩm quyền thực thi trong scope |
+| IMPLEMENTED | Công việc được Commission đã được tạo ra hoặc thực hiện |
+
+### 1.3 Validation và Acceptance
+
+| Trạng thái | Ý nghĩa |
+|---|---|
+| VALIDATED | Kết quả kiểm định đã kiểm tra được tiêu chí phù hợp và evidence đã ghi nhận |
+| ACCEPTED | Project Owner đã nghiệm thu theo criteria |
+| RELEASED | Project Owner đã quyết định phát hành |
+
+`VALIDATED` không đồng nghĩa với `ACCEPTED` hay `RELEASED`.
+
+Một tài liệu có thể là `APPROVED` trong khi Commission triển khai vẫn chưa `IMPLEMENTED`.
+
+## 1.4 Ranh giới với DATA-002
+
+ORG-004 không thay thế DATA-002 v0.8. Những state, lifecycle và quy tắc dữ liệu thuộc phạm vi DATA-002 tiếp tục tuân theo DATA-002. ORG-004 chỉ quy định traceability và thẩm quyền vận hành ở cấp tổ chức.
+
+Các Known Architecture Limitations của Commission và Foundation tiếp tục có hiệu lực.
 
 ## 2. Quyền quyết định
 
@@ -29,7 +55,8 @@
 | Thay đổi source `.yml` | Project Owner Commissioned; agent thực thi có giới hạn |
 | Thay đổi Data Model/technical specification | Project Owner |
 | Đánh giá kỹ thuật | AI và tooling |
-| Đánh giá độc lập | AI hoặc reviewer được giao; không tự thay đổi thẩm quyền |
+| Internal cross-check | AI hoặc Copilot tham gia tạo/thực thi output |
+| Independent Review | Conditional Independent Reviewer không tham gia tạo output |
 | Nghiệm thu và phát hành | Project Owner |
 | Merge tự Agent | Không được phép trừ khi Project Owner cấp quyền cụ thể |
 

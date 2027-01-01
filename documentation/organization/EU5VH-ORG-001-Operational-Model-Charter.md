@@ -1,7 +1,7 @@
 # EU5VH-ORG-001 — Operational Model Charter
 
 - **Document ID:** EU5VH-ORG-001
-- **Version:** 0.1
+- **Version:** 0.2
 - **Status:** DRAFT
 - **Owner:** Project Owner
 - **Commission:** EU5VH-COMMISSION-ORG-001
@@ -39,6 +39,9 @@ Các chức năng này không tạo thành sáu nhân sự độc lập.
 - Project Owner giữ quyền quyết định cuối cùng.
 - AI không tự phê duyệt quyết định thuộc thẩm quyền Project Owner.
 - `IDEA`, `DRAFT`, `PENDING`, `APPROVED`, `COMMISSIONED`, `IMPLEMENTED` và `VALIDATED` phải được phân biệt.
+- Các trạng thái quản trị trong tài liệu organization chỉ áp dụng ở mức tài liệu, quyết định, Commission, thực thi và kết quả kiểm định.
+- Chúng không thay thế hoặc suy đoán vòng đời dữ liệu được quy định bởi DATA-002.
+- Documentation review nội bộ không thay thế Independent Review do chủ thể không tham gia tạo ra output.
 - Không xem kết quả phân tích, bản nháp, commit hoặc kiểm thử PASS là approval.
 - Tự động hóa các tác vụ có quy tắc rõ ràng và dữ liệu kiểm chứng được.
 - Phán đoán ngữ nghĩa, lịch sử hoặc trải nghiệm game phải có đánh giá phù hợp.

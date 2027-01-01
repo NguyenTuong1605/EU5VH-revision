@@ -1,7 +1,7 @@
 # EU5VH-ORG-005 — Operational Readiness Criteria
 
 - **Document ID:** EU5VH-ORG-005
-- **Version:** 0.1
+- **Version:** 0.2
 - **Status:** DRAFT
 - **Owner:** Project Owner
 - **Commission:** EU5VH-COMMISSION-ORG-001
@@ -14,6 +14,17 @@ Tài liệu xác định khi nào mô hình vận hành EU5VH đã sẵn sàng �
 Operational readiness không đồng nghĩa với Approved hoặc Commission giai đoạn dịch mới.
 
 ## 2. Tập nghiệm thu
+
+Mỗi tiêu chí trong checklist phải được ghi theo các trường:
+
+- **Evidence:** tài liệu, file, report, commit hoặc kết quả kiểm thử cụ thể.
+- **Provider:** chủ thể cung cấp evidence.
+- **Verifier:** chủ thể kiểm tra evidence.
+- **Disposition:** `PASS`, `NOT_APPLICABLE`, `OPEN` hoặc `RESIDUAL_RISK_ACCEPTED`.
+- **Owner:** chủ thể chịu trách nhiệm chốt hoặc xử lý gap.
+- **Acceptance link:** PR/Issue/Decision/Commission liên quan.
+
+`NOT_APPLICABLE` cần có lý do. `OPEN` không đủ để kết luận `READY_FOR_REVIEW`. `RESIDUAL_RISK_ACCEPTED` chỉ được ghi khi Project Owner đã disposition residual risk.
 
 ### 2.1 Governance
 
@@ -74,3 +85,14 @@ Trạng thái readiness phải được ghi nhận thành một trong hai dạng
 - `READY_FOR_REVIEW`: evidence đã đủ để Project Owner đánh giá.
 
 Chỉ Project Owner mới được xác nhận `APPROVED` hoặc `COMMISSIONED` cho giai đoạn dịch tiếp theo.
+
+Điều kiện tối thiểu để kết luận `READY_FOR_REVIEW`:
+
+- Không có `OPEN` P0 và không có P1 chưa disposition.
+- Mỗi criterion đều có evidence, provider, verifier, disposition và owner.
+- `NOT_APPLICABLE` có lý do ghi nhận.
+- `OPEN` không đủ để kết luận `READY_FOR_REVIEW`.
+- `RESIDUAL_RISK_ACCEPTED` chỉ tồn tại khi có acceptance record của Project Owner.
+- Independent Review đã hoàn tất hoặc `Independent Review Unavailable` đã được Project Owner disposition.
+
+Project Owner có thể chuyển `READY_FOR_REVIEW` sang `APPROVED` hoặc `NOT_READY`; chưa có evidence đầy đủ thì không được chuyển thẳng sang Commission.
