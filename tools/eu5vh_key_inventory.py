@@ -285,6 +285,9 @@ def compare_inventories(old: dict[str, Any], new: dict[str, Any], target: dict[s
     new_paths = {item["path"] for item in new["files"]}
     target_paths = {item["path"] for item in target["files"]}
     missing_map = sorted(new_paths - set(path_map))
+    extra_map = sorted(set(path_map) - new_paths)
+    if extra_map:
+        raise InventoryError(f"path map contains unknown new-source paths: {extra_map}")
     if missing_map:
         raise InventoryError(f"path map is missing new-source paths: {missing_map}")
     mapped_values = list(path_map.values())
