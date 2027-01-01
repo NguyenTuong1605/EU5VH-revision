@@ -67,11 +67,10 @@ class KeyInventoryTests(unittest.TestCase):
         self.assertEqual(records[0]["raw_value"], "first physical line\nsecond line")
 
     def test_escaped_quote_does_not_close_value(self):
-        records, _ = TOOL.parse_localization(
-            b'QUOTE:0 "before \\"inside\\" after"\n',
-            "source/quotes.yml",
-        )
-        self.assertIn('"inside"', records[0]["raw_value"])
+        slash_quote = bytes([92, 34])
+        raw = b'QUOTE:0 "before ' + slash_quote + b'inside' + slash_quote + b' after"\n'
+        records, _ = TOOL.parse_localization(raw, "source/quotes.yml")
+        self.assertIn(chr(92) + '"inside' + chr(92) + '"', records[0]["raw_value"])
 
     def test_malformed_key_like_line_fails_closed(self):
         with self.assertRaises(TOOL.InventoryError):
