@@ -97,15 +97,15 @@ Any need to change repository permissions, branch protection, secrets, A2 implem
 
 ## 8. Authorization boundary
 
-**Current status: APPROVED — COMMISSIONED.**
+**Historical authorization status at initial approval (2027-01-01): APPROVED — COMMISSIONED.**
 
-The Project Owner has explicitly approved Commission `EU5VH-COMMISSION-CI-02-001 v0.1` on 2027-01-01. The authorized scope is limited to the workflow-dispatch enhancement, its dedicated reviewable PR, and the bounded verification run described in this Commission.
+The Project Owner explicitly approved Commission `EU5VH-COMMISSION-CI-02-001 v0.1` on 2027-01-01. This section preserves the original authorization record and its scope boundaries. Its approval status is historical and is superseded as the document's current status by the Commission Closure Addendum in Section 9.
 
-All exclusions, stop conditions, change controls, acceptance criteria and evidence requirements in this Commission remain binding. Approval does not authorize changing PR #22 from Draft to Ready, merging PR #22, accepting TEC-02, changing repository settings, or declaring Workstream A complete. Those remain separate Project Owner decisions.
+All exclusions, stop conditions, change controls, acceptance criteria and evidence requirements in this Commission remained binding during execution. The original approval did not authorize changing PR #22 from Draft to Ready, merging PR #22, accepting TEC-02, changing repository settings, or declaring Workstream A complete. Those remained separate Project Owner decisions.
 
 ---
 
-**End of Approved Commission**
+**End of historical v0.1 authorization text — superseded by Section 9 closure addendum**
 
 
 ## 9. Commission Closure Addendum — 2027-01-01
