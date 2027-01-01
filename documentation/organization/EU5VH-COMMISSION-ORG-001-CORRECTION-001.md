@@ -6,6 +6,7 @@
 - **Decision ID:** EU5VH-DEC-ORG-CORRECTION-001
 - **Approved by:** Project Owner
 - **Được phê duyệt:** 2027-01-01
+- **Decision evidence:** [EU5VH-DEC-ORG-CORRECTION-001](./EU5VH-DEC-ORG-CORRECTION-001.md)
 - **Owner:** Project Owner
 - **Mô hình:** One-Person + AI Localization Organization
 

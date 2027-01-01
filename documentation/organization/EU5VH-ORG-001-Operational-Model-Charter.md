@@ -23,6 +23,8 @@ Dự án có hai chủ thể chủ đạo:
 
 Automated Tooling là năng lực thực thi của mô hình, không phải chủ thể sở hữu quyền quyết định.
 
+**Copilot Coding Agent** là công cụ thực thi repository tùy chọn. Vai trò này chỉ được kích hoạt trong một Commission rõ ràng, tuân theo Repository Governance, không tự approve, merge, Commission hoặc mở rộng phạm vi. Khi không được sử dụng, AI Localization Partner vẫn thực hiện phân tích, thiết kế và chuẩn bị tài liệu trong giới hạn truy cập được cấp.
+
 ## 3. Sáu chức năng logic
 
 1. Architecture & Governance

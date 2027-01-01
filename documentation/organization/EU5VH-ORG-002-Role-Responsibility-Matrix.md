@@ -19,9 +19,9 @@
 | Dịch và hiệu đính | I | A/R | C | C | C |
 | Quản trị Glossary | A | R | C | C | C |
 | Kiểm tra kỹ thuật hàng loạt | I | A/R | C | R | C |
-| Internal cross-check | I | R | R nếu được giao | R/C | C |
-| Independent Review | I | C | C | C | A/R |
-| Independent Review unavailable | I | R để ghi residual risk | C | C | N/A |
+| Internal cross-check | I | R | R nếu được giao | R/C cho deterministic checks | C |
+| Independent Review | I | C | C | C | A/R về chất lượng review; không phải acceptance |
+| Independent Review unavailable | A | R để ghi residual risk | C | C | N/A |
 | Kiểm thử trong game | A/R | C | C nếu được ủy quyền | C | C |
 | Nghiệm thu và phát hành | A/R | C | C | C | C |
 
@@ -31,6 +31,7 @@
 
 - **Internal Cross-check:** chủ thể tham gia tạo hoặc triển khai output thực hiện kiểm tra nội bộ. Kết quả hỗ trợ phát hiện lỗi nhưng không thay thế Independent Review.
 - **Independent Review:** do Conditional Independent Reviewer thực hiện. Reviewer không được tham gia tạo, sửa hoặc thực thi output được review.
+- `A/R` của Independent Reviewer chỉ xác định trách nhiệm thực hiện review và chịu trách nhiệm về chất lượng báo cáo review. Acceptance cuối cùng thuộc Project Owner.
 - Nếu không có reviewer độc lập, trạng thái phải ghi `Independent Review Unavailable`, kèm residual risk, evidence gap và recommendation cho Project Owner. Nội dung chưa thể được coi là approved hoặc accepted chỉ dựa trên internal cross-check.
 
 ## 1.2 Copilot Coding Agent
@@ -72,6 +73,8 @@ Tooling có thể thực hiện:
 - chạy regression tests;
 - tạo báo cáo tái lập;
 - phát hiện inconsistency và drift.
+
+Trong Internal Cross-check, tooling chỉ thực hiện deterministic checks và tạo evidence. Tooling không thực hiện semantic review, không quyết định tính chính xác ngôn ngữ hoặc lịch sử, và không kết luận chất lượng bản dịch.
 
 Tooling không thay thế đánh giá ngữ nghĩa, lịch sử hoặc hiển thị trong game.
 

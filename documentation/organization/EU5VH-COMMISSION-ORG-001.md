@@ -8,8 +8,8 @@
 - **Decision ID:** EU5VH-DEC-ORG-001
 - **Approved by:** Project Owner
 - **Được phê duyệt:** 2027-01-01
-- **Evidence:** Project Owner approval record for the Operational Model model and the approval of this Commission
-- **Operational charter:** EU5VH-ORG-001 v0.1, DRAFT
+- **Evidence:** [EU5VH-DEC-ORG-001](./EU5VH-DEC-ORG-001.md)
+- **Operational charter:** EU5VH-ORG-001 v0.1 — APPROVED WITH LIMITATIONS; EU5VH-ORG-001 v0.2 — DRAFT
 - **Execution authorization:** Authorized to prepare documentation deliverables only; no approval or release authority
 - **Phạm vi:** Operationalization của mô hình vận hành EU5VH
 - **Correction Commission:** EU5VH-COMMISSION-ORG-001-CORRECTION-001
