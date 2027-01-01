@@ -2,7 +2,7 @@
 
 - **Commission ID:** EU5VH-COMMISSION-WA-A3-EVIDENCE-REPRODUCTION-001
 - **Version:** 0.1
-- **Status:** DRAFT — PENDING PROJECT OWNER APPROVAL
+- **Status:** APPROVED — COMMISSIONED
 - **Date prepared:** 2027-01-01
 - **Commission authority:** Project Owner (approval of Commission establishment; execution approval pending)
 - **Parent Commission:** EU5VH-COMMISSION-WA-A3-001 v0.1
@@ -24,7 +24,7 @@ This is an evidence-integrity pass. It does not expand the technical verificatio
 
 ## 2. Authorization status and scope
 
-**Current status: DRAFT — PENDING PROJECT OWNER APPROVAL.** Approval to establish this Commission is not approval to execute it. No artifact retrieval from an external execution host, test command, repository mutation or PR lifecycle action is authorized until the Project Owner separately approves this Commission.
+**Commission status: APPROVED — COMMISSIONED (Project Owner approval to establish the mandate recorded 2027-01-01). Execution authorization: PENDING — NOT AUTHORIZED.** Approval to establish/commission this mandate is distinct from approval to execute it. No artifact retrieval from an external execution host, test command, repository mutation or PR lifecycle action is authorized until the Project Owner separately grants explicit execution approval.
 
 Upon approval, the authorized work is limited to:
 
@@ -77,7 +77,7 @@ A matching result is a reproduced result for the exact target commit/tree only. 
 ## 4. Acceptance criteria
 
 - **A3-ER-AC-01 — Target identity:** Exact commit and tree are independently verified before execution.
-- **A3-ER-AC-02 — Original artifact custody:** Original transcript and JSON report are acquired as bytes and their size/SHA-256/custody are recorded, or explicitly classified UNAVAILABLE.
+- **A3-ER-AC-02 — Original artifact custody:** PASS only if the original transcript and JSON report bytes are acquired and their original paths, transfer method, byte sizes, SHA-256 digests, acquisition timestamps and custody are recorded. If either original artifact cannot be acquired, AC-02 is NOT MET / BLOCKED — ORIGINAL ARTIFACT UNAVAILABLE. Record retrieval attempts and limitations; an UNAVAILABLE declaration is not a PASS.
 - **A3-ER-AC-03 — Environment provenance:** Actual reproduction host and clean detached checkout state are recorded.
 - **A3-ER-AC-04 — Exact command reproduction:** Only the three commands listed in Section 2 are run, with complete output and exit-code evidence.
 - **A3-ER-AC-05 — No overwrite:** The prescribed JSON output path is confirmed absent before execution; an existing path is a STOP condition.
@@ -117,7 +117,7 @@ Stop and report without improvising if:
 
 1. The pinned commit or tree cannot be verified exactly.
 2. A clean detached checkout cannot be established.
-3. The original artifacts cannot be obtained; record the limitation and continue only with separately approved reproduction steps if otherwise feasible.
+3. The original artifacts cannot be obtained; record AC-02 as NOT MET / BLOCKED and record the retrieval attempts. The three-command reproduction may proceed only if the Project Owner's separate execution approval explicitly permits proceeding with the historical originals unavailable. Fresh reproduction artifacts must remain separately identified and must never substitute for, or be attributed as, the historical original artifacts.
 4. The prescribed JSON output path already exists.
 5. Any command requires a source/test/fixture modification or additional dependency/configuration change outside the approved scope.
 6. Any command fails, hangs, produces unexpected side effects or modifies repository content; preserve outputs and do not attempt an unapproved repair.
@@ -142,15 +142,17 @@ CI remains **PENDING / BLOCKED** until supported exact-SHA CI evidence is indepe
 
 ## 9. Authorization record
 
-- **Approval to establish Commission:** ACCEPTED by Project Owner on 2027-01-01.
-- **Approval to execute Commission:** PENDING — requires separate explicit Project Owner approval.
+- **Approval to establish Commission:** APPROVED by Project Owner on 2027-01-01.
+- **Commission status:** APPROVED — COMMISSIONED.
+- **Approval to execute Commission:** PENDING — NOT AUTHORIZED; requires separate explicit Project Owner approval.
+- **Artifact-custody criterion:** AC-02 PASS only upon acquisition and integrity verification of both original artifacts; otherwise NOT MET / BLOCKED.
 - **Execution status:** NOT STARTED.
 - **Repository changes:** None authorized by this draft.
 - **PR #23 lifecycle changes:** None authorized.
 
 ---
 
-**Commission status:** DRAFT — PENDING PROJECT OWNER APPROVAL  
-**Execution:** NOT AUTHORIZED / NOT STARTED  
+**Commission status:** APPROVED — COMMISSIONED  
+**Execution authorization:** PENDING — NOT AUTHORIZED / NOT STARTED  
 **TEC-04 final acceptance:** NOT GRANTED  
 **Workstream A / ORA acceptance:** NOT GRANTED
