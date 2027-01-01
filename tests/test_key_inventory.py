@@ -106,7 +106,7 @@ class KeyInventoryTests(unittest.TestCase):
             new = TOOL.build_inventory(new_repo, "new", new_sha, "source")
             target = TOOL.build_inventory(target_repo, "target", target_sha, "source")
             report = TOOL.compare_inventories(old, new, target, {"source/sample.yml": "source/sample.yml"})
-            self.assertEqual(report["source_key_added"], [{"key": "KEY_B", "added_occurrences": 1}])
+            self.assertEqual(report["source_key_added"], [{"path": "source/sample.yml", "key": "KEY_B", "added_occurrences": 1}])
             self.assertEqual(report["target_key_missing"][0]["key"], "KEY_B")
             self.assertEqual(report["source_value_changed_lexical_only"][0]["key"], "KEY_A")
 
