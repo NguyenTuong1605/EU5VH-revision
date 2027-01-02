@@ -244,7 +244,7 @@
  # International Organization subtabs
  SUBTAB_IO_OVERVIEW: "$OVERVIEW$"
  SUBTAB_IO_OVERVIEW_TT_TEXT: "Hiển thị các thành viên [special_status|e] trong [international_organization|e] và [actions|e]."
- SUBTAB_IO_OVERVIEW_TT_FLAVOR_TEXT: ""Đoàn kết là sức mạnh.""
+ SUBTAB_IO_OVERVIEW_TT_FLAVOR_TEXT: "Đoàn kết tạo nên sức mạnh."
  SUBTAB_IO_TREASURY: "Bộ Tài chính"
  SUBTAB_IO_TREASURY_TT_TEXT: "Hiển thị [payments|e] và khoản đóng góp vào kho bạc [international_organization|e]."
  SUBTAB_IO_TREASURY_DISABLED_TT_TEXT: "Tab này không khả dụng vì không có yếu tố kinh tế xã hội nào sau đây [laws|e] có hiệu lực: [ShowPolicyName('only_treasury_payment')], [ShowPolicyName('only_emperor_payment')] hoặc [ShowPolicyName('complete_imperial_contribution')]."
@@ -370,7 +370,7 @@
  UNION_LAWS_TAB: "Laws"
  UNION_LAWS_FEDERALIZATION: "Federalization"
  UNION_LAWS_CENTRALIZATION: "Centralization"
- UNION_COMMON_LAWS_HEADER: "Common Laws"
+ UNION_COMMON_LAWS_HEADER: "Luật chung"
  UNION_COUNTRIES_HEADER: "Các quốc gia trong liên minh"
  UNION_COUNTRIES_HEADER_TT: "The countries that make up the Union, each shown with its individual integration level."
  UNION_GLOBAL_INTEGRATION_LEVEL: "Global Integration Level"

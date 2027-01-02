@@ -268,7 +268,7 @@
  flavor_eng.31.entry: "$flavor_eng.31.title$"
  flavor_eng.31.desc: "Chúng tôi nhận được tin về một cuộc đối đầu căng thẳng giữa một trong những thuyền trưởng của chúng tôi, người đã bị một tàu [target_country.GetAdjective] bắt giữ và đối đầu. Theo người đưa tin, thủy thủ đoàn của chúng tôi đã bị ngược đãi rất nặng nề và thuyền trưởng thậm chí còn bị mất một bên tai. Đây chỉ là vòng khiêu khích mới nhất từ phía [target_character2.GetName] đáng khinh, chúng ta phải thể hiện sức mạnh!"
  flavor_eng.31.historical_info: "Chiến tranh Tai Jenkins, sau này hợp nhất thành Chiến tranh Kế vị Áo, bắt nguồn từ một sự cố nhỏ nhưng gây tranh cãi vào năm 1731 giữa lính canh Tây Ban Nha và thủy thủ đoàn của tàu Rebecca thuộc Glasgow. Thuyền trưởng Jenkins tuyên bố rằng khi đang đi thuyền ở vùng biển Caribe, tàu của ông bị người Tây Ban Nha tấn công, thủy thủ đoàn bị ngược đãi và tai ông bị cắt đứt. Ông cũng cáo buộc bị tra tấn và đe dọa giết chết. Mặc dù cuộc chiến không chứng kiến trận đánh lớn nào, nhưng nó đã dẫn đến việc phái hạm đội của Anson, cuối cùng đã đi vòng quanh thế giới, và hạm đội của Đô đốc Edward Vernon đã tấn công các lãnh thổ của Tây Ban Nha ở vùng biển Caribe."
- flavor_eng.31.a: ""Tai đền tai"..."
+ flavor_eng.31.a: "Tai đền tai..."
  eng_captain_jenkins_incident: "Vụ việc của Đại úy Jenkins"
  flavor_eng.31.b: "Chúng ta đừng mạo hiểm gây ra chiến tranh công khai."
  
@@ -1641,7 +1641,7 @@
  flavor_eng.193.b: "Hãy tập hợp những bộ óc xuất chúng nhất của chúng ta để thảo luận về vấn đề này."
  flavor_eng.193.c: "Nó chỉ là một cuốn sách."
  flavor_eng.193.tt: "Việc thành lập các quán cà phê trên khắp nước Anh tạo điều kiện thuận lợi cho việc lan truyền các khái niệm được nêu trong #italic Principia#! đến đông đảo công chúng hơn."
- flavor_eng.193.historical_info: ""Philosophiæ Naturalis Principia Mathematica", thường được biết đến với tên gọi Principia, được coi là tác phẩm vĩ đại nhất của Isaac Newton. Ban đầu được xuất bản bằng tiếng Latinh, đây là một trong những cuốn sách khoa học có ảnh hưởng nhất từng được viết."
+ flavor_eng.193.historical_info: "Philosophiæ Naturalis Principia Mathematica, thường được gọi là Principia, được xem là công trình vĩ đại nhất của Isaac Newton. Tác phẩm được xuất bản lần đầu bằng tiếng Latinh và là một trong những cuốn sách khoa học có ảnh hưởng sâu rộng nhất từng được viết."
 
  flavor_eng.195.title: "Cuộc khủng hoảng loại trừ"
  flavor_eng.195.entry: "$flavor_eng.195.title$"

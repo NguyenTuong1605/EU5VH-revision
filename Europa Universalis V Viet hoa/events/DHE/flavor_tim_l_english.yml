@@ -28,7 +28,7 @@
  flavor_tim.4.historical_info: "Abd-al-Razzāq Samarqandī là thành viên của phái đoàn ngoại giao Timurid đến Kozhikode vào những năm 1440, nơi ông đã ghi chép lại mọi điều mình chứng kiến. Biên niên sử của ông bao gồm những mô tả chi tiết về cuộc sống và các sự kiện diễn ra trong thành phố, cũng như từ thành phố cổ Vijayanagara, và các ghi chép về hoạt động thương mại và các tàu buôn ra vào thành phố. Những tác phẩm của ông là một nguồn tư liệu quý giá giúp hiểu rõ hơn về văn hóa xã hội của khu vực này vào thế kỷ 15."
 
  flavor_tim.5.title: "$flavor_tim.4.title$"
- flavor_tim.5.entry: ""
+ flavor_tim.5.entry: "Sứ bộ đến Trung Quốc"
  flavor_tim.5.desc: "[target_country.GetLongName] là người thừa kế của một di sản văn hóa hàng nghìn năm tuổi đã thu hút sự chú ý của tất cả [ShowContinentName('asia')]. Việc duy trì mối quan hệ với họ sẽ vô cùng quan trọng nếu chúng ta muốn nâng tầm bản thân lên cùng đẳng cấp văn hóa nổi bật đó. Vì mục đích này, [target_artist.GetName] gần đây đã đề nghị [target_artist.GetHerHis] cung cấp dịch vụ trước [ROOT.GetCountry.GetGovernment.GetCourtTitle] để tiến hành một phái đoàn ngoại giao đến [target_country.GetCapital.GetName]. Những tường thuật của [target_artist.GetHerHis|U] về chuyến đi và cuộc sống ở [target_country.GetNameWithNoTooltip] sẽ nâng cao nhận thức của mọi người về chúng ta, và chúng ta có thể học hỏi được nhiều điều từ những phát hiện của [target_artist.GetHerHis] ở đó."
  flavor_tim.5.a: "$flavor_tim.4.a$"
  flavor_tim.5.b: "$flavor_tim.4.b$"
@@ -185,7 +185,7 @@
  flavor_tim_1100_shared: "Sự trỗi dậy của [target_character.GetNameWithNoTooltip]"
 
  flavor_tim.1100.title: "$flavor_tim_1100_shared$"
- flavor_tim.1100.entry: ""
+ flavor_tim.1100.entry: "Sự trỗi dậy của Fazlallah"
  flavor_tim.1100.desc: "Phong trào Ḥurūfī đã phát triển đáng kể, trở thành một lực lượng tôn giáo mới trong [ROOT.GetCountry.GetName]. Được dẫn dắt bởi [target_character.GetName], ông ta tuyên bố rằng mình là hiện thân của [target_character.GetReligion.GetGodName], và sẽ xuất hiện với tư cách là Mahdī trong ngày phán xét. Tất cả những điều này đều là lời nói điên rồ, nhưng việc hành quyết ông ta có thể dẫn đến một cuộc nổi loạn."
  flavor_tim.1100.a: "Anh ấy có thể ở lại."
  flavor_tim.1100.b: "Hãy trục xuất hắn ngay lập tức!"
