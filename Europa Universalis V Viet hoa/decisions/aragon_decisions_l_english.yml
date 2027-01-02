@@ -1,0 +1,7 @@
+﻿l_english:
+ ara_coronate_ruler.title: "$flavor_ara.22.title$"
+ ara_coronate_ruler.title.entry: "$flavor_ara.22.entry$"
+ ara_coronate_ruler.desc: "[target_character.GetName] đã lên ngôi, và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cùng [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đã tụ họp để chứng kiến lễ đăng quang tại địa điểm danh giá [ShowLocationName('zaragoza')], nơi [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ tuyên thệ duy trì luật pháp của [ROOT.GetCountry.GetFlavorRank], quyền tự do của nhân dân và đặc quyền của các đẳng cấp."
+ ara_coronate_ruler.desc.entry: "Một vị quân chủ mới lên ngôi sẽ không thể bảo đảm lòng trung thành của [ShowEstateTypeName('nobles_estate')] và [ShowEstateTypeName('peasants_estate')] trừ phi tổ chức lễ đăng quang phù hợp. Một quân chủ chưa đăng quang là quân chủ chưa được công nhận."
+ ara_coronate_ruler.a: "$flavor_ara.23.a$"
+ ara_coronate_ruler.b: "Hãy xóa bỏ truyền thống này."

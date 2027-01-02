@@ -1,0 +1,7 @@
+﻿l_english:
+ market_decline.1.title: "Sự suy tàn của [withering_market.GetNameWithNoTooltip]"
+ market_decline.1.desc: "Thị trường tại [withering_market.GetCenterLocation.GetName] không còn là trung tâm thương mại như trước. Chỉ còn một số ít địa điểm gắn với nó, thương nhân của chúng ta ngày càng chuyển hàng hóa sang những thị trường láng giềng được phục vụ tốt hơn. Nếu để nguyên tình trạng này, thị trường sẽ suy thoái thành một trạm thu phí trên con đường dẫn đến nơi nào đó.\n\nNội các đang hỏi chúng ta muốn xử lý sự suy giảm như thế nào."
+ market_decline.1.a: "Trợ cấp thương nhân và duy trì thị trường."
+ market_decline.1.b: "Giải thể chợ và để các địa điểm gia nhập thị trường láng giềng phù hợp."
+ market_decline.1.b.tt: "[market|e] [withering_market.GetName] bị giải thể. Các địa điểm của nó chuyển sang [market|e] tốt nhất kế tiếp."
+ market_decline.1.c: "Chấp nhận sự suy tàn và để thương nhân tự quyết."

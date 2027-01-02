@@ -1,0 +1,18 @@
+﻿l_english:
+ maghrebi_cultural_change_events.1000.title: ""
+ maghrebi_cultural_change_events.1000.desc: ""
+ maghrebi_cultural_change_events.1000.a: ""
+ 
+ maghrebi_cultural_change_events.1001.title: ""
+ maghrebi_cultural_change_events.1001.desc: ""
+ maghrebi_cultural_change_events.1001.a: ""
+ 
+ maghrebi_cultural_change_events.1002.title: ""
+ maghrebi_cultural_change_events.1002.desc: ""
+ maghrebi_cultural_change_events.1002.a: ""
+
+ maghrebi_cultural_change_events.1004.title: "Sự trơ trẽn của những người định cư [ShowCultureNameWithNoTooltip('andalusi')]"
+ maghrebi_cultural_change_events.1004.desc: "Những năm gần đây đã chứng kiến dòng người [ShowCultureName('andalusi')] lớn từ [ShowRegionName('iberia_region')] do bị đàn áp tràn lan tại đó đối với anh em [ShowReligionGroupAdjective('muslim')] của chúng ta. Dù [ROOT.GetCountry.GetReligion.GetGodName] đã ban cho họ một tổ ấm mới, những người mới đến quá đỗi càn rỡ lại công khai phàn nàn về mức sống ở [ShowRegionName('maghreb_region')] trong khi ca ngợi những người còn ở lại tại các quốc gia [ShowReligionGroupAdjective('christian')] đáng ghét!\n\nMột thành viên nổi tiếng của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] ở [target_pop2.GetName] đã ví thái độ này với việc 'suýt nữa đánh mất đức tin'."
+ maghrebi_cultural_change_events.1004.a: "Nếu [ShowRegionNameWithNoTooltip('iberia_region')] tốt đến vậy, vì sao họ không trở về?"
+ maghrebi_cultural_change_events.1004.b: "Cố gắng làm dịu cả hai bên."
+

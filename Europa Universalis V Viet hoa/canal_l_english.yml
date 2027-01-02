@@ -1,0 +1,20 @@
+﻿l_english:
+ # Decision category
+ DECISION_CATEGORY_INFRASTRUCTURE: "Cơ sở hạ tầng"
+
+ # CConstruction name/tooltip strings used by CConstruction::GetNameWithNoTooltip
+ # and CConstruction::GetTooltip when _IsCanal is set.
+ CANAL_CONSTRUCTING: "Đang xây kênh đào tại [LOCATION.GetNameWithNoTooltip]"
+ CANAL_CONST_DETAILS_TIP: "Một kênh đào có thể thông hành sẽ được xây xuyên qua [LOCATION.GetNameWithNoTooltip], mở ra tuyến đường mới giữa các biển mà nó nối."
+
+ # Advances
+ suez_canal_advance: "Dự án kênh đào Suez"
+ suez_canal_advance_desc: "Khảo sát và bắt đầu xây dựng con kênh xuyên eo đất Suez, mở tuyến đường trực tiếp giữa Địa Trung Hải và Biển Đỏ.\n\nMở khóa [decision|e] #Y $build_suez_canal.title$#!, yêu cầu chúng ta nắm giữ cả Suez và Tinnis."
+ panama_canal_advance: "Dự án kênh đào Panama"
+ panama_canal_advance_desc: "Khảo sát và bắt đầu xây dựng con kênh xuyên eo đất Panama, nối liền Đại Tây Dương và Thái Bình Dương.\n\nMở khóa [decision|e] #Y $build_panama_canal.title$#!, yêu cầu chúng ta nắm giữ Panama."
+
+ CANAL_LOCATION: "Kênh đào"
+ CANAL_LOCATION_DESC: "Một kênh đào có thể thông hành cắt ngang địa điểm này, mở thông lối giữa các biển mà nó nối."
+ CANAL_LOCATION_RESTRICTED: "Hiện chỉ cho phép đồng minh và chư hầu của chủ sở hữu kênh đào qua lại."
+ CANAL_LOCATION_RESTRICTED_FOR_US: "Chúng ta không đủ điều kiện và hiện không thể đi qua kênh đào này."
+ CANAL_LOCATION_NOT_RESTRICTED: "Hiện chúng ta có thể đi qua kênh đào này."

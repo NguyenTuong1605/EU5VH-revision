@@ -1,0 +1,17 @@
+﻿l_english:
+ shurat: "Šurāh"
+ 
+ ibadi_events.1.title: "$legacy_of_rustamids$"
+ ibadi_events.1.desc: "$legacy_of_rustamids_desc$\n\nTiếp bước tinh thần của các Imamate xưa, [target_character.GetName] vừa được tuyên bố là [ShowPolicyName('ibadi_zuhur_imam_policy')] đầu tiên cai trị tại [ShowRegionName('maghreb_region')]. Từ nay những người trung thành sẽ không còn bị ép sống dưới [ShowPolicyNameWithNoTooltip('ibadi_kitman_imam_policy')]."
+ ibadi_events.1.a: "Một kỷ nguyên mới đang bắt đầu."
+ ibadi_events.1.b: "Quả thật, [ROOT.GetCountry.GetReligion.GetGodName] đang mỉm cười với chúng ta."
+
+ may_adopt_a_different_color: "Chúng ta có thể dùng #Y màu Xanh lam đậm#! làm màu quốc gia"
+ rustamids_adopt_different_color: "Chúng ta dùng #Y màu Xanh lam đậm#! làm màu quốc gia"
+
+ ibadi_events.2.title: "Một 'Imām yếu kém"
+ ibadi_events.2.desc: "[target_estate.GetName] ngày càng bất mãn với sự cai trị của [target_character.GetName], một [ShowPolicyName('ibadi_daif_imam_policy')]. Rốt cuộc, quyền thống trị của một 'Imām yếu kém chỉ được dung thứ trong thời khủng hoảng, còn tín đồ [ShowReligionAdjective('ibadi')] của [ROOT.GetCountry.GetName] giờ không còn chịu nguy hiểm nữa."
+ ibadi_events.2.a: "Chúng ta phải tìm ứng viên tốt hơn để dẫn dắt."
+
+ ibadi_weak_imam_penalty_tt: "[ShowPolicyName('ibadi_daif_imam_policy')] will give us scaling penalties until we change our [ruler|e] with [ShowGenericActionName('return_to_zuhur_imamate')]"
+ has_penalty_for_weak_imam: "A [ShowModifierTypeName('clergy_estate_target_satisfaction')] penalty is applied if the country no longer fulfills the requirements and #Y $ibadi_events.2.title$#! [event|e] has fired"

@@ -1,0 +1,17 @@
+﻿l_english:
+
+ expedition_succession_events.new_leader_tt: "[target_leader.GetName] tiếp nhận chỉ huy đoàn thám hiểm"
+ expedition_succession_events.morale_down_tt: "Tinh thần thủy thủ đoàn suy giảm sau khi mất người lãnh đạo (#R -20#! Đạo đức thủy thủ)"
+
+ expedition_succession_events.1.title: "Bàn tay mới bên bản đồ"
+ expedition_succession_events.1.desc: "Tin từ [ROOT.GetCountry.GetCapital.GetName] cho biết thủ lĩnh đoàn thám hiểm đã qua đời. May thay, trong số các sĩ quan còn trên thuyền có một người đủ học vấn và bản lĩnh để đọc bản đồ, giữ đoàn quân, và những người khác đã nghe theo ông ta từ sau mất mát đó.\n\nThủy thủ đoàn xác nhận ông làm chỉ huy, và đoàn thám hiểm tiếp tục hành trình dưới quyền ông."
+ expedition_succession_events.1.a: "Hãy để vậy. Hành trình tiếp tục."
+
+ expedition_succession_events.2.title: "Thuyền Trưởng tướng mới"
+ expedition_succession_events.2.desc: "Tin đến [ROOT.GetCountry.GetCapital.GetName] cho biết đô đốc hạm đội đã qua đời. Hạm đội không thể đi vào vùng biển này nếu không có người chỉ huy, nhưng may thay một trong các sĩ quan đủ uy và năng lực để mọi người coi lời ông như pháp lệnh, và ông đã chiếm boong tàu chỉ huy.\n\nCác sĩ quan xác nhận ông làm chỉ huy mới của hạm đội, và chuyến đi tiếp tục dưới sự lãnh đạo của ông."
+ expedition_succession_events.2.a: "Hãy để vậy. Hạm đội tiếp tục khởi hành."
+
+ expedition_succession_events.generic_new_leader_tt: "[target.GetName] takes command of the expedition"
+ expedition_succession_events.3.title: "Command Passes On"
+ expedition_succession_events.3.desc: "A dispatch carried home by the last returning boat reports that [former_leader.GetName], who led the expedition, has died in the field. The company did not wait for instructions; by the time the letter was sealed the survivors had already settled the question among themselves, as men far from any court tend to do.\n\n[target.GetName] has taken command, and the expedition presses on."
+ expedition_succession_events.3.a: "The work is bigger than any one man."

@@ -1,0 +1,7 @@
+﻿l_english:
+ thalassocracy_events.1.title: "Thành quả lao động"
+ thalassocracy_events.1.desc_success: "Việc mở rộng hải quân với tốc độ nhanh đã đạt thành công rực rỡ! Rất nhiều tàu mới được đóng hoặc hiện đại hóa, do các thủy thủ lành nghề vận hành, chắc chắn sẽ gieo nỗi sợ cho kẻ thù và đối thủ. Từ nay, hải tặc hung ác hay hạm đội mang cờ xâm lược sẽ không còn cản trở sự thống trị biển khơi của chúng ta. Khi các tuyến hàng hải được bảo đảm, chúng ta sẽ dễ dàng cai trị những bờ biển xa xôi và phô diễn sức mạnh trên khắp đại dương."
+ thalassocracy_events.1.desc_failure: "Sau nhiều năm tranh luận khó khăn để tìm nguồn tài trợ cho hải quân, giờ chúng ta buộc phải từ bỏ giấc mơ thống trị bằng biển. Không có hải quân mạnh hậu thuẫn tham vọng quốc gia hùng mạnh trên biển, chúng ta không thể bảo vệ vùng thủy vực trước đối thủ và thuyền độc quyền."
+ thalassocracy_events.1.a: "Đế quốc hàng hải của chúng ta sẽ thịnh vượng!"
+ unlock_thalassocracy_reform_tt: "Mở khóa [ShowGovernmentReformName('thalassocracy_reform')] [government_reform|e]"
+ thalassocracy_events.1.b: "Chúng ta phải sống chung với thất bại của mình."

@@ -1,0 +1,6 @@
+﻿l_english:
+ prospect_for_coal.title: "Thăm dò than"
+ prospect_for_coal.desc: "Thời đại hơi nước và sắt thép vận hành nhờ than, và chính vùng đất của chúng ta có thể chứa thứ mà công nghiệp đang khát khao. Hãy dùng vốn chính trị để cử các đội địa chất và kỹ sư khai thác đến những vùng có trữ lượng than, khảo sát địa hình, đào các giếng thử dọc theo các vỉa đầy triển vọng và mở hầm mới tại nơi đất đai cho ra sản lượng dồi dào nhất. Các khảo sát viên sẽ bắt đầu từ những tài sản nông thôn kém hiệu quả nhất, nơi việc chuyển ruộng sang mỏ than gây ít tổn thất, và công trường mới sẽ khởi đầu nhỏ trước khi mở rộng để cung cấp nhiên liệu cho lò luyện."
+ prospect_for_coal.a: "Giao nhiệm vụ khảo sát."
+ prospect_for_coal_effect_tt: "[coal_prospect_location.GetName] giờ sẽ sản xuất [ShowGoodsName('coal')] thay cho [coal_prospect_location.GetRawMaterial.GetName]"
+ prospect_for_coal.historical_info: "Các mỏ than lớn ở Ruhr, Thượng Silesia và Nam Wales đã cung cấp động lực cho Cách mạng Công nghiệp, và cuộc tìm kiếm than có hệ thống đã biến các vùng nông thôn yên tĩnh thành một trong những khu công nghiệp đông đúc nhất thế giới. Công tác khảo sát địa chất trưởng thành thành một ngành chuyên môn vào cuối thế kỷ XVIII và đầu thế kỷ XIX, khi các quốc gia và doanh nhân chạy đua xác định nguồn nhiên liệu mà thời đại máy móc mới đang phụ thuộc."
