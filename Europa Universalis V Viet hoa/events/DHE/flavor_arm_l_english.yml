@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
  flavor_arm.1.title: "Sự mất mát tri thức"
  flavor_arm.1.entry: "$flavor_arm.1.title$"
  flavor_arm.1.desc: "Trong nhiều thế kỷ, [ShowBuildingTypeName('university')] của [target_location.GetName] đã phục vụ nhân dân ta như một trung tâm văn hóa và khoa học. Từng hưng thịnh dưới sự bảo trợ của các gia đình quý tộc nổi tiếng, những năm gần đây đã mang đến những bất hạnh lớn cho những người bảo trợ của cơ sở này. Sự mất mát về tài sản đã dẫn đến việc nhiều môn học bị loại bỏ, và nhiều giảng viên mất việc. Nếu [ShowBuildingTypeNameWithNoTooltip('university')] không nhận được sự hỗ trợ, người ta e rằng nó có thể đóng cửa..."

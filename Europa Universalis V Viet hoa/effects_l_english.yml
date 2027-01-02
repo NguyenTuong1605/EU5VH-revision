@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  # Common
  NOTHING_HAPPENS_EFFECT: "Không có gì xảy ra"
@@ -67,7 +67,7 @@
  PAST_SET_AGE_PREFERENCE_EFFECT: "Đã tập trung vào $NAME|V$ trong thời đại này:\n$POSSIBLE$"
  PAST_WE_SET_AGE_PREFERENCE_EFFECT: "Chúng tôi tập trung vào $NAME|V$ điều này [age|e], điều này đã cho phép truy cập vào những điều sau [advances|e]:\n$POSSIBLE$"
  PAST_THIRD_SET_AGE_PREFERENCE_EFFECT: "[COUNTRY.GetName|U] tập trung vào $NAME|V$ độ tuổi này"
- 
+
  JOIN_WAR_EFFECT: "Nối [TARGET_WAR.GetName] ở bên cạnh $WHO$"
  THIRD_JOIN_WAR_EFFECT: "[COUNTRY.GetName|U] nối [TARGET_WAR.GetName] ở phía $WHO$"
  WE_JOIN_WAR_EFFECT: "Chúng tôi tham gia cùng [TARGET_WAR.GetName] về phía $WHO$"
@@ -93,15 +93,15 @@
  PAST_DESTROY_REBEL_EFFECT: "[REBEL.GetName] đã đầu hàng!"
  THIRD_DESTROY_REBEL_EFFECT: "[REBEL.GetName] sẽ đầu hàng!"
  PAST_THIRD_DESTROY_REBEL_EFFECT: "[REBEL.GetName] đã đầu hàng!"
- 
- 
+
+
  SETUP_LOAN_EFFECT: "Cung cấp [TARGET_COUNTRY.GetName] một [loan|e] của $AMOUNT|2V$@gold! với [interest|e] hàng năm của [TARGET_COUNTRY.GetModifierValue('bank_interest')]"
  FIRST_SETUP_LOAN_EFFECT: "Chúng tôi sẽ cung cấp [TARGET_COUNTRY.GetName] một [loan|e] của $AMOUNT|2V$@gold! với [interest|e] hàng năm của [Player.GetModifierValue('bank_interest')]"
  THIRD_SETUP_LOAN_EFFECT: "[COUNTRY.GetName|U] sẽ cung cấp cho [TARGET_COUNTRY.GetName] một [loan|e] của $AMOUNT|V2$@gold! với [interest|e] hàng năm của [TARGET_COUNTRY.GetModifierValue('bank_interest')]"
  PAST_SETUP_LOAN_EFFECT: "Đã cho [TARGET_COUNTRY.GetName] một [loan|e] của $AMOUNT|V2$@gold! với [interest|e] hàng năm của [TARGET_COUNTRY.GetModifierValue('bank_interest')]"
  PAST_FIRST_SETUP_LOAN_EFFECT: "Chúng tôi đã trao [TARGET_COUNTRY.GetName] một [loan|e] của $AMOUNT|V2$@gold! với một [interest|e] hàng năm của [Player.GetModifierValue('bank_interest')]"
  PAST_THIRD_SETUP_LOAN_EFFECT: "[COUNTRY.GetName|U] đã cho [TARGET_COUNTRY.GetName] một [loan|e] của $AMOUNT|V2$@gold! với mức [interest|e] hàng năm của [TARGET_COUNTRY.GetModifierValue('bank_interest')]"
- 
+
  CREATE_ESTATE_LOAN_EFFECT: "Lấy một [loan|e] của $AMOUNT|2V$@gold! từ [estates|e] trong $MONTHS$ tháng với lãi #r $INTEREST|2-V%$#!"
  FIRST_CREATE_ESTATE_LOAN_EFFECT: "Chúng tôi lấy một phần [loan|e] của $AMOUNT|2V$@gold! từ [estates|e] trong $MONTHS$ tháng với lãi suất #r $INTEREST|2-V%$#!"
  THIRD_CREATE_ESTATE_LOAN_EFFECT: "[COUNTRY.GetName|U] lấy một [loan|e] của $AMOUNT|2V$@gold! từ [estates|e] trong $MONTHS$ tháng với #r $INTEREST|2-V%$#! lãi"
@@ -137,7 +137,7 @@
  PAST_FORCE_UNION_EFFECT: "Đã ép buộc một [union|e] với [TARGET_COUNTRY.GetName] với [COUNTRY.GetName] phụ trách"
  PAST_WE_FORCE_UNION_EFFECT: "Chúng tôi đã ép buộc một [union|e] với [TARGET_COUNTRY.GetName] và chúng tôi chịu trách nhiệm"
  PAST_THIRD_FORCE_UNION_EFFECT: "[COUNTRY.GetName|U] đã ép buộc một [union|e] với [TARGET_COUNTRY.GetName] với [COUNTRY.GetNameWithNoTooltip] phụ trách"
- 
+
  SET_PARLIAMENT_ACTIVE_EFFECT: "$PARLIAMENT$ sẽ được gọi là"
  FIRST_SET_PARLIAMENT_ACTIVE_EFFECT: "Chúng ta sẽ triệu tập $PARLIAMENT$ vào phiên họp."
  THIRD_SET_PARLIAMENT_ACTIVE_EFFECT: "$PARLIAMENT$ sẽ được gọi cho $WHO$"
@@ -163,7 +163,7 @@
  PAST_FAIL_PARLIAMENT_EFFECT: "Đã thất bại ở $PARLIAMENT_ISSUE$ trong $PARLIAMENT$"
  PAST_FIRST_FAIL_PARLIAMENT_EFFECT: "Chúng ta đã thất bại trong $PARLIAMENT_ISSUE$ ở $PARLIAMENT$"
  PAST_THIRD_FAIL_PARLIAMENT_EFFECT: "$WHO$ đã thất bại trong $PARLIAMENT_ISSUE$ ở $PARLIAMENT$"
- 
+
  SET_BANKRUPTCY_EFFECT: "Sẽ tuyên bố [bankruptcy|e]"
  FIRST_SET_BANKRUPTCY_EFFECT: "Chúng tôi sẽ tuyên bố [bankruptcy|e]"
  THIRD_SET_BANKRUPTCY_EFFECT: "[COUNTRY.GetName|U] sẽ khai báo [bankruptcy|e]"
@@ -262,9 +262,9 @@
  FIRST_SET_PARLIAMENT_TYPE_EFFECT: "Chúng tôi đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  THIRD_SET_PARLIAMENT_TYPE_EFFECT: "$WHO$ đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  PAST_SET_PARLIAMENT_TYPE_EFFECT: "Đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
- PAST_FIRST_SET_PARLIAMENT_TYPE_EFFECT: "Chúng tôi đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName\n$ESTATES_EFFECT$"
+ PAST_FIRST_SET_PARLIAMENT_TYPE_EFFECT: "Chúng tôi đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  PAST_THIRD_SET_PARLIAMENT_TYPE_EFFECT: "$WHO$ đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
- 
+
  SET_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Đặt mức hỗ trợ trong $PARLIAMENT$ thành $VALUE|2%Y$"
  NEG_SET_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Đặt mức hỗ trợ trong $PARLIAMENT$ thành $VALUE|2%Y$"
  FIRST_SET_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Chúng tôi đặt mức hỗ trợ trong $PARLIAMENT$ thành $VALUE|2%Y$"
@@ -310,7 +310,7 @@
  PAST_BRIBE_ESTATE_EFFECT: "Đã hối lộ $ESTATE$ của [TARGET_COUNTRY.GetName]:\n$ON_BRIBE_EFFECT$\n$ON_ACCPET_EFFECT$"
  PAST_FIRST_BRIBE_ESTATE_EFFECT: "Chúng tôi đã hối lộ $ESTATE$ của [TARGET_COUNTRY.GetName]:\n$ON_BRIBE_EFFECT$\n$ON_ACCPET_EFFECT$"
  PAST_THIRD_BRIBE_ESTATE_EFFECT: "[COUNTRY.GetName|U] đã hối lộ $ESTATE$ của [TARGET_COUNTRY.GetName]:\n$ON_BRIBE_EFFECT$\n$ON_ACCPET_EFFECT$"
- 
+
  GAIN_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Nhận được sự ủng hộ $VALUE|2%G$ ở $PARLIAMENT$"
  FIRST_GAIN_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Chúng tôi nhận được sự hỗ trợ $VALUE|2%G$ trong $PARLIAMENT$"
  THIRD_GAIN_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "$WHO$ nhận được sự ủng hộ $VALUE|2%G$ ở $PARLIAMENT$"
@@ -323,9 +323,9 @@
  PAST_LOSE_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Đã mất hỗ trợ $VALUE|2%R$ trong $PARLIAMENT$"
  PAST_FIRST_LOSE_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Chúng tôi đã mất $VALUE|2%R$ sự hỗ trợ trong $PARLIAMENT$"
  PAST_THIRD_LOSE_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "$WHO$ mất $VALUE|2%R$ hỗ trợ trong $PARLIAMENT$"
- 
- 
- 
+
+
+
 
  SET_DYNASTY_NAME_TYPE_EFFECT: "Sẽ thay đổi Loại Tên thành $TYPE$"
  THIRD_SET_DYNASTY_NAME_TYPE_EFFECT: "[DYNASTY.GetName|U] sẽ thay đổi Loại Tên thành $TYPE$"
@@ -359,7 +359,7 @@
  EFFECT_RESEARCH_ADVANCE_PAST_WE: "Chúng tôi đã nhận được khoản tiền ứng trước [TARGET_ADVANCE_DEFINITION.GetName]"
  EFFECT_RESEARCH_ADVANCE_PAST_THIRD: "[COUNTRY.GetName|U] đã nhận được [TARGET_ADVANCE_DEFINITION.GetName] tiền ứng trước"
 
- 
+
  ADD_POLICY_EFFECT: "Thực thi [TARGET_POLICY.GetName] [policy|e] trong [law_icon] [TARGET_POLICY.GetLaw.GetName]"
  WE_ADD_POLICY_EFFECT: "Chúng tôi thực hiện [TARGET_POLICY.GetName] [policy|e] trong [law_icon] [TARGET_POLICY.GetLaw.GetName]"
  THIRD_ADD_POLICY_EFFECT: "[COUNTRY.GetName|U] thực hiện [TARGET_POLICY.GetName] [policy|e] trong [law_icon] [TARGET_POLICY.GetLaw.GetName]"
@@ -393,7 +393,7 @@
  PAST_REVOKE_ESTATE_EFFECT: "Đã bị thu hồi $NAME$ từ $TYPE$"
  PAST_WE_REVOKE_ESTATE_EFFECT: "Chúng tôi đã thu hồi $NAME$ từ $TYPE$"
  PAST_THIRD_REVOKE_ESTATE_EFFECT: "[COUNTRY.GetName|U] bị thu hồi $NAME$ từ $TYPE$"
- 
+
  PAY_PRICE_EFFECT: "Trả tiền $PRICE$"
  WE_PAY_PRICE_EFFECT: "Chúng tôi trả $PRICE$"
  THIRD_PAY_PRICE_EFFECT: "[COUNTRY.GetName|U] trả $PRICE$"
@@ -435,28 +435,28 @@
  PAST_ADD_COUNTRY_MODIFIER_FOREVER: "Đã đạt được $MODIFIER|V$ cho đến $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_FIRST_ADD_COUNTRY_MODIFIER_FOREVER: "Chúng ta đã đạt được $MODIFIER|V$ cho đến $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_THIRD_ADD_COUNTRY_MODIFIER_FOREVER: "[COUNTRY.GetName|U] đạt được $MODIFIER|V$ cho đến $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
- 
+
  CHANGE_CULTURE_EFFECT: "Ôm lấy [TARGET_CULTURE.GetName] như [primary_culture|e]"
  FIRST_CHANGE_CULTURE_EFFECT: "Chúng tôi coi [TARGET_CULTURE.GetName] là [primary_culture|e] của chúng tôi"
  THIRD_CHANGE_CULTURE_EFFECT: "[COUNTRY.GetName|U] ôm lấy [TARGET_CULTURE.GetName] như [primary_culture|e] của họ"
  PAST_CHANGE_CULTURE_EFFECT: "Được đón nhận [TARGET_CULTURE.GetName] như [primary_culture|e]"
  PAST_FIRST_CHANGE_CULTURE_EFFECT: "Chúng tôi đã đón nhận [TARGET_CULTURE.GetName] như là [primary_culture|e] của chúng tôi"
  PAST_THIRD_CHANGE_CULTURE_EFFECT: "[COUNTRY.GetName|U] đã đón nhận [TARGET_CULTURE.GetName] như [primary_culture|e] của họ"
- 
+
  FORM_NEW_CULTURE_EFFECT: "Tạo thành một [primary_culture|e] mới"
  FIRST_FORM_NEW_CULTURE_EFFECT: "Chúng tôi thành lập một [primary_culture|e] mới"
  THIRD_FORM_NEW_CULTURE_EFFECT: "[COUNTRY.GetName|U] tạo thành một [primary_culture|e] mới"
  PAST_FORM_NEW_CULTURE_EFFECT: "Đã thành lập một [primary_culture|e] mới"
  PAST_FIRST_FORM_NEW_CULTURE_EFFECT: "Chúng tôi đã thành lập một [primary_culture|e] mới"
  PAST_THIRD_FORM_NEW_CULTURE_EFFECT: "[COUNTRY.GetName|U] đã thành lập một [primary_culture|e] mới"
- 
+
  MERGE_CULTURE_GROUP_EFFECT: "[merged_culture_group_merges|E] một [TARGET_CULTURE_GROUP.GetName] [culture_group|e] thành một [primary_culture|e] mới"
  FIRST_MERGE_CULTURE_GROUP_EFFECT: "Chúng tôi [merged_culture_group_merge|E] [culture_group|e] thành một [primary_culture|e] mới"
  THIRD_MERGE_CULTURE_GROUP_EFFECT: "[COUNTRY.GetName|U] [merged_culture_group_merges|E] cái [TARGET_CULTURE_GROUP.GetName] [culture_group|e] thành một cái mới [primary_culture|e]"
  PAST_MERGE_CULTURE_GROUP_EFFECT: "[merged_culture_group_merged|E] cái [TARGET_CULTURE_GROUP.GetName] [culture_group|e] thành một cái mới [primary_culture|e]"
  PAST_FIRST_MERGE_CULTURE_GROUP_EFFECT: "Chúng tôi [merged_culture_group_merged|E] [TARGET_CULTURE_GROUP.GetName] [culture_group|e] thành một [primary_culture|e] mới"
  PAST_THIRD_MERGE_CULTURE_GROUP_EFFECT: "[COUNTRY.GetName|U] [merged_culture_group_merged|E] cái [TARGET_CULTURE_GROUP.GetName] [culture_group|e] thành một cái mới [primary_culture|e]"
- 
+
  CHANGE_RELIGION_EFFECT: "Chuyển đổi thành [TARGET_RELIGION.GetName] [religion|e]"
  FIRST_CHANGE_RELIGION_EFFECT: "Chúng ta chuyển đổi sang [TARGET_RELIGION.GetName] [religion|e]"
  THIRD_CHANGE_RELIGION_EFFECT: "[COUNTRY.GetName|U] chuyển đổi thành [TARGET_RELIGION.GetName] [religion|e]"
@@ -475,10 +475,10 @@
  PAST_THIRD_CHANGE_COUNTRY_TYPE_EFFECT: "[COUNTRY.GetName|U] đã trở thành một $NAME$"
 
 
- 
+
  CREATE_CHARACTER_EFFECT: "$NEW_CHAR_NAME_TYPE$$ATTRIBUTES$$CULTURE_AND_RELIGION_INFO$$DYNASTY_INFO$$BULLET$Xuất hiện trong [COUNTRY.GetLongName]"
  PAST_CREATE_CHARACTER_EFFECT: "$NEW_CHAR_NAME_TYPE$$ATTRIBUTES$$CULTURE_AND_RELIGION_INFO$$DYNASTY_INFO$$BULLET$Xuất hiện trong [COUNTRY.GetLongName]"
- 
+
  NEW_CHARACTER_WITH_NAME: "Một $CHARACTER_TYPE$, $NAME$: mới"
  NEW_CHARACTER: "Một cái mới $CHARACTER_TYPE$:"
  BORN_WHERE: "$BULLET$Sinh ra ở $LOCATION$"
@@ -539,7 +539,7 @@
  PAST_FIRST_LOSE_YEARLY_CURRENCY_EFFECT: "Chúng tôi đã trả $CURRENCY$ ($PERCENT$% thu nhập hàng năm)"
  PAST_THIRD_GAIN_YEARLY_CURRENCY_EFFECT: "[COUNTRY.GetName|U] đã nhận được $CURRENCY$ ($PERCENT$% thu nhập hàng năm)"
  PAST_THIRD_LOSE_YEARLY_CURRENCY_EFFECT: "[COUNTRY.GetName|U] đã trả $CURRENCY$ ($PERCENT$% thu nhập hàng năm)"
- 
+
  GAIN_RESEARCH_PROGRESS_EFFECT: "Lợi ích $VALUE|2G$ [research_progress|E]"
  FIRST_GAIN_RESEARCH_PROGRESS_EFFECT: "Chúng ta đạt được $VALUE|2G$ [research_progress|E]"
  THIRD_GAIN_RESEARCH_PROGRESS_EFFECT: "[COUNTRY.GetName|U] lợi ích $VALUE|2G$ [research_progress|E]"
@@ -552,7 +552,7 @@
  PAST_LOSE_RESEARCH_PROGRESS_EFFECT: "Đã mất $VALUE|2R$ [research_progress|E]"
  PAST_FIRST_LOSE_RESEARCH_PROGRESS_EFFECT: "Chúng ta đã thua $VALUE|2R$ [research_progress|E]"
  PAST_THIRD_LOSE_RESEARCH_PROGRESS_EFFECT: "[COUNTRY.GetName|U] bị mất $VALUE|2R$ [research_progress|E]"
- 
+
  GAIN_OPINION_EFFECT: "Lợi ích $VALUE|+0$ [opinion|E] của [TARGET_COUNTRY.GetLongName] cho $DURATION$"
  LOSE_OPINION_EFFECT: "Mất $VALUE|-0$ [opinion|E] của [TARGET_COUNTRY.GetLongName] để lấy $DURATION$"
  WE_GAIN_OPINION_EFFECT: "Chúng ta nhận được $VALUE|+0$ [opinion|E] của [TARGET_COUNTRY.GetLongName] cho $DURATION$"
@@ -683,12 +683,12 @@
  PAST_LOSE_DIPLOMAT_EFFECT: "Đã mất $VALUE|2R$ [diplomats|E]"
  PAST_FIRST_LOSE_DIPLOMAT_EFFECT: "Chúng ta đã thua $VALUE|2R$ [diplomats|E]"
  PAST_THIRD_LOSE_DIPLOMAT_EFFECT: "[COUNTRY.GetName|U] bị mất $VALUE|2R$ [diplomats|E]"
- 
+
  GAIN_TXT: "nhận được"
  LOSE_TXT: "thua"
  GAINED_TXT: "đạt được"
  LOST_TXT: "mất"
- 
+
  GAIN_ESTATE_SATISFACTION_EFFECT: "$NAME$ $GAIN_LOSE$ $VAL|2%+=$ [estate_satisfaction|E]"
  FIRST_GAIN_ESTATE_SATISFACTION_EFFECT: "Của chúng tôi $NAME$ $GAIN_LOSE$ $VAL|2%+=$ [estate_satisfaction|E]"
  THIRD_GAIN_ESTATE_SATISFACTION_EFFECT: "$NAME$ trong [COUNTRY.GetName] $GAIN_LOSE$ $VAL|2%+=$ [estate_satisfaction|E]"
@@ -837,7 +837,7 @@
  SET_NEW_FOREIGN_RULER_EFFECT_PAST: "[TARGET_CHARACTER.GetName] đã trở thành $TITLE|Y$ trong khi ở [TARGET_CHARACTER.GetCourtCountry.GetName]"
  WE_SET_NEW_FOREIGN_RULER_EFFECT_PAST: "[TARGET_CHARACTER.GetName] đã trở thành $TITLE|Y$ của chúng tôi trong khi ở [TARGET_CHARACTER.GetCourtCountry.GetName]"
  THIRD_SET_NEW_FOREIGN_RULER_EFFECT_PAST: "[TARGET_CHARACTER.GetName] đã trở thành $TITLE|Y$ của [COUNTRY.GetName] trong khi ở [TARGET_CHARACTER.GetCourtCountry.GetName]"
- 
+
  SET_REGENT_EFFECT: "[TARGET_CHARACTER.GetName] trở thành [COUNTRY.GetGovernment.GetActiveRegentTitle|Y]"
  WE_SET_REGENT_EFFECT: "[TARGET_CHARACTER.GetName] trở thành [COUNTRY.GetGovernment.GetActiveRegentTitle|Y] của chúng ta"
  THIRD_SET_REGENT_EFFECT: "[TARGET_CHARACTER.GetName] trở thành [COUNTRY.GetGovernment.GetActiveRegentTitle|Y] mới của [COUNTRY.GetName]"
@@ -862,14 +862,14 @@
  PAST_CHANGE_COUNTRY_NAME_EFFECT: "Đã đổi tên thành $NAME|Y$"
  PAST_WE_CHANGE_COUNTRY_NAME_EFFECT: "Chúng tôi đã đổi tên thành $NAME|Y$"
  PAST_THIRD_CHANGE_COUNTRY_NAME_EFFECT: "[COUNTRY.GetName|U] đã đổi tên thành $NAME|Y$"
- 
+
  DEFINE_TAG_EFFECT: "Được tạo dưới dạng thẻ lịch sử $NAME|Y$"
  WE_DEFINE_TAG_EFFECT: "Chúng tôi được tạo ra như một thẻ lịch sử $NAME|Y$"
  THIRD_DEFINE_TAG_EFFECT: "[COUNTRY.GetName|U] được tạo dưới dạng thẻ lịch sử $NAME|Y$"
  PAST_DEFINE_TAG_EFFECT: "Được tạo ra dưới dạng $NAME|Y$"
  PAST_WE_DEFINE_TAG_EFFECT: "Chúng tôi được tạo ra như $NAME|Y$"
  PAST_THIRD_DEFINE_TAG_EFFECT: "[COUNTRY.GetName|U] được tạo ra như $NAME|Y$"
- 
+
  CHANGE_COUNTRY_FLAG_EFFECT: "Thay đổi cờ thành $NAME|Y$"
  WE_CHANGE_COUNTRY_FLAG_EFFECT: "Chúng tôi đổi cờ thành $NAME|Y$"
  THIRD_CHANGE_COUNTRY_FLAG_EFFECT: "[COUNTRY.GetName|U] thay đổi cờ thành $NAME|Y$"
@@ -906,28 +906,28 @@
  SET_RELIGIOUS_SCHOOL_EFFECT_PAST: "[TARGET_RELIGIOUS_SCHOOL.GetName] đã trở thành [religious_school|E]"
  WE_SET_RELIGIOUS_SCHOOL_EFFECT_PAST: "[TARGET_RELIGIOUS_SCHOOL.GetName] đã trở thành [religious_school|E] của chúng ta"
  THIRD_SET_RELIGIOUS_SCHOOL_EFFECT_PAST: "[TARGET_RELIGIOUS_SCHOOL.GetName] đã trở thành [religious_school|E] của [COUNTRY.GetName]"
- 
+
  SET_COUNTRY_RANK_EFFECT: "Đặt [country_rank|e] thành [TARGET_COUNTRY_RANK.GetName]"
  WE_SET_COUNTRY_RANK_EFFECT: "[country_rank|e] của chúng ta sẽ trở thành [TARGET_COUNTRY_RANK.GetName]"
  THIRD_SET_COUNTRY_RANK_EFFECT: "[COUNTRY.GetAdjective] [country_rank|e] sẽ trở thành [TARGET_COUNTRY_RANK.GetName]"
  PAST_SET_COUNTRY_RANK_EFFECT: "Đặt [country_rank|e] thành [TARGET_COUNTRY_RANK.GetName]"
  PAST_WE_SET_COUNTRY_RANK_EFFECT: "[country_rank|e] của chúng ta đã trở thành [TARGET_COUNTRY_RANK.GetName]"
  PAST_THIRD_SET_COUNTRY_RANK_EFFECT: "[COUNTRY.GetAdjective] [country_rank|e] đã trở thành [TARGET_COUNTRY_RANK.GetName]"
- 
+
  SET_COUNTRY_EMPLOYMENT_SYSTEM_EFFECT: "Đặt [employment_system|e] thành [TARGET_EMPLOYMENT_SYSTEM.GetName]"
  WE_SET_COUNTRY_EMPLOYMENT_SYSTEM_EFFECT: "[employment_system|e] của chúng ta sẽ trở thành [TARGET_EMPLOYMENT_SYSTEM.GetName]"
  THIRD_SET_COUNTRY_EMPLOYMENT_SYSTEM_EFFECT: "[COUNTRY.GetAdjective] [employment_system|e] sẽ trở thành [TARGET_EMPLOYMENT_SYSTEM.GetName]"
  PAST_SET_COUNTRY_EMPLOYMENT_SYSTEM_EFFECT: "Đặt [employment_system|e] thành [TARGET_EMPLOYMENT_SYSTEM.GetName]"
  PAST_WE_SET_COUNTRY_EMPLOYMENT_SYSTEM_EFFECT: "[employment_system|e] của chúng ta đã trở thành [TARGET_EMPLOYMENT_SYSTEM.GetName]"
  PAST_THIRD_SET_COUNTRY_EMPLOYMENT_SYSTEM_EFFECT: "[COUNTRY.GetAdjective] [employment_system|e] đã trở thành [TARGET_EMPLOYMENT_SYSTEM.GetName]"
- 
+
  SET_COUNTRY_MILITARY_STANCE_EFFECT: "Đặt [subject_military_stance|e] thành [TARGET_SUBJECT_MILITARY_STANCE.GetName]"
  WE_SET_COUNTRY_MILITARY_STANCE_EFFECT: "[subject_military_stance|e] của chúng ta sẽ trở thành [TARGET_SUBJECT_MILITARY_STANCE.GetName]"
  THIRD_SET_COUNTRY_MILITARY_STANCE_EFFECT: "[COUNTRY.GetAdjective] [subject_military_stance|e] sẽ trở thành [TARGET_SUBJECT_MILITARY_STANCE.GetName]"
  PAST_SET_COUNTRY_MILITARY_STANCE_EFFECT: "Đặt [subject_military_stance|e] thành [TARGET_SUBJECT_MILITARY_STANCE.GetName]"
  PAST_WE_SET_COUNTRY_MILITARY_STANCE_EFFECT: "[subject_military_stance|e] của chúng ta đã trở thành [TARGET_SUBJECT_MILITARY_STANCE.GetName]"
  PAST_THIRD_SET_COUNTRY_MILITARY_STANCE_EFFECT: "[COUNTRY.GetAdjective] [subject_military_stance|e] đã trở thành [TARGET_SUBJECT_MILITARY_STANCE.GetName]"
- 
+
  ADD_REFORM_EFFECT: "Thêm [TARGET_GOVERNMENT_REFORM.GetName] [government_reform|e]"
  WE_ADD_REFORM_EFFECT: "Chúng tôi sẽ thêm [TARGET_GOVERNMENT_REFORM.GetName] [government_reform|e]"
  THIRD_ADD_REFORM_EFFECT: "[COUNTRY.GetName|U] sẽ thêm [TARGET_GOVERNMENT_REFORM.GetName] [government_reform|e]"
@@ -941,28 +941,28 @@
  PAST_COPY_COUNTRY_NAME_AND_ADJECTIVE_EFFECT: "Đã sao chép tên và tính từ của [TARGET_COUNTRY.GetName]"
  FIRST_PAST_COPY_COUNTRY_NAME_AND_ADJECTIVE_EFFECT: "Chúng tôi đã sao chép tên và tính từ của [TARGET_COUNTRY.GetName]"
  THIRD_PAST_COPY_COUNTRY_NAME_AND_ADJECTIVE_EFFECT: "[COUNTRY.GetName|U] đã sao chép tên và tính từ của [TARGET_COUNTRY.GetName]"
- 
+
  COPY_COUNTRY_FLAG_EFFECT: "Sao chép cờ của [TARGET_COUNTRY.GetName]"
  FIRST_COPY_COUNTRY_FLAG_EFFECT: "Chúng tôi sao chép lá cờ của [TARGET_COUNTRY.GetName]"
  THIRD_COPY_COUNTRY_FLAG_EFFECT: "[COUNTRY.GetName|U] sao chép cờ của [TARGET_COUNTRY.GetName]"
  PAST_COPY_COUNTRY_FLAG_EFFECT: "Đã sao chép cờ của [TARGET_COUNTRY.GetName]"
  FIRST_PAST_COPY_COUNTRY_FLAG_EFFECT: "Chúng tôi đã sao chép lá cờ của [TARGET_COUNTRY.GetName]"
  THIRD_PAST_COPY_COUNTRY_FLAG_EFFECT: "[COUNTRY.GetName|U] đã sao chép cờ của [TARGET_COUNTRY.GetName]"
- 
+
  COPY_COUNTRY_COLOR_EFFECT: "Sao chép màu bản đồ của [TARGET_COUNTRY.GetName]"
  FIRST_COPY_COUNTRY_COLOR_EFFECT: "Chúng tôi sao chép màu bản đồ của [TARGET_COUNTRY.GetName]"
  THIRD_COPY_COUNTRY_COLOR_EFFECT: "[COUNTRY.GetName|U] sao chép màu bản đồ của [TARGET_COUNTRY.GetName]"
  PAST_COPY_COUNTRY_COLOR_EFFECT: "Đã sao chép màu bản đồ của [TARGET_COUNTRY.GetName]"
  FIRST_PAST_COPY_COUNTRY_COLOR_EFFECT: "Chúng tôi đã sao chép màu bản đồ của [TARGET_COUNTRY.GetName]"
  THIRD_PAST_COPY_COUNTRY_COLOR_EFFECT: "[COUNTRY.GetName|U] đã sao chép màu bản đồ của [TARGET_COUNTRY.GetName]"
- 
+
  TRANSFER_SUBJECT_EFFECT: "Lợi ích [COUNTRY.GetName] với tư cách là chủ thể từ [COUNTRY.GetDiplomacy.GetOverlord.GetName]"
  FIRST_TRANSFER_SUBJECT_EFFECT: "Chúng ta nhận được [COUNTRY.GetName] làm chủ ngữ từ [COUNTRY.GetDiplomacy.GetOverlord.GetName]"
  THIRD_TRANSFER_SUBJECT_EFFECT: "[TARGET_COUNTRY.GetName|U] nhận được [COUNTRY.GetName] làm chủ ngữ từ [COUNTRY.GetDiplomacy.GetOverlord.GetName]"
  PAST_TRANSFER_SUBJECT_EFFECT: "Đã nhận được [COUNTRY.GetName] làm chủ đề từ [COUNTRY.GetDiplomacy.GetOverlord.GetName]"
  FIRST_PAST_TRANSFER_SUBJECT_EFFECT: "Chúng tôi đã nhận được [COUNTRY.GetName] làm chủ đề từ [COUNTRY.GetDiplomacy.GetOverlord.GetName]"
  THIRD_PAST_TRANSFER_SUBJECT_EFFECT: "[TARGET_COUNTRY.GetName|U] đạt được [COUNTRY.GetName] với tư cách là một chủ thể từ [COUNTRY.GetDiplomacy.GetOverlord.GetName]"
- 
+
  REMOVE_REFORM_EFFECT: "Xóa [TARGET_GOVERNMENT_REFORM.GetName] [government_reform|e]"
  WE_REMOVE_REFORM_EFFECT: "Chúng tôi sẽ xóa [TARGET_GOVERNMENT_REFORM.GetName] [government_reform|e]"
  THIRD_REMOVE_REFORM_EFFECT: "[COUNTRY.GetName|U] sẽ xóa [TARGET_GOVERNMENT_REFORM.GetName] [government_reform|e]"
@@ -975,8 +975,8 @@
  THIRD_SET_CAPITAL_EFFECT: "[TARGET_LOCATION.GetName] trở thành [capital|e] mới của [COUNTRY.GetName] và [COUNTRY.GetCapital.GetName] trở thành [historical_capital|e]"
  PAST_SET_CAPITAL_EFFECT: "[TARGET_LOCATION.GetName] đã trở thành [capital|e], còn thủ đô cũ trở thành [historical_capital|e]"
  PAST_WE_SET_CAPITAL_EFFECT: "Chúng tôi đã biến [TARGET_LOCATION.GetName] thành [capital|e] của mình, còn thủ đô cũ trở thành [historical_capital|e]"
- PAST_THIRD_SET_CAPITAL_EFFECT: "[COUNTRY.GetName] đã biến [TARGET_LOCATION.GetName] thành [capital|e], còn thủ đô cũ trở thành [historical_capital|e]"
- 
+ PAST_THIRD_SET_CAPITAL_EFFECT: "[COUNTRY.GetName|U] đã biến [TARGET_LOCATION.GetName] thành [capital|e], còn thủ đô cũ trở thành [historical_capital|e]"
+
  CHANGE_GOVERNMENT_TYPE_EFFECT: "Sẽ trở thành một [TARGET_GOVERNMENT_TYPE.GetName]"
  THIRD_CHANGE_GOVERNMENT_TYPE_EFFECT: "[COUNTRY.GetName|U] sẽ trở thành [TARGET_GOVERNMENT_TYPE.GetName]"
  WE_CHANGE_GOVERNMENT_TYPE_EFFECT: "Chúng ta sẽ trở thành một [TARGET_GOVERNMENT_TYPE.GetName]"
@@ -997,7 +997,7 @@
  PAST_ABANDON_LOCATION_EFFECT: "[TARGET_LOCATION.GetName] đã bị bỏ rơi"
  PAST_WE_ABANDON_LOCATION_EFFECT: "Chúng tôi đã bỏ rơi [TARGET_LOCATION.GetName]"
  PAST_THIRD_ABANDON_LOCATION_EFFECT: "[COUNTRY.GetName|U] bị bỏ hoang [TARGET_LOCATION.GetName]"
- 
+
 
  CHANGE_HEIR_SELECTION_EFFECT: "Thay đổi [heir_selection|E] thành [TARGET_HEIR_SELECTION.GetName]"
  THIRD_CHANGE_HEIR_SELECTION_EFFECT: "[COUNTRY.GetName|U] thay đổi [heir_selection|E] thành [TARGET_HEIR_SELECTION.GetName]"
@@ -1012,21 +1012,21 @@
  PAST_CHANGE_PLAYER_EFFECT: "[COUNTRY.GetName|U] tiếp tục chơi với tư cách là [TARGET_COUNTRY.GetName]"
  PAST_WE_CHANGE_PLAYER_EFFECT: "Chúng tôi tiếp tục chơi với tư cách là [TARGET_COUNTRY.GetName]"
  PAST_THIRD_CHANGE_PLAYER_EFFECT: "[COUNTRY.GetName|U] tiếp tục chơi với tư cách là [TARGET_COUNTRY.GetName]"
- 
+
  GAIN_LIBERTY_DESIRE_EFFECT: "Lợi ích $VALUE|2R$ [liberty_desire|e]"
  FIRST_GAIN_LIBERTY_DESIRE_EFFECT: "Chúng ta đạt được $VALUE|2G$ [liberty_desire|e]"
  THIRD_GAIN_LIBERTY_DESIRE_EFFECT: "[COUNTRY.GetName|U] lợi ích $VALUE|2R$ [liberty_desire|e]"
  PAST_GAIN_LIBERTY_DESIRE_EFFECT: "Đã đạt được $VALUE|2R$ [liberty_desire|e]"
  PAST_FIRST_GAIN_LIBERTY_DESIRE_EFFECT: "Chúng tôi đã đạt được $VALUE|2G$ [liberty_desire|e]"
  PAST_THIRD_GAIN_LIBERTY_DESIRE_EFFECT: "[COUNTRY.GetName|U] đạt được $VALUE|2R$ [liberty_desire|e]"
- 
+
  LOSE_LIBERTY_DESIRE_EFFECT: "Thua $VALUE|2G$ [liberty_desire|e]"
  FIRST_LOSE_LIBERTY_DESIRE_EFFECT: "Chúng ta thua $VALUE|2R$ [liberty_desire|e]"
  THIRD_LOSE_LIBERTY_DESIRE_EFFECT: "[COUNTRY.GetName|U] thua $VALUE|2G$ [liberty_desire|e]"
  PAST_LOSE_LIBERTY_DESIRE_EFFECT: "Đã mất $VALUE|2G$ [liberty_desire|e]"
  PAST_FIRST_LOSE_LIBERTY_DESIRE_EFFECT: "Chúng ta đã thua $VALUE|2R$ [liberty_desire|e]"
  PAST_THIRD_LOSE_LIBERTY_DESIRE_EFFECT: "[COUNTRY.GetName|U] bị mất $VALUE|2G$ [liberty_desire|e]"
- 
+
 
 
  GAIN_SCORE_EFFECT: "Lợi ích $VALUE|0R$ [score|e]"
@@ -1035,7 +1035,7 @@
  PAST_GAIN_SCORE_EFFECT: "Đã đạt được $VALUE|0R$ [score|e]"
  PAST_FIRST_GAIN_SCORE_EFFECT: "Chúng tôi đã đạt được $VALUE|0G$ [score|e]"
  PAST_THIRD_GAIN_SCORE_EFFECT: "[COUNTRY.GetName|U] đạt được $VALUE|0R$ [score|e]"
- 
+
  LOSE_SCORE_EFFECT: "Thua $VALUE|0G$ [score|e]"
  FIRST_LOSE_SCORE_EFFECT: "Chúng ta thua $VALUE|0R$ [score|e]"
  THIRD_LOSE_SCORE_EFFECT: "[COUNTRY.GetName|U] thua $VALUE|0G$ [score|e]"
@@ -1169,21 +1169,21 @@
  PAST_WE_CANCEL_EXPLORATION_EFFECT: "Chúng tôi đã dừng lại [exploring|e] [TARGET_AREA.GetName]"
  PAST_THIRD_CANCEL_EXPLORATION_EFFECT: "[COUNTRY.GetName|U] dừng lại [exploring|e] [TARGET_AREA.GetName]"
 
- CHANGE_SOCIETAL_VALUE_EFFECT_GLOBAL: "$ICON$Sẽ thay đổi [societal_values|e] bằng $VAL|+=2$ hướng tới $NAME$"
- CHANGE_SOCIETAL_VALUE_EFFECT_FIRST: "$ICON$Chúng ta thay đổi [societal_values|e] bằng $VAL|+=2$ hướng tới $NAME$ ($CURRENT$)$REFORMS_LOST$"
+ CHANGE_SOCIETAL_VALUE_EFFECT_GLOBAL: "$ICON$$NAME$ $VAL|+=2$"
+ CHANGE_SOCIETAL_VALUE_EFFECT_FIRST: "$ICON$$NAME$ $VAL|+=2$ ($CURRENT$)$REFORMS_LOST$"
  CHANGE_SOCIETAL_VALUE_EFFECT_THIRD: "$ICON$[COUNTRY.GetName|U] sẽ thay đổi [societal_values|e] của họ bằng $VAL|+=2$ hướng tới $NAME$"
- CHANGE_SOCIETAL_VALUE_EFFECT_GLOBAL_PAST: "$ICON$Đã thay đổi [societal_values|e] bởi $VAL|+=2$ thành $NAME$"
- CHANGE_SOCIETAL_VALUE_EFFECT_FIRST_PAST: "$ICON$Chúng tôi đã thay đổi [societal_values|e] của mình bằng $VAL|+=2$ hướng tới $NAME$ \n ($CURRENT$)$REFORMS_LOST$"
+ CHANGE_SOCIETAL_VALUE_EFFECT_GLOBAL_PAST: "$ICON$$NAME$ $VAL|+=2$"
+ CHANGE_SOCIETAL_VALUE_EFFECT_FIRST_PAST: "$ICON$$NAME$ $VAL|+=2$\n ($CURRENT$)$REFORMS_LOST$"
  CHANGE_SOCIETAL_VALUE_EFFECT_THIRD_PAST: "$ICON$[COUNTRY.GetName|U] đã thay đổi [societal_values|e] của họ bằng $VAL|+=2$ hướng tới $NAME$"
  CURRENT_SOCIETAL_VALUE: "Hiện tại $NUM|Y$ $NAME_ICON$, thay đổi $CHANGE|+=2$/tháng $DRIFT_ICON$"
  CHANGE_SOCIETAL_VALUE_AFFECTS_REFORM: "[GOVERNMENT_REFORM.GetName] sẽ bị mất vì nó yêu cầu ít nhất $VAL|G$ hướng tới $NAME$"
  CHANGE_SOCIETAL_VALUE_AFFECTS_REFORM_EVENTUALLY: "[GOVERNMENT_REFORM.GetName] sẽ bị mất đi vào một thời điểm nào đó trong tương lai vì\nnó yêu cầu ít nhất $VAL|G$ hướng tới $NAME$ và sự thay đổi này khiến tiến trình\nđi theo hướng ngược lại."
 
- SET_SOCIETAL_VALUE_EFFECT_GLOBAL: "$ICON$Sẽ thiết lập [societal_values|e] bởi $VAL|+=2$ hướng tới $NAME$"
- SET_SOCIETAL_VALUE_EFFECT_FIRST: "$ICON$Chúng tôi đặt [societal_values|e] bằng $VAL|+=2$ hướng tới $NAME$ ($CURRENT$)"
+ SET_SOCIETAL_VALUE_EFFECT_GLOBAL: "$ICON$$NAME$ sẽ được đặt thành $VAL|+=2$"
+ SET_SOCIETAL_VALUE_EFFECT_FIRST: "$ICON$$NAME$ sẽ được đặt thành $VAL|+=2$ ($CURRENT$)"
  SET_SOCIETAL_VALUE_EFFECT_THIRD: "$ICON$[COUNTRY.GetName|U] sẽ thiết lập [societal_values|e] của họ bằng $VAL|+=2$ hướng tới $NAME$"
- SET_SOCIETAL_VALUE_EFFECT_GLOBAL_PAST: "$ICON$Đặt [societal_values|e] bởi $VAL|+=2$ hướng tới $NAME$"
- SET_SOCIETAL_VALUE_EFFECT_FIRST_PAST: "$ICON$Chúng tôi đặt [societal_values|e] của mình bằng $VAL|+=2$ hướng tới $NAME$ ($CURRENT$)"
+ SET_SOCIETAL_VALUE_EFFECT_GLOBAL_PAST: "$ICON$$NAME$ $VAL|+=2$"
+ SET_SOCIETAL_VALUE_EFFECT_FIRST_PAST: "$ICON$$NAME$ $VAL|+=2$ ($CURRENT$)"
  SET_SOCIETAL_VALUE_EFFECT_THIRD_PAST: "$ICON$[COUNTRY.GetName|U] đặt [societal_values|e] của họ bằng $VAL|+=2$ hướng tới $NAME$"
 
  ALIGN_SOCIETAL_VALUES_TO_EFFECT: "Căn chỉnh [societal_values|e] của nó với các [TARGET_COUNTRY.GetName]"
@@ -1252,14 +1252,14 @@
  PAST_LOSE_CASUS_BELLI_CREATION_PROGRESS_PERCENTAGE_EFFECT: "Việc tạo ra một [casus_belli|e] chống lại [TARGET_COUNTRY.GetName] đã làm mất đi $VALUE|2%R$ tiến bộ"
  PAST_FIRST_LOSE_CASUS_BELLI_CREATION_PROGRESS_PERCENTAGE_EFFECT: "Việc chúng ta tạo ra một [casus_belli|e] chống lại [TARGET_COUNTRY.GetName] đã làm mất đi $VALUE|2%R$ tiến bộ"
  PAST_THIRD_LOSE_CASUS_BELLI_CREATION_PROGRESS_PERCENTAGE_EFFECT: "Việc [COUNTRY.GetName|U] tạo ra một [casus_belli|e] chống lại [TARGET_COUNTRY.GetName] đã làm mất đi $VALUE|2%R$ tiến độ"
-  
+
  ADD_RELIGIOUS_ASPECT_EFFECT: "Thêm [TARGET_RELIGIOUS_ASPECT.GetName] làm [religious_aspect|e]"
  THIRD_ADD_RELIGIOUS_ASPECT_EFFECT: "[COUNTRY.GetName|U] thêm [TARGET_RELIGIOUS_ASPECT.GetName] làm [religious_aspect|e]"
  WE_ADD_RELIGIOUS_ASPECT_EFFECT: "Chúng tôi sẽ thêm [TARGET_RELIGIOUS_ASPECT.GetName] dưới dạng [religious_aspect|e]"
  PAST_ADD_RELIGIOUS_ASPECT_EFFECT: "Đã thêm [TARGET_RELIGIOUS_ASPECT.GetName] dưới dạng [religious_aspect|e]"
  PAST_THIRD_ADD_RELIGIOUS_ASPECT_EFFECT: "[COUNTRY.GetName|U] đã thêm [TARGET_RELIGIOUS_ASPECT.GetName] dưới dạng [religious_aspect|e]"
  PAST_WE_ADD_RELIGIOUS_ASPECT_EFFECT: "Chúng tôi đã thêm [TARGET_RELIGIOUS_ASPECT.GetName] dưới dạng [religious_aspect|e]"
- 
+
  REMOVE_RELIGIOUS_ASPECT_EFFECT: "Xóa [TARGET_RELIGIOUS_ASPECT.GetName] dưới dạng [religious_aspect|e]"
  THIRD_REMOVE_RELIGIOUS_ASPECT_EFFECT: "[COUNTRY.GetName|U] loại bỏ [TARGET_RELIGIOUS_ASPECT.GetName] như một [religious_aspect|e]"
  WE_REMOVE_RELIGIOUS_ASPECT_EFFECT: "Chúng tôi sẽ xóa [TARGET_RELIGIOUS_ASPECT.GetName] vì [religious_aspect|e]"
@@ -1293,14 +1293,14 @@
  PAST_LOSE_RELIGIOUS_FOCUS_PROGRESS_EFFECT: "Nghiên cứu hiện tại [religious_focus|e] đã mất đi $VALUE|0R$% tiến bộ"
  PAST_FIRST_LOSE_RELIGIOUS_FOCUS_PROGRESS_EFFECT: "Nghiên cứu của chúng tôi về [religious_focus|e] hiện tại đã mất $VALUE|0R$% tiến độ"
  PAST_THIRD_LOSE_RELIGIOUS_FOCUS_PROGRESS_EFFECT: "[COUNTRY.GetName|U] Nghiên cứu của [religious_focus|e] hiện tại đã mất $VALUE|0R$% tiến độ"
- 
+
  ADD_AVATAR_EFFECT: "Thêm [TARGET_AVATAR.GetName] dưới dạng [avatar|e]"
  THIRD_ADD_AVATAR_EFFECT: "[COUNTRY.GetName|U] thêm [TARGET_AVATAR.GetName] làm [avatar|e]"
  WE_ADD_AVATAR_EFFECT: "Chúng tôi sẽ thêm [TARGET_AVATAR.GetName] dưới dạng [avatar|e]"
  PAST_ADD_AVATAR_EFFECT: "Đã thêm [TARGET_AVATAR.GetName] dưới dạng [avatar|e]"
  PAST_THIRD_ADD_AVATAR_EFFECT: "[COUNTRY.GetName|U] đã thêm [TARGET_AVATAR.GetName] dưới dạng [avatar|e]"
  PAST_WE_ADD_AVATAR_EFFECT: "Chúng tôi đã thêm [TARGET_AVATAR.GetName] dưới dạng [avatar|e]"
- 
+
  REMOVE_AVATAR_EFFECT: "Xóa [TARGET_AVATAR.GetName] dưới dạng [avatar|e]"
  THIRD_REMOVE_AVATAR_EFFECT: "[COUNTRY.GetName|U] loại bỏ [TARGET_AVATAR.GetName] như một [avatar|e]"
  WE_REMOVE_AVATAR_EFFECT: "Chúng tôi sẽ xóa [TARGET_AVATAR.GetName] vì [avatar|e]"
@@ -1315,7 +1315,7 @@
  SUPPORT_REBEL_EFFECT_PAST: "Bắt đầu [support_rebels|e] cho [TARGET_REBEL.GetName]"
  FIRST_SUPPORT_REBEL_EFFECT_PAST: "Bắt đầu [support_rebels|e] của chúng tôi cho [TARGET_REBEL.GetName]"
  THIRD_SUPPORT_REBEL_EFFECT_PAST: "[COUNTRY.GetName|U] bắt đầu [support_rebels|e] cho [TARGET_REBEL.GetName]"
- 
+
  SET_PARTICIPATED_IN_PARLIAMENT_EFFECT: "Tham gia vào [parliament|e] của [TARGET_INTERNATIONAL_ORGANIZATION.GetName] việc bỏ phiếu $VOTE$ liên quan đến [parliament_issue|e]"
  FIRST_SET_PARTICIPATED_IN_PARLIAMENT_EFFECT: "Chúng tôi tham gia vào [parliament|e] của [TARGET_INTERNATIONAL_ORGANIZATION.GetName] cuộc bỏ phiếu $VOTE$ liên quan đến [parliament_issue|e]"
  THIRD_SET_PARTICIPATED_IN_PARLIAMENT_EFFECT: "[COUNTRY.GetName|U] tham gia vào [parliament|e] việc [TARGET_INTERNATIONAL_ORGANIZATION.GetName] bỏ phiếu $VOTE$ liên quan đến [parliament_issue|e]"
@@ -1350,8 +1350,8 @@
  PAST_SET_AS_DESIGNATED_HEIR_EFFECT: "[TARGET_CHARACTER.GetName] đã trở thành [heir|e]"
  PAST_FIRST_SET_AS_DESIGNATED_HEIR_EFFECT: "[TARGET_CHARACTER.GetName] đã trở thành [heir|e] của chúng ta"
  PAST_THIRD_SET_AS_DESIGNATED_HEIR_EFFECT: "[TARGET_CHARACTER.GetName] đã trở thành [heir|e] của [COUNTRY.GetName]"
- 
- 
+
+
  TAKE_OVER_ALL_WAR_EFFECT: "Sẽ tham gia và đảm nhận vai trò lãnh đạo của tất cả [wars|e] của [TARGET_COUNTRY.GetName]"
  FIRST_TAKE_OVER_ALL_WAR_EFFECT: "Chúng tôi sẽ tham gia và đảm nhận vai trò lãnh đạo của tất cả [wars|e] của [TARGET_COUNTRY.GetName]"
  THIRD_TAKE_OVER_ALL_WAR_EFFECT: "[COUNTRY.GetName|U] sẽ tham gia và đảm nhận vai trò lãnh đạo của tất cả [wars|e] [TARGET_COUNTRY.GetName]"
@@ -1410,7 +1410,7 @@
  PAST_LOSE_EXPLORATION_PROGRESS_EFFECT: "Đã mất tiến độ $VALUE|2R$"
  PAST_THIRD_ADD_EXPLORATION_PROGRESS_EFFECT: "[EXPLORATION.GetName] đạt được $VALUE|2G$ tiến bộ"
  PAST_THIRD_LOSE_EXPLORATION_PROGRESS_EFFECT: "[EXPLORATION.GetName] mất $VALUE|2R$ tiến độ"
- 
+
  STALL_EXPLORATION_EFFECT: "Hiện tại sẽ bị đình trệ!"
  THIRD_STALL_EXPLORATION_EFFECT: "[EXPLORATION.GetName] sẽ bị tạm dừng ngay bây giờ!"
  UNSTALL_EXPLORATION_EFFECT: "Sẽ không còn bị trì hoãn nữa."
@@ -1420,21 +1420,21 @@
  PAST_UNSTALL_EXPLORATION_EFFECT: "Đã được gỡ bỏ"
  PAST_THIRD_UNSTALL_EXPLORATION_EFFECT: "[EXPLORATION.GetName] đã được gỡ bỏ"
 
- 
- 
- 
+
+
+
  #
  # Mercenary
  ADD_MERCENARY_MODIFIER_DURATION: "Lợi ích $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$"
  THIRD_ADD_MERCENARY_MODIFIER_DURATION: "[MERCENARY.GetName] đạt được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$"
  PAST_ADD_MERCENARY_MODIFIER_DURATION: "Đã nhận được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$"
  PAST_THIRD_ADD_MERCENARY_MODIFIER_DURATION: "[MERCENARY.GetName] đạt được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$"
- 
+
  ADD_MERCENARY_MODIFIER_FOREVER: "Lợi ích $MODIFIER|V$ cho đến $END_OF_TIME_MERCS$.$SCALE$$DECAYING$"
  THIRD_ADD_MERCENARY_MODIFIER_FOREVER: "[MERCENARY.GetName] đạt được $MODIFIER|V$ cho đến khi $END_OF_TIME_MERCS$.$SCALE$$DECAYING$"
  PAST_ADD_MERCENARY_MODIFIER_FOREVER: "Đã đạt được $MODIFIER|V$ cho đến $END_OF_TIME_MERCS$.$SCALE$$DECAYING$"
  PAST_THIRD_ADD_MERCENARY_MODIFIER_FOREVER: "[MERCENARY.GetName] đạt được $MODIFIER|V$ cho đến $END_OF_TIME_MERCS$.$SCALE$$DECAYING$"
- 
+
  REMOVE_MERCENARY_MODIFIER: "Mất tác dụng của $MODIFIER|V$"
  THIRD_REMOVE_MERCENARY_MODIFIER: "[MERCENARY.GetName] mất tác dụng của $MODIFIER|V$"
  PAST_REMOVE_MERCENARY_MODIFIER: "Đã mất tác dụng của $MODIFIER|V$"
@@ -1493,22 +1493,22 @@
  THIRD_ADD_RELIGION_MODIFIER_DURATION: "[RELIGION.GetName] đạt được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_ADD_RELIGION_MODIFIER_DURATION: "Đã nhận được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_THIRD_ADD_RELIGION_MODIFIER_DURATION: "[RELIGION.GetName] đạt được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
- 
+
  ADD_RELIGION_MODIFIER_FOREVER: "Lợi ích $MODIFIER|V$ cho đến $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  THIRD_ADD_RELIGION_MODIFIER_FOREVER: "[RELIGION.GetName] đạt được $MODIFIER|V$ cho đến khi $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_ADD_RELIGION_MODIFIER_FOREVER: "Đã đạt được $MODIFIER|V$ cho đến $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_THIRD_ADD_RELIGION_MODIFIER_FOREVER: "[RELIGION.GetName] đạt được $MODIFIER|V$ cho đến $END_OF_TIME_ETERNITY$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
- 
+
  REMOVE_RELIGION_MODIFIER: "Mất tác dụng của $MODIFIER|V$"
  THIRD_REMOVE_RELIGION_MODIFIER: "[RELIGION.GetName] mất tác dụng của $MODIFIER|V$"
  PAST_REMOVE_RELIGION_MODIFIER: "Đã mất tác dụng của $MODIFIER|V$"
  PAST_THIRD_REMOVE_RELIGION_MODIFIER: "[RELIGION.GetName] mất tác dụng của $MODIFIER|V$"
- 
+
  SET_RELIGIOUS_VIEW_EFFECT: "Sẽ xem [TARGET_RELIGION.GetName] là $RELATION|V$"
  THIRD_SET_RELIGIOUS_VIEW_EFFECT: "[RELIGION.GetName] sẽ xem [TARGET_RELIGION.GetName] như $RELATION|V$"
  PAST_SET_RELIGIOUS_VIEW_EFFECT: "Hiện tại xem [TARGET_RELIGION.GetName] là $RELATION|V$"
  PAST_THIRD_SET_RELIGIOUS_VIEW_EFFECT: "[RELIGION.GetName] hiện coi [TARGET_RELIGION.GetName] là $RELATION|V$"
- 
+
  CHANGE_RELIGIOUS_VIEW_EFFECT: "Cải thiện [RELIGION.GetName] [religion|e] quan điểm về [TARGET_RELIGION.GetName] tôn giáo thành $RELATION|V$"
  FIRST_CHANGE_RELIGIOUS_VIEW_EFFECT: "Chúng tôi cải thiện quan điểm [RELIGION.GetName] [religion|e] về tôn giáo [TARGET_RELIGION.GetName] thành $RELATION|V$"
  THIRD_CHANGE_RELIGIOUS_VIEW_EFFECT: "[RELIGION.GetName] [religion|e] cải thiện quan điểm của họ về [TARGET_RELIGION.GetName] tôn giáo thành $RELATION|V$"
@@ -1530,7 +1530,7 @@
  PAST_THIRD_GAIN_REFORM_DESIRE_EFFECT: "[RELIGION.GetName] đạt được $VALUE|2%R$ [reform_desire|e]"
  PAST_LOSE_REFORM_DESIRE_EFFECT: "Đã mất $VALUE|2%G$ [reform_desire|e]"
  PAST_THIRD_LOSE_REFORM_DESIRE_EFFECT: "[RELIGION.GetName] bị mất $VALUE|2%G$ [reform_desire|e]"
- 
+
  SET_REFORM_ON_EFFECT: "Giờ đây sẽ cần cải cách lớn."
  THIRD_SET_REFORM_ON_EFFECT: "[RELIGION.GetName] hiện sẽ cần cải cách lớn"
  SET_REFORM_OFF_EFFECT: "Sẽ không còn cần bất kỳ cuộc cải cách lớn nào nữa."
@@ -1539,7 +1539,7 @@
  PAST_THIRD_SET_REFORM_ON_EFFECT: "[RELIGION.GetName] hiện cần cải cách lớn"
  PAST_SET_REFORM_OFF_EFFECT: "Không còn cần bất kỳ cuộc cải cách lớn nào nữa."
  PAST_THIRD_SET_REFORM_OFF_EFFECT: "[RELIGION.GetName] không còn cần bất kỳ cải cách lớn nào nữa"
- 
+
  ENABLE_RELIGION_EFFECT: "Sẽ được thành lập ngay bây giờ!"
  THIRD_ENABLE_RELIGION_EFFECT: "[RELIGION.GetName] [religion|e] sẽ được thành lập ngay bây giờ!"
  DISABLE_RELIGION_EFFECT: "Sẽ không còn là [religion|e] hoạt động nữa"
@@ -1548,7 +1548,7 @@
  PAST_THIRD_ENABLE_RELIGION_EFFECT: "[RELIGION.GetName] [religion|e] được thành lập"
  PAST_DISABLE_RELIGION_EFFECT: "Không còn là [religion|e] hoạt động nữa"
  PAST_THIRD_DISABLE_RELIGION_EFFECT: "[RELIGION.GetName] không còn là [religion|e] đang hoạt động nữa"
- 
+
  CREATE_HOLY_SITE_EFFECT: "[holy_site|e] $HOLY_SITE_NAME$ xuất hiện trong [TARGET_LOCATION.GetName]"
  PAST_CREATE_HOLY_SITE_EFFECT: "[holy_site|e] $HOLY_SITE_NAME$ xuất hiện trong [TARGET_LOCATION.GetName]"
  DESTROY_HOLY_SITE_EFFECT: "[holy_site|e] $HOLY_SITE_NAME$ bị phá hủy"
@@ -1608,7 +1608,7 @@
  THIRD_START_PERIPHORA_TOWARDS_EFFECT: "[WORK_OF_ART.GetName] bắt đầu một Periphora hướng tới [TARGET_LOCATION.GetName]"
  PAST_START_PERIPHORA_TOWARDS_EFFECT: "Bắt đầu một Periphora hướng tới [TARGET_LOCATION.GetName]"
  PAST_THIRD_START_PERIPHORA_TOWARDS_EFFECT: "[WORK_OF_ART.GetName] bắt đầu một Periphora hướng tới [TARGET_LOCATION.GetName]"
- 
+
  ADD_ART_QUALITY_EFFECT: "Lợi ích $VALUE|G2$ [art_quality|e]"
  THIRD_ADD_ART_QUALITY_EFFECT: "[WORK_OF_ART.GetName] lợi ích $VALUE|G2$ [art_quality|e]"
  LOSE_ART_QUALITY_EFFECT: "Thua $VALUE|2R$ [art_quality|e]"
@@ -1617,8 +1617,8 @@
  PAST_THIRD_ADD_ART_QUALITY_EFFECT: "[WORK_OF_ART.GetName] đạt được $VALUE|2G$ [art_quality|e]"
  PAST_LOSE_ART_QUALITY_EFFECT: "Đã mất $VALUE|2R$ [art_quality|e]"
  PAST_THIRD_LOSE_ART_QUALITY_EFFECT: "[WORK_OF_ART.GetName] bị mất $VALUE|2R$ [art_quality|e]"
- 
- 
+
+
  #
  # Loan
  CHANGE_LOAN_OWNER_EFFECT: "[lender|e] trở thành [TARGET_COUNTRY.GetLongName]"
@@ -1678,7 +1678,7 @@
 
   #
  # Character
- 
+
  CHANGE_CHARACTER_ALLEGIANCE_EFFECT: "Tham gia [TARGET_REBEL.GetName]"
  THIRD_CHANGE_CHARACTER_ALLEGIANCE_EFFECT: "[CHARACTER.GetName] tham gia [TARGET_REBEL.GetName]"
  PAST_CHANGE_CHARACTER_ALLEGIANCE_EFFECT: "Đã tham gia [TARGET_REBEL.GetName]"
@@ -1693,7 +1693,7 @@
  PAST_SET_TO_LIMITED_RANDOM_STAT_EFFECT: "Đã đặt $ABILITY|Y$ của họ thành $VALUE|0Y$ (giá trị nằm giữa $MIN|Y$ và $MAX|Y$)"
  THIRD_SET_TO_LIMITED_RANDOM_STAT_EFFECT: "[CHARACTER.GetName] có $ABILITY|Y$ được đặt thành $VALUE|0Y$ (giá trị nằm giữa $MIN|Y$ và $MAX|Y$)"
  PAST_THIRD_SET_TO_LIMITED_RANDOM_STAT_EFFECT: "[CHARACTER.GetName] đã đặt $ABILITY|Y$ của họ thành $VALUE|0Y$ (giá trị nằm giữa $MIN|Y$ và $MAX|Y$)"
- 
+
  ADD_CHARACTER_MODIFIER_UNTIL_DEATH: "Lợi ích $MODIFIER|V$ cho đến $END_OF_TIME_LIFE$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  FIRST_ADD_CHARACTER_MODIFIER_UNTIL_DEATH: "[character|e] nhận được $MODIFIER|V$ cho đến khi $END_OF_TIME_LIFE$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  THIRD_ADD_CHARACTER_MODIFIER_UNTIL_DEATH: "[CHARACTER.GetName] đạt được $MODIFIER|V$ cho đến khi $END_OF_TIME_LIFE$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
@@ -1780,7 +1780,7 @@
  PAST_CHANGE_CHARACTER_ESTATE_EFFECT: "Đã tham gia [TARGET_ESTATE_TYPE.GetName] [estate|e]"
  THIRD_CHANGE_CHARACTER_ESTATE_EFFECT: "[CHARACTER.GetName] tham gia [TARGET_ESTATE_TYPE.GetName] [estate|e]"
  PAST_THIRD_CHANGE_CHARACTER_ESTATE_EFFECT: "[CHARACTER.GetName] tham gia [TARGET_ESTATE_TYPE.GetName] [estate|e]"
- 
+
  REMOVE_RULER_EFFECT: "Sẽ không còn là [ruler|e] của [TARGET_COUNTRY.GetName] nữa"
  THIRD_REMOVE_RULER_EFFECT: "[CHARACTER.GetName] sẽ không còn là [ruler|e] của [TARGET_COUNTRY.GetName] nữa"
  PAST_REMOVE_RULER_EFFECT: "Đã ngừng là [ruler|e] của [TARGET_COUNTRY.GetName]"
@@ -1805,22 +1805,22 @@
  PAST_CHANGE_DYNASTY_EFFECT: "Đã tham gia [TARGET_DYNASTY.GetName] [dynasty|e]"
  THIRD_CHANGE_DYNASTY_EFFECT: "[CHARACTER.GetName] tham gia [TARGET_DYNASTY.GetName] [dynasty|e]"
  PAST_THIRD_CHANGE_DYNASTY_EFFECT: "[CHARACTER.GetName] đã tham gia [TARGET_DYNASTY.GetName] [dynasty|e]"
- 
+
  SET_LOWBORN_EFFECT: "Trở thành [lowborn|e]"
  PAST_SET_LOWBORN_EFFECT: "Đã trở thành [lowborn|e]"
  THIRD_SET_LOWBORN_EFFECT: "[CHARACTER.GetName] trở thành [lowborn|e]"
  PAST_THIRD_SET_LOWBORN_EFFECT: "[CHARACTER.GetName] đã trở thành [lowborn|e]"
- 
+
  FOUND_DYNASTY_EFFECT: "Đã thành lập [dynasty|e]$DATA$"
  PAST_FOUND_DYNASTY_EFFECT: "Thành lập [dynasty|e]$DATA$"
  THIRD_FOUND_DYNASTY_EFFECT: "[CHARACTER.GetName] thành lập [dynasty|e]$DATA$"
  PAST_THIRD_FOUND_DYNASTY_EFFECT: "[CHARACTER.GetName] thành lập [dynasty|e]$DATA$"
- 
+
  SET_NICKNAME_EFFECT: "Thay đổi biệt danh [CHARACTER.GetHerHis] thành #Y $NAME$#!"
  THIRD_SET_NICKNAME_EFFECT: "[CHARACTER.GetName] thay đổi biệt danh [CHARACTER.GetHerHis] thành #Y $NAME$#!"
  PAST_SET_NICKNAME_EFFECT: "Đã đổi biệt danh [CHARACTER.GetHerHis] thành #Y $NAME$#!"
  PAST_THIRD_SET_NICKNAME_EFFECT: "[CHARACTER.GetName] đã đổi biệt danh của [CHARACTER.GetHerHis] thành #Y $NAME$#!"
- 
+
  SET_FIRST_NAME_EFFECT: "Thay đổi tên đầu tiên [CHARACTER.GetHerHis] thành #Y $NAME$#!"
  THIRD_SET_FIRST_NAME_EFFECT: "[CHARACTER.GetName] thay đổi [CHARACTER.GetHerHis] tên đầu tiên thành #Y $NAME$#!"
  PAST_SET_FIRST_NAME_EFFECT: "Đã đổi tên đầu tiên của [CHARACTER.GetHerHis] thành #Y $NAME$#!"
@@ -1839,7 +1839,7 @@
  PAST_THIRD_GAIN_FERTILITY_EFFECT: "[CHARACTER.GetName] đạt được $VALUE|2/G$ khả năng sinh sản"
  PAST_LOSE_FERTILITY_EFFECT: "Mất $VALUE|2/R$ khả năng sinh sản"
  PAST_THIRD_LOSE_FERTILITY_EFFECT: "[CHARACTER.GetName] mất $VALUE|2/R$ khả năng sinh sản"
- 
+
 
  #
  # Location
@@ -1848,7 +1848,7 @@
 
  PAST_ADD_POP_EFFECT: "Đã đạt được $SIZE|Y$ $RELIGION$ $CULTURE$ $POPTYPE$"
  PAST_THIRD_ADD_POP_EFFECT: "[LOCATION.GetName] đạt được $SIZE|Y$ $RELIGION$ $CULTURE$ $POPTYPE$"
- 
+
  ADD_LOCATION_MODIFIER: "Lợi ích $MODIFIER|V$$SCALE$$MODIFIER_EFFECTS$"
  THIRD_ADD_LOCATION_MODIFIER: "[LOCATION.GetName] lợi ích $MODIFIER|V$$SCALE$$MODIFIER_EFFECTS$"
  PAST_ADD_LOCATION_MODIFIER: "Đã đạt được $MODIFIER|V$$SCALE$$MODIFIER_EFFECTS$"
@@ -1872,7 +1872,7 @@
  PAST_REMOVE_LOCATION_MODIFIER: "Đã mất tác dụng của $MODIFIER|V$"
  THIRD_REMOVE_LOCATION_MODIFIER: "[LOCATION.GetName] mất tác dụng của $MODIFIER|V$"
  PAST_THIRD_REMOVE_LOCATION_MODIFIER: "[LOCATION.GetName] mất tác dụng của $MODIFIER|V$"
- 
+
  CONSTRUCT_LOCATION_RANK_EFFECT: "Bắt đầu một [construction|e] để trở thành một [TARGET_LOCATION_RANK.GetName]"
  PAST_CONSTRUCT_LOCATION_RANK_EFFECT: "Bắt đầu một [construction|e] để trở thành một [TARGET_LOCATION_RANK.GetName]"
  THIRD_CONSTRUCT_LOCATION_RANK_EFFECT: "[LOCATION.GetName] bắt đầu một [construction|e] để trở thành một [TARGET_LOCATION_RANK.GetName]"
@@ -1892,7 +1892,7 @@
  PAST_CHANGE_MAX_RAW_MATERIAL_WORKERS_EFFECT: "$RGO$ tăng tối đa [rgo_pops|e] lên $POPSIZE|G$"
  THIRD_CHANGE_MAX_RAW_MATERIAL_WORKERS_EFFECT: "$RGO$ ở [LOCATION.GetName] giờ đây có thể sử dụng $POPSIZE|G$ nhiều hơn [rgo_pops|e]"
  PAST_THIRD_CHANGE_MAX_RAW_MATERIAL_WORKERS_EFFECT: "$RGO$ trong [LOCATION.GetName] tăng tối đa [rgo_pops|e] lên $POPSIZE|G$"
- 
+
  NEG_CHANGE_MAX_RAW_MATERIAL_WORKERS_EFFECT: "$RGO$ sẽ có thể tuyển dụng $POPSIZE|R$ ít hơn [rgo_pops|e]"
  PAST_NEG_CHANGE_MAX_RAW_MATERIAL_WORKERS_EFFECT: "$RGO$ giảm tối đa [rgo_pops|e] đi $POPSIZE|R$"
  THIRD_NEG_CHANGE_MAX_RAW_MATERIAL_WORKERS_EFFECT: "$RGO$ ở [LOCATION.GetName] sẽ có thể tuyển dụng $POPSIZE|R$ ít hơn [rgo_pops|e]"
@@ -1924,7 +1924,7 @@
  PAST_THIRD_CHANGE_BUILDING_LEVEL_EFFECT: "[LOCATION.GetName] đạt được $VALUE|0$ [TARGET_BUILDING_TYPE.GetName]"
  PAST_NEG_CHANGE_BUILDING_LEVEL_EFFECT: "Đã mất $VALUE|0R$ [TARGET_BUILDING_TYPE.GetName]"
  PAST_THIRD_NEG_CHANGE_BUILDING_LEVEL_EFFECT: "[LOCATION.GetName] bị mất $VALUE|0R$ [TARGET_BUILDING_TYPE.GetName]"
- 
+
  CHANGE_INSTITUTION_PROGRESS_EFFECT: "Lợi ích $VALUE|2G/%$ của tiến trình hướng tới $INSTITUTION$"
  THIRD_CHANGE_INSTITUTION_PROGRESS_EFFECT: "[LOCATION.GetName] nhận được $VALUE|2G/%$ hướng tới $INSTITUTION$"
  NEG_CHANGE_INSTITUTION_PROGRESS_EFFECT: "Mất $VALUE|2R%/$ hướng tới $INSTITUTION$"
@@ -1933,7 +1933,7 @@
  PAST_THIRD_CHANGE_INSTITUTION_PROGRESS_EFFECT: "[LOCATION.GetName] đã nhận được $VALUE|2G/%$ hướng tới $INSTITUTION$"
  PAST_NEG_CHANGE_INSTITUTION_PROGRESS_EFFECT: "Mất $VALUE|2R%/$ hướng tới $INSTITUTION$"
  PAST_THIRD_NEG_CHANGE_INSTITUTION_PROGRESS_EFFECT: "[LOCATION.GetName] mất $VALUE|2R%/$ hướng tới $INSTITUTION$"
- 
+
  CHANGE_LOCATION_OWNER_EFFECT: "Sẽ thuộc sở hữu của [TARGET_COUNTRY.GetName]"
  THIRD_LOCATION_OWNER_EFFECT: "[LOCATION.GetName] sẽ thuộc sở hữu của [TARGET_COUNTRY.GetName]"
  PAST_CHANGE_LOCATION_OWNER_EFFECT: "Đã trở thành chủ sở hữu của [TARGET_COUNTRY.GetName]"
@@ -1943,12 +1943,12 @@
  THIRD_TRANSFER_LOCATION_OCCUPATION_EFFECT: "[LOCATION.GetName] sẽ được [TARGET_COUNTRY.GetName] chiếm giữ"
  PAST_TRANSFER_LOCATION_OCCUPATION_EFFECT: "Bị chiếm đóng bởi [TARGET_COUNTRY.GetName]"
  PAST_THIRD_TRANSFER_LOCATION_OCCUPATION_EFFECT: "[LOCATION.GetName] bị chiếm đóng bởi [TARGET_COUNTRY.GetName]"
- 
+
  FORM_COUNTRY_FROM_LOCATION_EFFECT: "Hình thành một quốc gia mới"
  THIRD_FORM_COUNTRY_FROM_LOCATION_EFFECT: "[LOCATION.GetName] thành lập một quốc gia mới"
  PAST_FORM_COUNTRY_FROM_LOCATION_EFFECT: "Thành lập một quốc gia mới"
  PAST_THIRD_FORM_COUNTRY_FROM_LOCATION_EFFECT: "[LOCATION.GetName] thành lập một quốc gia mới"
- 
+
  FORM_BUILDING_COUNTRY_FROM_LOCATION_EFFECT: "Một $AUTO_MODIFIER_NAME_building_tt_name$ mới được hình thành"
  THIRD_FORM_BUILDING_COUNTRY_FROM_LOCATION_EFFECT: "Một $AUTO_MODIFIER_NAME_building_tt_name$ mới được hình thành trong [LOCATION.GetName]"
  PAST_FORM_BUILDING_COUNTRY_FROM_LOCATION_EFFECT: "Một $AUTO_MODIFIER_NAME_building_tt_name$ mới đã được hình thành"
@@ -2021,7 +2021,7 @@
  PAST_CHANGE_MODIFIER_SIZE_EFFECT: "Đã thay đổi sức mạnh của $MODIFIER$ bằng $VALUE|+=2$, dẫn đến việc thay thế nó bằng $NEW_MODIFIER$"
  PAST_FIRST_CHANGE_MODIFIER_SIZE_EFFECT: "Chúng tôi đã thay đổi sức mạnh của $MODIFIER$ bằng $VALUE|+=2$, dẫn đến việc thay thế nó bằng $NEW_MODIFIER$"
  PAST_THIRD_CHANGE_MODIFIER_SIZE_EFFECT: "$WHO$ đã thay đổi sức mạnh của $MODIFIER$ bằng $VALUE|+=2$, dẫn đến việc thay thế nó bằng $NEW_MODIFIER$"
- 
+
  CONSTRUCT_RGO_UPGRADE_EFFECT: "Bắt đầu xây dựng bản nâng cấp [rgo|e]"
  THIRD_CONSTRUCT_RGO_UPGRADE_EFFECT: "Bắt đầu xây dựng bản nâng cấp [rgo|e] trong [LOCATION.GetName]"
  PAST_CONSTRUCT_RGO_UPGRADE_EFFECT: "Bắt đầu xây dựng bản nâng cấp [rgo|e]"
@@ -2045,12 +2045,12 @@
  THIRD_ADD_CORE_EFFECT: "[LOCATION.GetName] trở thành một [core|e] của [TARGET_COUNTRY.GetName]"
  PAST_ADD_CORE_EFFECT: "Trở thành một [core|e] của [TARGET_COUNTRY.GetName]"
  PAST_THIRD_ADD_CORE_EFFECT: "[LOCATION.GetName] đã trở thành một [core|e] của [TARGET_COUNTRY.GetName]"
- 
+
  REMOVE_CORE_EFFECT: "Sẽ không còn là [core|e] của [TARGET_COUNTRY.GetName] nữa"
  THIRD_REMOVE_CORE_EFFECT: "[LOCATION.GetName] sẽ không còn là [core|e] của [TARGET_COUNTRY.GetName] nữa"
  PAST_REMOVE_CORE_EFFECT: "Không còn là [core|e] của [TARGET_COUNTRY.GetName]"
  PAST_THIRD_REMOVE_CORE_EFFECT: "[LOCATION.GetName] không còn là [core|e] của [TARGET_COUNTRY.GetName] nữa"
- 
+
  RENAME_LOCATION_EFFECT: "Đổi tên thành $NAME$"
  THIRD_RENAME_LOCATION_EFFECT: "[LOCATION.GetName] đổi tên thành $NAME$"
  PAST_RENAME_LOCATION_EFFECT: "Đã đổi tên thành $NAME$"
@@ -2060,7 +2060,7 @@
  THIRD_CHANGE_INTEGRATION_LEVEL_EFFECT: "[LOCATION.GetName] thay đổi mức độ tích hợp của nó thành $INTEGRATION_LEVEL$"
  PAST_CHANGE_INTEGRATION_LEVEL_EFFECT: "Đã thay đổi mức độ tích hợp của nó thành $INTEGRATION_LEVEL$"
  PAST_THIRD_CHANGE_INTEGRATION_LEVEL_EFFECT: "[LOCATION.GetName] đã thay đổi mức độ tích hợp của nó thành $INTEGRATION_LEVEL$"
- 
+
  CHANGE_CONTROL_EFFECT: "Lợi ích $VALUE|2G%$ [control|e]"
  THIRD_CHANGE_CONTROL_EFFECT: "[LOCATION.GetName] lợi ích $VALUE|2G%$ [control|e]"
  PAST_CHANGE_CONTROL_EFFECT: "Đã đạt được $VALUE|2G%$ [control|e]"
@@ -2071,7 +2071,7 @@
  NEG_PAST_CHANGE_CONTROL_EFFECT: "Đã mất $VALUE|2R%$ [control|e]"
  NEG_THIRD_PAST_CHANGE_CONTROL_EFFECT: "[LOCATION.GetName] bị mất $VALUE|2R%$ [control|e]"
 
- 
+
  CHANGE_LOCATION_CONTROLLER_EFFECT: "Sẽ được điều khiển bởi [TARGET_COUNTRY.GetName]"
  THIRD_LOCATION_CONTROLLER_EFFECT: "[LOCATION.GetName] sẽ được điều khiển bởi [TARGET_COUNTRY.GetName]"
  PAST_CHANGE_LOCATION_CONTROLLER_EFFECT: "Bị kiểm soát bởi [TARGET_COUNTRY.GetName]"
@@ -2091,9 +2091,9 @@
  NEG_PAST_THIRD_CHANGE_SIEGE_PROGRESS_EFFECT: "[LOCATION.GetName] bị mất $VALUE|0$ [siege|e] Tích lũy"
 
  DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING_TYPE.GetName] sẽ bị phá hủy"
- THIRD_DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING.GetName] sẽ bị phá hủy trong [LOCATION.GetName]"
- PAST_DESTROY_BUILDING_EFFECT: "Một [building|e] đã bị phá hủy"
- PAST_THIRD_DESTROY_BUILDING_EFFECT: "Một [building|e] đã bị phá hủy ở [LOCATION.GetName]"
+ THIRD_DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING_TYPE.GetName] sẽ bị phá hủy trong [LOCATION.GetName]"
+ PAST_DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING_TYPE.GetName] đã bị phá hủy"
+ PAST_THIRD_DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING_TYPE.GetName] đã bị phá hủy trong [LOCATION.GetName]"
 
  DESTROY_ALL_BUILDINGS_OF_TYPE_EFFECT: "Tất cả [TARGET_BUILDING_TYPE.GetName] sẽ bị phá hủy"
  THIRD_DESTROY_ALL_BUILDINGS_OF_TYPE_EFFECT: "Tất cả [TARGET_BUILDING_TYPE.GetName] sẽ bị phá hủy trong [LOCATION.GetName]"
@@ -2128,13 +2128,13 @@
  THIRD_START_WORK_OF_ART_EFFECT_OF_TYPE_QUALITY: "[CHARACTER.GetName] bắt đầu một $QUALITY|Y$ $TYPE$ [work_of_art|e]"
  PAST_START_WORK_OF_ART_EFFECT_OF_TYPE_QUALITY: "Đã bắt đầu một $QUALITY|Y$ $TYPE$ [work_of_art|e]"
  PAST_THIRD_START_WORK_OF_ART_EFFECT_OF_TYPE_QUALITY: "[CHARACTER.GetName] bắt đầu một $QUALITY|Y$ $TYPE$ [work_of_art|e]"
- 
+
  ADD_VFX_EFFECT: "$EFFECT_NAME|Y$ sẽ được thêm vào [LOCATION.GetName|Y]"
  PAST_ADD_VFX_EFFECT: "$EFFECT_NAME|Y$ đã được thêm vào [LOCATION.GetName|Y]"
- 
+
  REMOVE_VFX_EFFECT: "$EFFECT_NAME|Y$ sẽ bị xóa khỏi [LOCATION.GetName|Y]"
  PAST_REMOVE_VFX_EFFECT: "$EFFECT_NAME|Y$ đã bị xóa khỏi [LOCATION.GetName|Y]"
- 
+
  CHANGE_INTEGRATION_PROGRESS_EFFECT: "Giá trị [integration|e] được tăng lên bởi $VALUE|2G/%$"
  NEG_CHANGE_INTEGRATION_PROGRESS_EFFECT: "Giá trị [integration|e] được giảm đi bởi $VALUE|2R/%$"
  THIRD_CHANGE_INTEGRATION_PROGRESS_EFFECT: "Giá trị [integration|e] trong [LOCATION.GetName|Y] được tăng lên bởi $VALUE|2G/%$"
@@ -2159,7 +2159,7 @@
  THIRD_CREATE_NUM_SUBUNIT_EFFECT: "[LOCATION.GetOwner.GetName] đạt được $COUNT$ $NAME$ trong [LOCATION.GetName]"
  PAST_CREATE_NUM_SUBUNIT_EFFECT: "Đã đạt được $COUNT$ $NAME$"
  PAST_THIRD_NUM_CREATE_SUBUNIT_EFFECT: "[LOCATION.GetOwner.GetName] đạt được $COUNT$ $NAME$ trong [LOCATION.GetName]"
- 
+
  SPAWN_SUBUNIT_EFFECT: "[TARGET_COUNTRY.GetName|U] nhận được $NAME$"
  THIRD_SPAWN_SUBUNIT_EFFECT: "[TARGET_COUNTRY.GetName|U] nhận được $NAME$ trong [LOCATION.GetName]"
  PAST_SPAWN_SUBUNIT_EFFECT: "[TARGET_COUNTRY.GetName|U] đã đạt được $NAME$"
@@ -2207,8 +2207,8 @@
  THIRD_SET_GARRISON_SIZE_EFFECT: "[LOCATION.GetName] đặt cường độ của [garrison|e] thành $VALUE|2Y$"
  PAST_SET_GARRISON_SIZE_EFFECT: "Đã thiết lập sức mạnh của [garrison|e] thành $VALUE|2Y$"
  PAST_THIRD_SET_GARRISON_SIZE_EFFECT: "[LOCATION.GetName] đã thiết lập sức mạnh của [garrison|e] thành $VALUE|2Y$"
- 
- 
+
+
  GRANT_TOWN_RIGHTS_EFFECT: "Được cấp [TARGET_TOWN_RIGHTS_TYPE.GetName]"
  THIRD_GRANT_TOWN_RIGHTS_EFFECT: "Cấp [TARGET_TOWN_RIGHTS_TYPE.GetName] cho [LOCATION.GetName]"
  PAST_GRANT_TOWN_RIGHTS_EFFECT: "Đã được cấp [TARGET_TOWN_RIGHTS_TYPE.GetName]"
@@ -2258,7 +2258,7 @@
  PAST_FORM_ARMY_COUNTRY_FROM_PROVINCE_EFFECT: "Thành lập một quốc gia mới [army_based|e]"
  PAST_THIRD_FORM_ARMY_COUNTRY_FROM_PROVINCE_EFFECT: "[PROVINCE.GetName] thành lập một quốc gia [army_based|e] mới"
 
- CHANGE_PROVINCE_INTEGRATION_EFFECT: "Sẽ là một phần của $LEVEL$"
+ CHANGE_PROVINCE_INTEGRATION_EFFECT: "Sẽ là một phần $LEVEL$ của [TARGET_COUNTRY.GetName]"
  THIRD_PROVINCE_INTEGRATION_EFFECT: "[PROVINCE.GetName] sẽ là $LEVEL$ một phần của [TARGET_COUNTRY.GetName]"
  PAST_CHANGE_PROVINCE_INTEGRATION_EFFECT: "Trở thành $LEVEL$ một phần của [TARGET_COUNTRY.GetName]"
  PAST_THIRD_PROVINCE_INTEGRATION_EFFECT: "[PROVINCE.GetName] đã trở thành $LEVEL$ một phần của [TARGET_COUNTRY.GetName]"
@@ -2275,7 +2275,7 @@
  THIRD_RAISE_LEVIES_EFFECT: "[PROVINCE.GetName] nâng $TYPE$"
  PAST_RAISE_LEVIES_EFFECT: "Đã nâng $TYPE$"
  PAST_THIRD_RAISE_LEVIES_EFFECT: "[PROVINCE.GetName] đã nâng $TYPE$"
- 
+
  RAISE_LEVIES_INSTANT_EFFECT: "Nâng $TYPE$ gần như ngay lập tức"
  THIRD_RAISE_LEVIES_INSTANT_EFFECT: "[PROVINCE.GetName] nâng $TYPE$ gần như ngay lập tức"
  PAST_RAISE_LEVIES_INSTANT_EFFECT: "Đã nâng $TYPE$ gần như ngay lập tức"
@@ -2290,7 +2290,7 @@
  PAST_THIRD_ADD_POP_SIZE_EFFECT: "[POP.GetName] đạt được $POPSIZE|R$ [people|e]"
  PAST_LOSE_POP_SIZE_EFFECT: "Đã mất $POPSIZE|R$ [people|e]"
  PAST_THIRD_LOSE_POP_SIZE_EFFECT: "[POP.GetName] bị mất $POPSIZE|R$ [people|e]"
- 
+
  CHANGE_POP_CULTURE_EFFECT: "Bao gồm [TARGET_CULTURE.GetName] [culture|e]"
  THIRD_CHANGE_POP_CULTURE_EFFECT: "[POP.GetName] bao gồm [TARGET_CULTURE.GetName] [culture|e]"
  PAST_CHANGE_POP_CULTURE_EFFECT: "Đã đón nhận [TARGET_CULTURE.GetName] [culture|e]"
@@ -2344,7 +2344,7 @@
  PAST_THIRD_LOSE_POP_SATISFACTION_EFFECT: "[POP.GetName] bị mất -$VALUE|2R%$ [pop_satisfaction|e]"
 
  # Buildings
- 
+
  CHANGE_ACTUAL_BUILDING_LEVEL_EFFECT: "Tăng $VALUE|0G$ cấp độ"
  THIRD_CHANGE_ACTUAL_BUILDING_LEVEL_EFFECT: "[BUILDING.GetName] đạt được $VALUE|0$ cấp độ"
  NEG_CHANGE_ACTUAL_BUILDING_LEVEL_EFFECT: "Mất $VALUE|0R$ cấp độ"
@@ -2394,20 +2394,20 @@
  THIRD_CHANGE_LANGUAGE_EFFECT: "[CULTURE.GetName] sẽ phát biểu [TARGET_DIALECT.GetName]"
  PAST_CHANGE_LANGUAGE_EFFECT: "Bây giờ [TARGET_DIALECT.GetName] nói"
  PAST_THIRD_CHANGE_LANGUAGE_EFFECT: "[CULTURE.GetName] bây giờ nói [TARGET_DIALECT.GetName]"
- 
+
  SET_CULTURAL_VIEW_EFFECT: "Sẽ xem [TARGET_CULTURE.GetName] là $RELATION|V$"
  THIRD_SET_CULTURAL_VIEW_EFFECT: "[CULTURE.GetName] sẽ xem [TARGET_CULTURE.GetName] như $RELATION|V$"
  PAST_SET_CULTURAL_VIEW_EFFECT: "Hiện tại xem [TARGET_CULTURE.GetName] là $RELATION|V$"
  PAST_THIRD_SET_CULTURAL_VIEW_EFFECT: "[CULTURE.GetName] hiện coi [TARGET_CULTURE.GetName] là $RELATION|V$"
- 
+
  CHANGE_CULTURAL_VIEW_EFFECT: "Thay đổi quan điểm [CULTURE.GetName] [culture|e] về văn hóa [TARGET_CULTURE.GetName] thành $RELATION|V$"
  FIRST_CHANGE_CULTURAL_VIEW_EFFECT: "Chúng ta thay đổi quan điểm [CULTURE.GetName] [culture|e] về văn hóa [TARGET_CULTURE.GetName] thành $RELATION|V$"
  THIRD_CHANGE_CULTURAL_VIEW_EFFECT: "[CULTURE.GetName] [culture|e] thay đổi quan điểm của họ về [TARGET_CULTURE.GetName] văn hóa thành $RELATION|V$"
  PAST_CHANGE_CULTURAL_VIEW_EFFECT: "Đã thay đổi quan điểm [CULTURE.GetName] [culture|e] về văn hóa [TARGET_CULTURE.GetName] thành $RELATION|V$"
  PAST_FIRST_CHANGE_CULTURAL_VIEW_EFFECT: "Chúng tôi đã thay đổi quan điểm [CULTURE.GetName] [culture|e] về văn hóa [TARGET_CULTURE.GetName] thành $RELATION|V$"
  PAST_THIRD_CHANGE_CULTURAL_VIEW_EFFECT: "[CULTURE.GetName] [culture|e] đã thay đổi quan điểm của họ về văn hóa [TARGET_CULTURE.GetName] thành $RELATION|V$"
- 
- 
+
+
  LOSE_CULTURAL_VIEW_EFFECT: "Làm trầm trọng thêm quan điểm [CULTURE.GetName] về [TARGET_CULTURE.GetName] đối với $RELATION|V$"
  FIRST_LOSE_CULTURAL_VIEW_EFFECT: "Chúng ta làm cho quan điểm [CULTURE.GetName] về [TARGET_CULTURE.GetName] trở nên tồi tệ hơn đối với $RELATION|V$"
  THIRD_LOSE_CULTURAL_VIEW_EFFECT: "[CULTURE.GetName] làm cho quan điểm của họ về [TARGET_CULTURE.GetName] trở nên tồi tệ hơn $RELATION|V$"
@@ -2440,7 +2440,7 @@
  PAST_ADD_MERCHANT_POWER_EFFECT: "Các thương nhân ở [TARGET_MARKET.GetName] đã nhận được $POWER|+=2$ [merchant_power|e] cho $DURATION|Y$"
  PAST_FIRST_ADD_MERCHANT_POWER_EFFECT: "Các thương nhân của chúng tôi đã thu được $POWER|+=2$ [merchant_power|e] trong [TARGET_MARKET.GetName] cho $DURATION|Y$"
  PAST_THIRD_ADD_MERCHANT_POWER_EFFECT: "Các thương nhân [COUNTRY.GetAdjective] ở [TARGET_MARKET.GetName] đã nhận được $POWER|+=2$ [merchant_power|e] cho $DURATION|Y$"
- 
+
  REMOVE_MERCHANT_POWER_EFFECT: "Các thương nhân ở [TARGET_MARKET.GetName] thua lỗ $POWER|-=2$ [merchant_power|e]"
  FIRST_REMOVE_MERCHANT_POWER_EFFECT: "Các thương nhân của chúng tôi bị thiệt hại $POWER|+=2$ [merchant_power|e] trong [TARGET_MARKET.GetName]"
  THIRD_REMOVE_MERCHANT_POWER_EFFECT: "Các thương nhân [COUNTRY.GetAdjective] ở [TARGET_MARKET.GetName] bị mất $POWER|-=2$ [merchant_power|e]"
@@ -2451,31 +2451,31 @@
  DEMAND_DURATION_EFF_MONTHS: "trong $MONTHS|Y$ tháng"
  DEMAND_DURATION_EFF_YEARS: "trong $YEARS|Y$ năm"
  DEMAND_DURATION_INDEF: "cho đến tận cùng thời gian"
- 
+
  ADD_TEMPORARY_DEMAND_EFFECT: "Nhận $DEMAND$ $WHEN$"
  THIRD_ADD_TEMPORARY_DEMAND_EFFECT: "[market|e] trong [MARKET.GetShortName] nhận được $DEMAND$ $WHEN$"
  PAST_ADD_TEMPORARY_DEMAND_EFFECT: "Đã nhận được $DEMAND$ $WHEN$"
  PAST_THIRD_ADD_TEMPORARY_DEMAND_EFFECT: "[market|e] trong [MARKET.GetShortName] đã nhận được $DEMAND$ $WHEN$"
- 
+
  CREATE_MARKET_EFFECT: "Bắt đầu xây dựng một [market|e] mới tại [TARGET_LOCATION.GetName]"
  FIRST_CREATE_MARKET_EFFECT: "Chúng tôi bắt đầu xây dựng một [market|e] mới tại [TARGET_LOCATION.GetName]"
  THIRD_CREATE_MARKET_EFFECT: "[COUNTRY.GetName|U] bắt đầu xây dựng một [market|e] mới tại [TARGET_LOCATION.GetName]"
  PAST_CREATE_MARKET_EFFECT: "Bắt đầu xây dựng một [market|e] mới tại [TARGET_LOCATION.GetName]"
  PAST_FIRST_CREATE_MARKET_EFFECT: "Chúng tôi bắt đầu xây dựng một [market|e] mới tại [TARGET_LOCATION.GetName]"
  PAST_THIRD_CREATE_MARKET_EFFECT: "[COUNTRY.GetName|U] bắt đầu xây dựng một [market|e] mới tại [TARGET_LOCATION.GetName]"
- 
+
  CREATE_TRADE_EFFECT: "Bắt đầu giao dịch $VALUE$ $GOODS|Y$ từ [MARKET.GetName] tại [TARGET_MARKET.GetName]"
  FIRST_CREATE_TRADE_EFFECT: "Chúng tôi bắt đầu giao dịch $VALUE$ $GOODS|Y$ từ [MARKET.GetName] vào [TARGET_MARKET.GetName]"
  THIRD_CREATE_TRADE_EFFECT: "$COUNTRY|Y$ bắt đầu giao dịch $VALUE$ $GOODS|Y$ từ [MARKET.GetName] tại [TARGET_MARKET.GetName]"
  PAST_CREATE_TRADE_EFFECT: "Bắt đầu giao dịch $VALUE$ $GOODS|Y$ từ [MARKET.GetName] vào [TARGET_MARKET.GetName]"
  PAST_FIRST_CREATE_TRADE_EFFECT: "Chúng tôi bắt đầu giao dịch $VALUE$ $GOODS|Y$ từ [MARKET.GetName] vào [TARGET_MARKET.GetName]"
  PAST_THIRD_CREATE_TRADE_EFFECT: "$COUNTRY|Y$ bắt đầu giao dịch $VALUE$ $GOODS|Y$ từ [MARKET.GetName] vào [TARGET_MARKET.GetName]"
- 
+
  CANCEL_TRADE_EFFECT: "Đã bị hủy bỏ"
  THIRD_CANCEL_TRADE_EFFECT: "[TRADE.GetName] đã bị hủy"
  PAST_CANCEL_TRADE_EFFECT: "Đã bị hủy bỏ"
  PAST_THIRD_CANCEL_TRADE_EFFECT: "[TRADE.GetName] đã bị hủy bỏ"
- 
+
  SET_TRADE_LOCKED_EFFECT: "Sẽ bị khóa"
  THIRD_SET_TRADE_LOCKED_EFFECT: "[TRADE.GetName] sẽ bị khóa"
  UNSET_TRADE_LOCKED_EFFECT: "Sẽ được mở khóa"
@@ -2535,12 +2535,12 @@
  THIRD_ADD_UNIT_MODIFIER_DURATION: "[UNIT.GetName] đạt được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_ADD_UNIT_MODIFIER_DURATION: "Đã nhận được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_THIRD_ADD_UNIT_MODIFIER_DURATION: "[UNIT.GetName] đạt được $MODIFIER|V$ cho $DURATION|Y$$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
- 
+
  ADD_UNIT_MODIFIER_FOREVER: "Lợi ích $MODIFIER|V$ cho đến $END_OF_TIME_UNITS$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  THIRD_ADD_UNIT_MODIFIER_FOREVER: "[UNIT.GetName] đạt được $MODIFIER|V$ cho đến khi $END_OF_TIME_UNITS$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_ADD_UNIT_MODIFIER_FOREVER: "Đã đạt được $MODIFIER|V$ cho đến $END_OF_TIME_UNITS$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
  PAST_THIRD_ADD_UNIT_MODIFIER_FOREVER: "[UNIT.GetName] đạt được $MODIFIER|V$ cho đến $END_OF_TIME_UNITS$.$SCALE$$DECAYING$$MODIFIER_EFFECTS$"
- 
+
  ADD_UNIT_MORALE_EFFECT: "Lợi ích $VALUE|2G$ [morale|e]"
  LOSE_UNIT_MORALE_EFFECT: "Thua $VALUE|2R$ [morale|e]"
  THIRD_ADD_UNIT_MORALE_EFFECT: "[UNIT.GetName] lợi ích $VALUE|2G$ [morale|e]"
@@ -2549,17 +2549,17 @@
  PAST_LOSE_UNIT_MORALE_EFFECT: "Đã mất $VALUE|2R$ [morale|e]"
  PAST_THIRD_ADD_UNIT_MORALE_EFFECT: "[UNIT.GetName] đạt được $VALUE|2G$ [morale|e]"
  PAST_THIRD_LOSE_UNIT_MORALE_EFFECT: "[UNIT.GetName] bị mất $VALUE|2R$ [morale|e]"
- 
+
  GAIN_SUBUNIT_EFFECT: "Nhận được [TARGET_UNIT_TYPE.GetName]"
  THIRD_GAIN_SUBUNIT_EFFECT: "[UNIT.GetName] nhận được [TARGET_UNIT_TYPE.GetName]"
  PAST_GAIN_SUBUNIT_EFFECT: "Đạt được [TARGET_UNIT_TYPE.GetName]"
  PAST_THIRD_GAIN_SUBUNIT_EFFECT: "[UNIT.GetName] đã đạt được [TARGET_UNIT_TYPE.GetName]"
- 
+
  LOCK_UNIT_EFFECT: "Bị khóa cho đến khi $DURATION$"
  THIRD_LOCK_UNIT_EFFECT: "[UNIT.GetName] bị khóa cho đến khi $DURATION$"
  PAST_LOCK_UNIT_EFFECT: "Bị khóa cho đến khi $DURATION$"
  PAST_THIRD_LOCK_UNIT_EFFECT: "[UNIT.GetName] bị khóa cho đến khi $DURATION$"
- 
+
  UNLOCK_UNIT_EFFECT: "Sẽ không còn là [locked|e]"
  THIRD_UNLOCK_UNIT_EFFECT: "[UNIT.GetName] sẽ không còn là [locked|e] nữa"
  PAST_UNLOCK_UNIT_EFFECT: "Không còn [locked|e] nữa"
@@ -2573,7 +2573,7 @@
  PAST_LOSE_UNIT_FOOD_EFFECT: "Đã mất $VALUE|2R$ [food|e]"
  PAST_THIRD_ADD_UNIT_FOOD_EFFECT: "[UNIT.GetName] đạt được $VALUE|2G$ [food|e]"
  PAST_THIRD_LOSE_UNIT_FOOD_EFFECT: "[UNIT.GetName] bị mất $VALUE|2R$ [food|e]"
- 
+
  DESTROY_UNIT_EFFECT: "Bị phá hủy"
  THIRD_DESTROY_UNIT_EFFECT: "[UNIT.GetName] bị phá hủy"
  PAST_DESTROY_UNIT_EFFECT: "Đã bị phá hủy"
@@ -2588,7 +2588,7 @@
  THIRD_CHANGE_UNIT_OWNER_EFFECT: "[UNIT.GetName] sẽ thuộc sở hữu của [TARGET_COUNTRY.GetName]"
  PAST_CHANGE_UNIT_OWNER_EFFECT: "Thuộc sở hữu của [TARGET_COUNTRY.GetName]"
  PAST_THIRD_CHANGE_UNIT_OWNER_EFFECT: "[UNIT.GetName] thuộc sở hữu của [TARGET_COUNTRY.GetName]"
- 
+
  DAMAGE_UNIT_PERCENT_EFFECT: "Chịu $VALUE|Y%$ sát thương cho tất cả [regiments|e] của nó"
  THIRD_DAMAGE_UNIT_PERCENT_EFFECT: "[UNIT.GetName] chịu $VALUE|Y%$ sát thương cho tất cả [regiments|e] của nó"
  PAST_DAMAGE_UNIT_PERCENT_EFFECT: "Đã chịu thiệt hại $VALUE|Y%$ cho tất cả [regiments|e] của nó"
@@ -2603,7 +2603,7 @@
  THIRD_SET_AS_COMMANDER_EFFECT: "[UNIT.GetName] nhận được [TARGET_CHARACTER.GetName] làm chỉ huy"
  PAST_SET_AS_COMMANDER_EFFECT: "Đã đạt được [TARGET_CHARACTER.GetName] với tư cách là chỉ huy"
  PAST_THIRD_SET_AS_COMMANDER_EFFECT: "[UNIT.GetName] đạt được [TARGET_CHARACTER.GetName] với tư cách là chỉ huy"
- 
+
  MOVE_TO_ASSIST_ON_ADJACENT_COMBAT_EFFECT: "Điều động đơn vị hỗ trợ chiến đấu tại các vị trí lân cận."
  MOVE_TO_ASSIST_ON_ADJACENT_COMBAT_EFFECT_NEGATIVE: "Yêu cầu đơn vị ngừng hỗ trợ chiến đấu ở các khu vực lân cận."
  THIRD_MOVE_TO_ASSIST_ON_ADJACENT_COMBAT_EFFECT: "[UNIT.GetName] sẽ hỗ trợ chiến đấu ở các vị trí lân cận"
@@ -2627,16 +2627,16 @@
  THIRD_DESTOY_REBEL_EFFECT: "[REBEL.GetName] bị phá hủy"
  PAST_DESTOY_REBEL_EFFECT: "Đã bị phá hủy"
  PAST_THIRD_DESTOY_REBEL_EFFECT: "[REBEL.GetName] đã bị phá hủy"
- 
- 
+
+
  CANCEL_EXPLORATIONER_EFFECT: "Đã bị hủy bỏ"
  THIRD_CANCEL_EXPLORATIONER_EFFECT: "[EXPLORATION.GetName] đã bị hủy"
  PAST_CANCEL_EXPLORATIONER_EFFECT: "Đã bị hủy bỏ"
  PAST_THIRD_CANCEL_EXPLORATIONER_EFFECT: "[EXPLORATION.GetName] đã bị hủy bỏ"
- 
+
  CREATE_MERCENARY_EFFECT: "[mercenary|e] công ty $MERCENARY_NAME$ xuất hiện trong [TARGET_LOCATION.GetName]"
  PAST_CREATE_MERCENARY_EFFECT: "Công ty [mercenary|e] $MERCENARY_NAME$ xuất hiện trong [TARGET_LOCATION.GetName]"
- # 
+ #
  # Subunits
  ADD_SUBUNIT_MORALE_EFFECT: "Lợi ích $VALUE|2G$ [morale|e]"
  LOSE_SUBUNIT_MORALE_EFFECT: "Thua $VALUE|2R$ [morale|e]"
@@ -2646,7 +2646,7 @@
  PAST_LOSE_SUBUNIT_MORALE_EFFECT: "Đã mất $VALUE|2R$ [morale|e]"
  PAST_THIRD_ADD_SUBUNIT_MORALE_EFFECT: "[SUBUNIT.GetName] đạt được $VALUE|2G$ [morale|e]"
  PAST_THIRD_LOSE_SUBUNIT_MORALE_EFFECT: "[SUBUNIT.GetName] bị mất $VALUE|2R$ [morale|e]"
- 
+
  ADD_SUBUNIT_STRENGTH_EFFECT_POSITIVE: "Lợi ích $VISUAL_STRENGTH|G$"
  ADD_SUBUNIT_STRENGTH_EFFECT_NEGATIVE: "Thua $VISUAL_STRENGTH|R$"
  THIRD_ADD_SUBUNIT_STRENGTH_EFFECT_POSITIVE: "[SUBUNIT.GetName] đạt được $VISUAL_STRENGTH|G$"
@@ -2655,18 +2655,18 @@
  PAST_ADD_SUBUNIT_STRENGTH_EFFECT_NEGATIVE: "Đã mất $VISUAL_STRENGTH|R$"
  PAST_THIRD_ADD_SUBUNIT_STRENGTH_EFFECT_POSITIVE: "[SUBUNIT.GetName] đạt được $VISUAL_STRENGTH|G$"
  PAST_THIRD_ADD_SUBUNIT_STRENGTH_EFFECT_NEGATIVE: "[SUBUNIT.GetName] bị mất $VISUAL_STRENGTH|R$"
- 
+
  DESTROY_SUB_UNIT_EFFECT: "Bị phá hủy"
  THIRD_DESTROY_SUB_UNIT_EFFECT: "[SUBUNIT.GetName] bị phá hủy"
  PAST_DESTROY_SUB_UNIT_EFFECT: "Đã bị phá hủy"
  PAST_THIRD_DESTROY_SUB_UNIT_EFFECT: "[SUBUNIT.GetName] đã bị phá hủy"
- 
+
  CHANGE_SUBUNIT_TYPE_EFFECT: "Thay đổi đối với [TARGET_UNIT_TYPE.GetName]"
  THIRD_CHANGE_SUBUNIT_TYPE_EFFECT: "[SUBUNIT.GetName] đã thay đổi thành [TARGET_UNIT_TYPE.GetName]"
  PAST_CHANGE_SUBUNIT_TYPE_EFFECT: "Đã thay đổi thành [TARGET_UNIT_TYPE.GetName]"
  PAST_THIRD_CHANGE_SUBUNIT_TYPE_EFFECT: "[SUBUNIT.GetName] đã thay đổi thành [TARGET_UNIT_TYPE.GetName]"
- 
- 
+
+
  ADD_SUBUNIT_EXPERIENCE_EFFECT: "Lợi ích $VALUE|2G$ [experience|e]"
  LOSE_SUBUNIT_EXPERIENCE_EFFECT: "Thua $VALUE|2R$ [experience|e]"
  THIRD_ADD_SUBUNIT_EXPERIENCE_EFFECT: "[SUBUNIT.GetName] lợi ích $VALUE|2G$ [experience|e]"
@@ -2675,17 +2675,17 @@
  PAST_LOSE_SUBUNIT_EXPERIENCE_EFFECT: "Đã mất $VALUE|2R$ [experience|e]"
  PAST_THIRD_ADD_SUBUNIT_EXPERIENCE_EFFECT: "[SUBUNIT.GetName] đạt được $VALUE|2G$ [experience|e]"
  PAST_THIRD_LOSE_SUBUNIT_EXPERIENCE_EFFECT: "[SUBUNIT.GetName] bị mất $VALUE|2R$ [experience|e]"
- 
+
 #
-# 
+#
 #special strings
  DEBUTANTE_WILL_MARRY: "Kết hôn với một người phụ nữ mới [lowborn|e]"
- 
+
  ADD_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] tham gia"
  PAST_ADD_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] đã tham gia"
  THIRD_ADD_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] tham gia cùng [INTERNATIONAL_ORGANIZATION.GetName]"
  PAST_THIRD_ADD_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] đã tham gia [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  REMOVE_COUNTRY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] lá"
  PAST_REMOVE_COUNTRY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] bên trái"
  THIRD_REMOVE_COUNTRY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] rời khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -2695,7 +2695,7 @@
  PAST_ADD_ENEMY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] đã trở thành kẻ thù"
  THIRD_ADD_ENEMY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] trở thành kẻ thù của [INTERNATIONAL_ORGANIZATION.GetName]"
  PAST_THIRD_ADD_ENEMY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] đã trở thành kẻ thù của [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  REMOVE_ENEMY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] ngừng là kẻ thù"
  PAST_REMOVE_ENEMY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] đã ngừng là kẻ thù"
  THIRD_REMOVE_ENEMY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_COUNTRY.GetName|U] ngừng là kẻ thù của [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -2705,7 +2705,7 @@
  PAST_ADD_LOCATION_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_LOCATION.GetName] đã được thêm vào"
  THIRD_ADD_LOCATION_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_LOCATION.GetName] được thêm vào [INTERNATIONAL_ORGANIZATION.GetName]"
  PAST_THIRD_ADD_LOCATION_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_LOCATION.GetName] đã được thêm vào [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  REMOVE_LOCATION_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_LOCATION.GetName] đã bị xóa"
  PAST_REMOVE_LOCATION_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_LOCATION.GetName] đã bị xóa"
  THIRD_REMOVE_LOCATION_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_LOCATION.GetName] bị xóa khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -2715,12 +2715,12 @@
  THIRD_REMOVE_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "Đã bị xóa khỏi [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
  PAST_REMOVE_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[LOCATION.GetName] bị xóa khỏi [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
  PAST_THIRD_REMOVE_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[LOCATION.GetName] đã bị xóa khỏi [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  ADD_POLICY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetName] được thực thi"
  PAST_ADD_POLICY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetName] đã được ban hành"
  THIRD_ADD_POLICY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetNameWithContext(INTERNATIONAL_ORGANIZATION.Self)] được thực thi bởi [INTERNATIONAL_ORGANIZATION.GetName] [TARGET_POLICY.GetOnPayPriceDesc(INTERNATIONAL_ORGANIZATION.Self)]"
  PAST_THIRD_ADD_POLICY_TO_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetNameWithContext(INTERNATIONAL_ORGANIZATION.Self)] được ban hành bởi [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  REMOVE_POLICY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetName] bị bãi bỏ"
  PAST_REMOVE_POLICY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetName] đã bị bãi bỏ"
  THIRD_REMOVE_POLICY_FROM_INTERNATIONAL_ORGANIZATION_EFFECT: "[TARGET_POLICY.GetNameWithContext(INTERNATIONAL_ORGANIZATION.Self)] bị bãi bỏ trong [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -2825,7 +2825,7 @@
  THIRD_FINALIZE_RESOLUTION_EFFECT: "Nghị quyết '[TARGET_RESOLUTION.GetName]' được hoàn tất trong $CONTAINER$"
  PAST_FINALIZE_RESOLUTION_EFFECT: "Nghị quyết '[TARGET_RESOLUTION.GetName]' đã được hoàn tất."
  PAST_THIRD_FINALIZE_RESOLUTION_EFFECT: "Nghị quyết '[TARGET_RESOLUTION.GetName]' đã được hoàn tất tại $CONTAINER$"
- 
+
  ADD_TO_CABINET_EFFECT: "[TARGET_CHARACTER.GetName] tham gia cùng [cabinet|e] của $COUNTRY$"
  FIRST_ADD_TO_CABINET_EFFECT: "[TARGET_CHARACTER.GetName] tham gia cùng [cabinet|e] của chúng tôi"
  THIRD_ADD_TO_CABINET_EFFECT: "[TARGET_CHARACTER.GetName] tham gia cùng [cabinet|e] của $COUNTRY$"
@@ -2888,7 +2888,7 @@
  THIRD_REMOVE_TRAITS_OF_CATEGORY_EFFECT: "[CHARACTER.GetName] mất tất cả $CATEGORY$ [traits|e]"
  PAST_REMOVE_TRAITS_OF_CATEGORY_EFFECT: "Đã xóa tất cả $CATEGORY$ [traits|e]"
  PAST_THIRD_REMOVE_TRAITS_OF_CATEGORY_EFFECT: "[CHARACTER.GetName] mất hết $CATEGORY$ [traits|e]"
- 
+
 # Disease
  SET_DISEASE_PRESENCE_EFFECT: "[TARGET_DISEASE_OUTBREAK.GetDisease.GetName] trạng thái hiện diện được đặt thành $VALUE|-0%$"
  THIRD_SET_DISEASE_PRESENCE_EFFECT: "[TARGET_DISEASE_OUTBREAK.GetDisease.GetName] sự hiện diện trong $IN|Y$ được đặt thành $VALUE|-0%$"
@@ -3035,5 +3035,5 @@
 
  DESTROY_BUILDING_COUNTRY_EFFECT: "[TARGET_COUNTRY.GetName|U] sẽ không còn tồn tại"
  PAST_DESTROY_BUILDING_COUNTRY_EFFECT: "[TARGET_COUNTRY.GetName|U] đã ngừng tồn tại"
- 
+
  ESTATES_EFFECT: "Tài sản thừa kế:"

@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
  loan_icon: "Biểu tượng khoản vay"
  loan_icon_desc: "Cho vay một [ShowWorkOfArtTypeName('icon')] cho một [country|e] khác trong thời hạn #Y 10#! năm, và một khoản phí tùy thuộc vào [income|e] của họ và [art_quality|e] của [work_of_art|e]. Điều này cũng sẽ cải thiện [opinion|e] và [trust|e] giữa hai quốc gia."
  loan_icon_tt_no_target: "Chúng tôi sẽ gửi đề nghị cho mượn một trong những [works_of_art|e] của chúng tôi cho [country|e] mục tiêu để đổi lấy [gold|e]"
@@ -27,13 +27,13 @@
  select_omen_god_desc: "Người cai trị của chúng ta sẽ chọn một vị thần để được hướng dẫn trong việc lựa chọn một [omen|e]."
  select_omen_god_tt: "Chọn một vị thần để được hướng dẫn trong việc lựa chọn [omen|e]."
 
- 
+
  host_olympiad: "Đăng cai Thế vận hội"
  host_olympiad_desc: "Vua của chúng ta sẽ tổ chức một giải đấu trò chơi tại [ShowReligionAdjective('hellenism_religion')] [holy_site|e] để tôn vinh các vị thần."
  host_olympiad_location_tt: "Người được chọn [location|e] nhận được [ShowModifier('host_olympiad_location_modifier')] trong suốt thời gian diễn ra sự kiện Olympic."
  host_olympiad_effect_tt_location: "Hiệu ứng sẽ tăng lên so với [target.GetName] của [holy_site_importance_short|e] hoặc [target.GetImportance]."
  host_olympiad_effect_tt_no_location: "Hiệu ứng sẽ tăng lên tương đối so với [holy_site_importance_short|e] của [holy_site|e] đã chọn."
- 
+
  sponsor_troop_feast: "Hãy tổ chức một bữa tiệc chiêu đãi binh lính."
  sponsor_troop_feast_desc: "Bằng cách tổ chức một bữa tiệc cho quân đội, chúng ta sẽ giữ cho binh lính ở trạng thái thể lực và tinh thần tốt nhất, đảm bảo họ luôn sẵn lòng phục vụ đất nước."
 
@@ -81,7 +81,7 @@
  panionia_tt_mod: "Chúng tôi sẽ nhận được [ShowModifier('panionia_modifier')]."
 
 
- hire_advisor_eunuch_chance_tt: "10–100% cơ hội thuê một [ShowTraitName('eunuch')] [character|e] với mức trung bình cao hơn [abilities|e], được tính theo [ShowBureaucracyTypeName('court_eunuchs_bureaucracy')] sự củng cố và [ShowModifierTypeName('eunuch_power')]."
+ hire_advisor_eunuch_chance_tt: "10–100% cơ hội thuê một [ShowTraitName('eunuch')] [character|e] với mức trung bình cao hơn [abilities|e], được tính theo [ShowBureaucracyTypeName('court_eunuchs_bureaucracy')] sự củng cố và [ShowModifierTypeName('eunuch_power')].[actor.MakeScope.ScriptValue('hire_advisor_eunuch_chance')|V0]"
 
  grant_a_triumph: "Hãy trao chiến thắng"
  grant_a_triumph_desc: "Những thành công cần được ăn mừng. Một nhà lãnh đạo quân đội tài ba nên được giới thiệu với dân chúng như một người chiến thắng trong một cuộc diễu hành khải hoàn hoành tráng."
@@ -90,4 +90,4 @@
 
 
 
- 
+

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  BECOME_MERCENARIES_FOR_COUNTRY_EFFECT: "$NUM$ binh lính sẽ được mua chuộc để gia nhập $COUNTRY$ với tư cách là [mercenaries|e] với mức phí là $COST$."
  THIRD_BECOME_MERCENARIES_FOR_COUNTRY_EFFECT: "$NUM$ binh lính sẽ được mua chuộc để gia nhập $COUNTRY$ với tư cách là [mercenaries|e] với mức phí là $COST$."
@@ -29,8 +29,8 @@
  THIRD_SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Tất cả các đơn vị địch sẽ bị bán làm nô lệ."
  PAST_SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Tất cả các đơn vị địch đều bị bán làm nô lệ."
  PAST_THIRD_SELL_PRISONERS_INTO_SLAVERY_EFFECT: "Tất cả các đơn vị địch đều bị bán làm nô lệ."
- 
+
  army_losses_in_war: "Tổn thất của quân đội trong [war|e]"
  enemy_army_losses_in_war: "Tổn thất quân đội địch trong [war|e]"
  losses_to_disease: "Thất bại trước [disease|e]"
- 
+

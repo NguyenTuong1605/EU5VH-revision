@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  lots_of_sikhs: "Nhiều [pops|e] trong [country|e] của chúng tôi hiện đang theo dõi [ShowReligionName('sikhism')]."
  sikhism.1.title: "Đức tin [ShowReligionAdjectiveWithNoTooltip('sikhism')]"
  sikhism.1.desc: "[target_location.GetName] nằm trên biên giới giữa những người theo [ShowReligionName('hindu')] và [ShowReligionGroupName('muslim')]. Trong khu vực này, nơi đầy rẫy căng thẳng và khác biệt về tôn giáo, một người đàn ông tên là [target_character.GetName] đã bắt đầu rao giảng rằng không có [ShowReligionAdjectiveWithNoTooltip('hindu')] hay [ShowReligionGroupAdjectiveWithNoTooltip('muslim')], mà chân lý nằm ở Thượng đế, người không phải là cả hai.\n\nMặc dù việc [target_character.GetHisHer] bác bỏ các phong tục cổ xưa đã làm phẫn nộ những tín đồ [target_religion.GetAdjectiveWithNoTooltip] sùng đạo, nhưng sự coi thường tín ngưỡng của [target_character.GetNameWithNoTooltip] đã cho phép những lời dạy của [target_character.GetHisHer] bén rễ trong dân chúng. Các môn đệ của [target_character.GetHisHer|U] được gọi là người Sikh và đang nhanh chóng truyền bá đức tin mới này khắp [target_location.GetNameWithNoTooltip]."
@@ -32,7 +32,7 @@
  sikhism.6.tt: "Mở khóa [ShowLawName('guru_hargobind_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
 
  sikhism.7.title: "[target_character.GetNameWithNoTooltip]"
- sikhism.7.desc: "Người kế nhiệm của [previous_guru.GetName], [target_character.GetName], đã được đào tạo để chuẩn bị tiếp quản vị trí lãnh đạo, và giờ đây thời điểm đó đã đến. Mặc dù được hướng dẫn về cách thức chiến đấu và duy trì đội quân do người tiền nhiệm [target_character.GetHerHis] xây dựng, [target_character.GetNameWithNoTooltip] lại có tính cách nhạy cảm hơn và tình yêu thương đối với mọi sinh vật thúc đẩy [target_character.GetHerHim] tìm kiếm các giải pháp ngoại giao."
+ sikhism.7.desc: "Người kế nhiệm của [previous_guru.GetName], [target_character.GetName], đã được đào tạo để chuẩn bị tiếp quản vị trí lãnh đạo, và giờ đây thời điểm đó đã đến. Mặc dù được hướng dẫn về cách thức chiến đấu và duy trì đội quân do người tiền nhiệm [target_character.GetHerHis] xây dựng, [target_character.GetNameWithNoTooltip] lại có tính cách nhạy cảm hơn và tình yêu thương đối với mọi sinh vật thúc đẩy [target_character.GetHerHim] tìm kiếm các giải pháp ngoại giao.[target_character.GetHerHis]"
  sikhism.7.a: "Đã đến lúc chấm dứt chiến tranh; giờ là lúc hàn gắn."
  sikhism.7.tt: "Mở khóa [ShowLawName('guru_har_rai_guruship')] cho [GetUniqueInternationalOrganization('sikhism').GetName]"
 

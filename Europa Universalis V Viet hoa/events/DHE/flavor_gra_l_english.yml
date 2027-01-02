@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_gra.1.title: "Người tị nạn Moorish"
  flavor_gra.1.desc: "Nhân danh Allah, Đấng Toàn Năng, Đấng Khoan Dung. Granada đã rơi vào tay những kẻ ngoại đạo! Viên ngọc quý cuối cùng của al-Andalus, ngọn hải đăng của tri thức, giờ đây nằm trong tay người Castilia. Khi thế giới Hồi giáo chao đảo vì mất mát này, những người tị nạn Moorish đổ xô đến các thành phố và triều đình Hồi giáo ở Bắc Phi và Trung Đông, mang theo tri thức, các tác phẩm của những học giả xuất chúng như Abu al-Walid ibn Rushd, Abu al-Qasim al-Zahrawi và Abu Bakr ibn Tufail. Mời những người tị nạn này đến [ROOT.GetCountry.GetName] có thể mang lại một sự thúc đẩy to lớn cho những nỗ lực của chúng ta trong lĩnh vực khoa học và văn hóa."
  flavor_gra.1.a: "Nhất định hãy mời họ đến [ROOT.GetCountry.GetNameWithNoTooltip]!"
@@ -6,7 +6,7 @@
  flavor_gra.1.b: "Không, chúng ta không cần chúng."
  flavor_gra.2.title: "Tiểu vương quốc Sicilia"
  flavor_gra.2.entry: "$flavor_gra.2.title$"
- flavor_gra.2.desc: "Trong quá khứ, Tiểu vương quốc Sicily là một thành trì vững chắc của đức tin chúng ta; giữ vững cho đến khi quân thập tự chinh chinh phục hòn đảo vào năm 1087. Giờ đây, khi chúng ta đã nắm giữ vùng đất quý giá này, chúng ta sẽ không để mất quyền kiểm soát nó một lần nữa!"
+ flavor_gra.2.desc: "Trong quá khứ, Tiểu vương quốc Sicily là một thành trì vững chắc của đức tin chúng ta; giữ vững cho đến khi quân thập tự chinh chinh phục hòn đảo vào năm 1087. Giờ đây, khi chúng ta đã nắm giữ vùng đất quý giá này, chúng ta sẽ không để mất quyền kiểm soát nó một lần nữa!\n\n"
  flavor_gra.2.a: "Quyền lực tuyệt đối đòi hỏi sự cai trị tuyệt đối."
  STATIC_MODIFIER_NAME_sicily_in_safe_hands: "Đầu tư hành chính"
  STATIC_MODIFIER_NAME_DESC_sicily_in_safe_hands: "Việc kiểm soát trực tiếp Sicily sẽ hiệu quả hơn đối với chúng ta - nhờ đó, chúng ta có thể đầu tư nhiều nguồn lực hơn để thúc đẩy sự thịnh vượng của hòn đảo này."

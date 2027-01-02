@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 #Events
   crisis_of_the_chinese_dynasty.1.title: "Quyền lực đang sụp đổ của [GetCountry('CHI').GetLongNameWithNoTooltip]"

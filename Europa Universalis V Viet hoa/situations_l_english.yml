@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  # Common
  #
@@ -9,9 +9,9 @@
  black_death: "Cái chết đen"
  black_death_desc: "Cha bỏ rơi con, vợ bỏ chồng, anh em bỏ rơi nhau; vì căn bệnh này dường như tấn công cả hơi thở và thị giác. Và rồi họ chết... những hố lớn được đào và chất đầy xác chết... Và ngay khi những hố đó đầy, người ta lại đào thêm... Và nhiều người chết đến nỗi tất cả đều tin rằng đó là ngày tận thế.'"
  black_death_info: "Xuất phát từ [ROOT.GetVariable('original_outbreak').GetDiseaseOutbreak.GetOrigin.GetName]"
- black_death_monthly: "• Dịch bệnh này sẽ lan sang các khu vực lân cận [locations|e] và dọc theo các tuyến đường thương mại\n• Nó sẽ giết chết nhiều người [pops|E], [armies|e] và [characters|E] ở bất cứ nơi nào nó lan tới."
- black_death_spreads: "• Dịch bệnh này sẽ lan sang khu vực lân cận [locations|e]."
- black_death_kills: "• Nó sẽ giết chết nhiều [pops|E] và [characters|E] bất cứ nơi nào nó lan rộng."
+ black_death_monthly: "• Dịch bệnh này sẽ lan sang các khu vực lân cận [locations|e] và dọc theo các tuyến đường thương mại\n• Nó sẽ giết chết nhiều người [pops|E], [armies|e] và [characters|E] ở bất cứ nơi nào nó lan tới.$BULLET$$BULLET$"
+ black_death_spreads: "• Dịch bệnh này sẽ lan sang khu vực lân cận [locations|e].$BULLET$"
+ black_death_kills: "• Nó sẽ giết chết nhiều [pops|E] và [characters|E] bất cứ nơi nào nó lan rộng.$BULLET$"
  BLACK_DEATH_PRESENT_IN_LOCATION: "[THIS.GetLocation.GetName|Y]\nDân số hiện tại: [THIS.GetLocation.GetTotalPopulation|Y]\nBệnh dịch #R Cái chết đen#! đã lây nhiễm cho [THIS.GetLocation.GetDiseaseInfectionPercentage('bubonic_plague')|R2%] người dân của chúng ta."
  AFFECTED_LOCATIONS: "Các địa điểm bị ảnh hưởng"
  DISEASE_AFFECTED_LOCATIONS_TOOLTIP: "Trong số các địa điểm $TOTAL_AMOUNT$ thuộc sở hữu của chúng tôi, [DISEASE.GetName] có mặt tại $AMOUNT|0$:"
@@ -111,25 +111,25 @@
  side_with_opponent_tt: "Các hồng y của chúng tôi sẽ #V phản đối#! Giáo hoàng ở Rome"
  western_schism: "Sự ly giáo phương Tây"
  western_schism_desc: "$western_schism.1.desc$"
- western_schism_info: "Sự chia rẽ là một cuộc xung đột giữa các phe phái ủng hộ [ROOT.GetVariable('schism_pope_cardinal').GetCardinal.GetName] và [ROOT.GetVariable('schism_opponent_cardinal').GetCardinal.GetName]."
- WESTERN_SCHISM_VOTES_TITLE: "[VoteTargetGlue.GetVoteTarget.GetCountry.MakeScope.GetVariable('schism_cardinal').GetCardinal.GetLocation.GetName] đã tập hợp [VoteTargetGlue.GetVotesCount|V0] Hỗ trợ"
- WESTERN_SCHISM_RESOLUTION_VOTE_TITLE: "Ủng hộ Hội đồng bỏ phiếu cho #W Giáo hoàng#! tại [GetSituationByKey('western_schism').MakeScope.GetVariable('schism_pope_cardinal').GetCardinal.GetName]"
- WESTERN_SCHISM_RESOLUTION_VOTE_SECOND_TITLE: "Ủng hộ Hội đồng bỏ phiếu cho #W Giáo hoàng#! tại [GetSituationByKey('western_schism').MakeScope.GetVariable('schism_opponent_cardinal').GetCardinal.GetName]"
+ western_schism_info: "Sự chia rẽ là một cuộc xung đột giữa các phe phái ủng hộ  và .[ROOT.GetVariable('schism_pope_cardinal').GetCharacter.GetName][ROOT.GetVariable('schism_opponent_cardinal').GetCharacter.GetName]"
+ WESTERN_SCHISM_VOTES_TITLE: " đã tập hợp [VoteTargetGlue.GetVotesCount|V0] Hỗ trợ[VoteTargetGlue.GetVoteTarget.GetCountry.MakeScope.GetVariable('schism_cardinal').GetCharacter.GetLocation.GetName]"
+ WESTERN_SCHISM_RESOLUTION_VOTE_TITLE: "Ủng hộ Hội đồng bỏ phiếu cho #W Giáo hoàng#! tại [GetSituationByKey('western_schism').MakeScope.GetVariable('schism_pope_cardinal').GetCharacter.GetName]"
+ WESTERN_SCHISM_RESOLUTION_VOTE_SECOND_TITLE: "Ủng hộ Hội đồng bỏ phiếu cho #W Giáo hoàng#! tại [GetSituationByKey('western_schism').MakeScope.GetVariable('schism_opponent_cardinal').GetCharacter.GetName]"
  WESTERN_SCHISM_SITUATION_MODIFIERS_TT_LIST: "Trong suốt thời gian của [situation|e], [ShowReligionName('catholic')] nhận được:"
  REFORM_DESIRE_CURRENT_AND_CHANGE_TT_TEXT: "Giá trị [reform_desire] hiện tại là [GetReligionByKey('catholic').GetReformDesire|2%Y] và nó thay đổi hàng tháng theo [GetReligionByKey('catholic').GetModifierValue('monthly_reform_desire')|+=2]"
  SITUATION_ABSTENTIONS_VOTERS_TITLE: "Cử tri trung lập: [VoteTargetGlue.GetVoterCount|V0]"
  SITUATION_ABSTENTIONS_VOTES_TITLE: "Cử tri trung lập: [VoteTargetGlue.GetVotesCount|V0]"
  SITUATION_NOT_VOTED_TITLE: "Chưa bỏ phiếu: [GetDataModelSize(SituationView.GetNotVotedYet)|V0]"
  SITUATION_VOTES_PROGRESS: "#T [Country.GetNameWithNoTooltip] Tiến trình bỏ phiếu của Hội đồng#! Tiến trình hướng tới [Country.GetName] việc có thể triệu tập hội đồng đang ở mức [VoteTargetGlue.GetVotePercentage|V2%]. Sự ủng hộ của các [cardinals|e] khác nhau tăng lên mỗi tháng #Y 1#! trong khi một số hành động nhất định có thể làm tăng nó hơn nữa."
- western_schism_1_tt: "Tồn tại một ứng viên cho [ROOT.GetVariable('schism_pope_cardinal').GetCardinal.GetName] và [ROOT.GetVariable('schism_opponent_cardinal').GetCardinal.GetName]"
- western_schism_2_tt: "[ROOT.GetVariable('schism_pope_cardinal').GetCardinal.GetName] đã tổ chức 2 cuộc họp Hội đồng"
- western_schism_3_tt: "[ROOT.GetVariable('schism_opponent_cardinal').GetCardinal.GetName] đã tổ chức 2 cuộc họp Hội đồng"
+ western_schism_1_tt: "Tồn tại một ứng viên cho  và [ROOT.GetVariable('schism_pope_cardinal').GetCharacter.GetName][ROOT.GetVariable('schism_opponent_cardinal').GetCharacter.GetName]"
+ western_schism_2_tt: " đã tổ chức 2 cuộc họp Hội đồng[ROOT.GetVariable('schism_pope_cardinal').GetCharacter.GetName]"
+ western_schism_3_tt: " đã tổ chức 2 cuộc họp Hội đồng[ROOT.GetVariable('schism_opponent_cardinal').GetCharacter.GetName]"
  SCHISM_CARDINALS_OF_COUNTRY: "Hồng y của [Country.GetLongNameWithNoTooltip]"
  NO_CARDINALS_IN_COUNTRY: "[Country.GetLongNameWithNoTooltip] không có bất kỳ $game_concept_cardinals$ nào."
- SCHISM_CARDINAL_ENTRY: "$BULLET$[Cardinal.GetName]"
- SITUATION_VOTE_CHOOSE_SIDE: "Đứng về phía [VoteTargetGlue.GetVoteTarget.GetCountry.MakeScope.GetVariable('schism_cardinal').GetCardinal.GetLocation.GetName]"
- SCHISM_SIDE_WITH_ROME: "[THIS.GetLocation.GetOwner.GetLongName|Y] đang ủng hộ #Y Giáo hoàng#! ở [GetSituationByKey('western_schism').MakeScope.GetVariable('schism_pope_cardinal').GetCardinal.GetLocation.GetName]!"
- SCHISM_OPPOSES_ROME: "[THIS.GetLocation.GetOwner.GetLongName|Y] phản đối #Y Giáo hoàng#! ở [GetSituationByKey('western_schism').MakeScope.GetVariable('schism_pope_cardinal').GetCardinal.GetLocation.GetName]!"
+ SCHISM_CARDINAL_ENTRY: "$BULLET$[Character.GetName]"
+ SITUATION_VOTE_CHOOSE_SIDE: "Đứng về phía [VoteTargetGlue.GetVoteTarget.GetCountry.MakeScope.GetVariable('schism_cardinal').GetCharacter.GetLocation.GetName]"
+ SCHISM_SIDE_WITH_ROME: "[THIS.GetLocation.GetOwner.GetLongName|Y] đang ủng hộ #Y Giáo hoàng#! ở ![GetSituationByKey('western_schism').MakeScope.GetVariable('schism_pope_cardinal').GetCharacter.GetLocation.GetName]"
+ SCHISM_OPPOSES_ROME: "[THIS.GetLocation.GetOwner.GetLongName|Y] phản đối #Y Giáo hoàng#! ở ![GetSituationByKey('western_schism').MakeScope.GetVariable('schism_pope_cardinal').GetCharacter.GetLocation.GetName]"
  SCHISM_NEUTRAL: "[THIS.GetLocation.GetOwner.GetLongName|Y] hiện đang giữ thái độ trung lập trong #Y cuộc ly giáo phương Tây#!"
  schism_council: "Hãy gọi cho Hội đồng"
  schism_need_100_progress: "Chúng ta cần ít nhất #Y 100%#! tiến bộ trong nỗ lực triệu tập một hội đồng có lợi cho chúng ta!"
@@ -142,7 +142,7 @@
  western_schism_resolution_specific_desc: "$western_schism_resolution_desc$"
  vote_in_western_schism_resolution: "Hãy bình chọn cho $western_schism_resolution$"
  vote_in_western_schism_resolution_desc: "Hãy quyết định xem bạn sẽ ủng hộ ai trong $western_schism_resolution$."
- western_schism_side_with_country: "Đứng về phía [SCOPE.sCountry('vote').MakeScope.GetVariable('schism_cardinal').GetCardinal.GetLocation.GetName]"
+ western_schism_side_with_country: "Đứng về phía [SCOPE.sCountry('vote').MakeScope.GetVariable('schism_cardinal').GetCharacter.GetLocation.GetName]"
  western_schism_become_neutral: "Trở nên trung lập"
  western_schism_become_neutral_desc: "#italic Điều gì khiến một người đàn ông trở nên trung lập? Ham muốn vàng bạc? Quyền lực? Hay bạn sinh ra đã có một trái tim đầy tính trung lập?#!"
  accumulated_opinion: "Ý kiến tích lũy"
@@ -165,11 +165,11 @@
  great_pestilence: "Đại dịch hạch"
  great_pestilence_desc: "Tin tức khủng khiếp từ nước ngoài ập đến. Tai họa và dịch bệnh hoành hành khắp nơi, và cái chết cũng theo sau, dường như do những người nước ngoài râu rậm bí ẩn mang đến. Dịch bệnh này chưa từng được tổ tiên chúng ta nghe nói đến, và không có câu trả lời nào trong ký ức của tổ tiên có thể giúp chúng ta đối mặt với thảm họa nếu nó lan đến khu định cư của chúng ta. Liệu dân tộc chúng ta sẽ diệt vong, hay chúng ta sẽ bằng cách nào đó chống lại được khi cái chết biết đi này đến?"
  great_pestilence_info: "[ROOT.GetVariable('great_pestilence_origin').GetLocation.GetName]"
- great_pestilence_monthly: "•Dịch bệnh này sẽ lan sang các khu vực lân cận [locations|e] và dọc theo các tuyến đường thương mại.\n• Nó sẽ giết chết nhiều người [pops|E], [armies|e] và [characters|E] ở những nơi nó đã lan đến."
- great_pestilence_spreads: "• Dịch bệnh này sẽ lan sang khu vực lân cận [locations|e]."
+ great_pestilence_monthly: "•Dịch bệnh này sẽ lan sang các khu vực lân cận [locations|e] và dọc theo các tuyến đường thương mại.\n• Nó sẽ giết chết nhiều người [pops|E], [armies|e] và [characters|E] ở những nơi nó đã lan đến.$BULLET$$BULLET$"
+ great_pestilence_spreads: "• Dịch bệnh này sẽ lan sang khu vực lân cận [locations|e].$BULLET$"
  great_pestilence_kills: "•Nó sẽ giết chết nhiều [pops|E] và [characters|E] ở những nơi nó đã lan rộng."
- GREAT_PESTILENCE_PRESENT_IN_LOCATION: "[THIS.GetLocation.GetName|Y]\nDân số hiện tại: [THIS.GetLocation.GetTotalPopulation|Y]\nĐại dịch #R đã lây nhiễm [THIS.GetLocation.GetDiseaseInfectionPercentage('great_pestilence')|R2%] người dân của chúng ta."
- 
+ GREAT_PESTILENCE_PRESENT_IN_LOCATION: "[THIS.GetLocation.GetName|Y]\nDân số hiện tại: [THIS.GetLocation.GetTotalPopulation|Y]\nĐại dịch #R đã lây nhiễm [THIS.GetLocation.GetDiseaseInfectionPercentage('great_pestilence')|R2%] người dân của chúng ta.#!"
+
  #
  # The Columbian Exchange
  #
@@ -264,7 +264,7 @@
  LASTS_UNTIL_END_OF_SITUATION_TT: "Kéo dài cho đến hết [situation|e]"
  STRONGEST_BEYLIK_TOOLTIP: "Beylik Anatolia mạnh nhất"
  STRONGHOLD_CITY_TOOLTIP: "Thành trì quan trọng"
- strongest_beylik_has_over_75_locations: "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetName] sở hữu ít nhất 500 [locations|e] (hiện tại:[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetOwnedLocationCount]) và 50 [towns_or_cities|e] (hiện tại:[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetTownsAndCities])."
+ strongest_beylik_has_over_75_locations: " sở hữu ít nhất 500 [locations|e] (hiện tại:) và 50 [towns_or_cities|e] (hiện tại:).[GetSituationByKey('rise_of_the_ottomans').MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetName][GetSituationByKey('rise_of_the_ottomans').MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetOwnedLocationCount][GetSituationByKey('rise_of_the_ottomans').MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetTownsAndCities]"
  BEYLIK_VICTORY: "Lãnh đạo"
  STALEMATE_TOOLTIP: "Tình trạng bế tắc"
  STRONGEST_BEYLIK_BONUS_TOOLTIP: "Beylik mạnh nhất (hiện tại là [SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_beylik_variable').GetCountry.GetName]) có quyền truy cập vào các lợi ích sau:\n@trigger_yes! [events|e] giúp tăng tốc [integration|e] của [provinces|e]\n@trigger_yes! $game_concept_events$ giúp [subjugate|e] các láng giềng yếu hơn\n@trigger_yes! Độc nhất [situation|e] [actions|e]"
@@ -288,7 +288,7 @@
  exchange_location_for_guarantee_marriage_alliance_tt: "Chúng tôi sẽ đưa ra đề xuất trao đổi [target_2.GetName] để có quan hệ ngoại giao chặt chẽ hơn và [alliance|e]"
  no_link_exchange_location_for_guarantee_marriage_alliance_tt: "Chúng tôi sẽ đưa ra đề xuất tặng chúng tôi một [location|e] và một [royal_marriage|e] để đổi lấy quan hệ ngoại giao thân thiết hơn và một [alliance|e]"
  invade_neighbor_beylik: "Xâm lược Beylik láng giềng"
- invade_neighbor_beylik_desc: "Mặc dù các nước láng giềng cùng theo một tôn giáo với chúng ta, nhưng nhiều người đã không áp dụng những lời dạy của tín ngưỡng chúng ta vào việc quản lý đất nước. Điều này đã dẫn đến một nền cai trị bất ổn và nguy hiểm. Chúng ta phải can thiệp và mang lại hòa bình!"
+ invade_neighbor_beylik_desc: "Mặc dù các nước láng giềng cùng theo một tôn giáo với chúng ta, nhưng nhiều người đã không áp dụng những lời dạy của tín ngưỡng chúng ta vào việc quản lý đất nước. Điều này đã dẫn đến một nền cai trị bất ổn và nguy hiểm. Chúng ta phải can thiệp và mang lại hòa bình!\n"
  recently_gave_territory: "Mới đây đã trao lãnh thổ"
 
  choose_province: "Chọn một [province|e]"
@@ -322,7 +322,7 @@
  create_uc_bey_desc: "Vùng biên giới của chúng ta bảo vệ người dân khỏi sự xâm lược của những kẻ muốn chinh phục. Đã đến lúc chúng ta giao phó việc bảo vệ họ cho một chiến binh trung thành $rank_duchy_turkish$."
  urban_manpower_location_tt: "Ít nhất 1 [location|e] trong [province|e] đã chọn là [town_and_city|e] và tạo ra [manpower|e]"
  no_location_is_capital_tt: "@trigger_no! Không có [location|e] trong [province|e] đã chọn là [capital|e] của chúng tôi"
- # 
+ #
  # The Hundred Years' War
  #
  hundred_years_war: "Chiến tranh Trăm năm"
@@ -374,16 +374,16 @@
  ENG_STR_TT: "Sức mạnh [GetCountry('ENG').GetRelativeMilitaryStrength(GetCountry('FRA').Self)|V2%]"
  FRA_STR_TT: "Sức mạnh [GetCountry('FRA').GetRelativeMilitaryStrength(GetCountry('ENG').Self)|V2%]"
  PAP_STR_TT: "Sức mạnh [GetCountry('PAP').GetRelativeMilitaryStrength(GetCountry('BOH').Self)|V2%]"
- BOH_STR_TT: "Sức mạnh [GetCountry('BOH').GetRelativeMilitaryStrength(GetCountry('PAP').Self)|V2%]"
+ BOH_STR_TT: "Sức mạnh [GetSituationByKey('hussite_wars').MakeScope.GetVariable('hussite_wars_hussite_relative_strength_variable').GetValue|V2%]"
  RELATIVE_MILITARY_STRENGTH_PAP_TT_TITLE: "[GetCountry('PAP').GetAdjectiveWithNoTooltip] Sức mạnh quân sự"
  RELATIVE_MILITARY_STRENGTH_PAP_TT_TEXT: "[GetCountry('PAP').GetAdjective] Sức mạnh quân sự tương đối so với [GetCountry('BOH').GetName] là: [GetCountry('PAP').GetRelativeMilitaryStrength(GetCountry('BOH').Self)|V0%]"
  RELATIVE_MILITARY_STRENGTH_PAP_TT_ARMY_STRENGTH: "$RELATIVE_MILITARY_STRENGTH_PAP_TT_TEXT$ \n[GetCountry('PAP').GetAdjectiveWithNoTooltip] [army|e] Kích thước: [GetCountry('PAP').GetArmySize]\n[GetCountry('PAP').GetAdjectiveWithNoTooltip] Tiềm năng [levy|e]: [GetCountry('PAP').GetArmyLevyPotentialStrength]"
  RELATIVE_MILITARY_STRENGTH_PAP_TT_LEVY_STRENGTH: "[GetCountry('PAP').GetAdjectiveWithNoTooltip] Tiềm năng [levy|e]: [GetCountry('PAP').GetArmyLevyPotentialStrength]"
 
 
- RELATIVE_MILITARY_STRENGTH_BOH_TT_TITLE: "[GetCountry('BOH').GetAdjectiveWithNoTooltip] Sức mạnh quân sự"
- RELATIVE_MILITARY_STRENGTH_BOH_TT_TEXT: "[GetCountry('BOH').GetAdjectiveWithNoTooltip] Sức mạnh quân sự tương đối so với [GetCountry('PAP').GetName] là: [GetCountry('BOH').GetRelativeMilitaryStrength(GetCountry('PAP').Self)|V0%]"
- RELATIVE_MILITARY_STRENGTH_BOH_TT_ARMY_STRENGTH: "$RELATIVE_MILITARY_STRENGTH_BOH_TT_TEXT$\n[GetCountry('BOH').GetAdjectiveWithNoTooltip] [army|e] Kích thước: [GetCountry('BOH').GetArmySize]\n[GetCountry('BOH').GetAdjectiveWithNoTooltip] Tiềm năng [levy|e]: [GetCountry('BOH').GetArmyLevyPotentialStrength]"
+ RELATIVE_MILITARY_STRENGTH_BOH_TT_TITLE: " Sức mạnh quân sự[ShowReligionAdjectiveWithNoTooltip('hussite')]"
+ RELATIVE_MILITARY_STRENGTH_BOH_TT_TEXT: " Sức mạnh quân sự tương đối so với  là: [GetCountry('BOH').GetName][GetSituationByKey('hussite_wars').MakeScope.GetVariable('hussite_wars_hussite_relative_strength_variable').GetValue|V0%]\n"
+ RELATIVE_MILITARY_STRENGTH_BOH_TT_ARMY_STRENGTH: "$RELATIVE_MILITARY_STRENGTH_BOH_TT_TEXT$\n [army|e] Kích thước: \n Tiềm năng : [army|e][GetSituationByKey('hussite_wars').MakeScope.GetVariable('hussite_wars_hussite_strength_variable').GetValue|0][GetSituationByKey('hussite_wars').MakeScope.GetVariable('hussite_wars_catholic_strength_variable').GetValue|0]"
  RELATIVE_MILITARY_STRENGTH_BOH_TT_LEVY_STRENGTH: "[GetCountry('BOH').GetAdjectiveWithNoTooltip] Tiềm năng [levy|e]: [GetCountry('BOH').GetArmyLevyPotentialStrength]"
  hundred_years_war_ACTION_TT: "Cửa sổ chiến tranh mở"
  request_papal_delegates: "Yêu cầu [GetCountry('PAP').GetAdjectiveWithNoTooltip] Đại biểu"
@@ -433,7 +433,7 @@
 
  hyw_defect_action: "Âm mưu đào ngũ"
  hyw_defect_action_desc: "Sự bất mãn của chúng ta đối với người cai trị hiện tại đã lên đến đỉnh điểm. Sự quản lý yếu kém của họ đối với toàn bộ vương quốc đã khiến nhiều thần dân, trong đó có chúng ta, vô cùng thất vọng. Đã đến lúc chúng ta nên xem xét việc chuyển phe trước khi xung đột nổ ra!"
- 
+
  crown_new_ruler: "Đăng quang cho vị vua mới"
  crown_new_ruler_desc: "Thật không may, chúng ta lại vướng vào liên minh với kẻ thù không đội trời chung. Điều này cản trở nỗ lực chiến tranh và làm suy yếu liên minh của chúng ta. Chúng ta phải tìm cách bầu ra một người lãnh đạo mới chừng nào liên minh này chưa do chúng ta dẫn đầu!"
  selected_character_takes_actor_crown_tt: "Người được chọn [character|e] sẽ trở thành [ruler|e] mới của chúng ta, điều này khiến các đối thủ của chúng ta trong [situation|e] đang diễn ra vô cùng thất vọng. Điều này có thể dẫn đến [war|e]"
@@ -527,7 +527,7 @@
  will_oppose_delhi_tt: "Chúng tôi sẽ #Y phản đối#! [GetCountry('DLH').GetName] trong suốt [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
  has_not_sided_with_delhi_already_tt: "Chúng tôi hiện chưa hỗ trợ [GetCountry('DLH').GetNameWithNoTooltip] trong tình huống hiện tại"
  will_support_delhi_tt: "Chúng tôi sẽ #Y hỗ trợ #! [GetCountry('DLH').GetName] trong suốt [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
- gain_leadership_during_situation_tt: "Chúng ta sẽ giành được quyền lãnh đạo phe đối lập #Y chống lại [GetCountry('DLH').GetNameWithNoTooltip] trong [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
+ gain_leadership_during_situation_tt: "Chúng ta sẽ giành được quyền lãnh đạo phe đối lập #Y chống lại [GetCountry('DLH').GetNameWithNoTooltip] trong [GetSituationByKey('fall_of_delhi').GetName] [situation|e]#!"
  opposition_share_of_power_1_tt: "Những người phản đối [GetCountry('DLH').GetName] có ít nhất 100% [share_of_power_gc|e]"
  delhi_share_of_power_1_tt: "[GetCountry('DLH').GetName] có ít nhất 100% [share_of_power_gc|e]"
  dissolution_of_delhi_started_tt: "[ShowDisasterName('dissolution_of_delhi')] [disaster|e] đã bắt đầu"
@@ -596,7 +596,7 @@
  RTR_GRAPH_TITLE_TT: "Sức mạnh của đất nước"
  RTR_GRAPH_TT: "[great_power_score|e]: [Country.GetGreatPowerScore|Y]"
  RTR_GRAPH_FLAVOR_CHINA_TT: "#italic [GetCountry('CHI').GetName] luôn là kẻ phản diện của [GetInternationalOrganizationType('red_turban_rebels').GetName]#!"
- RTR_GRAPH_FLAVOR_REBEL_TT: "#italic Người mạnh nhất trong số [GetUniqueInternationalOrganization('red_turban_rebels').GetName] được xác định bởi [great_power_score] các thành viên hàng tháng. Ai có điểm cao nhất sẽ tự động trở thành lãnh chúa.#!"
+ RTR_GRAPH_FLAVOR_REBEL_TT: "#italic Người mạnh nhất trong số [GetUniqueInternationalOrganization('red_turban_rebels').GetName] được xác định bởi  các thành viên hàng tháng. Ai có điểm cao nhất sẽ tự động trở thành lãnh chúa.#!"
  #Situation Actions
  rtr_grant_titles: "Tiêu đề tài trợ"
  rtr_grant_titles_desc: "#flavor Lời hứa về quyền lực và ảnh hưởng trong thiên đình sẽ quyến rũ bất cứ ai. Bằng cách ban tặng các tước hiệu và đặc quyền đặc biệt cho các phe nổi loạn, chúng ta có thể thuyết phục họ trở thành những người trung thành với mình, hoặc ít nhất là thuyết phục họ chấp nhận một thỏa thuận ngừng bắn tạm thời...#!\n\n[actor.GetName] sẽ chi #R 5#! Điểm Chính nghĩa và chuyển một phần [income|e] của họ để nâng cao $rtr_yuan_allegiance$ của một quốc gia mục tiêu lên #G +15#!"
@@ -622,7 +622,7 @@
  rtr_rein_in_area_tt: "Mỗi [location|e] trở thành [integrated|e] và nhận được [ShowModifier('rtr_rein_in_area_modifier')] [modifier|e] trong #Y 10#! năm"
  rtr_rein_in_area_at: "Mỗi [location|e] trong mục tiêu [area|e] trở thành [integrated|e] và nhận được [ShowModifier('rtr_rein_in_area_modifier')] [modifier|e] trong #Y 10#! năm"
  rtr_declare_war_for_regional_supremacy: "Tuyên chiến để giành quyền bá chủ khu vực"
- rtr_declare_war_for_regional_supremacy_desc: "#flavor $red_turban_rebellions$ Cuộc $red_turban_rebellions$ này không chỉ là cuộc nổi dậy chống lại triều đại áp bức hiện tại, mà còn là cuộc đấu tranh quyền lực cho chính Ngai vàng Thiên giới. Chúng ta không được phép để bất kỳ kẻ giả mạo nào tích lũy đủ quyền lực để tự mình giành lấy Thiên mệnh! #!\n\n[actor.GetName] tuyên bố [ShowCasusBelliName('cb_red_turban_rebellions_against_other_rebels')] chống lại mục tiêu [country|e]."
+ rtr_declare_war_for_regional_supremacy_desc: "#flavor  Cuộc $red_turban_rebellions$ này không chỉ là cuộc nổi dậy chống lại triều đại áp bức hiện tại, mà còn là cuộc đấu tranh quyền lực cho chính Ngai vàng Thiên giới. Chúng ta không được phép để bất kỳ kẻ giả mạo nào tích lũy đủ quyền lực để tự mình giành lấy Thiên mệnh! #!\n\n[actor.GetName] tuyên bố [ShowCasusBelliName('cb_red_turban_rebellions_against_other_rebels')] chống lại mục tiêu [country|e]."
  rtr_declare_war_for_regional_supremacy_select_title: "Chọn [ShowGovernmentReformNameWithNoTooltip('warring_state')]"
  rtr_declare_war_for_regional_supremacy_no_countries: "@trigger_no! Không có [ShowGovernmentReformNameWithNoTooltip('warring_state')] hợp lệ nào khả dụng mà không phải là [ally|e] của chúng tôi cũng như [subject|e] và KHÔNG có [truce|e] với chúng tôi."
  rtr_support_faction: "Phe ủng hộ"
@@ -665,13 +665,13 @@
 
  plan_campaign_in_italy: "Chiến dịch tại Ý"
  plan_campaign_in_italy_desc: "Những thành phố tươi tốt, giàu có ở [ShowRegionName('italy_region')] là nơi sinh sống của một số người giàu nhất [ShowContinentName('europe')]. Chúng ta phải nhanh chóng phát động một cuộc tấn công vào lãnh thổ của họ, được hỗ trợ bởi sức mạnh của quân đội chúng ta, và chiếm lấy một phần của cải này cho chính mình!"
- 
+
  intervene_in_italian_campaign: "Can thiệp vào chiến dịch của Ý"
  intervene_in_italian_campaign_desc: "Không thể để các giải đấu nước ngoài hoành hành khắp [ShowRegionName('italy_region')]! Chúng ta phải can thiệp và ngăn chặn kế hoạch của họ thành hiện thực..."
- 
+
  attract_condottieri: "Thu hút Condottieri"
  attract_condottieri_desc: "Bằng cách tuyên bố tình trạng báo động cao, chúng ta có thể giương cao ngọn cờ để thu hút lính đánh thuê nước ngoài từ các tỉnh xa xôi đến phục vụ cho sự nghiệp cao cả của chúng ta."
- 
+
  iw_send_aid: "Gửi viện trợ"
  iw_send_aid_desc: "Không một thế lực nước ngoài nào được phép làm thay đổi cán cân quyền lực ở [ShowRegionName('italy_region')]! Chúng ta nên hỗ trợ những người đang chống lại cuộc xâm lược này."
  join_italian_wars_price: "Tham gia Chiến tranh Ý Giá"
@@ -734,7 +734,7 @@
  italian_league_3_200_tt: "[GetUniqueInternationalOrganization('italian_league_3').GetName] sở hữu ít nhất #Y 200#! [locations|e] trong [ShowRegionName('italy_region')]"
  IO_OWNED_LOCATIONS: "[locations|e] thuộc sở hữu tại [ShowRegionName('italy_region')] bởi Liên đoàn này.\nĐể thành công trong [ShowSituationName('italian_wars')], Liên đoàn cần ít nhất #Y 200#!"
  IO_OWNED_LOCATIONS_TITLE: "Các địa điểm thuộc sở hữu của Liên đoàn"
- no_league_io_owns_any_land_in_italy_tt: "@trigger_no! Không có Liên đoàn nào sở hữu bất kỳ địa điểm nào ở [ShowRegionName('italy_region')]"
+ no_league_io_owns_any_land_in_italy_tt: " Không có Liên đoàn nào sở hữu bất kỳ địa điểm nào ở [ShowRegionName('italy_region')]"
 
  #Guelphs and Ghibellines
  guelphs_and_ghibellines: "Phe Guelph và phe Ghibelline"
@@ -764,7 +764,7 @@
  guelphs_and_ghibellines_ghibellines_end_trigger_tt: "[GetUniqueInternationalOrganization('ghibellines_io').GetName] có ít nhất #Y 100%#! tiến độ (hiện tại: #Y [GetUniqueInternationalOrganization('ghibellines_io').GetVariable('ghibellines_progress')|V0%]#!)"
  guelphs_and_ghibellines_guelphs_stalemate_trigger_tt: "Hiện tại [age|e] là [ShowAgeName('age_3_discovery')] hoặc muộn hơn"
 
- #The Revolution 
+ #The Revolution
  the_revolution: "Cuộc nổi dậy của nhân dân" #Temp cho đến khi chúng ta tìm ra một cái tên hay hơn
  the_revolution_desc: "Bất bình đẳng về của cải, mức sống giảm sút và tỷ lệ biết chữ tăng cao đã dẫn đến sự gia tăng nhận thức cá nhân. Việc tầng lớp quý tộc tiếp tục bóc lột tầng lớp thấp hơn, cùng với quyền lực vô hạn của tầng lớp thống trị, cuối cùng đã thúc đẩy cả tầng lớp thị dân và nông dân đòi hỏi sự thay đổi trong chính phủ. Phong trào mới này thách thức trật tự xã hội đã được thiết lập, vốn từ lâu đã chứng kiến một tầng lớp thượng lưu thống trị và áp bức những người ở tầng lớp dưới."
  institute_governmental_purges: "Viện thanh trừng chính phủ"
@@ -792,14 +792,14 @@
  estate_satisfaction_gain_scales_with_estate_power_tt: "Thang đo sau đây với mỗi [estate|e] của [estate_power|e]:"
  spread_revolutionary_sentiment: "Lan tỏa tinh thần cách mạng"
  spread_revolutionary_sentiment_desc: "Cuộc đấu tranh của người dân thường để phá bỏ xiềng xích rất dài và gian khổ. Thường xuyên, chúng ta phải hướng ra ngoài biên giới và thuyết phục các cường quốc nước ngoài đón nhận lý tưởng của chúng ta. Điều này không dễ dàng, nhưng tất cả đều vì một mục đích cao cả hơn!"
- revolution_in_selected_country_tt: "Một phong trào cách mạng [rebel|e] sẽ được khởi xướng tại [target_country.GetName]. Tuy nhiên, nếu phong trào đó đã tồn tại, chúng ta sẽ hỗ trợ sự phát triển và sức mạnh của phong trào đó hơn."
- revolution_in_country_tt: "Một phong trào cách mạng [rebel|e] sẽ được khởi xướng tại [country|e] đã chọn. Tuy nhiên, nếu phong trào đó đã tồn tại, chúng ta sẽ hỗ trợ sự phát triển và sức mạnh của phong trào đó hơn."
+ revolution_in_selected_country_tt: "Một phong trào cách mạng  sẽ được khởi xướng tại [target_country.GetName]. Tuy nhiên, nếu phong trào đó đã tồn tại, chúng ta sẽ hỗ trợ sự phát triển và sức mạnh của phong trào đó hơn.[rebel_movement|e]"
+ revolution_in_country_tt: "Một phong trào cách mạng  sẽ được khởi xướng tại [country|e] đã chọn. Tuy nhiên, nếu phong trào đó đã tồn tại, chúng ta sẽ hỗ trợ sự phát triển và sức mạnh của phong trào đó hơn.[rebel_movement|e]"
 
  LEADER_OF_THE_REVOLUTION_TOOLTIP: "Đây là [revolutionary_target|e]"
  WRESTLING_WITH_THE_REVOLUTION_TOOLTIP: "[country|e] hiện đang gặp phải [ShowDisasterName('revolution_disaster')] [disaster|e]"
  the_revolution_situation_tips_header: "Lời khuyên cho $the_revolution$"
 
- AT_WAR_WITH_REVOLUTIONARIES_TT: "[country|e] Hiện tại [civil_war|e] này đang vướng vào một [revolutionary|e] cuộc tranh chấp [rebels|e] với [revolutionary|e]"
+ AT_WAR_WITH_REVOLUTIONARIES_TT: "[country|e] Hiện tại [civil_war|e] này đang vướng vào một  cuộc tranh chấp [rebels|e] với [revolutionary|e]"
  IS_REVOLUTIONARY_TT: "Đây [country|e] là một [revolutionary|e]"
  FIGHTING_AGAINST_REVOLUTIONARIES_TT: "[country|e] này đang chiến đấu chống lại [revolutionary|e] [country|e] bằng cách sử dụng [ShowCasusBelliName('crush_the_revolution_cb')] [casus_belli|e]"
  FIGHTING_AGAINST_COUNTER_REVOLUTIONARIES_TT: "Đây [revolutionary|e] [country|e] là cuộc chiến đấu để bảo vệ lý tưởng của [ShowSituationName('the_revolution')]"
@@ -828,7 +828,7 @@
  GAOP_SEND_PRIVATEER_TITLE: "Gửi lính đánh thuê"
  GAOP_MIGHTIEST_PIRATE_TITLE: "[SituationView.GetActiveSituation.GetSituation.MakeScope.GetVariable('strongest_pirate_variable').GetCountry.GetLongName]"
  GAOP_MIGHTIEST_PIRATE_TT: "Tên cướp biển hùng mạnh nhất"
- GAOP_MIGHTIEST_PIRATE_DESC_TT: "Kẻ có tầm ảnh hưởng và quyền lực nhất trong số những tên cướp biển được xác định hàng tháng dựa trên ai có [great_power_score|e] lớn nhất!"
+ GAOP_MIGHTIEST_PIRATE_DESC_TT: "Kẻ có tầm ảnh hưởng và quyền lực nhất trong số những tên cướp biển được xác định hàng tháng dựa trên ai có  lớn nhất!"
  GAOP_PIRATE_MAP_TT: "Quốc gia hải tặc"
  GAOP_WAR_WITH_PIRATE_MAP_TT: "Chiến tranh chống cướp biển"
  GAOP_SUPPORT_PIRATE_MAP_TT: "Ủng hộ cướp biển"
@@ -869,8 +869,8 @@
  colonial_revolution_end_tooltip: "[situation|e] Cái này không có ngày kết thúc"
  colonial_revolution_overlord_subjects: "Thần dân thuộc địa của chúng ta"
  colonial_revolution_colonial_nations_subjects: "Thần dân thuộc địa của chúa tể chúng ta"
- 
- 
+
+
 #Little Ice Age
  LIA_AFFECTED_AREAS: "Các khu vực bị ảnh hưởng"
  little_ice_age: "Kỷ băng hà nhỏ"

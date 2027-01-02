@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_sale_of_lusatia.1000.title: "Lời cam kết của [GetCountry('SOR').GetNameWithNoTooltip]"
  flavor_sale_of_lusatia.1000.entry: "Tái khẳng định cam kết Lusatia"
@@ -33,4 +33,3 @@
  flavor_sale_of_lusatia.1102.desc: "[target_buyer.GetName] đã từ chối lời đề nghị của chúng tôi! [GetCountry('SOR').GetName] sẽ quay trở lại sự cai trị của chúng tôi như đã nêu trong cam kết ban đầu và họ sẽ trả lại phí chư hầu cho chúng tôi."
  flavor_sale_of_lusatia.1102.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
  flavor_sale_of_lusatia.1102.a.entry: "$common_string_alright$"
- 

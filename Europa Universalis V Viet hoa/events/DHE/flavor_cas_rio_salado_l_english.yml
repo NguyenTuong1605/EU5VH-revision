@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_cas_rio_salado.1.title: "Mối đe dọa của [GetCountry('MOR').GetNameWithNoTooltip]"
  flavor_cas_rio_salado.1.entry: "Khúc dạo đầu Río Salado"
  flavor_cas_rio_salado.1.desc: "Những kẻ cai trị ngoại đạo của [GetCountry('MOR').GetName] đã chuẩn bị tấn công chúng ta bằng một lực lượng xâm lược ở phía nam [ShowRegionName('iberia_region')]. Điều này đe dọa nỗ lực liên tục của chúng ta nhằm giải phóng bán đảo khỏi quân xâm lược nước ngoài và củng cố quyền cai trị của [ROOT.GetCountry.GetReligion.GetAdjective] đối với [ShowRegionNameWithNoTooltip('iberia_region')]. Chúng ta nên kêu gọi bạn bè của chúng ta ở [GetCountry('POR').GetName] và chuẩn bị quân đội để đánh đuổi quân xâm lược [GetCountry('MOR').GetAdjectiveWithNoTooltip] vĩnh viễn."

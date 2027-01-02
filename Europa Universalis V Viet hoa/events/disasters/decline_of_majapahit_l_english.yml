@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  decline_of_majapahit.1.title: "Sự suy tàn của [ROOT.GetCountry.GetNameWithNoTooltip]"
  decline_of_majapahit.1.desc: "[ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetFlavorRank] đang trong cơn hấp hối. Từng là trung tâm của một mạng lưới rộng lớn các [ShowSubjectTypeName('vassal')] vương quốc và [ShowSubjectTypeName('tributary')] quốc gia, [ROOT.GetCountry.GetNameWithNoTooltip] giờ đây chỉ còn rất ít quyền lực ngoài [ROOT.GetCountry.GetCapital.GetName]. Các thương nhân ngày càng đến thăm các [ShowReligionAdjective('sunni')] đối thủ của chúng ta và tôn giáo đang dần củng cố vị thế của mình ở phía bắc [ShowAreaName('java_area')]. Tệ hơn nữa, các cuộc đấu tranh nội bộ về quyền kế vị đe dọa xé tan tàn dư của [ROOT.GetCountry.GetFlavorRank] từ bên trong."
  decline_of_majapahit.1.a: "Đây là thời kỳ đen tối."

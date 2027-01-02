@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ath.1.title: "Cuộc đột kích gần đây [target_country.GetAdjectiveWithNoTooltip]"
  flavor_ath.1.entry: "Các cuộc tấn công gần đây của Aydinid"
  flavor_ath.1.desc: "Vùng đất của chúng ta trên bờ biển [ShowAreaName('aegean_sea_area')] trong những năm gần đây đã phải hứng chịu nhiều cuộc tấn công tàn khốc từ tay người Thổ Nhĩ Kỳ [target_country.GetAdjective]. Vì những cuộc tấn công này do [target_character.GetName] thực hiện, chúng ta nghĩ rằng cái chết may mắn của hắn sẽ mang lại cho chúng ta sự giải thoát; tuy nhiên, cuộc tấn công gần đây của người kế nhiệm hắn ở [ShowAreaName('thrace_area')] không để lại chút nghi ngờ nào về ý định của hắn — [target_character2.GetName] sẽ trở lại [ShowScriptedGeographyName('greece_geography')] để cướp bóc một lần nữa. Chúng ta phải đối phó với mối đe dọa này trước khi nó có thể gieo rắc thêm đau khổ trong các thành phố của chúng ta — một cuộc phản công hoặc một [GetInternationalOrganizationType('crusade').GetName] sẽ là cần thiết."
@@ -22,7 +22,7 @@
  ath_arg_sicily_may_declare_war: "[scope_athens.GetName] sẽ trở nên độc lập nhưng [scope_sic_country.GetName] sẽ giành được [ShowCasusBelliName('cb_subject_broke_free')] [casus_belli|e] chống lại [scope_athens.GetNameWithNoTooltip]"
 
  flavor_ath.4.title: "[arg_ruler.GetNameWithNoTooltip] Chấp nhận!"
- flavor_ath.4.desc: "Sau khi [regent_of_athens.GetShortName] bí mật phái [arg_country_scope.GetName] đến [arg_ruler.GetNameWithNoTooltip], [arg_ruler.GetNameWithNoTooltip] đã chấp nhận đề xuất của chúng tôi và sẽ nắm quyền cai trị [ROOT.GetCountry.GetLongName]. Khi tin tức về cái chết của [scope_ath_william.GetName] lan rộng, [sic_country_scope.GetAdjective] [sic_country_scope.GetGovernment.GetCourtTitle] sẽ sớm biết được cuộc đảo chính của [regent_of_athens.GetNameWithNoTooltip]. \n\nMặc dù Công ty [ShowCultureName('catalan')] đã chinh phục [ROOT.GetCountry.GetFlavorRank] từ [scope_slained_brienne.GetName] vào năm 1311, nhưng họ ngày càng bất mãn với [sic_country_scope.GetAdjectiveWithNoTooltip] [sic_country_scope.GetGovernment.GetCourtTitle], và sẵn sàng chấp nhận sự cai trị của [arg_ruler.GetShortNameWithNoTooltip] đối với [ROOT.GetCountry.GetFlavorRank] nếu đạt được thỏa hiệp."
+ flavor_ath.4.desc: "Sau khi [regent_of_athens.GetShortName] bí mật phái [arg_country_scope.GetName] đến , [arg_ruler.GetNameWithNoTooltip] đã chấp nhận đề xuất của chúng tôi và sẽ nắm quyền cai trị [ROOT.GetCountry.GetLongName]. Khi tin tức về cái chết của [scope_ath_william.GetName] lan rộng, [sic_country_scope.GetAdjective] [sic_country_scope.GetGovernment.GetCourtTitle] sẽ sớm biết được cuộc đảo chính của [regent_of_athens.GetNameWithNoTooltip]. \n\nMặc dù Công ty [ShowCultureName('catalan')] đã chinh phục [ROOT.GetCountry.GetFlavorRank] từ [scope_slained_brienne.GetName] vào năm 1311, nhưng họ ngày càng bất mãn với [sic_country_scope.GetAdjectiveWithNoTooltip] [sic_country_scope.GetGovernment.GetCourtTitle], và sẵn sàng chấp nhận sự cai trị của [arg_ruler.GetShortNameWithNoTooltip] đối với [ROOT.GetCountry.GetFlavorRank] nếu đạt được thỏa hiệp."
  flavor_ath.4.a: "Bây giờ cần phải đàm phán với Công ty [ShowCultureNameWithNoTooltip('catalan')]."
 
  flavor_ath.5.title: "Sự nhượng bộ đối với Công ty [ShowCultureNameWithNoTooltip('catalan')]"
@@ -108,7 +108,7 @@
  flavor_ath.14.b.entry: "Thay vào đó, chúng ta nên tìm cách vun đắp quan hệ với ông ta."
  flavor_ath.14.c: "Các vấn đề của [scope_ach_ruler.GetShortNameWithNoTooltip] không liên quan đến [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ath.14.c.entry: "Việc của người cai trị không liên quan đến chúng ta."
- 
+
 
  flavor_ath.15.title: "[the_pope.GetNameWithNoTooltip] Tìm kiếm [ROOT.GetCountry.GetAdjectiveWithNoTooltip] sự hỗ trợ để khôi phục [GetCountry('LAT').GetLongNameWithNoTooltip]"
  flavor_ath.15.entry: "Giáo hoàng đề xuất khôi phục đế chế La Mã."

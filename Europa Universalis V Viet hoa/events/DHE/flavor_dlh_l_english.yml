@@ -1,7 +1,7 @@
-﻿l_english: 
+﻿l_english:
  play_as_revolter: "Thời khắc của tôi đã đến!"
  flavor_dlh.1.title: "[ShowCultureNameWithNoTooltip('marathi_culture')]"
- flavor_dlh.1.entry: "Văn hóa Marathi"
+ flavor_dlh.1.entry: "Văn hóa Marathi$flavor_dlh.1.title$"
  flavor_dlh.1.desc: "Sau thời gian dài phục vụ các lãnh chúa khác nhau của [ShowRegionName('deccan_region')], [ShowCultureName('marathi_culture')] đã hoàn thiện chiến thuật du kích trên cao nguyên đó. Ảnh hưởng ngày càng tăng của các đội trưởng [ShowCultureNameWithNoTooltip('marathi_culture')] trong hàng ngũ của chúng ta cũng như sự phát triển của một ngôn ngữ văn chương [ShowCultureNameWithNoTooltip('marathi_culture')] đã khơi dậy cảm giác ly khai ngày càng tăng trong hàng ngũ của họ. Đối với nhiều người, dường như thời điểm của họ đã đến."
  flavor_dlh.1.a: "Ở đất nước chúng tôi thì không phải vậy!"
  flavor_dlh.1.a.tt: "Mỗi [ShowCultureNameWithNoTooltip('marathi_culture')] [pop|e] sẽ thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
@@ -52,7 +52,7 @@
  flavor_dlh.8.title: "Chúa tể Mặt trăng của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_dlh.8.entry: "$flavor_dlh.8.title$"
  flavor_dlh.8.desc: "Lịch sử của chúng ta được xây dựng trên nền tảng của những câu chuyện cổ xưa. Có rất nhiều ví dụ về những người đàn ông vươn lên từ nghèo khó đến giàu sang. Không có ví dụ nào sáng giá bằng [GetCharacter('dlh_qutb_ud_in_aibak').GetName]. Câu chuyện của ông là một ví dụ tuyệt vời về những đỉnh cao mà tài năng có thể đạt được trong xã hội chúng ta, khi ông từ một nô lệ trở thành người sáng lập ra [ROOT.GetCountry.GetFlavorRank] vĩ đại của chúng ta. Thật không may, câu chuyện này lại không làm hài lòng [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] những người muốn duy trì một tầng lớp xã hội cứng nhắc và được bảo vệ cho riêng mình..."
- flavor_dlh.8.historical_info: "Theo truyền thuyết, người sáng lập ra Vương quốc Hồi giáo Delhi vĩ đại không ai khác ngoài một nô lệ tên là Qutb ud-Din Aibak. Sinh năm 1150 và xuất thân từ Turkestan, khi còn nhỏ, cậu bé đã bị lạc khỏi gia đình và đến một khu chợ ở Nishapur. Aibak trẻ tuổi được bán cho Fakhruddin Abdul Aziz Kufi, một Qazi nổi tiếng và là hậu duệ của nhà thần học Abu Hanifa. Trong thời gian ở triều đình của vị quan này, cậu được giáo dục kỹ lưỡng và thậm chí còn được đối xử như con trai của vị Qazi vĩ đại. Tài năng của cậu từ nhỏ bao gồm bắn cung và cưỡi ngựa. Mặc dù xuất thân khiêm tốn và được nuôi dạy tử tế, cậu bé đã xuất sắc trong nghệ thuật chiến tranh và nghi thức triều đình, điều này đã giúp cậu có được một vị trí trong gia đình của Sultan. Cuối cùng, cậu được phong chức Amir-i Akhur, viên chức quản lý chuồng ngựa hoàng gia. Nhiều năm sau, khi vận mệnh gặp phải nhiều trở ngại, Aibak từ một tù nhân trở thành một vị tướng của quân đội Ghurid, giành được nhiều chiến thắng quan trọng. Sau một loạt các chiến dịch thành công trên khắp Ấn Độ, cuối cùng ông được công nhận là người sáng lập ra Vương quốc Hồi giáo Delhi."
+ flavor_dlh.8.historical_info: "Theo truyền thuyết, người sáng lập ra Vương quốc Hồi giáo Delhi vĩ đại không ai khác ngoài một nô lệ tên là Qutb ud-Din Aibak. Sinh năm 1150 và xuất thân từ Turkestan, khi còn nhỏ, cậu bé đã bị lạc khỏi gia đình và đến một khu chợ ở Nishapur. Aibak trẻ tuổi được bán cho Fakhruddin Abdul Aziz Kufi, một Qazi nổi tiếng và là hậu duệ của nhà thần học Abu Hanifa. Trong thời gian ở triều đình của vị quan này, cậu được giáo dục kỹ lưỡng và thậm chí còn được đối xử như con trai của vị Qazi vĩ đại. Tài năng của cậu từ nhỏ bao gồm bắn cung và cưỡi ngựa. Mặc dù xuất thân khiêm tốn và được nuôi dạy tử tế, cậu bé đã xuất sắc trong nghệ thuật chiến tranh và nghi thức triều đình, điều này đã giúp cậu có được một vị trí trong gia đình của Sultan. Cuối cùng, cậu được phong chức Amir-i Akhur, viên chức quản lý chuồng ngựa hoàng gia. Nhiều năm sau, khi vận mệnh gặp phải nhiều trở ngại, Aibak từ một tù nhân trở thành một vị tướng của quân đội Ghurid, giành được nhiều chiến thắng quan trọng. Sau một loạt các chiến dịch thành công trên khắp Ấn Độ, cuối cùng ông được công nhận là người sáng lập ra Vương quốc Hồi giáo Delhi.\n\n"
  flavor_dlh.8.a: "Chúng ta sẽ luôn giữ vững nguồn gốc của mình."
  flavor_dlh.8.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] phải được xoa dịu..."
  flavor_dlh.8.b.entry: "$nobles_estate$ phải được xoa dịu..."
@@ -64,7 +64,7 @@
  flavor_dlh.9.a: "Chúng ta sẽ không làm hoen ố danh tiếng của [GetCharacter('dlh_jalalat_ud_din_razia').GetHerHis]! [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] rất độc hại!"
  flavor_dlh.9.a.entry: "Chúng ta sẽ không làm hoen ố danh tiếng của cô ấy! $nobles_estate$ thật độc hại!"
  flavor_dlh.9.b: "Tạm thời chúng ta hãy đưa ra những lời hứa mơ hồ..."
- flavor_dlh.9.historical_info: "Sinh ra là con gái của Sultan Shamsuddin Iltutmish, Razia đã thể hiện tài năng xuất chúng trong việc điều hành đất nước trong thời gian cha cô vắng mặt do các cuộc chinh phạt và chiến dịch ở nước ngoài. Đương nhiên, việc cô lên ngôi đã bị một số thành viên nổi bật trong giới quý tộc phản đối. May mắn thay, Razia nhận được sự ủng hộ to lớn từ công chúng, thể hiện qua việc cô yêu cầu người dân phế truất mình nếu cô không đáp ứng được kỳ vọng của họ."
+ flavor_dlh.9.historical_info: "Sinh ra là con gái của Sultan Shamsuddin Iltutmish, Razia đã thể hiện tài năng xuất chúng trong việc điều hành đất nước trong thời gian cha cô vắng mặt do các cuộc chinh phạt và chiến dịch ở nước ngoài. Đương nhiên, việc cô lên ngôi đã bị một số thành viên nổi bật trong giới quý tộc phản đối. May mắn thay, Razia nhận được sự ủng hộ to lớn từ công chúng, thể hiện qua việc cô yêu cầu người dân phế truất mình nếu cô không đáp ứng được kỳ vọng của họ.$mamluk$"
 
  flavor_dlh.10.title: "Một chiến dịch điên rồ chống lại [target_country.GetNameWithNoTooltip]"
  flavor_dlh.10.entry: "Chiến dịch điên rồ của Tughluq chống lại Trung Quốc"
@@ -212,7 +212,7 @@
  flavor_dlh.29.b.entry: "Hãy kiềm chế sự điên rồ của hắn."
  flavor_dlh.29.historical_info: "$mad_sultan_historical_info$"
  dlh_every_location_in_area_gets_following_tt: "Mỗi [location|e] trong [target_area.GetName] sẽ nhận được [ShowModifier('dlh_increased_taxes')] [modifier|e] cũng như mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
- 
+
  flavor_dlh.30.title: "Lòng mộ đạo của [target_character.GetNameWithNoTooltip]"
  flavor_dlh.30.desc: "[target_character.GetName] coi [target_character.GetHerselfHimself] là một người hầu trung thành của [ROOT.GetCountry.GetReligion.GetGodName], thậm chí sẵn sàng làm những việc nhỏ nhặt để thể hiện sự tận tâm này. Muốn tạm thời rút lui, [target_character.GetSheHe] muốn nghiên cứu kinh sách nhiều hơn trong khi vẫn là thần tượng [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  flavor_dlh.30.a: "Hãy để [target_character.GetHerHim] làm theo ý muốn của [target_character.GetSheHe]."
@@ -406,7 +406,7 @@
  flavor_dlh.59.desc: "Trở lại năm 1333, [target_character.GetName] đã dẫn đầu một cuộc viễn chinh chống lại các quốc gia [ShowReligionAdjective('hindu')] của [target_area.GetName]. Tuy nhiên, bất chấp tài năng quân sự của [ROOT.GetCountry.GetGovernment.GetRulerTitle] chúng ta, lực lượng của chúng ta đã chịu một tổn thất thảm khốc, làm hoen ố danh tiếng của [ROOT.GetCountry.GetName] trên khắp $india$. Giờ đây, với [ShowSituationName('fall_of_delhi')] đang đến gần, chúng ta có thể thấy cần thiết phải trả thù cho thất bại của mình."
  flavor_dlh.59.a: "Chúng ta vẫn chưa xong."
  flavor_dlh.59.b: "Thất bại lần thứ hai sẽ đặt dấu chấm hết cho chúng ta."
- dlh_benefits_of_subjugating: "Nếu chúng ta [conquer|e] và [own|e] ít nhất [FixedPointToInt(Add_CFixedPoint(Multiply_CFixedPoint(IntToFixedPoint(target_area.GetNumLocations), '(CFixedPoint)0.3'), '(CFixedPoint)1'))] trong số [locations|e] ở [target_area.GetName] trong 10 năm, chúng ta sẽ nhận được kết quả sau:" # Nhân số lượng địa điểm ở Nepal với 0,3, cộng thêm 1 và chuyển đổi Số Điểm Cố Định thành số nguyên để làm tròn xuống.
+ dlh_benefits_of_subjugating: "Nếu chúng ta [conquer|e] và [own|e] ít nhất  trong số [locations|e] ở [target_area.GetName] trong 10 năm, chúng ta sẽ nhận được kết quả sau:#W#!"
 
  flavor_dlh.60.title: "Sự thành công của Qarachil"
  flavor_dlh.60.entry: "$flavor_dlh.60.title$"
@@ -441,7 +441,7 @@
 
  flavor_dlh.65.title: "Xung đột với [target_country.GetLongNameWithNoTooltip]"
  flavor_dlh.65.entry: "Xung đột với người Mông Cổ Chagatai"
- flavor_dlh.65.desc: "Biên giới với người Mông Cổ và thần dân của họ là một biên giới năng động. Tranh chấp biên giới thường xuyên xảy ra và có những cuộc đột kích biên giới lẻ tẻ vào lãnh thổ của họ. Mặc dù hầu hết các cuộc đột kích này đều diễn ra trên quy mô nhỏ, nhưng sự phiền toái này vẫn đủ để biện minh cho một cuộc chiến tranh. Do đó, trong vài năm gần đây, sự ủng hộ ngày càng tăng đối với việc phát động một cuộc viễn chinh trừng phạt chống lại người Mông Cổ và thần dân của họ là rất lớn."
+ flavor_dlh.65.desc: "Biên giới với người Mông Cổ và thần dân của họ là một biên giới năng động. Tranh chấp biên giới thường xuyên xảy ra và có những cuộc đột kích biên giới lẻ tẻ vào lãnh thổ của họ. Mặc dù hầu hết các cuộc đột kích này đều diễn ra trên quy mô nhỏ, nhưng sự phiền toái này vẫn đủ để biện minh cho một cuộc chiến tranh. Do đó, trong vài năm gần đây, sự ủng hộ ngày càng tăng đối với việc phát động một cuộc viễn chinh trừng phạt chống lại người Mông Cổ và thần dân của họ là rất lớn.[target_country.GetAdjective][ROOT.GetCountry.GetAdjective][target_country.GetAdjectiveWithNoTooltip][target_country.GetFlavorRank]"
  flavor_dlh.65.a: "Hãy kiên định với những kế hoạch chiến tranh đó."
  flavor_dlh.65.b: "Chúng ta không có khả năng chiến đấu."
 
@@ -493,7 +493,7 @@
 
  flavor_dlh_1200_title_shared: "Phá hoại [target_country.GetAdjectiveWithNoTooltip] Quy tắc"
  flavor_dlh.1200.title: "$flavor_dlh_1200_title_shared$"
- flavor_dlh.1200.entry: "$flavor_dlh.1200.title$"
+ flavor_dlh.1200.entry: "$TIM_ADJ$"
  flavor_dlh.1200.desc: "Vì chỉ là những thống đốc đơn thuần cho [target_country.GetName], nên ngày càng có nhiều người muốn khôi phục chủ quyền của [ROOT.GetCountry.GetName]. [target_character.GetName] đã và đang cố gắng tập hợp những người ủng hộ cho việc này, nhưng liệu có đáng để mạo hiểm hứng chịu cơn thịnh nộ của [target_character2.GetName] vì điều đó không?"
  flavor_dlh.1200.a: "Chúng tôi không chỉ đơn thuần là những người quản lý!"
  flavor_dlh.1200.b: "Hiện tại, chỉ có cách duy nhất là nhượng bộ."

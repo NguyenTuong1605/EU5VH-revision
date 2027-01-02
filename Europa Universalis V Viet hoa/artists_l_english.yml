@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  # Artist Types
  ARTIST_TYPE_NAME_: "(nghiệp dư)"
@@ -7,7 +7,7 @@
 
  ARTIST_TYPE_NAME_painter: "Họa sĩ"
  ARTIST_TYPE_DESC_painter: "Loại họa sĩ này tạo ra hình ảnh bằng cách miêu tả thế giới thực hoặc hoàn toàn từ trí tưởng tượng của họ. Họ thực hiện điều này bằng cách sử dụng chất màu, than hoặc các nguồn màu khác lên bề mặt rắn như vải bố hoặc tường. Những họa sĩ nổi tiếng của thời kỳ này bao gồm Leonardo Da Vinci, Rembrandt và Raphael."
- 
+
  ARTIST_TYPE_NAME_sculptor: "Nhà điêu khắc"
  ARTIST_TYPE_DESC_sculptor: "Nhà điêu khắc tạo hình đất sét, đá, đá cẩm thạch, gỗ và các vật liệu khác thành tác phẩm nghệ thuật. Những nhà điêu khắc nổi tiếng thời đó bao gồm Donatello, Michelangelo và Gianlorenzo Bernini."
 
@@ -16,16 +16,16 @@
 
  ARTIST_TYPE_NAME_scientist: "Nhà khoa học"
  ARTIST_TYPE_DESC_scientist: "Một người uyên bác và có tư tưởng sâu sắc, luôn đặt câu hỏi về những khía cạnh của tự nhiên vốn được chấp nhận như lẽ đương nhiên trong quá khứ. Những nhà khoa học nổi tiếng của thời đại này bao gồm Isaac Newton, Leonardo da Vinci và Joseph Fourier."
-  
+
  ARTIST_TYPE_NAME_composer: "Nhà soạn nhạc"
  ARTIST_TYPE_DESC_composer: "Đây là một nghệ sĩ sáng tác âm nhạc, bao gồm mọi thể loại từ motet đến giao hưởng. Các nhà soạn nhạc nổi tiếng của thời kỳ này bao gồm Johann Sebastian Bach, Wolfgang Amadeus Mozart và Carl Michael Bellman."
- 
+
  ARTIST_TYPE_NAME_writer: "Nhà văn"
  ARTIST_TYPE_DESC_writer: "Nhà văn là thuật ngữ dùng để chỉ những nghệ sĩ có thể viết bất cứ thứ gì, từ thơ đến tiểu thuyết, cũng như viết cả những vở kịch hoàn chỉnh. Những nhà văn nổi tiếng của thời kỳ này bao gồm William Shakespeare và nhiều người khác có tài năng kém hơn."
- 
+
  ARTIST_TYPE_NAME_architect: "Kiến trúc sư"
  ARTIST_TYPE_DESC_architect: "Kiến trúc sư là những nghệ sĩ thiết kế nên những công trình tạo nên vẻ đẹp cho các thành phố của chúng ta. Điều này cũng bao gồm các tượng đài, dinh thự và cung điện. Những kiến trúc sư nổi tiếng của thời đại này bao gồm Mimar Sinan, Christopher Wren và Michelangelo."
- 
+
  ARTIST_TYPE_NAME_philosopher: "Nhà triết học"
  ARTIST_TYPE_DESC_philosopher: "Loại nghệ sĩ này định nghĩa hiện thực và giúp chúng ta hình thành sự hiểu biết về sự tồn tại của mình. Những triết gia nổi tiếng của thời đại này bao gồm René Descartes, Immanuel Kant và Baruch Spinoza."
 
@@ -161,8 +161,8 @@
  monument_desc: "Một công trình công cộng có giá trị lịch sử hoặc văn hóa đối với những người đã xây dựng nó."
  mansion_desc: "Một dinh thự xa hoa và tráng lệ, ưu tiên vẻ đẹp và sự thoải mái hơn là khả năng phòng thủ và sức mạnh, đồng thời thể hiện quyền lực và sự giàu có của chủ nhân trước những người xung quanh."
  prayer_book_desc: "Tuyển tập những lời cầu nguyện dành tặng cho lòng sùng đạo của dân tộc ta, việc bảo tồn các văn bản cổ và sự vĩ đại của thần thánh."
- 
- 
+
+
  #
  art_quality_bad: "Được biết đến tại địa phương" #0-11
  art_quality_below_average: "Nổi tiếng tại địa phương" #12-24
@@ -176,7 +176,7 @@
  ART_WAS_DESTROYED: "Những mục sau đây [works_of_art|e] đã bị phá hủy: $LIST$."
  ART_WAS_CAPTURED: "Những người sau đây [works_of_art|e] đã bị bắt và đưa đến [COUNTRY.GetCapital.GetName]: $LIST$."
  #
- 
+
  WORK_OF_ART_DATA: "[art_quality|e]: [WORK_OF_ART.GetQualityName|V] ([WORK_OF_ART.GetQuality|Y]%)\nLoại: [WORK_OF_ART.GetDefinition.GetName]\nĐược tạo: [WORK_OF_ART.GetCreationDate]\nNguồn gốc: [WORK_OF_ART.GetOrigin.GetName]"
  WORK_OF_ART_CREATOR: "[WORK_OF_ART.GetCreator.GetArtistType.GetName]: [WORK_OF_ART.GetCreatorName]"
  WORK_OF_ART_DESTROYED: "Thật đáng tiếc, nó đã bị phá hủy và mất tích vào ngày [WORK_OF_ART.GetDestructionDate]."
@@ -188,7 +188,7 @@
  WORK_OF_ART_MODIFIER_BASE: "$BULLET_WITH_TAB$Từ [art_quality|e]: $VAL|%+=Y$"
  WORK_OF_ART_MODIFIER_SCALE_DESC: "Lợi ích do [WORK_OF_ART_TYPE.GetName] mang lại bị ảnh hưởng bởi các yếu tố bổ sung này:"
  WORK_OF_ART_COUNTRY_RELIGION_SCALE_MODIFIER: "$BULLET_WITH_TAB$Từ [country|e]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|%+=Y$#!"
- CHAR_WORKING_ON: "[CHARACTER.GetSheHe|U] đang làm việc trên một [CHARACTER.GetArtInProgress.GetName] mới và đã hoàn thành khoảng [CHARACTER.GetArtProgress|%0Y].\n Tiến độ [work_of_art|e] phụ thuộc vào mức độ của [court_maintenance|e]."
+ CHAR_WORKING_ON: "[CHARACTER.GetSheHe|U] đang làm việc trên một [CHARACTER.GetArtInProgress.GetName] mới và đã hoàn thành khoảng [CHARACTER.GetArtProgress|%0Y].\n Tiến độ [work_of_art|e] phụ thuộc vào mức độ của .[cultural_maintenance|e]"
  CHAR_WORK_OF_ART_HEADER: "[works_of_art|e]"
  CHAR_WORK_OF_ART_HEADER_S: "Đã tạo ra một tác phẩm nghệ thuật có tên là"
  CHAR_WORK_OF_ART_HEADER_P: "Đã tạo ra những tác phẩm nghệ thuật sau đây"
@@ -436,7 +436,7 @@
  roman_history: "Lịch sử La Mã"
  roman_history_desc: "Một bộ sách gồm 37 cuốn, $roman_history$ là biên niên sử về các sự kiện đã xảy ra ở [GetCountry('BYZ').GetName] từ đầu thế kỷ 13 đến giữa thế kỷ 14."
  byzantine_crown_jewels: "$BYZ_ADJ$ Vương miện trang sức"
- byzantine_crown_jewels_desc: "Một bộ đá quý tuyệt đẹp tô điểm cho vương miện và các biểu tượng khác của quyền lực."
+ byzantine_crown_jewels_desc: "Một bộ đá quý tuyệt đẹp tô điểm cho vương miện và các biểu tượng khác của quyền lực.[GetCountry('BYZ').GetAdjective]"
  on_miracles_signs_and_revelations: "Về phép lạ, dấu hiệu và sự mặc khải"
  astronomiae_instauratae_progymnasmata: "Astronomiae Instauratae Progymnasmata"
  gesta_danorum: "Gesta Danorum"
@@ -538,7 +538,7 @@
  catalan_atlas_desc: "Bản đồ hàng hải bao phủ châu Âu, Bắc Phi và châu Á đến Đông Ấn, mô tả chính xác các cảng, thành phố, quốc gia và con người, cũng như các thần thoại và truyền thuyết về những địa điểm ít được biết đến."
  vladislav_hall_desc: "Sảnh Vladislav là một hội trường nghi lễ tráng lệ, nổi tiếng với kiến trúc Gothic muộn ấn tượng và ý nghĩa lịch sử trong các sự kiện hoàng gia Séc."
  crown_st_wenceslas_key_desc: "Một chiếc vương miện vàng được trang trí công phu với nhiều loại đá quý khác nhau bao gồm ngọc bích và ngọc lục bảo, nó đóng vai trò là biểu tượng cho sự cai trị của $BOH$."
- voynich_manuscript_desc: "Bản thảo Voynich #italic là một cuốn sách bí ẩn, chưa được giải mã, chứa đầy những hình minh họa và văn bản bí ẩn được viết bằng một ngôn ngữ hoặc mật mã không xác định."
+ voynich_manuscript_desc: "Bản thảo Voynich #italic là một cuốn sách bí ẩn, chưa được giải mã, chứa đầy những hình minh họa và văn bản bí ẩn được viết bằng một ngôn ngữ hoặc mật mã không xác định.#!"
  hexabiblos_desc: "Một tập hợp các nguồn luật $BYZ_ADJ$, nó sẽ đóng vai trò là cơ sở của bộ luật dân sự và pháp luật cho tất cả các quốc gia chịu ảnh hưởng của $BYZ$."
  acritic_songs_desc: "Tuyển tập các bài ca Acritic. Chúng chứa đựng những câu chuyện về các anh hùng như Digenes Akritas và Andronicus, những người đàn ông trong các cuộc chiến tranh Ả Rập-Byzantine, tham gia vào các cuộc phiêu lưu chống lại quân xâm lược Ả Rập, bảo vệ biên giới Byzantine và giành được vinh quang cá nhân."
  reforms_of_the_peloponnese_desc: "Khái niệm của Plethon về Đế chế Byzantine hoàn hảo. Thay vì dựa vào Bộ luật Justinian, nó thúc đẩy sự trở lại của một xã hội cổ điển hơn, một xã hội được truyền cảm hứng từ người Peloponnese. Biến bán đảo thành một thiên đường văn hóa, nó cũng thúc đẩy việc thiêu sống những người đồng tính luyến ái và những kẻ lệch lạc tình dục, được truyền cảm hứng trực tiếp từ #italic Cộng hòa#! của Plato."
@@ -570,7 +570,7 @@
  tamburlaine_the_great_desc: "Dựa trên hình tượng Tamerlane, cách gọi phổ biến [GetCharacter('chg_timur_lame_borjigin').GetName], nó kể câu chuyện về $tamburlaine_the_great_common$"
  tamburlaine_the_great_common: "Câu chuyện kể về sự trỗi dậy của Tamburlaine, một người chăn cừu khiêm tốn trở thành một kẻ chinh phục quyền lực. Tác phẩm nổi tiếng với những bài diễn thuyết hùng hồn, những trận chiến kịch tính và sự khắc họa sống động về một nhân vật chính đa diện."
  romeo_and_juliet_desc: "Được coi là một kiệt tác và là một trong những vở kịch nổi tiếng nhất $ENG_ADJ$, vở kịch kể về câu chuyện bi kịch của tình yêu giữa hai thành viên trẻ thuộc hai gia đình đối địch $italian_group$. Là một trong những vở kịch được trình diễn thường xuyên nhất, các nhân vật của họ đã trở thành biểu tượng của tình yêu tuổi trẻ."
- st_pauls_desc: "Là một ví dụ về kiến trúc Baroque, mái vòm của nó là một cảnh tượng mang tính biểu tượng và là một trong những mái vòm lớn nhất thế giới. Địa điểm này đã được dành riêng cho Thánh Phaolô từ thế kỷ thứ 7, và công trình mới này sẽ là một tượng đài cho đức tin trong nhiều thế kỷ tới."
+ st_pauls_desc: "Là một ví dụ về kiến trúc Baroque, mái vòm của nó là một cảnh tượng mang tính biểu tượng và là một trong những mái vòm lớn nhất thế giới. Địa điểm này đã được dành riêng cho Thánh Phaolô từ thế kỷ thứ 7, và công trình mới này sẽ là một tượng đài cho đức tin trong nhiều thế kỷ tới.$ENG_ADJ$"
  the_principia_desc: "Là một trong những công trình vĩ đại nhất của khoa học, và cũng là một trong những công trình có ảnh hưởng nhất, nó giải thích các định luật chuyển động và định luật vạn vật hấp dẫn."
  robinson_crusoe_desc: "Cuộc đời và những cuộc phiêu lưu kỳ lạ đầy bất ngờ của Robinson Crusoe, người York, thủy thủ: Người đã sống hai mươi tám năm một mình trên một hòn đảo hoang vắng ngoài khơi bờ biển châu Mỹ, gần cửa sông Oroonoque vĩ đại; bị trôi dạt vào bờ sau một vụ đắm tàu, trong đó tất cả mọi người đều thiệt mạng trừ anh ta. Kèm theo đó là câu chuyện về việc cuối cùng anh ta được bọn cướp biển giải cứu một cách kỳ lạ. Do chính anh ta viết."
  the_iron_bridge_desc: "$flavor_eng.240.historical_info$"
@@ -601,7 +601,7 @@
  chronicle_of_egypt_desc: "Với tên đầy đủ là #italic Al-Nujūm al-Zāhira fī Mulūk Miṣr wa-al-Qāhira#!, đây là một lịch sử hoàn chỉnh của $egypt_region$ và $mamluk$ $rank_kingdom_muslim$ từ thời kỳ chinh phục Hồi giáo."
  theodicee_desc: "Với tên đầy đủ là #italic Essais de Théodicée sur la bonté de Dieu, la liberté de l'homme et l'origine du mal#!, nó biện minh cho niềm tin vào Chúa bất chấp sự hiện diện của cái ác trên thế giới. Nó mô tả Chúa là đấng hoàn hảo vô hạn, và do đó cái ác được phép tồn tại vì lợi ích của một điều tốt đẹp hơn."
  sorrows_of_young_werther_desc: "Được viết dưới dạng thư từ, trọng tâm của tiểu thuyết là tình yêu đơn phương của một chàng trai trẻ, dẫn đến một kết cục bi thảm. Tác động của tiểu thuyết là không thể phủ nhận, được đọc khắp nơi $europe$ và nhiều người bắt chước quần áo và phong cách của nhân vật chính, thậm chí cả kết cục bi thảm của anh ta."
- faust_desc: "Vở kịch kể câu chuyện về Faust, một nhà giả kim, nhà chiêm tinh và pháp sư được cho là khao khát kiến thức và phiêu lưu đến nỗi ông đã lập giao ước với một con quỷ tên là Mephistopheles. Nó kể về việc Faust giao nộp linh hồn của mình để đổi lấy 24 năm phục vụ quỷ dữ, cuộc sống hưởng lạc mà nó mang lại, và sự hối hận cuối cùng của Faust sau khi ông chết, khi con quỷ đòi tiền công."
+ faust_desc: "Vở kịch kể câu chuyện về Faust, một nhà giả kim, nhà chiêm tinh và pháp sư được cho là khao khát kiến thức và phiêu lưu đến nỗi ông đã lập giao ước với một con quỷ tên là Mephistopheles. Nó kể về việc Faust giao nộp linh hồn của mình để đổi lấy 24 năm phục vụ quỷ dữ, cuộc sống hưởng lạc mà nó mang lại, và sự hối hận cuối cùng của Faust sau khi ông chết, khi con quỷ đòi tiền công.$german_group$"
  old_town_hall_leipzig_desc: "$flavor_mei.100.historical_info$"
  dalai_al_khayarat_desc: "#italic Dalā'il al-Ḵayrāt wa-šawāriq al-anwār fī dhikr al-ṣalāt 'alā al-Nabī al-muḵtār#!, có nghĩa là #italic Dấu hiệu của Lợi ích và Ánh sáng Rực rỡ trong Sự Tưởng nhớ Phước lành dành cho Vị Tiên tri Được Chọn#!, là một tuyển tập các lời cầu nguyện và phước lành dành cho nhà tiên tri Muḥammad."
  holy_trinity_st_sergius_lavra_desc: "Là trung tâm tâm linh của Giáo hội $russian_group$ $orthodox_ADJ$, đây là một tu viện dành riêng cho Chúa Ba Ngôi. Theo thời gian, nó đã được mở rộng từ nguồn gốc bằng gỗ khiêm tốn, thu hút mọi người từ khắp nơi."
@@ -614,14 +614,14 @@
  st_basil_cathedral_desc: "Đóng vai trò là biểu tượng của $russian_group$ văn hóa và bản sắc, nó cũng được hiểu là biểu tượng trần gian của Thiên đường. Mặc dù là một phần của $BYZ_ADJ$ $orthodox_ADJ$ truyền thống, nhưng nó lại khác biệt ở chỗ nó được cấu tạo bởi chín mái vòm được sắp xếp để giống như ngọn lửa của một đống lửa."
  the_soyembika_tower_desc: "Mặc dù có nhiều ý kiến khác nhau về thời điểm chính xác và mục đích xây dựng tòa tháp, nhưng đây chắc chắn là một công trình mang tính biểu tượng của thành phố, nổi bật giữa cảnh quan và truyền cảm hứng tôn trọng cho người dân nơi đây."
  lady_of_kazan_desc: "Một hình ảnh đại diện cho Đức Mẹ Maria và được tôn kính như người bảo hộ của tất cả $russian_region$. Được phục hồi một cách kỳ diệu sau khi bị thất lạc hơn một thế kỷ, tác động văn hóa và tôn giáo mà nó mang lại cho người dân $russian_group$ $orthodox_ADJ$ là vô cùng to lớn."
- winter_palace_desc: "Là nơi ở chính thức của triều đại cầm quyền, đây là một ví dụ điển hình của kiến trúc Baroque. Vốn đã là một công trình ấn tượng ngay từ khi xây dựng ban đầu, nhiều lần cải tạo và mở rộng qua các năm đã biến nó thành một cảnh tượng thực sự hoành tráng."
+ winter_palace_desc: "Là nơi ở chính thức của triều đại cầm quyền, đây là một ví dụ điển hình của kiến trúc Baroque. Vốn đã là một công trình ấn tượng ngay từ khi xây dựng ban đầu, nhiều lần cải tạo và mở rộng qua các năm đã biến nó thành một cảnh tượng thực sự hoành tráng.$russian_group$"
  magia_naturalis_desc: "#italic $magia_naturalis$#! là một tuyển tập vô cùng phổ biến gồm những quan sát thú vị từ nhiều lĩnh vực khoa học khác nhau, bao gồm địa chất, luyện kim, từ tính, quang học, y học và các chủ đề khác."
  catherine_palace_desc: "Là nơi nghỉ hè của hoàng tộc, đây là một cung điện Rococo tuyệt đẹp với những khu vườn rộng lớn. Các sảnh lát đá cẩm thạch được trang trí công phu là nơi nghỉ ngơi và thư giãn cho gia đình hoàng tộc và triều đình."
  st_peter_and_paul_desc: "Pháo đài Thánh Phêrô và Phaolô là một thành trì bảo vệ cửa sông Neva. Bên trong nó có $st_peter_and_paul$, tháp chuông của nó không chỉ là một biểu tượng quan trọng của pháo đài và thành phố mà còn là nhà thờ $orthodox_ADJ$ cao nhất."
  palace_of_caserta_desc: "Là cung điện lớn nhất hiện có, đây là một ví dụ ngoạn mục về kiến trúc Baroque. Gồm năm tầng và hơn một nghìn phòng, nó còn bao gồm những khu vườn rộng lớn với nhiều đài phun nước."
  pudizia_desc: "Đây là một tác phẩm điêu khắc đặc sắc mô tả hình tượng người phụ nữ khỏa thân được che phủ bởi một tấm màn, thể hiện sự tinh tế tuyệt vời trong kỹ thuật chế tác đá cẩm thạch. Tấm màn dường như trong suốt nhưng đồng thời cũng rất nặng, vừa che phủ vừa hé lộ hình thể bên dưới, thể hiện sự chuyển động và uyển chuyển tuyệt vời."
  istoriya_rossiskaya_desc: "Một tài liệu tuyệt vời về $russian_group$ từ thời cổ đại, nó chứa nhiều thông tin không có trong bất kỳ biên niên sử nào khác. Vì vậy, có nhiều người nghi ngờ tính xác thực của nó."
- gatchina_palace_desc: "Kết hợp kiến trúc cổ điển và nhiều đặc điểm của các lâu đài thời trung cổ, nó nhanh chóng trở thành một trong những cung điện được ưa thích để làm nơi ở cho gia đình cầm quyền, và do đó là một nơi rất quan trọng cho chính trị."
+ gatchina_palace_desc: "Kết hợp kiến trúc cổ điển và nhiều đặc điểm của các lâu đài thời trung cổ, nó nhanh chóng trở thành một trong những cung điện được ưa thích để làm nơi ở cho gia đình cầm quyền, và do đó là một nơi rất quan trọng cho chính trị.$russian_group$"
  on_the_corruption_of_morals_desc: "Phê phán những hành vi lạm dụng của giai cấp thống trị, nó chủ trương quay trở lại các giá trị ban đầu $russian_group$ và hình tượng nhà vua như người cha của nhân dân. Theo đó, cần tránh các thực tiễn chuyên quyền, từ đó loại bỏ các vấn đề của nông nô mà không cần phải bãi bỏ chế độ nông nô."
  a_journey_from_st_petersburg_to_moscow_desc: "Một tác phẩm mang tính tranh luận cao, nó mô tả các vấn đề của $RUS$, bao gồm chế độ nông nô, giới quý tộc, và quản trị nói chung cũng như tự do. Nó mượn nhiều khái niệm từ các nhà triết học khác nhau của $europe$, và nó đã gây ra sự phẫn nộ của giới quý tộc mặc dù tác giả không phải là một nhà cách mạng, mà chỉ là một người quan sát chỉ ra các vấn đề của chính phủ và xã hội $RUS_ADJ$."
  ode_to_liberty_desc: "Nhìn chung, bài thơ là một lời kêu gọi mạnh mẽ về công lý, tự do và tuân thủ một luật lệ cao hơn vượt lên trên quyền lực của các vị vua và là nguồn cảm hứng cho các phong trào nổi dậy trên khắp $RUS$."
@@ -650,7 +650,7 @@
  praxis_pietatis_melica_desc: "Ý nghĩa #italic Thực hành lòng mộ đạo trong bài hát#!, là một $lutheran_ADJ$ tuyển tập thánh ca được dùng trong các buổi lễ cả ở nhà thờ và riêng tư. Chứa nhiều bài thánh ca, sự phổ biến của chúng đã khiến chúng trở thành một phần không thể thiếu trong đời sống tôn giáo."
  phaedon_desc: "Tác phẩm này, một sự biện hộ cho tính bất tử của linh hồn, được trình bày dưới dạng một loạt các cuộc đối thoại của Socrates, trong đó ông chuẩn bị cho cái chết của chính mình và đưa ra những lý lẽ biện minh cho sự đơn giản và do đó là tính bất tử của linh hồn."
  teaching_nova_methodo_desc: "Bao gồm những nội dung được giảng dạy trong các bài giảng sau này của tác giả, đây là sự xem xét lại và phát triển những ý tưởng ban đầu của ông. Trong đó, có sự bảo vệ cho ý thức về bản thân, hiểu nó như một hiện tượng mang tính xã hội nội tại, bởi vì để bất kỳ cá nhân nào có thể tự nhận thức được bản thân, họ cần sự hiện diện của những người khác để so sánh với chính mình."
- joys_of_young_werther_desc: "Là một tác phẩm nhại lại mang tính châm biếm của #italic $sorrows_of_young_werther$#!, nó là một lời phê bình đối với hành động tự sát lãng mạn được miêu tả trong tác phẩm đầu tiên. Mặc dù nhận được nhiều lời khen ngợi, nhưng nhiều người theo phong trào #italicSturm und Drang#! đã chỉ trích nó vì miêu tả châm biếm các nhân vật chính."
+ joys_of_young_werther_desc: "Là một tác phẩm nhại lại mang tính châm biếm của #italic $sorrows_of_young_werther$#!, nó là một lời phê bình đối với hành động tự sát lãng mạn được miêu tả trong tác phẩm đầu tiên. Mặc dù nhận được nhiều lời khen ngợi, nhưng nhiều người theo phong trào #italic Sturm und Drang#! đã chỉ trích nó vì miêu tả châm biếm các nhân vật chính."
  nathan_the_wise_desc: "Lấy bối cảnh thời kỳ Thập tự chinh thứ ba, vở kịch này bảo vệ lòng khoan dung tôn giáo. Trong đó, các thành viên của ba tôn giáo Abrahamic xích lại gần nhau hơn nhờ tình bạn và lòng khoan dung, gạt bỏ những khác biệt về tôn giáo."
  on_war_desc: "Là một luận thuyết về chiến tranh và chiến lược quân sự, tác phẩm này phân tích và định hình các cuộc chiến tranh thời đó như một sự tiếp nối của chính sách nhà nước. Là một trong những cuốn sách có ảnh hưởng nhất về chủ đề này từng được viết, nó vẫn nhận được không ít lời chỉ trích và phản đối, bởi vì nó chỉ đề cập đến chiến tranh trong một quốc gia, nơi cả nhà nước và người dân đều trở thành động lực của chiến tranh."
  virgin_of_guadalupe_desc: "Theo truyền thuyết, bức tượng được Thánh sử Luca tạc nên, nhưng đã bị chôn vùi sau cuộc xâm lược của người Moor. Nhiều thế kỷ sau, một hiện tượng Đức Mẹ hiện ra đã chỉ rõ địa điểm chôn cất bức tượng, dẫn đến việc tìm thấy lại nó. Thu hút khách hành hương ngay từ đầu, sự can thiệp được cho là của Đức Mẹ đã mang lại chiến thắng trước người Moor càng làm tăng thêm uy tín và tầm quan trọng của bức tượng."
@@ -691,7 +691,7 @@
  the_lusiads_desc: "Lusiads là một tuyển tập các bài thơ sử thi, được viết theo phong cách Homer, kể lại những chuyến đi $POR_ADJ$ dẫn đến những khám phá lớn trong thế kỷ 15 và 16. Được viết trong thời gian Camões bị lưu đày ở Macau, nó kết nối người $POR_ADJ$ với người Lusitania, những người sinh sống ở phía tây bán đảo Iberia trước thời La Mã."
  batalha_monastery_desc: "Tu viện được xây dựng trong khoảng thời gian 131 năm, dưới sự chỉ đạo của tới 15 kiến trúc sư, kết hợp nhiều phong cách nghệ thuật và được coi là một trong những tu viện đẹp và quan trọng nhất ở $POR$."
  TEU_swords_of_grunwald_desc: "Hai thanh kiếm #italic $TEU_swords_of_grunwald$#! được dâng lên Vua Ba Lan trước Trận Grunwald như một hình thức khiêu khích. Vua đã chấp nhận những thanh kiếm này, và sau khi trận chiến kết thúc thắng lợi, chúng đã trở thành một phần của bảo vật hoàng gia."
- zafarnama_desc: "Có nghĩa là #italicSách Chiến Thắng#!, đó là một biên niên sử và đồng thời là một lời ca ngợi cuộc đời và những chiến công của [GetCharacter('chg_timur_lame_borjigin').GetName]. Nó nêu bật tất cả những thành tựu của ông cả về mặt quân sự và lãnh đạo, và nó có ảnh hưởng rất lớn trong việc mở rộng danh tiếng và kiến thức về nhân vật của ông."
+ zafarnama_desc: "Có nghĩa là #italic Sách Chiến Thắng#!, đó là một biên niên sử và đồng thời là một lời ca ngợi cuộc đời và những chiến công của [GetCharacter('chg_timur_lame_borjigin').GetName]. Nó nêu bật tất cả những thành tựu của ông cả về mặt quân sự và lãnh đạo, và nó có ảnh hưởng rất lớn trong việc mở rộng danh tiếng và kiến thức về nhân vật của ông."
  telugu_ramayana_desc: "Bản dịch sang [ShowLanguageName('telugu_language')] của [ShowLanguageName('sanskrit_language')] sử thi $ramayana$, sử dụng ngôn ngữ đơn giản và cách diễn đạt dễ hiểu."
  subhadra_kalyanam_desc: "Một tuyển tập thơ xoay quanh cuộc hôn nhân của Arjuna và Subhadrā, hai nhân vật của $mahabarata$ sử thi, nó chuyển thể [ShowLanguageName('sanskrit_language')] sử thi cổ điển sang văn hóa và giá trị bản địa [ShowCultureName('telugu')]."
  nyayamruta_desc: "Khi bàn luận về thực tại của thế giới, tác phẩm lập luận rằng thực tại là một cấu trúc ảo ảnh, do nó là kết quả của sự tương tác giữa Māyā và Brahman. Tất nhiên, đây không phải là quan điểm được tất cả mọi người chấp nhận, gây ra nhiều tranh cãi với những người phản đối."
@@ -730,10 +730,10 @@
  montserrat_abbey_desc: "Nằm trên ngọn núi Montserrat, nơi đây lưu giữ [ShowWorkOfArtName('moreneta_key')] và cũng là một trung tâm tâm linh và hành hương rất quan trọng. Ngoài ra, nó còn là biểu tượng của bản sắc văn hóa [ShowCultureName('catalan')]."
  poblet_abbey_desc: "Một quần thể tu viện ấn tượng được xây dựng vào thế kỷ 12, nó đã đóng vai trò là điện thờ của các vị vua [ShowCultureName('catalan')] kể từ thời [GetCharacter('ara_jacme_i_arago').GetName]."
  basilica_pilar_desc: "Được dành riêng cho Đức Trinh Nữ Maria, Vương cung thánh đường del Pilar được cho là ban đầu được thành lập nhờ sự hiện ra của Đức Trinh Nữ với Thánh James Tông đồ, người được cho là đang rao giảng $christian$ ở Bán đảo Iberia. Nhà thờ đã được mở rộng theo thời gian, và nhà thờ theo phong cách Romanesque bắt đầu được xây dựng sau cuộc chinh phục [ShowLocationName('zaragoza')] vào thế kỷ 12."
- moreneta_key_desc: "Tượng Đức Mẹ Đồng Trinh được tôn thờ trong [ShowWorkOfArtName('montserrat_abbey')]. Theo truyền thuyết, bức tượng được một số người chăn cừu tìm thấy trong một hang động trên núi Montserrat. Tuy nhiên, khi họ cố gắng di chuyển nó đến thành phố, chiếc xe không chịu di chuyển. Họ cho rằng đó là dấu hiệu cho thấy Đức Mẹ muốn ở lại trên núi, và điều đó đã dẫn đến sự hình thành tu viện hiện tại."
+ moreneta_key_desc: "Tượng Đức Mẹ Đồng Trinh được tôn thờ trong . Theo truyền thuyết, bức tượng được một số người chăn cừu tìm thấy trong một hang động trên núi Montserrat. Tuy nhiên, khi họ cố gắng di chuyển nó đến thành phố, chiếc xe không chịu di chuyển. Họ cho rằng đó là dấu hiệu cho thấy Đức Mẹ muốn ở lại trên núi, và điều đó đã dẫn đến sự hình thành tu viện hiện tại.[ShowWorkOfArtName('montserrat_work_of_art')]"
  girgam_desc: "Biên niên sử hoàng gia của $KBO$, nó chứa danh sách các vị vua và ngày tháng cũng như thời gian trị vì của họ."
  djenne_mosque_desc: "Là một nhà thờ Hồi giáo tồn tại từ thế kỷ 13, tòa nhà bằng gạch bùn này đã góp phần vào sự lan rộng và uy tín của [ShowReligionGroupName('muslim')] của $MAL$ qua nhiều thế hệ."
- sankore_madrasa_desc: "Là một trong những trung tâm học tập quan trọng nhất ở [ShowReligionGroupAdjective('muslim')], nó tiếp nối truyền thống lâu đời về $muslim_ADJ$ giảng dạy ở $guinea_region$"
+ sankore_madrasa_desc: "Là một trong những trung tâm học tập quan trọng nhất ở [ShowReligionGroupAdjective('muslim')], nó tiếp nối truyền thống lâu đời về $muslim_ADJ$ giảng dạy ở $guinea_region$$MAL$"
  djinguereber_mosque_desc: "Một trong những trung tâm chính của [ShowReligionGroupAdjective('muslim')] học tập ở $MAL$, nền tảng của nó được cho là do [GetCharacter('mal_musa_keita').GetName]."
  sachsenspiegel_desc: "Một tập hợp các luật tục và phán quyết truyền thống trên khắp $hre$, đây là một trong những tập hợp luật quan trọng nhất trong Đế chế, cũng như là tập hợp đầu tiên ở [ShowLanguageName('german_language')] chứ không phải [ShowLanguageName('latin_language')]."
  terrae_prussiae_desc: "Một biên niên sử được viết vào [ShowLanguageName('latin_language')] của $TEU_ADJ$ Dòng [ShowAreaName('prussia_area')], nó mô tả chi tiết sự xuất hiện của họ trong khu vực và các cuộc chiến tranh của họ chống lại các bộ lạc ngoại đạo ở đó."
@@ -771,13 +771,13 @@
  paris_psalter_desc: "$paris_psalter$, được tạo ra vào thế kỷ 10 trong thời kỳ Phục hưng Macedonia #italic#!, là một bản thảo $BYZ_ADJ$ xa hoa chứa 14 hình minh họa toàn trang bên cạnh các Thánh vịnh. Phong cách cổ điển của nó phản ánh sự hồi sinh của truyền thống nghệ thuật Hy Lạp-La Mã trong nghệ thuật $BYZ_ADJ$."
  syntagma_canonum_desc: "$syntagma_canonum$ là $BYZ_ADJ$ tập hợp các luật lệ giáo hội điều chỉnh việc quản trị và thực hành của Giáo hội. Nó phản ánh cấu trúc pháp lý của Giáo hội và sự hội nhập của Giáo hội với $BYZ_ADJ$ xã hội."
  ecclesiastica_historia_desc: "$ecclesiastica_historia$ là một tác phẩm gồm 23 tập về lịch sử Giáo hội được viết bởi Nikephoros Kallistos Xanthopoulos, một linh mục tại Hagia Sophia ở Constantinople. Tác phẩm này bao gồm một dòng thời gian trải dài từ thời Chúa Kitô đến triều đại của Hoàng đế Phocas và được dâng tặng cho Hoàng đế Andronikos II Palaiologos."
- historia_polonica_desc: "Kronika Polski (tiếng Latinh: Historia Polonica) được Wincenty Kadłubek viết theo lệnh của Công tước Casimir II the Just vào đầu thế kỷ 13, là một trong những biên niên sử sớm nhất của Ba Lan. Kết hợp giữa sự kiện lịch sử và truyền thuyết, tác phẩm này theo dõi lịch sử Ba Lan từ nguồn gốc truyền thuyết đến thời của Kadłubek."
+ historia_polonica_desc: "Kronika Polski (tiếng Latinh: Historia Polonica) được Wincenty Kadłubek viết theo lệnh của Công tước Casimir II the Just vào đầu thế kỷ 13, là một trong những biên niên sử sớm nhất của Ba Lan. Kết hợp giữa sự kiện lịch sử và truyền thuyết, tác phẩm này theo dõi lịch sử Ba Lan từ nguồn gốc truyền thuyết đến thời của Kadłubek.#italic#!"
  gesta_principum_polonorum_desc: "Kronika Galla Anonima (tiếng Latinh: #italic Cronica et gesta ducum sive principum Polonorum#!) là biên niên sử viết tay cổ nhất còn tồn tại của Ba Lan, được viết bởi một tác giả vô danh, chỉ được gọi là Gaul Vô danh. Nó mô tả lịch sử Ba Lan từ người sáng lập huyền thoại của triều đại Piast, cho đến năm 1114, khi nó đột ngột kết thúc. Do đó, nó là một trong những nguồn tư liệu lịch sử quan trọng nhất về lịch sử ban đầu của Ba Lan."
  bogurodzica_desc: "Bogurodzica là bài thánh ca cổ nhất được biết đến của Ba Lan, có niên đại từ thế kỷ 13. Được dâng hiến cho Đức Trinh Nữ Maria, bài thánh ca này vừa là một bài kinh cầu nguyện vừa là một bài ca chiến đấu của các hiệp sĩ Ba Lan, với hình thức trữ tình và âm nhạc phản ánh các truyền thống phụng vụ cổ xưa. Trải qua nhiều thế kỷ, nó đã trở thành biểu tượng của bản sắc và tinh thần Ba Lan."
  szczerbiec_desc: "Szczerbiec là một thanh kiếm nghi lễ được sử dụng lần đầu tiên trong lễ đăng quang của Ba Lan bởi Vua Władysław I vào năm 1320. Theo truyền thuyết, Bolesław I "Người Dũng Cảm" đã dùng thanh kiếm này chém vào Cổng Vàng của Kyiv, tạo ra một vết lõm khiến thanh kiếm có tên là "Szczerbiec" (nghĩa là "thanh kiếm bị sứt mẻ"). Thanh kiếm tượng trưng cho quyền lực hoàng gia và là một phần thiết yếu của bảo vật hoàng gia Ba Lan."
  gesta_danorum_desc: "Được viết bởi Saxo Grammaticus, $gesta_danorum$ ghi chép về các vị vua huyền thoại và lịch sử của $DAN$. Nó được coi là một trong những tác phẩm thời trung cổ quan trọng nhất về lịch sử và thần thoại Scandinavia."
  roskilde_cathedral_desc: "Công trình $roskilde_cathedral$, được xây bằng gạch đỏ, là một ví dụ về kiến trúc Gothic thời kỳ đầu ở Scandinavia. Nó đóng vai trò là nơi chôn cất các vị vua và hoàng hậu $DAN_ADJ$, thể hiện sự uy nghi của hoàng gia."
- tournai_cathedral_desc: "Nhà thờ Đức Mẹ #italic là trụ sở của Giáo phận [ShowLocationName('tournai')] và kết hợp cả phong cách La Mã và Gothic trong thiết kế của nó."
+ tournai_cathedral_desc: "Nhà thờ Đức Mẹ #italic là trụ sở của Giáo phận [ShowLocationName('tournai')] và kết hợp cả phong cách La Mã và Gothic trong thiết kế của nó.#!"
  gravensteen_castle_desc: "$gravensteen_castle$, được xây dựng vào thế kỷ 12, là thành trì của các Bá tước $FLA$. #italic Đá Bá tước#! là lời nhắc nhở về quyền lực của những người cai trị đối với tầng lớp thị dân quyền lực của thành phố [ShowLocationName('ghent')]."
  belfry_bruges_desc: "$belfry_bruges$ là một tháp chuông ở quảng trường trung tâm của [ShowLocationName('bruges')], đóng vai trò trung tâm trong đời sống của người dân kể từ khi được xây dựng, sử dụng tiếng chuông để thông báo cho họ."
  portico_de_la_gloria_desc: "$portico_de_la_gloria$ là một hành lang kiểu La Mã trong Nhà thờ [ShowLocationName('santiago_compostela')]. Các tác phẩm điêu khắc ở đây mô tả các cảnh trong Kinh Thánh và chứa đầy biểu tượng tâm linh."
@@ -856,13 +856,13 @@
 
  timbuktu_palace: "Cung điện Timbuktu"
  timbuktu_palace_desc: "Được xây dựng để bảo tồn sự thịnh vượng của [ShowLocationName('timbuktu')], $timbuktu_palace$ là một trong những kỳ tích vĩ đại nhất được thực hiện cho địa điểm này."
- 
+
  lateran_palace: "Cung điện Lateran"
  lateran_palace_desc: "Ban đầu là nơi ở của các Giáo hoàng trong nhiều thế kỷ, Cung điện Lateran đã bị phá hủy bởi một trận hỏa hoạn. Sau khi được xây dựng lại, $lateran_palace$ đã trở thành một địa danh tâm linh quan trọng, tượng trưng cho quyền lực của Giáo hoàng."
 
  simplicius_simplicissimus: "Simplicissimus Teutsch"
  simplicius_simplicissimus_desc: "Câu chuyện kể về cuộc đời của một kẻ lang thang kỳ lạ tên là Melchior Sternfels von Fuchshain, nơi và lý do anh ta đến với thế giới này, những gì anh ta đã thấy, học được và trải nghiệm, và tại sao anh ta tự nguyện rời bỏ thế giới này."
- 
+
  el_criticon: "El Criticón"
  el_criticon_desc: "$el_criticon$ là một tiểu thuyết ngụ ngôn và triết học khám phá thân phận con người thông qua hành trình mang tính biểu tượng của hai nhân vật. Tác phẩm phê phán những khiếm khuyết của xã hội đồng thời đưa ra những suy ngẫm sâu sắc về đạo đức và việc theo đuổi trí tuệ."
  cronica_de_aragon: "Crónica de Aragón"
@@ -873,49 +873,49 @@
 
  st_stephens_cathedral: "Nhà thờ Thánh Stephen"
  st_stephens_cathedral_desc: "$st_stephens_cathedral$ ở Vienna là một kiệt tác kiến trúc Gothic tuyệt đẹp và là một trong những công trình tôn giáo mang tính biểu tượng nhất của Áo, đóng vai trò là biểu tượng cho lịch sử và di sản văn hóa của thành phố."
- 
+
  tomb_of_the_first_emperor: "Lăng mộ của vị Hoàng đế đầu tiên"
  tomb_of_the_first_emperor_desc: "Nằm ẩn mình trong những sảnh đường linh thiêng của $st_stephens_cathedral$, $tomb_of_the_first_emperor$ là một minh chứng hùng vĩ cho di sản đế quốc của chúng ta, phản ánh lòng tôn kính và tham vọng của một vị vua đã đặt nền móng cho sự trỗi dậy vĩ đại của Áo."
- 
+
  frauenstein_madonna: "Đức Mẹ Frauenstein"
  frauenstein_madonna_desc: "$frauenstein_madonna$ Áo Choàng Bảo Vệ là một kiệt tác Gothic muộn mô tả Đức Mẹ Maria che chở những người quỳ gối dưới chiếc áo choàng bay phấp phới của bà, tượng trưng cho sự bảo vệ thiêng liêng và lòng sùng kính của con người."
- 
+
  hofburg: "Hofburg xứ Vienna"
  hofburg_desc: "$hofburg$ ban đầu là một lâu đài thời trung cổ nhưng đã được biến đổi qua nhiều thế kỷ thành một cung điện hoàng gia tráng lệ, trở thành trung tâm quyền lực của nhà Habsburg."
- 
+
  tabula_hungariae: "Tabula Hungariae"
  tabula_hungariae_desc: "$tabula_hungariae$ là một bản đồ đột phá của Hungary, có hơn 1.300 khu định cư và là một trong những nỗ lực sớm nhất về tỷ lệ bản đồ và độ chính xác theo khu vực."
- 
+
  landtafel: "Hội trường Landtafel"
  landtafel_desc: "Tòa nhà $landtafel$ được xây dựng lại để lưu trữ các tài liệu và phán quyết của tòa án khu vực, đặc quyền, đất đai của quý tộc và các quyền lợi."
- 
+
  kaiserkrone: "Vương miện Đế quốc Áo"
  kaiserkrone_desc: "$kaiserkrone$, hay Vương miện Hoàng gia Áo, là một chiếc vương miện xa hoa được tạo ra để phản ánh uy tín, sự lộng lẫy và giàu có của Áo. Nó cũng là biểu tượng của quyền lực đế quốc Áo."
- 
+
  chronicles_of_castile: "Các niên đại của Reyes de Castilla"
  chronicles_of_castile_desc: "$chronicles_of_castile$ là một biên niên sử được viết ra để lưu giữ di sản của các vị vua đã cai trị đất nước vào cuối thế kỷ 14."
- 
+
  capilla_de_los_reyes_nuevos: "Capilla de los Reyes Nuevos"
  capilla_de_los_reyes_nuevos_desc: "$capilla_de_los_reyes_nuevos$ là lăng mộ hoàng gia của triều đại chúng ta, nhằm tiếp nối tiền lệ do các triều đại trước đó thiết lập, khi họ xây dựng lăng mộ để thể hiện quyền lực thần thánh của mình."
- 
+
  coplas_por_la_muerte_de_su_padre: "Coplas por la Muerte de su Padre"
  coplas_por_la_muerte_de_su_padre_desc: "$coplas_por_la_muerte_de_su_padre$ là một bài thơ bi thương sâu sắc, suy ngẫm về bản chất phù du của cuộc sống, sự theo đuổi danh vọng vĩnh cửu và sự không thể tránh khỏi của cái chết."
- 
+
  laberinto_de_fortuna: "Laberinto de Fortuna"
  laberinto_de_fortuna_desc: "$laberinto_de_fortuna$ là một bài thơ được viết để ca ngợi chế độ quân chủ được bảo vệ và dẫn dắt bởi sự che chở của thần thánh. Nó khuyến khích sự đoàn kết dưới quyền lực của quốc vương."
- 
+
  chronicle_of_peru: "Biên niên sử Peru"
  chronicle_of_peru_desc: "$chronicle_of_peru$ là một tác phẩm toàn diện ghi lại thông tin dân tộc học về các nền văn hóa bản địa của vùng Andes."
- 
+
  elegies_of_illustrious_men: "Những bài thơ ca ngợi những nhân vật lừng danh của Ấn Độ"
  elegies_of_illustrious_men_desc: "$elegies_of_illustrious_men$ là một thiên sử thi dài kết hợp thơ ca với lịch sử và mô tả cuộc chinh phục Tân Thế giới của Tây Ban Nha."
- 
+
  de_la_cosa_map: "Bản đồ của De La Cosa"
  de_la_cosa_map_desc: "$de_la_cosa_map$ là bản đồ đầu tiên mô tả các vùng đất mới được phát hiện ở châu Mỹ cũng như đường xích đạo và chí tuyến Bắc, khiến nó trở thành một bản đồ vô giá cho việc định vị hàng hải."
- 
+
  padron_real: "Padrón Real"
  padron_real_desc: "$padron_real$ là bản đồ chính thức của hải quân chúng ta, được sản xuất như một bản mẫu cho tất cả các bản đồ trong tương lai. Mỗi tàu chiến mang cờ của chúng ta đều bắt buộc phải có bản đồ này trên tàu."
- 
+
  book_of_women: "Zenanname"
  book_of_women_desc: "Một bài thơ dài theo truyền thống Dîvân, mô tả những phẩm chất tích cực và tiêu cực của phụ nữ trên khắp thế giới."
  abduction_from_the_seraglio: "Die Entführung aus dem Serail"
@@ -925,10 +925,10 @@
 
  marian_column: "Cột Đức Mẹ"
  marian_column_desc: "$marian_column$ là một tượng đài được người Áo dựng lên để kỷ niệm chiến thắng của họ trước Thụy Điển. Nó được dành riêng cho Đức Mẹ Maria như một biểu tượng cho sự che chở thiêng liêng của Người."
- 
+
  triumphal_arch: "Cổng Khải Hoàn"
  triumphal_arch_desc: "$triumphal_arch$ được xây dựng để kỷ niệm một cuộc hôn nhân hoàng gia và phản ánh uy tín và sự huy hoàng của triều đại chúng ta."
- 
+
  kaiserhymne: "Quốc ca Đế quốc Áo"
  kaiserhymne_desc: "$kaiserhymne$ là một bài quốc ca yêu nước do Joseph Haydn sáng tác nhạc và Lorenz Leopold Haschka viết lời. Bài hát ca ngợi nước Áo và người cai trị của nó, tượng trưng cho sự thống nhất và niềm tự hào dân tộc."
  #Ethiopia
@@ -949,8 +949,8 @@
  kapilesvara_siva_temple_desc: "Được dành riêng cho [ShowGodName('shiva_god')], ngôi đền này là một trong những ngôi đền vĩ đại nhất ở [ShowAreaName('orissa_area')]."
  kanchi_kaveri: "Kanchi Kaveri"
  kanchi_kaveri_desc: "Một bài thơ mô tả Jagannātha như một sức mạnh vô hình, dẫn dắt các vị vua của [ShowAreaName('orissa_area')] đến chiến thắng."
- 
- #Bengal: 
+
+ #Bengal:
  firoz_minar: "Tháp Firoz"
  firoz_minar_desc: "Được xây dựng nhằm thể hiện uy tín của [ShowLocationName('gaur')], $firoz_minar$ là một trong những tòa tháp lớn nhất trong [ShowRegionName('bengal_region')]. Người ta nói rằng phiên bản đầu tiên của nó không đủ lớn, dẫn đến việc kiến trúc sư trưởng bị ném xuống từ trên đó."
  dakhil_darwaza: "Dakhil Darwaza"
@@ -981,7 +981,7 @@
  #Mughals
  taj_mahal: "Taj Mahal"
  taj_mahal_desc: "Là nơi an nghỉ của người ủy nhiệm xây dựng, $taj_mahal$ có lẽ là một trong những lăng mộ tráng lệ nhất từng được xây dựng. Lấy cảm hứng từ Gūr-i Amīr ở Samarkand, nó đã vượt xa mục đích ban đầu là một đài tưởng niệm cho cả Shāh Jahān và vợ ông, khẳng định vị thế của nó như một trong bảy kỳ quan vĩ đại của thế giới."
- 
+
  peacock_throne: "Ngai vàng con công"
  peacock_throne_desc: "Một ngai vàng được trang trí công phu của $MUG_ADJ$ quốc gia, nó là biểu tượng của quyền lực bên trong [ShowRegionName('hindustan_region')]."
  #Morocco
@@ -1017,7 +1017,7 @@
  imamzadeh_hossein_desc: "Một thánh đường Hồi giáo dành riêng cho Imamzadeh Hossein, con trai của Imām 'Alī al-Riḍā."
  ali_qapu_palace: "Ālī Qāpū"
  ali_qapu_palace_desc: "Một cung điện được xây dựng vào năm [ShowRegionName('persia_region')]. Mục đích chính của nó là để mở rộng tầm ảnh hưởng của triều đại đã xây dựng nên nó."
- 
+
  #Knights
  history_of_the_hospitallers: "Lịch sử của Hiệp sĩ Bệnh viện"
  history_of_the_hospitallers_desc: "Biên niên sử quý giá này là một tài liệu toàn diện ghi chép chi tiết về lịch sử, các trận chiến và di sản của Hiệp sĩ Bệnh viện từ khi thành lập đến thời kỳ cai trị của họ ở Malta."
@@ -1027,7 +1027,7 @@
 
  blue_mosque: "Nhà thờ Hồi giáo Xanh"
  blue_mosque_desc: "Một nhà thờ Hồi giáo được trang trí vô cùng cầu kỳ, với những bức tường được sơn màu xanh lam để tạo điểm nhấn nổi bật."
- 
+
  church_of_saint_nicholas: "Nhà thờ Thánh Nicholas"
  church_of_saint_nicholas_desc: "Là một trong những nhà thờ đầu tiên được xây dựng trong quá trình chuyển đổi từ [ShowLocationName('vilnius')] sang [ShowReligionGroupName('christian')], nó vẫn là nơi mà bất kỳ người sùng đạo nào [ShowReligionGroupAdjectiveWithNoTooltip('christian')] cũng sẽ đến để cầu nguyện."
 
@@ -1036,12 +1036,12 @@
 
  tale_of_the_palemonids: "Truyện kể về người Palemonid"
  tale_of_the_palemonids_desc: "Biên niên sử của người Palemonid, giải thích cách họ trốn thoát [ShowLocationName('rome')] trong cuộc xâm lược của Attila người Hun và cách họ đến $LIT$."
- 
+
  simple_words_of_catechism: "Những lời dạy đơn giản trong giáo lý Công giáo"
  simple_words_of_catechism_desc: "Một trong những cuốn sách đầu tiên được viết ở [ShowDialectName('lithuanian_dialect')], nhằm mục đích dạy cho mọi người về các giá trị [ShowReligionAdjective('lutheran')]."
  dynastic_history_of_the_dynasty: "Biên niên sử triều đại"
  dynastic_history_of_the_dynasty_desc: "Những trang vàng của lịch sử tô điểm cho sự trỗi dậy quyền lực của chúng ta. Với sự giàu sang và xa hoa, chúng ta đã vẽ nên một quá khứ tráng lệ, gắn kết chặt chẽ triều đại của chúng ta với quyền lực mà chúng ta đang nắm giữ. Tác phẩm nghệ thuật này là bằng chứng cho thấy tuyên bố của chúng ta là chính đáng và không thể bị tranh chấp bởi bất kỳ kẻ mạo danh nào muốn cướp mất vị trí của chúng ta."
- 
+
  hong_lu_meng: "Hóng Lóu Mèng"
  hong_lu_meng_desc: "Cuốn tiểu thuyết kể về câu chuyện của Jiǎ Bǎoyù, một hóa thân của viên ngọc bích từ Thiên Đường, người tìm kiếm trải nghiệm cuộc sống con người. Tác phẩm cung cấp chi tiết về hai gia tộc của gia tộc Jiǎ hư cấu, hầu hết các thành viên dần biến mất do tranh chấp gia tộc, chính trị hoặc cái chết."
 
@@ -1051,13 +1051,13 @@
  kinkaku_ji: "Kinkaku-ji"
  kinkaku_ji_desc: "Được phủ vàng để tượng trưng cho sự thanh tẩy những điều tiêu cực, Kinkaku-Ji vừa là biểu tượng tâm linh vừa là biểu tượng uy tín của kiến trúc $ASK_ADJ$."
  jinno_shotoki_chronicle: "Jinnō Shōtōki"
- jinno_shotoki_chronicle_desc: "Một biên niên sử chi tiết ghi lại triều đại của tất cả các Hoàng đế từ Thời đại Thần thoại cho đến khi kết thúc, cùng với mô tả ngắn gọn về triều đại của họ."
+ jinno_shotoki_chronicle_desc: "Một biên niên sử chi tiết ghi lại triều đại của tất cả các Hoàng đế từ Thời đại Thần thoại cho đến khi kết thúc, cùng với mô tả ngắn gọn về triều đại của họ.[ShowDynastyName('yamato_dynasty')]"
  shokoku_ji: "Shōkoku-ji"
  shokoku_ji_desc: "Một ngôi đền lớn được xây dựng bên trong [ShowLocationName('kyoto')] để phục vụ cả nhu cầu tâm linh và cung đình cho các bữa tiệc $ASK_ADJ$."
  catfish_with_a_gourd: "Bắt cá trê bằng quả bầu"
  catfish_with_a_gourd_desc: "Một trong những bức tranh mực suiboku đầu tiên #italic #!, $catfish_with_a_gourd$ đóng vai trò là ví dụ về sự phát triển của tranh mực trong suốt [ShowRegionNameWithNoTooltip('japan_region')]."
  reading_in_a_bamboo_grove: "Đọc sách trong rừng tre"
- reading_in_a_bamboo_grove_desc: "Một bức tranh mực suiboku #italic thời kỳ đầu khác. $reading_in_a_bamboo_grove$ minh họa sự phát triển của tranh mực trong suốt cuộc đời của [GetCharacter('tensho_shubun').GetName]."
+ reading_in_a_bamboo_grove_desc: "Một bức tranh mực suiboku #italic thời kỳ đầu khác. $reading_in_a_bamboo_grove$ minh họa sự phát triển của tranh mực trong suốt cuộc đời của [GetCharacter('tensho_shubun').GetName].#!"
  jap_winter_landscape: "Cảnh quan mùa đông"
  jap_winter_landscape_desc: "Được vẽ bởi [GetCharacter('sesshu_toyo').GetName], $jap_winter_landscape$ thể hiện sự kết hợp giữa phong cách mực của [ShowCultureGroupName('japanese_group')] và [ShowCultureGroupName('chinese_group')]."
 
@@ -1068,7 +1068,7 @@
  the_tragedy_of_hiawatha_desc: "Xuất thân là một người hoang dã, Hiawatha đã thay đổi hoàn toàn, dấn thân vào cuộc hành trình truyền bá những lời dạy của Đại Luật Hòa Bình. Mặc dù không thành công, những nỗ lực của Hiawatha đã có ảnh hưởng quan trọng trong việc thống nhất Liên minh [ShowCultureGroupName('haudenosaunee_group')]."
  the_cleansing_of_tadodaho: "Cuộc thanh tẩy Tadodaho"
  the_cleansing_of_tadodaho_desc: "Mặc dù là một bạo chúa, Tadodaho cuối cùng đã được 'thanh tẩy' khỏi cái ác và trở thành mảnh ghép cuối cùng trong việc thống nhất người dân [ShowCultureGroupName('haudenosaunee_group')], giữ vai trò là một thủ lĩnh chính."
- 
+
  #Prussia
  humboldts_cosmos: "Vũ trụ"
  humboldts_cosmos_desc: "$humboldts_cosmos$ là một kiệt tác nhiều tập trình bày một tầm nhìn thống nhất về thế giới tự nhiên, kết hợp quan sát khoa học chi tiết với suy tư triết học. Mục đích của nó là chứng minh sự liên kết giữa tất cả các hiện tượng vật lý."
@@ -1127,7 +1127,7 @@
 
  codex_manesse: "#italic Bộ luật Manesse#!"
  codex_manesse_desc: "Bản thảo này chứa một số tác phẩm nổi tiếng nhất của #italic Minnesang#! bằng phương ngữ $central_german_dialect$. Các bài hát được tập hợp lại kèm theo những hình minh họa tuyệt đẹp, không chỉ về các thành viên quan trọng của giới quý tộc Đức thời trung cổ, như các thành viên của triều đại Hohenstaufen, mà còn về chính các nhà thơ đã sáng tác ra những bài hát đó."
- 
+
  sistine_chapel: "Nhà nguyện Sistine"
  sistine_chapel_desc: "Ban đầu được biết đến với tên gọi #italic Capella Magna#!, 'Nhà nguyện Lớn', $sistine_chapel$ là nhà nguyện chính của Tòa án Giáo hoàng. Nơi đây trở thành địa điểm tổ chức Mật nghị Hồng y, nội thất của nó dần phát triển thành một trong những không gian nghệ thuật phi thường nhất từng được tạo ra. Vào đầu những năm 1500, Michelangelo đã biến đổi trần nhà với những cảnh tượng kịch tính từ Kinh thánh, lấp đầy nó bằng những hình tượng mạnh mẽ, biểu cảm đã thay đổi tiến trình nghệ thuật phương Tây, và sau đó trở lại để vẽ bức tranh Phán xét Cuối cùng đầy ấn tượng phía sau bàn thờ."
 
@@ -1145,6 +1145,6 @@
 
  carta_monastery: "Tu viện Cârța"
  carta_monastery_desc: "Được thành lập vào thế kỷ 13 như một tu viện dòng Xitô ở phía nam dãy núi Carpathia thuộc Transylvania, tu viện được xây dựng dưới sự bảo trợ của vương triều Hungary và được định cư bởi các nhà sư theo lý tưởng khắc khổ của dòng tu Áo Trắng. Nhà thờ của tu viện, được xây dựng theo phong cách chuyển tiếp từ La Mã sang Gothic, có mặt tiền cao, mái vòm nhọn và trần vòm có gân. Việc xây dựng nhà thờ vừa giới thiệu vừa góp phần phát triển nghệ thuật Gothic Pháp trong khu vực. Khu phức hợp bao gồm các tòa nhà tu viện được bố trí xung quanh một hành lang, phản ánh sự nhấn mạnh của dòng Xitô vào sự giản dị, lao động chân tay và chiêm nghiệm."
- 
+
  gospels_of_tsar_ivan_alexander: "Phúc Âm của Sa hoàng Ivan Alexander"
  gospels_of_tsar_ivan_alexander_desc: "Sách Phúc Âm của Sa hoàng Ivan Alexander là một cuốn sách được minh họa công phu, thể hiện tham vọng văn hóa và lòng sùng đạo của thời kỳ hoàng kim thứ hai của Bulgaria."

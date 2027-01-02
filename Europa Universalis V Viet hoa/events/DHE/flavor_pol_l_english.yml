@@ -1,10 +1,10 @@
-﻿l_english: 
+﻿l_english:
  flavor_pol.1.title: "Hải quân Khối Thịnh vượng chung"
  flavor_pol.1.entry: "$flavor_pol.1.title$"
  flavor_pol.1.desc: "Các cuộc giao tranh của chúng ta với các đối thủ và kẻ thù trên khắp [ShowContinentName('europe')] đã dẫn đến một yêu cầu mới. Để duy trì chủ quyền và chống lại những kẻ tìm cách thống trị người dân của chúng ta, đề xuất đã được đệ trình nhằm thành lập một lực lượng hải quân mới dưới sự chỉ huy của [ROOT.GetCountry.GetAdjective]. Khi chúng ta ủy thác các chi tiết cụ thể của vấn đề này, rõ ràng là những người ủng hộ từ phía [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] có ảnh hưởng dường như không muốn ủng hộ ý tưởng này vì chi phí phát sinh từ một dự án như vậy. May mắn thay, một thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] tên là [target_character.GetName] đã đứng ra giúp chúng ta tài trợ cho nỗ lực này."
  flavor_pol.1.a: "Đề xuất này có lý."
  flavor_pol.1.b: "Đây không phải là ưu tiên!"
- 
+
  flavor_pol.2.title: "Cột [ROOT.GetCountry.GetGovernment.GetPreviousRuler.GetShortNameWithNoTooltip]"
  flavor_pol.2.entry: "$flavor_pol.2.title$"
  flavor_pol.2.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng tôi đã ra lệnh xây dựng một cột tượng đài ở thành phố [ShowLocationName('warsaw')] để tôn vinh sự vĩ đại của người tiền nhiệm [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] [ROOT.GetCountry.GetGovernment.GetPreviousRuler.GetName].\n\nChúng tôi đã tìm thấy hai nghệ sĩ [ShowCultureGroupName('italian_group')] nổi tiếng, kiến trúc sư [constant_tencalla_scope.GetName] và nhà điêu khắc [clement_molli_scope.GetName], những người có thể là những người phù hợp nhất cho nhiệm vụ này."
@@ -12,7 +12,7 @@
  flavor_pol.2.a: "Hãy thuê người và xây dựng nó."
  flavor_pol.2.b: "Nghĩ lại thì, không cần phải kỷ niệm [ROOT.GetCountry.GetGovernment.GetPreviousRuler.GetShortNameWithNoTooltip]."
  flavor_pol.2.b.entry: "Nghĩ lại thì, không cần thiết phải tưởng niệm ông ấy."
- 
+
  flavor_pol.3.title: "Merkuriusz Polski Ordynaryjny"
  flavor_pol.3.entry: "$flavor_pol.3.title$"
  flavor_pol.3.desc: "Với sự lan rộng của các ấn phẩm thường kỳ được gọi là báo chí trên khắp châu Âu, đã đến lúc [ROOT.GetCountry.GetLongName] phải tự in báo của riêng mình.\n\nThư ký hoàng gia kiêm nhà ngoại giao [hieronymus_pinocci_scope.GetName] có thể là người tốt nhất để phụ trách việc này và làm cho nó nổi tiếng, uy tín và được lòng dân. Việc kết hợp khả năng của [hieronymus_pinocci_scope.GetNameWithNoTooltip] với sự chứng thực chính thức từ [ROOT.GetCountry.GetGovernment.GetRuler.GetName] sẽ đảm bảo sự thành công của tờ báo mới trên khắp [ROOT.GetCountry.GetNameWithNoTooltip]."
@@ -22,7 +22,7 @@
  flavor_pol.3.c: "Chúng ta cần [hieronymus_pinocci_scope.GetNameWithNoTooltip] tại Tòa án."
  flavor_pol.3.c.entry: "Chúng ta cần $name_hieronymus$ Pinocci tại Tòa án."
  flavor_pol.3.d: "Cấm nó đi."
- 
+
  flavor_pol.4.title: "Đại học Vilnius"
  flavor_pol.4.entry: "$flavor_pol.4.title$"
  flavor_pol.4.desc: "[ShowCultureGroupName('lithuanian_group')] [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] người dân [ROOT.GetCountry.GetFlavorRank] của chúng tôi đã mệt mỏi với tình trạng đáng buồn của giáo dục đại học hiện có ở các thành phố chính của họ, và đã yêu cầu Dòng Tên thành lập một [ShowBuildingTypeName('university')] mới ở [ShowLocationName('vilnius')] hoặc [ShowLocationName('kaunas')].\n\nĐây là một cơ hội tuyệt vời để chúng ta hành động và gây ảnh hưởng đến khu vực. Chúng ta có thể gửi thư cho giám mục của [ShowLocationNameWithNoTooltip('vilnius')] và thuyết phục ông ấy nhìn nhận vấn đề này giống như chúng ta."
@@ -31,13 +31,13 @@
  flavor_pol.4.b: "Chặn dòng Tên và tài trợ cho trường đại học ở [ShowLocationNameWithNoTooltip('vilnius')]."
  flavor_pol.4.c: "Chặn dòng Tên và tài trợ cho trường đại học ở [ShowLocationNameWithNoTooltip('kaunas')]."
  flavor_pol.4.d: "Hãy dừng dự án này và chấm dứt ảnh hưởng của dòng Tên."
- 
+
  flavor_pol.5.title: "Jan Brozek"
  flavor_pol.5.desc: "[john_brozek_scope.GetName] Hiệu trưởng Học viện Kraków, một nhà bác học thực thụ và nhà khoa học nổi tiếng, đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetPreviousRuler.GetName]. Nghiên cứu đáng kinh ngạc và sự bảo vệ Nicolaus Copernicus của ông đã khiến ông rất nổi tiếng trong giới học thuật.\n\n Nếu chúng ta mời ông tham gia nội các của mình, [ROOT.GetCountry.GetFlavorRank] có thể được hưởng lợi rất nhiều từ khả năng của ông."
  flavor_pol.5.historical_info: "Jan Brozek là một nhà toán học, thiên văn học, bác sĩ, nhà thơ, nhà văn, nhạc sĩ người Ba Lan và là hiệu trưởng của Học viện Kraków. Ông nghiên cứu về lý thuyết số và hình học, giải quyết vấn đề tại sao ong tạo ra tổ ong hình lục giác bằng cách chứng minh rằng hình lục giác là một cách hiệu quả để sử dụng sáp và lưu trữ mật ong. Brozek là người đóng góp cho các lý thuyết của Nicolaus Copernicus, một người ủng hộ nhiệt thành và là một trong những người có khả năng viết tiểu sử về Copernicus. Trường Collegium Broscianum tại Đại học Jagiellonian được đặt theo tên của Brozek."
  flavor_pol.5.a: "Hãy thuê anh ấy làm cố vấn."
  flavor_pol.5.b: "Hãy phớt lờ hắn đi."
- 
+
  flavor_pol.6.title: "Chú rể của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_pol.6.desc: "Do nhiều bất hạnh mà [ROOT.GetCountry.GetLongName] phải đối mặt trong những thập kỷ gần đây, cuối cùng một [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã lên ngôi, [new_ruler.GetName]. Vấn đề về người chồng tương lai của bà có tầm quan trọng then chốt và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] sẽ chỉ cho phép bà kết hôn với một ứng cử viên được họ chấp thuận.\n\nMột khi chú rể được bầu chọn, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] đang thúc giục việc đưa thủ tục này vào luật, để họ tiếp tục lựa chọn người cai trị tiếp theo của mình."
  flavor_pol.6.a: "Kết hôn với [lithuania_groom_country.GetNameWithNoTooltip]."
@@ -56,7 +56,7 @@
  flavor_pol.7.desc: "Do nhiều bất hạnh mà [GetCountry('POL').GetLongName] phải đối mặt trong những thập kỷ gần đây, cuối cùng [GetCountry('POL').GetGovernment.GetRulerTitle] đã lên ngôi, [pol_queen_scope.GetName]. Việc bà ấy chưa kết hôn là một cơ hội tuyệt vời cho chúng ta, vì các nhà ngoại giao của chúng ta đã có thể sắp xếp cuộc hôn nhân của bà ấy với [new_ruler.GetName], tạo nên một liên minh vững chắc giữa [ROOT.GetCountry.GetName] và ngai vàng [GetCountry('POL').GetAdjectiveWithNoTooltip]."
  flavor_pol.7.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_pol.7.a.entry: "$common_string_brilliant$"
- 
+
  flavor_pol.8.title: "Quy chế của Piotrków"
  flavor_pol.8.entry: "$flavor_pol.8.title$"
  flavor_pol.8.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã kiến nghị pháp điển hóa các đặc quyền của họ, viện dẫn sự cần thiết phải duy trì trật tự xã hội và bảo vệ [ROOT.GetCountry.GetFlavorRank]. [ShowEstatePrivilegeName('statutes_of_piotrkow')] sẽ hạn chế quyền lực của dân làng và ràng buộc [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] với đất đai, cấm họ rời đi mà không có sự đồng ý của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]. Một bộ luật như vậy chắc chắn sẽ củng cố ảnh hưởng ngày càng tăng của họ, và có thể mở đường cho việc làm xói mòn hơn nữa quyền lực trung ương mà chúng ta còn lại."
@@ -87,7 +87,7 @@
  flavor_pol.11.historical_info: "Năm 1572, triều đại Jagiellon chấm dứt và một vị vua mới được bầu chọn. Tên ông là Henri d'Anjou. Sau khi đắc cử, ông buộc phải ký vào điều khoản sau này được gọi là Hiến chương Henrician, quy định rằng Ba Lan từ đó trở đi là một chế độ quân chủ bầu cử. Ông cũng ký kết #italic Pacta Conventa#!, một hợp đồng chính thức giữa nhà vua được bầu và Sejm (Quốc hội). Trên thực tế, nhà vua mất hết quyền lực đối với đất nước mình. Ông không có quyền lực đối với các quan chức chính phủ và chỉ có một đội quân Hoàng gia gồm 3000 người. Để có được bất cứ điều gì thêm, ông phải cầu xin sự cho phép của Sejm. Vào thời điểm này, Ba Lan thực sự không còn là một chế độ quân chủ nữa, vì nhà vua chỉ là một nhân vật bù nhìn, mà thay vào đó là một nền Cộng hòa Quý tộc thực sự."
  flavor_pol.11.a: "Chúng tôi xin thề."
  flavor_pol.11.b: "Mọi chuyện kết thúc tại đây! Hãy cầm vũ khí lên!"
- 
+
  flavor_pol.12.title: "Cải cách quân đội năm [new_ruler_scope.GetShortNameWithNoTooltip]"
  flavor_pol.12.desc: "Vị lãnh đạo mới của chúng ta [new_ruler_scope.GetName] rất giỏi về quân sự và sau khi lên nắm quyền đã tập trung vào việc hiện đại hóa và hồi sinh lực lượng vũ trang trì trệ của chúng ta.\n\nChúng ta có thể kêu gọi [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và cải tổ lực lượng liên hợp của chúng ta, hoặc làm suy yếu ảnh hưởng của họ bằng một lực lượng mới, tập trung và hiện đại."
  flavor_pol.12.historical_info: "Khi John Sobieski lên ngôi vua năm 1674, ông đã là một nhà lãnh đạo quân sự lừng lẫy và nổi tiếng. Trên thực tế, ông bắt đầu sự nghiệp với tư cách là một vị tướng và kết thúc với tư cách là một vị vua. Cuộc cải cách quân đội Ba Lan của ông đã bắt đầu từ rất lâu trước khi ông lên ngôi, nhưng chính dưới sự lãnh đạo của ông mà những ảnh hưởng mạnh mẽ của cuộc cải cách đã để lại dấu ấn lâu dài trong lịch sử. Quân đội Ba Lan mới đã cứu Vienna khỏi sự tấn công của quân Ottoman và ngăn chặn vĩnh viễn bước tiến của họ. Tuy nhiên, về lâu dài, điều này lại giúp ích cho Áo nhiều hơn là cho Ba Lan."
@@ -101,7 +101,7 @@
  flavor_pol.14.historical_info: "Được thành lập vào năm 1565 dưới sự bảo trợ của Hồng y Stanislaus Hosius, Collegium Hosianum trở thành một trong những tổ chức Dòng Tên có ảnh hưởng nhất trong Liên bang Ba Lan-Litva. Tọa lạc tại thành phố Braunsberg, nơi đây đóng vai trò là trung tâm học thuật Công giáo và là thành trì chiến lược của Phong trào Phản Cải cách ở Bắc Âu. Trường cung cấp chương trình giáo dục về nhân văn, triết học và thần học, thu hút sinh viên từ khắp Liên bang và cả ngoài nước. Chương trình giảng dạy và kỷ luật của trường phản ánh những lý tưởng sư phạm nghiêm ngặt của Dòng Tên, định hình nên nhiều thế hệ giáo sĩ và trí thức, những người sau này sẽ bảo vệ giáo lý Công giáo trong thời kỳ biến động tôn giáo sâu sắc."
  flavor_pol.14.a: "Chỉ có điều tốt đẹp mới có thể đến từ một hành động như vậy."
  flavor_pol.14.b: "Chúng ta không thể cho phép ảnh hưởng của dòng Tên lan vào lãnh thổ của mình."
- 
+
  flavor_pol.15.title: "Một [ROOT.GetCountry.GetCulture.GetLanguage.GetNameWithNoTooltip] Kinh Thánh"
  flavor_pol.15.entry: "$flavor_pol.15.title$"
  flavor_pol.15.desc: "Một nhóm các học giả [ShowReligionAdjective('calvinist')] đã hoàn thành bản dịch Kinh Thánh sang [ROOT.GetCountry.GetCulture.GetLanguage.GetName], do đó tạo ra [target_art.GetName]. Các học giả đã làm việc dựa trên những nguồn gốc nguyên bản nhất được biết đến và không còn nghi ngờ gì nữa, đây là một tác phẩm xuất sắc. Tuy nhiên, viễn cảnh về việc người dân [ShowCultureGroupName('polish_group')] có thể tiếp cận [ShowReligionAdjectiveWithNoTooltip('calvinist')] với nhiều ý tưởng hơn nữa lại là một ý tưởng đáng sợ. [ShowReligionNameWithNoTooltip('calvinist')] đã nắm giữ quyền lực của nó đối với một số người [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] trong chúng ta, đe dọa phá vỡ hiện trạng yên bình của đức tin chúng ta."
@@ -109,13 +109,13 @@
  10_percent_of_pops_in_target_area_become_calvinist_tt: "Khoảng #Y 7%#! trong số [pops|e] của chúng tôi ở [target_area.GetName] sẽ đón nhận [ShowReligionName('calvinist')]"
  flavor_pol.15.b: "Cuốn sách này phải bị đốt đi!"
  flavor_pol.15.a: "Hấp dẫn..."
-  
+
  flavor_pol.16.title: "Chế độ quân chủ tuyển cử ở Ba Lan"
  flavor_pol.16.entry: "$flavor_pol.16.title$"
  flavor_pol.16.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], tự tin vào đặc quyền của mình, đã bắt đầu viện dẫn lại những tuyên bố cổ xưa của họ. Dựa vào tiền lệ lịch sử, ngày càng nhiều người trong số [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] khẳng định quyền bất khả xâm phạm của họ trong việc lựa chọn người kế vị [ROOT.GetCountry.GetFlavorRank]. Và mặc dù chúng ta muốn phản đối những tuyên bố vô lý như vậy, chúng ta không thể không nhận thấy quyền lực ngày càng tăng của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] trên cơ sở suy yếu của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Thật không may, dù muốn hay không, chúng ta sẽ phải bày tỏ sự tin tưởng vào họ trong việc bầu chọn các vị vua tương lai."
  flavor_pol.16.historical_info: "Với vô số đặc quyền trong thế kỷ 14 và 15, quyền bầu chọn người cai trị Ba Lan đã được mở rộng cho giới quý tộc Ba Lan. Ban đầu, các người thừa kế của triều đại Jagiellonian không bị tranh chấp quyền kế vị, và do đó các cuộc bầu cử chỉ là hình thức. Điều đó đã thay đổi với sự kết thúc của triều đại Jagiellonian, dẫn đến cuộc bầu cử đầu tiên mà giới quý tộc (Szlachta) phải lựa chọn từ nhiều quý tộc nước ngoài. Các cuộc bầu cử hoàng gia thực sự bắt đầu vào năm 1573 với cuộc bầu cử Henry của Valois và các vị vua kế tiếp sẽ được bầu chọn từ các ứng cử viên nước ngoài cho đến khi kết thúc Liên bang Ba Lan-Litva vào thế kỷ 18."
  flavor_pol.16.a: "Chúng ta sẽ tin tưởng vào Quốc hội!"
- 
+
  flavor_pol.17.title: "Cuộc xung đột lớn ở phía Bắc"
  flavor_pol.17.entry: "$flavor_pol.17.title$"
  flavor_pol.17.desc: "Kẻ thù của chúng ta ở [target_country.GetName] đã không ngừng mở rộng phạm vi ảnh hưởng, tiến sát hơn nữa đến biên giới của chúng ta. Sự hiện diện ngày càng tăng của chúng ở [ShowAreaName('baltic_area')] không chỉ đe dọa lợi ích chiến lược của chúng ta mà còn cả an ninh của [ROOT.GetCountry.GetFlavorRank]. Nếu chúng ta thụ động, chiến tranh có thể ập đến khi chúng ta không chuẩn bị sẵn sàng, tàn phá khắp vùng đất trọng điểm của chúng ta. Thay vì chờ đợi chúng tấn công, chúng ta phải chủ động! Tập hợp lực lượng, vượt biên giới vào lãnh thổ của chúng và nhắc nhở chúng rằng người dân của chúng ta không khuất phục trước tham vọng phương Bắc."
@@ -123,7 +123,7 @@
  opinion_polish_aggressions: "Sự xâm lược của Ba Lan"
  flavor_pol.17.b: "Mọi thứ vẫn chưa hoàn thiện..."
  flavor_pol.17.historical_info: "Năm 1697, Charles XII, khi đó 15 tuổi, lên ngôi vua Thụy Điển. Nhận thấy cơ hội, Sa hoàng Nga Peter I đã liên minh với Đan Mạch và Ba Lan-Saxony vào năm 1699. Tuy nhiên, với sự hỗ trợ hải quân của Anh và Hà Lan, Charles XII đổ bộ lên Zealand và nhanh chóng đánh bại quân Đan Mạch, sau đó tiến đến Estland, nơi quân Thụy Điển của ông, dù ít hơn nhiều về số lượng (1 chọi 5), đã giành chiến thắng áp đảo trước quân Nga. Thay vì tiêu diệt hoàn toàn quân Nga, Charles tiến quân chống lại August II của Ba Lan-Saxony và đánh đuổi ông ta khỏi Ba Lan vào năm 1704 (đưa Stanisław Leszczyński thân Thụy Điển lên làm vua), sau đó chinh phục Saxony vào năm 1706. Trong khi quân Nga bắt đầu xây dựng St Petersburg (1703) và tái thiết quân đội, họ cũng chiếm đóng một phần Estland (1704-1706). Charles sau đó quyết định hành quân đến Moscow qua Ukraina, nơi quân Cossack dưới sự lãnh đạo của Ivan Mazepa lại nổi dậy (1708). Mùa đông khắc nghiệt và các cuộc đột kích của Nga đã tàn phá quân đội của ông và cuối cùng ông bị đánh bại trong trận Poltava năm 1709. Vị vua bị thương đã trốn sang Đế quốc Ottoman. Quân Nga bị Ottoman bao vây trên sông Prut, nhưng Peter đã thành công trong việc hối lộ để có được đường đi an toàn đổi lấy Azov. Trong khi Charles vẫn bị lưu đày ở Thổ Nhĩ Kỳ, quân đội Nga, Đan Mạch, Hanover và thậm chí cả Phổ đã chiếm giữ hầu hết lãnh thổ Thụy Điển xung quanh biển Baltic. Sau khi thoát khỏi sự giam cầm của Thổ Nhĩ Kỳ, Charles bị giết năm 1718 trước pháo đài Frederickshald của Na Uy. Trong các hiệp ước hòa bình sau đó, Thụy Điển đã mất hầu hết đế chế Baltic của mình."
- 
+
  flavor_pol.18.title: "[GetCountry('TUR').GetAdjectiveWithNoTooltip] Căng thẳng"
  flavor_pol.18.entry: "$TUR_ADJ$ Căng thẳng"
  flavor_pol.18.desc: "Xu hướng bành trướng của [GetCountry('TUR').GetName] đã dẫn đến một làn sóng tình nguyện viên mới gia nhập các trung đoàn của chúng ta, để bảo vệ đức tin [ShowReligionGroupAdjective('christian')] của họ trước sự tiến công của những kẻ ngoại đạo."
@@ -132,37 +132,37 @@
 
  pol_stag_maybe_more: "Có thể sẽ có thêm cơ hội khác sau này."
 
- flavor_pol.19.title: "Chấm dứt tình trạng trì trệ"
- flavor_pol.19.entry: "$flavor_pol.19.title$"
- flavor_pol.19.desc: "Việc chúng ta hiện đang chia sẻ quyền lực với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của [ROOT.GetCountry.GetName] là một truyền thống lâu đời trong chính quyền của chúng ta. Một số cố vấn của chúng ta khuyên chúng ta nên nỗ lực đảo ngược tình trạng này để có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] của chúng ta, trong khi những người khác lại muốn duy trì hiện trạng."
+ flavor_pol.19.title: "Chấm dứt tình trạng trì trệ[ROOT.GetCountry.GetGovernment.GetRulerTitle]"
+ flavor_pol.19.entry: ""
+ flavor_pol.19.desc: "Việc chúng ta hiện đang chia sẻ quyền lực với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của  là một truyền thống lâu đời trong chính quyền của chúng ta. Một số cố vấn của chúng ta khuyên chúng ta nên nỗ lực đảo ngược tình trạng này để có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] của chúng ta, trong khi những người khác lại muốn duy trì hiện trạng.[target_character.GetName][ROOT.GetCountry.GetCapital.GetName][ROOT.GetCountry.GetReligion.GetAdjective][ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]\n\n"
  flavor_pol.19.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
  flavor_pol.19.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.19.historical_info: "Khi John Sobieski lên ngôi vua Ba Lan và tạo dựng danh tiếng là người cứu tinh của Vienna trong cuộc vây hãm thành phố bởi quân Ottoman năm 1683, ông cũng nhận được sự ủng hộ khá hiếm hoi từ Quốc hội Ba Lan. Tuy nhiên, sự ủng hộ này không dẫn đến sự thay đổi quyền lực giữa giới quý tộc Ba Lan và nhà vua."
 
- 
- flavor_pol.20.title: "Chấm dứt tình trạng trì trệ"
- flavor_pol.20.entry: "$flavor_pol.20.title$"
- flavor_pol.20.desc: "$flavor_pol.19.desc$"
- flavor_pol.20.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
- flavor_pol.20.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
+
+ flavor_pol.20.title: "Chấm dứt tình trạng trì trệ[ROOT.GetCountry.GetGovernment.GetRulerTitle]"
+ flavor_pol.20.entry: ""
+ flavor_pol.20.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle][ROOT.GetCountry.GetGovernment.GetParliament.GetName][ShowEstatePrivilegeName('liberum_veto')][ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')][ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')][ROOT.GetCountry.GetFlavorRank]\n\n"
+ flavor_pol.20.a: "Không, việc thay đổi tình hình sẽ rất khó khăn.[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
+ flavor_pol.20.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này.[ROOT.GetCountry.GetFlavorRank]"
  flavor_pol.20.historical_info: "Khi Augustus II lên ngôi vua Ba Lan năm 1697, ông đến Ba Lan với tham vọng lớn lao về một nhà nước tập trung và thống nhất giữa quê hương Sachsen của ông và Ba Lan. Tuy nhiên, những mục tiêu này đã thất bại do xung đột kéo dài và sự kháng cự của Quốc hội Ba Lan."
 
- 
- flavor_pol.21.title: "Chấm dứt tình trạng trì trệ"
- flavor_pol.21.entry: "$flavor_pol.21.title$"
- flavor_pol.21.desc: "$flavor_pol.19.desc$"
+
+ flavor_pol.21.title: "Chấm dứt tình trạng trì trệ[ROOT.GetCountry.GetGovernment.GetRulerTitle]"
+ flavor_pol.21.entry: ""
+ flavor_pol.21.desc: "[target_character.GetName][ShowInstitutionName('enlightenment')][target_character.GetHerHis|U][ShowEstatePrivilegeName('liberum_veto')][ShowEstatePrivilegeName('nieszawa_privileges')][ROOT.GetCountry.GetLongName][ROOT.GetCountry.GetAdjective]\n\n"
  flavor_pol.21.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
  flavor_pol.21.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.21.historical_info: "Sau khi Stanisław August Poniatowski lên ngôi vua Ba Lan năm 1764, ông đã khởi xướng một làn sóng cải cách hiến pháp, bao gồm cả kế hoạch bãi bỏ các đặc quyền cũ của giới quý tộc. Tuy nhiên, những kế hoạch này đã thất bại do sự can thiệp của Phổ và Nga, những nước đe dọa chiến tranh."
- 
+
  flavor_pol.22.title: "Chấm dứt tình trạng trì trệ"
  flavor_pol.22.entry: "$flavor_pol.22.title$"
- flavor_pol.22.desc: "$flavor_pol.19.desc$"
- flavor_pol.22.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
- flavor_pol.22.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
+ flavor_pol.22.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle][ROOT.GetCountry.GetGovernment.GetParliament.GetName][ROOT.GetCountry.GetName][ShowEstatePrivilegeName('liberum_veto')][ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')][ROOT.GetCountry.GetNameWithNoTooltip]\n\n"
+ flavor_pol.22.a: "Không, việc thay đổi tình hình sẽ rất khó khăn.[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')][ROOT.GetCountry.GetFlavorRank]"
+ flavor_pol.22.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này.[ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_pol.22.historical_info: "Năm 1787, Stanislaus Poniatowski thực hiện nỗ lực thứ hai nhằm cải cách nhà nước Ba Lan, tiếp cận Nga để tìm kiếm liên minh đổi lấy sự hỗ trợ thành lập quân đội Ba Lan. Lời đề nghị này đã bị Catherine Đại đế từ chối và dẫn đến việc Ba Lan bị chia cắt sau đó."
 
- flavor_pol.23.title: "[ROOT.GetCountry.GetGovernment.GetParliament.GetNameWithNoTooltip] tuân thủ các chính sách của chúng tôi"
+ flavor_pol.23.title: " tuân thủ các chính sách của chúng tôi[ROOT.GetCountry.GetGovernment.GetParliament.GetName]"
  flavor_pol.23.desc: "Rất may, các chính sách của tiểu bang chúng ta đã được lắng nghe một cách cởi mở tại [ROOT.GetCountry.GetGovernment.GetParliament.GetName], nơi đã quyết định ủng hộ những nỗ lực của chúng ta trong phiên họp hiện tại."
  flavor_pol.23.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_pol.23.a.entry: "$common_string_brilliant$"
@@ -180,7 +180,7 @@
  flavor_pol.25.desc: "Ít quốc gia nào có vinh dự được là nơi đặt trụ sở của các cơ sở giáo dục tiên tiến như chúng ta. Với việc xây dựng một [ShowBuildingTypeName('university')] vĩ đại ở [target_location.GetName], chúng ta đã đạt đến một tầm cao mới về sự huy hoàng, trở thành tiên phong cho tư tưởng Phục Hưng. Các nhà tài trợ chính của cơ sở này gần đây đã tiếp cận [target_character.GetName] vĩ đại của chúng ta để yêu cầu sự bảo trợ chính thức và đầy đủ của gia đình hoàng gia [ROOT.GetCountry.GetAdjectiveWithNoTooltip] và sự hỗ trợ của Giáo hội [ROOT.GetCountry.GetReligion.GetAdjective]."
  flavor_pol.25.a: "Một tổ chức quý giá đang nằm dưới sự chăm sóc của chúng ta!"
  flavor_pol.25.b: "Nó không cần bất kỳ phương pháp xử lý đặc biệt nào."
- flavor_pol.25.historical_info: "Đại học Krakow, được thành lập năm 1364 bởi Vua Casimir III 'Đại đế' với tên gọi Học viện Krakow, nhanh chóng nổi lên như một ngọn hải đăng của năng lực trí tuệ ở Trung Âu. Tương tự như Đại học Paris, trường cung cấp một nền giáo dục toàn diện bao gồm nghệ thuật tự do, y học, luật và thần học. Được hoàng gia ưu ái và được Giáo hội Công giáo hậu thuẫn, trường phát triển mạnh mẽ, thu hút những nhân vật lỗi lạc từ khắp châu Âu đến học tập. Trong thời kỳ Phục hưng, trường đại học đạt đến đỉnh cao, nở rộ thành một cái nôi của tư tưởng nhân văn, khám phá khoa học và đối thoại xuyên văn hóa. Đó là thời kỳ hoàng kim, nơi những bộ óc như Copernicus, kiến trúc sư của mô hình nhật tâm, và Jan Kochanowski, nhà thơ lỗi lạc của thời đại, đã từng học tập tại đây. Đại học Krakow trở thành một trung tâm nổi tiếng về sự sôi nổi trí tuệ, nuôi dưỡng tinh thần tìm tòi và đổi mới đặc trưng của thời kỳ Phục hưng."
+ flavor_pol.25.historical_info: "Đại học Krakow, được thành lập năm 1364 bởi Vua Casimir III 'Đại đế' với tên gọi Học viện Krakow, nhanh chóng nổi lên như một ngọn hải đăng của năng lực trí tuệ ở Trung Âu. Tương tự như Đại học Paris, trường cung cấp một nền giáo dục toàn diện bao gồm nghệ thuật tự do, y học, luật và thần học. Được hoàng gia ưu ái và được Giáo hội Công giáo hậu thuẫn, trường phát triển mạnh mẽ, thu hút những nhân vật lỗi lạc từ khắp châu Âu đến học tập. Trong thời kỳ Phục hưng, trường đại học đạt đến đỉnh cao, nở rộ thành một cái nôi của tư tưởng nhân văn, khám phá khoa học và đối thoại xuyên văn hóa. Đó là thời kỳ hoàng kim, nơi những bộ óc như Copernicus, kiến trúc sư của mô hình nhật tâm, và Jan Kochanowski, nhà thơ lỗi lạc của thời đại, đã từng học tập tại đây. Đại học Krakow trở thành một trung tâm nổi tiếng về sự sôi nổi trí tuệ, nuôi dưỡng tinh thần tìm tòi và đổi mới đặc trưng của thời kỳ Phục hưng.\n\n"
 
  flavor_pol.26.title: "Thành phố [target_location.GetNameWithNoTooltip]"
  flavor_pol.26.entry: "Thành phố Gdańsk"
@@ -260,7 +260,7 @@
  flavor_pol.36.c: "Hãy làm cho cô ta biến mất."
  target_character_2_vanishes_tt: "[target_character2.GetNameWithNoTooltip] sẽ biến mất không dấu vết..."
  ruler_gains_fertility_tt: "[target_character.GetShortNameWithNoTooltip] sẽ có cơ hội sinh con trai cao hơn"
- 
+
  flavor_pol.37.title: "Các Hội Bắn súng"
  flavor_pol.37.entry: "$flavor_pol.37.title$"
  flavor_pol.37.desc: "Cuộc sống thường đầy rẫy hiểm nguy và những kẻ xâm lược nước ngoài muốn chiếm đoạt vùng đất thịnh vượng của chúng ta. Để theo đuổi nỗ lực phòng thủ quê hương, nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã thành lập một hội bắn súng ở [ShowLocationName('krakow')], nhằm mục đích duy trì sự thịnh vượng và đào tạo một lực lượng dân quân thiện chiến.\n\n Khi lãnh thổ và người dân của chúng ta mở rộng, các thị trấn và thành phố mới tìm cách thành lập các hội bắn súng của riêng họ và do đó, nhiều đại diện của họ đã chính thức yêu cầu sự hỗ trợ chính thức để thành lập các hội như vậy ở mỗi thị trấn và thành phố."
@@ -402,7 +402,7 @@
  flavor_pol.57.b: "Chúng tôi sẽ tìm người khác."
 
  flavor_pol.58.title: "Mờ dần cho [ShowRegionNameWithNoTooltip('italy_region')]"
- flavor_pol.58.entry: "Trào lưu ưa chuộng vùng Italy"
+ flavor_pol.58.entry: "Trào lưu ưa chuộng vùng Italy$flavor_pol.58.title$"
  flavor_pol.58.desc: "Với sự trỗi dậy của [ShowInstitutionName('renaissance')] ở [ShowRegionName('italy_region')], phong trào mới này đã bắt đầu lan rộng khắp lục địa. Nó đã cách mạng hóa nghệ thuật và tư tưởng đồng thời mang đến một làn sóng khám phá khoa học mới, biến trái tim của phong trào - [ShowRegionNameWithNoTooltip('italy_region')] - thành biểu tượng của nền văn hóa cao cấp và xã hội thịnh vượng. Trong trường hợp như vậy, không có gì ngạc nhiên khi với cuộc hôn nhân của [pol_ruler.GetShortName] với [pol_queen.GetShortName], các cận thần của [ROOT.GetCountry.GetGovernment.GetRulerTitle] trở nên say mê với văn hóa [ShowCultureGroupName('italian_group')]. Với xu hướng thời trang như vậy, nhiều truyền thống từ thời Phục Hưng [ShowRegionNameWithNoTooltip('italy_region')] đã được mang đến [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_pol.58.historical_info: "Dưới ảnh hưởng của Bona Sforza, vợ của Sigismund I, văn hóa Ý trở nên thịnh hành ở thủ đô Kraków của Ba Lan. Nhờ đó, các nghệ sĩ nổi tiếng người Ý đã được đưa đến Ba Lan và thời kỳ Phục hưng bắt đầu nở rộ ở nước này."
  flavor_pol.58.a: "Hãy quảng bá trào lưu này!"
@@ -445,11 +445,11 @@
  flavor_pol.1200.title: "[nicholas_copernicus_scope.GetNameWithNoTooltip]"
  flavor_pol.1200.desc: "Sau nhiều năm học tập tại [ShowRegionName('italy_region')], người cháu trai trẻ tuổi của giám mục [ShowLocationName('lidzbark')], [nicholas_copernicus_scope.GetName], đã vào làm thư ký kiêm bác sĩ cho ông. Trong một số phiên họp của [ROOT.GetCountry.GetGovernment.GetParliament.GetName], chàng trai trẻ đã thể hiện mình là một nhà quản lý rất có năng lực và thông minh."
  flavor_pol.1200.a: "Hãy phớt lờ hắn đi."
- flavor_pol.1200.b: "Sự hiện diện của anh ấy là một viên ngọc quý đối với [capital_scope.GetNameWithNoTooltip]."
+ flavor_pol.1200.b: "Sự hiện diện của anh ấy là một viên ngọc quý đối với [capital_scope.GetNameWithNoTooltip].[nicholas_copernicus_scope.GetHerHis|U]"
  flavor_pol.1200.b.entry: "Sự hiện diện của ông ấy là một viên ngọc quý cho thủ đô."
  flavor_pol.1201.title: "$revolution_spheres$"
  flavor_pol.1201.desc: "[nicholas_copernicus_scope.GetName] đã miễn cưỡng xuất bản một luận văn thiên văn gây ngạc nhiên và mang tính tranh luận. Trong đó, [nicholas_copernicus_scope.GetShortNameWithNoTooltip] bảo vệ quan điểm rằng Trái đất không phải là trung tâm của Sự Sáng Tạo mà thay vào đó nó quay quanh Mặt Trời cùng với các hành tinh khác. Ngay cả khi bản chất kỹ thuật của văn bản vẫn được truyền bá đến những nhà thiên văn học và học giả am hiểu nhất, nó đã bắt đầu gây ra những lời chỉ trích là dị giáo, vì các lý thuyết của nó đi ngược lại với các ý tưởng của Ptolemaic phù hợp với Kinh Thánh."
- flavor_pol.1201.historical_info: "Năm 1543, năm ông qua đời, Nicolaus Copernicus đã xuất bản cuốn Về sự quay của các thiên thể. Tác phẩm này #italic lập luận ủng hộ mô hình nhật tâm của vũ trụ trái ngược với quan điểm phổ biến của Ptolemaic về vũ trụ lấy Trái đất làm trung tâm. Tác phẩm này #italic đe dọa tính chân thực theo nghĩa đen của Kinh Thánh cũng như quan điểm địa tâm đã được thiết lập từ lâu về vũ trụ. Copernicus không có cơ sở toán học nào cho lập luận của mình nhưng điều này sẽ được cung cấp bởi các thế hệ nhà thiên văn học và toán học sau này."
+ flavor_pol.1201.historical_info: "Năm 1543, năm ông qua đời, Nicolaus Copernicus đã xuất bản cuốn Về sự quay của các thiên thể. Tác phẩm này #italic lập luận ủng hộ mô hình nhật tâm của vũ trụ trái ngược với quan điểm phổ biến của Ptolemaic về vũ trụ lấy Trái đất làm trung tâm. Tác phẩm này #italic đe dọa tính chân thực theo nghĩa đen của Kinh Thánh cũng như quan điểm địa tâm đã được thiết lập từ lâu về vũ trụ. Copernicus không có cơ sở toán học nào cho lập luận của mình nhưng điều này sẽ được cung cấp bởi các thế hệ nhà thiên văn học và toán học sau này.#!#!"
  flavor_pol.1201.a: "Hãy loại bỏ nó khỏi lưu thông."
  flavor_pol.1201.b: "Hãy tiêu hủy cuốn sách dị giáo đó."
  flavor_pol.1201.c: "Hãy để nó tiếp tục in."
@@ -464,7 +464,7 @@
  flavor_pol.1301.title: "Những khúc ca bi thương của [target_character.GetNameWithNoTooltip]"
  flavor_pol.1301.entry: "Lời than thở"
  flavor_pol.1301.desc: "[target_character.GetName] đã sáng tác một loạt mười chín bài thơ bi thương tuyệt đẹp nhưng cũng đầy đau buồn, dành tặng cho sự mất mát những người thân yêu, điều đã ảnh hưởng rất lớn đến sức khỏe tinh thần của nhà thơ. Chúng tôi thực sự hy vọng rằng danh tiếng của những bài thơ bi thương này sẽ giúp ông tìm thấy sự bình yên nội tâm, bởi vì bi kịch của ông sẽ được biết đến trong nhiều thập kỷ tới."
- flavor_pol.1301.historical_info: "Những bài ca than thở năm 1580 của Kochanowski chắc chắn là một trong những tác phẩm có ảnh hưởng và phổ biến nhất của nhà thơ và của thời kỳ Phục hưng Ba Lan nói chung. Hình thức văn chương tinh tế của những bài thơ này rất nổi bật và chúng đã trở thành một hình mẫu để noi theo trong những thập kỷ sau đó."
+ flavor_pol.1301.historical_info: "Những bài ca than thở năm 1580 của Kochanowski chắc chắn là một trong những tác phẩm có ảnh hưởng và phổ biến nhất của nhà thơ và của thời kỳ Phục hưng Ba Lan nói chung. Hình thức văn chương tinh tế của những bài thơ này rất nổi bật và chúng đã trở thành một hình mẫu để noi theo trong những thập kỷ sau đó.#italic#!"
  flavor_pol.1301.a: "Điều đó vừa đáng buồn vừa đáng kinh ngạc."
 
  flavor_pol.1400.title: "[target_character.GetNameWithNoTooltip]"
@@ -496,7 +496,7 @@
  POL_every_lutheran_calvinist_hussite_pop_displeased_tt: "Mỗi [ShowReligionAdjective('calvinist')] và [ShowReligionAdjective('lutheran')] [pop|e] đều mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]."
 
  flavor_pol.1600.title: "Lời cam kết của [ShowProvinceDefinitionNameWithNoTooltip('szepes_province')]"
- flavor_pol.1600.entry: "Lời cam kết của tỉnh Szepes"
+ flavor_pol.1600.entry: "Lời cam kết của tỉnh Szepes$flavor_pol.1600.title$"
  flavor_pol.1600.desc: "Những chiến công gần đây đã khiến ngân khố của chúng ta cạn kiệt. Không chỉ kho tiền chiến tranh cạn kiệt, mà chúng ta còn đang thâm hụt ngân sách, điều này sẽ sớm khiến chúng ta bất lực trước những kẻ thù giàu có hơn. Trong trường hợp như vậy, chúng ta có thể nhờ đến sự giúp đỡ của bạn bè ở [pol_the_loan_provider.GetLongName]. Với sự hỗ trợ tài chính của họ, chúng ta có thể có thêm tiền mà không cần phải đối phó với các lãnh địa tham quyền lực, luôn háo hức giành thêm quyền lợi bằng sự cho phép 'nhân từ' của họ để ban hành thêm thuế. Một khoản vay từ một người cai trị đồng minh chắc chắn sẽ đáng tin cậy hơn."
  flavor_pol.1600.a: "Chúng tôi sẽ cung cấp [pol_the_loan_provider.GetNameWithNoTooltip] các làng ở [ShowProvinceDefinitionNameWithNoTooltip('szepes_province')]."
  flavor_pol.1600.a.entry: "Chúng tôi sẽ cung cấp $POL$ các làng ở [ShowProvinceDefinitionNameWithNoTooltip('szepes_province')]."

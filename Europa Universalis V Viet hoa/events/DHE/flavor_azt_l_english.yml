@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 #Events
  flavor_azt.70.title: "Kim tự tháp lớn của [ShowLocationNameWithNoTooltip('tenochtitlan')]"
@@ -34,7 +34,7 @@
  flavor_azt.120.desc: "Theo truyền thống, các vấn đề pháp lý ở các quốc gia Trung Mỹ được giao cho các thẩm phán tương ứng của các thành phố trực thuộc. Tuy nhiên, khi quốc gia [ROOT.GetCountry.GetAdjective] phát triển, điều này đã dẫn đến những khác biệt đáng kể trong phạm vi biên giới của nó. Do đó, Nezahualcoyōtl, người lãnh đạo của [ShowLocationName('tetzcoco')], đã tạo ra một bộ luật mới với các quy tắc nghiêm ngặt và hình phạt cụ thể cho từng tội phạm. Kế hoạch là áp dụng những luật mới này trên toàn lãnh thổ [ROOT.GetCountry.GetAdjectiveWithNoTooltip], dẫn đến một hệ thống pháp luật [ROOT.GetCountry.GetAdjectiveWithNoTooltip] thống nhất hơn. \n\n Để đảm bảo rằng các thẩm phán địa phương thực sự sử dụng những luật mới này, một số luật cũng đề cập đến việc trừng phạt các thẩm phán không thực hiện nhiệm vụ của họ theo đúng luật."
  flavor_azt.120.a: "Chúng ta hãy thi hành những luật này ngay lập tức!"
  flavor_azt.120.b: "Tại sao lại phải can thiệp vào những thứ đã hoạt động tốt qua nhiều thế hệ?"
- 
+
  flavor_azt.130.title: "Bệnh tật châu Âu"
  flavor_azt.130.entry: "$flavor_azt.130.title$"
  flavor_azt.130.desc: "Kể từ khi người châu Âu đến, những căn bệnh lạ và chết người đang lây lan nhanh chóng trong dân tộc chúng ta. Khi ngày càng nhiều người mắc bệnh sốt và nổi mụn nước, xã hội chúng ta đang lung lay tận gốc rễ. Phải chăng chúng ta đã gây ra cơn thịnh nộ của thần linh? Mối nguy hiểm nào đang chờ đợi dân tộc chúng ta khi thời kỳ khủng khiếp này bao trùm xã hội?"
@@ -124,4 +124,4 @@
  # has_variable custom tooltips
  variable_tt_not_aztec_coronation_variable: "Lễ đăng quang của người Aztec vẫn chưa diễn ra."
 
-  
+

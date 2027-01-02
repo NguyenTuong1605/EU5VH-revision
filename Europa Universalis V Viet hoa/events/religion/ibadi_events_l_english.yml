@@ -1,6 +1,6 @@
 ﻿l_english:
  shurat: "Šurāh"
- 
+
  ibadi_events.1.title: "$legacy_of_rustamids$"
  ibadi_events.1.desc: "$legacy_of_rustamids_desc$\n\nTiếp bước tinh thần của các Imamate xưa, [target_character.GetName] vừa được tuyên bố là [ShowPolicyName('ibadi_zuhur_imam_policy')] đầu tiên cai trị tại [ShowRegionName('maghreb_region')]. Từ nay những người trung thành sẽ không còn bị ép sống dưới [ShowPolicyNameWithNoTooltip('ibadi_kitman_imam_policy')]."
  ibadi_events.1.a: "Một kỷ nguyên mới đang bắt đầu."

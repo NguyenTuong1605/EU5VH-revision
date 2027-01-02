@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  laws.0001.t: "Nghệ thuật phê bình"
  laws.0001.desc: "Một nghệ sĩ thô lỗ và hoàn toàn đáng ghét tên là [critical_artist.GetName] đã làm hoen ố danh tiếng của đất nước chúng ta bằng cách tạo ra một bài phê bình nghệ thuật gay gắt về [ROOT.GetCountry.GetFlavorRank]!\n\nTrong cái gọi là luận văn có tựa đề #italic [critical_art.GetName]#!, [critical_artist.GetSheHe] tuyên bố không hài lòng với sự quản lý và tình hình đất nước, thốt ra những câu vô nghĩa như \"quân đội bất lực\", \"chính sách kinh tế yếu đuối\" và \"sự suy thoái xã hội\". Xã hội của chúng ta có thể là một xã hội tự do, nhưng việc cho phép một nghệ sĩ nổi tiếng chỉ trích [ROOT.GetCountry.GetFlavorRank] theo cách như vậy chắc chắn sẽ dẫn đến một con dốc trơn trượt của bạo loạn và lang thang!"
  laws.0001.a: "[ROOT.GetCountry.GetFlavorRank] có thể chịu đựng được một chút chỉ trích."
@@ -75,7 +75,7 @@
  art_key_holy_leader_portrait: "Chân dung một vị vua thánh thiện"
 
  laws.0017.t: "Nghệ sĩ di cư"
- laws.0017.desc: "[artist_to_exile.GetName] từ vùng đất [exile_location.GetName] đã đến trước cửa nhà chúng ta, tìm kiếm sự bảo vệ và những lợi ích từ việc chúng ta không có luật kiểm duyệt.\n\n Một nghệ sĩ tài năng khác lại đến đất nước chúng ta, làm giàu thêm cho nền văn hóa của chúng ta mãi mãi! Tuy nhiên, nếu chúng ta ban hành luật kiểm duyệt tôn giáo nghiêm ngặt hơn, [artist_to_exile.GetSheHe] có thể sẽ rời bỏ vùng đất của chúng ta giống như [artist_to_exile.GetSheHe] đã rời bỏ [exile_location.GetNameWithNoTooltip]..."
+ laws.0017.desc: "[artist_to_exile.GetName] từ vùng đất  đã đến trước cửa nhà chúng ta, tìm kiếm sự bảo vệ và những lợi ích từ việc chúng ta không có luật kiểm duyệt.\n\n Một nghệ sĩ tài năng khác lại đến đất nước chúng ta, làm giàu thêm cho nền văn hóa của chúng ta mãi mãi! Tuy nhiên, nếu chúng ta ban hành luật kiểm duyệt tôn giáo nghiêm ngặt hơn, [artist_to_exile.GetSheHe] có thể sẽ rời bỏ vùng đất của chúng ta giống như [artist_to_exile.GetSheHe] đã rời bỏ ...[artist_origin.GetName][artist_origin.GetNameWithNoTooltip]"
  laws.0017.a: "Chào mừng!"
 
  laws.0018.t: "Nghệ thuật ngầm"

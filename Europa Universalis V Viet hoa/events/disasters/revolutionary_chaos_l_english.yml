@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  revolution_side: "Cuộc cách mạng"
  monarchists_side: "Phong trào quân chủ"
  revolutionary_chaos_sided_with_revolution_tt: "#Y Những tác động trên xảy ra vì chúng ta đã đứng về phía $revolution_side$#!\n"
@@ -17,7 +17,7 @@
  revolutionary_chaos.2.b: "Hãy khoan dung với mọi tín ngưỡng."
 
  revolutionary_chaos.3.title: "$serfdom_focus$"
- revolutionary_chaos.3.desc: "Tình trạng bất ổn đang âm ỉ trong xã hội chúng ta do gánh nặng đè nặng lên vai họ. Sự bất mãn của họ đối với chế độ điền trang, thuế cao và tình trạng thiếu lương thực đã dẫn đến một số cuộc nổi dậy nổ ra trên khắp đất nước."
+ revolutionary_chaos.3.desc: "Tình trạng bất ổn đang âm ỉ trong xã hội chúng ta do gánh nặng đè nặng lên vai họ. Sự bất mãn của họ đối với chế độ điền trang, thuế cao và tình trạng thiếu lương thực đã dẫn đến một số cuộc nổi dậy nổ ra trên khắp đất nước.[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]"
  revolutionary_chaos.3.a: "Hạn chế $serfdom_focus$."
  revolutionary_chaos.3.a.tt: "[ShowPopTypeName('peasants')] và [ShowPopTypeName('laborers')] trong [ROOT.GetCountry.GetCapital.GetRegion.GetName] tham gia [target_rebel.GetName] và thua [target_pop_for_loc.MakeScope.ScriptValue('pop_satisfaction_ultimate_penalty')|+2%] [pop_satisfaction|e]"
  revolutionary_chaos.3.b: "Hãy xiềng xích quần chúng."
@@ -83,7 +83,7 @@
  revolutionary_chaos.201.desc: "Những quan điểm bảo thủ của [target_character.GetName] có thể đã nhận được sự đánh giá cao của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], nhưng lại mang đến sự thất vọng lớn cho các thành viên của Đệ Tam giai cấp trước đây. Nhiều người đặt câu hỏi liệu tiểu bang của chúng ta có thực sự là một [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] nữa hay không."
  revolutionary_chaos.201.a: "Nhưng tất nhiên là chúng ta có rồi!"
 
- revolutionary_chaos.202.title: "Những nhà cách mạng của [target_province.GetName]"
+ revolutionary_chaos.202.title: "Những nhà cách mạng của [target_province.GetNameWithNoTooltip]"
  revolutionary_chaos.202.title.fallback: "Những nhà cách mạng của tỉnh"
  revolutionary_chaos.202.desc: "Những kẻ cách mạng đã tập hợp tại [target_province.GetName] để làm suy yếu quyền lực của chúng ta. Chúng yêu cầu điều chỉnh lại hướng đi, hoặc đe dọa chiếm lấy [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] và chặt đầu chúng ta."
  revolutionary_chaos.202.a: "Hãy tìm cách thỏa hiệp với họ."
@@ -110,7 +110,7 @@
  revolutionary_chaos.1000.a: "361 phiếu thuận và 360 phiếu chống lại án tử hình."
  every_non_revolutionary_monarchy_dislikes_us_tt: "Mọi [ShowGovernmentTypeName('monarchy')] được biết đến đều thay đổi [opinion|e] của [ROOT.GetCountry.GetName] bằng [ShowBiasValue('opinion_guelphs_support_imperial_rivals')|-0]"
  revolutionary_chaos.1000.b: "361 phiếu chống và 360 phiếu thuận thi hành án."
- 
+
  revolutionary_chaos.1001.title: "Cuộc nổi dậy phản cách mạng"
  revolutionary_chaos.1001.title.FRA: "Cuộc nổi dậy Chouan"
  revolutionary_chaos.1001.desc: "Sự bất mãn với đường lối của Cách mạng đã lên đến đỉnh điểm với việc hành quyết nhà cai trị trước đó. Nhiều người giờ đây hối tiếc vì đã lật đổ chế độ cũ, vốn mang lại sự ổn định tương đối, nếu không nói là tự do. Các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] ở [target_area.GetName] đã đoàn kết để phát động một cuộc nổi dậy quy mô lớn chống lại chế độ hiện tại trong một âm mưu hèn hạ nhằm lật đổ [ROOT.GetCountry.GetLongName]!"

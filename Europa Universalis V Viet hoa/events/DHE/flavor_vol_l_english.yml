@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_vol.1.title: "Để cai trị một quốc gia nước ngoài"
  flavor_vol.1.entry: "$flavor_vol.1.title$"
  flavor_vol.1.desc: "[target_ruler.GetName] có nhiệm vụ khó khăn là cai trị một đất nước mà rất ít người cùng theo [target_ruler.GetHerHis]. Để giảm bớt những vấn đề phát sinh từ điều này, chúng ta có thể mời một số [ShowReligionAdjective('catholic')] cố vấn từ các khu vực [ShowCultureGroupName('slavic_group')] của [ShowContinentName('europe')] vốn đã theo [ShowReligionAdjectiveWithNoTooltip('catholic')]."

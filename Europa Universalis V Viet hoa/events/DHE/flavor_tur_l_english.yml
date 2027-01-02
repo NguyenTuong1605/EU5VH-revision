@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_tur.1.title: "Vấn đề [persia.GetAdjectiveWithNoTooltip]"
  flavor_tur.1.entry: "Vấn đề Ba Tư"
  flavor_tur.1.desc: "[persia.GetName] từ lâu đã là cái gai trong mắt chúng ta, một mối đe dọa thường trực đối với biên giới của chúng ta. Nhưng các điệp viên tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của họ đã nói với chúng ta rằng chính phủ [persia.GetAdjectiveWithNoTooltip] có thể sẵn sàng ký một hiệp định hòa bình lâu dài với chúng ta. Điều này sẽ đảm bảo các tỉnh biên giới bị chiến tranh tàn phá vì lợi ích của [ROOT.GetCountry.GetFlavorRank] chúng ta cũng như của họ. [ROOT.GetCountry.Custom('GetHeadOfCabinetName')] đã bắt đầu soạn thảo một đề xuất hiệp ước."
@@ -6,7 +6,7 @@
  flavor_tur.1.a: "Đề nghị hòa giải hoàn toàn."
  flavor_tur.1.b: "Đề xuất một hiệp ước ôn hòa."
  flavor_tur.1.c: "Sẽ không có thỏa thuận nào với kẻ thù không đội trời chung của chúng ta."
- 
+
  full_reconciliation_persia: "[persia.GetLongName] sẽ sớm đưa ra phản hồi về đề xuất của chúng tôi."
  moderate_treaty_persia: "$full_reconciliation_persia$"
 
@@ -50,11 +50,11 @@
  broken_trade_agreement: "Thỏa thuận thương mại bị phá vỡ"
  flavor_tur.6.b: "Chúng ta nên giữ nguyên hiện trạng."
  honored_trade_agreement: "Hiệp định thương mại được tôn trọng"
- 
+
  flavor_tur.7.title: "Vấn đề quân sự"
  flavor_tur.7.entry: "$flavor_tur.7.title$"
  flavor_tur.7.desc: "Sau cuộc chiến gần đây, [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã bắt đầu cân nhắc việc cải cách quân sự hơn nữa. Để tiếp tục phát triển hiệu quả của hệ thống cấp bậc quân sự và phương pháp tuyển quân, chúng ta nên tập trung quân đội hơn nữa vào các binh lính nô lệ tinh nhuệ và các đội quân chuyên biệt được tuyển chọn từ tầng lớp thấp hơn, và cố gắng chấm dứt sự phụ thuộc vào [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và lực lượng của họ một lần và mãi mãi."
- flavor_tur.7.historical_info: "Triều đại của Mehmed I và Murad II chứng kiến Đế quốc Ottoman thống nhất trở lại sau thất bại nặng nề dưới tay Timur. Giai đoạn này chứng kiến hệ thống #italicdevşirme#!, đội quân nô lệ, thực sự trở nên nổi bật, và sau khi Constantinople sụp đổ, tầng lớp quý tộc chiến binh Thổ Nhĩ Kỳ cũ cuối cùng đã bị tan rã, nhiều thủ lĩnh của họ bị lưu đày hoặc hành quyết. Quân đội giờ đây nằm chắc trong tay nhà nước."
+ flavor_tur.7.historical_info: "Triều đại của Mehmed I và Murad II chứng kiến Đế quốc Ottoman thống nhất trở lại sau thất bại nặng nề dưới tay Timur. Giai đoạn này chứng kiến hệ thống #italic devşirme#!, đội quân nô lệ, thực sự trở nên nổi bật, và sau khi Constantinople sụp đổ, tầng lớp quý tộc chiến binh Thổ Nhĩ Kỳ cũ cuối cùng đã bị tan rã, nhiều thủ lĩnh của họ bị lưu đày hoặc hành quyết. Quân đội giờ đây nằm chắc trong tay nhà nước."
  flavor_tur.7.a: "Đây chính là tương lai."
  flavor_tur.7.b: "Không, chúng tôi là [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và chúng tôi sẽ luôn là như vậy."
  flavor_tur.7.b.entry: "Không, chúng tôi là $nobles_estate$ và chúng tôi sẽ luôn là như vậy."
@@ -73,7 +73,7 @@
  flavor_tur.9.historical_info: "Mehmed II tìm mọi cách để mở rộng quyền lực cá nhân của mình trong Đế chế Ottoman. Gần cuối triều đại, ông đã cố gắng giảm bớt quyền lực của giới ulema bằng cách chuyển hướng doanh thu từ các quỹ #italicwaqf#! hỗ trợ họ sang hệ thống timar, nhằm củng cố quân đội Ottoman. Tuy nhiên, động thái này đã gây ra nhiều tranh cãi..."
  flavor_tur.9.a: "Bang cần tiền."
  flavor_tur.9.b: "Tài sản hiến tặng (waqf) tuyệt đối không được đụng đến!"
- 
+
  flavor_tur.10.title: "Cơn thịnh nộ của [GetCountry('VEN').GetNameWithNoTooltip]"
  flavor_tur.10.entry: "Cơn thịnh nộ của $VEN$"
  flavor_tur.10.desc: "[GetCountry('VEN').GetLongName] từ lâu đã nắm giữ vị thế thống trị trong thương mại gia vị, nhờ các thuộc địa của họ ở biển Aegean và các mối quan hệ thuận lợi với [ShowLocationName('alexandria')]. Nhưng với việc chúng ta chiếm được [target_location.GetRank.GetName] đó, và sự hiện diện ngày càng tăng của chúng ta ở [ShowProvinceDefinitionNameWithNoTooltip('aegean_sea_province')], các thương nhân của [GetCountry('VEN').GetNameWithNoTooltip] đang ngày càng lo ngại rằng chúng ta sẽ chặn đứng họ hoàn toàn khỏi thương mại gia vị. [GetCountry('VEN').GetGovernment.GetRulerTitle] hiện đã gửi một yêu cầu rất mạnh mẽ đòi chúng ta bồi thường cho doanh thu bị mất."
@@ -81,9 +81,9 @@
  flavor_tur.10.a: "Thậm chí từ chối thảo luận về vấn đề bồi thường."
  flavor_tur.10.b: "Hãy giao Alexandria làm vật bồi thường."
  ceded_alexandria: "Alexandria nhượng lại"
- 
+
  VEN_will_get_a_cb: "[GetCountry('VEN').GetLongName] sẽ nhận được [casus_belli|e]."
- 
+
  flavor_tur.14.title: "Bộ máy quan liêu hoàng gia"
  flavor_tur.14.entry: "$flavor_tur.14.title$"
  flavor_tur.14.desc: "Đã đến lúc cần cải cách nghiêm túc. Nếu chúng ta từng khao khát trở thành một đế chế, chúng ta phải xem xét việc củng cố bộ máy quan liêu và gắn kết nó chặt chẽ hơn với cung điện và triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName], để kiềm chế quyền lực của giới tinh hoa tỉnh lẻ một lần và mãi mãi. Tuy nhiên, những người theo chủ nghĩa truyền thống sẽ ghét điều đó, vì đó sẽ là một bước nữa xa rời cội nguồn của chúng ta trên thảo nguyên."
@@ -92,7 +92,7 @@
  flavor_tur.14.b: "Những cải cách hạn chế sẽ là đủ."
  flavor_tur.14.c: "Thay vào đó, hãy xoa dịu [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  flavor_tur.14.c.entry: "Thay vào đó, hãy xoa dịu $nobles_estate$."
- 
+
  flavor_tur.15.title: "Kho vũ khí Hoàng gia"
  flavor_tur.15.entry: "$flavor_tur.15.title$"
  flavor_tur.15.desc: "Nếu muốn thực sự làm chủ khu vực Đông Địa Trung Hải, chúng ta phải đầu tư nhiều hơn nữa vào sức mạnh hải quân. Cảng cũ [GetCountry('GEN').GetName] ở [ShowLocationName('constantinople')] sẽ là địa điểm lý tưởng cho một xưởng đóng tàu khổng lồ - nhưng tất nhiên, một dự án như vậy sẽ không hề rẻ."
@@ -101,19 +101,19 @@
  flavor_tur.15.b: "Chúng ta hãy cứ đóng thêm tàu theo cách truyền thống."
  flavor_tur.15.c: "Không, vận mệnh của chúng ta gắn liền với quân đội."
  galley_construction: "Xây dựng nhà bếp"
- 
+
  flavor_tur.16.title: "Cuộc nổi dậy Celali lần thứ nhất"
  flavor_tur.16.entry: "$flavor_tur.16.title$"
- flavor_tur.16.desc: "[ShowRegionName('anatolia_region')] Tình hình hỗn loạn ở [ShowBuildingTypeName('madrasa')] Sinh viên, binh lính Sekban không chính quy và các quan chức nhỏ đã liên kết với nhau dưới sự lãnh đạo của một nhà thuyết giáo tên là [sheikh_celal.GetName], tức giận vì khó khăn tài chính. Họ đã bắt đầu các cuộc bạo loạn ở nhiều tỉnh và yêu cầu giảm thuế, chính phủ can thiệp ít hơn vào công việc địa phương và tôn trọng hơn những người [ShowReligionAdjectiveWithNoTooltip('shia')] trung thành."
+ flavor_tur.16.desc: "[ShowRegionName('anatolia_region')] Tình hình hỗn loạn ở [ShowBuildingTypeName('madrasa')] Sinh viên, binh lính Sekban không chính quy và các quan chức nhỏ đã liên kết với nhau dưới sự lãnh đạo của một nhà thuyết giáo tên là [sheikh_celal.GetName], tức giận vì khó khăn tài chính. Họ đã bắt đầu các cuộc bạo loạn ở nhiều tỉnh và yêu cầu giảm thuế, chính phủ can thiệp ít hơn vào công việc địa phương và tôn trọng hơn những người [ShowReligionAdjectiveWithNoTooltip('shia')] trung thành.[ShowReligionAdjective('shia')]"
  flavor_tur.16.historical_info: "Các cuộc nổi dậy Celali diễn ra ở Anatolia từ năm 1519 đến năm 1659. Các cuộc nổi dậy này là triệu chứng của những khó khăn kinh tế mà nhiều thần dân Ottoman phải đối mặt trong thời gian đó, khi thu nhập của nhà nước từ cướp bóc giảm sút và các tuyến đường thương mại chuyển hướng khỏi Trung Đông do những khám phá của người châu Âu. Nhận thấy những bất bình của họ, các vị sultan đôi khi đã nhượng bộ một số yêu cầu của quân nổi dậy, và nhiều thủ lĩnh nổi dậy được thăng chức lên các vị trí trong chính phủ. Những cuộc nổi dậy yếu hơn, chẳng hạn như cuộc nổi dậy đầu tiên do Celâl lãnh đạo, đã bị đàn áp bằng vũ lực."
  flavor_tur.16.a: "Hãy tiêu diệt những kẻ phản bội này."
  flavor_tur.16.b: "Hãy chấp nhận yêu cầu của họ."
  celali_uprising: "Cuộc nổi dậy Celali"
- celali_uprising_joining: "Tất cả [ShowReligionName('shia')] [pops|e] trong [ShowRegionName('anatolia_region')] sẽ tham gia [celali_uprising.GetName]"
+ celali_uprising_joining: "Tất cả  [pops|e] trong [ShowRegionName('anatolia_region')] sẽ tham gia [celali_uprising.GetName][ShowReligionAdjective('shia')]"
  celal_available.tt: "[sheikh_celal.GetName] sẵn sàng phục vụ trong [cabinet|e]."
 
 
- 
+
  flavor_tur.17.title: "Người bảo vệ cuộc hành hương"
  flavor_tur.17.entry: "$flavor_tur.17.title$"
  flavor_tur.17.desc: "Giờ đây, khi chúng ta cai trị [ShowLocationName('jerusalem')] và [ShowLocationName('cairo')], chúng ta cũng kiểm soát phần lớn các tuyến đường hành hương Hajj đến [ShowLocationName('mecca')] và [ShowLocationName('medina')]. [ROOT.GetCountry.GetGovernment.GetRuler.GetName] do đó có thể tuyên bố danh hiệu cao quý Khadim al-Haramayn, #italic Người hầu của Hai Thánh Địa #! - nhưng với tuyên bố như vậy sẽ đi kèm nghĩa vụ bảo vệ Hajj và tất cả những người tham gia cuộc hành hương."
@@ -127,14 +127,14 @@
  flavor_tur.18.a: "Hãy bổ nhiệm ông ta ngay lập tức."
  flavor_tur.18.b: "Anh ta đắt quá!"
  he_may_perform_great_works_tt: "Trong thời gian tại chức, [mimar_sinan.GetSheHe] có thể thực hiện những công việc tuyệt vời"
- 
+
  flavor_tur.19.title: "Cuộc cải cách pháp luật vĩ đại"
  flavor_tur.19.entry: "$flavor_tur.19.title$"
  flavor_tur.19.desc: "[target_character.GetName] từ lâu đã cân nhắc việc cải cách pháp luật cho [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] lãnh địa đang phát triển. Bằng cách hợp tác với [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], chúng ta có thể thu thập và hài hòa các luật lệ do tất cả những người tiền nhiệm của [ROOT.GetCountry.GetGovernment.GetRulerTitle] ban hành, đồng thời đảm bảo rằng chúng vẫn phù hợp với [ShowPolicyName('sharia_law_policy')] mà chúng ta, với tư cách là những người trung thành [ShowReligionGroupName('muslim')], có nghĩa vụ phải tôn trọng."
  flavor_tur.19.historical_info: "Sultan Süleyman I được người dân gọi là Kanuni - Người ban hành luật - nhờ những cải cách pháp luật sâu rộng và sự cai trị công bằng của ông. Trong khi tiếp tục hệ thống hóa luật lệ triều đại, 'kanun', ông đã hợp tác với $common_string_shaikh_al_islam$ Ebüssuûd Efendi nổi tiếng để đưa chúng phù hợp với luật Hồi giáo $sharia$, tạo ra một hệ thống pháp luật hài hòa hơn cho đế chế."
  flavor_tur.19.a: "Hệ thống hóa luật pháp Ottoman."
  flavor_tur.19.b: "Hãy để yên như vậy."
- 
+
 
  flavor_tur.20.title: "Sự trỗi dậy của [muhammad_koprulu.GetDynasty.GetNameWithNoTooltip]"
  flavor_tur.20.entry: "Sự trỗi dậy của Muhammad Koprulu"
@@ -154,8 +154,8 @@
  flavor_tur.21.a: "Chúng ta cần đến kỹ năng của anh ấy."
  flavor_tur.21.b: "Các cố vấn hiện tại của chúng tôi đều đủ năng lực."
  kemankes_forgotten.tt: "[kemankes.GetName] rút lui vào bóng tối."
- 
- 
+
+
  flavor_tur.22.title: "Cuộc nổi loạn [ShowCultureNameWithNoTooltip('tunisian')]"
  flavor_tur.22.entry: "Cuộc nổi dậy ở Tunisia"
  flavor_tur.22.desc: "Tại [ShowAreaName('tunis_area')], sự bất mãn với sự cai trị của chúng ta ngày càng gia tăng. Các nhà lãnh đạo địa phương bề ngoài trung thành với [ROOT.GetCountry.GetName] đang bị thách thức bởi những kẻ nổi loạn $janissaries_advance$ trong một mạng lưới âm mưu phức tạp, và tình hình đang nhanh chóng vượt khỏi tầm kiểm soát. Nhưng vẫn còn khả năng giải quyết tình hình bằng cách gửi thêm tiền cho các bey vẫn còn trung thành, và bằng cách trao quyền tự trị lớn hơn cho người dân [ShowCultureName('tunisian')]."
@@ -163,7 +163,7 @@
  flavor_tur.22.a: "Hãy tiêu diệt bọn phản bội!"
  flavor_tur.22.b: "Hãy gửi tiền và những lời hứa."
  tunisian_uprising: "Tất cả [ShowCultureName('tunisian')] [pops|e] trong [ShowAreaName('tunis_area')] sẽ trở nên rất thấp [pop_satisfaction|e]."
- 
+
  flavor_tur.23.title: "Cuộc nổi loạn [ShowAreaNameWithNoTooltip('tripolitania_area')]"
  flavor_tur.23.entry: "Cuộc nổi dậy khu vực Tripolitania"
  flavor_tur.23.desc: "Nhiều rắc rối dường như đang nảy sinh ở [ShowSubContinentName('north_africa')]. Một sĩ quan kỵ binh địa phương, [karamanli.GetName] đã nắm lấy cơ hội để ám sát thống đốc của [ShowAreaName('tripolitania_area')], tuyên bố rằng ông ta tham nhũng và đã mất lòng tin của người dân. [karamanli.GetNameWithNoTooltip] hiện yêu cầu chúng ta công nhận hắn là bey. Rõ ràng là hắn có ý định tài trợ cho một triều đại địa phương và nắm giữ quyền lực tự trị, nhưng lựa chọn duy nhất của chúng ta nếu từ chối sẽ là chuẩn bị cho chiến tranh chống lại quân nổi dậy dưới sự chỉ huy của hắn."
@@ -172,7 +172,7 @@
  flavor_tur.23.b: "Nếu hắn muốn chiến tranh, chúng ta sẽ đáp trả."
  tripolitan_uprising: "Tất cả [ShowCultureName('libyan_arabic_culture')] [pops|e] trong [ShowAreaName('tripolitania_area')] sẽ trở nên rất thấp [pop_satisfaction|e]."
  ahmed_karamanli_becomes_bey.tt: "[karamanli.GetName] trở thành thống đốc của [ShowAreaNameWithNoTooltip('tripolitania_area')]"
- 
+
  flavor_tur.24.title: "Người bắt mây"
  flavor_tur.24.entry: "$flavor_tur.24.title$"
  flavor_tur.24.desc: "Bey của [ShowRegionName('egypt_region')], [ali_al_kabir.GetName], người mà họ gọi là Kẻ Bắt Mây, đã đạt được quyền lực đáng kể, và, chúng ta nghe nói, đã đúc tiền xu mang tên mình, một hành động nổi loạn công khai chống lại Sublime Porte. Nhưng chúng ta có cơ hội dập tắt cuộc nổi loạn ngay từ trong trứng nước, bằng cách thuyết phục một trong những chỉ huy của hắn, [abu_al_dhahab.GetName], phản bội hắn. Tuy nhiên, điều này sẽ bị coi là mưu mô xảo quyệt, và vẫn gây ra một số bất mãn trong dân chúng của [ShowRegionNameWithNoTooltip('egypt_region')]."
@@ -192,7 +192,7 @@
  flavor_tur.25.b: "Hãy gửi tiền hối lộ."
  algiers_uprising: "Tất cả [ShowCultureName('algerian')] [pops|e] trong [ShowAreaName('algiers_area')] sẽ thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]."
 
- 
+
  flavor_tur.27.title: "[ShowLocationRankNameWithNoTooltip('city')] của Khát vọng Thế giới"
  flavor_tur.27.entry: "Thành phố của khát vọng thế giới"
  flavor_tur.27.desc: "Cuối cùng, chúng ta đã chinh phục được [ShowLocationName('constantinople')], nơi mà nhiều [ShowReligionGroupAdjective('muslim')] vị tướng lĩnh thời xưa đã thất bại trước sức mạnh của [ShowBuildingTypeName('theodosian_walls')]. [constantinople_location.GetRank.GetName] La Mã vĩ đại này sẽ là một kinh đô thích hợp cho [ROOT.GetCountry.GetFlavorRank] của chúng ta, nhưng chúng ta có thể muốn thực hiện các bước để khôi phục lại vinh quang xưa kia của nó, và đưa những người [ShowCultureName('turkish_culture')] trung thành vào nắm giữ các vị trí quan trọng nhất. Hoặc chúng ta chỉ cần cướp bóc bất cứ thứ gì chúng ta có thể."
@@ -263,7 +263,7 @@
  flavor_tur.35.a: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] phải được xoa dịu."
  flavor_tur.35.a.entry: "$nobles_estate$ phải được xoa dịu."
  flavor_tur.35.b: "Đã đến lúc phải từ chối."
- flavor_tur.35.historical_info: "Sự bành trướng ban đầu của Đế chế Ottoman phụ thuộc rất nhiều vào các bộ lạc chiến binh biên giới gọi là Ġuzāt. Các thủ lĩnh Ġuzāt tự coi mình ngang hàng với những người cai trị Ottoman, một mối quan hệ được các nhà sử học gọi là #italicprimus inter pares#!, và phản đối bất kỳ nỗ lực nào nhằm tập trung thêm quyền lực vào tay Ottoman."
+ flavor_tur.35.historical_info: "Sự bành trướng ban đầu của Đế chế Ottoman phụ thuộc rất nhiều vào các bộ lạc chiến binh biên giới gọi là Ġuzāt. Các thủ lĩnh Ġuzāt tự coi mình ngang hàng với những người cai trị Ottoman, một mối quan hệ được các nhà sử học gọi là #italic primus inter pares#!, và phản đối bất kỳ nỗ lực nào nhằm tập trung thêm quyền lực vào tay Ottoman."
 
  flavor_tur.36.title: "Thành phố Hadrian"
  flavor_tur.36.entry: "$flavor_tur.36.title$"
@@ -380,7 +380,7 @@
 
  flavor_tur.53.title: "Những con sói của [ShowProvinceDefinitionNameWithNoTooltip('aegean_sea_province')]"
  flavor_tur.53.entry: "Những con sói vùng Aegean"
- flavor_tur.53.desc: "Kể từ khi [ROOT.GetCountry.GetFlavorRank] chúng ta lần đầu tiên chiếm được vùng đất ven biển, những kẻ cướp biển [ShowCultureName('turkish_culture')] gan dạ đã bỏ lại ngựa và ra khơi, cướp bóc các khu định cư và tàu thuyền ở [ShowProvinceDefinitionName('aegean_sea_province')], [ShowAreaName('aegean_sea_area')] và [ShowAreaName('black_sea_area')], mang về nô lệ và chiến lợi phẩm. Nhưng chúng ta có thể tổ chức điều này thành một thứ gì đó lớn hơn, có lợi cho chúng ta và gây nguy hiểm cho các đối thủ hải quân của chúng ta — chúng ta có thể tài trợ cho những tên cướp biển này, tất nhiên là một cách bí mật."
+ flavor_tur.53.desc: "Kể từ khi [ROOT.GetCountry.GetFlavorRank] chúng ta lần đầu tiên chiếm được vùng đất ven biển, những kẻ cướp biển [ShowCultureName('turkish_culture')] gan dạ đã bỏ lại ngựa và ra khơi, cướp bóc các khu định cư và tàu thuyền ở , [ShowAreaName('aegean_sea_area')] và [ShowAreaName('black_sea_area')], mang về nô lệ và chiến lợi phẩm. Nhưng chúng ta có thể tổ chức điều này thành một thứ gì đó lớn hơn, có lợi cho chúng ta và gây nguy hiểm cho các đối thủ hải quân của chúng ta — chúng ta có thể tài trợ cho những tên cướp biển này, tất nhiên là một cách bí mật."
  flavor_tur.53.a: "Mọi người đều phải khiếp sợ chúng ta!"
  flavor_tur.53.b: "Chúng ta nên tập trung vào việc xây dựng một hạm đội đúng chuẩn."
  flavor_tur.53.c: "Chúng ta không nên làm tổn hại đến quan hệ thương mại của mình."
@@ -637,13 +637,13 @@
  flavor_tur.85.c: "$flavor_tur.76.c$"
  flavor_tur.85.d: "Hãy đốt những cuốn sách đó đi."
  flavor_tur.85.historical_info: "Các nhà sử học Ottoman xuất hiện lần đầu tiên vào thế kỷ 15. Một số người, như Aşıkpaşazade, ban đầu là binh lính, sau này viết hồi ký hoặc biên niên sử về đế chế Ottoman, đặc biệt là những sự kiện mà chính họ đã trải qua. Tác phẩm Cosmorama của Neşri là một nỗ lực ban đầu trong việc viết sử thế giới, được tổng hợp từ nhiều nguồn khác nhau cả của Thổ Nhĩ Kỳ và châu Âu, và trở thành nền tảng cho nhiều tác phẩm sau này."
- 
+
  flavor_tur.86.title: "Luyện tập tạo nên sự hoàn hảo"
  flavor_tur.86.entry: "$flavor_tur.86.title$"
  flavor_tur.86.desc: "Nhờ sự hướng dẫn tốt từ một số quan lại câm điếc, [target_ruler.GetName] đã học được những điều cơ bản của Ngôn ngữ Ký hiệu Hậu cung. Điều này có thể rất hữu ích trong tất cả các loại công việc ngoại giao và bí mật, và có lẽ cũng mang lại chút an ủi trong tiếng rì rầm không ngừng của các sảnh cung điện đông đúc."
  flavor_tur.86.a: "Rất tốt."
  flavor_tur.86.historical_info: "Đôi khi, có đến hàng chục người câm điếc tại triều đình Ottoman. Một nền văn hóa bí mật và im lặng bao trùm nhiều hoạt động, và ngôn ngữ ký hiệu độc đáo của triều đình được sử dụng thường xuyên. Ngôn ngữ ký hiệu cũng có thể được dùng để hiểu những sắc thái tế nhị của văn hóa cung đình - những cận thần câm điếc có thể nói đùa với quốc vương những điều có thể không được chấp nhận bằng ngôn ngữ nói."
- 
+
  flavor_tur.87.title: "Hướng mắt lên bầu trời"
  flavor_tur.87.entry: "$flavor_tur.87.title$"
  flavor_tur.87.desc: "[herat_ruler.GetName], người cai trị [ShowLocationName('herat')], đã cử [ali_qushji.GetName] làm đại diện đến triều đình [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetNameWithNoTooltip]. [ali_qushji.GetNameWithNoTooltip] là một nhà thiên văn học nổi tiếng, người đã làm việc lâu năm tại đài thiên văn lớn ở vùng [ShowLocationName('samarkand')] xa xôi và đã viết một cuốn sách ghi chép về quỹ đạo của mặt trăng. Sau khi hoàn thành nhiệm vụ ngoại giao, ông hy vọng sẽ ở lại [capital_location.GetName] cùng các con trai và tùy tùng của mình, để đóng góp cho khoa học dưới sự bảo trợ của chúng ta."
@@ -798,7 +798,7 @@
 
  flavor_tur.102.title: "Một kỳ quan xoay tròn"
  flavor_tur.102.entry: "$flavor_tur.102.title$"
- flavor_tur.102.desc: "Một người tên là [taqi_ad_din.GetName] đã phát minh ra một cỗ máy khéo léo, hoạt động bằng khí nóng, có thể xoay xiên thịt nướng. Thiết bị này của anh ấy hiện đang làm vui lòng đám đông đói bụng tại một nhà hàng ở [capital_location.GetName]. Nhưng [taqi_ad_din.GetNameWithNoTooltip] cũng là một học giả nổi tiếng trong các lĩnh vực khác, đặc biệt là thiên văn học, những kỹ năng có thể mang lại vinh quang cho chúng ta nếu chúng ta tuyển dụng anh ấy."
+ flavor_tur.102.desc: "Một người tên là [taqi_ad_din.GetName] đã phát minh ra một cỗ máy khéo léo, hoạt động bằng khí nóng, có thể xoay xiên thịt nướng. Thiết bị này của anh ấy hiện đang làm vui lòng đám đông đói bụng tại một nhà hàng ở [capital_location.GetName]. Nhưng [taqi_ad_din.GetNameWithNoTooltip] cũng là một học giả nổi tiếng trong các lĩnh vực khác, đặc biệt là thiên văn học, những kỹ năng có thể mang lại vinh quang cho chúng ta nếu chúng ta tuyển dụng anh ấy.[taqi_ad_din.GetWomanMan]"
  flavor_tur.102.historical_info: "Taqī ad-Dīn Muḥammad ibn Ma'rūf là một nhà bác học đa tài, tác giả của hơn 90 cuốn sách trong các lĩnh vực như thiên văn học, đồng hồ, kỹ thuật và quang học. Năm 1551, ông mô tả một số thiết kế động cơ hơi nước có thể quay xiên. Mặc dù những thiết kế như vậy đã có từ thời Hy Lạp cổ đại, nhưng trước đó rất ít thiết kế có khả năng ứng dụng thực tiễn. Hai thập kỷ sau, ông trở thành nhà thiên văn học cung đình của Sultan Murad III."
  flavor_tur.102.a: "Chúng ta cần [taqi_ad_din.GetWomenMen] như vậy."
  flavor_tur.102.a.entry: "Chúng ta cần những người đàn ông như vậy."
@@ -930,7 +930,7 @@
  flavor_tur.117.c: "Hãy phế truất tên ngu ngốc này."
  very_successful_coup.tt: "Cuộc đảo chính rất thành công."
  somewhat_successful_coup.tt: "Cuộc đảo chính phần nào thành công."
- 
+
 
  flavor_tur.118.title: "Cơn thịnh nộ của $janissaries_advance$"
  flavor_tur.118.desc: "Trong khi [ambitious_ruler.GetName] cố gắng ban hành [ambitious_ruler.GetHerHis] những cải cách triệt để, [ambitious_ruler.GetSheHe] cũng đã xúc phạm $janissaries_advance$, gọi họ là những kẻ hèn nhát. Tức giận và lo sợ rằng [ambitious_ruler.GetSheHe] sẽ cố gắng giải tán quân đoàn của họ tiếp theo, họ đã tìm thấy nhiều đồng minh trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] và hậu cung, và đang khát máu. Trừ khi chúng ta sẵn sàng mạo hiểm với nội chiến, nếu không thì mạng sống của [ROOT.GetCountry.GetGovernment.GetRulerTitle] dường như sẽ bị đe dọa."
@@ -1140,7 +1140,7 @@
  flavor_tur.139.historical_info: "Kemankeş Kara Mustafa Pasha vừa tài giỏi vừa tàn nhẫn, không khác gì một số đối thủ của ông tại triều đình. Các cải cách của ông bao gồm việc cắt giảm quy mô của quân đoàn Janissary và Sipâhi, và một nỗ lực lớn nhằm chuyển hướng nền kinh tế Ottoman theo hướng trọng thương hơn. Ông đã tổ chức lại toàn bộ đất nước để cố gắng giảm thiểu sự lạm dụng của các quan chức thuế đối với dân thường, nhưng cũng áp dụng những hình phạt khắc nghiệt đối với những hành vi vi phạm các chính sách mới của mình. Tuy nhiên, ông đã đi quá xa khi cố gắng kích động quân Janissary nổi dậy chống lại thái hậu Kösem và những người thân cận với sultan Ibrahim, và bị xử tử vào năm 1644."
  flavor_tur.139.a: "Những thay đổi này là cần thiết."
  flavor_tur.139.b: "Có lẽ anh ta hơi tham vọng quá..."
- 
+
  flavor_tur.140.title: "$tulip_period$"
  flavor_tur.140.entry: "$flavor_tur.140.title$"
  flavor_tur.140.desc: "Một kỷ nguyên mới đang đến. Các họa sĩ, nhà thơ và kiến trúc sư đã được truyền cảm hứng từ cả nghệ thuật cổ điển [ShowCultureName('turkish_culture')] và các phong trào mới trong [ShowContinentName('europe')], tạo ra những tác phẩm với vẻ đẹp hoa mỹ, cầu kỳ. Hoa tulip nở rộ trong mọi khu vườn, và có một cảm giác hy vọng mới mẻ về tương lai. Thời điểm dường như đã chín muồi để tận dụng tâm trạng mới này và thực hiện các cuộc cải cách để đưa toàn bộ [ROOT.GetCountry.GetFlavorRank] theo một hướng mới, mở ra những nỗ lực ngoại giao và cơ hội thương mại tốt hơn, chắc chắn sẽ mang lại lợi ích to lớn cho chúng ta trong tương lai."
@@ -1231,7 +1231,7 @@
  flavor_tur.150.historical_info: "Yusuf Ağa là Kızlar Ağası, Thái giám da đen trưởng, của Mehmed IV, và theo mọi nguồn thông tin, ông dường như là một người rất có năng lực. Khi sultan bị phế truất do thua trận trong Chiến tranh Liên minh Thánh chiến, Yusuf Ağa bị coi là có tội vì liên đới, và toàn bộ tài sản của ông bị quân nổi dậy tịch thu và bán đi. Ông phải lui về Ai Cập trong cảnh nghèo khó, than thở rằng người từng là thái giám trưởng hậu cung giờ đây đã trở thành một "nô lệ châu Phi"."
  flavor_tur.150.a: "Nỗi bất hạnh của anh ấy không phải là vấn đề của chúng ta."
  flavor_tur.150.b: "Có vẻ như cần phải có sự bồi thường nào đó."
- flavor_tur.150.c: "Anh ấy có thể chuộc lỗi [yusuf_agha.GetHerselfHimself] bằng cách làm việc cho chúng ta một lần nữa."
+ flavor_tur.150.c: "Anh ấy có thể chuộc lỗi [yusuf_agha.GetHerselfHimself] bằng cách làm việc cho chúng ta một lần nữa.[yusuf_agha.GetSheHe|U]"
  flavor_tur.150.c.entry: "Anh ta có thể chuộc lỗi bằng cách làm việc cho chúng ta một lần nữa."
  yusuf_agha_retires_in_poverty.tt: "[yusuf_agha.GetNameWithNoTooltip] nghỉ hưu trong nghèo khó."
  yusuf_agha_retires_in_splendor.tt: "[yusuf_agha.GetNameWithNoTooltip] nghỉ hưu trong vinh quang."
@@ -1240,7 +1240,7 @@
  flavor_tur.151.entry: "$flavor_tur.151.title$"
  flavor_tur.151.desc: "[hafiz_osman.GetName] là một nhà thư pháp và nhà in tài ba, từ lâu đã dạy kèm cho cả người giàu lẫn người nghèo, và đã có nhiều cải tiến cho loại hình nghệ thuật này. Xuất thân từ một gia đình [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đáng kính, các tác phẩm của ông được ca ngợi là vừa lộng lẫy vừa trang trọng. Giờ đây, ông đề nghị dạy kèm cho các con trai của [target_ruler.GetShortName] nghệ thuật tạo ra những chữ cái đẹp và cầu kỳ, nhưng tất nhiên là không miễn phí."
  flavor_tur.151.historical_info: "Hâfiz Osman là một trong những nhà thư pháp hàng đầu trong lịch sử Ottoman. Ông dạy thư pháp cho các vị sultan Ahmed II, Mustafa II và Ahmed III, đồng thời cũng dạy thư pháp cho người nghèo. Thư pháp là một loại hình nghệ thuật rất được tôn kính và trân trọng trong thế giới Hồi giáo, nhưng Hâfiz đã nắm vững sự cân bằng giữa sự đổi mới và tôn trọng truyền thống. Mẫu mực thư pháp Hilye của ông, với những hình ảnh trừu tượng về Muhammad, đã trở thành chuẩn mực trong Đế chế Ottoman."
- flavor_tur.151.a: "[hafiz_osman.GetWomanMan] Cái này [hafiz_osman.GetWomanMan] thật tuyệt vời."
+ flavor_tur.151.a: " Cái này [hafiz_osman.GetWomanMan] thật tuyệt vời."
  flavor_tur.151.a.entry: "Người đàn ông này thật xuất sắc."
  flavor_tur.151.b: "Nghệ thuật thư pháp đã hoàn hảo."
  hafiz_osman_retires.tt: "[hafiz_osman.GetNameWithNoTooltip] vẫn còn chìm trong quên lãng."
@@ -1278,7 +1278,7 @@
  flavor_tur.155.b: "Hãy cùng nghe [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  flavor_tur.155.b.entry: "Hãy cùng nghe $nobles_estate$."
 
- 
+
   flavor_tur.156.title: "Kết thúc của hoa tulip"
  flavor_tur.156.entry: "$flavor_tur.156.title$"
  flavor_tur.156.desc: "[petrona_halil.GetName] là thủ lĩnh của một nhóm $janissaries_advance$ ngày càng bất mãn với sự suy đồi và chính sách thỏa hiệp mà họ cho là do $tulip_period$ gây ra. Hiện tại, họ đang hành quân mạnh mẽ về phía [target_capital.GetName], yêu cầu [target_character.GetName] đầu hàng và đảo ngược các cải cách gần đây. [ROOT.GetCountry.Custom('GetHeadOfCabinetName')] có kế hoạch để ngăn chặn họ — nhưng để đạt được điều đó, chúng ta cần câu giờ. Nếu [ROOT.GetCountry.GetGovernment.GetRulerTitle] đồng ý thoái vị, chúng ta sẽ xoa dịu được những thành viên ít nhiệt thành hơn trong cuộc nổi dậy, và sau đó có thể tập hợp đủ đồng minh để tiêu diệt [petrona_halil.GetNameWithNoTooltip] và những kẻ nổi loạn còn lại. Như vậy, chúng ta ít nhất sẽ giữ được uy tín của [ROOT.GetCountry.GetFlavorRank]."
@@ -1369,7 +1369,7 @@
  flavor_tur.166.desc: "[ShowAreaName('iraq_arabi_area')] vẫn chịu ảnh hưởng bởi trận lũ lụt sông Euphrates xảy ra nhiều năm trước. Nhưng [hasan_pasha.GetName] là một nhà quản lý và quan chức có năng lực đáng kể. Nếu chúng ta bổ nhiệm ông ta làm người đứng đầu [target_location.GetName], ông ta sẽ mang đến kiến thức và nguồn lực cần thiết để giúp [ShowAreaNameWithNoTooltip('iraq_arabi_area')] thịnh vượng trở lại. Tuy nhiên, điều này đòi hỏi chúng ta phải trao cho ông ta một quyền lực địa phương lớn, làm giảm quyền lực của Đế chế La Mã."
  flavor_tur.166.historical_info: "Hasan Paşa là người gốc Gruzia, một cựu chiến binh trong các cuộc chiến chống lại Iran. Sau khi trở thành thống đốc Baghdad, ông đã tự biến mình thành người không thể thiếu đối với chính quyền Ottoman bằng cách kiềm chế các bộ lạc nổi loạn và thường xuyên nộp cống cho kho bạc ở Istanbul. Những binh lính Circassian và Gruzia mà ông đưa đến để kiềm chế quân Janissary địa phương đã mang lại cho ông quyền lực đáng kể trong vùng, và triều đại của ông, Mamluk Iraq, đã cai trị khu vực này trong hơn một thế kỷ."
  flavor_tur.166.a: "Gửi anh ta đến [ShowLocationNameWithNoTooltip('baghdad')]."
- flavor_tur.166.b: "Chúng ta cần anh ấy ở [target_capital.GetNameWithNoTooltip]."
+ flavor_tur.166.b: "Chúng ta cần anh ấy ở [target_capital.GetNameWithNoTooltip].[hasan_pasha.GetHerHim]"
  flavor_tur.166.b.entry: "Chúng ta cần anh ấy ở thủ đô."
  hasan_pasha_becomes_governor.tt: "[hasan_pasha.GetName] sẽ đảm nhận chức vụ thống đốc của [ShowAreaName('iraq_arabi_area')]."
  competent_governance.a.tt: "Tất cả các địa điểm thuộc sở hữu tại [ShowAreaName('iraq_arabi_area')] sẽ được hưởng [prosperity|e] và [control|e]."
@@ -1377,12 +1377,12 @@
  flavor_tur.167.title: "Trường Y khoa của [target_ruler.GetShortNameWithNoTooltip]"
  flavor_tur.167.entry: "Trường Y của Nhà vua"
  flavor_tur.167.desc: "Mặc dù các học giả [ShowReligionGroupAdjective('muslim')] từ lâu đã tự hào về kiến thức y học của họ, [ROOT.GetCountry.Custom('GetHeadOfCabinetName')] khẳng định rằng chúng ta cũng nên học hỏi từ những tiến bộ đạt được ở [ShowContinentName('europe')]. Chúng ta có thể xây dựng một [ShowBuildingTypeName('medical_school')] ở [capital_location.GetName] và mời các giáo viên từ phương Tây cũng như phương Đông đến. Tuy nhiên, những người theo đường lối cứng rắn trong số [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] phản đối ý tưởng này, cho rằng nó sẽ mang lại những ảnh hưởng nguy hiểm, mang tính lật đổ cho [ROOT.GetCountry.GetFlavorRank]."
- flavor_tur.167.historical_info: "Trường y lớn đầu tiên trong Đế chế Ottoman là Sülemaniye, được xây dựng vào giữa thế kỷ 16, nơi đào tạo các bác sĩ phẫu thuật cho cả quân đội và cung điện hoàng gia. Một loại trường học mới chịu ảnh hưởng mạnh mẽ bởi y học và truyền thống phương Tây bắt đầu xuất hiện vào đầu thế kỷ 19, chẳng hạn như Tersâne Tıbbiyesi, Trường Y Hải quân, và vào năm 1824 là Tıbhâne-I Âmire, Trường Y Hoàng gia. Vì sách giáo khoa chủ yếu bằng tiếng Pháp, nên không mất nhiều thời gian cho đến khi sinh viên không theo đạo Hồi, những người thông thạo ngôn ngữ này hơn, trở thành đa số sinh viên."
+ flavor_tur.167.historical_info: "Trường y lớn đầu tiên trong Đế chế Ottoman là Sülemaniye, được xây dựng vào giữa thế kỷ 16, nơi đào tạo các bác sĩ phẫu thuật cho cả quân đội và cung điện hoàng gia. Một loại trường học mới chịu ảnh hưởng mạnh mẽ bởi y học và truyền thống phương Tây bắt đầu xuất hiện vào đầu thế kỷ 19, chẳng hạn như Tersâne Tıbbiyesi, Trường Y Hải quân, và vào năm 1824 là Tıbhâne-I Âmire, Trường Y Hoàng gia. Vì sách giáo khoa chủ yếu bằng tiếng Pháp, nên không mất nhiều thời gian cho đến khi sinh viên không theo đạo Hồi, những người thông thạo ngôn ngữ này hơn, trở thành đa số sinh viên.#italic#italic#!#!"
  flavor_tur.167.a: "Chúng ta phải đón nhận tri thức dưới mọi hình thức."
  flavor_tur.167.b: "Chúng ta không cần những phát minh của phương Tây."
- 
- 
- 
+
+
+
  flavor_tur.168.title: "Những khiếu nại của [ShowCultureNameWithNoTooltip('greek_culture')]"
  flavor_tur.168.entry: "Những bất bình của Hy Lạp"
  flavor_tur.168.desc: "Người dân [ShowCultureName('greek_culture')] ngày càng bị ảnh hưởng bởi tư tưởng khai sáng và chủ nghĩa dân tộc, và đặc biệt là ở [ShowRegionName('balkan_region')], họ ngày càng bất mãn với sự cai trị [ROOT.GetCountry.GetName]. Các nhà lãnh đạo [ShowCultureNameWithNoTooltip('greek_culture')] phản bội của Giáo hội và các hội kín giờ đây đã đủ mạnh và tự tin để kêu gọi nổi dậy, và ở [uprising_location.GetName], một số khu định cư [ShowCultureName('turkish_culture')] đã bị đám đông [ShowCultureNameWithNoTooltip('greek_culture')] giận dữ tấn công."
@@ -1393,7 +1393,7 @@
  greek_uprising_aggravated: "Tất cả [ShowCultureName('greek_culture')] [pops|e] trong [ShowRegionName('balkan_region')] sẽ trở nên rất thấp [pop_satisfaction|e]."
  greek_uprising_milder: "Tất cả [ShowCultureName('greek_culture')] [pops|e] trong [ShowRegionName('balkan_region')] sẽ trở nên thấp [pop_satisfaction|e]."
  greeks_appeased: "[pop_satisfaction|e] của [ShowCultureName('greek_culture')] [pops|e] trong [ShowRegionName('balkan_region')] sẽ chỉ thấy một sự giảm nhẹ."
- 
+
 
  flavor_tur.169.title: "Vụ thảm sát [massacre_location.GetNameWithNoTooltip] của [GetCurrentYear]"
  flavor_tur.169.desc: "Chúng tôi đã hứa sẽ trả thù những kẻ nổi loạn [ShowCultureName('greek_culture')] của [ShowRegionName('balkan_region')], và giờ thời điểm đã đến. Vì tộc trưởng [ShowReligionAdjective('orthodox')] đã không ngăn chặn được cuộc khủng hoảng, ông ta phải bị trừng phạt để làm gương, cũng như Đại Long Vương và tất cả các thủ lĩnh cộng đồng [ShowCultureNameWithNoTooltip('greek_culture')] khác ở [massacre_location.GetName], bất kể họ có liên hệ với quân nổi loạn hay không. Chúng tôi sẽ xử tử những kẻ phản bội và những kẻ đồng lõa với chúng, tịch thu tài sản và phá hủy các nơi thờ cúng của chúng, và khiến cả thế giới phải khiếp sợ chúng tôi — nếu không, chúng tôi sẽ bị coi là những kẻ yếu đuối không thực hiện được lời đe dọa của mình."
@@ -1440,8 +1440,8 @@
  flavor_tur.174.entry: "$flavor_tur.174.title$"
  flavor_tur.174.desc: "Mọi người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã tham gia vào một cuộc tranh luận gay gắt về việc ai trong hai người đàn ông này là nhà thơ giỏi hơn. [osmanzade.GetName] là một nhà văn hùng biện chuyên viết thơ trào phúng và thơ ca ngợi, được [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] yêu mến, trong khi [nedim.GetName] lại là một người khá bí ẩn, thơ của ông ta ngọt ngào và đầy sức sống, nhưng đôi khi lại bi quan và cấp tiến. Ông ta được [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] yêu thích, những người thích việc ông ta sử dụng các hình thức thơ dân gian."
  flavor_tur.174.historical_info: "Nhiều nhà thơ Ottoman đã hoạt động trong Thời kỳ Hoa Tulip. Đối với những người cùng thời, Osmanzâde Tâib là người nổi tiếng nhất, được Sultan Ahmed III phong tặng danh hiệu reîs-i şâirân, #italic người lãnh đạo các nhà thơ#!. Các tác phẩm của Osmanzade được đặc trưng bởi sự dí dỏm, và những trò đùa của ông cuối cùng đã khiến ông bị thống đốc Ai Cập giết chết. Người cùng thời với ông là Nedîm có lẽ hơi quá đổi mới so với thời đại, nổi tiếng với phong cách hơi suy đồi, đôi khi chỉ trích truyền thống thơ ca Ba Tư, nhưng cũng đề cao vẻ đẹp của Constantinople."
- flavor_tur.174.a: "Osmanzâde Tâib là người xứng đáng nhất."
- flavor_tur.174.b: "Ahmet Nedîm là tương lai của thơ ca."
+ flavor_tur.174.a: "Osmanzâde Tâib là người xứng đáng nhất.[osmanzade.GetNameWithNoTooltip]"
+ flavor_tur.174.b: "Ahmet Nedîm là tương lai của thơ ca.[nedim.GetNameWithNoTooltip]"
  nedim_retires.tt: "[nedim.GetNameWithNoTooltip] rút lui vào bóng tối."
  osmanzade_retires.tt: "[osmanzade.GetNameWithNoTooltip] rút lui vào bóng tối."
 
@@ -1554,7 +1554,7 @@
  flavor_tur.186.b: "Chúng ta không tin tưởng họ trong việc quản lý luật pháp hay thuế má."
 
  flavor_tur.187.title: "[ShowCultureNameWithNoTooltip('turkish_culture')] Niềm vui"
- flavor_tur.187.entry: "Niềm vui văn hóa Thổ Nhĩ Kỳ"
+ flavor_tur.187.entry: "Niềm vui văn hóa Thổ Nhĩ Kỳ$flavor_tur.187.title$"
  flavor_tur.187.desc: "Tài năng ẩm thực của người dân chúng ta đã dẫn đến việc nhiều cửa hàng cố gắng tạo ra những món bánh kẹo độc đáo, để lại ấn tượng khó phai cho bất cứ ai nếm thử. May mắn thay, [target_character.GetName] đã tìm ra công thức chính xác cho điều đó. Sử dụng những khám phá gần đây về hương vị, màu sắc và kết cấu, anh ấy đã tạo ra một món bánh kẹo mới để mọi công dân ở [ShowLocationName('constantinople')] trải nghiệm - Món [ShowCultureName('turkish_culture')] Tuyệt Vời. Mặc dù nhiều người nghĩ rằng món bánh kẹo như vậy đã từng tồn tại trong quá khứ, nhưng nó đang ngày càng trở nên phổ biến, khiến nhiều người nghĩ rằng nó được phát minh ở [ROOT.GetCountry.GetName]."
  flavor_tur.187.a: "Một loại bánh ngọt thơm ngon như vậy chỉ có thể được phát minh ra ở [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_tur.187.a.entry: "Món tráng miệng thơm ngon đến vậy chỉ có thể do chúng ta sáng tạo ra."
@@ -1589,7 +1589,7 @@
  flavor_tur.191.a: "Họ sẽ giành được quyền của mình trong [ShowProvinceDefinitionNameWithNoTooltip('messenia_province')]."
  flavor_tur.191.b: "Hãy cứ để chúng vùng lên nếu chúng muốn; chúng ta sẽ dễ dàng đánh bại chúng."
  tur_all_messenian_locations_lose_control_and_gain_estate_building: "Mỗi [location|e] trong [ShowProvinceDefinitionName('messenia_province')] sẽ mất [ShowNamedValue('control_ultimate_penalty')|-=2%] [control|e] và nhận được [ShowBuildingTypeName('maniot_toll_guards')] [building|e]"
- tur_all_messenian_location_pops_lose_satisfaction: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('messenia_province')] sẽ thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|-=2%] [pop_satisfaction|e]"
+ tur_all_messenian_location_pops_lose_satisfaction: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('messenia_province')] sẽ thua  [pop_satisfaction|e][ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%]"
 
  flavor_tur.192.title: "[ShowCultureNameWithNoTooltip('greek_culture')] Mật mã-[ShowReligionGroupAdjectiveWithNoTooltip('Christian)] Dân số"
  flavor_tur.192.entry: "Dân số Cơ Đốc giáo bí mật ở Hy Lạp"
@@ -1616,11 +1616,11 @@
  tur_unlock_appoint_dragoman_interaction_for_non_primary_culture_characters: "Chúng ta sẽ có thể sử dụng [ShowCharacterInteractionName('tur_appoint_dragoman')] [character_interaction|e] trên [characters|e] mà không phải là một phần của [ROOT.GetCountry.GetCulture.GetName] [culture|e]"
 
  flavor_tur.195.title: "Các cuộc nổi dậy ở [ShowProvinceDefinitionNameWithNoTooltip('thessaly_province')]"
- flavor_tur.195.entry: "Các cuộc nổi dậy ở tỉnh Thessaly"
+ flavor_tur.195.entry: "Các cuộc nổi dậy ở tỉnh Thessaly$flavor_tur.195.title$"
  flavor_tur.195.desc: "Người dân [ShowReligionAdjective('orthodox')] ở [ShowProvinceDefinitionName('thessaly_province')] không hài lòng với sự cai trị của chúng tôi, cho rằng chúng tôi thường bỏ qua truyền thống tôn giáo của họ, thay vào đó áp đặt lối sống của chúng tôi lên vùng đất của họ. Mặc dù họ chưa bao giờ nổi dậy chỉ vì điều đó, nhưng thống đốc địa phương ở đó đã đi quá xa, giáng chức vị giám mục được yêu mến trong khu vực. Vì lý do đó, tầng lớp [GetEstateName('peasants_estate')] đã nổi dậy, yêu cầu chúng tôi giải quyết sự bất công này."
  flavor_tur.195.a: "Hãy để chúng nổi dậy nếu chúng muốn; chúng ta sẽ đè bẹp chúng."
  flavor_tur.195.b: "Họ sẽ được đòi lại công lý."
- tur_all_of_thessaly_will_join_revolt: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('thessaly_province')] sẽ tham gia [thessaly_revolt.GetName] [rebellion|e] và sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|-=2%] [pop_satisfaction|e]"
+ tur_all_of_thessaly_will_join_revolt: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('thessaly_province')] sẽ tham gia [thessaly_revolt.GetName] [rebellion|e] và sẽ mất  [pop_satisfaction|e][ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%]"
  thessaly_revolt: "Cuộc nổi dậy Thessaly"
 
  flavor_tur.196.title: "Sự thành lập Sarajevo"
@@ -1632,7 +1632,7 @@
  sarajevo: "Sarajevo"
 
  flavor_tur.197.title: "Sự phát triển của [ShowCultureNameWithNoTooltip('greek_culture')] Nhạc dân gian"
- flavor_tur.197.entry: "Sự phát triển của văn hóa dân gian Hy Lạp"
+ flavor_tur.197.entry: "Sự phát triển của văn hóa dân gian Hy Lạp$flavor_tur.197.title$"
  flavor_tur.197.desc: "Việc thiếu một quốc gia đúng nghĩa cho người dân [ShowCultureName('greek_culture')] sinh sống đã khiến nhiều người trong số họ bắt đầu coi [ROOT.GetCountry.GetName] là quê hương duy nhất của mình. Tuy nhiên, thay vì hòa nhập với xã hội của chúng ta, họ đang dần dần tách ra, tạo nên một bản sắc đủ khác biệt so với $BYZ$ và lối sống [ROOT.GetCountry.GetAdjectiveWithNoTooltip] của chúng ta. Một ví dụ là các phong cách âm nhạc dân gian mới được phát triển ở nhiều thị trấn và làng mạc trong [ShowRegionName('balkan_region')]. Mặc dù không phải là một nỗ lực thống nhất, nhưng nhiều phong cách này đều chia sẻ cùng một cảm xúc, nói về những ngày xưa cũ và các cuộc kháng chiến chống lại các mối đe dọa từ bên ngoài. Cho phép một phong cách như vậy phát triển có thể làm hài lòng người dân thường, nhưng điều đó cũng có nghĩa là họ sẽ khó hòa nhập hơn vào [ROOT.GetCountry.GetFlavorRank]."
  flavor_tur.197.a: "Hãy để mọi người thưởng thức âm nhạc, bất kể thể loại nào."
  flavor_tur.197.b: "Nếu họ bịa đặt chuyện chống lại chúng ta, họ không được phép hát loại nhạc đó."
@@ -1664,18 +1664,18 @@
  flavor_tur.201.a: "Một diễn biến thú vị."
 
  flavor_tur.202.title: "[ShowReligionAdjectiveWithNoTooltip('orthodox')] Cuộc nổi dậy ở [ShowProvinceDefinitionNameWithNoTooltip('vidin_province')]"
- flavor_tur.202.entry: "Cuộc nổi dậy của Chính thống giáo ở tỉnh Vidin"
+ flavor_tur.202.entry: "Cuộc nổi dậy của Chính thống giáo ở tỉnh Vidin$flavor_tur.202.title$"
  flavor_tur.202.desc: "Người dân [ShowReligionAdjective('orthodox')] của [ShowProvinceDefinitionName('vidin_province')] không hài lòng với sự cai trị [ROOT.GetCountry.GetAdjective] của chúng ta trên vùng đất của họ. Một phần nguyên nhân là do sự thù địch giữa hai tôn giáo, với việc các thống đốc địa phương xâm phạm quyền công dân của họ [ROOT.GetCountry.GetFlavorRank]. Họ đã tự tổ chức, gieo rắc sự bất mãn ở những nơi khác trong [ShowAreaName('bulgaria_area')], với mong muốn giành được quyền tự trị theo cách đó. Chúng ta sẽ ứng phó với vấn đề này như thế nào?"
  flavor_tur.202.a: "Nếu chúng muốn nổi loạn, hãy điều quân đội vào."
  flavor_tur.202.b: "Những yêu cầu nhỏ nhặt như vậy không gây hại gì cho chúng ta; hãy cho họ những gì họ muốn."
- tur_all_of_vidin_will_join_revolt: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('vidin_province')] sẽ tham gia [chiprovtsi_uprising.GetName] [revolt|e], và họ sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|-=2%] [pop_satisfaction|e]"
+ tur_all_of_vidin_will_join_revolt: "Tất cả [pops|e] trong [ShowProvinceDefinitionName('vidin_province')] sẽ tham gia [chiprovtsi_uprising.GetName] [revolt|e], và họ sẽ mất  [pop_satisfaction|e][ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%]"
  chiprovtsi_uprising: "Cuộc nổi dậy Chiprovtsi"
 
  flavor_tur.203.title: "[ShowReligionGroupNameWithNoTooltip('muslim')] trong [ShowAreaNameWithNoTooltip('bulgaria_area')]"
  flavor_tur.203.entry: "Người Hồi giáo ở khu vực Bulgaria"
  flavor_tur.203.desc: "Việc chúng ta hoàn toàn kiểm soát [ShowAreaName('bulgaria_area')] đã cho phép đức tin của chúng ta lan rộng đến vùng đất của họ. Mặc dù đó là một quá trình chậm nhưng cũng rất ổn định, tuy nhiên có những thành viên của [GetEstateName('clergy_estate')] muốn chúng ta đánh thuế nhiều hơn lên họ, tước đoạt thêm quyền lợi của họ để buộc họ phải cải đạo sang đức tin chân chính. Tuy nhiên, nếu chúng ta làm vậy, chắc chắn chúng ta sẽ phải đối mặt với tình trạng bất ổn dân sự ở vùng đất của họ, thậm chí có thể dẫn đến một cuộc nổi loạn."
- flavor_tur.203.a: "Càng nhiều công dân càng tốt."
- flavor_tur.203.a.entry: "Càng nhiều công dân càng tốt."
+ flavor_tur.203.a: "Càng nhiều công dân càng tốt.[ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip]"
+ flavor_tur.203.a.entry: "Càng nhiều công dân càng tốt.[ShowReligionGroupAdjectiveWithNoTooltip('muslim')]"
  flavor_tur.203.b: "Chúng ta đừng làm xáo trộn [GetEstateNameWithNoTooltip('dhimmi_estate')] của chúng ta."
  flavor_tur.203.b.entry: "Chúng ta đừng làm xáo trộn $dhimmi_estate$ của chúng ta."
  tur_convert_bulgarian_pops_to_islam_tt: "#Y 10%#! của [ShowCultureName('bulgarian')] hoặc [ShowReligionAdjective('orthodox')] [pops|e] trong [ShowAreaName('bulgaria_area')] sẽ chuyển đổi thành [ROOT.GetCountry.GetReligion.GetName]"
@@ -1755,7 +1755,7 @@
  flavor_tur.216.a: "Chúng ta hãy lập tức bố trí hạm đội của mình ở đó."
 
  flavor_tur.217.title: "Bất ổn ở [ShowAreaNameWithNoTooltip('serbia_area')]"
- flavor_tur.217.entry: "Tình trạng bất ổn ở khu vực Serbia"
+ flavor_tur.217.entry: "Tình trạng bất ổn ở khu vực Serbia$flavor_tur.217.title$"
  flavor_tur.217.desc: "Các cộng đồng [ShowReligionAdjective('orthodox')] ở [ShowAreaName('serbia_area')] không thích cách làm [ROOT.GetCountry.GetReligion.GetAdjective] của chúng ta, đặc biệt là vì họ nghĩ rằng chúng ta đang cố gắng áp đặt chúng lên các thống đốc địa phương. Do đó, họ đang cầm vũ khí và sẵn sàng chiến đấu chống lại chúng ta nếu chúng ta cố gắng mở rộng ảnh hưởng của mình trên vùng đất của họ. Điều này khiến [ROOT.GetCountry.GetGovernment.GetCabinetTitle] của chúng ta lo lắng, họ cho rằng chúng ta nên ngăn chặn bất kỳ cuộc nổi dậy nào kẻo các vùng khác của [ROOT.GetCountry.GetFlavorRank] cũng nổi dậy."
  flavor_tur.217.a: "Chúng tôi đã sẵn sàng đối đầu với họ trên chiến trường."
  flavor_tur.217.b: "Hãy để họ được tự quyết định."
@@ -1770,7 +1770,7 @@
  flavor_tur.218.a.entry: "Hãy đầu tư vào thành phố."
  flavor_tur.218.b: "Đây chắc chắn là một khoản đầu tư tốn kém."
 
- flavor_tur.219.title: "Armatoles"
+ flavor_tur.219.title: "Armatoles$armatoles$"
  flavor_tur.219.entry: "$flavor_tur.219.title$"
  flavor_tur.219.desc: "Người dân [ShowCultureName('greek_culture')] và nói chung là các vùng núi [ShowRegionName('balkan_region')] đã chống lại sự cai trị của chúng ta bằng các lực lượng du kích, liên tục tiến hành các cuộc đột kích vào các tuyến đường thương mại, đường sá và chính quyền của chúng ta, mong muốn tìm thời điểm thích hợp để tấn công chúng ta và giành được quyền tự trị lớn hơn. Những mối đe dọa như vậy hiếm khi ảnh hưởng đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] cho đến gần đây, khi chúng dường như đang tập hợp lại, gây ra sự bất mãn chung trong toàn bộ [ShowRegionNameWithNoTooltip('balkan_region')]."
  flavor_tur.219.a: "Nguyền rủa!"

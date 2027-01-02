@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  REBEL_SUPPORT_TT_TITLE: "Hỗ trợ dân số"
  REBEL_SUPPORT_TT: "Nó được hỗ trợ bởi $POP|Y$ [pops|e]"
  REBEL_SUPPORT_TT_GROUP_SUM: "Có $POP|Y$ [pops|e] người ủng hộ điều này:"
@@ -13,7 +13,7 @@
  REBEL_PROGRESS_LACK_OF_CONTROL: "Từ $GOLD|2$@gold! do thiếu [control|e]: $VAL|2-=%$"
  REBEL_PROGRESS_MODIFIER: "$REBEL$ Bộ điều chỉnh tiến trình nổi loạn"
  REBEL_HOUSE_SUPPORT: "Được hỗ trợ bởi [DYNASTY.GetName]: $VAL|2-=%$"
- REBEL_POWER_OF_SUPPORT: "Cơ sở Nổi dậy [political_power|e]: $VAL|-2V$\nTổng [political_power|e] của [primary_culture|e]: #G -#!$SIZE|V2+$\n[political_power|e] của [primary_culture|e] yếu tố: $SIZE_FACTOR|V2+%$\nQuy mô: $SCALE|V2%$\nNếu sức mạnh của phe nổi dậy vượt quá $PERC|%2V$ sức mạnh của nền văn hóa chính, họ sẽ đạt được tiến bộ."
+ REBEL_POWER_OF_SUPPORT: "Cơ sở Nổi dậy : Tổng  của :  -\n[political_power|e] của  yếu tố: \nQuy mô: \nNếu sức mạnh của phe nổi dậy vượt quá  sức mạnh của nền văn hóa chính, họ sẽ đạt được tiến bộ.[political_power]$VAL|V2$$REQUIRED_POWER|V2$$SHORTFALL|V2$$PROGRESS|+=2%$"
  REBEL_STALLED_CIVIL_WAR: "Bị đóng băng do [civil_war|e]."
  REBEL_STALLED_NOT_ENOUGH: "Bị đóng băng do không có đủ người ủng hộ: #V +/-0.0%#!"
  REBEL_PROGRESS_ESTATE: "[estate_power|e]: $VAL|2-=%$"
@@ -21,7 +21,7 @@
  REBEL_NATIONALISM_SOURCE: "Chủ nghĩa dân tộc\nChủ nghĩa dân tộc cơ bản: $VAL|2=-%$"
  REBEL_NATIONALISM_CULTURE_WAR: "[CULTURE.GetName] [cultural_influence|e] so với [TARGET_CULTURE.GetName] [cultural_tradition|e]: $VAL|-=2%$"
  REBEL_LACK_OF_INTEGRATION: "Thiếu [integration|e]: $VAL|2=-%$"
- 
+
  RSI_HEADER: "Lý do [pops|e] ủng hộ những kẻ nổi loạn này."
  RSI_ESTATE: "$BULLET$[estate|e] [ESTATE.GetNameWithNoTooltip] lý do"
  RSI_ENTRY: "$NAME$: $VAL|2+=%$"
@@ -41,21 +41,21 @@
  rsi_interventions: "cục bộ [building|e] được xây dựng"
 
  FOREIGN_SUPPORT: "Hỗ trợ nước ngoài"
- 
+
  NO_LOCATIONS_FOR_REBELS: "@trigger_no! Không có [locations|e] nơi họ nhận được sự hỗ trợ đầy đủ."
- 
+
  REBEL_POP_AND_X_MORE: "Và $VAL|V$ từ $NUM$ khác biệt hơn [pops|e]."
  REBEL_POP_ENTRY: "$POP_TOOLTIP_STRING$"
  REBEL_LOCATION_TITLE: "Những kẻ nổi loạn ở [Location.GetNameWithNoTooltip]"
  REBEL_LOCATION_WILL_REVOLT: "[location|e] này sẽ tham gia cuộc nổi dậy nếu nó nổ ra!"
  REBEL_LOCATION_UNAFFECTED: "[location|e] này không hỗ trợ bộ [rebels|e] cụ thể này."
  REBEL_LOCATION_UNAFFECTED2: "[location|e] này không có [pops|e] là [rebels|e]."
- 
+
  REBEL_COUNTRY_SUPPORT_ENTRY: "[COUNTRY.GetLongNameWithFlag]: [COUNTRY.GetTotalTaxBase]"
- 
- REBEL_SUPPORT_COUNTRY_TT: "#THỗ trợ từ nước ngoài#!\nHọ nhận được sự hỗ trợ từ những nguồn sau [countries|e]"
+
+ REBEL_SUPPORT_COUNTRY_TT: "ỗ trợ từ nước ngoài#!\nHọ nhận được sự hỗ trợ từ những nguồn sau [countries|e]#T"
  REBEL_COUNTRY_SUPPORT_NONE: "Hiện tại chưa có quốc gia nào."
- 
+
  REBELS_CATEGORY_estate_DESC: "Những kẻ nổi loạn này đang nỗ lực thúc đẩy những lợi ích bị bỏ quên của [ESTATE_TYPE.GetName], và sẽ bắt đầu một [civil_war_with_icon|e] khi họ sẵn sàng."
  REBELS_CATEGORY_nationalist_DESC: "Những kẻ nổi loạn này đang nỗ lực hướng tới [CULTURE.GetName] nền độc lập. Họ sẽ tạo ra [revolt_with_icon|e] khi họ sẵn sàng."
  REBELS_CATEGORY_pretender_DESC: "Những kẻ nổi loạn này đang nỗ lực thay thế [ruler|e] của [REBEL.GetOwner.GetName], và sẽ bắt đầu [civil_war_with_icon|e] khi họ sẵn sàng."
@@ -66,7 +66,7 @@
  REBEL_TT_TEXT_MINOR_REVOLT: "[minor_revolt_icon] Những kẻ nổi loạn này sẽ bắt đầu một [minor_revolt|e] khi tiến độ của họ đạt #W 100%#!."
  REBEL_TT_TEXT_REVOLT: "[civil_war_icon] Những kẻ nổi loạn này sẽ bắt đầu một [civil_war|e] khi tiến độ của họ đạt #W 100%#!."
  REBEL_TT_TEXT_CIVIL_WAR: "[revolt_icon] Những kẻ nổi loạn này sẽ bắt đầu một [revolt|e] khi tiến độ của họ đạt #W 100%#!."
- 
+
  horde_civil_war_pretender: "Lãnh chúa đối địch của [COUNTRY.GetNameWithNoTooltip]"
  horde_civil_war_pretender_country: "$ADJ$ Lãnh chúa đối thủ"
  horde_civil_war_pretender_country_adjective: "$ADJ$ Lãnh chúa đối thủ"
@@ -369,12 +369,12 @@
 
  nikephoros_ii_orsini_revolt_country: "$nikephoros_ii_orsini_revolt$"
  nikephoros_ii_orsini_revolt_country_adjective: "$ADJ$ $Orsini$"
- 
+
  #
  pretender_rebels: "[pretender_rebels_icon] Kẻ giả mạo"
  slave_rebels: "Nô lệ"
  REVOLT_NAME_ENTRY: "$NAME$ Cuộc nổi dậy"
- # 
+ #
  CIVILWAR_FACTION_NAME: "$ADJ$ Cuộc nổi dậy"
  CIVILWAR_FACTION_ADJECTIVE: "$ADJ$"
  CIVILWAR_FACTION_nationalist_NAME: "$ADJ$ Những người theo chủ nghĩa dân tộc"
@@ -398,7 +398,7 @@
  CIVILWAR_FACTION_peasants_estate_ADJECTIVE: "Nông dân"
  CIVILWAR_FACTION_tribes_estate_ADJECTIVE: "Bộ lạc"
  CIVILWAR_FACTION_cossacks_estate_ADJECTIVE: "Cossack"
- 
+
  REBEL_NAME_religious: "[RELIGION.GetAdjectiveWithNoTooltip] Những người cuồng tín"
  REBEL_NAME_nationalist: "[CULTURE.GetNameWithNoTooltip] Những người yêu nước"
  REBEL_NAME_slave: "[COUNTRY.GetAdjectiveWithNoTooltip] Cuộc nổi dậy của nô lệ"

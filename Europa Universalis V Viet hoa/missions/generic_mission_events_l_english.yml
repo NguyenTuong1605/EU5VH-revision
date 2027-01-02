@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  generic_mission_events.4.title: "[arguing_estate.GetNameWithNoTooltip] Biểu tình ở [target_location.GetNameWithNoTooltip]"
  generic_mission_events.4.desc: "[arguing_estate.GetName] bày tỏ mối lo ngại ngày càng tăng về ảnh hưởng ngày càng lớn của [mission_target_estate.GetName] lãnh địa trong triều đình chúng ta. Tại [target_location.GetName], các cuộc biểu tình của họ ngày càng gay gắt hơn, cáo buộc [target_character.GetName] thiên vị và phớt lờ sự cân bằng quyền lực truyền thống. \n\n Tình trạng bất ổn đe dọa làm mất ổn định sự hợp tác được quản lý cẩn thận giữa các lãnh địa và làm suy yếu sự thống nhất nội bộ của [ROOT.GetCountry.GetFlavorRank] chúng ta. Các cố vấn và các nhà quản lý địa phương của chúng ta khuyên chúng ta nên can thiệp trước khi cuộc biểu tình lan rộng ra toàn bộ kinh đô."
@@ -9,7 +9,7 @@
  upset_both_estates_devastate_target_location_tt: "Các cuộc biểu tình có thể vượt tầm kiểm soát, gây ra thiệt hại nghiêm trọng [target_location.GetName] trong quá trình này"
  protests_die_down_tt: "Các cuộc biểu tình nhanh chóng lắng xuống."
 
- generic_mission_events.5.title: "[target_character2.GetName] Yêu cầu quyên góp"
+ generic_mission_events.5.title: " Yêu cầu quyên góp[target_character2.GetNameWithNoTooltip]"
  generic_mission_events.5.desc: "[target_character2.GetName] đã tiếp cận [target_character1.GetName] với một đề xuất được tính toán kỹ lưỡng. [target_character2.GetSheHe] lập luận rằng một khoản quyên góp hào phóng cho [mission_target_estate.GetName] bất động sản sẽ tạo ra các điều kiện cần thiết để mở rộng [target_character2.GetHerHis] vai trò của [ROOT.GetCountry.GetGovernment.GetCabinetTitle] trong \n\nĐề xuất này không chỉ nhằm mục đích nâng cao [target_character2.GetHerHis] vị thế cá nhân mà còn nhằm thắt chặt mối quan hệ giữa [ROOT.GetCountry.GetFlavorRank] và các bất động sản."
  generic_mission_events.5.a: "Đưa ra [target_character2.GetHerHim] một đề nghị [target_character2.GetSheHe] không thể từ chối."
  generic_mission_events.5.b: "Chúng tôi không đủ khả năng chi trả những khoản quyên góp này."
@@ -58,14 +58,14 @@
  generic_mission_events.13.a: "Những nỗ lực của chúng ta đang mang lại kết quả!"
  generic_mission_events.13.b: "Hãy đầu tư vào làn sóng tập trung hóa mới này."
  generic_mission_events.13.c: "Không cần thiết phải can thiệp."
- valid_province_tt: "Có một [province|e] hợp lệ cho tùy chọn [event|e] này"
+ valid_province_tt: "Có một [province|e] hợp lệ cho tùy chọn  này[event_option|e]"
 
  generic_mission_events.14.title: "[target_province.GetNameWithNoTooltip] Chống lại sự tập trung hóa"
  generic_mission_events.14.desc: "Bất chấp tầm nhìn và quyết tâm của [target_character.GetName], người dân [target_province.GetName] ngày càng cảnh giác với xu hướng tập trung hóa gần đây đang áp đặt lên họ. Các trưởng lão trong thị trấn than phiền về những truyền thống đã mất, các quan chức địa phương trì hoãn, và những lời bàn tán về quyền tự trị lan rộng khắp vùng nông thôn. Điều lẽ ra phải mang lại trật tự lại bị coi là sự xâm phạm. Sự phản kháng không bắt nguồn từ sự nổi loạn công khai, mà từ sự im lặng ngoan cố và sự thách thức ngầm, một dòng chảy ngầm đe dọa làm xói mòn chính nền tảng quyền lực của chúng ta trên khắp [ROOT.GetCountry.GetFlavorRank]."
  generic_mission_events.14.a: "Họ quên mất vị trí của mình."
  generic_mission_events.14.b: "Than ôi, họ không thể hiểu được ý định của chúng ta."
  generic_mission_events.14.c: "Hãy đổ lỗi tất cả cho [target_character2.GetShortNameWithNoTooltip]!"
- suitable_character_exists_tt: "Một [character|e] phù hợp cho tùy chọn [event|e] này tồn tại"
+ suitable_character_exists_tt: "Một [character|e] phù hợp cho tùy chọn  này tồn tại[event_option|e]"
 
  generic_mission_events.15.title: "Sự bỏ bê vùng nông thôn"
  generic_mission_events.15.desc: "Người dân [target_province.GetName], cùng với cư dân của trung tâm tỉnh [target_location.GetName], ngày càng bày tỏ sự bất mãn. Khi tầm nhìn của chúng ta ngày càng hướng về các thành phố lớn và sự mở rộng của chính quyền trung ương, các cộng đồng nông thôn này cảm thấy bị bỏ rơi, bị lãng quên trong bóng tối của sự tiến bộ. Lời thỉnh cầu của họ ngày càng lớn hơn: hãy dừng các cuộc cải cách, hãy chú trọng trở lại đến đất đai và hãy nhớ đến những người đã cày cấy đất đai và gắn kết [ROOT.GetCountry.GetFlavorRank] lại với nhau từ bên dưới."

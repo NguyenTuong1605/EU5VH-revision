@@ -1,5 +1,5 @@
-﻿l_english: 
- # valid formats: 
+﻿l_english:
+ # valid formats:
  # name_NAME
  # name_NAME.[culture]
  # name_NAME.[language]
@@ -16,7 +16,7 @@
  # diminutive is used when a character has no dynasty
  # genitive is used when a patronym, e.g. as in Irish usage
  #
- # you can also join compound names like this so they can have a unique form in some languages: 
+ # you can also join compound names like this so they can have a unique form in some languages:
  # name_michael.name_angel.north_italian_language: "Michelangelo"
  #
  diminutive: "Nhỏ bé"
@@ -199,7 +199,7 @@
  name_adam.baltic_language: "Adomas"
  name_adam.latvian_dialect: "Adams"
  name_adam.arpitan_dialect: "Adam"
- name_adam.dalmatian_dialect: "Adam"
+ name_adam.dalmatian_dialect: "Adam$name_adam$"
  name_adam.greek_language: "Adám" # Αδάμ
  name_adam.hungarian_language: "Ádám"
  name_adam.south_italian_language: "Adamo"
@@ -208,7 +208,7 @@
  #
  name_adela: "Adela" # Tiếng Tây Ban Nha & Tiếng Ba Lan
  name_adela.arpitan_dialect: "Adèla"
- name_adela.catalan_dialect: "Adela"
+ name_adela.catalan_dialect: "Adela$name_adela$"
  name_adela.french_language: "Adèle"
  name_adela.german_language: "Adelina"
  name_adela.occitan_language: "Adèla"
@@ -266,7 +266,7 @@
  name_adolf.spanish_language: "Adolfo"
  #
  name_adonis: "Adonis" # Tiếng Anh & Tiếng Pháp
- name_adonis.catalan_dialect: "Adonis"
+ name_adonis.catalan_dialect: "Adonis$name_adonis$"
  name_adonis.occitan_language: "Adònis"
  name_adonis.south_italian_language: "Xong"
  name_adonis.greek_language: "Ádonis"
@@ -474,7 +474,7 @@
  name_alban: "Alban" # Occitan
  name_alban.french_language: "Aubain"
  name_alban.south_italian_language: "Albano"
- name_alban.dalmatian_dialect: "Alban"
+ name_alban.dalmatian_dialect: "Alban$name_alban$"
  name_alban.spanish_language: "Albano"
  name_alban.greek_language: "Albános"
  #
@@ -963,7 +963,7 @@
  name_anastasius.occitan_language: "Anastasi"
  name_anastasius.south_italian_language: "Anastasio"
  name_anastasius.spanish_language: "Anastasio"
- # 
+ #
  name_anatoly: "Anatoly"
  name_anatoly.belarusian_dialect: "Anatoliy" # Анатоль Tiếng Belarus
  name_anatoly.catalan_dialect: "Anatoli"
@@ -976,7 +976,7 @@
  name_anatoly.ruthenian_language: "Anatolii" # Tiếng Nga
  #
  name_andrea: "Andrea" # Tiếng Tây Ban Nha
- name_andrea.catalan_dialect: "Andrea"
+ name_andrea.catalan_dialect: "Andrea$name_andrea$"
  name_andrea.french_language: "Andrée"
  name_andrea.lombard_dialect.diminutive: "Andreina"
  name_andrea.occitan_language: "Andrieva"
@@ -2076,7 +2076,7 @@
  name_bernard.greek_language: "Bernárdos" # Βερνάρδος
  name_bernard.hungarian_language: "Bernát"
  name_bernard.latin_language: "Bernardus" # nhà thờ thời trung cổ tiếng Latin
- name_bernard.low_german_dialect: "Bernard"
+ name_bernard.low_german_dialect: "Bernard$name_bernard$"
  name_bernard.occitan_language: "Bernat" # Cũng bằng tiếng Catalan
  name_bernard.portuguese_language: "Bernardo"
  name_bernard.scandinavian_language: "Bernhard"
@@ -2725,7 +2725,7 @@
  #
  name_casper: "Casper"
  name_casper.basque_language: "Gaspar"
- name_casper.catalan_dialect: "Gaspar"
+ name_casper.catalan_dialect: "Gaspar$name_casper$"
  name_casper.french_language: "Gaspard"
  name_casper.german_language: "Kaspar"
  name_casper.greek_language: "Gásparos" # Γάσπαρος
@@ -3578,7 +3578,7 @@
  #
  name_daniel: "Daniel" # Ba Lan
  name_daniel.belarusian_dialect: "Daniil" # Данііл Tiếng Belarus
- name_daniel.catalan_dialect: "Daniel"
+ name_daniel.catalan_dialect: "Daniel$name_daniel$"
  name_daniel.church_slavonic_language: "Danijel"
  name_daniel.east_slavic_language: "Daniil" # Даниил Tiếng Nga
  name_daniel.greek_language: "Daniíl" # Δανιήλ
@@ -4097,17 +4097,17 @@
  name_duffy.gaelic_language.genitive: "Dubthaich"
  #
  name_dulkadir: "Dulkadir"
- # 
+ #
  name_duncan: "Duncan"
  name_duncan.gaelic_language: "Donnchadh"
  name_duncan.gaelic_language.genitive: "Donnchadha"
- # 
+ #
  name_dunja: "Dunja"
- # 
+ #
  name_dunne: "Dunne"
  name_dunne.gaelic_language: "Dunn"
  name_dunne.gaelic_language.genitive: "Duinn"
- # 
+ #
  name_dunya: "Dunya"
  name_dunya.azeri_dialect: "Thế giới"
  name_dunya.turkmen_dialect: "Dünyä"
@@ -4768,7 +4768,7 @@
  name_eve.arpitan_dialect: "Èva"
  name_eve.baltic_language: "Ieva"
  name_eve.basque_language: "Eba"
- name_eve.catalan_dialect: "Eva"
+ name_eve.catalan_dialect: "Eva$name_eve$"
  name_eve_dogon_language: "Hawa"
  name_eve.east_slavic_language: "Yeva" # Tiếng Nga (Ева)
  name_eve.english_language: "Đêm"
@@ -4866,9 +4866,9 @@
  name_fantinus.south_italian_language: "Fantino"
  name_fantinus.spanish_language: "Fantino"
  name_fantinus.greek_language: "Phantínos"
- # 
+ #
  name_faraj: "Faraj"
- # 
+ #
  name_farhad: "Farhad"
  name_farhad.turkish_language: "Ferhad"
  #
@@ -4980,7 +4980,7 @@
  name_fergal.english_language: "Farrell"
  name_fergal.gaelic_language: "Fearghal"
  name_fergal.gaelic_language.genitive: "Fearghail"
- # 
+ #
  name_fergus: "Fergus"
  name_fergus.gaelic_language: "Fearghus"
  #
@@ -5056,10 +5056,10 @@
  name_flynn: "Flynn"
  name_flynn.gaelic_language: "Flann"
  name_flynn.gaelic_language.genitive: "Floinn"
- # 
+ #
  name_fingon: "Fingon"
  name_fingon.gaelic_language: "Fionghuine"
- # 
+ #
  name_finlay: "Finlay"
  name_finlay.gaelic_language: "Fionnlagh"
  #
@@ -5300,7 +5300,7 @@
  name_gabriel.ruthenian_language: "Havryil"
  name_gabriel.serbo_croatian_language: "Gavrilo"
  name_gabriel.croatian_dialect: "Gabrijel"
- name_gabriel.slovene_dialect: "Gabrijel"
+ name_gabriel.slovene_dialect: "Gabrijel$name_gabriel$"
  name_gabriel.south_arabic_language: "Jibrīl"
  name_gabriel.south_italian_language: "Gabriele"
  name_gabriel.sardinian_dialect: "Gabrieli"
@@ -6094,7 +6094,7 @@
  name_harold.greek_language: "Áraltos" # Άραλτος
  name_harold.scandinavian_language: "Harald"
  name_harold.spanish_language: "Haroldo"
- # 
+ #
  name_harthacnut: "Harthacnut"
  name_harthacnut.scandinavian_language: "Hardeknud"
  #
@@ -7771,10 +7771,10 @@
  name_kera.greek_language: "Kéra"
  #
  name_keratsa: "Keratsa"
- # 
+ #
  name_kestutis: "Kestutis"
  name_kestutis.baltic_language: "Kęstutis"
- # 
+ #
  name_keyqobad: "Keyqobad"
  name_keyqobad.arabic_language: "Keyqobâd"
  name_keyqobad.turkish_language: "Keykubad"
@@ -9643,7 +9643,7 @@
  #
  name_montserrat: "Montserrat"
  name_montserrat.greek_language: "Monsertát"
- # 
+ #
  name_moon: "Mặt trăng"
  name_moon.arabic_language: "Qamar"
  #
@@ -10113,7 +10113,7 @@
  name_oleg.novgorodian_dialect: "Olegŭ"
  name_oleg.ruthenian_language: "Oleh" # Олег Ukraina
  name_oleg.greek_language: "Óleg"
- 
+
  #
  name_olga: "Olga"
  name_olga.german_language: "Helga"
@@ -10584,7 +10584,7 @@
  name_petronius.south_italian_language: "Petronio"
  name_petronius.sicilian_dialect: "Pitroniu"
  name_petronius.spanish_language: "Petronio"
- # 
+ #
  name_phelan: "Phelan"
  name_phelan.gaelic_language: "Faolán"
  #
@@ -11151,7 +11151,7 @@
  name_regina.church_slavonic_language.alternative: "Raina"
  name_regina.church_slavonic_language.diminutive: "Raya"
  name_regina.greek_language: "Regína"
- # 
+ #
  name_reginald: "Reginald"
  name_reginald.arpitan_dialect: "Renôd"
  name_reginald.belarusian_dialect: "Ragvalod" # Рагвалод Tiếng Belarus
@@ -11377,7 +11377,7 @@
  name_roger.serbo_croatian_language: "Rudjer"
  name_roger.spanish_language: "Rogelio"
  name_roger.turkish_language: "Rojer"
- # 
+ #
  name_roland: "Roland"
  name_roland.brythonic_language: "Llychlyn"
  name_roland.dutch_dialect: "Roeland"
@@ -13399,7 +13399,7 @@
  #
  name_walderam: "Walderam"
  name_walderam.dutch_dialect: "Waelram"
- # 
+ #
  name_wali: "Wali"
  name_wali.arabic_language: "Walī"
  #
@@ -13750,7 +13750,7 @@
  #
  name_wineke: "Rượu vang"
  name_wineke.low_german_dialect: "Weneke"
- # 
+ #
  name_wojciech: "Wojciech"
  name_wojciech.czechslovak_language: "Vojtěch"
  name_wojciech.slovak_dialect: "Vojtech"

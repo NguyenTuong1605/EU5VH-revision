@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_dai.1.title: "Chiến dịch [ROOT.GetCountry.GetAdjectiveWithNoTooltip] chống lại [target_country.GetNameWithNoTooltip]"
  flavor_dai.1.entry: "Chiến dịch Đại Việt chống Champa"
  flavor_dai.1.desc: "Xung đột giữa [ROOT.GetCountry.GetLongName] và [target_country.GetLongName] đã tồn tại hàng thế kỷ trong mối quan hệ [ROOT.GetCountry.GetCulture.GetName]-[target_country.GetCulture.GetName]. Một lần nữa, sự cai trị của [target_country.GetNameWithNoTooltip] cho thấy sự yếu kém, khiến chúng trở thành mục tiêu dễ dàng bị đánh bại hoàn toàn."

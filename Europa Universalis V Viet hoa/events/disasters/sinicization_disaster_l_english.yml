@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   reverse_key: "Chúng ta hãy thay đổi hướng đi."
   nonsense_key: "Vớ vẩn!"
   estate_intro_paragraph: "Không có gì đáng ngạc nhiên khi các vị chức sắc [target_emperor_scope.GetAdjective] không kết bạn với những người nắm quyền lực trong nước ta. Các thế lực bên ngoài xâm lược [ROOT.GetCountry.GetFlavorRank] của chúng ta hiếm khi giữ được mối quan hệ tốt với hiện trạng đã được thiết lập."
@@ -35,7 +35,7 @@
   sinicization_disaster.6.desc: "$estate_intro_paragraph$\n\nTrường hợp này cũng tương tự với [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], $continuation_key$"
   sinicization_disaster.6.a: "$reverse_key$"
   sinicization_disaster.6.b: "$nonsense_key$"
-  
+
   sinicization_disaster.7.title: "Yêu cầu của các nhánh sông"
   sinicization_disaster.7.desc: "Chưa bao giờ các đại diện của [target_emperor_scope.GetLongName] lại đưa ra những yêu cầu cống nạp táo bạo đến vậy. Bất chấp các thỏa thuận trước đó của chúng ta, họ đã xông vào [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta với những yêu cầu trắng trợn nhằm tiếp tục tài trợ cho hành vi vô đạo đức của [target_emperor_scope.GetAdjectiveWithNoTooltip] [target_emperor_scope.GetGovernment.GetCourtTitle]. Đây chắc chắn là sai lầm mới nhất trong một loạt các cuộc giao tiếp ngoại giao thất bại, và là dấu hiệu cho thấy họ đơn giản là không tôn trọng chúng ta..."
   sinicization_disaster.7.a: "Ném chúng ra khỏi cửa sổ!"

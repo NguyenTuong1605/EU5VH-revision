@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ere.1.title: "Nỗ lực giành độc lập"
  flavor_ere.1.entry: "$flavor_ere.1.title$"
  flavor_ere.1.desc: "Từ lâu, những kẻ thống trị ở phương Đông đã áp đặt quyền lực lên người dân chúng ta. Với sự sụp đổ của chế độ cũ và sự cai trị của Ilkhanids, nhiều lãnh chúa đã tìm cách mở rộng lãnh thổ của họ khắp [ShowRegionName('persia_region')] và thậm chí đến tận [ShowRegionName('anatolia_region')]. Tuy nhiên, vì lãnh thổ của chúng ta khá rộng lớn, vấn đề độc lập của chúng ta trở nên cấp bách..."
@@ -19,11 +19,11 @@
  flavor_ere.3.a: "Mong [target_character.GetSheHe] sống lâu!"
  flavor_ere.3.a.entry: "Mong ông ấy sống lâu!"
  beardless_prophet: "Nhà tiên tri không râu"
- flavor_ere.3.historical_info: "Nắm quyền ở Trung Anatolia sau cái chết của Hasan Kuchak, Eretna tự xưng là sultan và cho đúc tiền mang tên mình. Ông mở rộng lãnh thổ đáng kể, kiểm soát các vùng từ Konya đến Erzurum, bao gồm các thành phố như Ankara, Kayseri và Sivas, từng là kinh đô của ông vào những thời điểm khác nhau. Là một nhà cai trị tài ba, Eretna đã lợi dụng sự hỗn loạn chính trị ở Ai Cập và cái chết của các nhà lãnh đạo đối thủ để củng cố và mở rộng lãnh thổ của mình. Trong khi ông giành được sự ủng hộ của các bộ lạc Mông Cổ được gọi là người Tatar Qara và làm nổi bật di sản Mông Cổ của mình thông qua tiền xu, ông đã bổ nhiệm các Mamluk và người Thổ Nhĩ Kỳ địa phương vào các vị trí chủ chốt một cách chiến lược để tránh sự trỗi dậy của người Mông Cổ. Là một người cai trị uyên bác và được kính trọng, Eretna đã duy trì trật tự và ổn định trong suốt triều đại của mình."
+ flavor_ere.3.historical_info: "Nắm quyền ở Trung Anatolia sau cái chết của Hasan Kuchak, Eretna tự xưng là sultan và cho đúc tiền mang tên mình. Ông mở rộng lãnh thổ đáng kể, kiểm soát các vùng từ Konya đến Erzurum, bao gồm các thành phố như Ankara, Kayseri và Sivas, từng là kinh đô của ông vào những thời điểm khác nhau. Là một nhà cai trị tài ba, Eretna đã lợi dụng sự hỗn loạn chính trị ở Ai Cập và cái chết của các nhà lãnh đạo đối thủ để củng cố và mở rộng lãnh thổ của mình. Trong khi ông giành được sự ủng hộ của các bộ lạc Mông Cổ được gọi là người Tatar Qara và làm nổi bật di sản Mông Cổ của mình thông qua tiền xu, ông đã bổ nhiệm các Mamluk và người Thổ Nhĩ Kỳ địa phương vào các vị trí chủ chốt một cách chiến lược để tránh sự trỗi dậy của người Mông Cổ. Là một người cai trị uyên bác và được kính trọng, Eretna đã duy trì trật tự và ổn định trong suốt triều đại của mình.$mamluk$"
 
  flavor_ere.4.title: "Một vị chỉ huy đầy triển vọng"
  flavor_ere.4.entry: "$flavor_ere.4.title$"
- flavor_ere.4.desc: "Trên chiến trường, hành động nhanh chóng và quyết đoán có thể giữ vững ranh giới giữa một thất bại thảm hại và một chiến thắng vẻ vang. Đưa ra những quyết định khó khăn nhất và duy trì lợi thế chiến thuật chỉ là một trong nhiều điểm mạnh. Là một người lính dày dạn kinh nghiệm, anh ta đã tham gia nhiều cuộc đụng độ với tư cách là một người lính bộ binh và gần đây đã thăng tiến trong quân đội của chúng ta."
+ flavor_ere.4.desc: "Trên chiến trường, hành động nhanh chóng và quyết đoán có thể giữ vững ranh giới giữa một thất bại thảm hại và một chiến thắng vẻ vang. Đưa ra những quyết định khó khăn nhất và duy trì lợi thế chiến thuật chỉ là một trong nhiều điểm mạnh. Là một người lính dày dạn kinh nghiệm, anh ta đã tham gia nhiều cuộc đụng độ với tư cách là một người lính bộ binh và gần đây đã thăng tiến trong quân đội của chúng ta.[target_character.GetName]"
  flavor_ere.4.a: "Giao cho anh ta quyền chỉ huy một đơn vị."
  flavor_ere.4.b: "Chúng ta không có chỗ cho nông dân!"
  target_character_will_make_fine_general_tt: "[target_character.GetShortNameWithNoTooltip] sẽ có thể đóng vai trò là một vị tướng"
@@ -40,4 +40,4 @@
  flavor_ere.6.desc: "Sự ra đi đáng tiếc của [ere_suli_scope.GetName] đã giáng một đòn khủng khiếp vào tinh thần của người cai trị kính yêu của chúng ta [ruler_scope.GetName] đến mức các nghi lễ tang lễ thông thường dường như không đủ để tôn vinh ký ức của bà.\n\n Một kiến trúc sư nổi tiếng [ShowCultureName('armenian_culture')] tên là [ere_kaluyan_scope.GetName] đã đề xuất xây dựng một [ShowBuildingTypeName('madrasa')] mới ở [ShowLocationName('kayseri')] mang tên [ere_suli_scope.GetShortNameWithNoTooltip] như một cách để bất tử hóa bà mãi mãi."
  flavor_ere.6.a: "Hãy thuê người đó và xây dựng nó."
  flavor_ere.6.b: "Chúng ta không đủ khả năng chi trả."
- 
+

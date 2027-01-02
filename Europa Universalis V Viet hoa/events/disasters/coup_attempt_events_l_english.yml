@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
   coup_attempt.1.title: "Sắt và Sự phản bội"
   coup_attempt.1.desc: "Không khí đặc quánh những lời thì thầm phản bội. Một âm mưu đã bén rễ trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, nhằm lật đổ sự cai trị của [target_character.GetName]. Các cận thần thì thầm sau cánh cửa đóng kín, và chính nền tảng của [ROOT.GetCountry.GetFlavorRank] chúng ta đang lung lay. Chúng ta phải hành động nhanh chóng và dứt khoát trước khi tội phản quốc biến thành đổ máu. Nếu chúng ta không huy động những người được ủy thác, những kẻ âm mưu sẽ càng táo bạo hơn, tấn công khi chúng ta dễ bị tổn thương nhất, gây ra sự bất ổn kéo dài."
   coup_attempt.1.a: "Hãy truy quét và tiêu diệt những kẻ âm mưu!"

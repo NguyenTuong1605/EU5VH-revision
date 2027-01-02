@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_por.1.title: "[columbus_scope.GetNameWithNoTooltip]"
  flavor_por.1.entry: "Christopher Columbus ở Bồ Đào Nha"
  flavor_por.1.desc: "Mong muốn tìm được tuyến đường biển đến $india$ đã chiếm lấy [ShowSubContinentName('western_europe')]. [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta hiện đang được một nhà hàng hải [ShowCultureName('ligurian')] tiếp cận, người này tuyên bố rằng tuyến đường phía tây để đến $india$ là lựa chọn tốt hơn so với việc tìm đường vòng qua [ShowSubContinentName('southern_africa')]. Mặc dù một số cố vấn của chúng ta bác bỏ cơ sở của tuyên bố này, nhưng đây có thể là một khoản đầu tư đáng giá."
@@ -39,7 +39,7 @@
  flavor_por.6.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng tôi đã quyết định rằng triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] nên được nhận một nơi chôn cất mới. Vì mục đích này, những kế hoạch tốn kém cho một tu viện đã được lập ra và hiện đã sẵn sàng để thực hiện."
  flavor_por.6.a: "Nó sẽ thể hiện vinh quang của chúng ta."
  flavor_por.6.b: "Nó quá đắt."
- flavor_por.6.historical_info: "Việc xây dựng Tu viện Jerónimos bắt đầu vào năm 1501 và ban đầu được Manuel I tài trợ bằng thu nhập từ thuế Vintena da Pimenta đánh vào hàng hóa từ châu Phi và Viễn Đông. Tu viện cũng trở thành nơi chôn cất Manuel I và các vị vua Bồ Đào Nha tương lai thuộc các dòng họ Aviz và Bragança. Công việc bị gián đoạn vào năm 1580 khi Bồ Đào Nha, sau cái chết của Sebastian I và cuộc khủng hoảng kế vị, sáp nhập với Tây Ban Nha. Khi Bồ Đào Nha giành lại độc lập vào năm 1640, tu viện tiếp tục được xây dựng với việc bổ sung trần lát gạch vàng vào năm 1669 và các bức bích họa lớn được hoàn thành vào cuối thế kỷ 18. Vào thế kỷ 19, hài cốt của Vasco da Gama và Luís de Camões cũng được chuyển đến tu viện."
+ flavor_por.6.historical_info: "Việc xây dựng Tu viện Jerónimos bắt đầu vào năm 1501 và ban đầu được Manuel I tài trợ bằng thu nhập từ thuế Vintena da Pimenta đánh vào hàng hóa từ châu Phi và Viễn Đông. Tu viện cũng trở thành nơi chôn cất Manuel I và các vị vua Bồ Đào Nha tương lai thuộc các dòng họ Aviz và Bragança. Công việc bị gián đoạn vào năm 1580 khi Bồ Đào Nha, sau cái chết của Sebastian I và cuộc khủng hoảng kế vị, sáp nhập với Tây Ban Nha. Khi Bồ Đào Nha giành lại độc lập vào năm 1640, tu viện tiếp tục được xây dựng với việc bổ sung trần lát gạch vàng vào năm 1669 và các bức bích họa lớn được hoàn thành vào cuối thế kỷ 18. Vào thế kỷ 19, hài cốt của Vasco da Gama và Luís de Camões cũng được chuyển đến tu viện.#italic#!"
 
  flavor_por.7.title: "Các nhà thám hiểm đến Ấn Độ"
  flavor_por.7.entry: "$flavor_por.7.title$"
@@ -62,8 +62,8 @@
  flavor_por.9.b: "Tìm kiếm mối quan hệ tốt hơn trong khu vực."
  careful_trade_expansion: "Mở rộng thương mại cẩn trọng"
 
- flavor_por.10.title: "Thống đốc Martim Afonso de Sousa"
- flavor_por.10.entry: "$flavor_por.10.title$"
+ flavor_por.10.title: "Thống đốc Martim Afonso de Sousa[martim_afonso_de_sousa.GetNameWithNoTooltip]"
+ flavor_por.10.entry: "$name_martin.portuguese_language$$afonso_de_sousa_dynasty$"
  flavor_por.10.desc: "Lãnh thổ thuộc địa của chúng ta ở [ShowRegionName('brazil_region')] gần đây gặp khó khăn trong việc tìm ra phản ứng thống nhất đối với nạn cướp biển dọc bờ biển. Mặc dù những vấn đề này hiện tại có quy mô nhỏ, chúng ta nên hành động ngay để ngăn chặn nó leo thang ngoài tầm kiểm soát. Bổ nhiệm một thống đốc có năng lực sẽ là bước đầu tiên hướng tới mục tiêu này."
  flavor_por.10.a: "Bổ nhiệm de Sousa."
  flavor_por.10.historical_info: "Những người tiên phong trong việc định cư được cấp những dải đất trải dài từ bờ biển Brazil vào sâu trong nội địa. Các chủ đất, thường là các thuyền trưởng, đã bố trí người định cư trong các lãnh địa của họ và có trách nhiệm bảo vệ và đảm bảo công lý cho họ. Vì các lãnh địa này độc lập, họ không thể tự vệ trước cướp biển nước ngoài. Được vua João III của Bồ Đào Nha cử đến Brazil, De Sousa đã thành công trong việc chống lại nạn cướp biển và đẩy mạnh nỗ lực thuộc địa hóa vào sâu trong nội địa Brazil. Năm 1534, ông được phong làm thuyền trưởng danh dự của São Vicente vì những nỗ lực của mình."
@@ -94,23 +94,23 @@
 
  flavor_por.17.title: "Một thời kỳ bất ổn"
  flavor_por.17.entry: "$flavor_por.17.title$"
- flavor_por.17.desc: "Việc không có người thừa kế nam còn sống đang đặt tương lai của [ROOT.GetCountry.GetFlavorRank] vào nguy cơ bị can thiệp từ nước ngoài. Nếu con gái của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] kế vị [ROOT.GetCountry.GetGovernment.GetRuler.GetHimHer], cô ấy có nguy cơ trở thành một con rối cho người chồng, người sẽ cai trị [ROOT.GetCountry.GetName] thay cô ấy. \n\n [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đang đề xuất chúng ta thay đổi luật kế vị để loại trừ [heir.GetName] khỏi việc thừa kế vương miện. Họ đã đoàn kết trong mục tiêu chọn người anh cùng cha khác mẹ bất hợp pháp và quý tộc [john_avis.GetName] để thay thế [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer], nếu [ROOT.GetCountry.GetGovernment.GetRulerTitle] không có người thừa kế nam."
+ flavor_por.17.desc: "Việc không có người thừa kế nam còn sống đang đặt tương lai của [ROOT.GetCountry.GetFlavorRank] vào nguy cơ bị can thiệp từ nước ngoài. Nếu con gái của  kế vị , cô ấy có nguy cơ trở thành một con rối cho người chồng, người sẽ cai trị  thay cô ấy. \n\n [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đang đề xuất chúng ta thay đổi luật kế vị để loại trừ [heir.GetName] khỏi việc thừa kế vương miện. Họ đã đoàn kết trong mục tiêu chọn người anh cùng cha khác mẹ bất hợp pháp và quý tộc [john_avis.GetName] để thay thế [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer], nếu [ROOT.GetCountry.GetGovernment.GetRulerTitle] không có người thừa kế nam.[ROOT.GetCountry.Custom('GetFlavorPor17SuccessionConcern')]"
  flavor_por.17.a: "Hãy từ chối lời đề nghị của họ."
  flavor_por.17.a.custom: "[ShowPopTypeName('burghers')] và [ShowPopTypeName('nobles')] trong [GetCountry('POR').GetName] mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
- flavor_por.17.tt1: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] sẽ cố gắng đưa John Avis lên ngôi."
+ flavor_por.17.tt1: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] sẽ cố gắng đưa John Avis lên ngôi.[john_avis.GetNameWithNoTooltip]"
  flavor_por.17.tt2: "Lòng dũng cảm mà [ROOT.GetCountry.GetGovernment.GetRulerTitle] thể hiện được ghi nhận vì đã đứng lên chống lại [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')]"
  avis_supporters: "Những người ủng hộ João Avis"
  flavor_por.17.b: "Chúng tôi nhất trí."
  flavor_por.17.tt3: "[heir.GetName] sẽ bị loại khỏi danh sách kế vị"
 
- flavor_por.19.title: "[joao_braganca.GetNameWithNoTooltip]"
+ flavor_por.19.title: "[target_character.GetNameWithNoTooltip]"
  flavor_por.19.entry: "João de Bragança"
- flavor_por.19.desc: "Ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đang suy yếu, với sự ủng hộ ít ỏi tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] và không có vị trí [ROOT.GetCountry.GetGovernment.GetCabinetTitle] nào được phân bổ cho lãnh địa của họ. Các gián điệp của chúng ta báo cáo rằng [joao_braganca.GetName] đang tìm kiếm sự ủng hộ để lật đổ [ROOT.GetCountry.GetGovernment.GetRuler.GetName], đổi lại là khôi phục quyền lực và đặc quyền của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
- flavor_por.19.desc_subject: "Ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đang suy yếu, với rất ít đại diện tại triều đình và không có ảnh hưởng gì trong các vấn đề đối ngoại hay nội chính. Các điệp viên của chúng ta báo cáo rằng [joao_braganca.GetName] đang lên kế hoạch lật đổ sự cai trị của [overlord.GetCountry.GetAdjective] và khôi phục nền độc lập của [ROOT.GetCountry.GetName]. Ông ta được sự ủng hộ của một nhóm được gọi là #italic Bốn Mươi Kẻ Âm Mưu #!, trong số [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], và dự kiến sẽ ra tay bất cứ lúc nào."
+ flavor_por.19.desc: "Ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đang suy yếu, với sự ủng hộ ít ỏi tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] và không có vị trí [ROOT.GetCountry.GetGovernment.GetCabinetTitle] nào được phân bổ cho lãnh địa của họ. Các gián điệp của chúng ta báo cáo rằng  đang tìm kiếm sự ủng hộ để lật đổ [ROOT.GetCountry.GetGovernment.GetRuler.GetName], đổi lại là khôi phục quyền lực và đặc quyền của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')].[target_character.GetName]"
+ flavor_por.19.desc_subject: "Ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đang suy yếu, với rất ít đại diện tại triều đình và không có ảnh hưởng gì trong các vấn đề đối ngoại hay nội chính. Các điệp viên của chúng ta báo cáo rằng  đang lên kế hoạch lật đổ sự cai trị của [overlord.GetCountry.GetAdjective] và khôi phục nền độc lập của [ROOT.GetCountry.GetName]. Ông ta được sự ủng hộ của một nhóm được gọi là #italic Bốn Mươi Kẻ Âm Mưu #!, trong số [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')], và dự kiến sẽ ra tay bất cứ lúc nào.[target_character.GetName]"
  flavor_por.19.a: "Hãy thoái vị để nhường chỗ cho ông ta."
- flavor_por.19.tt1: "Ông ta được thêm vào với tư cách là [character|e] và chiếm lấy ngai vàng với sự hỗ trợ của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
- flavor_por.19.b: "Hãy để anh ấy dẫn đầu cuộc chiến."
- flavor_por.19.tt2: "Ông tập hợp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] để ủng hộ cuộc chiến của mình nhằm loại bỏ [target_root_country.GetName] ảnh hưởng của [GetCountry('SPA').GetAdjective]"
+ flavor_por.19.tt1: "Ông ta được thêm vào với tư cách là [character|e] và chiếm lấy ngai vàng với sự hỗ trợ của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')][target_character.GetNameWithNoTooltip]"
+ flavor_por.19.b: "Hãy để anh ấy dẫn đầu cuộc chiến.[target_character.GetNameWithNoTooltip]"
+ flavor_por.19.tt2: "Ông tập hợp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] để ủng hộ cuộc chiến của mình nhằm loại bỏ [target_root_country.GetName] ảnh hưởng của [GetCountry('SPA').GetAdjective][target_character.GetSheHe|U][target_character.GetHisHer]"
  flavor_por.19.c: "Không nhượng bộ."
  STATIC_MODIFIER_NAME_braganca_rebellion: "Cuộc nổi dậy Bragança"
  flavor_por.19.d: "Chúng tôi không muốn gây rắc rối."
@@ -135,7 +135,7 @@
  flavor_por.23.title: "Tu viện Batalha"
  flavor_por.23.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta đã hứa với Đức Mẹ Maria một tu viện để tôn vinh Người nếu [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] giành chiến thắng trong cuộc chiến chống lại [loser.GetName]. Cuộc chiến đã thắng lợi, và giờ là lúc để thực hiện lời thề đó."
  flavor_por.23.a: "Vì vinh quang!"
- flavor_por.23.historical_info: "Sau trận chiến Aljubarrota năm 1385, nơi quân đội Bồ Đào Nha đánh bại quân đội Castilia, Vua John I của Bồ Đào Nha đã thực hiện lời hứa của mình là dành một tu viện cho Đức Trinh Nữ Maria để tưởng nhớ chiến thắng. $batalha_monastery_desc$"
+ flavor_por.23.historical_info: "Sau trận chiến Aljubarrota năm 1385, nơi quân đội Bồ Đào Nha đánh bại quân đội Castilia, Vua John I của Bồ Đào Nha đã thực hiện lời hứa của mình là dành một tu viện cho Đức Trinh Nữ Maria để tưởng nhớ chiến thắng. $batalha_monastery_work_of_art_desc$"
 
  flavor_por.24.title: "Đền thờ [ROOT.GetCountry.GetGovernment.GetAdjective|U]"
  flavor_por.24.entry: "$flavor_por.24.title$"
@@ -164,7 +164,7 @@
  flavor_por.27.desc: "Khi chúng tôi lần đầu tiên đặt chân lên bờ biển $india$, tin tức về những người theo Chúa Cứu Thế Giê-su Ki-tô của chúng tôi đã sớm đến tai chúng tôi. Họ đang phải đối mặt với sự bức hại từ những người [ShowReligionGroupAdjective('muslim')] đông đảo hơn và những người theo [ShowReligionName('hindu')], vì vậy một lợi ích chung để liên minh với nhau đã được hình thành.\n\nTuy nhiên, khi người dân của chúng tôi bắt đầu sống chung với họ, họ sớm nhận ra rằng họ có những nghi lễ và cách sử dụng tôn giáo khác nhau của chúng tôi, không phải lúc nào cũng được chấp thuận. Nhiều ý kiến cho rằng chúng tôi nên can thiệp và đưa họ trở lại con đường đúng đắn, trong khi những người khác lập luận rằng họ nên được phép tiếp tục thực hiện các nghi lễ của mình."
  flavor_por.27.a: "Họ nên gia nhập đàn của chúng ta."
  flavor_por.27.b: "Miễn là họ là người theo đạo Cơ đốc..."
- flavor_por.27.historical_info: "Năm 1498, các tín đồ Kitô giáo Thánh Thomas gặp người Bồ Đào Nha trong cuộc thám hiểm của Vasco da Gama, và họ đã liên minh với nhau do vị thế bấp bênh của mình giữa sự bất ổn chính trị và áp lực từ các nhà cai trị khu vực. Người Bồ Đào Nha, với mục tiêu thống trị thương mại gia vị và truyền bá Kitô giáo, đã thiết lập Padroado Real, trao quyền lực giáo hội tại các vùng lãnh thổ bị chinh phục. Ban đầu được thực hiện một cách thận trọng, sự khuất phục của người Bồ Đào Nha đối với các tín đồ Kitô giáo Thánh Thomas đã gia tăng sau năm 1552, với những động thái chiến lược dẫn đến việc cô lập cộng đồng này khỏi hệ thống phẩm trật của họ vào năm 1575. Năm 1599, Tổng Giám mục Goa, Aleixo de Menezes, đã đảm bảo sự phục tùng của vị Tổng Giám mục cuối cùng, khởi xướng Công đồng Diamper. Công đồng, do Menezes triệu tập, đã thực hiện các cải cách phụng vụ, lên án một số phong tục và chính thức đưa các tín đồ Kitô giáo Thánh Thomas vào Giáo hội Công giáo. Tuy nhiên, các hành động của người Bồ Đào Nha, bao gồm việc đốt các văn bản tiếng Syriac và xóa bỏ hệ thống đẳng cấp, đã gây ra sự bất mãn và châm ngòi cho sự phản kháng công khai trong cộng đồng trong những năm tiếp theo, đánh dấu một thời kỳ phức tạp của các cuộc xung đột văn hóa và tôn giáo."
+ flavor_por.27.historical_info: "Năm 1498, các tín đồ Kitô giáo Thánh Thomas gặp người Bồ Đào Nha trong cuộc thám hiểm của Vasco da Gama, và họ đã liên minh với nhau do vị thế bấp bênh của mình giữa sự bất ổn chính trị và áp lực từ các nhà cai trị khu vực. Người Bồ Đào Nha, với mục tiêu thống trị thương mại gia vị và truyền bá Kitô giáo, đã thiết lập Padroado Real, trao quyền lực giáo hội tại các vùng lãnh thổ bị chinh phục. Ban đầu được thực hiện một cách thận trọng, sự khuất phục của người Bồ Đào Nha đối với các tín đồ Kitô giáo Thánh Thomas đã gia tăng sau năm 1552, với những động thái chiến lược dẫn đến việc cô lập cộng đồng này khỏi hệ thống phẩm trật của họ vào năm 1575. Năm 1599, Tổng Giám mục Goa, Aleixo de Menezes, đã đảm bảo sự phục tùng của vị Tổng Giám mục cuối cùng, khởi xướng Công đồng Diamper. Công đồng, do Menezes triệu tập, đã thực hiện các cải cách phụng vụ, lên án một số phong tục và chính thức đưa các tín đồ Kitô giáo Thánh Thomas vào Giáo hội Công giáo. Tuy nhiên, các hành động của người Bồ Đào Nha, bao gồm việc đốt các văn bản tiếng Syriac và xóa bỏ hệ thống đẳng cấp, đã gây ra sự bất mãn và châm ngòi cho sự phản kháng công khai trong cộng đồng trong những năm tiếp theo, đánh dấu một thời kỳ phức tạp của các cuộc xung đột văn hóa và tôn giáo.\n\n"
 
  flavor_por.28.title: "Sự thành lập Tòa án Dị giáo Bồ Đào Nha"
  flavor_por.28.entry: "$flavor_por.28.title$"
@@ -187,11 +187,11 @@
  flavor_por.30.desc: "Một cuộc bạo loạn đã nổ ra ở [ShowLocationName('lisbon')] và hàng ngàn công dân cuồng loạn đang truy đuổi #italic những người theo đạo Cơ Đốc mới#! trên đường phố của thành phố chúng ta.\n\nTheo thông tin từ nguồn tin của chúng tôi, tất cả bắt đầu khi những người tín hữu đang cầu nguyện trong một buổi lễ tại Nhà nguyện Chúa Giêsu và một ánh sáng được cho là phát ra từ cây thánh giá. Một #italic người theo đạo Cơ Đốc mới#! có mặt đã chế giễu những lời tuyên bố về phép lạ và đám đông trở nên tức giận, giết chết người đàn ông ngay tại chỗ và bắt đầu cuộc săn lùng bất kỳ #italic người theo đạo Cơ Đốc mới#! nào mà họ nhìn thấy.\n\nThành phố đang bốc cháy và đường phố đầy máu của cả #italic người theo đạo Cơ Đốc mới#! và #italic người theo đạo Cơ Đốc cũ#!."
  flavor_por.30.a: "Chúng ta không thể làm gì được."
  flavor_por.30.b: "Hãy chấm dứt sự điên rồ này."
- flavor_por.30.tt1: "Một lượng lớn #Y tín đồ Cơ đốc giáo mới và cũ sẽ #R chết#!."
- flavor_por.30.tt2: "Một lượng lớn #Y tín đồ Cơ đốc mới và cũ sẽ #R chết#!."
+ flavor_por.30.tt1: "Một lượng lớn #Y tín đồ Cơ đốc giáo mới và cũ sẽ #R chết#!.#!"
+ flavor_por.30.tt2: "Một lượng lớn #Y tín đồ Cơ đốc mới và cũ sẽ #R chết#!.#!"
  flavor_por.30.tt3: "Một lượng #Y đáng kể#! tín đồ Cơ đốc giáo mới và cũ sẽ #R chết#!."
- flavor_por.30.tt4: "Một số lượng nhỏ #Y tín đồ Cơ đốc giáo mới và cũ sẽ #R chết#!."
- flavor_por.30.historical_info: "Vào Chủ nhật, ngày 19 tháng 4 năm 1506, vụ thảm sát Lisbon bùng nổ khi những người đi lễ nhà thờ tấn công những người bị nghi ngờ là người Do Thái, leo thang thành một cuộc bạo loạn chống Do Thái trên toàn thành phố. Bạo lực đã dẫn đến cái chết của nhiều #italicTân Cơ Đốc#! (các nguồn tin cho rằng số nạn nhân nằm trong khoảng từ 1.000 đến 4.000 người), ám chỉ những người Do Thái bị ép buộc cải đạo sang Cơ Đốc giáo, nhưng cũng có một lượng đáng kể #italicCổ Cơ Đốc#!"
+ flavor_por.30.tt4: "Một số lượng nhỏ #Y tín đồ Cơ đốc giáo mới và cũ sẽ #R chết#!.#!"
+ flavor_por.30.historical_info: "Vào Chủ nhật, ngày 19 tháng 4 năm 1506, vụ thảm sát Lisbon bùng nổ khi những người đi lễ nhà thờ tấn công những người bị nghi ngờ là người Do Thái, leo thang thành một cuộc bạo loạn chống Do Thái trên toàn thành phố. Bạo lực đã dẫn đến cái chết của nhiều #italic Tân Cơ Đốc#! (các nguồn tin cho rằng số nạn nhân nằm trong khoảng từ 1.000 đến 4.000 người), ám chỉ những người Do Thái bị ép buộc cải đạo sang Cơ Đốc giáo, nhưng cũng có một lượng đáng kể #italic Cổ Cơ Đốc#!"
 
  flavor_por.31.title: "Việc trục xuất người Hồi giáo khỏi Bồ Đào Nha"
  flavor_por.31.entry: "$flavor_por.31.title$"
@@ -216,7 +216,7 @@
  flavor_por.33.desc: "Mặc dù có truyền thống đóng tàu ở khu vực #italic Tercenas#! tại [ShowLocationName('lisbon')], chúng ta vẫn thiếu một xưởng đóng tàu đúng chuẩn như khu định cư này xứng đáng. Nhờ mong muốn của [target_character.GetName] chúng ta xây dựng cung điện #italic Paço da Ribeira#! tại khu vực xưởng đóng tàu cũ, giờ đây chúng ta có thể xây dựng một xưởng đóng tàu đúng chuẩn ở một khu vực khác.\n\nKhu vực mới này đã được những người tham gia xây dựng đặt tên là #italic Ribeira das Naus#! và có vẻ như cái tên này sẽ được giữ nguyên. Các xưởng đóng tàu mới chắc chắn sẽ giúp chúng ta đóng tàu theo phương thức công nghiệp, mở rộng hải quân khi cần thiết trong thời gian ngắn."
  flavor_por.33.a: "Điều này sẽ giúp ích cho chúng ta."
  flavor_por.33.historical_info: "Khu vực Xưởng đóng tàu Hải quân, trước đây là một xưởng đóng tàu hải quân thời trung cổ gọi là 'tercenas', đã chứng kiến sự thay đổi trong quá trình xây dựng Cung điện Ribeira của Vua Manuel I. Việc thành lập các xưởng đóng tàu tercenas mới, được gọi là 'Ribeira das Naus' ở phía tây cung điện hoàng gia, đóng vai trò quan trọng trong việc đóng tàu cho các cuộc thám hiểm của Bồ Đào Nha. Những xưởng đóng tàu này, lớn nhất trong Đế quốc Bồ Đào Nha, đã trở thành hình mẫu cho các cơ sở ở nước ngoài, đặc biệt là ở Goa và Cochin."
- 
+
  flavor_por.34.title: "Chuyển [ShowBuildingTypeNameWithNoTooltip('university')] của [current_location.GetNameWithNoTooltip]"
  flavor_por.34.entry: "Chuyển trường Đại học Coimbra"
  flavor_por.34.desc: "[target_building_type.GetName] của [current_location.GetName] ban đầu được thành lập với tên gọi [target_building_type.GetNameWithNoTooltip] của [target_location.GetName] bởi [founder_of_university.GetName] vào năm 1290. Nó được đặt tên là [ShowLawName('por_estudo_geral_law')], và nó vẫn ở [target_location.GetRank.GetName] cho đến năm 1308, khi nó được chuyển đến nơi nó đang ở hiện nay do xung đột với người dân địa phương.\n\nTuy nhiên, kể từ đó, những xung đột đó cuối cùng đã lắng xuống và sự cai trị của [target_character.GetName] có thể chứng kiến [target_building_type.GetNameWithNoTooltip] được trả lại thủ đô của [target_location.GetNameWithNoTooltip]."
@@ -238,7 +238,7 @@
  flavor_por.36.a.entry: "Hãy thực hiện các ý tưởng của anh ấy ngay lập tức!"
  flavor_por.36.b: "[ruler_scope.GetShortNameWithNoTooltip] nên tập trung vào việc cai trị hơn là nghe theo những kẻ lang thang như vậy."
  flavor_por.36.b.entry: "Người cai trị nên tập trung vào việc cai trị hơn là lắng nghe những kẻ lang thang như vậy."
- 
+
  flavor_por.37.title: "[target_work_of_art.GetNameWithNoTooltip]"
  flavor_por.37.entry: "Esmeraldo de Situ Orbis"
  flavor_por.37.desc: "Một trong những nhà thám hiểm xuất sắc của chúng ta, [target_character.GetName], vừa cho ra đời một tác phẩm tuyệt vời. Có tựa đề [target_work_of_art.GetName], đây là một [ShowWorkOfArtTypeName('treatise')] cuốn sách về vũ trụ học và hàng hải, đồng thời là một tuyển tập [ROOT.GetCountry.GetAdjective] kiến thức về đi biển và thám hiểm. Hơn nữa, nó còn trình bày chi tiết lịch sử các khám phá của chúng ta và các kỹ thuật đã được sử dụng để thực hiện những khám phá đó. Cuốn sách được dành tặng cho [ruler_scope.GetName], người đã có cơ hội đọc tác phẩm trước khi nó được xuất bản."
@@ -320,7 +320,7 @@
 
  flavor_por.50.title: "Quyền tối cao đối với các mệnh lệnh"
  flavor_por.50.entry: "$flavor_por.50.title$"
- flavor_por.50.desc: "Thời đại của [target_religion.GetAdjective] [ShowGovernmentReformName('military_order_reform')] đang đi đến hồi kết. Các hội khác nhau ngày càng ít thành viên và việc là thành viên của một hội không còn uy tín như trước nữa. Vì vậy, chúng tôi đã nhận được sự cho phép từ [GetCountry('PAP').GetGovernment.GetRulerTitle] để [target_character.GetName] được bổ nhiệm làm Đại Sư của các hội khác nhau và giờ đây chúng tôi có quyền lực tuyệt đối đối với họ."
+ flavor_por.50.desc: "Thời đại của   đang đi đến hồi kết. Các hội khác nhau ngày càng ít thành viên và việc là thành viên của một hội không còn uy tín như trước nữa. Vì vậy, chúng tôi đã nhận được sự cho phép từ [GetCountry('PAP').GetGovernment.GetRulerTitle] để [target_character.GetName] được bổ nhiệm làm Đại Sư của các hội khác nhau và giờ đây chúng tôi có quyền lực tuyệt đối đối với họ."
  flavor_por.50.a: "Hãy đặt chúng dưới sự kiểm soát trực tiếp của chúng ta."
  flavor_por.50.b: "Giải tán các mệnh lệnh!"
 
@@ -440,7 +440,7 @@
  flavor_por.1003.desc: "Phía Hà Lan đã công nhận tính chính đáng của đơn khiếu nại của chúng tôi và đồng ý trả lại hàng hóa."
  flavor_por.1003.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_por.1003.a.entry: "$common_string_brilliant$"
- 
+
  flavor_por.2000.title: "[target_character.GetNameWithNoTooltip] tham gia cùng [ROOT.GetCountry.GetGovernment.GetCourtTitle|U]"
  flavor_por.2000.entry: "Inês de Castro tham gia triều đình"
  flavor_por.2000.desc: "Một trong những cận thần [target_country.GetAdjective], [target_character.GetName], vừa mới đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Người ta nói rằng cô ấy là thị nữ của cô dâu của một trong những cố vấn quan trọng của [ROOT.GetCountry.GetName]. Chỉ riêng điều đó thôi thì không có gì đáng chú ý. Nhưng điều thú vị nhất là dường như [target_character2.GetName] rất thích cô ấy."
@@ -477,10 +477,10 @@
 
  flavor_por.2007.title: "[target_character.GetDynasty.GetNameWithNoTooltip]"
  flavor_por.2007.entry: "Ảnh hưởng của Castro"
- flavor_por.2007.desc: "Chúng tôi hoàn toàn đúng về ảnh hưởng có hại của gia đình [target_character.GetDynasty.GetNameWithNoTooltip] đối với [target_character2.GetName]. Theo lời khuyên tồi tệ của họ, [target_character2.GetSheHe] đã tự ý tiến hành một chiến dịch hỗn loạn chống lại hàng xóm của chúng tôi và đã khiến [target_character2.GetHerselfHimself] bị bắt. Mặc dù [target_character2.GetSheHe] đã thoát khỏi rắc rối bằng cách trả tiền chuộc, nhưng sự sỉ nhục mà chúng tôi phải chịu đựng thực sự rất khủng khiếp."
+ flavor_por.2007.desc: "Chúng tôi hoàn toàn đúng về ảnh hưởng có hại của gia đình [target_character.GetDynasty.GetNameWithNoTooltip] đối với [target_character2.GetName]. Theo lời khuyên tồi tệ của họ, [target_character2.GetSheHe] đã tự ý tiến hành một chiến dịch hỗn loạn chống lại hàng xóm của chúng tôi và đã khiến [target_character2.GetHerselfHimself] bị bắt. Mặc dù [target_character2.GetSheHe] đã thoát khỏi rắc rối bằng cách trả tiền chuộc, nhưng sự sỉ nhục mà chúng tôi phải chịu đựng thực sự rất khủng khiếp.[target_character2.GetHerHis]"
  flavor_por.2007.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_por.2007.a.entry: "$common_string_curses$"
- 
+
  flavor_por.2100.title: "Liên hệ với [target_character2.GetNameWithNoTooltip]"
  flavor_por.2100.entry: "Thư gửi vua Ba Tư"
  flavor_por.2100.desc: "Mối quan hệ của chúng ta với [target_country.GetName] gần đây đang gặp trục trặc. [target_character.GetName] cũng nhận thấy điều đó và muốn khắc phục tình trạng này. Chúng ta có thể đạt được điều này bằng cách gửi thư cho [target_character2.GetName] nói về văn hóa và tôn giáo của [ROOT.GetCountry.GetAdjective]. Có lẽ điều đó sẽ khiến [target_country.GetGovernment.GetRulerTitle] quan tâm hơn đến mối quan hệ thân thiện hơn."
@@ -488,7 +488,7 @@
  flavor_por.2100.a: "Chúng ta hãy dốc toàn lực vào việc này!"
  flavor_por.2100.b: "Chỉ cần vài lá thư thân thiện là đủ."
  por_persia_glorify_jesus_tt: "Chúng ta sẽ trao đổi tin nhắn với [target_country.GetName] về #Y Chúa Giê-su#!. Điều này có thể khiến [target_country.GetGovernment.GetRulerTitle] họ quan tâm đến [ROOT.GetCountry.GetReligion.GetName]"
- 
+
  flavor_por.2101.title: "Một lá thư từ [prev_country.GetNameWithNoTooltip]"
  flavor_por.2101.entry: "Một lá thư từ nước Anh"
  flavor_por.2101.desc: "[prev_country.GetGovernment.GetRulerTitle] của [prev_country.GetName] đã gửi cho chúng tôi một bức thư. Bức thư nói về sự vinh quang của [prev_country.GetNameWithNoTooltip] và nền văn hóa của họ. Nhấn mạnh vào văn hóa [prev_country.GetAdjectiveWithNoTooltip] và [prev_country.GetReligion.GetName], bức thư tập trung vào việc quảng bá Chúa Giê-su Christ, nhưng [target_character.GetName] cũng mong muốn nhận được phản hồi từ [target_character2.GetName] với hy vọng thiết lập mối quan hệ thân thiện hơn."

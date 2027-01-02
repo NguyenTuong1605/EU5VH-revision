@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  orthodox_flavor.1.title: "Phong trào phi sở hữu"
  orthodox_flavor.1.desc: "Giáo hội sở hữu một lượng đất đai lớn và điều này đã mang lại cho Giáo hội rất nhiều của cải. Những người không sở hữu đất đai hiện cho rằng Giáo hội đang bị tha hóa bởi khối tài sản khổng lồ này, trong khi những người phản đối lại lập luận rằng nó cần thiết để thực hiện sứ mệnh thiêng liêng của mình. Vấn đề mấu chốt là chúng ta không thu được nhiều thuế từ khối tài sản đó, và nếu Giáo hội bị buộc phải nhường đất thì nó sẽ rơi vào tay những người mà chúng ta có thể đánh thuế. Tất nhiên, mặt trái là nguồn lực của đức tin sẽ bị suy giảm."
  orthodox_flavor.1.a: "Ủng hộ các nhà lãnh đạo Giáo hội"
@@ -31,19 +31,19 @@
  orthodox_flavor.7.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào các vấn đề giáo sĩ."
  orthodox_flavor.7.a: "Ban hành luật có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]."
  orthodox_flavor.7.b: "Chúng ta phải tìm cách thu một khoản thuế công bằng từ giới tư tế."
- 
+
  orthodox_flavor.8.title: "Thượng hội đồng về quản lý địa phương"
  orthodox_flavor.8.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào công tác quản lý địa phương của chúng ta."
  orthodox_flavor.8.a: "Chúng tôi sẽ chăm sóc tất cả mọi người."
  orthodox_flavor.8.b: "Tăng cường nỗ lực chuyển đổi."
  orthodox_flavor.8.c: "Việc cho phép nghiên cứu các văn bản nước ngoài sẽ mở rộng tầm nhìn của chúng ta..."
- 
+
  orthodox_flavor.9.title: "Thượng hội đồng về các thủ tục của Nội các"
  orthodox_flavor.9.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào các thủ tục của nội các chúng ta."
  orthodox_flavor.9.a: "Đảm bảo tủ đựng đồ hoạt động hiệu quả."
  orthodox_flavor.9.b: "Tăng cường các nỗ lực nghiên cứu."
  orthodox_flavor.9.c: "Mở rộng bộ máy hành chính hiện tại."
- 
+
  orthodox_flavor.10.title: "Thượng hội đồng về chính sách đối ngoại"
  orthodox_flavor.10.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào chính sách đối ngoại của chúng ta."
  orthodox_flavor.10.a: "Việc ban hành luật thành lập đại sứ quán sẽ mang lại lợi ích cho chúng ta."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  bothnian_sea: "Biển Bothnian"
  swedish_coastline: "Östkusten"
  south_baltic_sea: "Biển Baltic phía Nam"
@@ -504,7 +504,7 @@
  western_adamawa_province: "Tây Adamawa"
  enugu_province: "Enugu"
  cape_verde_province: "Cape Verde"
- 
+
  barlavento_islands: "Quần đảo Barlavento"
  sotavento_islands: "Quần đảo Sotavento"
  senegambia_coastline: "Đường bờ biển Senegambia"
@@ -514,7 +514,7 @@
  bight_of_benin_sea: "Vịnh Benin"
  bight_of_bonny: "Vịnh Bonny"
  bight_of_bonny_islands: "Vịnh Bonny Islands"
- 
+
  south_leewards_province: "Vùng Leewards phía Nam"
  holland_province: "Hà Lan"
  holland_province_ADJ: "tiếng Hà Lan"
@@ -653,7 +653,7 @@
  toulousain_province: "Toulousain"
  vivarais_province: "Vivarais"
  vivarais_province_ADJ: "Vivarais"
-  
+
  brandenburg_province: "Brandenburg"
  lesser_poland_province: "Tiểu Ba Lan"
  georgia_province: "Georgia"
@@ -1537,8 +1537,8 @@
  west_greenland_sea_province: "Bờ biển Tây Greenland"
  east_greenland_sea_province: "Bờ biển Đông Greenland"
 
- 
- 
+
+
  gardr_province: "Gardr"
  herjolfnes_province: "Herjolfnes"
  impassable_atlantic: "Đại Tây Dương không thể vượt qua"
@@ -1546,10 +1546,10 @@
  middle_settlement: "Khu định cư Trung tâm"
  vestribygd: "Vestribygd"
  eiriksfjord_p: "Vịnh Eiriksfjord"
- 
+
 
  la_plata_province: "La Plata"
- 
+
 #brazil
  amazon_province: "Amazon"
  manaos_province: "Manaos"
@@ -1847,7 +1847,7 @@
  saoura_province: "Saoura"
  saguia_el_hamra_province: "Saguia el-Hamra"
  oued_edhahab_province: "Oued Edhahab"
- 
+
  doboka_province: "Doboka"
  feher_province: "Fehér"
  kiralyfold_province: "Királyföld"
@@ -1894,7 +1894,7 @@
  iasi_province: "Iași"
  orhei_province: "Orhei"
  suceava_province: "Suceava"
- 
+
  atbai_province: "Atbai"
  bahr_al_jabal_province: "Bahr al Jabal"
  bahr_el_ghazal_province: "Bahr el Ghazal"
@@ -1975,7 +1975,7 @@
  west_farthing: "Tây Farthing"
  east_farthing: "East Farthing"
  vattnajokull_p: "Vattnajökull"
- 
+
  ambongo_province: "Ambongo"
  antandroy_province: "Antandroy"
  antankarana_province: "Antankarana"
@@ -1995,7 +1995,7 @@
  mascarene_islands_province: "Quần đảo Mascarene"
  south_betsimisaraka_province: "Nam Betsimisaraka"
  tsimihety_province: "Tsimihety"
- 
+
  albert_nile_province: "Albert Nile"
  kafu_province: "Kafu"
  katonga_province: "Katonga"
@@ -2004,39 +2004,39 @@
  simivu_province: "Simivu"
  upper_kagera_province: "Thượng Kagera"
  victoria_nile_province: "Sông Nile Victoria"
- 
+
  lower_igombe_province: "Hạ Igombe"
  ugalla_province: "Ugalla"
  upper_igombe_province: "Thượng Igombe"
  wembere_province: "Webbere"
- 
+
  lower_pangani_province: "Hạ Pangani"
  lower_wami_province: "Lower Wami"
  upper_pangani_province: "Thượng Pangani"
  upper_wami_province: "Thượng Wami"
- 
+
  lower_rufiji_province: "Lower Rufiji"
  mbekuru_province: "Mbekuru"
  middle_rufiji_province: "Rufiji Trung Bộ"
  ruaha_province: "Ruaha"
  upper_rufiji_province: "Thượng Rufiji"
- 
+
  lower_lurio_province: "Lower Lurio"
  lower_ruvuma_province: "Lower Ruvuma"
  lugenda_province: "Lugenda"
  messalo_province: "Messalo"
  upper_lurio_province: "Lurio Thượng"
  upper_ruvuma_province: "Thượng Ruvuma"
- 
+
  east_rukwa_province: "Đông Rukwa"
  lower_malawi_province: "Hạ Malawi"
  upper_malawi_province: "Thượng Malawi"
  west_rukwa_province: "Tây Rukwa"
- 
+
  liganha_province: "Liganha"
  mozambique_province: "Mozambique"
  ucungo_province: "Ucungo"
- 
+
  lower_mazowe_province: "Hạ Mazowe"
  lower_zambezi_province: "Hạ lưu sông Zambezi"
  manyame_province: "Manyame"
@@ -2049,7 +2049,7 @@
  tete_province: "Tete"
  upper_mazowe_province: "Thượng Mazowe"
  zumbo_province: "Zumbo"
- 
+
  changane_province: "Changane"
  inhambane_province: "Inhambane"
  komati_province: "Komati"
@@ -2057,13 +2057,13 @@
  motloutse_province: "Motloutse"
  mzingwane_province: "Mzingwane"
  shashe_province: "Shashe"
- 
+
  buzi_province: "Buzi"
  lower_runde_province: "Vòng tròn hạ lưu"
  pungwe_province: "Pungwe"
  upper_runde_province: "Vòng trên"
  upper_save_province: "Tiết kiệm trên"
- 
+
  chalbi_province: "Chalbi"
  ewaso_ngiro_province: "Ewaso Ng'iro"
  lamu_archipelago_province: "Quần đảo Lamu"
@@ -2074,7 +2074,7 @@
  rift_valley_province: "Thung lũng Rift"
  south_turkana_province: "Nam Turkana"
  upper_tana_province: "Thượng Tana"
- 
+
  bolu_province: "Bolu"
  canik_province: "Canik"
  cankiri_province: "Çankiri"
@@ -2082,7 +2082,7 @@
  safranbolu_province: "Safranbolu"
  sinop_province: "Sinop"
  trebizond_province: "Trebizond"
- 
+
  aksaray_province: "Aksaray"
  amasya_province: "Amasya"
  beysehir_province: "Beysehir"
@@ -2095,7 +2095,7 @@
  nigde_province: "Niğde"
  sivrihisar_province: "Sivrihisar"
  tokat_province: "Tokat"
- 
+
  adana_province: "Adana"
  cyprus_province: "Síp"
  icel_province: "İçel"
@@ -2153,7 +2153,7 @@
  shaam_province: "Shaam"
  sharat_province: "Al-Sharat"
  tadmur_province: "Tadmur"
- 
+
  baghdad_province: "Baghdad"
  basra_province: "Basra"
  bataih_province: "Al-Bata'ih"
@@ -2265,7 +2265,7 @@
  south_kola_province: "Nam Kola"
  north_kola_province: "Bắc Kola"
  western_kola_province: "Kola phương Tây"
- 
+
  north_holland_province: "Bắc Hà Lan"
  south_holland_province: "Nam Hà Lan"
  east_flanders_province: "Đông Flanders"
@@ -3050,7 +3050,7 @@
  changtang_province: "Trường Đường"
  naktsang_province: "Naktsang"
  namru_province: "Namru"
- #Kham Area 
+ #Kham Area
  chamdo_province: "Chamdo"
  dartsedo_province: "Dartsedo"
  derge_province: "Derge"
@@ -3263,7 +3263,7 @@
  bareilly_province: "Bareilly"
  budaun_province: "Budaun"
  rampur_rokhilkhand_province: "Rampur"
- 
+
  maldives_province: "Maldives"
 
     #South East Asia
@@ -3498,7 +3498,7 @@
  moluccas_coast_province: "Bờ biển Moluccas"
  philippines_coast_province: "Bờ biển Philippines"
  sumatra_coast_province: "Bờ biển Sumatra"
- 
+
  	#Central Africa
  ogoowe_benje_province: "Ogoowe Benje"
  nyanga_province: "Nyanga"
@@ -3570,7 +3570,7 @@
  bena_province: "Bena"
 
 
- 
+
     #Middle East
       #Arabia Region
  #Bahrein Area
@@ -3734,7 +3734,7 @@
  kandahar_province: "Kandahār"
  zabol_province: "Zābol"
  zaranj_province: "Zaranj"
- 
+
  bahrein_coastal_sea_zones_province: "Biển Bahrain"
  baluchistan_coastal_sea_zones_province: "Bờ biển Baluchistan"
  fars_coastal_sea_zones_province: "Bờ biển Fars"
@@ -3909,7 +3909,7 @@
  new_england_coast_province: "Bờ biển New England"
  eastern_gulf_coast_province: "Bờ biển phía Đông Vịnh Mexico"
  west_florida_coast_province: "Bờ biển phía Tây Florida"
- 
+
   #Central North America
  bulbancha_province: "Bulbancha"
  chawasha_province: "Chawasha"
@@ -4306,7 +4306,7 @@ egypt_sea_zones_area: "Bờ biển Ai Cập"
 swahili_coast_sea_zones_area: "Bờ biển Swahili"
 southern_africa_coast_area: "Bờ biển Nam Phi"
 zimbabwe_sea_zones_area: "Bờ biển Zimbabwe"
-#Australian Aquatic Coastals 
+#Australian Aquatic Coastals
 australia_high_seas_province: "Vùng biển quốc tế của Úc"
 yinggarda_thalanyji_province_coast: "Bờ biển Yinggarda Thalanyji"
 jaburrara_kundal_province_coast: "Bờ biển Jaburrara Kundal"
@@ -4329,7 +4329,7 @@ kalaako_kaleap_province_coast: "Bờ biển Kalaako Kaleap"
 wardandi_yoberrore_province_coast: "Bờ biển Wardandi Yoberrore"
 mandurah_badimaya_province_coast: "Bờ biển Mandurah Badimaya"
 christmas_island_coast_province: "Bờ biển đảo Christmas"
-#Australian Lands 
+#Australian Lands
 christmas_island_province: "Đảo Christmas"
 wardandi_province: "Wardandi"
 yoberrore_province: "Yoberrore"

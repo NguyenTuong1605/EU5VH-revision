@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
 flavor_chk.1.title: "Hoàng hôn của [ShowLocationNameWithNoTooltip('cahokia')]"
  flavor_chk.1.entry: "Hoàng hôn ở Cahokia"
@@ -70,7 +70,7 @@ flavor_chk.11.a: "Đừng từ bỏ thói quen đó."
 flavor_chk.11.b: "Hãy nhượng bộ trước yêu cầu của người dân và cấm tiếp tục nixtamal hóa [ShowGoodsNameWithNoTooltip('maize')]."
 chk_maize_cravings: "Thèm ăn ngô"
 
-flavor_chk.12.title: "Tôn kính [our_ruler.GetName]"
+flavor_chk.12.title: "Tôn kính [our_ruler.GetNameWithNoTooltip]"
  flavor_chk.12.entry: "Tôn kính Đức Vua của chúng ta"
 flavor_chk.12.desc: "Trong suốt thời kỳ cai trị của [our_ruler.GetHisHer], [our_ruler.GetName] đã phát triển và có một lượng tín đồ giống như tôn giáo trong số người dân của [ShowLocationName('cahokia')]. Thông qua những nỗ lực của [our_ruler.GetHisHer] nhằm khôi phục một phần của [target_location.GetRank.GetName], đồng thời đặt nền móng để tạo điều kiện thuận lợi cho việc khôi phục các mối quan hệ thương mại đã mất, [our_ruler.GetNameWithNoTooltip] chỉ thấy lượng tín đồ của [our_ruler.GetHisHer] ngày càng tăng. Việc ca ngợi sự hồi sinh đột ngột của [target_location.GetRank.GetNameWithNoTooltip], vốn đã suy giảm mạnh, đã khiến nhiều người coi [our_ruler.GetNameWithNoTooltip] như vị cứu tinh của họ."
 flavor_chk.12.a: "Hãy chấp nhận các hành động thờ phượng."

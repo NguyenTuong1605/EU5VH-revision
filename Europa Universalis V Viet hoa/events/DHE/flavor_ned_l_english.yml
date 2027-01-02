@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ned.1.title: "[target_location.GetNameWithNoTooltip] bốc cháy"
  flavor_ned.1.entry: "Harlingen bốc cháy"
  flavor_ned.1.desc: "Thảm kịch đã xảy ra ở [target_location.GetRank.GetName] của [target_location.GetName]! Một đám cháy lớn đã bùng phát, nhấn chìm một phần của [target_location.GetRank.GetNameWithNoTooltip], chẳng hạn như #italic Hội trường Hội đồng#! và #italic Kho lưu trữ#!. Người dân ở đó đã cố gắng dập lửa, nhưng một số người đã bị mắc kẹt trong đám cháy và thiệt mạng."
@@ -16,41 +16,41 @@
  flavor_ned.2.c.entry: "[ShowLocationNameWithNoTooltip('sunda_kelapa')] sẽ là nơi tuyệt vời nhất trong khu vực."
  flavor_ned.2.d: "[target_location.GetNameWithNoTooltip] PHẢI được xây dựng!"
  flavor_ned.2.d.entry: "[ShowLocationNameWithNoTooltip('sunda_kelapa')] PHẢI được xây dựng!"
- 
+
  flavor_ned.3.title: "[target_character2.GetNameWithNoTooltip]"
  flavor_ned.3.entry: "Frederick Coyett, Thống đốc Đài Loan"
  flavor_ned.3.desc: "Với sự trỗi dậy của đế chế thương mại của chúng ta, nhiều nhân vật vĩ đại, dù họ thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] hay [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], đều đang tham gia vào sự nghiệp của chúng ta. Một trong số họ là [target_character2.GetName], một công dân [ShowCultureName('swedish')], người đang tạo dựng tên tuổi cho mình ở [target_country2.GetName], với mong muốn một ngày nào đó trở thành thống đốc của một trong những thuộc địa của chúng ta."
  flavor_ned.3.historical_info: "Sinh ra ở Stockholm, Frederick Coyett là người Thụy Điển đầu tiên khám phá Đông Á, dành phần lớn thời gian làm nhà ngoại giao cho Công ty Đông Ấn Hà Lan (VOC) tại Dejima. Ông đã thành công trong việc giải quyết #italic Vụ Nanbu#!, dẫn đến việc một số tù nhân người Hà Lan được thả khỏi Mạc phủ. Sau nhiều cuộc đàm phán thành công, ông được bổ nhiệm làm thống đốc Đài Loan. Tuy nhiên, khi triều đại Minh sụp đổ, ông mất chức thống đốc và toàn bộ hòn đảo vào tay #italic Trịnh Thành Cát Tư Hãn#!. Những năm cuối đời, ông sống ở Batavia, nơi ông sưu tầm rất nhiều tượng thần Hindu."
  flavor_ned.3.a: "Chúng tôi sẽ cho phép anh ta phục vụ chúng tôi."
  flavor_ned.3.b: "Ông ta không được phép nhập cảnh vào nước này."
- 
+
  flavor_ned.4.title: "[target_character.GetNameWithNoTooltip]"
  flavor_ned.4.entry: "Pieter Post, kiến trúc sư người Hà Lan"
  flavor_ned.4.desc: "Với thời kỳ hoàng kim của văn hóa và kiến trúc, dân số của chúng ta đã bắt đầu chuyển hướng sang những vấn đề ngoài chiến tranh và thương mại. Một trong số đó là [target_character.GetName], người tiên phong của phong cách kiến trúc Baroque Hà Lan #italic#!. Nếu chúng ta trợ cấp cho ông ấy, ông ấy có thể đưa nền văn hóa dân tộc chúng ta lên một tầm cao mới."
  flavor_ned.4.historical_info: "Trong thế kỷ 17, Hà Lan chứng kiến sự trỗi dậy của phong cách kiến trúc Baroque. Pieter Post, cùng với cộng sự Jacob van Campen, là những người tiên phong chính của phong cách này, thiết kế nhiều cung điện và bảo tàng mới."
  flavor_ned.4.a: "Chúng tôi ủng hộ anh ấy."
  flavor_ned.4.b: "Cần xây dựng những công trình tốt hơn? Tiền của chúng ta cần được sử dụng vào những việc khác."
- 
+
  flavor_ned.5.title: "Đổi lấy [ShowRegionNameWithNoTooltip('japan_region')]"
- flavor_ned.5.entry: "Thương mại tại khu vực Nhật Bản"
+ flavor_ned.5.entry: "Thương mại tại khu vực Nhật Bản$flavor_ned.5.title$"
  flavor_ned.5.desc: "Vùng đất [ShowRegionName('japan_region')], mặc dù xa lạ với chúng ta, dường như là một nơi tuyệt vời để các thương nhân của chúng ta buôn bán. Bạc cũng như hàng hóa xa xỉ của họ rất hấp dẫn đối với người dân của chúng ta. Nếu chúng ta có thể thiết lập được các thương nhân ở đó, thì chúng ta có thể bắt đầu mang những mặt hàng này trở lại [ROOT.GetCountry.GetName]."
  flavor_ned.5.a: "Chúng ta hãy thiết lập một tiền đồn mới ở đó."
  flavor_ned.5.b: "Thật phí thời gian."
  NED_UNLOCK_DUTCH_OUTPOSTS_IN_JAPAN: "Chúng ta sẽ có thể xây dựng [ShowBuildingTypeName('dutch_trade_outpost')] trong [target_location.GetName]."
- 
+
  flavor_ned.6.title: "Kaapkolonie"
  flavor_ned.6.entry: "$flavor_ned.6.title$"
  flavor_ned.6.desc: "Với những người định cư của chúng ta ở vùng đất [ShowRegionName('southern_africa_region')], nhiều người trong số họ đã xây dựng các thành phố và cảng mới, sẵn sàng bảo vệ các vùng biển xung quanh và từ đó bảo vệ toàn bộ hoạt động thương mại châu Á. Một trong những thành phố đó là [target_location.GetName]. Có lẽ chúng ta có thể trợ cấp cho việc xây dựng cảng này."
  flavor_ned.6.historical_info: "Mũi Hảo Vọng là một trong những thuộc địa quan trọng nhất của Đế quốc Hà Lan. Là ngã tư giao thương hàng hải giữa châu Á và châu Âu, nơi đây đóng vai trò là cảng quan trọng đối với Công ty Đông Ấn Hà Lan (VOC)."
  flavor_ned.6.a: "Mũi Hảo Vọng sẽ mang đến cho chúng ta niềm hy vọng tốt lành."
  flavor_ned.6.b: "Chúng ta không cần một cảng mới, mà cần một hạm đội lớn hơn."
- 
+
  flavor_ned.7.title: "[target_location.GetNameWithNoTooltip]"
  flavor_ned.7.entry: "New Amsterdam trên đảo Manhattan"
  flavor_ned.7.desc: "Nhiều quốc gia châu Âu đã tham gia vào cuộc đua thuộc địa, và chúng ta cũng vậy. Thay vì chiếm đoạt những vùng đất rộng lớn, chúng ta đã chọn cách tạo ra những thành phố tập trung hơn ở châu Mỹ. Một trong số đó là [target_location.GetName], nơi nhiều người định cư mới đã tham gia vào nỗ lực củng cố thành phố chống lại mọi mối đe dọa. Chúng ta có thể chọn cách trợ cấp cho những người định cư ở đó, hoặc để họ tự xây dựng cảng."
  flavor_ned.7.a: "Chúng ta có một [ShowLocationNameWithNoTooltip('amsterdam')], nhưng còn hai thì sao?"
  flavor_ned.7.b: "Hãy để những người định cư ở đó tự giải quyết vấn đề."
- 
+
  flavor_ned.8.title: "Những kẻ ăn xin trên biển"
  flavor_ned.8.entry: "$flavor_ned.8.title$"
  flavor_ned.8.desc: "Nếu muốn bảo vệ nền độc lập của mình, chúng ta phải bảo vệ đất liền và biển cả. Để thực hiện điều sau, [target_character.GetName] muốn cấp giấy phép tấn công cho bất kỳ tàu chiến nào muốn phục vụ [target_country.GetName]."
@@ -58,9 +58,9 @@
  flavor_ned.8.a: "Để bảo vệ [target_country.GetNameWithNoTooltip], điều này là cần thiết."
  flavor_ned.8.a.entry: "Điều này là cần thiết cho việc phòng thủ của họ."
  flavor_ned.8.b: "Khuyến khích cướp biển ư? Việc bảo vệ vùng biển của chúng ta đâu rồi?"
- 
+
  flavor_ned.9.title: "Sở thích về [ShowAreaNameWithNoTooltip('sailan_area')]"
- flavor_ned.9.entry: "Các mối quan tâm tại khu vực Sailan"
+ flavor_ned.9.entry: "Các mối quan tâm tại khu vực Sailan$flavor_ned.9.title$"
  flavor_ned.9.desc: "Hòn đảo [ShowAreaName('sailan_area')] đóng vai trò là khu vực chiến lược đối với bất kỳ thương nhân nào ở $india$. [target_country.GetName] kiểm soát [ShowLocationName('kurunegala')], và cách duy nhất để chiếm được nó là bằng vũ lực."
  flavor_ned.9.a: "[ShowAreaNameWithNoTooltip('sailan_area')] thuộc về chúng ta."
  flavor_ned.9.b: "Phát động chiến tranh ở đó sẽ không phải là một quyết định khôn ngoan."
@@ -71,21 +71,21 @@
  flavor_ned.10.a: "Hãy để cho các đô đốc hải quân này tồn tại độc lập."
  flavor_ned.10.b: "Hãy hợp nhất chúng thành một."
  NED_UNLOCKS_UNIFIED_ADMIRALTIES_GOV_REFORM: "Mở khóa [ShowGovernmentReformName('unified_admiralty_reform')] [government_reform|e]."
- 
+
  flavor_ned.11.title: "Giải quyết [ShowAreaNameWithNoTooltip('taiwan_area')]"
  flavor_ned.11.entry: "Định cư khu vực Đài Loan"
  flavor_ned.11.desc: "Với việc các nhà thám hiểm và người định cư của chúng ta đã tiến xa đến tận vùng đất $china$, họ đã tuyên bố chủ quyền và thuộc địa hóa [ShowAreaName('taiwan_area')]. Tuy nhiên, ảnh hưởng của [ROOT.GetCountry.GetCulture.GetName] ở đó còn thiếu. Có lẽ chúng ta có thể thử đưa người từ [ROOT.GetCountry.GetCapital.GetName] đến định cư ở đó."
  flavor_ned.11.a: "[ROOT.GetCountry.GetCulture.GetNameWithNoTooltip] sẽ chiếm ưu thế trong [ShowAreaNameWithNoTooltip('taiwan_area')]."
  flavor_ned.11.a.entry: "Văn hóa của chúng ta sẽ chiếm ưu thế ở [ShowAreaNameWithNoTooltip('taiwan_area')]."
  flavor_ned.11.b: "Chúng ta hãy giữ nguyên [ShowAreaNameWithNoTooltip('taiwan_area')]."
- 
+
  flavor_ned.12.title: "[target_artist.GetNameWithNoTooltip]"
  flavor_ned.12.entry: "Jan Leeghwater, Kỹ sư Cấp nước"
  flavor_ned.12.desc: "Trước mối đe dọa ngày càng tăng của biển cả, có nguy cơ nhấn chìm các nước Vùng đất thấp một cách từ từ, nhiều kiến trúc sư đang cố gắng tìm ra những cách thức mới để giải quyết vấn đề này. Một trong số đó là [target_artist.GetName], người đã lên kế hoạch cho nhiều [ShowBuildingTypeName('polders')] trên khắp vùng đất của chúng ta."
  flavor_ned.12.historical_info: "Jan Adriaenszoon Leeghwater là người đầu tiên tạo ra một vùng đất lấn biển từ một hồ nước bằng cách rút cạn nước bằng cối xay gió. Ông cũng là người dẫn đầu việc xây dựng nhiều vùng đất lấn biển khác ở Purmer, Schermer và Heerhugowaard."
  flavor_ned.12.a: "Hãy thuê anh ấy để làm ra nhiều hơn nữa [ShowBuildingTypeNameWithNoTooltip('polders')]."
  flavor_ned.12.b: "Các tác phẩm của ông ấy không được chào đón ở đây."
- 
+
  flavor_ned.13.title: "Cha đẻ của ngành vi sinh vật học"
  flavor_ned.13.entry: "$flavor_ned.13.title$"
  flavor_ned.13.desc: "Khi khoa học phát triển, kiến thức của chúng ta về môi trường xung quanh cũng phát triển theo. Nhiều người mong muốn theo đuổi kiến thức này sâu hơn và đã bắt đầu học tập tại nhiều trường đại học. Một trong số đó là [target_artist.GetName], một nhà vi sinh vật học đến từ [ShowLocationName('the_hague')]. Mặc dù công trình của anh ấy chưa được công nhận, chúng ta vẫn có thể cố gắng hỗ trợ anh ấy trong nỗ lực này."
@@ -93,26 +93,26 @@
  flavor_ned.13.a: "Chúng tôi sẽ dành nguồn kinh phí để hỗ trợ lĩnh vực vi sinh học."
  flavor_ned.13.b: "Anh ta không thuộc về [target_country2.GetNameWithNoTooltip]."
  flavor_ned.13.b.entry: "Anh ta không thuộc về nhóm đó."
- 
+
  flavor_ned.14.title: "Việc ăn [target_character.GetNameWithNoTooltip]"
  flavor_ned.14.entry: "Bữa ăn của người quản lý quỹ hưu trí"
  flavor_ned.14.desc: "Chiến tranh và bất hạnh đã hoành hành [ROOT.GetCountry.GetName]. Với việc lực lượng của [target_country.GetName] đã nắm quyền kiểm soát [ROOT.GetCountry.GetCapital.GetName], phần lớn [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] coi tham vọng của [target_character.GetName] và [target_character.GetHisHer] là nguyên nhân duy nhất của tất cả những điều này. Một đám đông giận dữ hiện đã tụ tập bên ngoài nhà của [target_character.GetNameWithNoTooltip] để hành quyết [target_character.GetHimHer]. Mặc dù bài phát biểu đầy sức thuyết phục của [target_character.GetHisHer], đám đông vẫn không dừng lại. Như những con thú, chúng tấn công [target_character.GetHimHer], dẫn đến cái chết của [target_character.GetHisHer]. Sau đó, một số bộ phận cơ thể bị mất, bị ăn thịt bởi đám đông tàn nhẫn đã tấn công [target_character.GetHimHer] ngay từ đầu."
  flavor_ned.14.a: "Ngay cả bây giờ, [ROOT.GetCountry.GetNameWithNoTooltip] vẫn không an toàn..."
  flavor_ned.14.a.entry: "Ngay cả bây giờ, chúng ta vẫn chưa an toàn..."
- 
+
  flavor_ned.15.title: "Bảy tỉnh"
  flavor_ned.15.entry: "$flavor_ned.15.title$"
  flavor_ned.15.desc: "Mặc dù các nước Vùng đất thấp đã được thống nhất vì một mục tiêu chung, nhưng họ vẫn bị chia rẽ do các tranh chấp về luật định và khác biệt văn hóa. Tuy nhiên, chúng ta có thể tận dụng sự bất đồng này để có lợi cho mình. Bằng cách thành lập một liên bang, nơi mỗi tỉnh có luật lệ và quyền lợi riêng, đồng thời vẫn tuân theo chính phủ trung ương, chúng ta có thể đảm bảo rằng mỗi tỉnh đều được bảo vệ và phát triển độc lập, cho phép chúng ta hướng ra bên ngoài nhiều hơn."
  flavor_ned.15.historical_info: "Trong cuộc Khởi nghĩa Hà Lan chống lại nhà Habsburg, người dân Hà Lan đã thành lập một liên minh trong đó mỗi tỉnh được phép giữ lại quyền lợi riêng của mình. Tuy nhiên, liên minh này vẫn bị chia rẽ bởi các phe phái, khi phe ủng hộ Nhà nước và phe ủng hộ Chính quyền Cộng hòa tranh giành quyền kiểm soát các tỉnh. Mãi đến thời kỳ Napoléon và nền Cộng hòa Batavia, toàn bộ hệ thống này mới bị bãi bỏ, dẫn đến sự hình thành Vương quốc Hà Lan như chúng ta biết ngày nay."
  flavor_ned.15.a: "Chúng ta hãy cùng nhau thành lập liên minh này."
  flavor_ned.15.b: "Phân quyền không phải là giải pháp."
- 
+
  flavor_ned.16.title: "Thời kỳ hoàng kim của văn hóa [target_country.GetCulture.GetNameWithNoTooltip]"
  flavor_ned.16.entry: "Thời kỳ hoàng kim của văn hóa Hà Lan"
  flavor_ned.16.desc: "Với sự trỗi dậy của chúng ta trong chính trị toàn cầu, nền văn hóa của chúng ta đang trải qua thời kỳ đỉnh cao, với nhiều nghệ sĩ mới đổ xô đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Nhờ sự giúp đỡ của họ, nền văn hóa [target_country.GetCulture.GetName] được lan rộng khắp nơi, trong Thời đại Hoàng kim."
  flavor_ned.16.a: "Văn hóa [target_country.GetCulture.GetNameWithNoTooltip] sẽ được biết đến ở mọi ngóc ngách."
  flavor_ned.16.a.entry: "Nền văn hóa của họ sẽ được biết đến ở mọi ngóc ngách."
- 
+
  flavor_ned.17.title: "Công nghiệp dệt may của [target_location.GetNameWithNoTooltip] và [target_location2.GetNameWithNoTooltip]"
  flavor_ned.17.entry: "Ngành công nghiệp dệt may của các nước vùng Hạ lưu châu Âu"
  flavor_ned.17.desc: "Vùng đất [target_country.GetName] rộng lớn với nhiều loại thuốc nhuộm, cho phép chúng ta sản xuất mọi loại vải. Hai trong số những phường hội nổi tiếng nhất là ở [target_location.GetName] và [target_location2.GetName], cả hai đều rất có giá trị đối với [target_country.GetNameWithNoTooltip]. [target_character.GetName] có kế hoạch hỗ trợ cả hai phường hội, tuy nhiên việc ưu tiên phường hội này hơn phường hội kia có thể cho phép chúng ta chuyên môn hóa hơn nữa ngành công nghiệp vải của mình."
@@ -122,13 +122,13 @@
  flavor_ned.17.b.entry: "Hỗ trợ $burghers_estate$ tại địa điểm này sẽ mang lại cho chúng ta nhiều lợi ích hơn."
  flavor_ned.17.c: "Chúng ta hãy ủng hộ cả hai hội."
  flavor_ned.17.d: "Chúng tôi không có đủ kinh phí cho việc này."
- 
+
  flavor_ned.18.title: "Niềm đam mê gia vị"
  flavor_ned.18.entry: "$flavor_ned.18.title$"
  flavor_ned.18.desc: "Do các tuyến đường đến $india$ bị các thương nhân [ShowReligionGroupAdjective('muslim')] chặn lại, người dân của chúng ta đã bị thiếu thốn hàng hóa xa xỉ. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của [target_market.GetName] đang nhắm đến các tuyến đường biển mới để một lần nữa đảm bảo việc buôn bán gia vị. Dù thế nào đi nữa, [target_character.GetName] cần phải tìm cách đến $india$."
  flavor_ned.18.a: "Chúng ta hãy dong buồm đến Ấn Độ."
  NED_SECURE_SPICE_FOR_BONUSES: "Nếu chúng ta có thể nhập khẩu [ShowGoodsName('pepper')] vào [target_market.GetName] [market|e], chúng ta sẽ thu được lợi ích."
- 
+
  flavor_ned.19.title: "Tự do tư tưởng"
  flavor_ned.19.entry: "$flavor_ned.19.title$"
  flavor_ned.19.desc: "Với sự trỗi dậy của cuộc Cải cách [ShowReligionAdjective('lutheran')], nhiều quan điểm tôn giáo cực đoan mới đã xuất hiện trên thế giới [ShowReligionGroupAdjective('christian')]. Tuy nhiên, [ROOT.GetCountry.GetName] ngày càng thúc đẩy các ý tưởng nhân văn, ủng hộ tự do tư tưởng và lý tưởng, miễn là phục vụ quốc gia. [target_character.GetName] đã nhận thấy điều này và hiện đang lên kế hoạch cho tương lai của làn sóng nhân văn mới này."
@@ -136,12 +136,12 @@
  flavor_ned.19.b: "Hãy tận dụng những ý tưởng của họ cho chính mình."
  flavor_ned.19.c: "Chúng ta đừng làm phật lòng chính quyền [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip]."
  flavor_ned.19.c.entry: "Chúng ta đừng làm phật lòng những người có thẩm quyền."
- 
+
  flavor_ned.20.title: "Gia vị tuôn chảy"
  flavor_ned.20.entry: "$flavor_ned.20.title$"
  flavor_ned.20.desc: "Các thương nhân của chúng ta cuối cùng đã có được nguồn cung [ShowGoodsName('pepper')]. Người dân [target_country.GetAdjective] giờ đây cuối cùng cũng có thể sử dụng mặt hàng mới này trong việc nấu nướng."
  flavor_ned.20.a: "Chừng nào chúng ta còn hải quân, [ShowGoodsNameWithNoTooltip('pepper')] sẽ vẫn chảy."
- 
+
  flavor_ned.21.title: "Triết lý của [target_character.GetNameWithNoTooltip]"
  flavor_ned.21.entry: "Triết lý của Pierre Bayle"
  flavor_ned.21.desc: "Lấy cảm hứng từ các tác phẩm của Muḥammad bin Ṭufayl, [target_character.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi để tìm việc làm. Sinh ra ở [ShowLocationName('paris')] với tư cách là một công dân [ShowCultureName('french')], kể từ đó anh ấy đã rời quê hương để theo đuổi việc nghiên cứu triết học. Anh ấy mong muốn viết một cuốn từ điển tiểu sử, được đặt tên là #italic Dictionnaire Historique et Critique#!."
@@ -149,7 +149,7 @@
  flavor_ned.21.a: "Chúng ta hãy tài trợ cho các tác phẩm của anh ấy."
  flavor_ned.21.b: "Đuổi hắn đi, không có [ShowCultureNameWithNoTooltip('french')] nhà triết học nào được phép vào [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ned.21.b.entry: "Đuổi hắn đi, không có [ShowCultureNameWithNoTooltip('french')] triết gia nào được phép vào nước ta."
- 
+
  flavor_ned.22.title: "Câu chuyện về [target_character2.GetNameWithNoTooltip]"
  flavor_ned.22.entry: "Câu chuyện về Michiel de Ruyter"
  flavor_ned.22.desc: "Sinh ra là một thường dân ở [ShowLocationName('middelburg')], [target_character2.GetName] đã thể hiện rất nhiều tài năng từ khi còn rất nhỏ. Cậu làm phụ việc cho thuyền trưởng từ năm 11 tuổi và gia nhập quân đội [ROOT.GetCountry.GetAdjective] khi còn trẻ. Hiện tại, cậu phục vụ cho Hạm đội Thương gia [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Mặc dù còn trẻ, cậu ấy rất giàu kinh nghiệm, và chúng ta có thể sử dụng cậu ấy để tăng cường sức mạnh cho cả lục quân lẫn hải quân."
@@ -159,16 +159,16 @@
  flavor_ned.22.b.entry: "Chúng ta phải bảo vệ vùng đất $NED$ bằng một đội quân mạnh hơn."
  flavor_ned.22.c: "Thay vì hỏi [target_character2.GetNameWithNoTooltip], chúng ta hãy tận dụng tối đa khả năng của anh ấy."
  flavor_ned.22.c.entry: "Thay vì hỏi ý kiến anh ấy, chúng ta hãy tận dụng tối đa khả năng của anh ấy."
- 
+
  flavor_ned.23.title: "Tự do trên biển"
  flavor_ned.23.entry: "$flavor_ned.23.title$"
- flavor_ned.23.desc: "Mặc dù ý tưởng về [ShowSocietyDirectionName('free_trade')] không còn xa lạ ở [ROOT.GetCountry.GetName], nhưng các cuộc tranh luận giữa chủ nghĩa bảo hộ và [ShowSocietyDirectionNameWithNoTooltip('free_trade')] ngày càng trở nên gay gắt. Một trong những triết gia tham gia vào các cuộc thảo luận này là [target_character.GetName], người từng là thương nhân nước ngoài cho [ROOT.GetCountry.GetFlavorRank]. Vì đã bắt đầu viết luận văn mới của mình, ông ấy có thể nghiêng cán cân về phía [ShowSocietyDirectionNameWithNoTooltip('free_trade')]."
+ flavor_ned.23.desc: "Mặc dù ý tưởng về [ShowSocietyDirectionName('free_trade')] không còn xa lạ ở [ROOT.GetCountry.GetName], nhưng các cuộc tranh luận giữa chủ nghĩa bảo hộ và [ShowSocietyDirectionNameWithNoTooltip('free_trade')] ngày càng trở nên gay gắt. Một trong những triết gia tham gia vào các cuộc thảo luận này là , người từng là thương nhân nước ngoài cho [ROOT.GetCountry.GetFlavorRank]. Vì đã bắt đầu viết luận văn mới của mình, ông ấy có thể nghiêng cán cân về phía [ShowSocietyDirectionNameWithNoTooltip('free_trade')].[target_character2.GetName]"
  flavor_ned.23.a: "Hãy để anh ta hoàn thành việc đó, tự do thương mại được hoan nghênh ở đây."
  flavor_ned.23.b: "Anh ta không được phép vào [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ned.23.b.entry: "Ông ta không được phép vào nước chúng tôi."
- 
+
  flavor_ned_paper_industry_title: "Ngành công nghiệp [target_location.GetNameWithNoTooltip] [ShowGoodsNameWithNoTooltip('paper')]"
- 
+
  flavor_ned.24.title: "$flavor_ned_paper_industry_title$"
  flavor_ned.24.entry: "$flavor_ned.24.title$"
  flavor_ned.24.desc: "[target_location.GetName] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của nó là những phường hội nổi tiếng nhất ở miền Nam Hà Lan. Gần đây, họ đã lên kế hoạch mở rộng sản xuất [ShowGoodsName('paper')], tin rằng điều đó sẽ cho phép [ROOT.GetCountry.GetName] tăng cường hơn nữa khả năng tự lực của mình."
@@ -194,7 +194,7 @@
  flavor_ned.27.title: "[target_character.GetNameWithNoTooltip]"
  flavor_ned.27.entry: "Rembrandt van Rijn, Bậc thầy người Hà Lan"
  flavor_ned.27.desc: "Sinh ra ở [ShowLocationName('leiden')], [target_character.GetName] đã thể hiện tài năng nghệ thuật đáng kể. Anh ấy đã tạo ra một số tác phẩm nghệ thuật nhỏ, mỗi tác phẩm mang một phong cách khác nhau. Có lẽ anh ấy sẽ là một sự bổ sung tuyệt vời cho [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta."
- flavor_ned.27.historical_info: "Rembrandt Harmenszoon van Rijn, thường được biết đến với cái tên Rembrandt, được coi là một trong những nghệ sĩ vĩ đại nhất trong lịch sử. Mặc dù chưa từng ra nước ngoài để nghiên cứu các loại hình nghệ thuật khác, các tác phẩm của ông được lấy cảm hứng từ các bậc thầy hội họa Ý cổ điển cũng như Bentvueghels, một hội nghệ sĩ ở Rome. Mặc dù đã sáng tác hàng trăm bức tranh khi còn trẻ, nửa sau cuộc đời ông lại gặp nhiều khó khăn về tài chính và bi kịch cá nhân, chẳng hạn như bức tranh sơn dầu Âm mưu của Claudius Civilis bị từ chối, hoặc ngôi nhà của ông bị bán do nợ nần, buộc ông và gia đình phải chuyển đến một nơi khiêm tốn hơn ở Rozengracht."
+ flavor_ned.27.historical_info: "Rembrandt Harmenszoon van Rijn, thường được biết đến với cái tên Rembrandt, được coi là một trong những nghệ sĩ vĩ đại nhất trong lịch sử. Mặc dù chưa từng ra nước ngoài để nghiên cứu các loại hình nghệ thuật khác, các tác phẩm của ông được lấy cảm hứng từ các bậc thầy hội họa Ý cổ điển cũng như Bentvueghels, một hội nghệ sĩ ở Rome. Mặc dù đã sáng tác hàng trăm bức tranh khi còn trẻ, nửa sau cuộc đời ông lại gặp nhiều khó khăn về tài chính và bi kịch cá nhân, chẳng hạn như bức tranh sơn dầu Âm mưu của Claudius Civilis bị từ chối, hoặc ngôi nhà của ông bị bán do nợ nần, buộc ông và gia đình phải chuyển đến một nơi khiêm tốn hơn ở Rozengracht.#italic#!"
  flavor_ned.27.a: "Chúng ta hãy thuê anh ta."
  flavor_ned.27.b: "Anh ta không được phép vào đây."
  NED_WE_WILL_FUND_REMBRANDT: "[target_character.GetName] sẽ phục vụ [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta."
@@ -237,7 +237,7 @@
  flavor_ned.33.desc: "Vùng đất thấp gần đây đã chứng kiến nhiều địa điểm của mình có đủ loại người sinh sống, từ quý tộc đến thường dân. Các địa điểm như [target_location.GetName], [target_location2.GetName], cũng như [target_location3.GetName] là những nơi đông dân nhất và cần sự giúp đỡ của chúng ta để đô thị hóa hơn nữa."
  flavor_ned.33.a: "Họ sẽ nhận được sự giúp đỡ của chúng ta."
  flavor_ned.33.b: "Chúng có thể tự phát triển."
- 
+
  flavor_ned.1000.title: "Một cốt truyện tuyệt vời?"
  flavor_ned.1000.entry: "$flavor_ned.1000.title$"
  flavor_ned.1000.desc: "Mặc dù [target_character.GetName] là người cai trị hợp pháp của [ROOT.GetCountry.GetName], nhưng hình ảnh công chúng của [target_character.GetHisHer] đang dần xấu đi, bị coi là không hơn gì một kẻ áp bức. Thậm chí có nhiều lời bàn tán, thực tế là rất nhiều lời bàn tán, về một âm mưu mời [target_character2.GetName] lên cai trị vùng đất này."
@@ -250,7 +250,7 @@
  flavor_ned.1001.a: "Chúng ta hãy ra khơi đến [target_country.GetNameWithNoTooltip]."
  flavor_ned.1001.a.entry: "Chúng ta hãy dong buồm đến gặp họ."
  flavor_ned.1001.b: "Khoan đã, chúng ta chưa từng đồng ý với bất cứ điều gì trong số này!"
- 
+
  flavor_ned.1002.title: "Cuộc Cách mạng Vinh quang"
  flavor_ned.1002.entry: "$flavor_ned.1002.title$"
  flavor_ned.1002.desc: "Với việc chính quyền cũ của [target_country.GetName] bị lật đổ, [target_character.GetName] hiện là người cai trị hợp pháp của toàn bộ vùng đất [target_country.GetAdjectiveWithNoTooltip]. [target_character.GetHeShe|U] và [target_character.GetHisHer] [ROOT.GetCountry.GetGovernment.GetParliament.GetName] hiện đã sẵn sàng thảo luận về vấn đề [target_country.GetNameWithNoTooltip]."
@@ -260,7 +260,7 @@
  flavor_ned.1003.title: "Sự hội nhập của nước Anh"
  flavor_ned.1003.desc: "Mặc dù lãnh thổ nước Anh hiện đang nằm dưới sự cai trị của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')], một bộ phận dân chúng vẫn đang chống lại sự cai trị của chúng ta. Chúng ta nên thảo luận với [ROOT.GetCountry.GetGovernment.GetParliament.GetName] về vấn đề này và cố gắng tìm ra giải pháp."
  flavor_ned.1003.a: "Bằng cách này hay cách khác, họ sẽ phải quỳ gối."
- 
- #Goods demands: 
+
+ #Goods demands:
  dutch_spice_lust: "Sự thèm khát gia vị"
  ned_increased_grain_demands: "Nhu cầu ngũ cốc tăng cao"

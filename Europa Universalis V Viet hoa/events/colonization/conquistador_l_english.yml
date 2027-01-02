@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  conquistador.1.title: "Chinh phục [SCOPE.sLocation('target_location').GetNameWithNoTooltip]"
  conquistador.1.desc: "Nhà chinh phục của chúng ta đã đến [SCOPE.sLocation('target_location').GetName], sẵn sàng mở rộng tầm ảnh hưởng của chúng ta."
  conquistador.1.a: "Hãy xem chúng ta có thể tìm thấy gì nào!"
@@ -7,8 +7,8 @@
  conquistador.10.desc: "Chúng ta đã chiếm được thêm nhiều lãnh thổ hơn nữa, làm giàu cho bản thân, mang lại uy tín lớn cho [ROOT.GetLocation.GetOwner.GetDiplomacy.GetOverlord.GetLongName] và vinh quang cho [former_overlord.GetReligion.GetGodName]!"
  conquistador.10.a: "Vẫn còn nhiều của cải hơn nữa đang chờ đợi chúng ta!"
  conquistador.10.b: "Chúng tôi cần sự hỗ trợ để quản lý việc này!"
- 
- 
+
+
  conquistador.11.title: "Thuộc địa của [conquistador_country.GetGovernment.GetRuler.GetNameWithNoTooltip]"
  conquistador.11.desc: "[conquistador_country.GetLongName] đang yêu cầu sự giúp đỡ của chúng ta để trở thành một thần dân chính thức của chúng ta, nơi họ sẽ trở thành một Quốc gia Thuộc địa!"
  conquistador.11.a: "Đây là một giải pháp tuyệt vời!"

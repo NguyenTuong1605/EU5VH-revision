@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  balanced_army: "Quân đội cân bằng"
  balanced_army_desc: "Điều này sẽ thiết lập một đội quân cân bằng với các loại tương tự trong [regiments|e] ở cả [center|e] và [flanks|e]."
@@ -9,7 +9,7 @@
  balance_formation_button_name: "Sự hình thành cân bằng"
  balance_formation_button_action: "Áp dụng hình thành: [Unit.GetUnitFormationPreference.GetName]"
  formation_template_button_action: "Mẫu thay đổi số dư"
- 
+
 
  # Regiment
  subunit_structure_army_roman: "$TYPE$ $ROMAN$"
@@ -408,7 +408,7 @@
  navy_heavy_ship: "Tàu hạng nặng"
  navy_light_ship: "Tàu đèn hiệu"
  navy_transport: "Chuyên chở"
- 
+
  army_artillery_desc: "Các loại vũ khí tầm xa được vận hành bởi một đội ngũ chuyên gia, chuyên phóng các loại đạn chủ yếu nhằm mục đích phá vỡ và phá hủy các công sự."
  army_auxiliary_desc: "Các lực lượng phụ trợ là một tập hợp các đơn vị vô cùng đa dạng, có mục đích là hỗ trợ lực lượng chính quy."
  army_light_cavalry_desc: "Kỵ binh nhẹ là các đơn vị lính cưỡi ngựa, đặc trưng bởi tính cơ động cực cao."
@@ -419,11 +419,11 @@
  navy_heavy_ship_desc: "Tàu chiến hạng nặng là những tàu lớn, được trang bị nhiều cột buồm và nhiều boong, được sử dụng để tiến hành chiến tranh và thể hiện sức mạnh trên toàn thế giới."
  navy_light_ship_desc: "Tàu hạng nhẹ là những tàu nhỏ, tương đối rẻ tiền, có sống tàu nông, tập trung vào tốc độ, sự nhanh nhẹn và dễ điều hướng."
  navy_transport_desc: "Tàu vận tải là sự kết hợp giữa tàu chở khách và tàu buôn được sử dụng để vận chuyển quân đội qua các vùng biển."
- 
- 
- 
- 
- 
+
+
+
+
+
  #
  # Naval Units
  n_age_1_traditions_galley: "Thời đại của truyền thống Galley"
@@ -607,8 +607,8 @@
  a_feudal_levy: "Thuế phong kiến"
  a_villagers: "Dân làng"
  a_villagers_desc: "Đơn vị này, được thành lập bởi những nông dân vũ trang không được huấn luyện quân sự, chẳng khác nào một nỗ lực tuyệt vọng để đối mặt với kẻ thù, một tuyến phòng thủ cuối cùng chống lại lực lượng xâm lược."
- 
- 
+
+
  a_kerns: "Kerns"
  a_kerns_desc: "Các nhóm lính đánh thuê xuất thân từ những ngọn đồi hiểm trở và đầm lầy than bùn, $a_kerns$ là những kẻ đột kích nhẹ được trang bị phi tiêu và dao găm."
 
@@ -617,19 +617,19 @@
 
  a_scottish_highlander: "Người cao nguyên Scotland"
  a_scottish_highlander_desc: "Các gia tộc quý tộc vùng Cao nguyên là một tài sản vô giá đối với quân đội của chúng ta. Với những đội hình cổ xưa được điều chỉnh cho phù hợp với thời đại súng hỏa mai, vốn trở nên nổi tiếng với tên gọi #ITALIC 'Cuộc tấn công Cao nguyên'#!, những chiến binh của các gia tộc này sẽ xông vào kẻ thù và giáng một đòn chí mạng vào tinh thần của địch bằng những thanh kiếm rộng bản của họ."
- 
+
  a_reformed_gallowglass: "Gallowglass cải cách"
  a_reformed_gallowglass_desc: "Ảnh hưởng dần dần của chiến tranh kiểu lục địa đã dẫn đến việc các đơn vị của Gallowglass được trang bị tốt hơn và gắn kết hơn."
- 
+
  a_late_gallowglass: "Gallowglass đời cuối"
  a_late_gallowglass_desc: "Là sự pha trộn giữa cũ và mới, những $a_late_gallowglass$ này là những binh lính mặc giáp nặng được trang bị nhiều loại vũ khí hiện đại như súng hỏa mai để bổ sung cho những thanh đại kiếm và rìu truyền thống của họ."
- 
+
  a_early_longbowmen: "Cung chiến"
  a_early_longbowmen_desc: "Cung tên dài mạnh mẽ, ban đầu được sử dụng với hiệu quả cao chống lại các hiệp sĩ Anh mặc giáp ở các thung lũng xứ Wales, đã được đưa vào học thuyết quân sự ở cả hai bên biên giới."
- 
+
  a_longbowmen: "Cung thủ tầm xa"
  a_longbowmen_desc: "$a_longbowmen$ xuất sắc không chỉ nhờ cây cung chiến mạnh mẽ mà còn nhờ nhiều năm rèn luyện trên trường bắn cung."
- 
+
  a_late_longbowmen: "Cung thủ cải cách"
  a_late_longbowmen_desc: "Những cải tiến nhỏ về trang thiết bị và tổ chức dẫn đến những đợt tấn công liên tục tàn khốc, phá tan mọi đội hình trừ những đội hình được trang bị giáp trụ mạnh nhất."
 
@@ -670,7 +670,7 @@
  a_the_black_army_desc: "Phục vụ như một đội quân đánh thuê thường trực cho Vương quốc Hungary, $a_the_black_army$ là một đội quân chuyên tâm vào chiến tranh toàn thời gian, trái ngược với các đội quân đánh thuê khác trên khắp châu Âu. Họ sử dụng tỷ lệ vũ khí hỏa lực cao bất thường so với thời kỳ đó."
  a_landsknechte: "Landsknechte"
  a_landsknechte_desc: "$a_landsknechte$ kết hợp, trong cùng một đơn vị, lính cầm giáo với #italic Doppelsöldner#! khét tiếng, 'lính trả lương kép' mang kiếm hai lưỡi, trong khi được hỗ trợ bởi lính cầm súng hỏa mai ở hai bên sườn."
- 
+
  a_steppe_horse_archers: "Cung thủ cưỡi ngựa"
  a_steppe_horse_archers_desc: "Các kỵ binh từ thảo nguyên chuyên về hai phương thức chiến đấu trên lưng ngựa: dùng giáo hoặc bắn cung. Đối với phương thức bắn cung, sự phát triển của những chiếc cung mạnh hơn nhưng nhỏ gọn hơn đã mang lại cho họ sự linh hoạt của ngựa cùng với độ chính xác và tốc độ bắn nhanh mà cung ngắn cung cấp, khiến họ trở nên lý tưởng cho chiến thuật đánh du kích."
  a_a_urughs: "A'Urughs"
@@ -679,7 +679,7 @@
  a_steppe_horde_desc: "Trẻ em Mông Cổ được dạy cách cưỡi ngựa và bắn cung, và được kỳ vọng sẽ gia nhập các toán cướp khi lớn lên. Trong một hãn quốc, đàn ông kết hợp các hoạt động nông nghiệp trong thời bình, thường bao gồm chăn nuôi gia súc, và các nhiệm vụ quân sự bất cứ khi nào thủ lĩnh bộ lạc yêu cầu."
  a_tribal_cavalry: "Kỵ binh bộ lạc"
  a_tribal_cavalry_desc: "Nhiều bộ lạc sống ở vùng ngoại ô đất nước chúng ta dựa vào việc chăn nuôi và chăm sóc ngựa và gia súc để sinh sống, vì sống cả đời bên những con vật này, nên chắc chắn họ sẽ sản sinh ra những kỵ sĩ giỏi trong số họ. \n\nTrong những dịp hiếm hoi khi có người đủ mạnh mẽ tổ chức được những chiến binh ngỗ nghịch này thành một đơn vị tương đối thống nhất, họ sẽ tạo thành một lực lượng nhanh chóng và hiệu quả đáng ngạc nhiên."
- 
+
  a_handgonners: "Người sử dụng súng cầm tay"
  a_handgonners_desc: "$a_handgonners$ sử dụng một loại vũ khí mới chứa đầy thuốc súng, bắn ra những viên đạn chì chết người, gây ra sự tàn phá trên chiến tuyến của kẻ thù, mặc dù họ cần được bảo vệ hoàn toàn vì súng cầm tay của họ nạp đạn rất chậm."
  a_archers: "Cung thủ"
@@ -714,32 +714,32 @@
  a_fusiliers_desc: "$a_fusiliers$ là xương sống của quân đội chúng ta, được trang bị súng trường tầm xa hiện đại và lưỡi lê có thể gắn vào, cho phép thực hiện các cuộc tấn công ồ ạt vào hàng ngũ địch."
  a_light_dragoons: "Kỵ binh nhẹ"
  a_light_dragoons_desc: "$a_light_dragoons$ là một loại kỵ binh nhẹ có thể di chuyển, xuống ngựa và bắn vào kẻ thù bằng súng trường mà họ mang theo, nhưng cũng được trang bị kiếm kỵ binh, cho phép họ tấn công kẻ thù nếu có cơ hội."
- 
+
 
 
 
 
 
  a_crusader_knights: "Hiệp sĩ Thập tự chinh"
- a_crusader_knights_desc: "Các tu sĩ chiến binh tận tâm với việc mở rộng Cơ Đốc giáo, $a_crusader_knights$ tạo thành đội tiên phong tinh nhuệ của các dòng tu quân sự tôn giáo."
- 
+ a_crusader_knights_desc: "Các tu sĩ chiến binh tận tâm với việc mở rộng Cơ Đốc giáo, $a_crusader_knights$ tạo thành đội tiên phong tinh nhuệ của các dòng tu quân sự tôn giáo.$a_order_knights$"
+
  a_crusader_knights_base: "$a_crusader_knights$"
  a_crusader_knights_base_desc: "$a_crusader_knights_desc$"
  a_crusader_knights_levy: "$a_crusader_knights$"
  a_crusader_knights_levy_desc: "$a_crusader_knights_desc$"
- 
+
  a_late_crusader_knights: "Hiệp sĩ Thập tự chinh cải cách"
- a_late_crusader_knights_desc: "Thích ứng với chiến tranh đang thay đổi, $a_crusader_knights$ đã áp dụng các chiến thuật mới và cải tiến vũ khí. Với những sự thích ứng này, họ sẽ duy trì vị thế là lực lượng tinh nhuệ của các dòng tu quân sự."
+ a_late_crusader_knights_desc: "Thích ứng với chiến tranh đang thay đổi, $a_crusader_knights$ đã áp dụng các chiến thuật mới và cải tiến vũ khí. Với những sự thích ứng này, họ sẽ duy trì vị thế là lực lượng tinh nhuệ của các dòng tu quân sự.$a_order_knights_2$"
  a_late_crusader_knights_base: "$a_late_crusader_knights$"
  a_late_crusader_knights_base_desc: "$a_late_crusader_knights_desc$"
  a_late_crusader_knights_levy: "$a_late_crusader_knights$"
  a_late_crusader_knights_levy_desc: "$a_late_crusader_knights_desc$"
- 
- 
+
+
  a_horsemen: "Kỵ sĩ"
  a_horsemen_desc: "Các chiến binh mặc giáp nhẹ cưỡi ngựa nhanh nhẹn, các nhóm $a_horsemen$ có khả năng cơ động để quấy rối, tấn công và truy đuổi."
 
- 
+
 
  a_champions: "Nhà vô địch"
  a_champions_desc: "$a_champions$ là những đơn vị tinh nhuệ trong số các chiến binh bộ lạc, được thành lập bởi những người nổi bật trong hàng ngũ $a_warriors$ nhờ lòng dũng cảm và khả năng chiến đấu của họ."
@@ -786,7 +786,7 @@
  a_royal_mortar_desc: "Từ nửa sau thế kỷ 17, việc sử dụng pháo binh trên chiến trường trở nên phổ biến hơn. Quân đội giờ đây có thể di chuyển các khẩu pháo dã chiến của mình dễ dàng và nhanh chóng hơn nhiều."
  a_wagon_train: "Đoàn xe"
  a_wagon_train_desc: "Sự gia tăng quy mô của các đội quân trong [ShowAgeName('age_5_absolutism')] khiến công tác hậu cần của họ ngày càng phức tạp, khiến mỗi đội quân phụ thuộc vào $a_wagon_train$ của riêng mình để duy trì khả năng chiến đấu trên chiến trường."
- 
+
  a_wagenburg: "Wagenburg"
  a_wagenburg_desc: "$wagenburg_desc$"
  EFFECTIVE_ARMORY_BUILDINGS: "Tòa nhà hiệu quả [ShowBuildingTypeName('armory')]"
@@ -833,14 +833,14 @@
  a_catalan_crossbowmen: "Cung thủ Catalan"
  a_catalan_crossbowmen_desc: "Một số cung thủ thiện xạ và nguy hiểm nhất ở Tây Địa Trung Hải, $a_catalan_crossbowmen$ đã cạnh tranh với $a_genoese_crossbowmen$ để giành quyền tối cao trong lĩnh vực này."
  a_lanzas_de_castilla: "Lanzas de Castilla"
- a_lanzas_de_castilla_desc: "Lấy cảm hứng từ kỵ binh Moorish Genitour, $a_lanzas_de_castilla$ là kỵ binh cơ động, tuy nhiên, chúng xông vào đám đông như kỵ binh hạng nặng nhưng không được trang bị vũ khí hạng nặng."
+ a_lanzas_de_castilla_desc: "Lấy cảm hứng từ kỵ binh Moorish Genitour, $a_lanzas_de_castilla$ là kỵ binh cơ động, tuy nhiên, chúng xông vào đám đông như kỵ binh hạng nặng nhưng không được trang bị vũ khí hạng nặng.#italic#!"
 
 
- 
+
 
  janissary: "Janissary"
  a_renaissance_janissaries: "Lính canh Janissary"
- a_renaissance_janissaries_desc: "Đội quân Janissary là đội quân tinh nhuệ chỉ trung thành với Sultan. Hàng ngũ của họ được hình thành thông qua việc tuyển quân trẻ em và trải qua quá trình huấn luyện quân sự nghiêm ngặt. Do đó, Janissary là lực lượng kỷ luật nhất của Đế chế."
+ a_renaissance_janissaries_desc: "Đội quân Janissary là đội quân tinh nhuệ chỉ trung thành với Sultan. Hàng ngũ của họ được hình thành thông qua việc tuyển quân trẻ em và trải qua quá trình huấn luyện quân sự nghiêm ngặt. Do đó, Janissary là lực lượng kỷ luật nhất của Đế chế.$devshirme_system_policy$"
  a_discovery_janissaries: "Lính Janissary cầm súng hỏa mai"
  a_discovery_janissaries_desc: "$a_renaissance_janissaries_desc$"
  a_reformation_janissaries: "Lính ngự lâm Janissary"
@@ -898,8 +898,8 @@
  a_farari_infantry_desc: "Farari là binh đoàn tinh nhuệ của quân đội Mali. Được tuyển chọn từ cả tầng lớp thượng lưu và thường dân, Farari nổi tiếng về lòng dũng cảm và kinh nghiệm quân sự."
  a_farari_cavalry: "Kỵ binh Farari"
  a_farari_cavalry_desc: "$a_farari_infantry_desc$"
-  
-  
+
+
  a_cawa: "Đơn vị Ç̌äwa"
  a_cawa_desc: "Ở Ethiopia, kho vũ khí của người Ç̌äwa bao gồm thanh kiếm cong đáng gờm được gọi là #italic shotel#!, ngọn giáo đa năng được gọi là #italic tor#!, và khả năng sử dụng vũ khí tầm xa như cung tên và lao được gọi là #italic armah#!. Đặc biệt, việc sử dụng áo giáp bảo vệ, bao gồm cả áo giáp lưới nổi tiếng, rất phổ biến trong số họ, càng làm tăng thêm khả năng phòng thủ của họ."
  a_renaissance_cawa: "Trung đoàn Ç̌äwa"
@@ -952,7 +952,7 @@
  a_sowar_cavalry_desc: "$a_sowar_cavalry$ là lực lượng kỵ binh hạng nặng của người Mughal. Họ nổi tiếng với kỷ luật bền bỉ và những đòn xung kích kinh hoàng, dập tắt mọi hy vọng của kẻ thù."
  n_baghlah: "Baghlah"
  n_baghlah_desc: "$n_baghlah$ là một loại tàu buồm lớn đi biển sâu, được sử dụng làm tàu buôn. Nó có nguồn gốc từ Bán đảo Ả Rập, nhưng đã lan rộng đến tận Quần đảo Gia vị như một loại tàu được sử dụng."
-  
+
  a_mauricians: "Người Mauritius"
  a_mauricians_desc: "$a_mauricians$ là một đơn vị bộ binh rất cơ động, bắn loạt đạn theo từng hàng, sao cho trong khi một hàng nạp đạn, hàng tiếp theo sẽ bắn vào kẻ địch. Sự luân phiên này mang lại cho họ sức mạnh to lớn trước kẻ thù."
 
@@ -1053,7 +1053,7 @@
  SUB_ARTILLERY_BARRAGE_ICON: "[artillery_barrage_icon|e]"
  SUB_CANNONS_ICON: "[cannons_icon|e]"
  SUB_HULL_SIZE_ICON: "[hull_size_icon|e]"
- 
+
  STAT_CLIMATE_COMBAT: "[CLIMATE.GetIcon][CLIMATE.GetNameNoUnderline]: $VAL|=+2%$"
  STAT_TOPOGRAPHY_COMBAT: "[TOPOGRAPHY.GetIcon][TOPOGRAPHY.GetNameNoUnderline]: $VAL|=+2%$"
  STAT_VEGETATION_COMBAT: "[VEGETATION.GetIcon][VEGETATION.GetNameNoUnderline]: $VAL|=+2%$"
@@ -1064,18 +1064,18 @@
  STAT_CLIMATE_UNIT: "#col [CLIMATE.GetIcon][CLIMATE.GetNameNoUnderline]#! #col $VAL1|=-2%$#! #col $VAL2|=+2%$#!"
  STAT_TOPOGRAPHY_UNIT: "#col [TOPOGRAPHY.GetIcon][TOPOGRAPHY.GetNameNoUnderline]#! #col $VAL1|=-2%$#! #col $VAL2|=+2%$#!"
  STAT_VEGETATION_UNIT: "#col [VEGETATION.GetIcon][VEGETATION.GetNameNoUnderline]#! #col $VAL1|=-2%$#! #col $VAL2|=+2%$#!"
- 
+
  COPIED_FROM_COMPARISON: "[SUBUNITDEFINITION.GetName] có $VAL$ [$NAME$|e] so với $ORIG$ của [TARGET_SUBUNITDEFINITION.GetNameWithNoTooltip] cơ bản."
- 
+
  SUBUNITYPE_COMBAT_TT_TITLE: "Hiệu suất chiến đấu"
  SUBUNITYPE_IMPACT_TT_TITLE: "Tác động địa hình"
- 
+
  BOMBARD_SUBUNIT_TT: "[artillery_bonus|e]: [SUBUNIT.GetArtilleryBonus|2Y]"
  NO_SUBUNIT_CAPABLE_TO_BOMBARD: "Không có trung đoàn ném bom\nKhông có [regiments|e] trung đoàn nào có khả năng ném bom [forts|e] trong đơn vị này!"
  BOMBARD_ENTRY: "[SUBUNIT.GetName]: [SUBUNIT.GetArtilleryBonus|2Y]"
  BOMBARD_STRENGTH_HEADER: ""
  TOTAL_ARTILLERY_BONUS: "Đơn vị này có [SingleUnitWindow.GetSelectedUnit.GetArtilleryBonus|V2] [artillery_barrage|e] do:"
- 
+
  REINFORCE_UI_TITLE: "#T Tỷ lệ gia cố #!"
  ARMY_HAS_MAX_SIZE: "Đội quân này khi được tăng viện đầy đủ sẽ là $VAL|V$@army_strength!."
  #
@@ -1119,25 +1119,25 @@
  UARAR_LOADED: "@trigger_no![UNIT.GetNameWithNoTooltip] được tải trên [navy|e]!"
  UARAR_ATTRITION_LOSSES: "@trigger_no![UNIT.GetNameWithNoTooltip] đang lấy [attrition_losses|e]!"
  UARAR_MOTHBALLED: "@trigger_no![UNIT.GetNameWithNoTooltip] là [mothballed|e]!"
- 
+
  REINFO_SPEED_DET: "Tốc độ gia cố"
  REPAIR_SPEED_DET: "Tốc độ sửa chữa"
- 
+
  REPAIR_SHIP: "Mỗi tháng $VAL|G%$ sẽ là [repaired|e] trong [SUBUNIT.GetName]."
  REPAIR_SHIP_NO_SAILORS: "Vì chúng ta không có đủ [sailors|e], nên việc [navy|e] này có thể được khắc phục chậm hơn."
  REPAIR_SHIP_IS_LEVY: "Đây [navy|e] là một [levy|e] và sẽ không [reinforce|e]."
  REPAIR_SHIP_AT_SEA: "\n\nTrên biển, nó chỉ có thể được sửa chữa cho đến $MAX|%V$."
- REPAIR_REGIMENT: "$VAL|G$[manpower_i|e] sẽ tham gia [SUBUNIT.GetName] mỗi tháng."
+ REPAIR_REGIMENT: "$VAL|G$[manpower_i|e] sẽ tham gia [SUBUNIT.GetName] mỗi tháng.[manpower_i|e]#italic#!"
  REPAIR_REGIMENT_ATTRITION: "Mỗi tháng #R -$VAL$#! người đàn ông sẽ chết vì [attrition|e]!"
  REPAIR_SHIP_ATTRITION: "Có khả năng $CHANCE|%0Y$ mỗi ngày #R -$VAL$#! sẽ bị thiệt hại thông qua [attrition|e]!"
  REPAIR_REGIMENT_NO_ACCESS: "@trigger_no! Điều này [regiment|e] không thể là [reinforced|e]\n$WHY$"
  REPAIR_REGIMENT_NOT_HERE: "@trigger_no! Một đơn vị không thể [reinforce|e] trừ khi nó ở [owned|e] và [controlled|e] lãnh thổ, và không ở [combat|e]."
- 
+
  REPAIR_REGIMENT_ENTRY: "[SUBUNIT.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL$[manpower_i|e]#!"
  REPAIR_SHIP_ENTRY: "[SUBUNIT.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=2%$#!"
  REPAIR_REGIMENT_NO_ACCESS_ENTRY: "[SUBUNIT.GetName]: (không có quyền truy cập)"
  REPAIR_NONE: "Không có gì có thể xảy ra trong [LOCATION.GetName]"
- 
+
  CANNOT_CREATE_UNNAMED_UNIT_TEMPLATE: "@trigger_no! Không thể tạo [unit_template|e] mà không có tên."
  CANNOT_CREATE_EMPTY_UNIT_TEMPLATE: "@trigger_no! Không thể tạo [unit_template|e] mà không có đơn vị nào."
  UNIT_TEMPLATE_DEFAULT_NAME: "MẪU ĐƠN VỊ $NUM$"
@@ -1160,41 +1160,41 @@
  OPEN_UNIT_LOCATION: "Vị trí của căn hộ đang mở"
  GO_TO_UNIT_LOCATION: "Di chuyển chuột đến vị trí của thiết bị"
  UNIT_LOCATION_STATUS: "[Unit.GetStatus] trong [Location.GetNameWithNoTooltip|L]"
- 
+
  UNIT_GOODS_ACCESS: "Truy cập vào [goods|e]: x$HOW|2$"
  REINFORCE_GOODS_BASE: "Cơ sở: $VAL|V2%$"
  REINFORCE_GOODS_ACCESS: "Truy cập đầy đủ vào [goods|e]: #V 100%#!"
  REINFORCE_UNOWNED: "[location|e] không có [owner|e]: x$VAL|2V$"
- 
+
  REPAIR_AT_OPENS_SEA: "Trên biển khơi: #R x0#!"
- 
+
  SUPPLY_LIMIT_UNIT_ATTR: "[supply_limit|e]: [LOCATION.GetSupplyLimitLabel]"
- 
+
  REINFORCE_GOODS_ACCESS_MISS: "Thiếu [goods|e]: #TOOLTIP:$BREAKDOWN_TAG$ x$VAL|L2$#!"
  REINFORCE_HOME: "[owned|e] [location|e]: x$VAL|2V$"
  REINFORCE_UNOWNED_ADJACENT: "Liền kề với [owned|e] [location|e]: x$VAL|2V$"
  REINFORCE_ADJACENT_TO_FRIENDLY: "Liền kề với [owned|e] [location|e]: x$VAL|2V$"
  REINFORCE_HOSTILE: "[hostile|e] [location|e]: x$VAL|2V$"
  REINFORCE_NEUTRAl: "Trung tính [location|e]: x$VAL|2V$"
- 
+
  COMBATSIDE_MORALE_ATTACKER: "#T [COUNTRY.GetAdjectiveWithNoTooltip] Tinh thần#!\n[COUNTRY.GetLongName] là [attacker|e] trong [battle|e] này."
  COMBATSIDE_MORALE_DEFENDER: "#T [COUNTRY.GetAdjectiveWithNoTooltip] Tinh thần#!\n[COUNTRY.GetLongName] là [defender|e] trong [battle|e] này."
  MORALE_LAND_FLAVOR: "#F Chỉ những [regiments|e] người hiện đang ở tiền tuyến mới được xem xét. Những người trong lực lượng dự bị hoặc những người đã bỏ trốn không được tính đến.#!"
  MORALE_NAVAL_FLAVOR: "#F Chỉ những [ships|e] người hiện đang ở tiền tuyến mới được xem xét. Những người trong lực lượng dự bị hoặc những người đã bỏ trốn không được tính đến.#!"
- COMBATSIDE_MORALE_DATA: "Số lượng [COUNTRY.GetAdjective] [morale|e] của: \n• #G [engaged] đơn vị là: $CURR|2$#! \nVới số lượng tối đa là: $MAX|V2$"
- 
+ COMBATSIDE_MORALE_DATA: "[morale|e] của các đơn vị [engaged] của [COUNTRY.GetAdjective] là: #TOOLTIP:$CURR_BREAKDOWN_TAG$ $CURR|L2$#!\nVới tối đa là: #TOOLTIP:$MAX_BREAKDOWN_TAG$ $MAX|L2$#!"
+
  MORALE_SIEGE_TT: "#T Tinh thần hiện tại#!\nTrung bình [morale|e] của quân bao vây là $CURR|Y2$ của $MAX|2V$"
  MORALE_C_TT: "#T Tinh thần hiện tại#!\nTrung bình [morale|e] của [section|e] này là $CURR|Y2$ của $MAX|2V$"
  MORALE_TT: "#T Tinh thần hiện tại#!\nTrung bình [morale|e] của [section|e] này là $CURR|Y2$ (#TOOLTIP:$BREAKDOWN_TAG$ $CHANGE|+=2$#!) trên #TOOLTIP:$BREAKDOWN_MAX$ $MAX|L2$#!"
- 
+
  MORALE_HEADER: "Tinh thần hiện tại"
- 
+
  SIZE_IMPACT_ON_MOVEMENT_HEADER: "Tốc độ di chuyển là $VAL|+=2%$ do"
  SIZE_IMPACT_CURRENT_FRONTAGE: "Tổng chiều dài mặt tiền hiện tại: $VAL|2$"
  SIZE_IMPACT_OPTIMAL_FRONTAGE: "Mặt trước được hỗ trợ: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|L2$#!"
  SIZE_IMPACT_PER_FRONTAGE: "Mỗi mặt tiền làm giảm tốc độ đi: $VAL|+=%2$\nMức phạt tối đa: $MAX|+=%2$"
- 
- 
+
+
  OPTIMAL_FRONTAGE_HEDER: "#T Mặt tiền có thể có#!\nGiá trị cơ sở: $VAL|2V$"
 
  MAX_UNIT_FRONTAGE: "Mặt tiền tối đa cho mỗi [section|e]: [Unit.GetMaxFrontageLabel]"
@@ -1203,33 +1203,33 @@
  MAX_FRONTAGE_LABEL_TT: "#T Mặt tiền tối đa#!\nMặt tiền tối đa là $VAL|2V$ do:"
  FRONTAGE_USAGE: "Sử dụng mặt tiền"
  FRONTAGE_USAGE_ENTRY: "#col [SUBUNIT.GetDefinition.GetCategory.GetIcon] [SUBUNIT.GetTypeIcon] [SUBUNIT.GetName]#! #col_m [SUBUNIT.GetDefinition.GetName]#! #col [SUBUNIT.GetStat('frontage')] [frontage_icon]#! #col [SUBUNIT.GetStrength] [SelectLocalization(SUBUNIT.IsRegiment, '@army_strength!', '@navy_strength!')]#!"
- 
+
  CURRENT_MORALE_IN_TT: "Tinh thần hiện tại"
  MONTHLY_MORALE_IN_TT: "Thay đổi hàng ngày"
  MAX_MORALE_IN_TT: "Tinh thần tối đa"
- MORALE_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [Unit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: [Unit.GetMoraleRecovery|+=2]\n$MAX_MORALE_IN_TT$: [Unit.GetMaxMorale|2G]"
- MORALE_SHOWCASE: "[Unit.GetMorale|2V] trong số [Unit.GetMaxMorale|2V] [morale|e]. Thay đổi bởi [Unit.GetMoraleRecovery|+=2]."
+ MORALE_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [Unit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: \n$MAX_MORALE_IN_TT$: [Unit.GetMaxMorale|2G][Unit.GetNetMoraleChange|+=2]"
+ MORALE_SHOWCASE: "[Unit.GetMorale|2V] trong số [Unit.GetMaxMorale|2V] [morale|e]. Thay đổi bởi .[Unit.GetNetMoraleChange|+=2]"
  UNIT_TOOLTIP_OBJECTIVE_TEXT: "[military_objective_with_icon|e]: [Unit.GetObjectiveGroup.GetObjective.GetName|W]"
- 
- 
- MORALE_SUB_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [SubUnit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: [SubUnit.GetUnit.GetMoraleRecovery|+=2]\n$MAX_MORALE_IN_TT$: [SubUnit.GetUnit.GetMaxMorale|2G]"
- 
- 
+
+
+ MORALE_SUB_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [SubUnit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: \n$MAX_MORALE_IN_TT$: [SubUnit.GetUnit.GetMaxMorale|2G][SubUnit.GetUnit.GetNetMoraleChange|+=2]"
+
+
  MAX_MORALE_DUE_TO: "Tinh thần làm việc cao nhất là nhờ"
  MAX_RECOVERY_DUE_TO: "Phục hồi hàng ngày là [Unit.GetMoraleRecoveryPercent|%G2] Tinh thần tối đa do"
  MAX_S_RECOVERY_DUE_TO: "Phục hồi hàng ngày là [SubUnit.GetMoraleRecoveryPercent|%G2] Tinh thần tối đa do"
- 
- MORALE_MOVEMENT_DUE_TO: "Giảm giờ làm là do [Unit.GetMovementMoraleCost|+=2] chuyển nhà"
- MORALE_ATTRITION_DUE_TO: "Việc giảm hàng ngày là do [Unit.GetMovementMoraleCost|+=2] [attrition|e]"
 
- S_EXPERIENCE_TITLE: "Trải nghiệm hiện tại của [SUBUNIT.GetNameWithNoTooltip] là $VALY|%/2$"
+ MORALE_MOVEMENT_DUE_TO: "Giảm giờ làm là do [Unit.GetMovementMoraleCost|+=2] chuyển nhà"
+ MORALE_ATTRITION_DUE_TO: "Việc giảm hàng ngày là do  [attrition|e][Unit.GetAttritionMoraleCost|+=2]"
+
+ S_EXPERIENCE_TITLE: "Trải nghiệm hiện tại của [SUBUNIT.GetNameWithNoTooltip] là $VAL|Y%/2$"
  S_EXPERIENCE_IMP: "Giảm sát thương trong chiến đấu bằng #G $IMPACT|2%$#!"
  S_EXPERIENCE_CHANGE: "Trải nghiệm thay đổi bởi $CHANGE|+=/%$ mỗi tháng do:\n$WHY$"
- 
+
  EXP_FROM_OBJ: "$NAME$: $VAL|+=2/%$"
- 
- EXPERIENCE_TOOLTIP_STACK: "#T Kinh nghiệm#!\nTrung bình [experience|e] là $GIÁ TRỊ|V/%$ làm giảm [damage_taken|e] trong chiến đấu bằng #G -$FACTOR|2%$#!"
- XP_DECAY_HEAD: "#T Sự suy giảm kinh nghiệm#!\nSự suy giảm của $PERC|-=2%$ kinh nghiệm hiện tại [experience|e] của $CURR|Y%V2$ là do"
+
+ EXPERIENCE_TOOLTIP_STACK: "#T Kinh nghiệm#!\nTrung bình [experience|e] là  làm giảm [damage_taken|e] trong chiến đấu bằng #G -$FACTOR|2%$#!$VALUE|V/%$"
+ XP_DECAY_HEAD: "#T Sự suy giảm kinh nghiệm#!\nSự suy giảm của $PERC|-=2%$ kinh nghiệm hiện tại [experience|e] của  là do$CURR|V2$"
  XP_DECAY_NUM: "Kinh nghiệm suy giảm: #TOOLTIP:$BREAKDOWN_TAG$ $CHANGE|L/%+=$#!"
  XP_DECAY_GOODS_ACCESS: "Lối vào hàng hóa: $NUM|Y2%$"
  UNIT_NAME: "#T $NAME$#!"
@@ -1254,8 +1254,8 @@
  POSSIBLE_ESTIMATE_ARIVAL: "Sẽ đến [TARGET_LOCATION.GetNameWithNoTooltip] vào ngày $DATE|Y$"
  RAISE_LEVY_TYPE: "#col[SUBUNITDEFINITION.GetCategory.GetIcon] [SUBUNITDEFINITION.GetName]#! #col #! #col #! #col_m #!"
  POSSIBLE_ESTIMATE_ARIVAL_LOCKED: "Quá trình di chuyển bị khóa, vì vậy sau khi đến [LOCATION.GetName], sẽ đến [TARGET_LOCATION.GetNameWithNoTooltip] vào $DATE|Y$"
- NAVY_HIDDEN_SIMPLE_TOOLTIP: "#T Hải quân ẩn#! [UnitMarkerItem.GetHiddenTooltip]"
- ARMY_HIDDEN_SIMPLE_TOOLTIP: "#T Quân đội bí mật#! [UnitMarkerItem.GetHiddenTooltip]"
+ NAVY_HIDDEN_SIMPLE_TOOLTIP: "#T Hải quân ẩn#! [UnitMarkerItem.GetHiddenTooltip]\n"
+ ARMY_HIDDEN_SIMPLE_TOOLTIP: "#T Quân đội bí mật#! [UnitMarkerItem.GetHiddenTooltip]\n"
  ARMY_HIDDEN_CONCEPT: "[army|E]"
  NAVY_HIDDEN_CONCEPT: "[navy|E]"
  ADJ_WASTELAND_NAME: "một vùng đất hoang không tên"
@@ -1303,7 +1303,7 @@
  COMBAT_MEDIUM_MALUS: "@arrow_malus_tier_2!"
  COMBAT_SMALL_MALUS: "@arrow_malus_tier_1!"
 
- COMBAT_IMMINENT_STARTDATE: "$DAY$ tại $HOUR$:00"
+ COMBAT_IMMINENT_STARTDATE: "$DAY$ tại :00"
  COMBAT_IMMINENT_TITLE: "#T Trận chiến sắp xảy ra ở [CombatImminentMarker.GetLocation.GetNameWithNoTooltip]#!"
  COMBAT_IMMINENT_HEADER: "Một trận chiến sẽ bắt đầu ở đây giữa [COUNTRY.GetLongName|Y] và [TARGET_COUNTRY.GetLongName|Y] trên $DATE|Y$."
  COMBAT_IMMINENT_OUTCOME_TITLE: "Kết quả dự đoán như sau:"
@@ -1346,7 +1346,7 @@
  COMBAT_IMMINENT_STACKWIPE_WE_NAVY: "@arrow_bonus_tier_3! Chúng ta có đủ [navy|e] để ngay lập tức loại bỏ [navy|e] của họ."
  #
  # Combat
- RETREAT_BLOCK_TT: "#T Cấm rút lui#!\nKhông thể rút lui khỏi trận chiến cho đến khi $NEED|Y$ giờ trôi qua, nhưng trận chiến này mới chỉ kéo dài $HOURS|Y$ giờ."
+ RETREAT_BLOCK_TT: "#T Cấm rút lui#!\nKhông thể rút lui khỏi trận chiến cho đến khi $NEED|Y$ giờ trôi qua, nhưng trận chiến này mới chỉ kéo dài  giờ.$DAYS|Y$"
  FIGHTING_REGIMENTS: "$NUM|G$ [regiments|e] Chiến đấu: $MEN|G$\n"
  RESERVE_REGIMENTS: "$NUM|Y$ [regiments|e] trong kho dự trữ: $MEN|Y$\n"
  BROKEN_REGIMENTS: "$NUM|R$ [regiments|e] đã bỏ trốn: $MEN|R$\n"
@@ -1395,21 +1395,21 @@
  REGIMENTS_ROLLING_COMBAT_SPEED_ENGAGE: "Các trung đoàn tăng tốc độ chiến đấu để tiến lên."
  REGIMENTS_ROLLING_ENGAGE: "Các trung đoàn đang triển khai sáng kiến tham gia."
  REGIMENTS_WAITING_ENGAGE: "Các trung đoàn đang chờ đợi"
- 
+
  COMBATTOOLTIP_HEADER: "[unit_type|e]: $TYPE$ $ICON$"
  COMBATTOOLTIP_STAT: "[strength|e]: $STRENGTH|Y$\n[morale|e]: $MORALE|Y$ của $MAX|Y$"
  COMBATTOOLTIP_STAT_NAVAL: "Trạng thái: $STRENGTH|Y$\n[morale|e]: $MORALE|Y$ trên $MAX|Y$"
  COMBATTOOLTIP_NO_LONGER_FIGHT_NAVAL: "@trigger_no! [ship|e] Người này không còn đủ khả năng tham gia chiến đấu nữa!"
  COMBATTOOLTIP_NO_LONGER_FIGHT: "@trigger_no! Cái này [regiment|e] không thể chiến đấu được nữa!"
- 
+
  COMBATTOOLTIP_NOT_ENGAGED_NAVAL: "@trigger_no! [ship|e] Điều này vẫn chưa thể thực hiện được!"
  COMBATTOOLTIP_NOT_ENGAGED: "@trigger_no! [regiment|e] Điều này vẫn chưa thể thực hiện được!"
- 
+
  COMBATTOOLTIP_FIREAT: "Tấn công $NAME$($TYPE|Y$) ở $BOX$, tiêu diệt $STR|G$ [strength_icon] và gây sát thương $MOR|G$ [morale_icon] [morale]."
  COMBATTOOLTIP_FIREAT_NAVAL: "Tấn công $NAME$($TYPE|Y$) ở $BOX$, gây sát thương cho nó là $STR|G$ $ICON$ và gây ra $MOR|G$ [morale_icon] [morale] sát thương."
- 
+
  COMBATTOOLTIP_NO_TARGET: "@trigger_no! Hiện tại, nó không có mục tiêu."
- 
+
  SUB_COM_DET: "[section|e]: $BOX$"
  SUB_COM_TOO_MUCH_FRONTAGE_S_IN_BOX: "Quá nhiều [ships|e] trong $BOX$: (không thể tương tác)"
  SUB_COM_TOO_MUCH_FRONTAGE_R_IN_BOX: "Quá nhiều [regiments|e] trong $BOX$: (không thể tương tác)"
@@ -1418,7 +1418,7 @@
  SUB_COM_CMBTSPEE_CHANCE: "Xác suất mỗi giờ để rời khỏi lực lượng dự bị: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2G%$#!"
  SUB_COM_BOMB_CHANCE: "Cơ hội tấn công mỗi giờ: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2G%$#!"
 
- 
+
  CFI_INITIAIVE_BASE: "#T Cơ hội tham gia hàng giờ#!\nCăn cứ [initiative|e]: $VAL|2%G$"
  CFI_INITIAIVE_UNIT: "[SUBUNIT.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=2%G$#!"
  CFI_INITIAIVE_HOUR: "$HOUR|V$ hour(s) vào trận chiến: $VAL|+=2%$"
@@ -1437,50 +1437,50 @@
  NOT_CURRENTLY_ENEMY_ENGAGED: "Đang bị tấn công từ: #subtle_name KHÔNG CÓ #!"
  ENEMY_INFO_HEADER: "Đang bị tấn công từ"
 
- 
+
  COMBATTOOLTIP_TARGET: "Tấn công về phía: $BOX$ [SUBUNIT.GetName][SUBUNIT.GetDefinition.GetCategory.GetIcon][SUBUNIT.GetTypeIcon]"
  COMBATTOOLTIP_STR_L: "[strength_damage_done|e]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|LG$@army_strength!#!"
  COMBATTOOLTIP_STR_S: "[strength_damage_done|e]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|%2LG$@navy_strength!#!"
  COMBATTOOLTIP_MOR: "[morale_damage_done|e]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|G$@morale!#!"
- 
+
  COMBAT_DICE_TT: "#T Xúc xắc hiện tại: [CombatSide.GetDiceWithModifiers]#!"
  COMBAT_DICE_TT_TEXT: "Điều này là do:"
  COMBAT_MODIFIER_VALUE: "$NAME$: $VALUE|+=$"
  CT_BASE_VALUE: "Tung xúc xắc: $DICE|Y$#!\n"
  COMBAT_NO_TERRAIN_MODIFIERS: "Không có yếu tố địa hình nào ảnh hưởng đến phía này."
- 
+
  CT_STR_BASE: "#T Sát thương gây ra#!\n#subtle_name $DICE$ ($MOD|+=$) Xúc xắc#! tác động lên [strength|e]: $MEN|+=$@army_strength!"
  CT_STR_BASE_N: "#T Sát thương gây ra#!\n#subtle_name $DICE$ ($MOD|+=$) Xúc xắc#! tác động lên [strength|e]: $VAL|2+=%$@navy_strength!"
  CT_MOR_BASE: "#T Thiệt hại tinh thần gây ra#!\n#subtle_name $DICE$ ($MOD|+=$) Xúc xắc#! tác động lên [morale|e]: $VAL|2+=$[morale_icon]"
- 
- 
+
+
  CT_DAMAGE_ENTRY_L: "$MEN$@army_strength!"
  CT_DAMAGE_ENTRY_N: "$VAL|%2+=$@navy_strength!"
  CT_MORALE_DAMAGE: "$IMPACT|+=2$[morale_icon]"
- 
+
  CT_IMPACT_ON_DISCIPLINE: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%$ [discipline|e]#!: $DAMAGE$"
  UNIT_BREAKDOWN_DISCIPLINE: "Kỷ luật Trung đoàn\n[discipline|e] của $VAL|+=%$ do:"
 
  CT_IMPACT_ON_TARGET_DISCIPLINE: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%$ [discipline|e] of Target#!: $DAMAGE$"
  UNIT_BREAKDOWN_TARGET_DISCIPLINE: "Kỷ luật Trung đoàn\n[discipline|e] của $VAL|+=%$ do:"
 
- 
+
  CT_IMPACT_ON_VS_RELIGION: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%$ vs [TARGET_SUBUNIT.GetController.GetReligion]#!: $DAMAGE$"
  UNIT_BREAKDOWN_VS_RELIGION: "Lòng nhiệt thành tôn giáo\n$VAL|+=%$ so với [TARGET_SUBUNIT.GetController.GetReligion] do:"
 
  CT_IMPACT_ON_POWER: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%$ [SUBUNIT.GetController.GetAdjective] [SUBUNIT.GetDefinition.GetCategory.GetName]#!: $DAMAGE$"
  UNIT_BREAKDOWN_POWER: "[SUBUNIT.GetController.GetAdjective] [SUBUNIT.GetDefinition.GetCategory.GetName]\n$VAL|+=%$ là do:"
- 
+
  CT_IMPACT_ON_NAVAL_DAMAGE_DONE: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%$ $MODIFIER_TYPE_NAME_naval_damage_done$#!: $DAMAGE$"
  UNIT_BREAKDOWN_NAVAL_DAMAGE_DONE: "Thiệt hại hải quân gây ra\n$VAL|+=%$ là do:"
- 
+
  CT_IMPACT_ON_OWN_COAST: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%$ bên ngoài [owned|e] [locations|e]: $DAMAGE$"
  UNIT_BREAKDOWN_OWN_COAST: "$MODIFIER_TYPE_NAME_own_coast_naval_combat_bonus$\n$VAL|+=%$ là do:"
- 
- 
+
+
  VISUAL_STRENGTH_WITH_ICON: "$MEN$ @army_strength! trong Trung đoàn"
  VISUAL_STRENGTH_WITH_ICON_SHIP: "[ship|e] ở dạng $PERC|2%$"
- 
+
  CT_IMPACT_ON_COMBAT_POWER: "$VAL|+=%$ [SUBUNIT.GetDefinition.GetName] [combat_power|e]: $DAMAGE$"
  CT_IMPACT_ON_FLANKING_ABILITY: "$VAL|+=%$ [SUBUNIT.GetDefinition.GetName] [flanking_ability|e]: $DAMAGE$"
  CT_IMPACT_ON_LEVY_VS_REGULAR: "$VAL|+=%$ $SUB_UNIT_LEVY$ so với [regulars|e]: $DAMAGE$"
@@ -1506,12 +1506,12 @@
  CT_IMPACT_ON_MORALE_SCALE: "$VAL|+=%$ Tinh thần chiến đấu so với tinh thần chiến đấu cơ bản: $DAMAGE$"
  CT_IMPACT_ON_RELATIVE_STRENGTH: "$VAL|+=%$ từ [SUBUNIT.GetCurrentStrengthPercentage|2%] của [max_strength|e]: $DAMAGE$"
 
- TARGET_SUB_UNIT_LEVY: "#L Thuế@[TARGET_SUBUNIT.GetController.GetFlag]!#!"
- SUB_UNIT_LEVY: "#L Thuế@[SUBUNIT.GetController.GetFlag]!#!"
- REGULAR_VS_LEVY_BREAKDOWN_HEADER: "#T Thông thường so với Thuế#!\n$VAL|+=%$ được tính bằng một chia cho hệ số $FACTOR|V$.\nHệ số $FACTOR|V$ được tính từ [TARGET_SUBUNIT.GetController.GetName] [levy_combat_efficiency|e].\nCơ số: 100%\n$LEV_EFF$"
- LAND_LEVY_COMBAT_IMPACT: "Tác động chiến đấu của lực lượng dân quân trên bộ: x$FACTOR$"
+ TARGET_SUB_UNIT_LEVY: "#L Thuế@!#![TARGET_SUBUNIT.GetController.GetFlagIconWithNoTooltip]"
+ SUB_UNIT_LEVY: "#L Thuế@!#![SUBUNIT.GetController.GetFlagIconWithNoTooltip]"
+ REGULAR_VS_LEVY_BREAKDOWN_HEADER: "#T Thông thường so với Thuế#!$VAL|+=%$ được tính bằng một chia cho hệ số $FACTOR|V$.\nHệ số $FACTOR|V$ được tính từ [TARGET_SUBUNIT.GetController.GetName] [levy_combat_efficiency|e].\nCơ số: 100%\n$LEV_EFF$"
+ LAND_LEVY_COMBAT_IMPACT: "Tác động chiến đấu của lực lượng dân quân trên bộ: x$FACTOR|G%$"
 
- LEVY_VS_REGULAR_BREAKDOWN_HEADER: "#T $VAL$ do:#!\nHệ số của $FACTOR|V$ được tính từ [SUBUNIT.GetController.GetName] [levy_combat_efficiency|e]:\nCơ số: 100%\n$LEV_EFF$"
+ LEVY_VS_REGULAR_BREAKDOWN_HEADER: "#T $VAL$ do:#!Hệ số của $FACTOR|V$ được tính từ [SUBUNIT.GetController.GetName] [levy_combat_efficiency|e]:\nCơ số: 100%\n$LEV_EFF$[regulars|e]"
 
  MOVE_LEFT_FLANK: "Di chuyển sang sườn trái"
  MOVE_ALL_LEFT_FLANK: "Di chuyển tất cả [SubUnit.GetDefinition.GetCategory.GetName] sang cánh trái"
@@ -1662,14 +1662,14 @@
  SIEGE_REGIMENTS_FORT_ARTILLERY: "Điều này tiếp tục được chia cho $VAL|V$ vì đó là lượng [regiments|e] cần thiết cho mỗi [artillery_barrage|e]."
  MAXIMUM_ARTILLERY_BONUS: "Tối đa $MODIFIER$: #TOOLTIP:$BREAKDOWN_TAG$ $VALUE|2L$#!"
  ARTILLERY_BONUS_VS_FORT_BREAKDOWN: "\nThưởng pháo binh so với sự phá hủy pháo đài\nGiá trị tối đa của $VALUE$ do:"
- 
+
  NO_DAMAGED_SUBUNITS_ARMY: "[regiments|e] bên dưới [maximum_strength|e]\nĐiều này [section|e] không có bất kỳ [regiments] nào bên dưới [maximum_strength]."
  NO_DAMAGED_SUBUNITS_NAVY: "Hư hỏng [ships|e]\nCái này [section|e] không bị hư hỏng [ships]."
  DAMAGED_SUBUNITS_HEADER_ARMY: "Những điều sau đây [regiments|e] nằm bên dưới [maximum_strength|e]:"
  DAMAGED_SUBUNIT_A_ENTRY: "[SUBUNIT.GetDefinition.GetCategory.GetIcon] [SUBUNIT.GetTypeIcon] [SUBUNIT.GetName]: [SUBUNIT.GetStrength|V] của [SUBUNIT.GetMaxStrength|V]@army_strength!"
  DAMAGED_SUBUNITS_HEADER_NAVY: "[ships|e] Các mục sau bị hỏng:"
  DAMAGED_SUBUNIT_N_ENTRY: "[SUBUNIT.GetDefinition.GetCategory.GetIcon] [SUBUNIT.GetTypeIcon] [SUBUNIT.GetName]: [SUBUNIT.GetStrength|V]"
- 
+
  #
  # Food
  SUPPLY_LIMIT_IMPACT: "Giới hạn cung cấp cho [Unit.GetNameWithNoTooltip] trong [Unit.GetLocation.GetNameWithNoTooltip]"
@@ -1680,7 +1680,7 @@
  UNIT_FOOD_INFO_N: "Năng lực lương thực"
  ARMY_FOOD_INFO: "#T [UNIT.GetDurationOfFood] Dung lượng thực phẩm#!\n Hiện tại [army|e] này có $CURR|2Y$ [food|e] trong tổng số tối đa $MAX|Y2$."
  NAVY_FOOD_INFO: "#T Dung tích chứa thức ăn#!\nHiện tại [navy|e] này chứa $CURR|2Y$ thức ăn trong tổng số $MAX|Y2$ tối đa."
- FOOD_SUPPLY_MONTHS: "[army|e] Hiện tại, [UNIT.GetDurationOfFood|Y] này có thể hoạt động trong [food|e] mà không cần truy cập thêm [food|e]."
+ FOOD_SUPPLY_MONTHS: "[army|e] Hiện tại, [UNIT.GetDurationOfFood|Y] này có thể hoạt động trong  mà không cần truy cập thêm [food|e]."
  FOOD_CHANGE_BY: "Nguồn cung [food|e] thay đổi bởi $VAL|+=2$ mỗi tháng"
  FOOD_LASTS_FOR: "và nó sẽ kéo dài thêm một thời gian nữa $VAL|Y$ month(s)."
  UNIT_LOSING_FOOD: "@trigger_no! Do $WHY$ [army|e] nên $VAL|R2$ [food|e] nguồn cung dự trữ của mình trong tháng này."
@@ -1807,7 +1807,7 @@
  SHRET_STUCK_IN_COMBAT: "@trigger_no! Còn quá sớm để bỏ chạy khỏi cuộc chiến này."
  SHRET_NO_VALID_RETREAT_TARGET: "@trigger_no! Không có lãnh thổ thân thiện nào gần đó để rút lui."
  SHRET_ALREADY_RETREATING: "@trigger_no! Đơn vị đang rút lui."
- 
+
  SHATTER_ACTION_FROM_UI: "#T Ra lệnh rút lui toàn bộ#!\nRa lệnh rút lui hỗn loạn về $WHERE|Y$."
  #
  # Split in Half
@@ -1830,7 +1830,7 @@
  ASSAULT_TOO_LOW_MORALE: "@trigger_no! Quân bao vây không đủ tinh thần để tấn công."
  ASSAULT_ORDER: "Ra lệnh tấn công sẽ tốn kém về nhân lực, nhưng có thể buộc cuộc bao vây phải kết thúc nhanh chóng."
  ASSAULT_ORDER_TT: "Tấn công theo lệnh"
- 
+
  SIEGE_ODDS_WEAK: "@warning_icon!Chúng ta có khả năng sẽ thất bại trong cuộc tấn công."
  SIEGE_ODDS_RISKY: "$BULLET$Cuộc tấn công này rất nguy hiểm!"
  SIEGE_ODDS_POSSIBLE: "@trigger_yes!Chúng ta có cơ hội chiến thắng trong cuộc tấn công này!"
@@ -1903,7 +1903,7 @@
  TRANSFER_SUBUNIT_TYPE_TT: "Chuyển tất cả [SubUnit.GetDefinition.GetName]"
  TRANSFER_SUBUNIT_CATEGORY_TT: "Chuyển tất cả [SubUnit.GetDefinition.GetCategory.GetName]"
  TR_SUBUNIT_COMBAT: "@trigger_no!$NAME$ đang trong trận chiến."
- TR_SUBUNIT_ALL_OK: "$NAME$ sẽ được chuyển từ $TỪ|$ sang $TO|Y$."
+ TR_SUBUNIT_ALL_OK: "$NAME$ sẽ được chuyển từ  sang $TO|Y$.$FROM|$"
  CLICK_TO_TRANSFER_ALL: "Chuyển tất cả $NAME$ sang đơn vị đã chọn khác"
  CLICK_TO_TRANSFER_ALL_LEVIES: "Chuyển tất cả [levies|e] sang đơn vị đã chọn khác"
  CLICK_TO_TRANSFER_ALL_MERCENARIES: "Chuyển tất cả [mercenaries|e] sang đơn vị đã chọn khác"
@@ -2038,7 +2038,7 @@
  #
  # Embark/Disembark
  EMBARK_ACTION: "Lên tàu quân đội"
- EMBARK_ACTION_INFO: "Sử dụng nó để đặt một [army|e] lên một [navy|e], trong khi [navy|e] đang neo đậu tại một [#4# thân thiện]."
+ EMBARK_ACTION_INFO: "Sử dụng nó để đặt một [army|e] lên một [navy|e], trong khi [navy|e] đang neo đậu tại một .[port|e]"
  EMBARK_ACTION_CTA: "Ra lệnh bắt đầu hành trình $NAME|Y$."
  EMBARK_NO_PORT: "@trigger_no!$NAME$ không có [port|e] nơi có thể có một [navy|e] để bắt đầu."
  EMBARK_NOT_MOVING: "@trigger_no! Không thể lên [armies|e] những thứ đang di chuyển."
@@ -2162,8 +2162,8 @@
  CHARJOB_UNIT_MODIFIER_BLOCKED: "@trigger_no![CHARACTER.GetName] hiện không thể lãnh đạo một đơn vị do $WHY$"
  U_L_ARMY: "[army|e]"
  U_L_NAVY: "[navy|e]"
- CHARJOB_ALREADY_ASSIGNED_LEADER_A: "@trigger_no![CHARACTER.GetName] đã dẫn đầu một [army|e] và không thể chỉ huy $NAME$ này."
- CHARJOB_ALREADY_ASSIGNED_LEADER_N: "@trigger_no![CHARACTER.GetName] đã dẫn đầu một [navy|e] và không thể chỉ huy $NAME$ này."
+ CHARJOB_ALREADY_ASSIGNED_LEADER_A: "[CHARACTER.GetName] đã dẫn đầu một [army|e] và không thể chỉ huy $NAME$ này.@warning_icon!"
+ CHARJOB_ALREADY_ASSIGNED_LEADER_N: "[CHARACTER.GetName] đã dẫn đầu một [navy|e] và không thể chỉ huy $NAME$ này.@warning_icon!"
  CANNOT_ASSIGN_LEADER_UNIT_LOCKED: "@trigger_no! Chúng tôi không thể chỉ định người lãnh đạo vì đơn vị đã bị khóa"
  CANNOT_ASSIGN_LEADER_UNIT_IN_COMBAT: "@trigger_no! Chúng ta không thể chỉ định người lãnh đạo trong khi đang chiến đấu"
  CANNOT_SHOW_LEADER: "Chỉ định một người lãnh đạo có khả năng thể hiện phẩm chất của mình."
@@ -2273,13 +2273,13 @@
  DESELECT_UNIT: "Bỏ chọn đơn vị hiện tại"
  DESELECT_UNIT_DRO: "Nút này sẽ đóng cửa sổ quân hiện tại."
  TRANSFER_SUB: "Chuyển khoản"
- TRANSFER_SUB_DRO: "Nhấp vào đây sẽ chuyển [regiment|e] từ [army|e] hiện tại sang [army|e] kia."
+ TRANSFER_SUB_DRO: "Nhấp vào đây sẽ chuyển [regiment|e] từ  hiện tại sang [army|e] kia."
  T_SUBUNITAMOUNT_REGIMENTS: "#T Số lượng $NAME$#!\n Chúng tôi có tổng cộng $VAL|Y$ $NAME$."
  T_SUBUNITCOUNT_REGIMENTS: "#T Số lượng $NAME$ [regiments|e]#!\n Chúng tôi có tổng số lượng là $VAL|Y$ $NAME$ [regiments|e]."
  T_SUBUNITCOUNT_SHIPS: "#T Số lượng $NAME$ Tàu#!\nChúng tôi có tổng cộng $VAL|Y$ $NAME$."
 
- SUBUNITCOUNT_REGIMENTS: "#T Số lượng [SUBUNITCATEGORY.GetNameWithNoTooltip] Trung đoàn#!\n Tổng số lượng $VAL|Y$ [SUBUNITCATEGORY.GetName] [regiments|e] trong [army|e] này là [army|e]."
- SUBUNITCOUNT_SHIPS: "#T Số lượng [SUBUNITCATEGORY.GetNameWithNoTooltip] tàu #!\n Tổng số lượng $VAL|Y$ [SUBUNITCATEGORY.GetName] trong [navy|e] này là [navy|e]."
+ SUBUNITCOUNT_REGIMENTS: "#T Số lượng [SUBUNITCATEGORY.GetNameWithNoTooltip] Trung đoàn#!\n Tổng số lượng $VAL|Y$ [SUBUNITCATEGORY.GetName] [regiments|e] trong  này là [army|e]."
+ SUBUNITCOUNT_SHIPS: "#T Số lượng [SUBUNITCATEGORY.GetNameWithNoTooltip] tàu #!\n Tổng số lượng $VAL|Y$ [SUBUNITCATEGORY.GetName] trong  này là [navy|e]."
  SUBUNITCOUNT_ARMY_REGULARS: "#T Số lượng Trung đoàn Chính quy#!\nTổng số lượng là $VAL|Y$ [regular|e] [regiments|e] trong [army|e]."
  SUBUNITCOUNT_NAVY_REGULARS: "#T Số lượng tàu thông thường#!\nTổng số lượng là $VAL|Y$ [regulars|e] trong [navy|e]."
  SUBUNITCOUNT_ARMY_MERCENARIES: "#T Số lượng Trung đoàn Lính đánh thuê#!\n Tổng số lượng là $VAL|Y$ [mercenary|e] [regiments|e] trong [army|e]."
@@ -2287,7 +2287,7 @@
  SUBUNITCOUNT_ARMY_LEVIES: "#T Số lượng Trung đoàn Quân nhu#!\n Tổng số lượng là $VAL|Y$ [levy|e] [regiments|e] trong [army|e]."
  SUBUNITCOUNT_NAVY_LEVIES: "#T Số lượng tàu đánh bắt #!\n Tổng số lượng là $VAL|Y$ [levies|e] trong [navy|e]."
 
- SUBUNITAMOUNT_REGIMENTS: "#T Số lượng [SUBUNITCATEGORY.GetNameWithNoTooltip]#!\n Tổng số $VAL|Y$ người đàn ông trong [SUBUNITCATEGORY.GetName] ở [army|e] này là [army|e]."
+ SUBUNITAMOUNT_REGIMENTS: "#T Số lượng [SUBUNITCATEGORY.GetNameWithNoTooltip]#!\n Tổng số $VAL|Y$ người đàn ông trong [SUBUNITCATEGORY.GetName] ở  này là [army|e]."
 
 
  UNIT_LOCATION_TT: "#T Vị trí#!\nCăn hộ này hiện đang ở vị trí [location|e]."
@@ -2309,9 +2309,9 @@
  TOGGLE_UNIT_SELECTION_TT: "Chuyển đổi lựa chọn"
  SELECT_COMMANDER_SILHOUETTE: "\n\nNhấp chuột trái để chọn Chỉ huy hiện tại; Nhấp chuột phải để thay đổi Chỉ huy"
  SELECT_ADMIRAL_SILHOUETTE: "\n\nNhấp chuột trái để chọn Đô đốc hiện tại; Nhấp chuột phải để thay đổi Đô đốc"
- 
+
  COMBAT_POWER_CAT_LABEL: "[combat_power|e] của [SubUnitCategory.GetNameWithNoTooltip] là [SubUnitCategory.GetCombatAbility(Player.Self)|+=0%] do"
- 
+
  UNIT_CATEGORY_MAIN_TITLE_TEXT: "Bên chiến đấu này bao gồm các loại đơn vị sau:"
  SUBUNIT_CATEGORY_AVAILABLE_HEADER: "Hiện có sẵn"
  SUBUNIT_CATEGORY_AVAILABLE_ENTRY: "• [SUBUNITDEFINITION.GetName]"
@@ -2323,18 +2323,18 @@
  UNIT_CATEGORY_NONE_N: "Không có [SUBUNITCATEGORY.GetName] đơn vị nào trong [navy|e] này."
  UNIT_CATEGORY_NONE_A: "Không có [SUBUNITCATEGORY.GetName] đơn vị nào trong [army|e] này."
  UNIT_CATEGORY_LEVY_NAVY_ENTRY: "#col $COUNT|V$@naval_levy!#! #col [SUBUNITDEFINITION.GetName]#!"
- UNIT_CATEGORY_LEVY_ARMY_ENTRY: "#col $COUNT|V$@levy!#! #col [SUBUNITDEFINITION.GetName]#! #col $MEN|V$@army_strength!#!"
+ UNIT_CATEGORY_LEVY_ARMY_ENTRY: "#col $COUNT|V$@levy!#! #col [SUBUNITDEFINITION.GetName]#! #col $MEN|V$@army_strength!#!$PCT$"
  UNIT_CATEGORY_MERCS_NAVY_ENTRY: "#col $COUNT|V$@naval_mercenary!#! #col [SUBUNITDEFINITION.GetName]#!"
- UNIT_CATEGORY_MERCS_ARMY_ENTRY: "#col $COUNT|V$@mercenary!#! #col [SUBUNITDEFINITION.GetName]#! #col $MEN|V$@army_strength!#!"
+ UNIT_CATEGORY_MERCS_ARMY_ENTRY: "#col $COUNT|V$@mercenary!#! #col [SUBUNITDEFINITION.GetName]#! #col $MEN|V$@army_strength!#!$PCT$"
  UNIT_CATEGORY_NAVY_ENTRY: "#col $COUNT|V$@naval_regular!#! #col [SUBUNITDEFINITION.GetName]#!"
- UNIT_CATEGORY_ARMY_ENTRY: "#col $COUNT|V$@regular!#! #col [SUBUNITDEFINITION.GetName]#! #col $MEN|V$@army_strength!#!"
+ UNIT_CATEGORY_ARMY_ENTRY: "#col $COUNT|V$@regular!#! #col [SUBUNITDEFINITION.GetName]#! #col $MEN|V$@army_strength!#!$PCT$"
  LOSSES_FRIENDLY: "Tổn thất hiện tại"
  UNIT_CATEGORY_TYPE: "Kiểu"
- 
+
  WAR_LOSSES_HEADER_DET: "#col_m_t Loại#! #col_t Trận chiến#! #col_t Tổn thất#! #col_t Bị bắt#! #col_t Tổng cộng#!"
  WAR_LOSSES_ARMY_ENTRY: "#col [SUBUNITCATEGORY.GetIcon][SUBUNITCATEGORY.GetName]#! #col $BATTLE|V$#! #col $ATTRITION|V$#! #col $CAPTURE|V$#! #col $TOTAL|V$#!"
  WAR_LOSSES_NAVY_ENTRY: "#col [SUBUNITCATEGORY.GetIcon][SUBUNITCATEGORY.GetName]#! #col $BATTLE|V$#! #col $ATTRITION|V$#! #col $CAPTURE|V$#! #col $TOTAL|V$#!"
- 
+
  #
  unit_template_desc: "(Đây chỉ là mẫu, không nên được công khai)"
  a_light_infantry: "Bộ binh nhẹ"
@@ -2434,15 +2434,15 @@
  a_akritai_desc: "Akritai nổi lên như những người bảo vệ [ShowRegionName('anatolia_region')] chống lại các mối đe dọa từ phía đông mà đế chế phải đối mặt. Những người lính này được cấp kinh phí thông qua [ShowGovernmentReformName('theme_system')] để canh tác và bảo vệ, như một cách để thưởng cho họ và tạo động lực để bảo vệ quê hương."
  a_varangians: "Người Varangian"
  a_varangians_desc: "Những chiến binh hùng mạnh có nguồn gốc từ vùng đất Viking phía bắc, một số ít binh lính dũng mãnh được chọn lọc này tạo nên nòng cốt của đội cận vệ hoàng gia. Được trang bị rìu và khiên, họ thường được mô tả là #italic pelekyphóroi bárbaroi#!, những kẻ man rợ cầm rìu."
- a_varangians_2: "$a_varangians$"
+ a_varangians_2: ""
  a_varangians_2_desc: "$a_varangians_desc$"
- a_varangians_3: "$a_varangians$"
+ a_varangians_3: ""
  a_varangians_3_desc: "$a_varangians_desc$"
- a_varangians_4: "$a_varangians$"
+ a_varangians_4: ""
  a_varangians_4_desc: "$a_varangians_desc$"
- a_varangians_5: "$a_varangians$"
+ a_varangians_5: ""
  a_varangians_5_desc: "$a_varangians_desc$"
- a_varangians_6: "$a_varangians$"
+ a_varangians_6: ""
  a_varangians_6_desc: "$a_varangians_desc$"
  #
  a_late_winged_hussars: "Kỵ binh Hussar có cánh đời cuối"

@@ -1,9 +1,9 @@
-﻿l_english: 
+﻿l_english:
  culture_japan.1.title: "O-Ie Sōdō"
  culture_japan.1.desc: "Gần đây, các tranh chấp giữa các gia đình khác nhau [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ngày càng trở nên gay gắt, thậm chí dẫn đến thương vong. Nếu tình trạng này tiếp diễn, nó có thể gây ra mối đe dọa nghiêm trọng đến sự ổn định của hệ thống chính trị, và do đó cần được xem xét rất nghiêm túc.\n\n Những mối thù hận này đã ăn sâu vào văn hóa đến mức người ta bắt đầu gọi nó là 'cuộc chiến gia tộc', hay #italic O-Ie Sōdō#!. Chừng nào nó không liên quan trực tiếp đến họ, người ta coi những xung đột này chỉ là chuyện thường ngày, thậm chí còn là một hình thức giải trí nào đó.\n\n Giờ đây, có vẻ như [target_character.GetName] [target_character.GetHerselfHimself] đã vướng vào một trong những tranh chấp này, và người dân đang đòi [target_character.GetHerHis] phải trả giá bằng mạng sống."
  culture_japan.1.a: "[target_character.GetSheHe|U] đáng lẽ phải biết rõ hơn!"
  culture_japan.1.b: "Hãy từ chối tuân theo yêu cầu của họ."
- 
+
  culture_japan.2.title: "Không ngoan ngoãn [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
  culture_japan.2.desc: "Tình trạng hòa bình kéo dài vài năm qua đã khiến nhiều người thuộc tầng lớp [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] không có việc làm. Những kẻ nhàn rỗi này giờ đây chuyển sang bóc lột và áp bức người dân địa phương [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Chúng cần phải bị trừng trị."
  culture_japan.2.a: "Đó chính là cách họ duy trì kỹ năng chiến đấu của mình."
@@ -13,7 +13,7 @@
  culture_japan.3.desc: "Vì [target_ruler.GetName] không thể cung cấp cho [ROOT.GetCountry.GetFlavorRank] chúng ta một [ROOT.GetCountry.GetGovernment.GetHeirTitle] phù hợp, nên những suy đoán về hướng đi tương lai của quốc gia đang lan tràn. Những cuộc tranh luận này đe dọa làm suy yếu vị thế của chúng ta. [target_ruler.GetShortNameWithNoTooltip] có thể nhận [target_character.GetName] làm [target_ruler.GetHerHis] [target_character.GetDaughterSon] và [ROOT.GetCountry.GetGovernment.GetHeirTitle] của riêng mình, nhưng làm như vậy có thể bị coi là dấu hiệu của sự yếu kém."
  culture_japan.3.a: "Sức mạnh đến từ sự an ủi."
  culture_japan.3.b: "Áp dụng và hợp pháp hóa [target_character.GetNameWithNoTooltip]."
- 
+
  culture_japan.4.title: "Mất mặt"
  culture_japan.4.desc: "Tình trạng tương đối bất ổn của [ROOT.GetCountry.GetFlavorRank] đã khiến người khác bắt đầu đặt câu hỏi về khả năng duy trì sự đoàn kết quốc gia của chúng ta. [target_character.GetName] đã khiến [target_character.GetHerHis] khả năng lãnh đạo và quản lý chung liên tục bị đặt dấu hỏi. Thừa nhận rằng tình hình phần nào nằm ngoài tầm kiểm soát của chúng ta sẽ là một đòn giáng mạnh vào quyền lực và ảnh hưởng của chúng ta."
  culture_japan.4.a: "Hãy thừa nhận rằng tình hình không mấy khả quan."
@@ -29,37 +29,37 @@
  culture_japan.6.a: "Chúng ta đang rất cần sự ưu ái của [target_boss.GetGovernment.GetRulerTitle]."
  culture_japan.6.b: "Hãy đưa lô hàng này ra thị trường ngay thôi!"
  culture_japan.6.c: "Đó sẽ là một lễ vật thiêng liêng."
- 
+
  culture_japan.7.title: "Những thanh kiếm đặc biệt"
  culture_japan.7.desc: "Một người thợ rèn mới đã sản xuất một lô kiếm có chất lượng tuyệt hảo dành cho quân đội của chúng ta. Chúng ta có thể trang bị cho quân đội của mình bằng những thanh kiếm này, hoặc tận dụng cơ hội để bán chúng và thu về lợi nhuận lớn. Những thanh kiếm như thế này chắc chắn sẽ rất được ưa chuộng ở các nước láng giềng..."
  culture_japan.7.a: "Quân đội của chúng ta luôn có quyền ưu tiên đối với trang thiết bị."
  culture_japan.7.b: "Chúng tôi cần tiền hơn tất cả mọi thứ khác!"
 
  culture_japan.8.title: "Âm mưu đảo chính!"
- culture_japan.8.desc: "Dường như tình hình chính trị ở [ROOT.GetCountry.GetLongName] không ổn định như người ta vẫn nghĩ. Trên đường đi khắp đất nước, [target_ruler.GetName] đang nghỉ ngơi tại một ngôi đền gần quân đội [target_ruler.GetHerHis] thì tướng quân của quân đội nhìn thấy cơ hội và bao vây khu phức hợp đền thờ bằng quân đội của mình, tuyên bố rằng 'kẻ thù đang ở bên trong'. Chỉ nhờ hành động nhanh chóng và quyết đoán của quân đội trung thành mà [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới được giải cứu kịp thời và kẻ phản bội bị bắt giữ. \n\n Động cơ của vị tướng này không rõ ràng, và [target_character.GetSheHe] hoàn toàn có thể bị thúc đẩy bởi bất cứ điều gì, từ mong muốn trả thù đến lòng tham quyền lực trắng trợn. Vụ việc đã khẳng định lại quyền kiểm soát của [target_ruler.GetShortNameWithNoTooltip] đối với quân đội, nhưng cuộc giao tranh ngắn ngủi đã cướp đi sinh mạng của nhiều người lính tốt, và rõ ràng là cần phải tập trung lại vào chính trị nội bộ để đảm bảo điều này không xảy ra nữa."
+ culture_japan.8.desc: "Dường như tình hình chính trị ở [ROOT.GetCountry.GetLongName] không ổn định như người ta vẫn nghĩ. Trên đường đi khắp đất nước, [target_ruler.GetName] đang nghỉ ngơi tại một ngôi đền gần quân đội [target_ruler.GetHerHis] thì tướng quân của quân đội nhìn thấy cơ hội và bao vây khu phức hợp đền thờ bằng quân đội của mình, tuyên bố rằng 'kẻ thù đang ở bên trong'. Chỉ nhờ hành động nhanh chóng và quyết đoán của quân đội trung thành mà [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới được giải cứu kịp thời và kẻ phản bội bị bắt giữ. \n\n Động cơ của vị tướng này không rõ ràng, và [target_character.GetSheHe] hoàn toàn có thể bị thúc đẩy bởi bất cứ điều gì, từ mong muốn trả thù đến lòng tham quyền lực trắng trợn. Vụ việc đã khẳng định lại quyền kiểm soát của [target_ruler.GetShortNameWithNoTooltip] đối với quân đội, nhưng cuộc giao tranh ngắn ngủi đã cướp đi sinh mạng của nhiều người lính tốt, và rõ ràng là cần phải tập trung lại vào chính trị nội bộ để đảm bảo điều này không xảy ra nữa.[target_character.GetHerHis]"
  culture_japan.8.a: "Không thể khoan dung cho hành vi bất danh dự này!"
  culture_japan.8.b: "Tham vọng thực ra nên được khen thưởng chứ không phải bị trừng phạt."
- 
+
  culture_japan.9.title: "$jap_jokamachi$ Lan rộng"
  culture_japan.9.desc: "[target_neighbor.GetName] láng giềng của chúng ta đã bắt đầu xây dựng những pháo đài mới, bao quanh chúng bằng #italic $jap_jokamachi$#!, những 'Thị trấn Lâu đài' mọc lên xung quanh. Những nơi này được [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] định cư mà không có sự phân chia giữa các nhóm xã hội và không có sự phân bổ thường xuyên, đảm bảo rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] có thể duy trì sự kiểm soát chặt chẽ đối với tầng lớp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')].\n\nCác tầng lớp khác, kết hợp với việc thiết lập các thị trường tự do và các phường hội mở, kích thích buôn bán và thương mại, và do đó thúc đẩy sự thịnh vượng. $jap_jokamachi$ do đó có thể trở thành một phương tiện để [ROOT.GetCountry.GetGovernment.GetRulerTitle] tăng cường kiểm soát cả trong lĩnh vực quân sự và kinh tế, đồng thời gia tăng sự giàu có của lãnh địa."
  culture_japan.9.a: "Chúng ta nên khuyến khích sự phát triển của những thị trấn lâu đài này."
  culture_japan.9.b: "Chúng ta còn nhiều việc quan trọng hơn cần tập trung vào."
-  
+
  culture_japan.10.title: "Sự trỗi dậy của văn hóa đô thị"
  culture_japan.10.desc: "Với sự gia tăng dân số đô thị, người dân [ROOT.GetCountry.GetName] đã thể hiện sự quan tâm ngày càng tăng đối với các hoạt động văn hóa. Do đó, nhiều hoạt động văn hóa đang phát triển mạnh, như kịch Kabuki, nghệ thuật ca hát và nhảy múa; và Ukiyo-e, tranh khắc gỗ hoặc tranh vẽ với các họa tiết về phong cảnh, truyện kể lịch sử, sân khấu và khu phố giải trí. Có lẽ [ROOT.GetCountry.GetGovernment.GetCourtTitle] cũng nên thể hiện sự quan tâm đến kịch Kabuki hoặc Ukiyo-e."
  culture_japan.10.a: "Điều đó sẽ giúp họ hiểu rõ hơn về mọi người."
  culture_japan.10.b: "Họ muốn gì với thứ này chứ?"
- 
+
  culture_japan.11.title: "Za"
  culture_japan.11.desc: "Luôn có các phường hội, hay #italic Za#!, ở [ROOT.GetCountry.GetLongName], nơi các thương nhân hợp tác với các đền thờ và miếu để tự bảo vệ mình khỏi bọn cướp, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và các lãnh chúa. Các thương nhân thuộc các phường hội đó sau đó có thể tự tổ chức thành nhóm để đi lại và vận chuyển hàng hóa của họ an toàn hơn. Họ cũng có những thỏa thuận cho phép họ bán hàng hóa của mình bên trong khuôn viên đền thờ, mang lại cho họ sự bảo vệ của chính đền thờ.\n\nMột số [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] ở [ROOT.GetCountry.GetLongNameWithNoTooltip] cảm thấy rằng những lợi ích này là chưa đủ và họ đã chuyển sang [target_character.GetName], đề nghị chia sẻ lợi nhuận để đổi lấy sự bảo vệ, một số miễn giảm thuế và các lợi ích chính thức khác của chính phủ."
  culture_japan.11.a: "Nghe có vẻ là một món hời lớn."
  culture_japan.11.b: "Điều này hiện không làm chúng tôi quan tâm."
- 
+
  culture_japan.12.title: "Sức mạnh ngày càng tăng của Za"
  culture_japan.12.desc: "Các Za, các phường hội thương mại ở [ROOT.GetCountry.GetLongName], đang ngày càng lớn mạnh và có tổ chức hơn, đến mức họ có thể tự bảo vệ hoạt động của mình một cách độc lập. Do đó, họ đủ ảnh hưởng để tác động đến giá cả thị trường chung và có nguy cơ thống trị một số ngành nghề, giành được độc quyền. Đã có một số ý kiến ​​cho rằng cần có các biện pháp để hạn chế ảnh hưởng của họ, nếu không chúng ta sẽ có nguy cơ toàn bộ nền kinh tế rơi vào tay họ."
  culture_japan.12.a: "Hạn chế các đặc quyền của người Za."
  culture_japan.12.b: "Giữ nguyên như vậy."
- 
+
  culture_japan.13.title: "$jap_jokamachi$"
  culture_japan.13.desc: "Trong một thế giới ngày càng thù địch, sự an toàn của một lâu đài vừa là lời hứa về sự bảo vệ vừa là việc làm. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] từ nhiều năm nay đã bỏ nhà cửa ở vùng nông thôn để đến các khu định cư bên dưới những bức tường lâu đài của chủ nhân họ, cùng với các thương nhân và thợ thủ công. Thủ đô của chúng ta, [target_location.GetName], cũng không ngoại lệ và sự phát triển của nó đã là một nguồn lo ngại đối với các nhà quản lý của chúng ta.\n\nCó thể sẽ cần thêm kinh phí để cải thiện cơ sở hạ tầng nếu chúng ta muốn giảm thiểu các vấn đề như hỏa hoạn và dịch bệnh."
  culture_japan.13.a: "Họ sẽ có được những gì họ cần."
@@ -82,7 +82,7 @@
  culture_japan.16.b: "Hãy mạnh tay trấn áp nạn vi phạm bản quyền."
 
  culture_japan.17.title: "Băng hải tặc Wakō và hoạt động buôn bán Bahan"
- culture_japan.17.desc: "Trong thời kỳ bất ổn, ngư dân và thủy thủ của những vùng đất này thường phải dùng đến cướp biển và tấn công các vùng ven biển của nước láng giềng. Lợi nhuận họ có thể kiếm được từ việc buôn bán lương thiện thường không lớn bằng lợi nhuận từ việc cướp bóc và tấn công đơn thuần, và 'Thương mại Bahan' bắt đầu được sử dụng để chỉ những cuộc tấn công của cướp biển này. Tuy nhiên, thời thế và cán cân quyền lực có thể thay đổi, và Thương mại Bahan một lần nữa trở thành một nghề nghiệp ngày càng phổ biến trong số thần dân của chúng ta. Một số lãnh chúa đã bắt đầu tài trợ hoặc tích cực tham gia vào các cuộc tấn công. Trong khi đó, các nạn nhân của những tên cướp biển Wakō này đã bắt đầu trao tặng tước hiệu và vinh dự cho những người giúp ngăn chặn mối đe dọa."
+ culture_japan.17.desc: "Trong thời kỳ bất ổn, ngư dân và thủy thủ của những vùng đất này thường phải dùng đến cướp biển và tấn công các vùng ven biển của nước láng giềng. Lợi nhuận họ có thể kiếm được từ việc buôn bán lương thiện thường không lớn bằng lợi nhuận từ việc cướp bóc và tấn công đơn thuần, và 'Thương mại Bahan' bắt đầu được sử dụng để chỉ những cuộc tấn công của cướp biển này. Tuy nhiên, thời thế và cán cân quyền lực có thể thay đổi, và Thương mại Bahan một lần nữa trở thành một nghề nghiệp ngày càng phổ biến trong số thần dân của chúng ta. Một số lãnh chúa đã bắt đầu tài trợ hoặc tích cực tham gia vào các cuộc tấn công. Trong khi đó, các nạn nhân của những tên cướp biển Wakō này đã bắt đầu trao tặng tước hiệu và vinh dự cho những người giúp ngăn chặn mối đe dọa.\n\n"
  culture_japan.17.a: "Chúng ta phải tận dụng chúng!"
  culture_japan.17.b: "Chúng ta phải ngăn chặn những cuộc đột kích này!"
  wako_raids: "Wakō Raids"
@@ -111,7 +111,7 @@
  culture_japan.21.b: "Thực ra, [old_ruler.GetShortNameWithNoTooltip] đã nhận nuôi [new_ruler.GetShortNameWithNoTooltip] trong di chúc [old_ruler.GetHerHis]."
 
  culture_japan.22.title: "Đầu óc quay ngoắt lại"
- culture_japan.22.desc: "Để được tưởng thưởng cho những chiến công trong trận chiến, các chiến binh của chúng ta trưng bày những chiếc đầu bị chặt của kẻ thù mà họ đã hạ gục. Chiếc đầu càng ấn tượng thì phần thưởng càng lớn. Chúng ta đã tiến hành chiến tranh như thế này qua nhiều thế hệ, nhưng luôn có những kẻ muốn lợi dụng điều đó. Đầu của những binh lính cấp thấp hoặc thậm chí là nông dân địa phương được giới thiệu là quan chức cấp cao, đầu của những người mà họ thực sự chưa giết, hoặc bất kỳ thủ đoạn nào khác đều nhằm mục đích tăng thêm vẻ bề ngoài cho chiến công của họ. Một hành vi đáng ngờ như vậy dường như đang lan truyền [3], vì trong một cuộc chạm trán gần đây [4] đã rời khỏi cuộc chiến trước khi nó kết thúc do [5] đã hài lòng với số lượng đầu thu được. Tất nhiên, điều này không phải là hiếm, vì nhiều người thích phần thưởng nhỏ hơn là mạo hiểm tính mạng và do đó rời khỏi trận chiến khi đã hài lòng với chiến lợi phẩm của mình. Tuy nhiên, những tin đồn xung quanh [6] cáo buộc [7] đã làm như vậy vì sợ kẻ thù hơn là hài lòng với số đầu thu được, và họ thậm chí còn đặt ra một số nghi ngờ về tính xác thực của những chiếc đầu đó."
+ culture_japan.22.desc: "Để được tưởng thưởng cho những chiến công trong trận chiến, các chiến binh của chúng ta trưng bày những chiếc đầu bị chặt của kẻ thù mà họ đã hạ gục. Chiếc đầu càng ấn tượng thì phần thưởng càng lớn. Chúng ta đã tiến hành chiến tranh như thế này qua nhiều thế hệ, nhưng luôn có những kẻ muốn lợi dụng điều đó. Đầu của những binh lính cấp thấp hoặc thậm chí là nông dân địa phương được giới thiệu là quan chức cấp cao, đầu của những người mà họ thực sự chưa giết, hoặc bất kỳ thủ đoạn nào khác đều nhằm mục đích tăng thêm vẻ bề ngoài cho chiến công của họ. Một hành vi đáng ngờ như vậy dường như đang lan truyền , vì trong một cuộc chạm trán gần đây  đã rời khỏi cuộc chiến trước khi nó kết thúc do  đã hài lòng với số lượng đầu thu được. Tất nhiên, điều này không phải là hiếm, vì nhiều người thích phần thưởng nhỏ hơn là mạo hiểm tính mạng và do đó rời khỏi trận chiến khi đã hài lòng với chiến lợi phẩm của mình. Tuy nhiên, những tin đồn xung quanh  cáo buộc  đã làm như vậy vì sợ kẻ thù hơn là hài lòng với số đầu thu được, và họ thậm chí còn đặt ra một số nghi ngờ về tính xác thực của những chiếc đầu đó.[target_character.GetName][target_character.GetSheHe][target_character.GetHerHim][target_character.GetHerHim][target_character.GetNameWithNoTooltip]\n\n"
  culture_japan.22.a: "Bỏ chạy khỏi trận chiến, một hành động đáng hổ thẹn!"
  culture_japan.22.b: "[target_character.GetNameWithNoTooltip] là một [target_character.GetWomanMan] danh dự."
 
@@ -144,7 +144,7 @@
  culture_japan.1102.desc: "[target_ruler.GetName] của [target_clan.GetLongName] đã tận tâm chấp nhận [target_ruler.GetHerHis] bổ nhiệm làm [ROOT.GetCountry.GetGovernment.GetAdjective] quan chức mới của chúng tôi. Với điều này, [target_ruler.GetSheHe] đã chứng minh [target_ruler.GetHerHis] lòng trung thành với chúng tôi cũng như [target_ruler.GetHerHis] sự liêm chính và danh dự. Giờ đây chúng ta sẽ có thể giữ [target_ruler.GetHerHim] ở gần và kiềm chế ảnh hưởng của [target_clan.GetLongNameWithNoTooltip]."
  culture_japan.1102.a: "Hạn chế sự di chuyển của gia tộc."
  culture_japan.1102.b: "Hãy yêu cầu họ chia một phần đất đai để bồi thường."
- culture_japan.1102.b.tt: "Điều này có thể khiến họ tức giận và có ác cảm với chúng ta."
+ culture_japan.1102.b.tt: "Điều này có thể khiến họ tức giận và có ác cảm với chúng ta.[casus_belli|e]"
  culture_japan.1102.c: "Họ sẽ phục vụ chúng ta một cách trung thành."
 
  culture_japan.1103.title: "Vượt quá thẩm quyền"

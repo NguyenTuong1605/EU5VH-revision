@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  kritarchy_events.1.title: "Hội nghị tư pháp kết thúc"
  kritarchy_events.1.desc: "Tòa án tối cao đã kết thúc cuộc tranh luận về việc thẩm phán nào nên được bầu làm [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới. Nội các rất vui mừng khi [successor_character.GetName] trở thành người lãnh đạo mới của [ROOT.GetCountry.GetName]."
  kritarchy_events.1.a: "Mong [successor_character.GetHerHis] cai trị bằng sự khôn ngoan."

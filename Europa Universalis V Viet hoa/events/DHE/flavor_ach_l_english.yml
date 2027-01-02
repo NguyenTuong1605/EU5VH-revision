@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ach.1.title: "Chuyến bay của [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetRulerTitle]"
  flavor_ach.1.entry: "Cuộc chạy trốn của người thừa kế Epirote"
  flavor_ach.1.desc: "Sau cuộc xâm lược [target_country2.GetAdjective] của [target_country.GetName], người thừa kế hợp pháp của [target_character.GetFather.GetName], [target_character.GetShortName], đã bị [GetCharacter('byz_andronikos_iii_palaiologos').GetName] lật đổ và thay thế bởi thống đốc hiện tại [target_country2.GetAdjectiveWithNoTooltip], [GetCharacter('epi_theodoros_synadenos').GetName]. May mắn thay, [target_character.GetShortNameWithNoTooltip] đã được phe chống [target_country2.GetAdjectiveWithNoTooltip] bí mật đưa ra khỏi đất nước và đưa ra trước [target_character2.GetName]."
@@ -136,4 +136,4 @@
  flavor_ach.17.c: "Cướp [constantinople_location.GetNameWithNoTooltip] để lấy hết của cải còn lại của nó!"
  flavor_ach.17.c.entry: "Cướp [ShowLocationNameWithNoTooltip('constantinople')] để lấy hết của cải còn lại của nó!"
 
- 
+

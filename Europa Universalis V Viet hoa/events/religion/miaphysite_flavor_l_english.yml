@@ -1,8 +1,8 @@
-﻿l_english: 
- miaphysite_flavor.1.title: "Trái Tim Thánh của [ROOT.GetCountry.GetName]"
+﻿l_english:
+ miaphysite_flavor.1.title: "Trái Tim Thánh của [ROOT.GetCountry.GetNameWithNoTooltip]"
  miaphysite_flavor.1.desc: "Từng là trung tâm của Đế chế Aksum cổ đại, một thành trì của quyền lực Kitô giáo nằm ở ngã ba đường của châu Phi, Ả Rập và thế giới Hy Lạp-La Mã. Giữa những cột đá obelisk và tàn tích cung điện, chúng ta đã xây dựng lại các nhà thờ của quốc gia hùng mạnh xưa kia. \n\nVĩ đại nhất trong số đó là Nhà thờ Đức Mẹ Maria của Siôn. Đó là nơi chúng ta làm lễ đăng quang cho các hoàng đế của mình, hậu duệ của Menelik I, con trai của Vua Solomon và Nữ hoàng Sheba. Chính tại đây, ông đã mang Hòm Giao Ước đến. Hàng năm, hàng ngàn người hành hương đến từ những vùng xa xôi nhất của [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] và hơn thế nữa để viếng thăm nơi thánh này."
  miaphysite_flavor.1.a: "Một lần nữa, Aksum sẽ tỏa sáng với vinh quang vô biên của Chúa!"
- miaphysite_flavor.2.title: "Trái Tim Thánh của [from.GetName]"
+ miaphysite_flavor.2.title: "Trái Tim Thánh của [from.GetNameWithNoTooltip]"
  miaphysite_flavor.2.desc: "Thành phố cổ Aksum nằm an toàn trong tay [ShowReligionAdjective('miaphysite')]. Nơi đây từng là trung tâm của Đế chế Aksum cổ đại, một thành trì của quyền lực Kitô giáo nằm ở ngã ba đường của châu Phi, Ả Rập và thế giới Hy Lạp-La Mã. Giữa những cột đá obelisk và cung điện, [from.GetName] đang xây dựng lại các nhà thờ của quốc gia hùng mạnh thời xưa này. \n\nVĩ đại nhất trong số đó là Nhà thờ Đức Mẹ Maria của Siôn. Đây là nơi các Hoàng đế Ethiopia được đăng quang, hậu duệ của Menelik I, con trai của Vua Solomon và Nữ hoàng Sheba. Chính tại đây, ông đã mang Hòm Giao Ước đến. Hàng năm, hàng ngàn người hành hương đến thăm nơi linh thiêng này."
  miaphysite_flavor.2.a: "Một lần nữa, Aksum sẽ tỏa sáng với vinh quang vô biên của Chúa!"
  miaphysite_flavor.3.title: "Viên ngọc của Địa Trung Hải"

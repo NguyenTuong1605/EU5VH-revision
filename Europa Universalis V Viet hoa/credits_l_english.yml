@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  TITLE_TITLE: "#credits_title VÍ DỤ TÊNE#!"
 
  STUDIO_STUDIO: "#credits_studio VÍ DỤ TÊNE#!"
@@ -83,7 +83,7 @@
  ROLE_VFX_ARTIST: "#credits_role Nghệ sĩ VFX#!"
  ROLE_ASSISTANT_PRODUCER: "#credits_role Trợ lý sản xuất#!"
  ROLE_ART_RESEARCHER: "#credits_role Nghiên cứu nghệ thuật#!"
- 
+
  STUDIO_PARADOX_INTERACTIVE: "#credits_studio TƯƠNG TÁC NGHỊCH LÝE#!"
  DISCIPLINE_MANAGEMENT: "#credits_discipline QUẢN LÝT#!"
  ROLE_CHIEF_EXECUTIVE_OFFICER: "#credits_role Giám đốc điều hành#!"
@@ -207,7 +207,7 @@
  ROLE_ORGAN: "#credits_role Cơ quan#!"
  ROLE_FLUGELHORN_TRUMPET: "#credits_role Kèn Flugelhorn#!"
  ROLE_ADDITIONAL_INSTRUMENTS: "#credits_role Các nhạc cụ bổ sung#!"
- STUDIO_DECCAN_MUSIC: "#credits_discipline DECCAN MUSIC#!"
+ STUDIO_DECCAN_MUSIC: " DECCAN MUSIC#!#credits_studio"
  ROLE_CONTRACTOR: "#credits_role Nhà thầu#!"
  ROLE_ORCHESTRATION_SCORE_PREPARATION: "#credits_role Chuẩn bị bản nhạc phối khí#!"
  ROLE_SCORE_PARTS_PREPARATION: "#credits_role Chuẩn bị các phần nhạc#!"
@@ -266,7 +266,7 @@
  ROLE_LQA_PROJECT_MANAGER: "#credits_role Giám đốc dự án LQA#!"
  ROLE_LQA_SENIOR_LEAD: "#credits_role Trưởng nhóm cấp cao LQA#!"
  ROLE_LQA_TESTERS: "#credits_role Người kiểm thử LQA#!"
- 
+
  STUDIO_COMMUNITY_TEAM: "#credits_studio TRÀ CỘNG ĐỒNGM#!"
  DISCIPLINE_DISCORD_MODERATORS: "#credits_discipline NGƯỜI ĐIỀU HÀNH DISCORDS#!"
  DISCIPLINE_COMMUNITY_LOCATION: "#credits_discipline VỊ TRÍ CỘNG ĐỒNGN#!"
@@ -276,20 +276,20 @@
  DISCIPLINE_WIKI_TEAM: "#credits_discipline TRÀ WIKIM#!"
  DISCIPLINE_BETA_TESTERS: "#credits_discipline NGƯỜI THỬ NGHIỆM BETAS#!"
  DISCIPLINE_INFLUENCERS: "#credits_discipline NGƯỜI ẢNH HƯỞNG S#!"
- 
+
  STUDIO_LICENSES: "#credits_studio GIẤY PHÉPS#!"
  ROLE_LICENSES_TEXT_1: "#credits_role Europa Universalis V sử dụng các thư viện bên thứ ba sau đây#!"
  ROLE_LICENSES_TEXT_2: "#credits_role Xem các tệp giấy phép kèm theo để biết thêm chi tiết#!"
  ROLE_LICENSES_TEXT_FONTS_1: "#credits_role Trò chơi sử dụng nhiều phông chữ của bên thứ ba.#!"
  ROLE_LICENSES_TEXT_FONTS_2: "#credits_role Xem các tệp giấy phép đi kèm để biết thêm chi tiết.#!"
- 
+
  SPECIAL_THANKS: "#credits_studio LỜI CẢM ƠN ĐẶC BIỆTS#!"
  SPECIAL_THANKS_TEXT_1: "#credits_role Xin chân thành cảm ơn tất cả các thành viên và người theo dõi diễn đàn của chúng tôi#!"
  SPECIAL_THANKS_TEXT_2: "#credits_role những người đã ủng hộ Tinto Talks, Tinto Maps của chúng tôi,#!"
  SPECIAL_THANKS_TEXT_3: "#credits_role và các bài đăng của Tinto Flavour, bằng cách cung cấp phản hồi và nghiên cứu lịch sử.#!"
  SPECIAL_THANKS_TEXT_4: "#credits_role Nếu không có bạn, dự án này sẽ không thể như vậy.#!"
  SPECIAL_THANKS_CLOSING: "#credits_studio HÃY THAM VỌNGS#!"
- 
+
  STUDIO_NIX_GAME_VR_STUDIO: "#credits_studio N-IX GAME & VR STUDIO#!"
  ROLE_NIX_EXECUTIVE_PRODUCER: "#credits_role Nhà sản xuất điều hành N-IX#!"
  ROLE_NIX_PRODUCER: "#credits_role Nhà sản xuất N-IX#!"

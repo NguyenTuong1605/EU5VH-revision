@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  treaty_of_tordesillas.1.common_phrase: "một đối thủ cạnh tranh cho những vùng đất và cảng biển tốt nhất của bờ biển [ShowContinentName('america')].\n\nNếu không làm gì, tình hình chắc chắn sẽ dẫn đến xung đột giữa các quốc gia của chúng ta khi cả hai đều cố gắng giành lấy những tuyến đường thương mại và tài nguyên tốt nhất."
  treaty_of_tordesillas.1.title: "Phần của chúng ta trên thế giới"
  treaty_of_tordesillas.1.desc: "Việc chúng ta bành trướng vào vùng đất mới [target_location.GetName] đã không bị người dân [other_country_scope.GetLongName] bỏ qua. Họ cũng đang mở rộng lãnh thổ của mình ở [other_country_colony_scope.GetName] và nhanh chóng trở thành $treaty_of_tordesillas.1.common_phrase$. Thay vào đó, chúng ta có thể tổ chức một cuộc họp nơi các nhà ngoại giao và chính khách có thể nghĩ ra một giải pháp phân chia vùng đất mới một cách công bằng và làm hài lòng cả hai bên."

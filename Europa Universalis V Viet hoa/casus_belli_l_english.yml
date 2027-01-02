@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #Tags
  cannot_be_enforced_peace_on: "Không thể ngăn chặn bằng hòa bình cưỡng chế."
  #CBs
@@ -188,7 +188,7 @@
  cb_lodi_claims: "Lōdī Claims"
  cb_lodi_claims_desc: "Với [ShowDynastyName('lodi_dynasty')] tuyên bố chủ quyền đối với [ShowLocationName('delhi')], đã đến lúc chúng ta tự xưng là những người cai trị thực sự của $india$!\n\n#Y Cho phép [ShowPeaceTreatyTypeName('peace_claim_delhi')] [peace_treaty|e]#!"
  cb_reclaim_andalucia: "Khôi phục $ADU$"
- cb_reclaim_andalucia_desc: "Sự cai trị [ShowReligionGroupAdjective('christian')] đối với [ShowRegionName('iberia_region')] phải chấm dứt. Chúng ta hãy hành quân và khôi phục $ADU$! \n\n Nếu chúng ta có thể sở hữu [ShowLocationName('cordoba')] cũng như #Y 80 %#! của [ShowAreaName('andalusia_area')] sau chiến tranh, chúng ta sẽ nhận được một sự kiện để trở thành $ADU$"
+ cb_reclaim_andalucia_desc: "Sự cai trị [ShowReligionGroupAdjective('christian')] đối với [ShowRegionName('iberia_region')] phải chấm dứt. Chúng ta hãy hành quân và khôi phục !  Nếu chúng ta có thể sở hữu  cũng như  80 % của  sau chiến tranh, chúng ta sẽ nhận được một sự kiện để trở thành $ADU$"
  cb_sco_invade_england: "Xâm nhập vào [GetCountry('ENG').GetNameWithNoTooltip]"
  cb_sco_invade_england_desc: "Các đồng minh [GetCountry('FRA').GetAdjective] của chúng ta đã yêu cầu chúng ta tôn trọng các điều khoản của Liên minh Cổ xưa và phát động cuộc xâm lược [GetCountry('ENG').GetName]. Với việc [GetCountry('ENG').GetNameWithNoTooltip] tham gia vào cuộc chiến ở [GetCountry('FRA').GetNameWithNoTooltip], điều này cho phép [GetCountry('SCO').GetName] có cơ hội chiếm giữ các tỉnh biên giới lân cận."
  cb_lat_reconquest: "Cuộc tái chinh phục của người Latinh"
@@ -213,4 +213,4 @@
  cb_conquer_enemy_desc: "Họ đã tuyên bố chúng ta là [rival|e] của họ, vì vậy chúng ta chắc chắn có lý do để chống lại họ."
  attack_threat: "Tấn công đe dọa đối thủ"
  attack_threat_desc: "Vì chúng là [threat|e] và [rival|e] nên chúng ta có nghĩa vụ phải chống lại chúng."
- 
+

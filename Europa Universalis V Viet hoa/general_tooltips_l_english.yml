@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  line_break: "\n"
  double_line_break: "\n\n"
  NO_EFFECT: "(không có tác dụng hiện tại)"
@@ -23,11 +23,11 @@
  CULTURE_TT_COUNTRY_MODIFIER: "Khi [primary_culture|e] của một [country|e]:"
  CULTURE_TT_CHARACTER_MODIFIER: "Khi [culture|e] của một [character|e]:"
  CULTURE_TT_LOCATION_MODIFIER: "Khi [dominant_culture|e] của một [location|e]:"
- 
+
  CULTURE_MODIFIER_COUNTRY: "$CULTURE$ [primary_culture|e]"
  CULTURE_MODIFIER_LOCATION: "$CULTURE$ [dominant_culture|e]"
  CULTURE_MODIFIER_CHARACTER: "$CULTURE$ [character|e] [culture|e]"
- 
+
  CULTURE_GROUP_MODIFIER_COUNTRY: "$CULTURE_GROUP$ [primary_culture|e] [culture_group_short|e]"
  CULTURE_GROUP_MODIFIER_LOCATION: "$CULTURE_GROUP$ [dominant_culture|e] [culture_group_short|e]"
  CULTURE_GROUP_MODIFIER_CHARACTER: "$CULTURE_GROUP$ [character|e] [culture_group|e]"
@@ -55,15 +55,15 @@
  LOCATION_RANK_CAPITAL_MODIFIER: "[capital|e] có $LOCATION_RANK$ [location_rank|e]"
  SUBJECT_TYPE_OVERLORD_MODIFIER_LOC: "$SUBJECT_TYPE$ [subjects|e]"
  SUBJECT_TYPE_IS_SUBJECT_MODIFIER_LOC: "Là một $SUBJECT_TYPE$ [subject_type|e]"
- 
+
  RELIGIONGROUP_MODIFIER: "$NAME$ [religion_group|e]"
 
  CULTURE_TOTAL_WORSHIPPERS: "Hiện tại có [Culture.GetTotalPopulation|G] [Culture.GetNameWithNoTooltip] [pops|e] trên thế giới."
- COUNTRY_TOOLTIP_CULTURE_PRIMARY: "[CULTURE.GetNameWithNoTooltip] là [primary_culture|e] trong [COUNTRY.GetNameWithFlag]"
- COUNTRY_TOOLTIP_CULTURE_ACCEPTED: "[CULTURE.GetNameWithNoTooltip] là một [accepted_culture|e] trong [COUNTRY.GetNameWithFlag]"
- COUNTRY_TOOLTIP_CULTURE_TOLERATED: "[CULTURE.GetNameWithNoTooltip] là một [tolerated_culture|e] trong [COUNTRY.GetNameWithFlag]"
- COUNTRY_TOOLTIP_CULTURE_NON_ACCEPTED: "[CULTURE.GetNameWithNoTooltip] là một [non_accepted_culture|e] trong [COUNTRY.GetNameWithFlag]"
- 
+ COUNTRY_TOOLTIP_CULTURE_PRIMARY: "[CULTURE.GetNameWithNoTooltip] là  trong [COUNTRY.GetNameWithFlag][primary_culture_with_icon|e]"
+ COUNTRY_TOOLTIP_CULTURE_ACCEPTED: "[CULTURE.GetNameWithNoTooltip] là một  trong [COUNTRY.GetNameWithFlag][accepted_culture_with_icon|e]"
+ COUNTRY_TOOLTIP_CULTURE_TOLERATED: "[CULTURE.GetNameWithNoTooltip] là một  trong [COUNTRY.GetNameWithFlag][tolerated_culture_with_icon|e]"
+ COUNTRY_TOOLTIP_CULTURE_NON_ACCEPTED: "[CULTURE.GetNameWithNoTooltip] là một  trong [COUNTRY.GetNameWithFlag][non_accepted_culture_with_icon|e]"
+
  COUNTRIES_WITH_CULTURE: "[primary_culture|e] trong số những điều sau đây [countries|e]:"
  NO_COUNTRIES_WITH_CULTURE: "Hiện tại không có [countries|e] nào có [primary_culture|e] như thế này."
  COUNTRY_WITH_DOMINANT: "[Country.GetLongNameWithFlag] ([dominant_country_dominant|e])"
@@ -75,7 +75,7 @@
  TRADITION_DECAY_BY: "Nó bị phân rã bởi $VAL|+=$($PERC|%Y2$) mỗi tháng"
  INFLUENCE_INC_ENTRY: "$NAME$: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=2$#!"
  INFLUENCE_DECAY_BY: "Nó bị phân rã bởi $VAL|+=$($PERC|%Y2$) mỗi tháng"
- 
+
 
 
 ## Languages
@@ -84,12 +84,12 @@
  LANGUAGE_HAS_COURT_LANGUAGES_PLURAL: "[COUNTRY.GetNameWithFlag]"
  LANGUAGE_HAS_COURT_LANGUAGES_PLURAL_LARGE: "Và $NUM$ nhiều hơn nữa."
  LANGUAGE_HAS_NO_COURT_LANGUAGES: "[LANGUAGE.GetNameWithNoTooltip] [language|e] không được sử dụng làm [court_language|e] bởi bất kỳ [country|e] nào."
- 
+
  LANGUAGE_HAS_LITURGICAL_LANGUAGES_SINGULAR: "$LIST$"
  LANGUAGE_HAS_LITURGICAL_LANGUAGES_PLURAL: "[COUNTRY.GetNameWithFlag]"
  LANGUAGE_HAS_LITURGICAL_LANGUAGES_PLURAL_LARGE: "Và $NUM$ nhiều hơn nữa."
  LANGUAGE_HAS_NO_LITURGICAL_LANGUAGES: "[LANGUAGE.GetNameWithNoTooltip] [language|e] không được sử dụng làm [liturgical_language|e] bởi bất kỳ [country|e] nào."
- 
+
  LANGUAGE_HAS_COMMON_LANGUAGES_SINGULAR: "$LIST$"
  LANGUAGE_HAS_COMMON_LANGUAGES_PLURAL: "[COUNTRY.GetNameWithFlag]: $POP_LANGUAGE_SIZE$@population!"
  LANGUAGE_HAS_COMMON_LANGUAGES_PLURAL_LARGE: "Và $NUM$ nhiều hơn nữa để có tổng cộng: $VAL|Y$@population!"
@@ -126,12 +126,12 @@
  DIALECT_HAS_COURT_DIALECTS_PLURAL: "[COUNTRY.GetNameWithFlag]"
  DIALECT_HAS_COURT_DIALECTS_PLURAL_LARGE: "Và $NUM$ nhiều hơn nữa."
  DIALECT_HAS_NO_COURT_DIALECTS: "[DIALECT.GetNameWithNoTooltip] [dialect|e] không được sử dụng làm [court_language|e] bởi bất kỳ [country|e] nào."
- 
+
  DIALECT_HAS_LITURGICAL_DIALECTS_SINGULAR: "$LIST$"
  DIALECT_HAS_LITURGICAL_DIALECTS_PLURAL: "[COUNTRY.GetNameWithFlag]"
  DIALECT_HAS_LITURGICAL_DIALECTS_PLURAL_LARGE: "Và $NUM$ nhiều hơn nữa."
  DIALECT_HAS_NO_LITURGICAL_DIALECTS: "[DIALECT.GetNameWithNoTooltip] [dialect|e] không được sử dụng làm [liturgical_language|e] bởi bất kỳ [country|e] nào."
- 
+
  DIALECT_HAS_COMMON_DIALECTS_SINGULAR: "$LIST$"
  DIALECT_HAS_COMMON_DIALECTS_PLURAL: "[COUNTRY.GetNameWithFlag]: $POP_DIALECT_SIZE$@population!"
  DIALECT_HAS_COMMON_DIALECTS_PLURAL_LARGE: "Và $NUM$ nhiều hơn nữa để có tổng cộng: $VAL|Y$@population!"
@@ -165,7 +165,7 @@
  DIALECT_AND_LANGUAGE: "$DIALECT$ ($LANGUAGE$)"
  LANGUAGE_AND_DIALECT: "$LANGUAGE$ ($DIALECT$ [dialect|e])"
  DIALECT_TT_LANGUAGE: "[dialect|e] của [Dialect.GetLanguage.GetName] [language|e]"
- LANGUAGE_POWER_TT: "[language_power|E]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2L%$#!"
+ LANGUAGE_POWER_TT: "[language_power|E]: : $VAL$"
  THE_CULTURE_OVERVIEW_TITLE: "[culture|e] trong [CountryCultureLateralView.GetCountry.GetNameWithNoTooltip]"
  COUNTRIES_WITH_CULTURE_LABEL: "Các quốc gia có [CountryCultureLateralView.GetCulture.GetNameWithNoTooltip] [culture|e]"
  SELECTED_CULTURE_OUR_OPINION: "[CountryCultureLateralView.GetCulture.GetNameWithNoTooltip] quan điểm của người khác [cultures|e]"
@@ -190,22 +190,22 @@
  LANGUAGE_FAMILY_TT_LANGUAGES_NONE: "[languages|e]: Không có"
  LANGUAGE_FAMILY_TT_LANGUAGES_SINGULAR: "[language|e]: $LANGUAGES$"
  LANGUAGE_FAMILY_TT_LANGUAGES_PLURAL: "[languages|e]: $LANGUAGES$"
- 
- 
+
+
  LANGUAGE_POWER_TT_TITLE: "Sức mạnh ngôn ngữ"
- LANGUAGE_POWER_BREAKDOWN: "[LANGUAGE.GetNameWithNoTooltip] có công suất là $VAL|2G$ trong khi [TARGET_LANGUAGE.GetName] có $TARGET_VAL|Y2$\n\n"
- 
+ LANGUAGE_POWER_BREAKDOWN: "[LANGUAGE.GetNameWithNoTooltip] có công suất là $VAL|2G$ trong khi [TARGET_LANGUAGE.GetName] có $TARGET_VAL|Y2$"
+
  LANGUAGE_POWER_CLERGY_HEAD: "#T Cứ mỗi #V 1.000#! [ShowPopTypeName('clergy')] [pops|e] của [primary_religion|e] trong đó [liturgical_language|e] cho $VAL|2Y$#!"
  LANGUAGE_POWER_CLERGY_ENTRY: "$BULLET_WITH_TAB$$CLERGY|Y$ trong [COUNTRY.GetName]: $VAL|2+=$"
  LANGUAGE_POWER_CLERGY_OTHER: "$BULLET_WITH_TAB$$CLERGY|Y$ trong $NUM$ khác [countries|e]: $VAL|2+=$"
  LANGUAGE_POWER_NO_CLERGY: "$BULLET_WITH_TAB$Không có [countries|e] nào với nó như [liturgical_language|e]."
- 
- 
+
+
  LANGUAGE_POWER_COURT_HEAD: "#T [political_power|e] của [primary_culture|e] [pops|e] được chia tỷ lệ bởi [country_rank|e] trong đó [court_language|e] cho $VAL|2Y$#!"
  LANGUAGE_POWER_COURT_ENTRY: "$BULLET_WITH_TAB$$COURT|Y$ trong [COUNTRY.GetName]: $VAL|2+=$"
  LANGUAGE_POWER_COURT_OTHER: "$BULLET_WITH_TAB$$COURT|Y$ trong $NUM$ khác [countries|e]: $VAL|2+=$"
  LANGUAGE_POWER_NO_COURT: "$BULLET_WITH_TAB$Không có [countries|e] nào với nó như [court_language|e]."
- 
+
  LANGUAGE_POWER_COMMON_HEAD: "#T Mỗi [merchant_capacity|e] từ [countries|e] nơi nó là [common_language|e] cho $VAL|2Y$#!"
  LANGUAGE_POWER_COMMON_ENTRY: "$BULLET_WITH_TAB$$COMMON|Y$ trong [COUNTRY.GetName]: $VAL|2+=$"
  LANGUAGE_POWER_COMMON_OTHER: "$BULLET_WITH_TAB$$COMMON|Y$ trong $NUM$ khác [countries|e]: $VAL|2+=$"
@@ -278,7 +278,7 @@
  RELIGION_IS_CULTURE_LOCKED: "[pops|e] không thể là [assimilated|e] trước [converted|e]"
  #
  DISASTER_EACH_MONTH: "Mỗi tháng:"
- 
+
  SITUATIION_EACH_MONTH: "Mỗi tháng:"
  ADM_REGION_NAME: "[COUNTRY.GetAdjective] [REGION.GetName]"
  ADM_REGION_CONTAINS: "Nó bao gồm các tỉnh sau"
@@ -354,13 +354,13 @@
  LOCATION_TOOLTIP_BREAKDOWN_SUPPLY_LIMIT: "[supply_limit|e]: #subtle_name [Location.GetSupplyLimitLabel]#!"
  LOCATION_TOOLTIP_BREAKDOWN_VOLCANO: ": #subtle_name Quà tặng núi lửa@volcano!#!"
  LOCATION_TOOLTIP_BREAKDOWN_QUAKE: ": #subtle_name Khu vực động đất@earthquake!#!"
- 
+
 
  LOCATION_TOOLTIP_OCCUPIED: "[occupied|e] bởi [Location.GetController.GetLongNameWithFlag]."
  LOCATION_TOOLTIP_NOT_OWNED: "Điều này [location] không phải là [owned|e] bởi bất kỳ [country|e] nào."
  LOCATION_TOOLTIP_NOT_OWNED_FOOD: "[location] này không phải là [owned|e] bởi bất kỳ [country|e] nào, và do đó hiện không sản xuất hoặc lưu trữ [food|e] @food!."
  LOCATION_OWNER_TT: "Người sở hữu"
- 
+
  LOCATION_NEWGAME_TOOLTIP: "#T [LOCATION.GetNameWithNoTooltip]#!$OWNERSHIP$\n"
  LOCATION_NEWGAME_OWNER_TOOLTIP: "#T [COUNTRY.GetLongNameWithFlag]#!"
  LOCATION_NEWGAME_OWNER_TOOLTIP_MANY: "#T Nhiều quốc gia#!\n$EXTRA$"
@@ -396,8 +396,8 @@
  LOCAL_PROXIMITY_PROPAGATION_INFO: "tầm quan trọng của việc lan truyền cục bộ [proximity|e] đối với Thủ đô: $VAL|Y$"
  PROXIMITY_PROPAGATION_INFO: "tổng tầm quan trọng của việc lan truyền [proximity|e] tới Thủ đô: $VAL|Y$"
  PROXIMITY_PARENT_INFO: "[proximity|e] cha: $PARENT$"
- INSTITUTION_INFO: "[INSTITUTION.GetName]: $VALY2/|%$"
- 
+ INSTITUTION_INFO: "[INSTITUTION.GetName]: $VAL|Y2/%$"
+
  #
  INTEGRATION_INFO: "[integration_status|e]: $NAME|Y$"
  INTEGRATION_PROGRESS: "\nHiện tại $CURR|/%2Y$ Đã tích hợp. ($VAL|+=/2%$ hàng tháng) dự kiến sẽ hoàn thành vào $WHEN|Y$."
@@ -443,7 +443,7 @@
 
  RESISTANCES_LABEL: "$game_concept_disease$ điện trở trong [location|e]"
  LOCATION_DISEASE_HEADER: "Bệnh tật ở [Location.GetNameWithNoTooltip]"
- 
+
  MOVEMENT_RESISTANCES_LABEL: "$game_concept_movement$ điện trở trong [location|e]"
  LOCATION_MOVEMENTS_HEADER: "Các chuyển động trong [Location.GetNameWithNoTooltip]"
  LOCATION_MOVEMENTS_INFO_HEADER: "#col_t Vị trí#! #col_t Phong trào#! #col_t Người theo dõi#!"
@@ -458,12 +458,12 @@
  DISEASE_PRESENCE_SUB_UNIT_TOOLTIP: "[SUBUNIT.GetName]: [DISEASE.GetName]: $PRESENCE|%$ Sự hiện diện, $RESISTANCE|%$ Kháng cự"
  DISEASE_PRESENCE_UNIT_TOOLTIP: "[UNIT.GetName]: [DISEASE.GetName]: $NUM|Y$ các đơn vị phụ bị ảnh hưởng với mức trung bình là $PRESENCE|%$ Sự hiện diện và $RESISTANCE|%$ Khả năng kháng cự"
  CLOSEST_PORT_LOCATION_TOOLTIP: "[port|e] Gần nhất với [COUNTRY.GetLongName] là [LOCATION.GetName]"
- AI_CONQUER_DESIRE_TOOLTIP: "Mong muốn được tính toán để chinh phục [LOCATION.GetName] là $SCORE|2Y$, giá trị được lưu trữ là $CACHE|Y$.\n"
+ AI_CONQUER_DESIRE_TOOLTIP: "Mong muốn được tính toán để chinh phục [LOCATION.GetName] là $SCORE|2Y$, giá trị được lưu trữ là $CACHE|Y$.\n[COUNTRY.GetLongName]"
  AI_CONTROLLER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực điều khiển với $NUMBER$ vị trí khác.\n Bộ điều khiển là [COUNTRY.GetName].\n Số lượng khu vực điều khiển lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
  AI_OWNER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực sở hữu cùng với $NUMBER$ vị trí khác.\n Chủ sở hữu là [COUNTRY.GetName].\n Số lượng khu vực điều khiển lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
  AI_MAP_OWNER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực chủ sở hữu bản đồ với $NUMBER$ vị trí khác.\n Chủ sở hữu bản đồ là [COUNTRY.GetName].\n Số lượng khu vực điều khiển lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
 
- MOVEMENT_PRESENCE_LOCATION_TOOLTIP: "#col [LOCATION.GetName]#! #col_m [MOVEMENT.GetName]#! #col $AFFECTED$ [pops|e] trong số $TOTAL$#!"
+ MOVEMENT_PRESENCE_LOCATION_TOOLTIP: "#col [LOCATION.GetName]#! #col_m [MOVEMENT.GetName]#! #col $AFFECTED$ [pops|e] trong số $TOTAL$#!$VAL|%2$"
  MOVEMENT_PRESENCE_SUB_UNIT_TOOLTIP: "[SUBUNIT.GetName]: [MOVEMENT.GetName]: $AFFECTED$ quân đội là những người theo dõi từ $TOTAL$"
  MOVEMENT_PRESENCE_UNIT_TOOLTIP: "[UNIT.GetName]: [MOVEMENT.GetName]: $NUM|Y$ các đơn vị nhỏ bị ảnh hưởng, $AFFECTED$ quân lính rời khỏi $TOTAL$"
  MOVEMENT_PRESENCE_POP_TOOLTIP: "[POP.GetName]: [MOVEMENT.GetName]: $AFFECTED$ [pops|e] là những người theo dõi trong số $TOTAL$"
@@ -482,15 +482,15 @@
  OPEN_SEA_AREA_TOOLTIP: "[AREA.GetNameWithNoTooltip]: Khu vực mở [seazones|e]"
  AREA_MEMBERS_HEADER: "[provinces|e] của [AREA.GetNameWithNoTooltip]"
  AREA_MEMBERS_ENTRY: "@province! [PROVINCE_DEFINITION.GetName]: [PROVINCE_DEFINITION.GetNumLocations]"
- 
- 
+
+
  REGION_TOOLTIP: "[sub_continent|e]: [REGION.GetSubContinent.GetName]"
  REGION_LIST_TITLE_TOOLTIP: "Danh sách [areas|e] trong khu vực này"
- 
+
  SUB_CONTINENT_TOOLTIP: "[continent|e]: [SUB_CONTINENT.GetContinent.GetName]"
  SUBCONTINENT_MEMBERS_HEADER: "[regions|e] của [SUB_CONTINENT.GetNameWithNoTooltip]"
  SUBCONTINENT_MEMBERS_ENTRY: "[REGION.GetName]: [REGION.GetNumAreas]"
- 
+
  CONTINENT_TOOLTIP: "[continent|e] này được hình thành bởi [CONTINENT.GetNumSubContinents] [sub_continents|e] là:\n"
  CONTINENT_MEMBERS_HEADER: "[sub_continents|e] của [CONTINENT.GetNameWithNoTooltip]"
  CONTINENT_MEMBERS_ENTRY: "[SUB_CONTINENT.GetName]: [SUB_CONTINENT.GetNumRegions]"
@@ -515,7 +515,7 @@
  CLICK_CONFIRM_DIALOG_TOOLTIP: "Nhấp chuột sẽ dẫn đến một hộp thoại xác nhận bổ sung trước khi thực hiện thao tác."
  CLICK_HOLD_TOOLTIP: "Nhấn giữ chuột sẽ thực hiện thao tác."
  CLICK_TOOLTIP: "Nhấp chuột sẽ thực hiện hành động ngay lập tức."
- 
+
  LOCATION_CLICK_INSTRUCTION: "Nhấp chuột trái để chọn [location|e]\n Nhấp chuột phải để mở [diplomacy|e] với [owner|e]"
  LOCATION_CLICK_INSTRUCTION_ZOOM: "Nhấp chuột trái để chọn [country|e]"
  LOCATION_CLICK_INSTRUCTION_ONLY_SELECT: "Nhấp chuột trái để chọn [location|e]"
@@ -545,7 +545,7 @@
  LOCATION_CLICK_INSTRUCTION_LOBBY: "Nhấp chuột trái để chọn chơi với tư cách là The [COUNTRY.GetLongNameWithNoTooltip]"
 
  LOCATION_TOOLTIP_MARITIME_NONE: "[COUNTRY.GetName] không có [maritime_presence|E]"
- LOCATION_TOOLTIP_MARITIME: "[maritime_presence|E] của [COUNTRY.GetName]: $VALY/|%2$"
+ LOCATION_TOOLTIP_MARITIME: "[maritime_presence|E] của [COUNTRY.GetName]: $VAL|Y/%2$"
  LOCATION_COLONIAL_CHARTER: "[colonial_charter|e]: [COLONIAL_CHARTER.GetName]"
  LOCATION_COLONIAL_OWNED: "Quê hương của [COUNTRY.GetName]"
  LOCATION_COLONIAL_BUILDINS: "[buildings|e]: $INFO$"
@@ -563,7 +563,7 @@
  ADJACENT_TRADE_RANGE_TT: "[MARKET.GetName] nằm liền kề với một trong những [markets|e] của chúng tôi."
  INSIDE_TRADE_RANGE_TT: "Khoảng cách giao dịch $VALUE|2Y$ từ [Market.GetName] nằm trong phạm vi [Player.GetDoubleModifierValue('trade_range','trade_range_modifier')|G] [trade_range|E] của chúng tôi."
  NOT_INSIDE_TRADE_RANGE_TT: "Khoảng cách thương mại $VALUE|2Y$ từ [Market.GetName] vượt quá [Player.GetDoubleModifierValue('trade_range','trade_range_modifier')|Y] [trade_range|E] của chúng tôi. Chi phí vận chuyển sẽ cao hơn cho tuyến đường này."
- 
+
  TOP_N_LOCATIONS_HEADER: "#T Các địa điểm hàng đầu $NUM$ #!"
  BOTTOM_N_LOCATIONS_HEADER: "#T Dưới cùng $NUM$ Vị trí#!"
  LOCATION_POPULATION_GROWTH_LABEL: "#TOOLTIP:$BREAKDOWN_TAG$ $POP_CHANGE|L$#!"
@@ -584,15 +584,15 @@
  ATTRITION_DUE_TO: "#T [attrition]#!\n $VAL|R2%$ [attrition|e] là do"
  ARMY_TOO_LARGE: "Phía trên [supply_limit|e]: $VAL|-=2$"
  LEADING_TO_ATTRITION: "#R [attrition]#!: #TOOLTIP:$BREAKDOWN_TAG$ $ATTRITION|RL%$#!"
- 
+
  FOOD_CONSUMPTION_PENALTY_DUE_TO: "#R Hình phạt tiêu thụ thực phẩm#!: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|RL%$#!"
  FOOD_CONSUMPTION_PENALTY_TO_WEIGHT: "#T Hình phạt tiêu thụ thực phẩm#!\n$VAL|2%$ do thiếu nguồn cung ở [LOCATION.GetName]\n[supply_limit]: $SUPPLY_LIMIT|2V$\nCần thiết: $NEED|2V$"
  ATTRITION_TOOLTIP_HEADER: "#R Sự hao hụt#!: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|RL%$#!"
- 
+
  ATTRITION_NONE_SOURCE: "$BULLET_WITH_TAB$Hiện tại không có bất kỳ sự hao hụt nhân sự nào."
- OUTSIDE_OF_NAVAL_RANGE_ATTRITION: "Ngoài tầm hoạt động của hải quân: $GIÁ TRỊ|2/-=$"
+ OUTSIDE_OF_NAVAL_RANGE_ATTRITION: "Ngoài tầm hoạt động của hải quân: $VALUE|2/-=$"
  FROZEN_ATTRITION: "[frozen|e] Biển: $VALUE|2-=$"
- NAVY_FROZEN_ATTRITION: "Mắc kẹt ở biển [frozen|e]: $GIÁ TRỊ|2/-=$"
+ NAVY_FROZEN_ATTRITION: "Mắc kẹt ở biển [frozen|e]: $VALUE|2/-=$"
  ARMY_AT_SEA_ATTRITION: "Trên biển: $VALUE|2-=$"
  NAVAL_DAYS_AT_SEA: "Số ngày trên biển: $VAL|2/-=$"
  HOSTILE_NAVAL_ATTRITION: "Các khẩu đội và pháo đài hải quân thù địch: $VALUE|2-=$"
@@ -601,7 +601,7 @@
  UNIT_HIDDEN_TT_FROM_LAND_AND_SEA: "[hidden|e] từ vùng đất liền kề [locations|e] và [seazones|e]."
  UNIT_HIDDEN_TT_FROM_SEA: "[hidden|e] từ [seazones|e] liền kề."
  SIMPLE_PROVINCE_ICON_STATE_CAPITAL_TOOLTIP: "[Location.GetName] là [province_capital_with_icon|e] của @province! [Location.GetProvince.GetName]."
- SIMPLE_PROVINCE_ICON_COUNTRY_CAPITAL_TOOLTIP: "[Location.GetName] là [capital_with_icon|e] của @[Location.GetOwner.GetFlag]! [Location.GetOwner.GetName]."
+ SIMPLE_PROVINCE_ICON_COUNTRY_CAPITAL_TOOLTIP: "[Location.GetName] là [capital_with_icon|e] của @! [Location.GetOwner.GetName].[Location.GetOwner.GetFlagIconWithNoTooltip]"
  CHAR_INTERACTION_NOT_ADVANCE: "@trigger_no! Chúng ta cần phải nghiên cứu $ADVANCE_LIST$ cho [CHARACTER_INTERACTION.GetName]"
  UNIT_ABILITY_NOT_ADVANCE: "@trigger_no! Chúng ta cần phải nghiên cứu $ADVANCE_LIST$ cho [UNIT_ABILITY.GetName]"
  CABINET_ACTION_NOT_ADVANCE: "@trigger_no! Chúng ta cần phải nghiên cứu $ADVANCE_LIST$ cho [CABINET_ACTION.GetName]"

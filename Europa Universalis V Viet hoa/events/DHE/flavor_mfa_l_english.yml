@@ -17,7 +17,7 @@
  flavor_mfa.2.b: "Offer [target_character.GetHerHim] some territories in exchange for [target_character.GetHerHis] employment."
  flavor_mfa.2.b.entry: "Offer him some territories in exchange for his employment."
  flavor_mfa.2.c: "Bah! Let the nomad seek employment elsewhere."
- 
+
  mfa_facino_condotierro: "Facino's Band"
 
  flavor_mfa.3.title: "Ambitions Worthy of an Emperor"
@@ -51,7 +51,7 @@
  flavor_mfa.7.b: "We shall not abuse their kindness."
 
  MFA_request_thessalonica: "We will request the lands in [ShowProvinceDefinitionName('chalkidiki_province')], [ShowProvinceDefinitionName('lower_macedonia_province')], and [ShowProvinceDefinitionName('central_macedonia_province')] as a [ShowSubjectTypeName('fiefdom')] from the [target_country.GetLongName]"
- 
+
  flavor_mfa.8.title: "A Request from [from_country.GetNameWithNoTooltip]"
  flavor_mfa.8.desc: "Our [target_character.GetDynasty.GetName] kin in the [from_country.GetLongName] have forged a truly [target_country.GetAdjective] state in [ShowRegionName('italy_region')]. Their population is [ROOT.GetCountry.GetReligion.GetAdjective] and [ROOT.GetCountry.GetCulture.GetName]; they don purple robes and speak our tongue. Given our shared history and mutual cooperation, their ruler, [target_character.GetName], is requesting a fiefdom in [target_location.GetName] and its environs based on [target_character.GetHerHis] ancient claim to [ShowScriptedGeographyName('claims_of_thessalonica_geography')]."
  flavor_mfa.8.a: "[target_character.GetSheHe|U] should know better than to cite a [ShowLanguageNameWithNoTooltip('latin_language')] construct."
@@ -77,7 +77,7 @@
 
  mfa_offer_few_provinces: "We will offer [from_country.GetName] the [provinces|e] of [ShowProvinceDefinitionName('chalkidiki_province')], [ShowProvinceDefinitionName('lower_macedonia_province')], and [ShowProvinceDefinitionName('central_macedonia_province')] to appease them"
  mfa_offer_entire_geography: "We will offer [from_country.GetName] all of our lands within the territory of [ShowScriptedGeographyName('claims_of_thessalonica_geography')]"
- 
+
  mfa_start_war_against_byz_decision.title: "$flavor_mfa.1002.title$"
  mfa_start_war_against_byz_decision.desc.entry: "Time has come to call upon our allies and finally face against our kin in [ShowScriptedGeographyName('greece_geography')]."
  mfa_start_war_against_byz_decision.desc: "$flavor_mfa.1002.desc$"
@@ -98,7 +98,7 @@
 
  mfa_make_thessaloniki_subject_out_of_provinces: "[target_country.GetAdjective] [locations|e] in [ShowProvinceDefinitionName('chalkidiki_province')], [ShowProvinceDefinitionName('lower_macedonia_province')], and [ShowProvinceDefinitionName('central_macedonia_province')] will be released as a [ShowSubjectTypeName('fiefdom')] under [from_country.GetName]"
  mfa_make_thessaloniki_subject_out_of_geography: "[target_country.GetAdjective] [locations|e] in [ShowScriptedGeographyName('claims_of_thessalonica_geography')] will be released as a [ShowSubjectTypeName('fiefdom')] under [from_country.GetName]"
- 
+
  flavor_mfa.1006.title: "Response From the [from_country.GetLongNameWithNoTooltip]"
  flavor_mfa.1006.desc.affirmative: "The [target_character.GetDynasty.GetName] civil war has been averted! It seems the dastardly [from_country.GetAdjective] line has seen reason and decided to cease its aggression in favor of the land transfer we proposed."
  flavor_mfa.1006.desc.negative: "The dastardly, traitorous [from_country.GetAdjective] [target_character.GetDynasty.GetName] are not to be trusted! Our humble offer of peaceful resolution has been denied. Truly, those [ShowLanguageName('latin_language')] devils are in the service of Lucifer himself!"

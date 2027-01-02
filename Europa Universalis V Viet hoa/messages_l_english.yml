@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  ####################################################
  # Common Strings
@@ -17,9 +17,9 @@
  LOG_SETTING_POPUP: "Mở cửa sổ bật lên."
  LOG_SETTING_MAP: "Hiển thị trên bản đồ."
  LOG_SETTING_IDLE: "Hiển thị thông báo khi ở trạng thái chờ."
- MESSAGE_IS_POPUP: "Loại thông báo này hiện đang được hiển thị dưới dạng cửa sổ bật lên."
+ MESSAGE_IS_POPUP: "Loại thông báo này hiện đang được hiển thị dưới dạng cửa sổ bật lên.$TRUTH$"
  MESSAGE_IS_LOG: "Loại thông báo này hiện đang được hiển thị trong nhật ký $TRUTH$."
- MESSAGE_IS_ONMAP: "Loại tin nhắn này hiện đang được hiển thị trên bản đồ (nếu có)."
+ MESSAGE_IS_ONMAP: "Loại tin nhắn này hiện đang được hiển thị trên bản đồ (nếu có).$TRUTH$"
  MESSAGE_SETTING_TRUE: "là"
  MESSAGE_SETTING_FALSE: "không phải là"
  MESSAGE_SETTINGS_POPUP: "Nhấp vào đây để thay đổi cài đặt cửa sổ bật lên cho tin nhắn này."
@@ -67,7 +67,7 @@
  COMBAT_WINNERTYPE_OUR: "của chúng tôi"
  COMBAT_TRIUMPH: "chiến thắng"
  COMBAT_FLEE: "bỏ chạy"
- 
+
 
 
  ####################################################
@@ -101,8 +101,8 @@
  REGENCY_OTHERS_BTN3: "$common_string_go_to$"
  REGENCY_OTHERS_MAP: "$REGENCY$!"
  #
- 
- 
+
+
  ACCEPT_SCRIPT_DIPLOMACY_FROM_PLAYER_SETUP: "Khi một người khác [country|e] chấp nhận tương tác ngoại giao."
  ACCEPT_SCRIPT_DIPLOMACY_FROM_PLAYER_HEADER: "$MESSENGER$"
  ACCEPT_SCRIPT_DIPLOMACY_FROM_PLAYER_TITLE: "$TITLE$"
@@ -154,7 +154,7 @@
  NEWMONOTHER_HEADER: "Người đưa tin từ $COUNTRY$"
  NEWMONOTHER_TITLE: "Một $TITLE$ $ACTION$ mới!"
  NEWMONOTHER_DESC: "Chúng tôi đã nhận được báo cáo rằng $FULLMONARCHNAME$ $RISE$ ở $LONGCOUNTRY$"
- NEWMONOTHER_EFFECTS: "$TITLE$ có các [abilities|e] $ABILITY$ sau đây"
+ NEWMONOTHER_EFFECTS: "$TITLE$ có các [abilities|e] $ABILITY$ sau đây$PERSONALITY$"
  NEWMONOTHER_LOG: "$FULLMONARCHNAME$ $RISE$ trong $LONGCOUNTRY$."
  NEWMONOTHER_BTN1: "ĐƯỢC RỒI"
  NEWMONOTHER_BTN2: "ĐƯỢC RỒI"
@@ -166,7 +166,7 @@
  NEWMON_HEADER: "Hiệu trưởng của chúng ta báo cáo!"
  NEWMON_TITLE: "Một cái mới $TITLE$!"
  NEWMON_DESC: "$FULLMONARCHNAME$ sẽ cai trị đất nước vinh quang của chúng ta! $STAT$"
- NEWMON_EFFECTS: "$TITLE$ mới có [abilities|e] $ABILITY$ sau đây"
+ NEWMON_EFFECTS: "$TITLE$ mới có [abilities|e] $ABILITY$ sau đây$PERSONALITY$"
  NEWMON_FLAVOR: "$MOURN$"
  NEWMON_LOG: "$FULLMONARCHNAME$ sẽ cai trị đất nước vinh quang của chúng ta!"
  NEWMON_BTN1: "ĐƯỢC RỒI"
@@ -198,7 +198,7 @@
  WE_PERFORM_gag_join_faction_ACTION_MAP: ""
  #
 
- 
+
   #
  MAJOR_EVENT_INFO_SETUP: "Khi một sự kiện lớn xảy ra ở một nơi khác [country|e]."
  MAJOR_EVENT_INFO_HEADER: "Sự kiện lớn tại $COUNTRY$!"
@@ -211,8 +211,8 @@
  MAJOR_EVENT_INFO_BTN3: "$common_string_go_to$"
  MAJOR_EVENT_INFO_MAP: ""
 
- 
- 
+
+
  EVENT_FOR_OTHER_SETUP: "Khi một [dynamic_historical_event|e] xảy ra với một [country|e] khác."
  EVENT_FOR_OTHER_HEADER: "Sự kiện lịch sử tại $COUNTRY$!"
  EVENT_FOR_OTHER_TITLE: "$TITLE$"
@@ -223,8 +223,8 @@
  EVENT_FOR_OTHER_BTN3: "$common_string_go_to$"
  EVENT_FOR_OTHER_MAP: "$TITLE$"
  #
- 
- 
+
+
  EVENT_FOR_OTHER_OPTION_SETUP: "Khi một [dynamic_historical_event|e] có tùy chọn xảy ra với một [country|e] khác."
  EVENT_FOR_OTHER_OPTION_HEADER: "Sự kiện lớn tại $COUNTRY$!"
  EVENT_FOR_OTHER_OPTION_TITLE: "$TITLE$"
@@ -235,14 +235,14 @@
  EVENT_FOR_OTHER_OPTION_BTN2: "ĐƯỢC RỒI"
  EVENT_FOR_OTHER_OPTION_BTN3: "$common_string_go_to$"
  EVENT_FOR_OTHER_OPTION_MAP: "$TITLE$"
- 
- 
- 
+
+
+
  #
  WE_PROFESS_TRUST_SETUP: "Khi chúng ta tuyên bố [trust|e] trong một [country|e]."
  WE_PROFESS_TRUST_HEADER: "[trust|e]"
  WE_PROFESS_TRUST_TITLE: "Giáo sư Trust"
- WE_PROFESS_TRUST_DESC: "$RECIPIENT$ đã bị thuyết phục bởi những lời tâng bốc của chúng ta. Tuy nhiên, [diplomatic_reputation|e] của chúng ta đã phải chịu thiệt hại."
+ WE_PROFESS_TRUST_DESC: "$RECIPIENT$ đã bị thuyết phục bởi những lời tâng bốc của chúng ta. Tuy nhiên,  của chúng ta đã phải chịu thiệt hại.[prestige|e]"
  WE_PROFESS_TRUST_LOG: "Chúng tôi đã tuyên thệ [trust|e] trong $RECIPIENT$."
  WE_PROFESS_TRUST_BTN1: "ĐƯỢC RỒI"
  WE_PROFESS_TRUST_BTN2: "ĐƯỢC RỒI"
@@ -252,7 +252,7 @@
  THEY_PROFESS_TRUST_SETUP: "Khi ai đó tuyên bố [trust|e] trong chúng ta."
  THEY_PROFESS_TRUST_HEADER: "Niềm tin đã được khẳng định"
  THEY_PROFESS_TRUST_TITLE: "Hãy tin tưởng chúng tôi!"
- THEY_PROFESS_TRUST_DESC: "$ACTOR$ đã công khai tuyên bố [trust|e] về chúng ta bằng cái giá phải trả của chính họ [diplomatic_reputation|e]. Vậy thì họ phải nghiêm túc về điều đó."
+ THEY_PROFESS_TRUST_DESC: "$ACTOR$ đã công khai tuyên bố [trust|e] về chúng ta bằng cái giá phải trả của chính họ . Vậy thì họ phải nghiêm túc về điều đó.[prestige|e]"
  THEY_PROFESS_TRUST_LOG: "$ACTOR$ đã tuyên xưng [trust|e] trong chúng ta."
  THEY_PROFESS_TRUST_BTN1: "ĐƯỢC RỒI"
  THEY_PROFESS_TRUST_BTN2: "ĐƯỢC RỒI"
@@ -262,7 +262,7 @@
  OTHER_PROFESS_TRUST_SETUP: "Khi ai đó tuyên bố [trust|e] về người khác."
  OTHER_PROFESS_TRUST_HEADER: "Niềm tin đã được khẳng định"
  OTHER_PROFESS_TRUST_TITLE: "Một lời nói dối trắng trợn."
- OTHER_PROFESS_TRUST_DESC: "$ACTOR$ đã bày tỏ [trust|e] của họ trong $RECIPIENT$ với hy vọng cải thiện sự hợp tác. [diplomatic_reputation|e] của họ chắc chắn sẽ phải chịu thiệt hại."
+ OTHER_PROFESS_TRUST_DESC: "$ACTOR$ đã bày tỏ [trust|e] của họ trong $RECIPIENT$ với hy vọng cải thiện sự hợp tác.  của họ chắc chắn sẽ phải chịu thiệt hại.[prestige|e]"
  OTHER_PROFESS_TRUST_LOG: "$ACTOR$ đã tuyên bố [trust|e] trong $RECIPIENT$."
  OTHER_PROFESS_TRUST_BTN1: "ĐƯỢC RỒI"
  OTHER_PROFESS_TRUST_BTN2: "ĐƯỢC RỒI"
@@ -290,7 +290,7 @@
  GIFTTOUS_BTN2: "ĐƯỢC RỒI"
  GIFTTOUS_BTN3: "$common_string_go_to$"
  GIFTTOUS_MAP: ""
- GIFTTOOTHER_SETUP: "Khi một người tặng quà cho người khác."
+ GIFTTOOTHER_SETUP: "Khi một người tặng quà cho người khác.[country|e]"
  GIFTTOOTHER_HEADER: "$MESSENGER$"
  GIFTTOOTHER_TITLE: "Một món quà đã được trao đổi."
  GIFTTOOTHER_DESC: "$ACTOR$ có vẻ như không có giới hạn. Họ đã quyên góp một khoản tiền trị giá $VALUE$ cho $RECIPIENT$, và giờ $RECIPIENT$ nợ họ $FAVORS|G$ [favors|e]."
@@ -333,8 +333,8 @@
  BREAK_SCRIPT_DIPLOMACY_OTHER_BTN2: "ĐƯỢC RỒI"
  BREAK_SCRIPT_DIPLOMACY_OTHER_BTN3: "$common_string_go_to$"
  BREAK_SCRIPT_DIPLOMACY_OTHER_MAP: ""
- 
- 
+
+
   #
  BANKRUPTCY_EFFECTS: "Và trong $VAL|Y$ tháng tiếp theo:\n$HOW$"
  #
@@ -359,7 +359,7 @@
  BANKRUPT_BTN2: "ĐƯỢC RỒI"
  BANKRUPT_BTN3: "$common_string_go_to$"
  #
- 
+
   #
  START_CONQUISTADOR_WE_SETUP: "Khi chúng ta khởi hành một cuộc chinh phục mới."
  START_CONQUISTADOR_WE_HEADER: "Tân Conquistador!"
@@ -381,7 +381,7 @@
  START_CONQUISTADOR_OTHERS_BTN2: "ĐƯỢC RỒI"
  START_CONQUISTADOR_OTHERS_BTN3: "$common_string_go_to$"
  START_CONQUISTADOR_OTHERS_MAP: "Tân Conquistador"
- 
+
  WE_PERFORM_create_conquistador_ACTION_SETUP: "Khi chúng ta $create_conquistador$."
  WE_PERFORM_create_conquistador_ACTION_HEADER: "$MESSENGER$"
  WE_PERFORM_create_conquistador_ACTION_TITLE: "Kẻ chinh phục!"
@@ -392,8 +392,8 @@
  WE_PERFORM_create_conquistador_ACTION_BTN3: "$common_string_go_to$"
  WE_PERFORM_create_conquistador_ACTION_MAP: ""
 
- 
- 
+
+
  ABOUT_CHAR_ALIVE: "$WHO|U$ là $FIRST$ và $SECOND$"
  ABOUT_CHAR_ALIVE_ONE: "$WHO|U$ là $FIRST$"
  CHAR_COMES_OF_AGE_SETUP: "Khi một [character|e] trong [country|e] của chúng ta trở thành một [adult|e]."
@@ -448,7 +448,7 @@
  RULER_FAMILY_CHAR_DEATH_BTN2: "$CHAR_DEATH_BTN2$"
  RULER_FAMILY_CHAR_DEATH_BTN3: "$common_string_go_to$"
  RULER_FAMILY_CHAR_DEATH_MAP: ""
- 
+
  #
  ATTACKTHEM_SETUP: "Khi một trong số [armies|e] của chúng ta tấn công kẻ thù."
  ATTACKTHEM_HEADER: "$MESSENGER$"
@@ -523,7 +523,7 @@
  OCCUPATIONOVER_WON_SETUP: "Khi chúng ta giải phóng một [location|e] không có thành lũy."
  OCCUPATIONOVER_WON_HEADER: "$MESSENGER$"
  OCCUPATIONOVER_WON_TITLE: "$NAME$ ĐÃ THÀNH CÔNG!"
- OCCUPATIONOVER_WON_DESC: "$NAME$ Trận $NAME$ đã kết thúc với chiến thắng thuộc về chúng ta, và giờ chúng ta đang kiểm soát địa điểm này. $OCCUPATION_INFO$"
+ OCCUPATIONOVER_WON_DESC: " Trận $NAME$ đã kết thúc với chiến thắng thuộc về chúng ta, và giờ chúng ta đang kiểm soát địa điểm này. $OCCUPATION_INFO$"
  OCCUPATIONOVER_WON_LOG: "Chúng tôi $RESULT$ $NAME$."
  OCCUPATIONOVER_WON_BTN1: "ĐƯỢC RỒI"
  OCCUPATIONOVER_WON_BTN2: "ĐƯỢC RỒI"
@@ -579,7 +579,7 @@
  SIEGEOVER_WON_BTN2: "ĐƯỢC RỒI"
  SIEGEOVER_WON_BTN3: "$common_string_go_to$"
  SIEGEOVER_WON_MAP: "Trận vây hãm thắng lợi!"
- 
+
  PERFORM_TARGETTED_ACTION_SETUP: "Khi một quốc gia thực hiện một hành động."
  PERFORM_TARGETTED_ACTION_HEADER: "$MESSENGER$"
  PERFORM_TARGETTED_ACTION_TITLE: "$ACTION$"
@@ -628,8 +628,8 @@
  PARLIAMENT_ISSUE_PASSED_BTN2: "ĐƯỢC RỒI"
  PARLIAMENT_ISSUE_PASSED_BTN3: "$common_string_go_to$"
  PARLIAMENT_ISSUE_PASSED_MAP: ""
- 
-  
+
+
  PARLIAMENT_ISSUE_FAILED_SETUP: "Khi chúng ta không thể vượt qua [parliament_issue|e] trong [parliament|e] của mình."
  PARLIAMENT_ISSUE_FAILED_HEADER: "$MESSENGER$"
  PARLIAMENT_ISSUE_FAILED_TITLE: "Lỗi xảy ra!"
@@ -715,7 +715,7 @@
  REMOVE_BUREAUCRACY_BTN3: "$common_string_go_to$"
  REMOVE_BUREAUCRACY_MAP: "$BUREAUCRACY_TYPE$ Đã xóa"
  REMOVE_BUREAUCRACY_CRITERIA: "$CRITERIA$"
- 
+
  RESEARCH_SETUP: "Khi chúng ta hoàn thành [researching|e] một [advance|e] mới."
  RESEARCH_HEADER: "$ADVANCE$"
  RESEARCH_TITLE: "Đã được nghiên cứu kỹ lưỡng!"
@@ -740,7 +740,7 @@
  TOWN_RIGHTS_GRANTED_BTN2: "ĐƯỢC RỒI"
  TOWN_RIGHTS_GRANTED_BTN3: "$common_string_go_to$"
  TOWN_RIGHTS_GRANTED_MAP: "$TOWN_RIGHTS$"
- 
+
  #
  TOWN_RIGHTS_REVOKED_SETUP: "Khi bạn thu hồi [town_rights|e] từ một [town_or_city|e]."
  TOWN_RIGHTS_REVOKED_HEADER: "$MESSENGER$"
@@ -751,7 +751,7 @@
  TOWN_RIGHTS_REVOKED_BTN2: "ĐƯỢC RỒI"
  TOWN_RIGHTS_REVOKED_BTN3: "$common_string_go_to$"
  TOWN_RIGHTS_REVOKED_MAP: "Quyền bị thu hồi!"
- 
+
  #
  PERIPHORA_ENDED_SETUP: "Khi một chu kỳ Periphora kết thúc."
  PERIPHORA_ENDED_HEADER: "$MESSENGER$"
@@ -806,7 +806,7 @@
  REVOKE_PRIVILEGE_SETUP: "Khi chúng ta thu hồi một [estate_privilege|e] từ một [estate|e]."
  REVOKE_PRIVILEGE_HEADER: "$MESSENGER$"
  REVOKE_PRIVILEGE_TITLE: "Quyền lợi bị thu hồi!"
- REVOKE_PRIVILEGE_DESC: "Vì lợi ích tốt đẹp hơn cho đất nước chúng ta, chúng ta phải thu hồi $PRIVILEGE$ từ $ESTATE$. Điều đó đã gây ra những tác động sau đây đối với đất nước chúng ta."
+ REVOKE_PRIVILEGE_DESC: "Vì lợi ích tốt đẹp hơn cho đất nước chúng ta, chúng ta phải thu hồi $PRIVILEGE$ từ $ESTATE$. Điều đó đã gây ra những tác động sau đây đối với đất nước chúng ta.$REASON$\n"
  REVOKE_PRIVILEGE_EFFECTS: "$EFFECT$"
  REVOKE_PRIVILEGE_FLAVOR: "$DESC$"
  REVOKE_PRIVILEGE_LOG: "$PRIVILEGE$ bị thu hồi từ $ESTATE$"
@@ -866,7 +866,7 @@
  PEACEACCEPTOTHER_BTN3: "$common_string_go_to$"
  PEACEACCEPTOTHER_MAP: "Hòa bình!"
  #
- 
+
   #
  PERFORM_change_parliament_type_ACTION_SETUP: "Khi chúng ta thay đổi [parliament_type|e]."
  PERFORM_change_parliament_type_ACTION_HEADER: "$MESSENGER$"
@@ -963,8 +963,8 @@
  PERFORM_challenge_bureaucratic_entrenchment_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_challenge_bureaucratic_entrenchment_ACTION_MAP: ""
 
- 
- 
+
+
  INVITE_RELIGIOUS_FIGURE_SETUP: "Khi chúng ta mời những người mới [religious_figures|e] từ một [religious_school|e] khác tham gia [country|e] của chúng ta."
  INVITE_RELIGIOUS_FIGURE_HEADER: "$MESSENGER$"
  INVITE_RELIGIOUS_FIGURE_TITLE: "$TYPE$ Được mời!"
@@ -1029,7 +1029,7 @@
  ARMYDEAD_BTN2: "ĐƯỢC RỒI"
  ARMYDEAD_BTN3: "$common_string_go_to$"
  ARMYDEAD_MAP: "Các khoản phí đã bị mất do hao mòn!"
- 
+
  DISBAND_SETUP: "Khi một [unit|e] bị giải tán."
  DISBAND_HEADER: "$MESSENGER$"
  DISBAND_TITLE: "Đơn vị đã giải tán."
@@ -1065,7 +1065,7 @@
  REGIMENT_BUILT_BTN2: "ĐƯỢC RỒI"
  REGIMENT_BUILT_BTN3: "$common_string_go_to$"
  REGIMENT_BUILT_MAP: "$TYPE$"
- 
+
   #
  SHIP_BUILT_SETUP: "Khi một [ship|e] đã được xây dựng."
  SHIP_BUILT_HEADER: "$MESSENGER$"
@@ -1076,7 +1076,7 @@
  SHIP_BUILT_BTN2: "ĐƯỢC RỒI"
  SHIP_BUILT_BTN3: "$common_string_go_to$"
  SHIP_BUILT_MAP: "$TYPE$"
- 
+
 
  #
  BUILDING_FINISHED_SETUP: "Khi một [building|e] đã được xây dựng."
@@ -1090,7 +1090,7 @@
  BUILDING_FINISHED_MAP: "$BUILDING$"
 
  #
- 
+
   #
  RGO_BUILT_SETUP: "Khi một [resource_gathering_operations|e] đã được xây dựng."
  RGO_BUILT_HEADER: "$MESSENGER$"
@@ -1192,7 +1192,7 @@
  COMPLETED_RELIGIOUS_FOCUS_BTN3: "$common_string_go_to$"
  COMPLETED_RELIGIOUS_FOCUS_MAP: "$RELIGIOUSFOCUS$"
 
- 
+
   #
  WE_PERFORM_reshape_bureaucracy_ACTION_SETUP: "Khi chúng ta tái cấu trúc bộ máy hành chính của mình."
  WE_PERFORM_reshape_bureaucracy_ACTION_HEADER: "$MESSENGER$"
@@ -1271,7 +1271,7 @@
  WE_PERFORM_exempt_from_tribute_ACTION_BTN3: "$common_string_go_to$"
  WE_PERFORM_exempt_from_tribute_ACTION_MAP: ""
  #
- OTHER_PERFORMS_exempt_from_tribute_ACTION_SETUP: "Khi một [country|e] khác miễn trừ một [ShowPaymentName('middle_kingdom_tribute')] khác khỏi [country|e]."
+ OTHER_PERFORMS_exempt_from_tribute_ACTION_SETUP: "Khi một  khác miễn trừ một [ShowPaymentName('middle_kingdom_tribute')] khác khỏi [country|e]."
  OTHER_PERFORMS_exempt_from_tribute_ACTION_HEADER: "$MESSENGER$"
  OTHER_PERFORMS_exempt_from_tribute_ACTION_TITLE: "Miễn thuế!"
  OTHER_PERFORMS_exempt_from_tribute_ACTION_DESC: "[SCOPE.sCountry('actor').GetName] đã quyết định miễn trừ [SCOPE.sCountry('target').GetName] khỏi [ShowPaymentName('middle_kingdom_tribute')]."
@@ -1328,7 +1328,7 @@
  CABINET_ACTION_CANCELLED_SETUP: "Khi một [cabinet_action|e] bị hủy."
  CABINET_ACTION_CANCELLED_HEADER: "$MESSENGER$"
  CABINET_ACTION_CANCELLED_TITLE: "$ACTION$ Đã hủy"
- CABINET_ACTION_CANCELLED_DESC: "[cabinet|e] của chúng tôi đã dừng $ACTION$"
+ CABINET_ACTION_CANCELLED_DESC: "[cabinet|e] của chúng tôi đã dừng $ACTION$$REASON$\n"
  CABINET_ACTION_CANCELLED_FLAVOR: ""
  CABINET_ACTION_CANCELLED_LOG: "Nội các dừng lại $ACTION$"
  CABINET_ACTION_CANCELLED_BTN1: "ĐƯỢC RỒI"
@@ -1433,7 +1433,7 @@
  CHANGE_POLICY_IN_LAW_BTN2: "ĐƯỢC RỒI"
  CHANGE_POLICY_IN_LAW_BTN3: "$common_string_go_to$"
  CHANGE_POLICY_IN_LAW_MAP: "$POLICY$"
- 
+
  #
  NEWBORN_SETUP: "Khi một [child|e] được sinh ra trong [country|e] của chúng ta."
  NEWBORN_HEADER: "$MESSENGER$"
@@ -1525,10 +1525,10 @@
  UNITS_CAUGHT_IN_FROZEN_SEA_BTN2: "ĐƯỢC RỒI"
  UNITS_CAUGHT_IN_FROZEN_SEA_BTN3: "$common_string_go_to$"
  UNITS_CAUGHT_IN_FROZEN_SEA_MAP: ""
- 
- 
- 
- 
+
+
+
+
    #
  MINOR_REBEL_UPRISING_SETUP: "Khi một người nhỏ tuổi [rebel|e] đã nổi lên trong [country|e] của chúng ta."
  MINOR_REBEL_UPRISING_HEADER: "$MESSENGER$"
@@ -1541,13 +1541,13 @@
  MINOR_REBEL_UPRISING_BTN3: "$common_string_go_to$"
  MINOR_REBEL_UPRISING_MAP: "Cuộc nổi dậy của phiến quân!"
 
- 
- 
+
+
   #
  CIVILWAR_STARTS_SETUP: "Khi một [civil_war|e] bắt đầu trong [country|e] của chúng ta."
  CIVILWAR_STARTS_HEADER: "$MESSENGER$"
  CIVILWAR_STARTS_TITLE: "Nội chiến"
- CIVILWAR_STARTS_DESC: "Có vẻ như $REBEL$ đứng sau việc tạo ra [civil_war|e] ở nước ta."
+ CIVILWAR_STARTS_DESC: "Có vẻ như $REBEL$ đứng sau việc tạo ra [civil_war|e] ở nước ta.[levies|e]$LOSSES$"
  CIVILWAR_STARTS_LOG: "$REBEL$ bắt đầu một [civil_war|e] trong $COUNTRY$."
  CIVILWAR_STARTS_BTN1: "ĐƯỢC RỒI"
  CIVILWAR_STARTS_BTN2: "ĐƯỢC RỒI"
@@ -1603,9 +1603,9 @@
  OTHER_CIVILWAR_ENDED_REBELS_WON_BTN2: "ĐƯỢC RỒI"
  OTHER_CIVILWAR_ENDED_REBELS_WON_BTN3: "$common_string_go_to$"
  OTHER_CIVILWAR_ENDED_REBELS_WON_MAP: ""
- 
- 
- 
+
+
+
  #
  SELLPROV_SETUP: "Khi một [location|e] được bán cho chúng tôi."
  SELLPROV_HEADER: "$MESSENGER$"
@@ -1640,8 +1640,8 @@
  THEYDECLINESELLPROV_SETUP: "Khi đề xuất bán [location|e] của chúng tôi bị từ chối."
  THEYDECLINESELLPROV_HEADER: "$MESSENGER$"
  THEYDECLINESELLPROV_TITLE: "Giao dịch bán lãnh thổ bị từ chối!"
- THEYDECLINESELLPROV_DESC: "Đề nghị bán $PROVINCE$ cho $VALUE$[gold_i] của chúng tôi đã bị từ chối."
- THEYDECLINESELLPROV_LOG: "$RECIPIENT$ từ chối mua $PROVINCE$ cho $VALUE$[gold_i]"
+ THEYDECLINESELLPROV_DESC: "Đề nghị bán $PROVINCE$ cho $VALUE$[gold_i] của chúng tôi đã bị từ chối.$TOCOUNTRY$"
+ THEYDECLINESELLPROV_LOG: " từ chối mua $PROVINCE$ cho $VALUE$[gold_i]$TOCOUNTRY$"
  THEYDECLINESELLPROV_BTN1: "ĐƯỢC RỒI"
  THEYDECLINESELLPROV_BTN2: "ĐƯỢC RỒI"
  THEYDECLINESELLPROV_BTN3: "$common_string_go_to$"
@@ -1651,7 +1651,7 @@
  THEYDECLINEBUYPROV_HEADER: "$MESSENGER$"
  THEYDECLINEBUYPROV_TITLE: "Đề nghị mua lãnh thổ bị từ chối!"
  THEYDECLINEBUYPROV_DESC: "Đề nghị mua $PROVINCE$ với giá $VALUE$[gold_i] từ $FROMCOUNTRY$ của chúng tôi đã bị từ chối."
- THEYDECLINEBUYPROV_LOG: "$RECIPIENT$ đã từ chối lời đề nghị mua của chúng tôi $PROVINCE$ với giá $VALUE$[gold_i]"
+ THEYDECLINEBUYPROV_LOG: " đã từ chối lời đề nghị mua của chúng tôi $PROVINCE$ với giá $VALUE$[gold_i]$FROMCOUNTRY$"
  THEYDECLINEBUYPROV_BTN1: "ĐƯỢC RỒI"
  THEYDECLINEBUYPROV_BTN2: "ĐƯỢC RỒI"
  THEYDECLINEBUYPROV_BTN3: "$common_string_go_to$"
@@ -1698,7 +1698,7 @@
  OTHER_PERFORMS_transfer_subject_ACTION_BTN3: "$common_string_go_to$"
  OTHER_PERFORMS_transfer_subject_ACTION_MAP: ""
 
- 
+
  PERFORM_reach_compromise_with_huguenots_ACTION_SETUP: "Một thỏa hiệp với người Huguenot có thể sớm đạt được."
  PERFORM_reach_compromise_with_huguenots_ACTION_HEADER: "$MESSENGER$"
  PERFORM_reach_compromise_with_huguenots_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] tìm cách đạt được thỏa hiệp với người Huguenot"
@@ -1749,7 +1749,7 @@
  PERFORM_convert_heretics_hw_action_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_convert_heretics_hw_action_ACTION_MAP: ""
 
- PERFORM_demand_noble_donations_hw_action_ACTION_SETUP: "[ShowEstateTypeName('nobles_estate')]."
+ PERFORM_demand_noble_donations_hw_action_ACTION_SETUP: "[ShowEstateTypeName('nobles_estate')].[country|e]"
  PERFORM_demand_noble_donations_hw_action_ACTION_HEADER: "$MESSENGER$"
  PERFORM_demand_noble_donations_hw_action_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã tích lũy được đồng tiền quý giá"
  PERFORM_demand_noble_donations_hw_action_ACTION_EFFECTS: "$EFFECT$"
@@ -1759,7 +1759,7 @@
  PERFORM_demand_noble_donations_hw_action_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_demand_noble_donations_hw_action_ACTION_MAP: ""
 
- PERFORM_demand_clergy_donations_hw_action_ACTION_SETUP: "[ShowEstateTypeName('clergy_estate')]."
+ PERFORM_demand_clergy_donations_hw_action_ACTION_SETUP: "[ShowEstateTypeName('clergy_estate')].[country|e]"
  PERFORM_demand_clergy_donations_hw_action_ACTION_HEADER: "$MESSENGER$"
  PERFORM_demand_clergy_donations_hw_action_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã tích lũy được đồng tiền quý giá"
  PERFORM_demand_clergy_donations_hw_action_ACTION_EFFECTS: "$EFFECT$"
@@ -1769,7 +1769,7 @@
  PERFORM_demand_clergy_donations_hw_action_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_demand_clergy_donations_hw_action_ACTION_MAP: ""
 
- PERFORM_demand_burgher_donations_hw_action_ACTION_SETUP: "[ShowEstateTypeName('burghers_estate')]."
+ PERFORM_demand_burgher_donations_hw_action_ACTION_SETUP: "[ShowEstateTypeName('burghers_estate')].[country|e]"
  PERFORM_demand_burgher_donations_hw_action_ACTION_HEADER: "$MESSENGER$"
  PERFORM_demand_burgher_donations_hw_action_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã tích lũy được đồng tiền quý giá"
  PERFORM_demand_burgher_donations_hw_action_ACTION_EFFECTS: "$EFFECT$"
@@ -2043,7 +2043,7 @@
  PERFORM_schism_show_support_for_one_pope_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_schism_show_support_for_one_pope_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_schism_show_support_for_one_pope_ACTION_MAP: ""
- 
+
  PERFORM_invite_turkic_migration_ACTION_SETUP: "Khi [GetCountry('TUR').GetLongName] đang thiết lập lại."
  PERFORM_invite_turkic_migration_ACTION_HEADER: "$MESSENGER$"
  PERFORM_invite_turkic_migration_ACTION_TITLE: "Tái định cư [target.GetName]"
@@ -2309,7 +2309,7 @@
  INTERNATIONAL_ORGANIZATION_TARGETTING_US_DISBANDED_BTN3: "$common_string_go_to$"
  INTERNATIONAL_ORGANIZATION_TARGETTING_US_DISBANDED_MAP: "$IO_NAME$ Đã giải tán!"
  #
- 
+
   #
  INTERNATIONAL_ORGANIZATION_PARLIAMENT_AGENDA_ACCEPTED_SETUP: "Khi một [international_organization|e] chấp nhận [parliament_agenda|e] của một nhóm [special_status|e] trong [parliament|e]."
  INTERNATIONAL_ORGANIZATION_PARLIAMENT_AGENDA_ACCEPTED_HEADER: "$MESSENGER$"
@@ -2420,7 +2420,7 @@
  DECLWAR_AS_UNION_SETUP: "Khi thành viên [union|e] của chúng tôi tuyên bố [war|e] trên một [country|e] và một [policy|e] nhất định được thiết lập."
  DECLWAR_AS_UNION_HEADER: "$MESSENGER$"
  DECLWAR_AS_UNION_TITLE: "CHIẾN TRANH!"
- DECLWAR_AS_UNION_DESC: "$MONARCHTITLE$, đối tác [union|e] của chúng tôi $AGRESSOR$ đã tuyên bố [war|e] với $DEFENDER$! Chúng tôi thề sẽ hỗ trợ!\n$HELPERS$\n$IMPACT$"
+ DECLWAR_AS_UNION_DESC: "$MONARCHTITLE$, đối tác  của chúng tôi $AGRESSOR$ đã tuyên bố [war|e] với $DEFENDER$! Chúng tôi thề sẽ hỗ trợ!\n$HELPERS$\n$IMPACT$[union_partner|e]"
  DECLWAR_AS_UNION_LOG: "Đối tác công đoàn của chúng ta $AGRESSOR$ đã tuyên chiến với $DEFENDER$, và chúng ta đang hỗ trợ họ!"
  DECLWAR_AS_UNION_BTN1: "ĐƯỢC RỒI"
  DECLWAR_AS_UNION_BTN2: "ĐƯỢC RỒI"
@@ -2787,7 +2787,7 @@
 
 
   #
- WEINSULT_SETUP: "Khi chúng ta xúc phạm một người xứng đáng bị xúc phạm."
+ WEINSULT_SETUP: "Khi chúng ta xúc phạm một người xứng đáng bị xúc phạm.[country|e]"
  WEINSULT_HEADER: "Thật là xúc phạm!"
  WEINSULT_TITLE: "Đã gửi lời xúc phạm"
  WEINSULT_DESC: "Chúng tôi đã gửi một bức thư rất lịch sự tới $RECIPIENTLONGNAME$. Tuy nhiên, bằng cách nào đó họ lại hiểu nó là một lời xúc phạm #V#!. Chúng tôi thấy buồn cười vì sự thiếu văn hóa của họ, nhưng họ có vẻ khá khó chịu."
@@ -2819,7 +2819,7 @@
  OTHERINSULT_BTN2: "ĐƯỢC RỒI"
  OTHERINSULT_BTN3: "$common_string_go_to$"
  OTHERINSULT_MAP: "SỰ SỈ NHỤC!"
- 
+
  #
   RANSOMTHEYACCEPT_SETUP: "Khi một [country|e] chấp nhận lời đề nghị tiền chuộc của chúng tôi."
  RANSOMTHEYACCEPT_HEADER: "$MESSENGER$"
@@ -3047,7 +3047,7 @@
  PERFORM_rtr_support_faction_ACTION_SETUP: "Khi chúng ta gửi viện trợ cho phe mục tiêu."
  PERFORM_rtr_support_faction_ACTION_HEADER: "$MESSENGER$"
  PERFORM_rtr_support_faction_ACTION_TITLE: "Đã gửi hỗ trợ cho phe phái!"
- PERFORM_rtr_support_faction_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã gửi hỗ trợ đến [SCOPE.sCountry('target').GetName]."
+ PERFORM_rtr_support_faction_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã gửi hỗ trợ đến [SCOPE.sCountry('target').GetName].[SCOPE.sCountry('actor').MakeScope.ScriptValue('rtr_support_faction_gold_amount')|Y2]@gold!"
  PERFORM_rtr_support_faction_ACTION_LOG: "Đã gửi hỗ trợ cho phe phái!"
  PERFORM_rtr_support_faction_ACTION_BTN1: "Được rồi"
  PERFORM_rtr_support_faction_ACTION_BTN2: "Được rồi"
@@ -3356,7 +3356,7 @@
  OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_HEADER: "$MESSENGER$"
  OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_TITLE: "Yêu cầu hỗ trợ từ phe phái"
  OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_EFFECTS: "$EFFECT$"
- OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_LOG: "Chúng tôi đã yêu cầu sự hỗ trợ từ thành viên phe mình."
+ OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_LOG: "Chúng tôi đã yêu cầu sự hỗ trợ từ thành viên phe mình.[SCOPE.sCountry('actor').GetName][SCOPE.sCountry('target_TITLE').GetName][SCOPE.sWar('target').GetName]"
  OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_BTN1: "ĐƯỢC RỒI"
  OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_BTN2: "ĐƯỢC RỒI"
  OTHER_PERFORMS_gag_request_aid_from_faction_member_ACTION_BTN3: "$common_string_go_to$"
@@ -3366,7 +3366,7 @@
  OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_HEADER: "$MESSENGER$"
  OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_TITLE: "[GetUniqueInternationalOrganization('hre').GetLeaderTitle] được chấp thuận"
  OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_EFFECTS: "$EFFECT$"
- OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_LOG: "Những người khác đã phê chuẩn [GetUniqueInternationalOrganization('hre').GetLeaderTitle]."
+ OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_LOG: "Những người khác đã phê chuẩn [GetUniqueInternationalOrganization('hre').GetLeaderTitle].[SCOPE.sCountry('actor').GetName]"
  OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_BTN1: "ĐƯỢC RỒI"
  OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_BTN2: "ĐƯỢC RỒI"
  OTHER_PERFORMS_guelphs_sanction_emperor_ACTION_BTN3: "$common_string_go_to$"
@@ -3376,7 +3376,7 @@
  OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_HEADER: "$MESSENGER$"
  OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_TITLE: "$rank_kingdom_papacy$ Đã được phê duyệt"
  OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_EFFECTS: "$EFFECT$"
- OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_LOG: "Những người khác đã phê chuẩn [GetCountry('PAP').GetLongName] và [GetUniqueInternationalOrganization('guelphs_io').GetName]."
+ OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_LOG: "Những người khác đã phê chuẩn [GetCountry('PAP').GetLongName] và [GetUniqueInternationalOrganization('guelphs_io').GetName].[SCOPE.sCountry('actor').GetName]"
  OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_BTN1: "ĐƯỢC RỒI"
  OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_BTN2: "ĐƯỢC RỒI"
  OTHER_PERFORMS_ghibellines_sanction_pope_ACTION_BTN3: "$common_string_go_to$"
@@ -3386,7 +3386,7 @@
  OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_HEADER: "$MESSENGER$"
  OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_TITLE: "Đối thủ đế quốc được hỗ trợ"
  OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_EFFECTS: "$EFFECT$"
- OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_LOG: "Những người khác ủng hộ [GetUniqueInternationalOrganization('guelphs_io').GetName] đối thủ của Đế chế [SCOPE.sCountry('target').GetName]."
+ OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_LOG: "Những người khác ủng hộ [GetUniqueInternationalOrganization('guelphs_io').GetName] đối thủ của Đế chế [SCOPE.sCountry('target').GetName].[SCOPE.sCountry('actor').GetName]"
  OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_BTN1: "ĐƯỢC RỒI"
  OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_BTN2: "ĐƯỢC RỒI"
  OTHER_PERFORMS_guelphs_support_imperial_rivals_ACTION_BTN3: "$common_string_go_to$"
@@ -3396,7 +3396,7 @@
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_HEADER: "$MESSENGER$"
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_TITLE: "Yêu cầu hỗ trợ từ Hoàng gia"
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_EFFECTS: "$EFFECT$"
- OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_LOG: "Những người khác yêu cầu sự hỗ trợ của Hoàng đế từ [GetUniqueInternationalOrganization('hre').GetLeaderCountry.GetName]."
+ OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_LOG: "Những người khác yêu cầu sự hỗ trợ của Hoàng đế từ [GetUniqueInternationalOrganization('hre').GetLeaderCountry.GetName].[SCOPE.sCountry('actor').GetName]"
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_BTN1: "ĐƯỢC RỒI"
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_BTN2: "ĐƯỢC RỒI"
  OTHER_PERFORMS_ghibellines_petition_for_imperial_support_ACTION_BTN3: "$common_string_go_to$"
@@ -4608,7 +4608,7 @@
  OTHER_PERFORM_cmd_strengthen_crown_ACTION_BTN3: "$common_string_go_to$"
  OTHER_PERFORM_cmd_strengthen_crown_ACTION_MAP: ""
 
-#Court and Country 
+#Court and Country
 
  PERFORM_legitimize_parliament_abolition_ACTION_SETUP: "Bãi bỏ hợp pháp [parliament|e]."
  PERFORM_legitimize_parliament_abolition_ACTION_HEADER: "$MESSENGER$"
@@ -5041,7 +5041,7 @@
  PERFORM_garrison_sortie_ACTION_LOG: "Cuộc xuất kích của đồn trú đã hoàn thành."
  PERFORM_garrison_sortie_ACTION_MAP: ""
 
- 
+
  WE_PERFORM_steppe_horde_to_monarchy_ACTION_SETUP: "Khi chúng ta cải cách thành một [ShowGovernmentTypeName('monarchy')]."
  WE_PERFORM_steppe_horde_to_monarchy_ACTION_HEADER: "$MESSENGER$"
  WE_PERFORM_steppe_horde_to_monarchy_ACTION_TITLE: "Được cải cách thành một [ShowGovernmentTypeName('monarchy')]"
@@ -5103,7 +5103,7 @@
  ACTION_demand_silver_tribute_PERFORMED_ON_US_EFFECTS: "$EFFECT$"
  ACTION_demand_silver_tribute_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetName] yêu cầu [ShowGoodsNameWithNoTooltip('silver')] từ [SCOPE.sCountry('recipient').GetName]"
  ACTION_demand_silver_tribute_PERFORMED_ON_US_MAP: ""
- 
+
  ACTION_promote_member_to_celestial_governor_PERFORMED_ON_US_HEADER: "Chúng tôi đã được thăng cấp lên [ShowSpecialStatusName('celestial_governor')]"
  ACTION_promote_member_to_celestial_governor_PERFORMED_ON_US_TITLE: "Đã đạt được cấp bậc mới!"
  ACTION_promote_member_to_celestial_governor_PERFORMED_ON_US_EFFECTS: "$EFFECT$"
@@ -5123,7 +5123,7 @@
  PERFORM_fall_of_delhi_join_opposers_ACTION_EFFECTS: "$EFFECT$"
  PERFORM_fall_of_delhi_join_opposers_ACTION_LOG: "[SCOPE.sCountry('actor').GetName] đang tích cực chống lại [GetCountry('DLH').GetAdjectiveWithNoTooltip] bằng cách tham gia cùng những người phản đối nó trong [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
  PERFORM_fall_of_delhi_join_opposers_ACTION_MAP: ""
- 
+
  PERFORM_fall_of_delhi_join_delhi_ACTION_HEADER: "[SCOPE.sCountry('actor').GetName] hỗ trợ [GetCountry('DLH').GetName] trong [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
  PERFORM_fall_of_delhi_join_delhi_ACTION_TITLE: "Họ tìm cách bảo vệ hiện trạng!"
  PERFORM_fall_of_delhi_join_delhi_ACTION_EFFECTS: "$EFFECT$"
@@ -5173,7 +5173,7 @@
 
 
 
- 
+
 
 
  #
@@ -5182,8 +5182,8 @@
  reach_compromise_with_huguenots_EFFECTS: ""
  reach_compromise_with_huguenots_LOG: "Chúng tôi đã làm $ACTION$"
  reach_compromise_with_huguenots_MAP: ""
- 
- 
+
+
 
  PERFORM_create_uc_bey_ACTION_SETUP: "Khi một đường viền của [country|e] chứa một [ShowSubjectTypeName('uc_bey')]."
  PERFORM_create_uc_bey_ACTION_HEADER: "$MESSENGER$"
@@ -5245,7 +5245,7 @@
  PERFORM_send_food_aid_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_send_food_aid_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_send_food_aid_ACTION_MAP: ""
- 
+
  PERFORM_break_the_yoke_ACTION_SETUP: "Phá vỡ [GetInternationalOrganization('tatar_yoke').GetName]."
  PERFORM_break_the_yoke_ACTION_HEADER: "$MESSENGER$"
  PERFORM_break_the_yoke_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] cố gắng phá vỡ [GetInternationalOrganization('tatar_yoke').GetName]!"
@@ -5511,7 +5511,7 @@ ACTION_merge_tribe_iroquois_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
 ACTION_merge_tribe_iroquois_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
 ACTION_merge_tribe_iroquois_BTN3: "$common_string_go_to$"
 ACTION_merge_tribe_iroquois_PERFORMED_ON_US_MAP: ""
-# 
+#
 OTHER_PERFORMS_merge_tribe_iroquois_ACTION_SETUP: "Khi một [country|e] khác sáp nhập bộ lạc của họ với một [country|e] khác."
 OTHER_PERFORMS_merge_tribe_iroquois_ACTION_HEADER: "$MESSENGER$"
 OTHER_PERFORMS_merge_tribe_iroquois_ACTION_TITLE: "Các bộ lạc đã hợp nhất!"
@@ -5811,7 +5811,7 @@ ACTION_appanage_request_levies_PERFORMED_ON_US_MAP: ""
 WE_PERFORM_request_union_of_crowns_pact_ACTION_SETUP: "Khi chúng ta đồng ý với Hiệp ước Liên minh các Vương miện."
 WE_PERFORM_request_union_of_crowns_pact_ACTION_HEADER: "$MESSENGER$"
 WE_PERFORM_request_union_of_crowns_pact_ACTION_TITLE: "Hiệp ước thống nhất các vương quốc đã được ký kết."
-WE_PERFORM_request_union_of_crowns_pact_ACTION_EFFECTS: "Chúng tôi đã đồng ý với Hiệp ước Liên minh các Vương miện với [SCOPE.sCountry('actor').GetName]. Quốc gia nào có người cai trị qua đời trước sẽ trở thành đối tác [union|e] của quốc gia kia."
+WE_PERFORM_request_union_of_crowns_pact_ACTION_EFFECTS: "Chúng tôi đã đồng ý với Hiệp ước Liên minh các Vương miện với [SCOPE.sCountry('actor').GetName]. Quốc gia nào có người cai trị qua đời trước sẽ trở thành đối tác  của quốc gia kia.[union_partner|e]"
 WE_PERFORM_request_union_of_crowns_pact_ACTION_LOG: "Chúng tôi đã làm $ACTION$"
 WE_PERFORM_request_union_of_crowns_pact_ACTION_BTN1: "ĐƯỢC RỒI"
 WE_PERFORM_request_union_of_crowns_pact_ACTION_BTN2: "ĐƯỢC RỒI"
@@ -5821,7 +5821,7 @@ WE_PERFORM_request_union_of_crowns_pact_ACTION_MAP: ""
 ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_SETUP: "Khi chúng ta đồng ý với Hiệp ước Liên minh các Vương miện."
 ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_TITLE: "Hiệp ước thống nhất các vương quốc đã được ký kết."
-ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_EFFECTS: "Chúng tôi đã đồng ý với Hiệp ước Liên minh các Vương miện với [SCOPE.sCountry('actor').GetName]. Quốc gia nào có người cai trị qua đời trước sẽ trở thành đối tác [union|e] của quốc gia kia."
+ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_EFFECTS: "Chúng tôi đã đồng ý với Hiệp ước Liên minh các Vương miện với [SCOPE.sCountry('actor').GetName]. Quốc gia nào có người cai trị qua đời trước sẽ trở thành đối tác  của quốc gia kia.[union_partner|e]"
 ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetAdjective] đã làm $ACTION$"
 ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
 ACTION_request_union_of_crowns_pact_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
@@ -6276,7 +6276,7 @@ WE_PERFORM_lift_interdict_ACTION_MAP: ""
 ACTION_lift_interdict_PERFORMED_ON_US_SETUP: "Khi lệnh cấm của chúng ta được dỡ bỏ."
 ACTION_lift_interdict_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_lift_interdict_PERFORMED_ON_US_TITLE: "Lệnh cấm đã được dỡ bỏ!"
-ACTION_lift_interdict_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('recipient').GetName] đã được dỡ bỏ lệnh cấm #Y của #! bởi [SCOPE.sCountry('actor').GetGovernment.GetRuler.GetName] của [SCOPE.sCountry('actor').GetName]."
+ACTION_lift_interdict_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('recipient').GetName] đã được dỡ bỏ lệnh cấm  của  bởi  của [SCOPE.sCountry('actor').GetName].[ShowModifier('interdict')]"
 ACTION_lift_interdict_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetName] đã làm $ACTION$"
 ACTION_lift_interdict_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
 ACTION_lift_interdict_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
@@ -6603,7 +6603,7 @@ WE_PERFORM_seize_location_from_subject_ACTION_MAP: ""
 ACTION_seize_location_from_subject_PERFORMED_ON_US_SETUP: "Khi kẻ thống trị chiếm đoạt một địa điểm từ chúng ta."
 ACTION_seize_location_from_subject_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_seize_location_from_subject_PERFORMED_ON_US_TITLE: "Vị trí bị mất!"
-ACTION_seize_location_from_subject_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('recipient').GetName] đã đơn phương chiếm đoạt [SCOPE.sLocation('target').GetName] từ chúng tôi."
+ACTION_seize_location_from_subject_PERFORMED_ON_US_EFFECTS: " đã đơn phương chiếm đoạt [SCOPE.sLocation('target').GetName] từ chúng tôi.[SCOPE.sCountry('actor').GetName]"
 ACTION_seize_location_from_subject_PERFORMED_ON_US_FLAVOR: "Chúng còn có những âm mưu thâm độc nào khác nữa?"
 ACTION_seize_location_from_subject_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetAdjective] đã làm $ACTION$"
 ACTION_seize_location_from_subject_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
@@ -6718,20 +6718,20 @@ ACTION_start_war_in_colony_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
 ACTION_start_war_in_colony_PERFORMED_ON_US_BTN3: "$common_string_go_to$"
 ACTION_start_war_in_colony_PERFORMED_ON_US_MAP: ""
 #
-WE_PERFORM_subject_embargo_ACTION_SETUP: "Khi chúng tôi yêu cầu một chủ đề tuân theo chính sách cấm công bố thông tin của chúng tôi."
+WE_PERFORM_subject_embargo_ACTION_SETUP: "Khi chúng tôi yêu cầu một chủ đề tuân theo chính sách cấm công bố thông tin của chúng tôi.[embargo|e]"
 WE_PERFORM_subject_embargo_ACTION_HEADER: "$MESSENGER$"
 WE_PERFORM_subject_embargo_ACTION_TITLE: "Nội dung này tuân theo chính sách cấm công bố trước thời hạn!"
-WE_PERFORM_subject_embargo_ACTION_EFFECTS: "Chúng tôi đã yêu cầu [SCOPE.sCountry('recipient').GetName] áp đặt lệnh cấm vận đối với [SCOPE.sCountry('target').GetName] và tất cả các quốc gia khác bị cấm vận của chúng tôi."
+WE_PERFORM_subject_embargo_ACTION_EFFECTS: "Chúng tôi đã yêu cầu [SCOPE.sCountry('recipient').GetName] áp đặt lệnh cấm vận đối với [SCOPE.sCountry('target').GetName] và tất cả các quốc gia khác bị cấm vận của chúng tôi.[embargo|e]"
 WE_PERFORM_subject_embargo_ACTION_LOG: "Chúng tôi đã làm $ACTION$"
 WE_PERFORM_subject_embargo_ACTION_BTN1: "ĐƯỢC RỒI"
 WE_PERFORM_subject_embargo_ACTION_BTN2: "ĐƯỢC RỒI"
 WE_PERFORM_subject_embargo_ACTION_BTN3: "$common_string_go_to$"
 WE_PERFORM_subject_embargo_ACTION_MAP: ""
 #
-ACTION_subject_embargo_PERFORMED_ON_US_SETUP: "Khi lãnh chúa yêu cầu chúng ta tuân theo chính sách cấm vận của họ."
+ACTION_subject_embargo_PERFORMED_ON_US_SETUP: "Khi lãnh chúa yêu cầu chúng ta tuân theo chính sách cấm vận của họ.[embargo|e]"
 ACTION_subject_embargo_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_subject_embargo_PERFORMED_ON_US_TITLE: "Chính sách cấm vận được thực thi!"
-ACTION_subject_embargo_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã yêu cầu chúng tôi tuân theo chính sách cấm vận của họ đối với [SCOPE.sCountry('target').GetName] và tất cả các quốc gia bị cấm vận khác của họ."
+ACTION_subject_embargo_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã yêu cầu chúng tôi tuân theo chính sách cấm vận của họ đối với [SCOPE.sCountry('target').GetName] và tất cả các quốc gia bị cấm vận khác của họ.[embargo|e]"
 ACTION_subject_embargo_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetAdjective] đã làm $ACTION$"
 ACTION_subject_embargo_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
 ACTION_subject_embargo_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
@@ -6998,7 +6998,7 @@ ALLYTAKEOVERWE_BTN1: "ĐƯỢC RỒI"
 ALLYTAKEOVERWE_BTN2: "ĐƯỢC RỒI"
 ALLYTAKEOVERWE_BTN3: "$common_string_go_to$"
 ALLYTAKEOVERWE_MAP: ""
- 
+
    #
 RELIGION_ENABLED_SETUP: "Khi một [religion|e] mới trong [religion_group|e] của chúng ta xuất hiện."
 RELIGION_ENABLED_HEADER: "$MESSENGER$"
@@ -7185,34 +7185,34 @@ ACTION_force_change_court_language_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
 ACTION_force_change_court_language_PERFORMED_ON_US_BTN3: "$common_string_go_to$"
 ACTION_force_change_court_language_PERFORMED_ON_US_MAP: ""
 #
-WE_PERFORM_force_embargo_ACTION_SETUP: "Khi chúng ta ép buộc một quốc gia cấm vận một quốc gia khác."
+WE_PERFORM_force_embargo_ACTION_SETUP: "Khi chúng ta ép buộc một quốc gia cấm vận một quốc gia khác.[embargo|e]"
 WE_PERFORM_force_embargo_ACTION_HEADER: "$MESSENGER$"
 WE_PERFORM_force_embargo_ACTION_TITLE: "Lệnh cấm vận mới!"
-WE_PERFORM_force_embargo_ACTION_DESC: "[SCOPE.sCountry('recipient').GetName] đã cấm vận [SCOPE.sCountry('target').GetName] theo yêu cầu của chúng tôi... #italic #!. Hãy để chúng chết đói trong túp lều của chúng."
+WE_PERFORM_force_embargo_ACTION_DESC: "[SCOPE.sCountry('recipient').GetName] đã cấm vận [SCOPE.sCountry('target').GetName] theo yêu cầu của chúng tôi... #italic #!. Hãy để chúng chết đói trong túp lều của chúng.[embargoed|e]"
 WE_PERFORM_force_embargo_ACTION_EFFECTS: "$EFFECT$"
-WE_PERFORM_force_embargo_ACTION_LOG: "Chúng tôi đã áp đặt lệnh cấm vận"
+WE_PERFORM_force_embargo_ACTION_LOG: "Chúng tôi đã áp đặt lệnh cấm vận[embargo|e]"
 WE_PERFORM_force_embargo_ACTION_BTN1: "ĐƯỢC RỒI"
 WE_PERFORM_force_embargo_ACTION_BTN2: "ĐƯỢC RỒI"
 WE_PERFORM_force_embargo_ACTION_BTN3: "$common_string_go_to$"
 WE_PERFORM_force_embargo_ACTION_MAP: ""
 #
-ACTION_force_embargo_PERFORMED_ON_US_SETUP: "Khi một quốc gia buộc chúng ta phải cấm vận một quốc gia khác."
+ACTION_force_embargo_PERFORMED_ON_US_SETUP: "Khi một quốc gia buộc chúng ta phải cấm vận một quốc gia khác.[embargo|e]"
 ACTION_force_embargo_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_force_embargo_PERFORMED_ON_US_TITLE: "Cấm vận"
-ACTION_force_embargo_PERFORMED_ON_US_DESC: "[SCOPE.sCountry('actor').GetName] đã ép chúng tôi cấm vận [SCOPE.sCountry('target').GetName], và chúng tôi không còn lựa chọn nào khác ngoài việc tuân thủ. Tôi hy vọng họ biết họ đang làm gì."
+ACTION_force_embargo_PERFORMED_ON_US_DESC: "[SCOPE.sCountry('actor').GetName] đã ép chúng tôi cấm vận [SCOPE.sCountry('target').GetName], và chúng tôi không còn lựa chọn nào khác ngoài việc tuân thủ. Tôi hy vọng họ biết họ đang làm gì.[embargo|e]"
 ACTION_force_embargo_PERFORMED_ON_US_EFFECTS: "$EFFECT$"
-ACTION_force_embargo_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetName] đã áp đặt lệnh cấm vận"
+ACTION_force_embargo_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetName] đã áp đặt lệnh cấm vận[embargo|e]"
 ACTION_force_embargo_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
 ACTION_force_embargo_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
 ACTION_force_embargo_PERFORMED_ON_US_BTN3: "$common_string_go_to$"
 ACTION_force_embargo_PERFORMED_ON_US_MAP: ""
 #
-ACTION_force_embargo_PERFORMED_ON_US_TARGET_SETUP: "Khi một quốc gia ép buộc quốc gia khác cấm vận chúng ta."
+ACTION_force_embargo_PERFORMED_ON_US_TARGET_SETUP: "Khi một quốc gia ép buộc quốc gia khác cấm vận chúng ta.[embargo|e]"
 ACTION_force_embargo_PERFORMED_ON_US_TARGET_HEADER: "$MESSENGER$"
 ACTION_force_embargo_PERFORMED_ON_US_TARGET_TITLE: "Cấm vận"
-ACTION_force_embargo_PERFORMED_ON_US_TARGET_DESC: "[SCOPE.sCountry('actor').GetName] đã ép [SCOPE.sCountry('recipient').GetName] cấm vận chúng tôi, và họ không còn lựa chọn nào khác ngoài việc tuân theo. Chúng tôi sẽ ghi nhớ sự phản bội này!"
+ACTION_force_embargo_PERFORMED_ON_US_TARGET_DESC: "[SCOPE.sCountry('actor').GetName] đã ép [SCOPE.sCountry('recipient').GetName] cấm vận chúng tôi, và họ không còn lựa chọn nào khác ngoài việc tuân theo. Chúng tôi sẽ ghi nhớ sự phản bội này![embargo|e]"
 ACTION_force_embargo_PERFORMED_ON_US_TARGET_EFFECTS: "$EFFECT$"
-ACTION_force_embargo_PERFORMED_ON_US_TARGET_LOG: "[SCOPE.sCountry('actor').GetName] đã áp đặt lệnh cấm vận"
+ACTION_force_embargo_PERFORMED_ON_US_TARGET_LOG: "[SCOPE.sCountry('actor').GetName] đã áp đặt lệnh cấm vận[embargo|e]"
 ACTION_force_embargo_PERFORMED_ON_US_TARGET_BTN1: "ĐƯỢC RỒI"
 ACTION_force_embargo_PERFORMED_ON_US_TARGET_BTN2: "ĐƯỢC RỒI"
 ACTION_force_embargo_PERFORMED_ON_US_TARGET_BTN3: "$common_string_go_to$"
@@ -8340,9 +8340,9 @@ WE_PERFORM_change_explorer_ACTION_MAP: ""
 WE_PERFORM_create_colonial_charter_ACTION_SETUP: "Khi chúng ta soạn thảo một hiến chương thuộc địa mới."
 WE_PERFORM_create_colonial_charter_ACTION_HEADER: "$MESSENGER$"
 WE_PERFORM_create_colonial_charter_ACTION_TITLE: "Hiến chương thuộc địa mới!"
-WE_PERFORM_create_colonial_charter_ACTION_EFFECTS: "Chúng tôi đã bắt đầu một [colonial_charter|e] mới ở [SCOPE.sProvinceDefinition('target').GetName]."
+WE_PERFORM_create_colonial_charter_ACTION_EFFECTS: "Chúng tôi đã bắt đầu một [colonial_charter|e] mới ở .$PROVINCE$"
 WE_PERFORM_create_colonial_charter_ACTION_FLAVOR: "Người dân của chúng tôi đang đổ xô đến định cư trên vùng đất hoang sơ này."
-WE_PERFORM_create_colonial_charter_ACTION_LOG: "Chúng tôi đã bắt đầu một [colonial_charter|e] mới vào [SCOPE.sProvinceDefinition('target').GetName]."
+WE_PERFORM_create_colonial_charter_ACTION_LOG: "Chúng tôi đã bắt đầu một [colonial_charter|e] mới vào .$PROVINCE$"
 WE_PERFORM_create_colonial_charter_ACTION_BTN1: "ĐƯỢC RỒI"
 WE_PERFORM_create_colonial_charter_ACTION_BTN2: "ĐƯỢC RỒI"
 WE_PERFORM_create_colonial_charter_ACTION_BTN3: "$common_string_go_to$"
@@ -8658,7 +8658,7 @@ TRADE_CANCELLED_BLOCKED_AT_SOURCE_ISO: "[TRADE.GetGoods.GetName] do [export_mark
 TRADE_CANCELLED_BLOCKED_AT_SOURCE: "[TRADE.GetFromMarket.GetName] đã chặn xuất khẩu [TRADE.GetGoods.GetName]"
 TRADE_CANCELLED_BLOCKED_AT_DEST_ISO: "[TRADE.GetGoods.GetName] do [import_market|e] chủ sở hữu [TRADE.GetToMarket.GetOwner.GetName] đang ở [isolation|e]"
 TRADE_CANCELLED_BLOCKED_AT_DEST: "[TRADE.GetToMarket.GetName] đã chặn việc nhập khẩu [TRADE.GetGoods.GetName]"
-TRADE_CANCELLED_NO_PATH: "Không có con đường khả thi nào để đi từ [TRADE.GetFromMarket.GetName] đến [TRADE.GetToMarket.GetName]"
+TRADE_CANCELLED_NO_PATH: "Không có con đường khả thi nào để đi từ [TRADE.GetFromMarket.GetName] đến [TRADE.GetToMarket.GetName][TRADE.GetGoods.GetName]"
 TRADE_CANCELLED_NO_FOOD: "Không còn [food|e] nào trong [TRADE.GetFromMarket.GetName] nữa, vì vậy [TRADE.GetGoods.GetName] không thể xuất sang [TRADE.GetToMarket.GetName]"
 TRADE_CANCELLED_SETUP: "Khi một giao dịch bị hủy bỏ."
 TRADE_CANCELLED_HEADER: "$MESSENGER$"
@@ -10008,7 +10008,7 @@ OTHER_PERFORMS_stop_segregate_the_infected_ACTION_BTN2: "ĐƯỢC RỒI"
 OTHER_PERFORMS_stop_segregate_the_infected_ACTION_BTN3: "$common_string_go_to$"
 OTHER_PERFORMS_stop_segregate_the_infected_ACTION_MAP: ""
 #
-WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_SETUP: "$WE_PERFORM_segregate_the_infected_ACTION_SETUP$."
+WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_SETUP: "."
 WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_HEADER: "$WE_PERFORM_segregate_the_infected_ACTION_HEADER$"
 WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_TITLE: "$WE_PERFORM_segregate_the_infected_ACTION_TITLE$"
 WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_EFFECTS: "$WE_PERFORM_segregate_the_infected_ACTION_EFFECTS$"
@@ -10018,7 +10018,7 @@ WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_BTN2: "$WE_PERFORM_seg
 WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_BTN3: "$WE_PERFORM_segregate_the_infected_ACTION_BTN3$"
 WE_PERFORM_great_pestilence_segregate_the_infected_ACTION_MAP: "$WE_PERFORM_segregate_the_infected_ACTION_MAP$"
 #
-OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_SETUP: "$OTHER_PERFORMS_segregate_the_infected_ACTION_SETUP$."
+OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_SETUP: "."
 OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_HEADER: "$OTHER_PERFORMS_segregate_the_infected_ACTION_HEADER$"
 OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_TITLE: "$OTHER_PERFORMS_segregate_the_infected_ACTION_TITLE$"
 OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_EFFECTS: "$OTHER_PERFORMS_segregate_the_infected_ACTION_EFFECTS$"
@@ -10028,7 +10028,7 @@ OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_BTN2: "$OTHER_PERF
 OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_BTN3: "$OTHER_PERFORMS_segregate_the_infected_ACTION_BTN3$"
 OTHER_PERFORMS_great_pestilence_segregate_the_infected_ACTION_MAP: "$OTHER_PERFORMS_segregate_the_infected_ACTION_MAP$"
 #
-WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_SETUP: "$WE_PERFORM_stop_segregate_the_infected_ACTION_SETUP$."
+WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_SETUP: "."
 WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_HEADER: "$WE_PERFORM_stop_segregate_the_infected_ACTION_HEADER$"
 WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_TITLE: "$WE_PERFORM_stop_segregate_the_infected_ACTION_TITLE$"
 WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_EFFECTS: "$WE_PERFORM_stop_segregate_the_infected_ACTION_EFFECTS$"
@@ -10038,7 +10038,7 @@ WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_BTN2: "$WE_PERFOR
 WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_BTN3: "$WE_PERFORM_stop_segregate_the_infected_ACTION_BTN3$"
 WE_PERFORM_great_pestilence_stop_segregate_the_infected_ACTION_MAP: "$WE_PERFORM_stop_segregate_the_infected_ACTION_MAP$"
 #
-OTHER_PERFORMS_great_pestilence_stop_segregate_the_infected_ACTION_SETUP: "$OTHER_PERFORMS_stop_segregate_the_infected_ACTION_SETUP$."
+OTHER_PERFORMS_great_pestilence_stop_segregate_the_infected_ACTION_SETUP: "."
 OTHER_PERFORMS_great_pestilence_stop_segregate_the_infected_ACTION_HEADER: "$OTHER_PERFORMS_stop_segregate_the_infected_ACTION_HEADER$"
 OTHER_PERFORMS_great_pestilence_stop_segregate_the_infected_ACTION_TITLE: "$OTHER_PERFORMS_stop_segregate_the_infected_ACTION_TITLE$"
 OTHER_PERFORMS_great_pestilence_stop_segregate_the_infected_ACTION_EFFECTS: "$OTHER_PERFORMS_stop_segregate_the_infected_ACTION_EFFECTS$"
@@ -10712,7 +10712,7 @@ WE_PERFORM_union_call_organization_parliament_ACTION_BTN2: "ĐƯỢC RỒI"
 WE_PERFORM_union_call_organization_parliament_ACTION_BTN3: "$common_string_go_to$"
 WE_PERFORM_union_call_organization_parliament_ACTION_MAP: ""
 #
-OTHER_PERFORMS_union_call_organization_parliament_ACTION_SETUP: "Khi một [country|e] khác gọi đến [parliament|e] của một [international_organization|e]."
+OTHER_PERFORMS_union_call_organization_parliament_ACTION_SETUP: "Khi một [country|e] khác gọi đến [parliament|e] của một .[GetInternationalOrganizationType('union').GetName]"
 OTHER_PERFORMS_union_call_organization_parliament_ACTION_HEADER: "$MESSENGER$"
 OTHER_PERFORMS_union_call_organization_parliament_ACTION_TITLE: "Quốc hội Liên bang triệu tập!"
 OTHER_PERFORMS_union_call_organization_parliament_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã gọi [parliament|e] của [SCOPE.sInternationalOrganization('recipient').GetName]."
@@ -10723,7 +10723,7 @@ OTHER_PERFORMS_union_call_organization_parliament_ACTION_BTN2: "ĐƯỢC RỒI"
 OTHER_PERFORMS_union_call_organization_parliament_ACTION_BTN3: "$common_string_go_to$"
 OTHER_PERFORMS_union_call_organization_parliament_ACTION_MAP: ""
 #
-ACTION_union_call_organization_parliament_PERFORMED_ON_US_SETUP: "Khi một [country|e] khác gọi đến [parliament|e] của một [international_organization|e]."
+ACTION_union_call_organization_parliament_PERFORMED_ON_US_SETUP: "Khi một [country|e] khác gọi đến [parliament|e] của một .[GetInternationalOrganizationType('union').GetName]"
 ACTION_union_call_organization_parliament_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_union_call_organization_parliament_PERFORMED_ON_US_TITLE: "Quốc hội Liên bang triệu tập!"
 ACTION_union_call_organization_parliament_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã gọi [parliament|e] của [SCOPE.sInternationalOrganization('recipient').GetName]."
@@ -10815,7 +10815,7 @@ OTHER_PERFORMS_vote_in_organization_parliament_ACTION_MAP: ""
 WE_PERFORM_bribe_voter_for_policy_ACTION_SETUP: "Khi chúng ta hối lộ một [country|e] để người đó bỏ phiếu theo một cách nhất định cho một Luật trong một [international_organization|e]."
 WE_PERFORM_bribe_voter_for_policy_ACTION_HEADER: "$MESSENGER$"
 WE_PERFORM_bribe_voter_for_policy_ACTION_TITLE: "Hối lộ!"
-WE_PERFORM_bribe_voter_for_policy_ACTION_EFFECTS: "Chúng tôi đã hối lộ [SCOPE.sCountry('recipient').GetName] để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName] trong [SCOPE.sInternationalOrganization('recipient').GetName]."
+WE_PERFORM_bribe_voter_for_policy_ACTION_EFFECTS: "Chúng tôi đã hối lộ [SCOPE.sCountry('recipient').GetName] để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName] trong .[SCOPE.sInternationalOrganization('organization').GetName]"
 WE_PERFORM_bribe_voter_for_policy_ACTION_LOG: "Chúng tôi đã hối lộ [SCOPE.sCountry('recipient').GetName] để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName]."
 WE_PERFORM_bribe_voter_for_policy_ACTION_BTN1: "ĐƯỢC RỒI"
 WE_PERFORM_bribe_voter_for_policy_ACTION_BTN2: "ĐƯỢC RỒI"
@@ -10825,7 +10825,7 @@ WE_PERFORM_bribe_voter_for_policy_ACTION_MAP: ""
 OTHER_PERFORMS_bribe_voter_for_policy_ACTION_SETUP: "Khi một người khác [country|e] hối lộ một người [country|e] để người đó bỏ phiếu theo một cách nhất định cho một Luật trong một [international_organization|e]."
 OTHER_PERFORMS_bribe_voter_for_policy_ACTION_HEADER: "$MESSENGER$"
 OTHER_PERFORMS_bribe_voter_for_policy_ACTION_TITLE: "Hối lộ"
-OTHER_PERFORMS_bribe_voter_for_policy_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã hối lộ [SCOPE.sCountry('recipient').GetName] để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName] trong [SCOPE.sInternationalOrganization('recipient').GetName]."
+OTHER_PERFORMS_bribe_voter_for_policy_ACTION_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã hối lộ [SCOPE.sCountry('recipient').GetName] để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName] trong .[SCOPE.sInternationalOrganization('organization').GetName]"
 OTHER_PERFORMS_bribe_voter_for_policy_ACTION_LOG: "[SCOPE.sCountry('actor').GetName] đã hối lộ [SCOPE.sCountry('recipient').GetName] để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName]."
 OTHER_PERFORMS_bribe_voter_for_policy_ACTION_BTN1: "ĐƯỢC RỒI"
 OTHER_PERFORMS_bribe_voter_for_policy_ACTION_BTN2: "ĐƯỢC RỒI"
@@ -10835,8 +10835,8 @@ OTHER_PERFORMS_bribe_voter_for_policy_ACTION_MAP: ""
 ACTION_bribe_voter_for_policy_PERFORMED_ON_US_SETUP: "Khi một người khác [country|e] hối lộ chúng ta để bỏ phiếu theo một cách nhất định cho một Luật trong [international_organization|e]."
 ACTION_bribe_voter_for_policy_PERFORMED_ON_US_HEADER: "$MESSENGER$"
 ACTION_bribe_voter_for_policy_PERFORMED_ON_US_TITLE: "Hối lộ"
-ACTION_bribe_voter_for_policy_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã hối lộ chúng tôi để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName] trong [SCOPE.sInternationalOrganization('recipient').GetName]."
-ACTION_bribe_voter_for_policy_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetName] đã hối lộ chúng tôi để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName]."
+ACTION_bribe_voter_for_policy_PERFORMED_ON_US_EFFECTS: "[SCOPE.sCountry('actor').GetName] đã hối lộ chúng tôi để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName] trong .[SCOPE.sCountry('recipient').GetName][SCOPE.sInternationalOrganization('organization').GetName]"
+ACTION_bribe_voter_for_policy_PERFORMED_ON_US_LOG: "[SCOPE.sCountry('actor').GetName] đã hối lộ chúng tôi để bỏ phiếu cho [SCOPE.sPolicy('policy').GetName].[SCOPE.sCountry('recipient').GetName]"
 ACTION_bribe_voter_for_policy_PERFORMED_ON_US_BTN1: "ĐƯỢC RỒI"
 ACTION_bribe_voter_for_policy_PERFORMED_ON_US_BTN2: "ĐƯỢC RỒI"
 ACTION_bribe_voter_for_policy_PERFORMED_ON_US_BTN3: "$common_string_go_to$"
@@ -11208,13 +11208,13 @@ WE_PERFORM_train_admiral_ACTION_MAP: ""
 WE_PERFORM_invite_foreign_cleric_ACTION_SETUP: "Khi chúng ta mời một giáo sĩ nước ngoài."
 WE_PERFORM_invite_foreign_cleric_ACTION_HEADER: "Tin tức về nhân vật"
 WE_PERFORM_invite_foreign_cleric_ACTION_TITLE: "Giáo sĩ được mời"
-WE_PERFORM_invite_foreign_cleric_ACTION_EFFECTS: "[SCOPE.sCharacter('new_character').GetName] đã được mời đến tòa án của chúng tôi."
-WE_PERFORM_invite_foreign_cleric_ACTION_LOG: "Chúng tôi đã mời một vị giáo sĩ mới."
+WE_PERFORM_invite_foreign_cleric_ACTION_EFFECTS: "[SCOPE.sCharacter('new_character').GetName] đã được mời đến tòa án của chúng tôi.[target_country.GetName]"
+WE_PERFORM_invite_foreign_cleric_ACTION_LOG: "Chúng tôi đã mời một vị giáo sĩ mới.[target_country.GetName]"
 WE_PERFORM_invite_foreign_cleric_ACTION_BTN1: "ĐƯỢC RỒI"
 WE_PERFORM_invite_foreign_cleric_ACTION_BTN2: "ĐƯỢC RỒI"
 WE_PERFORM_invite_foreign_cleric_ACTION_BTN3: "$common_string_go_to$"
 WE_PERFORM_invite_foreign_cleric_ACTION_MAP: ""
-# 
+#
 WE_PERFORM_get_claim_from_imperial_court_ACTION_SETUP: "Khi chúng tôi nhận được sự cho phép mở rộng từ $imperial_court$."
 WE_PERFORM_get_claim_from_imperial_court_ACTION_HEADER: "$MESSENGER$"
 WE_PERFORM_get_claim_from_imperial_court_ACTION_TITLE: "Đã được phê duyệt mở rộng!"
@@ -11849,7 +11849,7 @@ ROYAL_MARRIAGE_DECLINE_MAP: "Hôn lễ hoàng gia bị bác bỏ"
 ROYAL_MARRIAGE_ACCEPTED_SETUP: "Khi chúng ta bước vào [royal_marriage|e]."
 ROYAL_MARRIAGE_ACCEPTED_HEADER: "$MESSENGER$"
 ROYAL_MARRIAGE_ACCEPTED_TITLE: "Hôn nhân hoàng gia"
-ROYAL_MARRIAGE_ACCEPTED_EFFECTS: "Lời cầu hôn của chúng tôi với [marry|e] $FIRST$ cùng $SECOND$ đã được $OTHER$ chấp nhận. Giờ họ đã kết hôn hợp pháp, và hy vọng điều này sẽ mang lại lợi ích to lớn cho cả hai [nations|e] của chúng tôi. Chúng tôi đã nhận được $PRESTIGE$"
+ROYAL_MARRIAGE_ACCEPTED_EFFECTS: "Lời cầu hôn của chúng tôi với [marry|e] $FIRST$ cùng $SECOND$ đã được $OTHER$ chấp nhận. Giờ họ đã kết hôn hợp pháp, và hy vọng điều này sẽ mang lại lợi ích to lớn cho cả hai [nations|e] của chúng tôi. Chúng tôi đã nhận được $PRESTIGE$$CONVERSION$"
 ROYAL_MARRIAGE_ACCEPTED_LOG: "$OTHER$ đã chấp nhận đề xuất của chúng tôi tới [marry|e] $FIRST$ với $SECOND$"
 ROYAL_MARRIAGE_ACCEPTED_BTN1: "Được rồi"
 ROYAL_MARRIAGE_ACCEPTED_BTN2: "Được rồi"
@@ -11859,7 +11859,7 @@ ROYAL_MARRIAGE_ACCEPTED_MAP: "Hôn lễ hoàng gia được chấp thuận"
 ROYAL_MARRIAGE_ACCEPTED_OTHER_SETUP: "Khi hai người khác [nations|e] sắp xếp một đề xuất [royal_marriage|e]."
 ROYAL_MARRIAGE_ACCEPTED_OTHER_HEADER: "$MESSENGER$"
 ROYAL_MARRIAGE_ACCEPTED_OTHER_TITLE: "Hôn nhân hoàng gia"
-ROYAL_MARRIAGE_ACCEPTED_OTHER_EFFECTS: "Chúng tôi được $RECIPIENT$ cho biết rằng họ đã sắp xếp một [royal_marriage|e] với $ACTOR$. $FIRST$ và $SECOND$ hiện đã kết hôn."
+ROYAL_MARRIAGE_ACCEPTED_OTHER_EFFECTS: "Chúng tôi được $RECIPIENT$ cho biết rằng họ đã sắp xếp một [royal_marriage|e] với $ACTOR$. $FIRST$ và $SECOND$ hiện đã kết hôn.$CONVERSION$"
 ROYAL_MARRIAGE_ACCEPTED_OTHER_LOG: "Một [royal_marriage|e] được sắp xếp giữa $FIRST$ từ $ACTOR$ với $SECOND$ từ $RECIPIENT$"
 ROYAL_MARRIAGE_ACCEPTED_OTHER_BTN1: "Được rồi"
 ROYAL_MARRIAGE_ACCEPTED_OTHER_BTN2: "Được rồi"
@@ -11903,7 +11903,7 @@ CANCEL_INFILTRATEADMINME_MAP: "Cuộc xâm nhập bị hủy bỏ"
 CANCEL_INFILTRATEADMINTHEM_SETUP: "Khi một [country|e] khác ngừng xâm nhập vào chính quyền của chúng ta."
 CANCEL_INFILTRATEADMINTHEM_HEADER: "$MESSENGER$"
 CANCEL_INFILTRATEADMINTHEM_TITLE: "Phát hiện kẻ xâm nhập"
-CANCEL_INFILTRATEADMINTHEM_DESC: "$MONARCHTITLE$, một số quản trị viên của chúng tôi đã bỏ trốn khỏi [country|e] sau khi chúng tôi phát hiện ra rằng họ đã rò rỉ thông tin cho bọn khốn ở "$WHO$."
+CANCEL_INFILTRATEADMINTHEM_DESC: "$MONARCHTITLE$, một số quản trị viên của chúng tôi đã bỏ trốn khỏi [country|e] sau khi chúng tôi phát hiện ra rằng họ đã rò rỉ thông tin cho bọn khốn ở $WHO$"
 CANCEL_INFILTRATEADMINTHEM_FLAVOR: "Họ sẽ không còn được tiếp cận với các bí mật quốc gia của chúng ta nữa."
 CANCEL_INFILTRATEADMINTHEM_LOG: "$WHO$ đã ngừng xâm nhập vào chính quyền của chúng tôi."
 CANCEL_INFILTRATEADMINTHEM_BTN1: "ĐƯỢC RỒI"
@@ -12032,22 +12032,22 @@ LOSE_HEGEMON_THEM_BTN3: "$common_string_go_to$"
 LOSE_HEGEMON_THEM_MAP: "$HEGEMONY$ Bị mất"
 #
 BATTLE_UNIT_TYPE_STATS_TT: "[BattleUnitStats.GetCategory.GetName]"
-BATTLE_UNIT_TYPE_STATS_TT_TOAL_UNITS: "#T Chiến đấu [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Tổng số [BattleUnitStats.GetCategory.GetName] bên này trong trận chiến."
-BATTLE_UNIT_TYPE_STATS_TT_TOAL_UNITS_GENERIC: "#T Các đơn vị bắt đầu #! Tổng số đơn vị ở phía bên này của trận chiến."
-BATTLE_UNIT_TYPE_STATS_TT_LOSSES: "#T Bị mất [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Tổng số tổn thất của [BattleUnitStats.GetCategory.GetName] trong trận chiến."
-BATTLE_UNIT_TYPE_STATS_TT_LOSSES_GENERIC: "#T Số đơn vị bị mất #! Tổng số đơn vị bị mất trong trận chiến."
-BATTLE_UNIT_TYPE_STATS_TT_CAPTURED: "#T Bị bắt [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Tổng số [BattleUnitStats.GetCategory.GetName] bị bắt trong trận chiến."
-BATTLE_UNIT_TYPE_STATS_TT_CAPTURED_GENERIC: "#T Các đơn vị bị bắt #! Tổng số đơn vị bị bắt trong trận chiến."
-BATTLE_UNIT_TYPE_STATS_TT_REMAINING_UNITS: "#T Còn lại [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Những người sống sót [BattleUnitStats.GetCategory.GetName]."
-BATTLE_UNIT_TYPE_STATS_TT_REMAINING_UNITS_GENERIC: "#T Các đơn vị còn lại #! Tổng số đơn vị sống sót sau trận chiến."
-BATTLE_COUNTRY_STATS_TT_WAR_EXHAUSTION: "#T Kiệt sức chiến tranh nhận được #! Lượng [war_exhaustion|E] mà [BattleParticipant.GetCountry.GetName] nhận được từ trận chiến này."
-BATTLE_COUNTRY_STATS_TT_ARMY_TRADITION: "#T Truyền thống quân đội đạt được #! Số lượng [army_tradition|E] mà [BattleParticipant.GetCountry.GetName] đạt được từ trận chiến này."
-BATTLE_COUNTRY_STATS_TT_NAVY_TRADITION: "#T Truyền thống Hải quân đạt được #! Số lượng [navy_tradition|E] mà [BattleParticipant.GetCountry.GetName] đạt được từ trận chiến này."
-BATTLE_COUNTRY_STATS_TT_PRESTIGE: "#T Uy tín đạt được #! Số lượng [prestige|E] mà [BattleParticipant.GetCountry.GetName] đạt được từ trận chiến này."
-BATTLE_COUNTRY_STATS_TT_EXPERIENCE: "#T Kinh nghiệm thu được #! Lượng [experience|E] mà [BattleParticipant.GetCountry.GetName] nhận được từ trận chiến này."
+BATTLE_UNIT_TYPE_STATS_TT_TOAL_UNITS: "#T Chiến đấu [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Tổng số [BattleUnitStats.GetCategory.GetName] bên này trong trận chiến.\n"
+BATTLE_UNIT_TYPE_STATS_TT_TOAL_UNITS_GENERIC: "#T Các đơn vị bắt đầu #! Tổng số đơn vị ở phía bên này của trận chiến.\n"
+BATTLE_UNIT_TYPE_STATS_TT_LOSSES: "#T Bị mất [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Tổng số tổn thất của [BattleUnitStats.GetCategory.GetName] trong trận chiến.\n"
+BATTLE_UNIT_TYPE_STATS_TT_LOSSES_GENERIC: "#T Số đơn vị bị mất #! Tổng số đơn vị bị mất trong trận chiến.\n"
+BATTLE_UNIT_TYPE_STATS_TT_CAPTURED: "#T Bị bắt [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Tổng số [BattleUnitStats.GetCategory.GetName] bị bắt trong trận chiến.\n"
+BATTLE_UNIT_TYPE_STATS_TT_CAPTURED_GENERIC: "#T Các đơn vị bị bắt #! Tổng số đơn vị bị bắt trong trận chiến.\n"
+BATTLE_UNIT_TYPE_STATS_TT_REMAINING_UNITS: "#T Còn lại [BattleUnitStats.GetCategory.GetNameWithNoTooltip] #! Những người sống sót [BattleUnitStats.GetCategory.GetName].\n"
+BATTLE_UNIT_TYPE_STATS_TT_REMAINING_UNITS_GENERIC: "#T Các đơn vị còn lại #! Tổng số đơn vị sống sót sau trận chiến.\n"
+BATTLE_COUNTRY_STATS_TT_WAR_EXHAUSTION: "#T Kiệt sức chiến tranh nhận được #! Lượng [war_exhaustion|E] mà [BattleParticipant.GetCountry.GetName] nhận được từ trận chiến này.\n"
+BATTLE_COUNTRY_STATS_TT_ARMY_TRADITION: "#T Truyền thống quân đội đạt được #! Số lượng [army_tradition|E] mà [BattleParticipant.GetCountry.GetName] đạt được từ trận chiến này.\n"
+BATTLE_COUNTRY_STATS_TT_NAVY_TRADITION: "#T Truyền thống Hải quân đạt được #! Số lượng [navy_tradition|E] mà [BattleParticipant.GetCountry.GetName] đạt được từ trận chiến này.\n"
+BATTLE_COUNTRY_STATS_TT_PRESTIGE: "#T Uy tín đạt được #! Số lượng [prestige|E] mà [BattleParticipant.GetCountry.GetName] đạt được từ trận chiến này.\n"
+BATTLE_COUNTRY_STATS_TT_EXPERIENCE: "#T Kinh nghiệm thu được #! Lượng [experience|E] mà [BattleParticipant.GetCountry.GetName] nhận được từ trận chiến này.\n"
 BATTLE_TT_CONCEPT_EXPERIENCE: "[experience|e]"
 BATTLE_TT_CONCEPT_NAVY_EXPERIENCE: "[navy_experience|e]"
-BATTLE_COUNTRY_LOSES: "#T Thay đổi tổng thể #! Tổng số đơn vị tăng hoặc giảm."
+BATTLE_COUNTRY_LOSES: "#T Thay đổi tổng thể #! Tổng số đơn vị tăng hoặc giảm.\n"
 BATTLE_RESULT_WON: "Chúng ta đã chiến thắng!"
 BATTLE_RESULT_LOST: "Chúng ta đã thất bại!"
 BATTLE_RESULT_OTHER: "[BattleResultMessage.GetBattleResult.GetWinner.GetMainParticipant.GetLongNameWithFlag] đã chiến thắng!"
@@ -12058,7 +12058,7 @@ ACCEPT_ECONOMIC_SUPPORT_US_SETUP: "Khi chúng ta trao [economic_support|e] cho n
 ACCEPT_ECONOMIC_SUPPORT_US_HEADER: "Người đưa tin từ $RECIPIENT$"
 ACCEPT_ECONOMIC_SUPPORT_US_TITLE: "[economic_support|e] Đã cho"
 ACCEPT_ECONOMIC_SUPPORT_US_EFFECTS: "$MONARCHTITLE$, $RECIPIENT$ vô cùng biết ơn lời hứa của chúng tôi về việc trợ cấp cho họ $AMOUNT$ mỗi tháng!"
-ACCEPT_ECONOMIC_SUPPORT_US_FLAVOR: "Khi chúng ta giàu có và hùng mạnh như chúng ta, đôi khi việc hỗ trợ các quốc gia yếu hơn sẽ có lợi cho chính chúng ta."
+ACCEPT_ECONOMIC_SUPPORT_US_FLAVOR: "Khi chúng ta giàu có và hùng mạnh như chúng ta, đôi khi việc hỗ trợ các quốc gia yếu hơn sẽ có lợi cho chính chúng ta.[country|e]"
 ACCEPT_ECONOMIC_SUPPORT_US_LOG: "Hiện tại chúng tôi đang tặng [economic_support|e] cho $RECIPIENT$ cùng với $AMOUNT$ hàng tháng."
 ACCEPT_ECONOMIC_SUPPORT_US_BTN1: "ĐƯỢC RỒI"
 ACCEPT_ECONOMIC_SUPPORT_US_BTN2: "ĐƯỢC RỒI"
@@ -12214,7 +12214,7 @@ DECLINE_SCRIPT_DIPLOMACY_REQUEST_ON_PLAYER_MAP: ""
 DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_SETUP: "Khi một bên khác [country|e] từ chối yêu cầu ngoại giao của bên thứ ba."
 DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_HEADER: "$MESSENGER$"
 DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_TITLE: "Thất bại ngoại giao"
-DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_EFFECTS: "Tin đồn cho rằng $RECIPIENT$ đã từ chối yêu cầu do $ACTOR$ đề xuất."
+DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_EFFECTS: "Tin đồn cho rằng $RECIPIENT$ đã từ chối yêu cầu do $ACTOR$ đề xuất.$NAME$"
 DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_LOG: "$ACTION_NAME$ yêu cầu bị $ACTOR$ từ chối."
 DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_BTN1: "ĐƯỢC RỒI"
 DECLINE_SCRIPT_DIPLOMACY_REQUEST_OTHER_BTN2: "ĐƯỢC RỒI"
@@ -12269,7 +12269,7 @@ OTHER_HIRE_OUR_MERCENARY_SETUP: "Khi một [country|e] khác thuê một [mercen
 OTHER_HIRE_OUR_MERCENARY_HEADER: "$MESSENGER$"
 OTHER_HIRE_OUR_MERCENARY_TITLE: "Lính đánh thuê được thuê"
 OTHER_HIRE_OUR_MERCENARY_EFFECTS: "$MONARCHTITLE$, $CUSTOMER$ đã quyết định tuyển dụng $MERCENARY$ của chúng tôi trong thời gian $MONTHS$ tháng."
-OTHER_HIRE_OUR_MERCENARY_FLAVOR: "Điều này sẽ mang lại cho chúng ta thu nhập $GOLD$[gold_i] mỗi tháng."
+OTHER_HIRE_OUR_MERCENARY_FLAVOR: "Điều này sẽ mang lại cho chúng ta thu nhập $GOLD$[gold_i] mỗi tháng.[gold_i]$MONTHLY_GOLD$$MONTHS$"
 OTHER_HIRE_OUR_MERCENARY_LOG: "$CUSTOMER$ tuyển dụng $MERCENARY$ từ chúng tôi."
 OTHER_HIRE_OUR_MERCENARY_BTN1: "ĐƯỢC RỒI"
 OTHER_HIRE_OUR_MERCENARY_BTN2: "ĐƯỢC RỒI"
@@ -12279,7 +12279,7 @@ OTHER_HIRE_OUR_MERCENARY_MAP: ""
 WE_HIRE_MERCENARY_LEADER_ARMY_SETUP: "Khi chúng ta thuê một [mercenary|e] người lãnh đạo để tập hợp một [army|e]."
 WE_HIRE_MERCENARY_LEADER_ARMY_HEADER: "$MESSENGER$"
 WE_HIRE_MERCENARY_LEADER_ARMY_TITLE: "Thủ lĩnh lính đánh thuê được thuê"
-WE_HIRE_MERCENARY_LEADER_ARMY_EFFECTS: "$MONARCHTITLE$, chúng tôi đã quyết định thuê $MERCENARY_LEADER$ để gây quỹ cho [army|e] chúng tôi trong $MONTHS$ tháng."
+WE_HIRE_MERCENARY_LEADER_ARMY_EFFECTS: ", chúng tôi đã quyết định thuê  để gây quỹ cho  chúng tôi trong  tháng.$TROOPS$"
 WE_HIRE_MERCENARY_LEADER_ARMY_FLAVOR: "Rõ ràng là chúng ta đủ khả năng chi trả!"
 WE_HIRE_MERCENARY_LEADER_ARMY_LOG: "Chúng tôi đã thuê $MERCENARY_LEADER$ trong $MONTHS$ tháng."
 WE_HIRE_MERCENARY_LEADER_ARMY_BTN1: "ĐƯỢC RỒI"
@@ -12290,7 +12290,7 @@ WE_HIRE_MERCENARY_LEADER_ARMY_MAP: ""
 WE_HIRE_MERCENARY_LEADER_NAVY_SETUP: "Khi chúng ta thuê một [mercenary|e] người lãnh đạo để tập hợp một [navy|e]."
 WE_HIRE_MERCENARY_LEADER_NAVY_HEADER: "$MESSENGER$"
 WE_HIRE_MERCENARY_LEADER_NAVY_TITLE: "Thủ lĩnh lính đánh thuê được thuê"
-WE_HIRE_MERCENARY_LEADER_NAVY_EFFECTS: "$MONARCHTITLE$, chúng tôi đã quyết định thuê $MERCENARY_LEADER$ để gây quỹ [navy|e] cho chúng tôi trong $MONTHS$ tháng."
+WE_HIRE_MERCENARY_LEADER_NAVY_EFFECTS: ", chúng tôi đã quyết định thuê  để gây quỹ  cho chúng tôi trong  tháng.$TROOPS$"
 WE_HIRE_MERCENARY_LEADER_NAVY_FLAVOR: "Rõ ràng là chúng ta đủ khả năng chi trả!"
 WE_HIRE_MERCENARY_LEADER_NAVY_LOG: "Chúng tôi đã thuê $MERCENARY_LEADER$ trong $MONTHS$ tháng."
 WE_HIRE_MERCENARY_LEADER_NAVY_BTN1: "ĐƯỢC RỒI"
@@ -12523,7 +12523,7 @@ INDEP_WAR_HELP: "Họ đang được hỗ trợ bởi $LIST$."
 INDEPENDANCE_SETUP: "Khi có một cuộc nổi loạn ở [country|e] của chúng ta."
 INDEPENDANCE_HEADER: "Người đưa tin từ"
 INDEPENDANCE_TITLE: "$ACTOR$"
-INDEPENDANCE_DESC: "Có vẻ như $REBEL$ đã tuyên bố [country|E], và giờ họ đang bắt đầu một [war|e] cuộc độc lập chống lại chúng ta!"
+INDEPENDANCE_DESC: "Có vẻ như $REBEL$ đã tuyên bố [country|E], và giờ họ đang bắt đầu một [war|e] cuộc độc lập chống lại chúng ta![levies|e]$LOSSES$"
 INDEPENDANCE_EFFECTS: "$HELPED$"
 INDEPENDANCE_LOG: "$ACTOR$ tuyên bố nổi dậy!"
 INDEPENDANCE_BTN1: "ĐƯỢC RỒI"
@@ -13037,7 +13037,7 @@ WE_PLACE_PRIVATEERS_SETUP: "Khi chúng ta thuê lính đánh thuê tư nhân."
 WE_PLACE_PRIVATEERS_HEADER: "$MESSENGER$"
 WE_PLACE_PRIVATEERS_TITLE: "Giấy phép cướp biển!"
 WE_PLACE_PRIVATEERS_DESC: "Chúng tôi đã quyết định cấp giấy phép hoạt động cho bất kỳ ai sẵn sàng gây hại đến lợi ích [maritime|e] ở $AREA$. Tất nhiên những [privateers|e] này sẽ không gây rối với bạn bè của chúng tôi, nhưng tất cả các thương nhân từ tất cả các [countries|e] khác đều là mục tiêu."
-WE_PLACE_PRIVATEERS_EFFECTS: "$AFFECTED$ đã thay đổi quan điểm của họ về chúng ta bởi $OPINION$"
+WE_PLACE_PRIVATEERS_EFFECTS: "$AFFECTED$ đã thay đổi quan điểm của họ về chúng ta bởi "
 WE_PLACE_PRIVATEERS_LOG: "Chúng tôi đã thuê [privateers|e] ở $AREA$."
 WE_PLACE_PRIVATEERS_BTN1: "ĐƯỢC RỒI"
 WE_PLACE_PRIVATEERS_BTN2: "ĐƯỢC RỒI"
@@ -13286,7 +13286,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_monarchy_to_republic_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_monarchy_to_republic_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_monarchy_to_republic_ACTION_MAP: ""
- 
+
  PERFORM_monarchy_to_theocracy_ACTION_SETUP: "Khi [country|e] chuyển đổi từ [ShowGovernmentTypeName('monarchy')] sang [ShowGovernmentTypeName('theocracy')]"
  PERFORM_monarchy_to_theocracy_ACTION_HEADER: "$MESSENGER$"
  PERFORM_monarchy_to_theocracy_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã cải cách [ShowGovernmentTypeName('monarchy')] của họ thành một [ShowGovernmentTypeName('theocracy')]"
@@ -13296,7 +13296,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_monarchy_to_theocracy_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_monarchy_to_theocracy_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_monarchy_to_theocracy_ACTION_MAP: ""
- 
+
  PERFORM_theocracy_to_monarchy_ACTION_SETUP: "Khi [country|e] chuyển đổi từ [ShowGovernmentTypeName('theocracy')] sang [ShowGovernmentTypeName('monarchy')]"
  PERFORM_theocracy_to_monarchy_ACTION_HEADER: "$MESSENGER$"
  PERFORM_theocracy_to_monarchy_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã cải cách [ShowGovernmentTypeName('theocracy')] của họ thành một [ShowGovernmentTypeName('monarchy')]"
@@ -13306,7 +13306,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_theocracy_to_monarchy_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_theocracy_to_monarchy_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_theocracy_to_monarchy_ACTION_MAP: ""
- 
+
  PERFORM_theocracy_to_republic_ACTION_SETUP: "Khi [country|e] chuyển đổi từ [ShowGovernmentTypeName('theocracy')] sang [ShowGovernmentTypeName('republic')]"
  PERFORM_theocracy_to_republic_ACTION_HEADER: "$MESSENGER$"
  PERFORM_theocracy_to_republic_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã cải cách [ShowGovernmentTypeName('theocracy')] của họ thành một [ShowGovernmentTypeName('republic')]"
@@ -13316,7 +13316,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_theocracy_to_republic_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_theocracy_to_republic_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_theocracy_to_republic_ACTION_MAP: ""
- 
+
  PERFORM_republic_to_monarchy_ACTION_SETUP: "Khi [country|e] chuyển đổi từ [ShowGovernmentTypeName('republic')] sang [ShowGovernmentTypeName('monarchy')]"
  PERFORM_republic_to_monarchy_ACTION_HEADER: "$MESSENGER$"
  PERFORM_republic_to_monarchy_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã cải cách [ShowGovernmentTypeName('republic')] của họ thành một [ShowGovernmentTypeName('monarchy')]"
@@ -13326,7 +13326,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_republic_to_monarchy_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_republic_to_monarchy_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_republic_to_monarchy_ACTION_MAP: ""
- 
+
  PERFORM_gov_action_republic_to_theocracy_ACTION_SETUP: "Khi [country|e] chuyển đổi từ [ShowGovernmentTypeName('republic')] sang [ShowGovernmentTypeName('theocracy')]"
  PERFORM_gov_action_republic_to_theocracy_ACTION_HEADER: "$MESSENGER$"
  PERFORM_gov_action_republic_to_theocracy_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã cải cách [ShowGovernmentTypeName('republic')] của họ thành một [ShowGovernmentTypeName('theocracy')]"
@@ -13336,7 +13336,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_gov_action_republic_to_theocracy_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_gov_action_republic_to_theocracy_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_gov_action_republic_to_theocracy_ACTION_MAP: ""
- 
+
  PERFORM_tribal_to_monarchy_ACTION_SETUP: "Khi [country|e] chuyển đổi từ [ShowGovernmentTypeName('tribe')] sang [ShowGovernmentTypeName('monarchy')]"
  PERFORM_tribal_to_monarchy_ACTION_HEADER: "$MESSENGER$"
  PERFORM_tribal_to_monarchy_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã cải cách [ShowGovernmentTypeName('tribe')] của họ thành một [ShowGovernmentTypeName('monarchy')]"
@@ -13367,7 +13367,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_cd_purge_cabinet_member_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_cd_purge_cabinet_member_ACTION_MAP: ""
 
- PERFORM_add_bureaucracy_action_ACTION_SETUP: "Khi chúng ta tích hợp [target_bureaucracy.GetName] vào bộ máy nhà nước."
+ PERFORM_add_bureaucracy_action_ACTION_SETUP: "Khi chúng ta tích hợp  vào bộ máy nhà nước.[bureaucracy|e]"
  PERFORM_add_bureaucracy_action_ACTION_HEADER: "$MESSENGER$"
  PERFORM_add_bureaucracy_action_ACTION_TITLE: "[target_bureaucracy.GetName] Đã tích hợp!"
  PERFORM_add_bureaucracy_action_ACTION_EFFECTS: "[target_bureaucracy.GetName] đã được tích hợp vào cấu trúc hành chính của nhà nước."
@@ -13378,7 +13378,7 @@ EDUCATION_CHANGED_MAP: ""
  PERFORM_add_bureaucracy_action_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_add_bureaucracy_action_ACTION_MAP: ""
 
- PERFORM_remove_bureaucracy_action_ACTION_SETUP: "Khi chúng ta tháo dỡ [target_bureaucracy.GetName] khỏi bộ máy nhà nước."
+ PERFORM_remove_bureaucracy_action_ACTION_SETUP: "Khi chúng ta tháo dỡ  khỏi bộ máy nhà nước.[bureaucracy|e]"
  PERFORM_remove_bureaucracy_action_ACTION_HEADER: "$MESSENGER$"
  PERFORM_remove_bureaucracy_action_ACTION_TITLE: "$TARGET_BUREAUCRACY_NAME$ Đã tháo dỡ!"
  PERFORM_remove_bureaucracy_action_ACTION_EFFECTS: "$TARGET_BUREAUCRACY_NAME$ đã bị loại bỏ khỏi cơ cấu hành chính của tiểu bang."

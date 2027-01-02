@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ikko_ikki.1.title: "$ikko_ikki$ Khởi nghĩa!"
  ikko_ikki.1.desc: "Sự bất mãn với cuộc chiến tranh triền miên đã khiến một nhóm nông dân, nhà sư và tiểu chủ đất, theo giáo phái [target_io.GetName] của [ShowReligionGroupName('buddhist')], công khai lên tiếng và chống lại sự cai trị của [target_character.GetName]. Nếu chúng ta không hành động kiên quyết và nhanh chóng trấn áp nhóm người ô hợp này, tình trạng bất ổn có thể lan rộng và làm mất ổn định đất đai của chúng ta hơn nữa."
  ikko_ikki.1.a: "Đặt chúng vào đúng vị trí!"
@@ -8,7 +8,7 @@
  ikko_ikki.2.desc: "Vấn đề ngày càng gia tăng giữa nước láng giềng [target_country.GetFlavorRank] của chúng ta với $ikko_ikki$ đã lên đến đỉnh điểm và dẫn đến các cuộc đối đầu quân sự. Sự tàn bạo của cuộc chiến đã khiến những người sống sót của giáo phái Nhất Tâm tràn vào [ROOT.GetCountry.GetFlavorRank] của chúng ta, và những nhóm nông dân, nhà sư và tiểu chủ này đã tăng cường lực lượng bằng cách thu hút thêm tín đồ từ chính người dân của chúng ta. Chắc chắn họ sẽ chỉ gây ra thêm nhiều rắc rối cho chúng ta nếu chúng ta không hành động nhanh chóng và dứt khoát."
  ikko_ikki.2.a: "$ikko_ikki.1.a$"
  ikko_ikki.2.b: "$ikko_ikki.1.b$"
- 
+
  ikko_ikki.3.title: "[target_io.GetNameWithNoTooltip]"
  ikko_ikki.3.desc: "Trong thời điểm hỗn loạn này, ngày càng nhiều người tìm đến tôn giáo để được hướng dẫn và an toàn. [ShowReligionGroupName('buddhist')] đã thấm nhuần xã hội chúng ta từ lâu, nhưng gần đây số lượng tín đồ đang tăng nhanh và nhiều [ShowReligionGroupAdjectiveWithNoTooltip('buddhist')] truyền thống cũng đang len lỏi vào cuộc sống hàng ngày của [ROOT.GetCountry.GetAdjective] người dân.\n\n Một trong những truyền thống mới này là của [target_io.GetName], một nhánh của [ShowPolicyName('pure_land_school_policy')] xuất phát từ những lời dạy của [ShowPolicyName('tiantai_policy')]. Lời hứa rõ ràng về sự cứu rỗi và khả năng thăng tiến xã hội trong số những người theo đạo đang thu hút rất nhiều người, và khắp [ROOT.GetCountry.GetFlavorRank] đất nước chúng ta, thông điệp của nó đang lan rộng, với việc mọi người tự tổ chức thành các nhóm gọi là $ikko_ikki$."
  ikko_ikki.3.a: "Tinh thần nhiệt huyết này thật đáng khích lệ! Chúng ta hãy ủng hộ phong trào này."

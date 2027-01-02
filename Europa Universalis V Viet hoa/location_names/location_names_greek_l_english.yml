@@ -9,7 +9,7 @@
  ahlat.greek_language: "Katála"
  ahtopol.greek_language: "Agathoúpolis"
  ajdabiya.greek_language: "Keratophylī́" #Corniclanum is the latin name of the place which translates to Horn tribe i hellenized it a bit
- akcasehir.greek_language: "Dióspolis" 
+ akcasehir.greek_language: "Dióspolis"
  akdagmadeni.greek_language: "Argyríōn"
  akhisar.greek_language: "Thyáteira"
  akhmim.greek_language: "Panópolis"
@@ -24,7 +24,7 @@
  aleppo.greek_language: "Béroia Syrías"
  alexandria.greek_language: "Alexándreia" # kat' Aígypton
  altamura.greek_language: "Altilía"
- altinekin.greek_language: "Kóngoustos" 
+ altinekin.greek_language: "Kóngoustos"
  altintas.greek_language: "Sóa"
  amadiya.greek_language: "Aménti"
  amasra.greek_language: "Ámastris"
@@ -72,7 +72,7 @@
  baliseyh.greek_language: "Lassóra"
  ballsh.greek_language: "Býllis"
  balya.greek_language: "Argýreia"
- banaz.greek_language: "Panásion" 
+ banaz.greek_language: "Panásion"
  bandirma.greek_language: "Banderma"
  baniyas.greek_language: "Balanéai"
  bansko.greek_lguage: "Bánsko"
@@ -134,7 +134,7 @@
  butrint.greek_language: "Bouthrōtón"
  buzet.greek_language: "Piquentum" #latin/roman name
  cairo.greek_language: "Helioúpolis"
- can.greek_language: "Palaiskepsis" 
+ can.greek_language: "Palaiskepsis"
  canakkale.greek_language: "Abydos"
  candir.greek_language: "Ébaissa"
  candir_cil.greek_language: "Papiríon"
@@ -145,8 +145,8 @@
  catak.greek_language: "Satáks"
  catalca.greek_language: "Métrai"
  catanzaro.greek_language: "Skyllī́tion"
- caxud.greek_language: "Augoústa" 
- celje.greek_language: "Kéleia" 
+ caxud.greek_language: "Augoústa"
+ celje.greek_language: "Kéleia"
  celtik.greek_language: "Tolastochṓra"
  cemisgezek.greek_language: "Tzimiskés"
  cerkes.greek_language: "Antonioúpolis"
@@ -185,7 +185,7 @@
  develi.greek_language: "Kýzistra"
  devol.greek_language: "Deábolis"
  devrekani.greek_language: "Debletháni"
- dina.greek_language: "Boukephála" 
+ dina.greek_language: "Boukephála"
  dinar.greek_language: "Apámeia"
  dinek_keskin.greek_language: "Sarmalía"
  divigri.greek_language: "Sarmalía"
@@ -205,7 +205,7 @@
  edremit.greek_language: "Adramýttion"
  egin.greek_language: "Bereísso"
  egridir.greek_language: "Akrōtī́ri"
- eksil.greek_language: "Sábatra" 
+ eksil.greek_language: "Sábatra"
  el_arish.greek_language: "Rhinokóroura"
  el_bahnasa.greek_language: "Oxýrrhynchos"
  el_balyana.greek_language: "Polýbios"
@@ -218,14 +218,14 @@
  el_tor.greek_language: "Rhaithoú"
  elbasan.greek_language: "Skámpis"
  elbistan.greek_language: "Plastentía"
- elmali.greek_language: "Akarassós" 
- emet.greek_language: "Tiberioúpolis" 
+ elmali.greek_language: "Akarassós"
+ emet.greek_language: "Tiberioúpolis"
  emirdag.greek_language: "Amórion"
  enez.greek_language: "Aínos"
- enguzud.greek_language: "Lýkandos" 
+ enguzud.greek_language: "Lýkandos"
  enisala.greek_language: "Halmyrís"
  ercis.greek_language: "Árzes"
- eregli.greek_language: "Herákleia Pontikī́" 
+ eregli.greek_language: "Herákleia Pontikī́"
  eregli_kar.greek_language: "Herákleia Kybístra"
  ermenek.greek_language: "Germanikópolis"
  erzincan.greek_language: "Kelezīnī́"
@@ -261,11 +261,11 @@
  glamoc.greek_language: "Salbium" #roman/latin
  gokabat.greek_language: "Ídyma"
  goksun.greek_language: "Koukousós"
- golhisar.greek_language: "Kíbyra" 
+ golhisar.greek_language: "Kíbyra"
  gonen.greek_language: "Ártemis Thermaía"
  gordes.greek_language: "Górdos"
  gorele.greek_language: "Kóralla"
- gorizia.greek_language: "Gkorítsia" #hellenized 
+ gorizia.greek_language: "Gkorítsia" #hellenized
  goynuk.greek_language: "Koinon Gallikanon"
  gradina.greek_language: "Alata" #seems like a greek locations near the area
  gradiski_brod.greek_language: "Serbitium" #roman/latin
@@ -274,7 +274,7 @@
  gumus.greek_language: "Diákopa"
  gumushane.greek_language: "Tzántzakon"
  gurun.greek_language: "Gábraina"
- guzelhisar.greek_language: "Trálleis" 
+ guzelhisar.greek_language: "Trálleis"
  hacibektas.greek_language: "Salánda"
  hafik.greek_language: "Kámisa"
  hakkari.greek_language: "Xekári"
@@ -295,7 +295,7 @@
  huseyinabad.greek_language: "Mithridátion"
  huwwarin.greek_language: "Euaria"
  idlib.greek_language: "Seremyn" #couldn't find any more info than this name could be wrong about it
- ilgin.greek_language: "Tyraíon" 
+ ilgin.greek_language: "Tyraíon"
  ilic.greek_language: "Análiba"
  ilirska_bistrica.greek_language: "Mpistríka Illyrías"
  ilok.greek_language: "Kókkio" # Cuccium
@@ -305,14 +305,14 @@
  insuyu.greek_language: "Pillitokómi"
  irbid.greek_language: "Árbīla"
  isaccea.greek_language: "Nobiodunum" #roman/latin
- isernia.greek_language: "Aisernía" 
+ isernia.greek_language: "Aisernía"
  iskenderun.greek_language: "Alexandrétta"
  iskilip.greek_language: "Asklīpieíon"
  isparta.greek_language: "Báris"
  ispir.greek_language: "Spér"
- istanoz.greek_language: "Ísinda" 
+ istanoz.greek_language: "Ísinda"
  ithriya.greek_language: "Seriana"
- izmit.greek_language: "Nikomī́deia" 
+ izmit.greek_language: "Nikomī́deia"
  iznik.greek_language: "Nikaía"
  jabbul.greek_language: "Gabula"
  jableh.greek_language: "Gábala"
@@ -347,7 +347,7 @@
  kharga.greek_language: "Óasis h Esōtérō"
  kharibta.greek_language: "Archandropolis"
  khujand.greek_language: "Alexandria Eschata"
- khupati.greek_language: "Kíssa" #alt. Chópa 
+ khupati.greek_language: "Kíssa" #alt. Chópa
  kibrus.greek_language: "Kýberī"
  kicevo.greek_language: "Kitsabis"
  kilis.greek_language: "Kiliza" #don't know where to put the accent
@@ -357,11 +357,11 @@
  kizilca.greek_language: "Kokkinothérmai"
  kljuc.greek_language: "Klioúts" #hellenized
  knin.greek_language: "Burnum" #latin/roman
- kocani.greek_language: "Kótsanī" 
+ kocani.greek_language: "Kótsanī"
  kochisar.greek_language: "Parnassós"
  koman.greek_language: "Komani"
  konrapa.greek_language: "Proúsa prós tṓ Yppíṓ" #alt. Prusias, Proúsa Yppíou
- konya.greek_language: "Ikónion" 
+ konya.greek_language: "Ikónion"
  koprivnica.greek_language: "Kopribnítsa" #just hellenized, not official
  kotor.greek_language: "Dekatera" #Ascrivium in latin
  koyulhisar.greek_language: "Nikópolis Armenías"
@@ -397,7 +397,7 @@
  livno.greek_language: "Bariduum" #roman/latin
  ljubljana.greek_language: "Īmona"
  lom.greek_language: "Artánes"
- lovech.greek_language: "Xisária" #possibly roman/latin 
+ lovech.greek_language: "Xisária" #possibly roman/latin
  lucera.greek_language: "Loukería"
  luleburgaz.greek_language: "Arkadioúpolis"
  maan.greek_language: "Ammatha"
@@ -408,7 +408,7 @@
  manavgat.greek_language: "Sídī"
  manbij.greek_language: "Bambýkī"
  manfalut.greek_language: "Balot"
- manfredonia.greek_language: "Sipoús" 
+ manfredonia.greek_language: "Sipoús"
  manisa.greek_language: "Magnīsía"
  mansoura.greek_language: "Phernouphis"
  manyas.greek_language: "Poimánīnon"
@@ -476,7 +476,7 @@
  orvietano.greek_language: "Ouolsínioi"
  oryahovo.greek_language: "Bariana" #latin/roman
  osijek.greek_language: "Mursa"
- otocac.greek_language: "Arupium" #latin/roman 
+ otocac.greek_language: "Arupium" #latin/roman
  ovech.greek_language: "Probat"
  pakrac.greek_language: "Pákrats" #hellenized, not official
  palestrina.greek_language: "Praínestos"
@@ -505,7 +505,7 @@
  polatli.greek_language: "Górdion"
  postojna.greek_language: "Postónia"
  potenza.greek_language: "Potentía"
- pozega.greek_language: "Possega" #latin/roman 
+ pozega.greek_language: "Possega" #latin/roman
  pristina.greek_language: "Ulpiana" #latin/roman
  prizren.greek_language: "Theranda" #latin/roman
  prokuplje.greek_language: "Komplos"
@@ -536,8 +536,8 @@
  rovigo.greek_language: "Adría"
  rovinj.greek_language: "Roubínio"
  ruse.greek_language: "Sexaginta Prista" #latin/roman
- sabanozu.greek_language: "Klóssama" 
- sabina.greek_language: "Nṓmentós" 
+ sabanozu.greek_language: "Klóssama"
+ sabina.greek_language: "Nṓmentós"
  safaga.greek_language: "Philōtéra"
  safed.greek_language: "Sépph"
  safranbolu.greek_language: "Saphrámpolis"
@@ -563,9 +563,9 @@
  sebinkarahisar.greek_language: "Kolṓneia"
  selinti.greek_language: "Selinoús"
  semdinli.greek_language: "Semzinán"
- senj.greek_language: "Athyinites" #don't see an accent, ancient greek 
+ senj.greek_language: "Athyinites" #don't see an accent, ancient greek
  seydisehir.greek_language: "Ámblada"
- seyhli.greek_language: "Dionysiópolis" 
+ seyhli.greek_language: "Dionysiópolis"
  seyitgazi.greek_language: "Nakóleia"
  sharuna.greek_language: "Hippōnon"
  shkoder.greek_language: "Skódra"
@@ -624,7 +624,7 @@
  taranto.greek_language: "Táras"
  tarsus.greek_language: "Antiócheia Kilikías" #alt. Antiócheia Kýdnoy , Tarsós
  tartus.greek_language: "Antiarádos"
- taskopru.greek_language: "Pompīioúpolis" 
+ taskopru.greek_language: "Pompīioúpolis"
  tatvan.greek_language: "Dyzanás"
  tavas.greek_language: "Tauaí"
  tavsanli.greek_language: "Palox"
@@ -667,12 +667,12 @@
  uskudar.greek_language: "Chalkīdóna"
  uzice.greek_language: "Capedunum" #roman/latin
  vallo.greek_language: "Eléa"
- van.greek_language: "Eúa" 
+ van.greek_language: "Eúa"
  varazdin.greek_language: "Bárazntin" #hellenized it, not official
- varna.greek_language: "Pautalía" 
+ varna.greek_language: "Pautalía"
  vaska.greek_language: "Báska" #hellenized, not official
  vasto.greek_language: "Histonium" #roman/latin
- velbuzd.greek_language: "Odīssós" 
+ velbuzd.greek_language: "Odīssós"
  veles.greek_language: "Belesá"
  veliki_preslav.greek_language: "Nikópolis pros ton Ístron"
  velletri.greek_language: "Ouelítrai"
@@ -683,10 +683,10 @@
  vize.greek_language: "Bizýī"
  vrhbosna.greek_language: "Katerá"
  vukovar.greek_language: "Kórnakon"
- warrada.greek_language: "Kerkásōros" 
- yahyali.greek_language: "Rodandos" 
- yalvac.greek_language: "Antiócheia Pisidías" 
- yenicepazari.greek_language: "Genitsá" 
+ warrada.greek_language: "Kerkásōros"
+ yahyali.greek_language: "Rodandos"
+ yalvac.greek_language: "Antiócheia Pisidías"
+ yenicepazari.greek_language: "Genitsá"
  yuksekkum.greek_language: "Kaúnos"
  zadar.greek_language: "Ídassa"
  zagreb.greek_language: "Andautónion"

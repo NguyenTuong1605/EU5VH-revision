@@ -1,20 +1,20 @@
-﻿l_english: 
+﻿l_english:
  religious_influence: "Ảnh hưởng tôn giáo"
  religious_influence_catholic: "Ảnh hưởng của Giáo hoàng"
  religious_influence_hussite: "Sức mạnh của Giáo hội"
  religious_influence_lutheran: "Sức mạnh của Giáo hội"
  religious_influence_anglican: "Sức mạnh của Giáo hội"
  rite_power: "Sức mạnh nghi lễ"
- 
+
  GODS_OF_THE_COUNTRY: "Các vị thần của [Player.GetLongNameWithNoTooltip]"
- 
- 
+
+
  CORE_TENETS_OF: "Nguyên tắc cốt lõi của $NAME$"
- RELIGIOUS_UNITY_EFFECT: "Giá trị trung bình $game_concept_religious_unity$ trong [COUNTRY.GetName] là $VAL|%2Y$, điều này có tác dụng sau:\n\n$EFFECT$"
+ RELIGIOUS_UNITY_EFFECT: "Giá trị trung bình $game_concept_religious_unity$ trong [COUNTRY.GetName] là $VAL|%2Y$, điều này có tác dụng sau:\n\n$EFFECT$[pop|e][control|e][location|e]"
  PROPOSE: "Đề xuất"
  RELIGIONS_CARDINAL: "Các Hồng y hiện tại"
  CARDINAL_NAME: "[CARDINAL.GetLocation.GetNameWithNoTooltip]"
- CARDINAL_DESC: "Ghế: [CARDINAL.GetLocation.GetName]\nQuốc gia: [CARDINAL.GetOwner.GetLongNameWithFlag]\nTín ngưỡng: [CARDINAL.GetReligion.GetName]"
+ CARDINAL_DESC: "Ghế: \nQuốc gia: \nTín ngưỡng: [character|e][CHARACTER.GetNameToFit('(int32)30', '(bool)no')][location|e][CHARACTER.GetLocation.GetName][country|e][CHARACTER.GetCourtCountry.GetLongNameWithFlag][religion|e][CHARACTER.GetReligion.GetName]\n"
  RELIGIOUS_SCHOOL_OPINION: "$OUR_NAME$ tầm nhìn của $NAME$: $OPINION|Y$"
  RELIGIOUS_SCHOOL_OTHER_OPINION: "$NAME$ tầm nhìn của $OUR_NAME$: $OPINION|Y$"
  INVITED_RELIGIOUS_FIGURES: "[religious_figures|e] từ các trường khác"
@@ -48,7 +48,7 @@
  change_liturgical_language_desc: "Thay đổi [country|e] của chúng ta [liturgical_language|e]"
  change_liturgical_language_select_dailect: "Chọn một [dialect|e] mới"
  change_court_language: "Thay đổi ngôn ngữ tòa án"
- change_court_language_desc: "Thay đổi [country|e] của chúng ta [court_language|e]"
+ change_court_language_desc: "Thay đổi [country|e] của chúng ta [court_language|e][common_language][liturgical_language][dominant_dialect|e][market_language|e][capital][accepted_culture|e][court_language][court_language][international_organization_leader|e][overlord|e]$BULLET$$BULLET$$BULLET$$BULLET$$BULLET$$BULLET$$BULLET$$BULLET$$BULLET$\n\n\n\n\n\n\n\n\n\n\n"
  orthodox_synod: "Thượng hội đồng Chính thống giáo"
  orthodox_synod_desc: "Hãy triệu tập Hội đồng Thánh. Đây là cơ quan quyền lực cao nhất trong Giáo hội, và Hội đồng này đề ra các quy tắc và quy định liên quan đến các vấn đề về tổ chức Giáo hội, đức tin và nghi thức phụng vụ."
  periphora: "Periphora"
@@ -67,7 +67,7 @@
  RESOLUTION_EFFECT_INFO: "Nếu đề xuất được thông qua:\n$PASS$\n\nNếu đề xuất không được thông qua:\n$REJECT$\n\n"
  CURIA_EFFECT_INFO: "Nếu đề xuất được Tòa án thông qua:\n$PASS$\n\nNếu không được thông qua:\n$REJECT$\n\n"
  CARDINALS_OF_COUNTRY: "[cardinals] của [Country.GetNameWithNoTooltip]"
- CARDINAL_ENTRY: "$EFFECT_LIST_BULLET$ Hồng y của [LOCATION.GetName|Y] @[LOCATION.GetOwner.GetFlag]!"
+ CARDINAL_ENTRY: "$EFFECT_LIST_BULLET$ Hồng y của [LOCATION.GetName|Y] @![LOCATION.GetOwner.GetFlagIconWithNoTooltip]"
  CARDINALS_BREAKDOWN_TOOLTIP: "#T [Localize('game_concept_cardinals')]#!\nChúng tôi có $NUMBER$ [cardinal|e] chỗ ngồi tại:"
  NO_CARDINALS: "Không có Hồng y!"
  SUPPORTING_CARDINALS_TT: "#T Các Hồng y này ủng hộ đề xuất#!"
@@ -117,7 +117,7 @@
  interdict_effect_tt: "[THIS.GetCountry.GetName] được đặt dưới [ShowModifier('interdict')] trong #Y 15 năm#! hoặc cho đến khi được dỡ bỏ, mang lại các hiệu ứng sau:\n[ShowModifierEffect('interdict')]"
  lift_interdict_effect_tt: "Nâng [ShowModifier('interdict')] lên, loại bỏ các tác động sau khỏi quốc gia:\n[ShowModifierEffect('interdict')]"
 
- call_crusade_tt: "Một [crusade|e] [international_organization|e] sẽ được tạo ra và mọi [ShowReligionAdjective('catholic')] quốc gia tham gia sẽ tự động tuyên chiến với mục tiêu [crusade|e]."
+ call_crusade_tt: "Một  [international_organization|e] sẽ được tạo ra và mọi [ShowReligionAdjective('catholic')] quốc gia tham gia sẽ tự động tuyên chiến với mục tiêu [crusade|e]."
  call_crusade: "Lời kêu gọi Thập tự chinh"
  call_crusade_active: "Chiến dịch chống lại [SCOPE.sCountry('target').GetName]"
  call_crusade_desc: "Đức Thánh Cha một lần nữa kêu gọi các tín hữu cùng nhau chống lại kẻ thù của Chúa Kitô. Chúng ta phải một lần nữa đoàn kết và đổ máu vì Giáo Hội và Tòa Thánh trong cuộc thập tự chinh mới này. Chúa muốn điều đó!"
@@ -241,7 +241,7 @@
  folk_se_asian_group_ADJ: "Tín ngưỡng dân gian Đông Nam Á"
  folk_south_american_group: "Tín ngưỡng dân gian Nam Mỹ"
  folk_south_american_group_ADJ: "Tín ngưỡng dân gian Nam Mỹ"
- 
+
  catholic: "Công giáo"
  catholic_ADJ: "Công giáo"
  lutheran: "Giáo phái Luther"
@@ -518,7 +518,7 @@
  jafari_school: "Ja'farī"
  jafari_school_desc: "Trường phái $jafari_school$ được đặt theo tên của Ja'far al-Ṣādiq, vị Imām thứ sáu, và tập trung vào lý luận độc lập của các chuyên gia Luật Hồi giáo, ưu tiên điều đó hơn là suy luận tương tự khi thiết lập Luật. Trường phái này cũng cho phép hôn nhân tạm thời kéo dài trong một khoảng thời gian đã được xác định trước."
  zaidi_school: "Zaydī"
- zaidi_school_desc: "Còn được gọi là 'Fivers', dòng $zaidi_school$ này được đặt theo tên của Zayd ibn 'Alī, cháu trai của 'Alī, con trai của Muḥammad, và tuân theo những lời dạy của ông như được mô tả trong Majmu' al-Fiqh. $zaidi_school$ Những người theo $zaidi_school$ này nhấn mạnh công lý và trách nhiệm của con người và là hậu duệ của những người đã ủng hộ cuộc nổi dậy ban đầu của Zayd chống lại Caliph Umayyad. $zaidi_school$ Những người này hoàn toàn bác bỏ sự giả dối tôn giáo như được thực hành bởi nhiều [ShowReligionAdjective('shia')] người theo, và nó giống nhất với [ShowReligionName('sunni')]."
+ zaidi_school_desc: "Còn được gọi là 'Fivers', dòng  này được đặt theo tên của Zayd ibn 'Alī, cháu trai của 'Alī, con trai của Muḥammad, và tuân theo những lời dạy của ông như được mô tả trong Majmu' al-Fiqh. $zaidi_school$ Những người theo $zaidi_school$ này nhấn mạnh công lý và trách nhiệm của con người và là hậu duệ của những người đã ủng hộ cuộc nổi dậy ban đầu của Zayd chống lại Caliph Umayyad. $zaidi_school$ Những người này hoàn toàn bác bỏ sự giả dối tôn giáo như được thực hành bởi nhiều [ShowReligionAdjective('shia')] người theo, và nó giống nhất với [ShowReligionName('sunni')]."
  imamiya_school: "Imāmīya"
  imamiya_school_desc: "Còn được gọi là 'Những người theo Mười Hai vị Imam', $imamiya_school$ tin rằng 'Alī, người kế vị Muḥammad, được kế vị bởi mười hai vị Imām bất khả sai lầm được chọn theo sắc lệnh thiêng liêng. Vị Imām cuối cùng, al-Mahdī, được mong đợi sẽ trở lại với tư cách là vị cứu tinh của nhân loại, cuối cùng sẽ thiết lập công lý và hòa bình trên thế giới. Họ chủ yếu tuân theo [ShowReligiousSchoolName('jafari_school')] luật học."
  nizari_school: "Nizārī"
@@ -589,7 +589,7 @@
  institute_flower_wars: "Viện nghiên cứu Chiến tranh Hoa"
  institute_flower_wars_desc: "Vì xã hội chúng ta phụ thuộc vào sự hy sinh, chúng ta cần một cách để có được nhiều sự hy sinh hơn. Bằng cách thiết lập "Chiến tranh Hoa", chúng ta có thể thỏa thuận với các nước láng giềng về các cuộc chiến công bằng và cả hai bên đều có thể hiến tế tù binh để xoa dịu các vị thần của mình."
  legal_reforms: "Cải cách pháp luật"
- legal_reforms_desc: "Mặc dù các thành phố-quốc gia của chúng ta có những quy tắc được mã hóa, nhưng khi xã hội thay đổi, các bộ luật của chúng ta cũng nên thay đổi theo. Chúng ta sẽ bắt đầu một loạt các cải cách trong các bộ luật của mình để thích ứng tốt hơn với những nhu cầu mới."
+ legal_reforms_desc: "Mặc dù các thành phố-quốc gia của chúng ta có những quy tắc được mã hóa, nhưng khi xã hội thay đổi, các bộ luật của chúng ta cũng nên thay đổi theo. Chúng ta sẽ bắt đầu một loạt các cải cách trong các bộ luật của mình để thích ứng tốt hơn với những nhu cầu mới.[ShowCultureName('nahua_culture')]"
  raise_sacrifice_rate: "Tăng tỷ lệ hy sinh"
  raise_sacrifice_rate_desc: "Các vị thần của chúng ta đã hy sinh máu của các ngài vì loài người chúng ta, và chúng ta mang ơn các ngài. Nhưng lượng máu dường như không đủ để thỏa mãn cơn khát của các ngài. Chúng ta sẽ gia tăng tần suất và phạm vi các lễ vật hiến tế để máu của các vị thần được bổ sung nhanh hơn."
  percentage_of_slaves_in_country: "Tỷ lệ phần trăm của [ShowPopTypeName('slaves')] trong [country|e] của chúng tôi"
@@ -782,7 +782,7 @@
  uinal_kayab_tt: "Vào các ngày uinal Kayab và Cumku, mỗi làng đều tổ chức lễ hội riêng để chuẩn bị cho Uayeb, năm ngày đầy tai ương."
  uinal_uayeb_tt: "Trong năm ngày lễ Uayeb, không có hoạt động ăn mừng nào được tổ chức vì bất kỳ hoạt động nào cũng đều được cho là sẽ kết thúc bằng bi kịch."
 
- 
+
  #(Semi) Generic Aspects
  adoptionism: "Chủ nghĩa nhận con nuôi"
  adoptionism_desc: "Niềm tin của chúng tôi cho rằng Chúa Giê-su Ki-tô trở thành Con của Đức Chúa Trời khi Ngài chịu phép báp-têm hoặc khi phục sinh, chứ không phải là đấng thần thánh vĩnh hằng."
@@ -830,7 +830,7 @@
  usury_allowed_desc: "Việc cho vay có thu lãi nhằm làm giàu cho người cho vay hiện nay được cho phép và không còn bị coi là tội lỗi nữa."
  war_sermons: "Bài giảng chiến tranh"
  war_sermons_desc: "Trong thời kỳ xung đột, đức tin giữ vững niềm hy vọng cho nhân dân ta. Giáo hội của vương quốc chúng ta sẽ rao giảng từ Kinh Thánh để giữ vững tinh thần của người dân ngay cả trong những giờ phút đen tối nhất."
- 
+
  #Bogomilism
  five_doors: "Năm Cánh Cửa"
  five_doors_desc: "Một số người trong chúng ta thực hành một kiểu thiền định bao gồm việc đóng tất cả các cửa trong nhà trong khi mở #italic năm cánh cửa#! hay năm giác quan. Chúng tôi sẽ giới thiệu phương pháp này đến khắp mọi nơi."
@@ -915,7 +915,7 @@
 
  invite_foreign_cleric: "Mời giáo sĩ nước ngoài"
  invite_foreign_cleric_desc: "Chúng tôi sẽ được cử một giáo sĩ giàu kinh nghiệm từ nước ngoài đến. Điều này sẽ khiến người dân địa phương của chúng tôi [actor.GetGovernment.GetEstateName('clergy_estate')] tức giận, nhưng chuyên môn của vị giáo sĩ nước ngoài này có thể vô cùng quý giá."
- invite_foreign_cleric_tt: "Một người nước ngoài [actor.GetReligion.GetAdjective] [character|e] thuộc [ShowEstateTypeName('clergy_estate')] với [adm|e] cao, trung bình [dip|e] và thấp [mil|e] sẽ đến [country|e] của chúng ta."
+ invite_foreign_cleric_tt: "Một người nước ngoài  [character|e] thuộc [ShowEstateTypeName('clergy_estate')] với  cao, trung bình  và thấp  sẽ đến [country|e] của chúng ta.[court|e][opinion|e]"
  invite_foreign_cleric_no_countries_tt: "Một [recipient.GetAdjective] [country|e] khác trong [diplomatic_range|e]"
 
 #Catholic Church Laws and Policies
@@ -1056,34 +1056,34 @@
  mama_cocha_desc: "[ShowGodName('mama_cocha')] là nữ thần biển của người dân [ShowRegionName('andes_region')]."
  urpihuachac_god: "Urpihuachac"
  urpihuachac_god_desc: "[ShowGodName('urpihuachac_god')] là mẹ của các loài chim và cá đối với người dân của [ShowRegionName('andes_region')]."
- 
+
  # Hellenistic
 
  zeus_god: "Zeus"
  zeus_god.latin_language: "Sao Mộc"
  zeus_god_desc: "[ShowGodNameWithNoTooltip('zeus_god')] là vua của các vị thần Olympus, người cai trị bầu trời, sấm sét, luật pháp và trật tự vũ trụ."
  zeus_god_omen: "Không khí trở nên nặng nề với một mục đích rõ ràng, và tiếng sấm rền vang phía chân trời. Chim chóc bay lượn một cách kỳ lạ, như thể đang chờ đợi mệnh lệnh từ trời cao, và trong khoảnh khắc đó, thế giới dường như hoàn toàn tĩnh lặng. Chúng ta đã thu hút ánh nhìn của [ShowGodName('zeus_god')]..."
- 
+
  aphrodite_god: "Aphrodite"
  aphrodite_god.latin_language: "sao Kim"
  aphrodite_god_desc: "[ShowGodNameWithNoTooltip('aphrodite_god')] là nữ thần của tình yêu, dục vọng, sắc đẹp và sự hòa hợp xã hội."
  aphrodite_god_omen: "Một làn hơi ấm dịu dàng lan tỏa khắp các con phố. Những người yêu nhau nói chuyện mạnh dạn hơn, những hiềm khích cũ dường như phai nhạt, và hoa hồng nở rộ ở những nơi không nên nở. Ngay cả người lạnh lùng nhất cũng có thể nghĩ rằng [ShowGodName('aphrodite_god')] đã ban ơn cho chúng ta bằng sự hiện diện của nàng..."
- 
+
  poseidon_god: "Poseidon"
  poseidon_god.latin_language: "Sao Hải Vương"
  poseidon_god_desc: "[ShowGodNameWithNoTooltip('poseidon_god')] là vị thần của biển cả, động đất và những sức mạnh hoang dã của thiên nhiên."
  poseidon_god_omen: "Thủy triều lên xuống, tàu thuyền rên rỉ dưới sức nặng của những lực lượng vô hình. Những thủy thủ mê tín thì thầm về những dòng hải lưu dẫn dắt chứ không phải cản trở, và sóng vỗ bờ như tiếng vỗ tay từ xa. Dường như [ShowGodName('poseidon_god')] đã nghe thấy lời cầu nguyện của chúng ta..."
- 
+
  hermes_god: "Hermes"
  hermes_god.latin_language: "Sao Thủy"
  hermes_god_desc: "[ShowGodNameWithNoTooltip('hermes_god')] là sứ giả của các vị thần, người bảo trợ cho thương mại, du lịch và sự khôn ngoan."
  hermes_god_omen: "Hàng xóm gửi những lời nhắn ấm áp, tiền bạc được trao đổi dễ dàng, và du khách cảm thấy như mọi con đường đều dốc xuống. [ShowGodName('hermes_god')] lại một lần nữa bước đi giữa chúng ta..."
- 
+
  ares_god: "Ares"
  ares_god.latin_language: "Sao Hỏa"
  ares_god_desc: "[ShowGodNameWithNoTooltip('ares_god')] là vị thần chiến tranh ở dạng bạo lực và tàn phá."
  ares_god_omen: "Bầu trời chuyển sang màu đỏ, và các vị tướng của chúng ta tỉnh giấc khỏi giấc mơ chinh phục với cơn thịnh nộ trong lòng. Căng thẳng dâng cao, lòng can đảm dâng trào, và dường như chính mặt đất cũng háo hức chờ đợi những bước chân hành quân. [ShowGodName('ares_god')] bồn chồn không yên."
- 
+
  athena_god: "Athena"
  athena_god.latin_language: "Minerva"
  athena_god_desc: "[ShowGodNameWithNoTooltip('athena_god')] là nữ thần của trí tuệ, chiến lược và chiến tranh có kỷ luật."
@@ -1107,9 +1107,9 @@
  worship_tyr_god: "$worship_title1$ $tyr_god$ $worship_title2$"
  worship_tyr_god_desc: "$worship_desc1$ [ShowGodName('tyr_god')] $worship_desc2$"
 
- 
- 
- 
+
+
+
  #vanirs
  njord_god: "Njörðr"
  njord_god_desc: "$njord_god$ là một trong những Vanir, cha của $freyr_god$ và $freya_god$. Ông được tôn thờ liên quan đến việc đi biển và đánh cá."
@@ -1127,9 +1127,9 @@
  worship_freya_god: "$worship_title1$ $freya_god$ $worship_title2$"
  worship_freya_god_desc: "$worship_desc1$ [ShowGodName('freya_god')] $worship_desc2$"
 
- 
- 
- 
+
+
+
 
  #chanka_culture
  uscovilca_god: "Uscovilca"
@@ -1238,7 +1238,7 @@
  shaktism: "Chủ nghĩa Shaktism"
  shaktism_desc: "$shaktism$ là [hindu_branch|e] tập trung vào việc thờ cúng Nữ thần Mẹ, được gọi là Devī hoặc [ShowGodName('shakti_god')], được thể hiện và tôn kính dưới nhiều hình thức khác nhau."
  smartism: "Chủ nghĩa thông minh"
- smartism_desc: "$smartism$ là [hindu_branch|e] không coi bất kỳ [god|e] nào cao hơn bất kỳ [god|e] nào khác, và thay vào đó thờ phượng bình đẳng năm [gods] [ShowGodName('ganesha_god')], [ShowGodName('shiva_god')], [ShowGodName('shakti_god')], [ShowGodName('vishnu_god')] và [ShowGodName('surya_god')]."
+ smartism_desc: "$smartism$ là [hindu_branch|e] không coi bất kỳ  nào cao hơn bất kỳ [god|e] nào khác, và thay vào đó thờ phượng bình đẳng năm [gods] [ShowGodName('ganesha_god')], [ShowGodName('shiva_god')], [ShowGodName('shakti_god')], [ShowGodName('vishnu_god')] và [ShowGodName('surya_god')]."
  dummy_1: "Người giả 1"
  dummy_2: "Người giả 2"
  dummy_3: "Người giả 3"
@@ -1461,9 +1461,9 @@
  muslim_scholar_desc: "Một cá nhân uyên bác và am hiểu về Luật [ShowReligionGroupAdjective('muslim')], các học giả tranh luận về các nguyên tắc pháp lý và thần học của [ShowReligionGroupNameWithNoTooltip('muslim')]."
  guru: "Gurū"
  guru_desc: "Một người đắm chìm trong tâm linh sâu sắc và đang tìm kiếm con đường dẫn đến giác ngộ, một $guru$ là một người rất sùng đạo, không chỉ thực hiện các nghi lễ và bài tập tôn giáo và tâm linh mà còn sẵn sàng giảng dạy và đóng vai trò là người hướng dẫn tâm linh."
- 
- 
- 
+
+
+
  shinto_desc: "Tập hợp đa dạng các tín ngưỡng và tập tục xoay quanh việc thờ cúng Kami đã tồn tại ở $japan_region$ trước khi $buddhist$ xuất hiện, và chúng đã gắn bó mật thiết với các tập tục và khái niệm $buddhist_ADJ$ khi $buddhist$ lan rộng khắp $japan_region$. Các vị thần Kami và $buddhist_ADJ$ được đồng nhất với nhau, cả hai tập hợp tín ngưỡng trở nên không thể tách rời về mặt chức năng. Điều này đã tạo ra một hương vị $japanese_group$ đặc biệt của $buddhist$ pha trộn với việc thờ cúng Kami chịu ảnh hưởng của $buddhist$."
  bon_desc: "Xuất phát từ truyền thống tôn giáo của $tibet_region$ trước khi $buddhist$ xuất hiện, nó chịu ảnh hưởng rất lớn từ $tibetan_buddhism$. Nó đặc biệt gần gũi với $SECT_NYIGMA_NAME$, nhưng vẫn giữ lại nhiều yếu tố tiền $buddhist$. Giáo lý của nó tập trung vào Nghiệp và sự tái sinh, và các con đường đạt được giác ngộ."
  mahayana_desc: "Được gọi là 'Đại thừa', Mahāyāna là một nhánh của $buddhist$ không chỉ chấp nhận văn bản $buddhist_ADJ$ ban đầu mà còn cả những văn bản được gọi là Mahāyāna $sutra$. Nó nhấn mạnh hình tượng của $bodhisattva$, hiểu con đường $bodhisattva$ là con đường dành cho tất cả mọi người để đạt được Phật quả. Mặc dù ban đầu phát triển ở $india$, nhưng nó đã chứng kiến sự mở rộng đáng kể của mình thông qua $china$ và Con đường Tơ lụa, và $chinese_group$ Kinh điển hiện nay là nền tảng của tất cả $mahayana$."
@@ -2592,7 +2592,7 @@
  folk_north_american_group_desc: "$folk_north_american_group$ $common_folk_religion_group_desc$ $north_america$."
  folk_papuan_group_desc: "$folk_papuan_group$ $common_folk_religion_group_desc$ $papua_area$."
  folk_permic_group_desc: "Cái $folk_permic_group$ $common_folk_religion_group_desc$ vĩnh viễn."
- folk_peruvian_group_desc: "Peru."
+ folk_peruvian_group_desc: "Peru.$folk_peruvian_group$$common_folk_religion_group_desc$"
  folk_polynesian_group_desc: "$folk_polynesian_group$ $common_folk_religion_group_desc$ $polynesia_area$."
  folk_se_asian_group_desc: "$folk_se_asian_group$ $common_folk_religion_group_desc$ $south_east_asia$."
  folk_south_american_group_desc: "$folk_south_american_group$ $common_folk_religion_group_desc$ $south_america$."

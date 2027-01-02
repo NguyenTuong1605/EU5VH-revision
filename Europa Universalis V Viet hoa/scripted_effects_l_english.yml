@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  until_end_of_disaster_tt: "cho đến khi kết thúc [disaster|e] hiện tại"
 
  #HRE
@@ -138,7 +138,7 @@
  hre_character_fulfills_imperial_religion_requirement_tt: "[religion|e] của ký tự phù hợp với [imperial_religion|e]"
  hre_is_perpetual_diet_location_tt: "Là nơi cư trú của #Y Chế độ ăn kiêng vĩnh cửu#!"
 
- #Celestial Authority 
+ #Celestial Authority
  decree_monthly_celestial_authority_loss_tt: "Việc ban hành Sắc lệnh #Y này#! sẽ làm giảm $celestial_authority$ hàng tháng của chúng ta xuống #R -0,1#! cho đến khi nó bị bãi bỏ bằng [ShowGenericActionName('reshape_bureaucracy')] [action|e]"
  end_decree_monthly_celestial_authority_loss_tt: "Các sắc lệnh #Y #! đã được thông qua cho đến nay sẽ không còn gây gánh nặng hàng tháng cho chúng ta nữa $celestial_authority$"
 
@@ -665,21 +665,21 @@
  PAST_UNLOCK_CHILD_EDUCATION: "Đã mở khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  PAST_WE_UNLOCK_CHILD_EDUCATION: "Chúng tôi đã mở khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  PAST_THIRD_UNLOCK_CHILD_EDUCATION: "[COUNTRY.GetName] đã mở khóa [CHILD_EDUCATION.GetName] [child_education|e]"
- 
+
  LOCK_CHILD_EDUCATION_EFFECT: "Khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  WE_LOCK_CHILD_EDUCATION_EFFECT: "Chúng tôi khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  THIRD_LOCK_CHILD_EDUCATION_EFFECT: "[COUNTRY.GetName] khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  PAST_LOCK_CHILD_EDUCATION: "Đã khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  PAST_WE_LOCK_CHILD_EDUCATION: "Chúng tôi đã khóa [CHILD_EDUCATION.GetName] [child_education|e]"
  PAST_THIRD_LOCK_CHILD_EDUCATION: "[COUNTRY.GetName] đã khóa [CHILD_EDUCATION.GetName] [child_education|e]"
- 
+
  UNLOCK_MISSION_EFFECT: "Mở khóa [MISSION.GetName] [mission|e]"
  WE_UNLOCK_MISSION_EFFECT: "Chúng tôi mở khóa [MISSION.GetName] [mission|e]"
  THIRD_UNLOCK_MISSION_EFFECT: "[COUNTRY.GetName] mở khóa [MISSION.GetName] [mission|e]"
  PAST_UNLOCK_MISSION: "Đã mở khóa [MISSION.GetName] [mission|e]"
  PAST_WE_UNLOCK_MISSION: "Chúng tôi đã mở khóa [MISSION.GetName] [mission|e]"
  PAST_THIRD_UNLOCK_MISSION: "[COUNTRY.GetName] đã mở khóa [MISSION.GetName] [mission|e]"
- 
+
  LOCK_MISSION_EFFECT: "Khóa [MISSION.GetName] [mission|e]"
  WE_LOCK_MISSION_EFFECT: "Chúng tôi khóa [MISSION.GetName] [mission|e]"
  THIRD_LOCK_MISSION_EFFECT: "[COUNTRY.GetName] khóa [MISSION.GetName] [mission|e]"
@@ -700,70 +700,70 @@
  PAST_ENABLE_MISSION_EFFECT: "Đã kích hoạt [MISSION.GetName] [mission|e], cho phép nó không khả dụng trở lại"
  PAST_WE_ENABLE_MISSION_EFFECT: "Chúng tôi đã kích hoạt [MISSION.GetName] [mission|e], cho phép nó không thể truy cập lại được nữa."
  PAST_THIRD_ENABLE_MISSION_EFFECT: "[COUNTRY.GetName] đã kích hoạt [MISSION.GetName] [mission|e], cho phép nó không thể truy cập lại được nữa."
- 
+
  UNLOCK_MISSION_TASK_EFFECT: "Mở khóa [MISSION_TASK.GetName] [mission_task|e]"
  WE_UNLOCK_MISSION_TASK_EFFECT: "Chúng tôi mở khóa [MISSION_TASK.GetName] [mission_task|e]"
  THIRD_UNLOCK_MISSION_TASK_EFFECT: "[COUNTRY.GetName] mở khóa [MISSION_TASK.GetName] [mission_task|e]"
  PAST_UNLOCK_MISSION_TASK: "Đã mở khóa [MISSION_TASK.GetName] [mission_task|e]"
  PAST_WE_UNLOCK_MISSION_TASK: "Chúng tôi đã mở khóa [MISSION_TASK.GetName] [mission_task|e]"
  PAST_THIRD_UNLOCK_MISSION_TASK: "[COUNTRY.GetName] đã mở khóa [MISSION_TASK.GetName] [mission_task|e]"
- 
+
  LOCK_MISSION_TASK_EFFECT: "Khóa [MISSION_TASK.GetName] [mission_task|e]"
  WE_LOCK_MISSION_TASK_EFFECT: "Chúng tôi khóa [MISSION_TASK.GetName] [mission_task|e]"
  THIRD_LOCK_MISSION_TASK_EFFECT: "[COUNTRY.GetName] khóa [MISSION_TASK.GetName] [mission_task|e]"
  PAST_LOCK_MISSION_TASK: "Đã khóa [MISSION_TASK.GetName] [mission_task|e]"
  PAST_WE_LOCK_MISSION_TASK: "Chúng tôi đã khóa [MISSION_TASK.GetName] [mission_task|e]"
  PAST_THIRD_LOCK_MISSION_TASK: "[COUNTRY.GetName] đã khóa [MISSION_TASK.GetName] [mission_task|e]"
- 
+
  UNLOCK_RECRUITMENT_METHOD_EFFECT: "Mở khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  WE_UNLOCK_RECRUITMENT_METHOD_EFFECT: "Chúng tôi mở khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  THIRD_UNLOCK_RECRUITMENT_METHOD_EFFECT: "[COUNTRY.GetName] mở khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  PAST_UNLOCK_RECRUITMENT_METHOD: "Đã mở khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  PAST_WE_UNLOCK_RECRUITMENT_METHOD: "Chúng tôi đã mở khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  PAST_THIRD_UNLOCK_RECRUITMENT_METHOD: "[COUNTRY.GetName] đã mở khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
- 
+
  LOCK_RECRUITMENT_METHOD_EFFECT: "Khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  WE_LOCK_RECRUITMENT_METHOD_EFFECT: "Chúng tôi khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  THIRD_LOCK_RECRUITMENT_METHOD_EFFECT: "[COUNTRY.GetName] khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  PAST_LOCK_RECRUITMENT_METHOD: "Đã khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  PAST_WE_LOCK_RECRUITMENT_METHOD: "Chúng tôi đã khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
  PAST_THIRD_LOCK_RECRUITMENT_METHOD: "[COUNTRY.GetName] đã khóa [RECRUITMENT_METHOD.GetName] [recruitment_method|e]"
- 
+
  UNLOCK_REGENCY_TYPE_EFFECT: "Mở khóa [REGENCY_TYPE.GetName] [regency|e]"
  WE_UNLOCK_REGENCY_TYPE_EFFECT: "Chúng tôi mở khóa [REGENCY_TYPE.GetName] [regency|e]"
  THIRD_UNLOCK_REGENCY_TYPE_EFFECT: "[COUNTRY.GetName] mở khóa [REGENCY_TYPE.GetName] [regency|e]"
  PAST_UNLOCK_REGENCY_TYPE: "Đã mở khóa [REGENCY_TYPE.GetName] [regency|e]"
  PAST_WE_UNLOCK_REGENCY_TYPE: "Chúng tôi đã mở khóa [REGENCY_TYPE.GetName] [regency|e]"
  PAST_THIRD_UNLOCK_REGENCY_TYPE: "[COUNTRY.GetName] đã mở khóa [REGENCY_TYPE.GetName] [regency|e]"
- 
+
  LOCK_REGENCY_TYPE_EFFECT: "Khóa [REGENCY_TYPE.GetName] [regency|e]"
  WE_LOCK_REGENCY_TYPE_EFFECT: "Chúng tôi khóa [REGENCY_TYPE.GetName] [regency|e]"
  THIRD_LOCK_REGENCY_TYPE_EFFECT: "[COUNTRY.GetName] khóa [REGENCY_TYPE.GetName] [regency|e]"
  PAST_LOCK_REGENCY_TYPE: "Đã khóa [REGENCY_TYPE.GetName] [regency|e]"
  PAST_WE_LOCK_REGENCY_TYPE: "Chúng tôi đã khóa [REGENCY_TYPE.GetName] [regency|e]"
  PAST_THIRD_LOCK_REGENCY_TYPE: "[COUNTRY.GetName] đã khóa [REGENCY_TYPE.GetName] [regency|e]"
- 
+
  UNLOCK_UNIT_ABILITY_EFFECT: "Mở khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  WE_UNLOCK_UNIT_ABILITY_EFFECT: "Chúng tôi mở khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  THIRD_UNLOCK_UNIT_ABILITY_EFFECT: "[COUNTRY.GetName] mở khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  PAST_UNLOCK_UNIT_ABILITY: "Đã mở khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  PAST_WE_UNLOCK_UNIT_ABILITY: "Chúng tôi đã mở khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  PAST_THIRD_UNLOCK_UNIT_ABILITY: "[COUNTRY.GetName] đã mở khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
- 
+
  LOCK_UNIT_ABILITY_EFFECT: "Khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  WE_LOCK_UNIT_ABILITY_EFFECT: "Chúng tôi khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  THIRD_LOCK_UNIT_ABILITY_EFFECT: "[COUNTRY.GetName] khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  PAST_LOCK_UNIT_ABILITY: "Đã khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  PAST_WE_LOCK_UNIT_ABILITY: "Chúng tôi đã khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
  PAST_THIRD_LOCK_UNIT_ABILITY: "[COUNTRY.GetName] đã khóa [UNIT_ABILITY.GetName] [unit_ability|e]"
- 
+
  UNLOCK_SOCIETAL_VALUE_EFFECT: "Mở khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  WE_UNLOCK_SOCIETAL_VALUE_EFFECT: "Chúng tôi mở khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  THIRD_UNLOCK_SOCIETAL_VALUE_EFFECT: "[COUNTRY.GetName] mở khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  PAST_UNLOCK_SOCIETAL_VALUE: "Đã mở khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  PAST_WE_UNLOCK_SOCIETAL_VALUE: "Chúng tôi đã mở khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  PAST_THIRD_UNLOCK_SOCIETAL_VALUE: "[COUNTRY.GetName] đã mở khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
- 
+
  LOCK_SOCIETAL_VALUE_EFFECT: "Khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  WE_LOCK_SOCIETAL_VALUE_EFFECT: "Chúng tôi khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"
  THIRD_LOCK_SOCIETAL_VALUE_EFFECT: "[COUNTRY.GetName] khóa [SOCIETAL_VALUE.GetName] [societal_value|e]"

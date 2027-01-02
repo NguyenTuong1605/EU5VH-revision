@@ -1,14 +1,14 @@
-﻿l_english: 
+﻿l_english:
  END_GAME_VIEW_LOSING_TITLE: "Trò chơi kết thúc"
  END_GAME_VIEW_LOSING_TEXT: "Quốc gia chúng ta đã không thể vượt qua được diễn biến của sự kiện, không đủ mạnh mẽ và quyết tâm so với các nước láng giềng. Trong tương lai, người dân [COUNTRY.GetAdjective] sẽ chỉ được nhớ đến trong bảo tàng, nơi các học giả sẽ nghiên cứu về sự thất bại của chúng ta."
-  
+
  END_GAME_VIEW_SURVIVING_TITLE: "Một phần bổ sung nhỏ cho Lịch sử"
  END_GAME_VIEW_SURVIVING_TEXT: "Quốc gia kiêu hãnh của chúng ta đã trải qua hàng thế kỷ đấu tranh, chiến tranh và nghịch cảnh, nhưng bất chấp điều đó, người dân [COUNTRY.GetAdjective] lại đạt được rất ít thành tựu đáng kể. Trong một thế giới đầy rẫy những cường quốc văn minh và chiến tranh, chúng ta chỉ là một chi tiết nhỏ."
-  
+
  END_GAME_VIEW_GREAT_POWER_TITLE: "Một sức mạnh vĩ đại"
  END_GAME_VIEW_GREAT_TEXT: "Quốc gia vinh quang của chúng ta đã đạt được vị thế là một cường quốc trên thế giới. Xin chúc mừng, người dân [COUNTRY.GetAdjective] nằm trong số những người thịnh vượng và danh giá nhất thời đại này, và sự cai trị của chúng ta đã được đền đáp bằng những thành công xuất sắc nhất."
-  
- 
+
+
  CONTINUE_PAST_END_DATE: "Tiếp tục chơi"
  CONTINUE_PAST_END_DATE_TOOLTIP: "Tiếp tục chơi\nThành tích sẽ bị vô hiệu hóa từ bây giờ"
  END_GAME_VIEW_QUIT_TOOLTIP: "Kết thúc trò chơi và quay lại menu chính."

@@ -5,7 +5,7 @@
  SCALIGER_WAR_NAME: "Chiến tranh Scaliger"
 
  ver_demands_start: "Chúng tôi sẽ yêu cầu"
- ver_demands_end: "như một phần của thỏa thuận hòa bình trong [target_war.GetName]" 
+ ver_demands_end: "như một phần của thỏa thuận hòa bình trong [target_war.GetName]"
  ver_demands_FLO_pescia_demand: "$ver_demands_start$ [ShowLocationName('pescia')] $ver_demands_end$"
  ver_demands_FLO_lucca_demand: "$ver_demands_start$ [ShowProvinceDefinitionName('lucca_province')] $ver_demands_end$"
  ver_demands_VEN_mestre_demand: "$ver_demands_start$ [ShowLocationName('mestre')] $ver_demands_end$"
@@ -38,22 +38,22 @@
  flavor_ver.3.entry: "Tuyên bố $MLO_ADJ$ trong cuộc chiến Scaliger"
  flavor_ver.3.a: "Đưa ra yêu cầu bồi thường."
  flavor_ver.3.b: "Còn [ShowProvinceDefinitionNameWithNoTooltip('parma_province')] thì sao?"
- 
+
  flavor_ver.4.title: "Tuyên bố của chúng tôi đối với [target_location.GetNameWithNoTooltip]"
  flavor_ver.4.desc: "Chúng ta đang chứng kiến ​​sự sụp đổ của bá chủ [target_dynasty.GetName] ở phía bắc [ShowRegionName('italy_region')] thông qua nỗ lực của chúng ta và các đồng minh. Với sự thành công của cuộc chiến, [ROOT.GetCountry.GetLongName], vốn có nghĩa vụ phải trả 2/3 chi phí vào năm 1336, sẽ đặt lợi ích của họ vào cuộc chiến này. Và đối với lợi ích của chúng tôi? Chúng ta sẽ không tìm đâu xa ngoài Scaliger [target_country.GetName] - một bang từ lâu đã thách thức quyền thống trị của [ShowLocationName('florence')]."
  flavor_ver.4.entry: "Tuyên bố $FLO_ADJ$ trong cuộc chiến Scaliger"
  flavor_ver.4.a: "Yêu cầu [ShowLocationNameWithNoTooltip('pescia')]."
  flavor_ver.4.b: "Toàn bộ [target_country.GetCapital.GetRank.GetNameWithNoTooltip] thuộc về chúng tôi!"
  flavor_ver.4.b.entry: "Toàn bộ thành phố thuộc về chúng tôi!"
- 
+
  flavor_ver.5.title: "Tuyên bố của chúng tôi đối với [target_province.GetNameWithNoTooltip]"
- flavor_ver.5.desc: "Chiến tranh không mang lại kết quả... hay nó?\n\nZZ\nZMặc dù có máu và cực nhọc, [target_war.GetName] cuối cùng đang dần bắt đầu cho thấy một số lời hứa về mặt mang lại lợi ích hữu hình cho chúng ta. Mục đích chính thức của cuộc chiến này có thể là phá hủy bang [target_dynasty.GetName], nhưng khi làm như vậy, chúng ta sẽ giành được những vùng lãnh thổ mà họ đã tuyên bố thông qua các cuộc chiến đẫm máu của chính họ. Con đường mở rộng tiềm năng có thể là [target_location.GetName] và tỉnh [target_province.GetName] lớn hơn, những vùng lãnh thổ phù hợp về mặt văn hóa với [ROOT.GetCountry.GetFlavorRank]."
+ flavor_ver.5.desc: "Chiến tranh không mang lại kết quả... hay nó?\nZZ\nZMặc dù có máu và cực nhọc, [target_war.GetName] cuối cùng đang dần bắt đầu cho thấy một số lời hứa về mặt mang lại lợi ích hữu hình cho chúng ta. Mục đích chính thức của cuộc chiến này có thể là phá hủy bang [target_dynasty.GetName], nhưng khi làm như vậy, chúng ta sẽ giành được những vùng lãnh thổ mà họ đã tuyên bố thông qua các cuộc chiến đẫm máu của chính họ. Con đường mở rộng tiềm năng có thể là [target_location.GetName] và tỉnh [target_province.GetName] lớn hơn, những vùng lãnh thổ phù hợp về mặt văn hóa với [ROOT.GetCountry.GetFlavorRank]."
  flavor_ver.5.entry: "Tuyên bố $VEN_ADJ$ trong cuộc chiến Scaliger"
  flavor_ver.5.a: "[target_location.GetNameWithNoTooltip] sẽ là của chúng ta!"
  flavor_ver.5.a.entry: "Mestre sẽ là của chúng ta!"
  flavor_ver.5.b: "[target_province.GetNameWithNoTooltip] sẽ là cơ sở của #italic Terraferma#!."
  flavor_ver.5.b.entry: "Veronese Veneto sẽ là cơ sở của #italic Terraferma#!."
- 
+
  flavor_ver.6.title: "Khiếu nại của [from_country.GetNameWithNoTooltip]"
  flavor_ver.6.desc: "Một sứ giả đã đến từ [from_country.GetLongName] để thông báo cho chúng tôi về yêu cầu của họ đối với [target_dynasty.GetName] của [war_enemy.GetName]. Tốt hơn hết chúng ta nên xem xét [target_peace_treaty.GetName] trong khi thực hiện các điều khoản hòa bình của [target_war.GetName], nếu không các đặc phái viên của [from_country.GetAdjectiveWithNoTooltip] sẽ coi đó là một lời hứa thất bại."
  flavor_ver.6.a: "Chúng tôi sẽ đáp ứng yêu cầu của họ trong thời gian thích hợp."
@@ -63,10 +63,10 @@
  flavor_ver.7.title: "Chiến thắng của chúng tôi"
  flavor_ver.7.desc: "Cuối cùng, sau nhiều năm xung đột đẫm máu, $SCALIGER_WAR_NAME$ đã đi đến hồi kết. Hôm nay, lực lượng [ROOT.GetCountry.GetAdjective] chiến thắng tại [target_location.GetName], vì kẻ thù của chúng ta đã bị đánh bại. Cuộc chiến này không chỉ là cuộc chiến giành ưu thế trước [ShowRegionName('italy_region')] phía Bắc - nó còn là cuộc chiến vì danh dự của [target_character.GetName], người sáng lập cái mà ngày nay được gọi là [ROOT.GetCountry.GetLongName]. Đó là di sản [target_character.GetHerHis] mà chúng tôi đã bảo vệ."
  flavor_ver.7.a: "Vinh quang cho [target_dynasty.GetNameWithNoTooltip]!"
- 
+
  flavor_ver.8.title: "Chiến thắng của Liên đoàn"
  flavor_ver.8.desc: "Số phận của những kẻ xâm lược [target_dynasty.GetName] cuối cùng đã được định đoạt - ác quỷ Scaligeri đã bị đánh bại và các miền của [target_character.GetName] hiện đang trong tình trạng hỗn loạn. Miền bắc [ShowRegionName('italy_region')] sẽ không còn bị thống trị bởi một tên bạo chúa duy nhất nữa. Đây chắc chắn sẽ được ghi nhớ như một trong những khoảnh khắc quan trọng nhất trong lịch sử của [ROOT.GetCountry.GetName]!"
- flavor_ver.8.a: "Tốt câu đố!" 
+ flavor_ver.8.a: "Tốt câu đố!"
 
  flavor_ver.1000.title: "Họ hàng của [target_character2.GetNameWithNoTooltip]"
  flavor_ver.1000.desc: "Người cai trị bị lật đổ của [target_country.GetName] và họ hàng của [target_character2.GetName], [target_character.GetName], vẫn nắm giữ vị trí quyền lực trong [target_country.GetCapital.GetRankAndName] với tư cách là cha sở. Mặc dù trên danh nghĩa trung thành với [target_dynasty.GetName], [target_character.GetShortNameWithNoTooltip] vẫn phổ biến ở miền cũ [target_character.GetHisHer], chắc chắn rất cay đắng về hành vi vi phạm của Scaliger đối với [target_character.GetDynasty.GetName]. Chúng tôi cũng biết về điểm mềm [target_character.GetHerHis] dành cho [target_character2.GetShortNameWithNoTooltip] thân yêu của chúng tôi, một Condottiero trong công việc của chúng tôi. Nếu chúng ta bao vây [target_character.GetHerHis] [target_country.GetCapital.GetRank.GetName], [target_character.GetSheHe] chắc chắn sẽ đào tẩu."
@@ -77,7 +77,7 @@
  flavor_ver.1001.title: "Sự phản bội tiềm tàng?"
  flavor_ver.1001.desc: "Các điệp viên của chúng tôi trong [target_location.GetName] báo cáo về các cuộc đàm phán có thể xảy ra với kẻ thù đang diễn ra ngay trước mặt chúng tôi: Ai đó trong [target_country.GetLongName] đang trao đổi thư từ với kẻ thù của chúng tôi trong [target_war.GetName]. Có vẻ như chúng ta không còn có thể chắc chắn về lòng trung thành của [target_country.GetAdjective] về lâu dài nữa. Trong khi chờ đợi, chúng tôi đã cử đặc vụ của mình đi tìm thủ phạm - nhưng liệu họ có thể tìm thấy chúng kịp thời hay không thì vẫn còn phải xem."
  flavor_ver.1001.desc_pad: "Các điệp viên của chúng tôi ở thủ đô báo cáo về các cuộc đàm phán có thể xảy ra với kẻ thù đang diễn ra ngay trước mũi chúng tôi: Ai đó đang trao đổi thư từ với kẻ thù của chúng tôi trong [target_war.GetName]. Nếu không làm gì, [target_location.GetName] có thể bị đe dọa bởi một cuộc tấn công từ bên trong! Trong khi chờ đợi, chúng tôi đã cử đặc vụ của mình đi tìm thủ phạm - nhưng liệu họ có thể tìm thấy chúng kịp thời hay không thì vẫn còn phải xem."
- flavor_ver.1001.a: "Chúng ta phải diệt trừ tận gốc sự mục nát!" 
+ flavor_ver.1001.a: "Chúng ta phải diệt trừ tận gốc sự mục nát!"
 
  flavor_ver.1002.title: "Đã tìm thấy kẻ âm mưu!"
  flavor_ver.1002.entry: "$flavor_ver.1002.title$"

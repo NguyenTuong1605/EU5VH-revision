@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  scandinavian_language_desc: "Trong thời kỳ Viking, tiếng Na Uy cổ lan rộng khắp Scandinavia và đến các khu vực khác như Iceland, quần đảo Faroe và một phần quần đảo Anh. Theo thời gian, nó đã phát triển thành các ngôn ngữ riêng biệt nhưng có liên quan mà chúng ta biết đến ngày nay, mỗi ngôn ngữ đều có những đặc điểm riêng, trong khi vẫn duy trì di sản chung của vùng Scandinavia."
  english_language_desc: "Bắt nguồn từ các phương ngữ Anglo-Saxon được những người định cư gốc Đức mang đến Anh, tiếng Anh sau đó chịu ảnh hưởng bởi sự tiếp xúc với các ngôn ngữ Bắc Âu do các cuộc xâm lược của người Viking, dẫn đến những thay đổi đáng kể về từ vựng và ngữ pháp. Sau cuộc chinh phục của người Norman và hàng thế kỷ cai trị của các lãnh chúa phong kiến lục địa, tiếng Anh tiếp tục chịu ảnh hưởng bởi tiếng Pháp."
  brythonic_language_desc: "Các ngôn ngữ $brythonic_language$ có nguồn gốc từ các dân tộc Celtic cổ đại của Anh, trước khi lan rộng khắp $english_channel_area$ cùng với những người tị nạn chạy trốn khỏi các cuộc xâm lược của người Anglo-Saxon."
@@ -6,7 +6,7 @@
  south_italian_language_desc: "Đây là tên gọi chung cho nhóm ngôn ngữ bao gồm khu vực miền trung và miền nam bán đảo Ý."
  north_italian_language_desc: "Người dân ở phía bắc bán đảo Ý nói các ngôn ngữ thuộc nhóm này."
  occitan_language_desc: "Nhóm ngôn ngữ Occitano-Romance có nguồn gốc từ miền nam nước Pháp trước khi trở thành ngôn ngữ chung của các cảng thương mại ở phía tây Địa Trung Hải."
- french_language_desc: "#italicLangues d'oïl#!, hay $french_language$, đại diện cho một tập hợp các phương ngữ Romance có nguồn gốc từ miền bắc nước Pháp."
+ french_language_desc: "#italic Langues d'oïl#!, hay $french_language$, đại diện cho một tập hợp các phương ngữ Romance có nguồn gốc từ miền bắc nước Pháp."
  wendat_language_desc: "Một trong những nhánh chính của nhóm ngôn ngữ Iroquois, được nói dọc theo sông Saint Lawrence và phía bắc vùng Ngũ Đại Hồ."
  abenakian_language_desc: "Một nhánh của ngữ hệ Algonquian phía Đông được sử dụng rộng rãi ở phần lớn miền Bắc New England và vùng duyên hải Canada."
  cree_language_desc: "Một bộ sưu tập khổng lồ các phương ngữ Algonquian Trung tâm được nói từ Newfoundland đến Alberta."

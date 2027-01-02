@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  regencies.1.title: "Đăng quang cho nhiếp chính"
  regencies.1.desc: "Cái chết yểu của [target_previous_ruler.GetName] đã buộc [ROOT.GetCountry.GetFlavorRank] của chúng ta phải bước vào thời kỳ nhiếp chính cho đến khi tìm được người thừa kế thích hợp. $regencies.1.desc.base$"
  regencies.1.desc.fallback: "Ngai vàng đã bỏ trống một thời gian khá dài. Những ký ức về vị vua cũ của [ROOT.GetCountry.GetFlavorRank] đã phai nhạt, và vẫn chưa có dấu hiệu nào cho thấy có người thừa kế tiềm năng nào có thể lên ngôi. $regencies.1.desc.base$"

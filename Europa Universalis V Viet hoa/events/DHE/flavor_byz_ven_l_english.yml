@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_byz_ven.1.title: "Trong tình thế nguy hiểm"
  flavor_byz_ven.1.entry: "$flavor_byz_ven.1.title$"
  flavor_byz_ven.1.desc: "Khi [ShowDisasterName('byzantine_succession_crisis')] tiếp diễn, ngân khố của chúng ta đang cạn kiệt, khiến vị thế của chúng ta ngày càng trở nên không thể duy trì được khi các cuộc xung đột tiếp tục. Nếu tình trạng hỗn loạn nội bộ của chúng ta kéo dài, sự tồn tại của [origin_country.GetLongName] sẽ gặp nguy hiểm.\n\nTrong hoàn cảnh khó khăn như vậy, một ý tưởng từng bị coi là không thể tin được đang được đưa ra - cầm cố [target_woa.GetName] làm tài sản thế chấp để vay tiền từ một trong những nước cộng hòa thương mại."

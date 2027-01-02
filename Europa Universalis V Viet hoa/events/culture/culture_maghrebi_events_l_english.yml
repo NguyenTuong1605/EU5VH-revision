@@ -151,7 +151,7 @@
  maghreb_ibadi_nation_establish_majlis_ammi_said.desc.entry: "A council scattered across proudly independent [ShowReligionAdjective('ibadi')] states can advise, but it cannot rule. Now that the most populous of those lands answer to us, the Majlis 'Ammi Sa'īd can be gathered under a single roof and a single authority. What began as a refuge in the Mzab Valley would then become a realm in its own right across the [ShowRegionName('maghreb_region')]."
  maghreb_ibadi_nation_establish_majlis_ammi_said.a: "The loyalty of the [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] will help strengthen our rule!"
  maghreb_ibadi_nation_establish_majlis_ammi_said.a.entry: "The loyalty of the $crown_estate$ will help strengthen our rule!"
- 
+
  maghreb_masters_of_the_sahara.title: "Masters of the Sahara"
  maghreb_masters_of_the_sahara.desc: "For generations the peoples of the [ShowRegionName('maghreb_region')] have participated in the Saharan trade, crossing the harsh deserts in order to transport valuable trade commodities. While it may prove a daunting task, should we manage to establish considerable influence over the [ShowAreaName('desert_area')] while also expanding the infrastructure of core caravan stops, our peoples may yet tame these unforgiving sands."
  maghreb_masters_of_the_sahara.a: "We have achieved the impossible!"

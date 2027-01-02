@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  SM_LANGUAGE: "Ngôn ngữ"
  ENGLISH_SUPPORTED: "Đúng"
  SPANISH_SUPPORTED: "Đúng"
@@ -410,8 +410,8 @@
 
  MP_HOST_LABEL: "#G Máy chủ#!"
  MULTIPLAYER_DATE_TOOLTIP: "$PLAYER$ ($COUNTRY$): $DATE$"
- MULTIPLAYER_DATE_NOCOUNTRY_TOOLTIP: "$PLAYER$: $DATE$"
- MULTIPLAYER_LAGGING_BEHIND: "Một số người chơi đang bị tụt lại phía sau. Trò chơi sẽ chờ họ bắt kịp."
+ MULTIPLAYER_DATE_NOCOUNTRY_TOOLTIP: "$PLAYER$: $DATE$$COUNTRY$"
+ MULTIPLAYER_LAGGING_BEHIND: "Một số người chơi đang bị tụt lại phía sau. Trò chơi sẽ chờ họ bắt kịp.\n"
  GAME_DLC_TOOLTIP_OWNED: "Thuộc sở hữu của: [Select_CString(GameDLC.IsOwned,'Yes','No')]"
  GAME_DLC_TOOLTIP_INSTALLED: "Đã cài đặt: [Select_CString(GameDLC.IsInstalled,'Yes','No')]"
  GAME_DLC_TOOLTIP_MOUNTED: "Đã gắn: [Select_CString(GameDLC.IsMounted,'Yes','No')]"
@@ -435,4 +435,4 @@
  NAME_TEST_NUM_WITHOUT_SPACE: "$NUM$"
  DB_PARLIAMENT_TYPES_COUNTRY_HEADER: "Đây là [parliament_types|e] cho [countries|e]:"
  DB_PARLIAMENT_TYPES_IO_HEADER: "Đây là [parliament_types|e] cho [international_organizations|e]:"
- 
+

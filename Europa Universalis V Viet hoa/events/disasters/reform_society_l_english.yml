@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   reform_society.1.title: "Cải cách của xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
   reform_society.1.desc: "Từ lâu, chúng ta đã trở thành thần dân cho sự tùy hứng của những tiểu vương địa phương ở các thành bang khác. Với tầm ảnh hưởng ngày càng lớn mạnh trong khu vực và sức mạnh quân sự để củng cố các tuyên bố của mình, chúng ta sẽ tiên phong thiết lập một hình thức chính phủ mới và thống nhất lãnh thổ dưới một ngọn cờ, loại bỏ sự bất đồng và những thôi thúc phân quyền."
   reform_society.1.a: "Chúng ta sẽ kiên trì..."
@@ -44,5 +44,5 @@
   reform_society.8.a: "Phải chăng chúng ta đã đánh mất quyền lực?"
   reform_society.8.b: "Đây chắc chắn là một điềm báo..."
   reform_society.8.c: "Hãy chuẩn bị tinh thần!"
-  all_subjects_20_ld_tt: "Tất cả các đối tượng [ShowGovernmentReformName('altepetl')] của chúng tôi sẽ đạt được [ShowNamedValue('liberty_desire_severe_plus')|+=2%] [liberty_desire|e]"
+  all_subjects_20_ld_tt: "Tất cả các đối tượng [ShowGovernmentReformName('altepetl')] của chúng tôi sẽ đạt được  [liberty_desire|e][ShowNamedValue('liberty_desire_severe_plus')|-=2]"
   every_location_10_control_reduction_tt: "Mỗi [location|e] sở hữu sẽ mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"

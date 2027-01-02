@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  # Culture Groups
  andean_group: "dãy Andes"
@@ -370,4 +370,4 @@
  zuni_group: "Zuni"
  zuni_group_desc: "Ngôn ngữ $zuni_group$ $group_text$ $zuni_language$."
  steppe_group: "Nhóm thảo nguyên"
- steppe_group_desc: "$zuni_group$ được hình thành bởi nhiều nền văn hóa thuộc $mongolian_group$ và $tatar_group$ sống ở thảo nguyên Á-Âu."
+ steppe_group_desc: " được hình thành bởi nhiều nền văn hóa thuộc $mongolian_group$ và $tatar_group$ sống ở thảo nguyên Á-Âu.$steppe_group$"

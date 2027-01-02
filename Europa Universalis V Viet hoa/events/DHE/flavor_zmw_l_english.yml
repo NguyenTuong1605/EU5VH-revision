@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_zmw.1.title: "Sự trỗi dậy của $MTP$"
  flavor_zmw.1.entry: "$flavor_zmw.1.title$"
  flavor_zmw.1.desc: "Việc chúng ta bành trướng vào [ShowProvinceDefinitionName('upper_mazowe_province')] đã tạo ra một trung tâm kinh tế mới, hiện đang nằm trong tay [target_character.GetName]. Với khối tài sản tích lũy dần dần từ lợi nhuận của [ShowProvinceDefinitionNameWithNoTooltip('upper_mazowe_province')], hắn đang âm mưu thâu tóm thêm quyền lực ở [ROOT.GetCountry.GetName] và tuyên bố [target_character.GetHerselfHimself] là 'Kẻ chinh phục nhân loại'."
@@ -66,7 +66,7 @@
 
  flavor_zmw.1201.title: "Phản ứng dữ dội chống lại việc chuyển đổi"
  flavor_zmw.1201.entry: "$flavor_zmw.1201.title$"
- flavor_zmw.1201.desc: "Các thương nhân [ShowReligionGroupAdjective('muslim')] trong nước ta đã rất phẫn nộ trước việc [target_ruler.GetName] cải đạo và hiện đang gây áp lực [target_ruler.GetHimHer] buộc [ShowReligionAdjective('catholic')] phải từ bỏ đức tin [ShowReligionAdjective('catholic')]. Mặc dù rõ ràng là họ lo sợ ảnh hưởng ngày càng tăng của các thương nhân [ShowReligionAdjectiveWithNoTooltip('catholic')], nhưng việc mất đi mối quan hệ có lợi với các thương nhân [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] có thể gây tổn hại nghiêm trọng đến nền kinh tế của chúng ta. \n\n Cho dù chúng ta làm gì đi nữa, chúng ta cũng sẽ phải đưa ra một quyết định khó khăn về tương lai của [ROOT.GetCountry.GetFlavorRank] chúng ta."
+ flavor_zmw.1201.desc: "Các thương nhân [ShowReligionGroupAdjective('muslim')] trong nước ta đã rất phẫn nộ trước việc [target_ruler.GetName] cải đạo và hiện đang gây áp lực [target_ruler.GetHimHer] buộc  phải từ bỏ đức tin [ShowReligionAdjective('catholic')]. Mặc dù rõ ràng là họ lo sợ ảnh hưởng ngày càng tăng của các thương nhân [ShowReligionAdjectiveWithNoTooltip('catholic')], nhưng việc mất đi mối quan hệ có lợi với các thương nhân [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] có thể gây tổn hại nghiêm trọng đến nền kinh tế của chúng ta. \n\n Cho dù chúng ta làm gì đi nữa, chúng ta cũng sẽ phải đưa ra một quyết định khó khăn về tương lai của [ROOT.GetCountry.GetFlavorRank] chúng ta."
  flavor_zmw.1201.a: "Họ đúng. Từ bỏ [ShowReligionNameWithNoTooltip('catholic')]."
  flavor_zmw.1201.b: "Chúng ta nên đón nhận ánh sáng của [ShowReligionNameWithNoTooltip('catholic')]."
  flavor_zmw.1201.historical_info: "Không lâu sau khi Gonçalo da Silveira cải đạo tộc Mwenemutapa, nhà vua đã phải đối mặt với sự phản đối mạnh mẽ từ các thương nhân Hồi giáo vùng ven biển đang hoạt động tại Zimbabwe. Các thương nhân này đã phản đối việc cải đạo và đã thành công. Gonçalo da Silveira bị người của nhà vua siết cổ đến chết, và các phái đoàn Công giáo khác không được phép vào Zimbabwe nữa, chấm dứt sự hiện diện của Công giáo ở nước này."

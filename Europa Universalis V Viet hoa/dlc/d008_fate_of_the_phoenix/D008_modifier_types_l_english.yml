@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
  MODIFIER_TYPE_NAME_fate_of_phoenix_actions_price_cost_modifier: "$fate_of_the_phoenix$ Bộ điều chỉnh chi phí hành động"
  MODIFIER_TYPE_DESC_fate_of_phoenix_actions_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [actions|e] trong [ShowDisasterName('fate_of_the_phoenix')] [disaster|e]."
  MODIFIER_TYPE_NAME_subject_pays_pronoia_cost_modifier: "Thu nhập từ các chủ đề $pronoia$"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ACHIEVEMENTS_LABEL: "Thành tựu"
  ACHIEVEMENT_GROUP_TOOLTIP_TITLE: "Độ khó thành tựu"
  ACHIEVEMENT_LOCKED_TEXT: "Thành tích chưa đạt được trong chiến dịch hiện tại"
@@ -58,7 +58,7 @@
  ACHIEVEMENT_rule_of_law: "Nguyên tắc pháp quyền"
  ACHIEVEMENT_DESC_rule_of_law: "Thay đổi chính sách."
  rule_of_law_tt: "Chúng tôi đã thay đổi một [policy|e] trong một [law|e]"
-  
+
  ACHIEVEMENT_brothers_in_arms: "Anh em đồng đội"
  ACHIEVEMENT_DESC_brothers_in_arms: "Trở thành người tham gia thứ cấp trong một cuộc chiến mà bất kỳ người tham gia đồng minh nào có 90% điểm chiến tranh."
 
@@ -157,10 +157,10 @@
 
  ACHIEVEMENT_break_the_yoke: "Phá vỡ ách nô lệ"
  ACHIEVEMENT_DESC_break_the_yoke: "Phá vỡ ách thống trị của người Tatar với tư cách là một quốc gia Nga."
- 
+
  ACHIEVEMENT_lingua_franca: "Ngôn ngữ chung"
  ACHIEVEMENT_DESC_lingua_franca: "Với tư cách là nước Pháp"
- 
+
  ACHIEVEMENT_crusader_kings: "Các vị vua Thập tự chinh"
  ACHIEVEMENT_DESC_crusader_kings: "Giành chiến thắng trong một cuộc Thập tự chinh hoặc một cuộc Thánh chiến."
  crusader_kings_tt: "Chúng tôi đã thắng một [war|e] với [ShowCasusBelliName('cb_crusade')] hoặc một [ShowCasusBelliName('cb_jihad')] [casus_belli|e]"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  nanban_trade.1.title: "Nanban Bōeki"
  nanban_trade.1.desc: "Những người nước ngoài với thái độ thô lỗ, thiếu vệ sinh và không có khả năng hiểu chữ viết [ROOT.GetCountry.GetCulture.GetLanguage.GetName] đã đổ bộ vào vùng đất [ROOT.GetCountry.GetName] từ những nơi mà họ cho là có những cái tên nực cười như [target_nanban.GetName]. Những người nước ngoài này mang theo các nhà thám hiểm, nhà truyền giáo và thương nhân, và sự hiện diện của họ đã bắt đầu ảnh hưởng đến người dân của chúng ta."
@@ -58,7 +58,7 @@
  nanban_trade.11.b: "Quân đội của chúng ta vẫn rất hiệu quả khi sử dụng giáo mác."
 
  nanban_trade.12.title: "Một cuộc cách mạng quân sự"
- nanban_trade.12.desc: "Kể từ khi những khẩu súng hỏa mai đầu tiên xuất hiện trên vùng đất của chúng ta, chúng đã từ một thứ mới lạ trở thành một trong những loại vũ khí phổ biến hơn được sử dụng. Thậm chí có người còn cho rằng chúng ta sản xuất nhiều vũ khí tốt hơn so với các quốc gia xuất xứ của chúng. Điều này đã đặt một loại vũ khí nguy hiểm vào tay bất kỳ ai chống lại sự cai trị của chúng ta, nhưng việc nhanh chóng áp dụng súng cũng đã khiến quân đội của chúng ta trở thành một lực lượng được tôn trọng hơn nhiều so với các lực lượng khác. Một số chiến thuật mới cũng bắt đầu được thực hiện, chẳng hạn như kết hợp cung thủ và xạ thủ súng hỏa mai trong cùng một trung đoàn để họ có thể bảo vệ lẫn nhau và hoạt động ở các tầm bắn khác nhau."
+ nanban_trade.12.desc: "Kể từ khi những khẩu súng hỏa mai đầu tiên xuất hiện trên vùng đất của chúng ta, chúng đã từ một thứ mới lạ trở thành một trong những loại vũ khí phổ biến hơn được sử dụng. Thậm chí có người còn cho rằng chúng ta sản xuất nhiều vũ khí tốt hơn so với các quốc gia xuất xứ của chúng. Điều này đã đặt một loại vũ khí nguy hiểm vào tay bất kỳ ai chống lại sự cai trị của chúng ta, nhưng việc nhanh chóng áp dụng súng cũng đã khiến quân đội của chúng ta trở thành một lực lượng được tôn trọng hơn nhiều so với các lực lượng khác. Một số chiến thuật mới cũng bắt đầu được thực hiện, chẳng hạn như kết hợp cung thủ và xạ thủ súng hỏa mai trong cùng một trung đoàn để họ có thể bảo vệ lẫn nhau và hoạt động ở các tầm bắn khác nhau.\n\n"
  nanban_trade.12.a: "Quân đội của chúng ta sẽ không thể bị đánh bại!"
 
 

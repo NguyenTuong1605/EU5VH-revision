@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  guelphs_and_ghibellines.1.title: "Bối cảnh chính trị của [ShowRegionNameWithNoTooltip('italy_region')]"
  guelphs_and_ghibellines.1.desc: "$guelphs_and_ghibellines_desc$"
  guelphs_and_ghibellines.1.a: "Những thời khắc thú vị đang chờ đợi chúng ta phía trước."
@@ -78,7 +78,7 @@
  guelphs_and_ghibellines.1100.a: "Ngân quỹ của chúng tôi đang rất cần sự hỗ trợ."
  guelphs_and_ghibellines.1100.a.tt: "Chúng tôi sẽ yêu cầu [gold|e] từ [target_country.GetName] (hiện tại họ đang có #Y [target_country.GetCurrencyValue('gold')]#! và sẽ chuyển #G [root_country.MakeScope.GetVariable('gold_to_transfer').GetValue|2]#! cho chúng tôi)"
  guelphs_and_ghibellines.1100.b: "Chúng ta cần thêm binh lính."
- guelphs_and_ghibellines.1100.b.tt: "Chúng tôi sẽ yêu cầu [manpower|e] từ [target_country.GetName] (hiện tại họ đang có #Y [target_country.GetCurrencyValue('manpower')]#! và sẽ chuyển #G [root_country.MakeScope.GetVariable('manpower_to_transfer').GetValue]#! cho chúng tôi)"
+ guelphs_and_ghibellines.1100.b.tt: "Chúng tôi sẽ yêu cầu [manpower|e] từ [target_country.GetName] (hiện tại họ đang có #Y [target_country.GetCurrencyValue('manpower')]#! và sẽ chuyển #G #! cho chúng tôi)[root_country.MakeScope.GetVariable('manpower_to_transfer').GetValue|0]"
  guelphs_and_ghibellines.1100.c: "Một liên minh ngoại giao sẽ rất được hoan nghênh."
  guelphs_and_ghibellines.1100.c.tt: "Chúng tôi sẽ yêu cầu [alliance|e] từ [target_country.GetName]"
  guelphs_and_ghibellines.1100.zzz: "Nghĩ lại thì..."

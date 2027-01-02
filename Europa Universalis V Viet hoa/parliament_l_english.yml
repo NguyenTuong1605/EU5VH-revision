@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  #Generic Code
  PARLIAMENT_MARKER_DURATION_TXT: "#T [Player.GetGovernment.GetParliament.GetName] đang diễn ra#!\n Thảo luận [Player.GetGovernment.GetParliament.GetCurrentDebateName] trong [Player.GetGovernment.GetParliament.GetRemainingParliamentDuration|W] ngày nữa tại @location![Player.GetGovernment.GetParliament.GetParliamentLocation.GetName]."
@@ -15,9 +15,9 @@
  PARLIAMENT_MODIFIER_WHEN_DEBATED: "Trong khi vấn đề đang được tranh luận:"
  PARLIAMENT_ESTATE_EXTRA_POWER_WHEN_DEBATED: "Việc chọn vấn đề này sẽ thêm $VAL|2+=%$ vào sự ủng hộ của quốc hội cơ bản"
  PARLIAMENT_SPECIAL_STATUS_EXTRA_POWER_WHEN_DEBATED: "Việc lựa chọn vấn đề này sẽ thuyết phục thêm nhiều quốc gia $SPECIAL_STATUS$ ủng hộ nghị viện bằng cách $VAL|2+=%$"
- 
+
  EXTRA_SUPPORT_INFO_FOR_ISSUE_NONE: "#T $crown_estate$ Vấn đề#!\nĐây là một vấn đề có lợi cho các mục tiêu của $crown_estate$ nên không có sự hỗ trợ nào nữa trong [parliament|e] để chuyển tiếp vấn đề này."
- 
+
  EXTRA_SUPPORT_INFO_FOR_ISSUE: "#T [PARLIAMENT_ISSUE.GetEstateType.GetNameWithNoTooltip] Vấn đề#!\nViệc chọn vấn đề này sẽ bổ sung $VAL|2+=%$ vào sự ủng hộ của quốc hội, vì [PARLIAMENT_ISSUE.GetEstateType.GetName] đang ủng hộ vấn đề này."
 
  BASE_SPECIAL_STATUS_SUPPORT: "Sao lưu trạng thái"
@@ -35,13 +35,13 @@
 
  LAWS_THAT_CAN_BE_DEBATED: "Các chính sách có thể được tranh luận"
  IO_PARLIAMENT_NO_LAWS_CALL_DIET: "@trigger_no! Không có [laws|e] nào để tranh luận. Hãy kiểm tra Hiến pháp Hoàng gia để xem tất cả các điều luật."
- 
+
  ACTIVE_PARLIAMENT_SUPPORT_POWER: "Cơ sở là $VAL|2G$ [estate_power|e] được sửa đổi bởi những điều sau:"
  ACTIVE_PARLIAMENT_SUPPORT_IMPORTANCE: "Tầm quan trọng của chương trình nghị sự: $VAL|2+=%$"
  ACTIVE_PARLIAMENT_SUPPORT_SATISFACTION: "[estate_satisfaction|e]: $VAL|2+=%$"
  PARLIAMENT_AGENDA_SUPPORT_TT: "#T Tác động hỗ trợ#!"
  ACTIVE_PARLIAMENT_REPEAT: "Các chương trình nghị sự lặp lại: $VAL|2+=%$"
- 
+
  ACCEPT_AGENDA: "Chấp nhận chương trình nghị sự"
  ACCEPT_AGENDA_TT: "Chấp nhận $NAME$"
  ACCEPT_AGENDA_EFFECT: "Nhận được sự ủng hộ $VAL|2+=%$ ở [parliament|e]."
@@ -60,25 +60,25 @@
 
  #Actions
  call_parliament: "Hãy gọi điện cho Quốc hội"
- call_parliament_desc: "Điều này sẽ triệu tập Quốc hội nhằm tìm kiếm sự hỗ trợ để giải quyết một [parliament_issue|e], thay đổi [policies|e] trong [laws|e] của chúng ta, tạo ra một [casus_belli|e], nâng cao hơn [taxes|e] hoặc lớn hơn [army_levies|e] và [navy_levies|e].\n\nTrong phiên họp này, chúng ta sẽ nhận được các hiệu ứng sau: [ShowModifier('parliament_in_session')], [ShowModifier('parliament_location')]; và hoặc [ShowModifier('parliament_in_capital')] hoặc [ShowModifier('parliament_outside_capital')] tùy thuộc vào [location|e] đã chọn."
- 
+ call_parliament_desc: "Điều này sẽ triệu tập Quốc hội nhằm tìm kiếm sự hỗ trợ để giải quyết một [parliament_issue|e], thay đổi [policies|e] trong [laws|e] của chúng ta, tạo ra một [casus_belli|e], nâng cao hơn [taxes|e] hoặc lớn hơn [army_levies|e] và [navy_levies|e].\n\nTrong phiên họp này, chúng ta sẽ nhận được các hiệu ứng sau: [ShowModifier('parliament_in_session')], [ShowModifier('parliament_location')]; và hoặc [ShowModifier('parliament_in_capital')] hoặc [ShowModifier('parliament_outside_capital')] tùy thuộc vào [location|e] đã chọn.\n\n\n"
+
  request_more_taxes: "Yêu cầu bổ sung thuế"
  request_more_taxes_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] cho phép chúng tôi thu thập thêm [tax|e] từ [estates|e]."
- 
+
  ask_for_larger_levies: "Yêu cầu mức thuế cao hơn"
  ask_for_larger_levies_desc: "Yêu cầu [estates|e] của [Player.GetGovernment.GetParliament.GetName] chúng tôi cung cấp [army_levies|e] và [navy_levies|e] lớn hơn khi được yêu cầu."
- 
+
  ask_for_law_changes: "Yêu cầu thay đổi luật"
  ask_for_law_changes_desc: "Yêu cầu [estates|e] phê duyệt việc chúng tôi thay đổi một [policy|e] cụ thể trong [laws|e] của chúng tôi."
  ask_for_law_changes_select_law_title: "Chọn một [law|e] mà [Player.GetGovernment.GetParliament.GetName] của chúng tôi sẽ đồng ý thay đổi."
  ask_for_law_changes_select_policies_title: "Chọn một [policy|e] mà [Player.GetGovernment.GetParliament.GetName] của chúng tôi sẽ đồng ý thay đổi."
- 
- 
+
+
  prepare_for_war_select_title: "Chọn [country|e] để nhận [casus_belli|e]"
  prepare_for_war_select_province_title: "Chọn [province|e] để đặt làm [war_goal|e]"
  select_a_country_to_get_casus_belli_on: "Chọn một [country|e] mà [Player.GetGovernment.GetParliament.GetName] của chúng tôi sẽ cấp cho chúng tôi một [casus_belli|e]."
  prepare_for_war: "Tạo ra lý do gây chiến"
- prepare_for_war_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] phê duyệt một [war|e] bằng cách cung cấp cho chúng tôi một [casus_belli|e] hợp lệ.\n• Chúng tôi sẽ chọn một quốc gia không phải là [rebel|e] quốc gia hoặc [subject|e] của chúng tôi, nằm trong [diplomatic_range|e] của chúng tôi và hiện tại chúng tôi không có [truce|e], để nhận được: \n[ShowCasusBelliName('cb_parliament_conquer_province')] [casus_belli|e].\n• [casus_belli|e] sẽ kéo dài [GetDefine('NDiplomacy','CASUS_BELLI_MONTHS')] tháng ([Divide_int32(GetDefine('NDiplomacy','CASUS_BELLI_MONTHS'), '(int32)12')] năm)."
+ prepare_for_war_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] phê duyệt một [war|e] bằng cách cung cấp cho chúng tôi một [casus_belli|e] hợp lệ.\n• Chúng tôi sẽ chọn một quốc gia không phải là [rebel|e] quốc gia hoặc [subject|e] của chúng tôi, nằm trong [diplomatic_range|e] của chúng tôi và hiện tại chúng tôi không có [truce|e], để nhận được: \n[ShowCasusBelliName('cb_parliament_conquer_province')] [casus_belli|e].\n• [casus_belli|e] sẽ kéo dài [GetDefine('NDiplomacy','CASUS_BELLI_MONTHS')] tháng ([Divide_int32(GetDefine('NDiplomacy','CASUS_BELLI_MONTHS'), '(int32)12')] năm).\n"
  PARLIAMENT_IN_SESSION: "[Player.GetGovernment.GetParliament.GetName] trong Phiên"
 
  #Issues
@@ -271,11 +271,11 @@
  appease_english_population_desc: "Thần dân của chúng ta ở Anh đã thể hiện sự bất mãn bất chấp tuyên bố của chúng ta. Việc cho họ thấy rằng chúng ta không phải là kẻ áp bức có thể giúp xoa dịu họ."
  increase_control_in_britain: "Tăng cường kiểm soát ở Anh"
  increase_control_in_britain_desc: "Quần đảo Anh bị tách biệt khỏi phần còn lại của lục địa châu Âu, khiến việc cai trị chúng ta trở nên khó khăn hơn. Chúng ta cần nỗ lực để vượt qua thách thức này và tăng cường quyền kiểm soát của mình ở đó."
- 
+
  tolerance_of_non_hindus: "Sự khoan dung đối với người ngoại đạo"
  tolerance_of_non_hindus_desc: "Vì vương quốc của chúng ta là một quốc gia đa tôn giáo, và người cai trị lại tin tưởng vào sự khoan dung, chúng ta nên cho phép những tín ngưỡng khác nhau này tồn tại trong đất nước mình."
  VIJ_ALL_NON_HINDU_POPS_GAIN_SATISFACTION: "Tất cả [heretics|e] và [heathen|e] [pops|e] của chúng ta sẽ đạt được [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]."
- 
+
  increase_non_hindu_control: "Kiểm soát những người ngoại đạo"
  increase_non_hindu_control_desc: "Thay vì để đất nước ta tràn ngập nhiều tín ngưỡng khác nhau, chúng ta nên cố gắng kiểm soát chúng chặt chẽ hơn để tránh họ nổi loạn."
  VIJ_ALL_NON_HINDU_POPS_LOCATIONS_GAIN_CONTROL: "Tất cả [locations|e] của chúng tôi với ít nhất #Y 5%#! [heretics|e] hoặc [heathen|e] [pops|e] sẽ nhận được [ShowNamedValue('control_mild_bonus')|+=2%] [control|e]."
@@ -319,7 +319,7 @@
  union_enforce_law_implementation: "Thực thi pháp luật"
  union_enforce_law_implementation_desc: "Một số thành viên của [GetInternationalOrganizationType('union').GetName] hoặc là người mới hoặc đã tìm cách đẩy lùi mọi nỗ lực tập trung hóa $union$. Cần phải thực thi những luật này ở mỗi thành viên nếu chúng ta muốn sáp nhập các thành viên khác một cách suôn sẻ."
  union_enforce_law_implementation_at: "Mỗi [member|e] đặt [union_integration_level_member|e] của họ trong [THIS.GetInternationalOrganization.GetName] thành [THIS.GetInternationalOrganization.GetModifierValueString('union_integration_level')]"
- 
+
  #Agendas
  #Agenda to add a privilege for the estate
  pa_add_privilege: "Cấp đặc quyền"

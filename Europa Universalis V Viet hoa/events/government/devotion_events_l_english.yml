@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  devotion_events.1.title: "Bệnh viện Đa khoa"
  devotion_events.1.desc: "Đã có đề xuất thành lập một trung tâm [ShowBuildingTypeName('hospital')|l] chung, nơi những người cần giúp đỡ sẽ được chào đón và hỗ trợ. Sức khỏe cộng đồng rất quan trọng, và việc cung cấp một khóa học hộ sinh miễn phí cùng một số cơ sở để phòng chống dịch bệnh sẽ nâng cao đời sống của mọi người."
  devotion_events.1.a: "Chúng ta còn chờ gì nữa? Làm đi!"
@@ -24,7 +24,7 @@
  devotion_events.6.a: "Đất nước chúng ta là [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip] và sẽ luôn luôn là [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip]!"
  devotion_events.6.b: "Công nhận quyền tự do tôn giáo hoàn toàn cho [target_location.GetRank.GetNameWithNoTooltip]."
  devotion_events.7.title: "Niềm tin sai lầm"
- devotion_events.7.desc: "Một trong những mục đích của chúng tôi là truyền bá đức tin và bảo vệ nó khỏi dị giáo. Đó là một lý tưởng cao cả, nhưng khi dị giáo tấn công ngay trong lòng đất nước chúng ta, điều đó làm chúng ta hổ thẹn. Người dân của [target_location.GetRank.GetName] không theo đức tin và nếu tình trạng này không được giải quyết sớm, nó sẽ mang lại cho chúng ta nỗi hổ thẹn lớn."
+ devotion_events.7.desc: "Một trong những mục đích của chúng tôi là truyền bá đức tin và bảo vệ nó khỏi dị giáo. Đó là một lý tưởng cao cả, nhưng khi dị giáo tấn công ngay trong lòng đất nước chúng ta, điều đó làm chúng ta hổ thẹn. Người dân của [target_location.GetRank.GetName] không theo đức tin và nếu tình trạng này không được giải quyết sớm, nó sẽ mang lại cho chúng ta nỗi hổ thẹn lớn.[ROOT.GetCountry.GetFlavorRank][ROOT.GetCountry.GetReligion.GetAdjective][target_location.GetName][ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip]"
  devotion_events.7.a: "Tăng cường nỗ lực cải đạo những người dị giáo."
  devotion_events.7.b: "Rồi chúng ta sẽ phải xấu hổ."
  devotion_events.8.title: "Làm giả giấy tờ"
@@ -82,7 +82,7 @@
  devotion_events.23.a: "Hãy bỏ qua sự suy đồi của [target_ruler.GetNameWithNoTooltip]."
  devotion_events.23.b: "Hãy cố gắng thay đổi."
  devotion_events.24.title: "Những tình nguyện viên cho cuộc chiến thánh thiện"
- devotion_events.24.desc: "Được truyền cảm hứng từ sự nghiệp thiêng liêng của chúng ta, các tình nguyện viên từ khắp nơi trên thế giới đã đến để giúp chống lại những kẻ ngoại đạo và truyền bá đức tin chân chính!"
+ devotion_events.24.desc: "Được truyền cảm hứng từ sự nghiệp thiêng liêng của chúng ta, các tình nguyện viên từ khắp nơi trên thế giới đã đến để giúp chống lại những kẻ ngoại đạo và truyền bá đức tin chân chính![ROOT.GetCountry.GetReligion.GetAdjective]"
  devotion_events.24.a: "Tuyệt vời! Một sáng kiến rất hay."
  devotion_events.100.title: "Mâu thuẫn giữa [target_location.GetRank.GetNameWithNoTooltip|U] và [ROOT.GetCountry.GetFlavorRank]"
  devotion_events.100.desc: "Mối thù địch lâu dài giữa [ROOT.GetCountry.GetFlavorRank] và [target_location.GetRank.GetName] của [target_location.GetName] chúng ta đã làm tổn hại mối quan hệ giữa chúng ta trong nhiều năm. [target_location.GetRank.GetNameWithNoTooltip] đang tìm kiếm sự tự do khỏi quyền lực của [target_ruler.GetName], và không sẵn lòng che chở những người tiền nhiệm [ROOT.GetCountry.GetGovernment.GetRulerTitle] và [target_ruler.GetHerHis] của chúng ta trong thời kỳ bất ổn và chiến tranh."
@@ -114,7 +114,7 @@
  devotion_events.117.desc: "Một nhóm các nhà sư đã tịch thu một nhà thờ [ShowReligionAdjective('calvinist')] ở [target_location.GetName]! Hành động của họ không được [target_ruler.GetName] chấp thuận và nếu chúng tôi biết về ý định của họ, chúng tôi đã thuyết phục các nhà sư chọn một tòa nhà khác cho nhà nguyện của họ. Điều này dĩ nhiên đã làm người dân của [target_location.GetRank.GetName] bị ảnh hưởng rất buồn, và mặc dù chúng tôi đã buộc các nhà sư phải trả lại nhà thờ, nhưng [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đang tức giận sẽ không quên sự xúc phạm này."
  devotion_events.117.a: "Họ còn muốn gì nữa?"
  devotion_events.118.title: "Hallesches Heilthum"
- devotion_events.118.desc: "[old_ruler.GetName] quá cố lo sợ cho [old_ruler.GetHerHis] về chỗ ở trên thiên đường và đã thu thập nhiều thánh tích để đảm bảo rằng [old_ruler.GetHerHis] sẽ phải ở trong luyện ngục càng ít càng tốt. Khi những người hầu thu thập đồ đạc của [old_ruler.GetHerHis], họ đã phát hiện ra 8100 thánh tích và 42 bộ xương thánh được cất giấu ở nhiều nơi khác nhau trong dinh thự của [old_ruler.GetNameWithNoTooltip]."
+ devotion_events.118.desc: "[old_ruler.GetName] quá cố lo sợ cho  về chỗ ở trên thiên đường và đã thu thập nhiều thánh tích để đảm bảo rằng [old_ruler.GetHerHis] sẽ phải ở trong luyện ngục càng ít càng tốt. Khi những người hầu thu thập đồ đạc của [old_ruler.GetHerHis], họ đã phát hiện ra 8100 thánh tích và 42 bộ xương thánh được cất giấu ở nhiều nơi khác nhau trong dinh thự của [old_ruler.GetNameWithNoTooltip]."
  devotion_events.118.a: "Việc bán giấy xá tội là nguyên nhân gây ra [ROOT.GetCountry.GetReligion.GetNameWithNoTooltip]! Hãy giấu chúng đi."
  devotion_events.118.b: "Có lẽ họ đã giúp [old_ruler.GetNameWithNoTooltip] lên thiên đường?"
  devotion_events.119.title: "Tin đồn về đầu ngựa"
@@ -193,4 +193,4 @@
  devotion_events.219.desc: "Chưa đầy vài tháng kể từ khi chúng tôi bổ nhiệm một Qāḍī mới - một thẩm phán xét xử theo $sharia$ - cho mỗi tỉnh của chúng tôi, vậy mà nhiều người trong số họ đã đến gặp chúng tôi với vẻ mặt cau có và ánh mắt lo lắng. Họ kể cho chúng tôi nghe về sự suy đồi của người dân, tội ác và những hành vi bất kính của họ. Họ đã nhắc nhở chúng tôi một cách nghiêm khắc về Ḥisba, bổn phận được thần thánh ban cho chúng tôi là can thiệp, ra lệnh điều đúng và ngăn cấm điều sai. Luật của [ROOT.GetCountry.GetReligion.GetGodName] phải được tuân theo. Người dân của chúng tôi cần muṭṭawwi'īn - cảnh sát tôn giáo - để thực thi $sharia$."
  devotion_events.219.a: "Tìm kiếm tình nguyện viên và huấn luyện họ trở thành Muḥtasibīn."
  devotion_events.219.b: "Đây không phải là cách giải quyết đúng đắn."
- 
+

@@ -1,6 +1,6 @@
-﻿l_english: 
- DUMMY: "(chỗ giữ chỗ)"
- DUMMY_ADJ: "(chỗ giữ chỗ)"
+﻿l_english:
+ DUMMY: "(chỗ giữ chỗ)[country|e]"
+ DUMMY_ADJ: "(chỗ giữ chỗ)[country|e]"
  PIR: "Cướp biển"
  PIR_ADJ: "Cướp biển"
  MER: "Lính đánh thuê"
@@ -4062,7 +4062,7 @@
  SML_ADJ: "Sanmalan"
  ILC: "Ilocos"
  ILC_ADJ: "Ilocos"
- #Kongo Region 
+ #Kongo Region
  VUN: "Vungu"
  VUN_ADJ: "Vungu"
  NSU: "Nsudi"

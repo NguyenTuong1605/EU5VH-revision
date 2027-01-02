@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ven_papal_interdicts.1000.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] Lệnh cấm"
  flavor_ven_papal_interdicts.1000.entry: "$flavor_ven_papal_interdicts.1000.title$"
  flavor_ven_papal_interdicts.1000.desc: "[GetCountry('PAP').GetGovernment.GetRulerTitle] đã đặt [ROOT.GetCountry.GetName] dưới lệnh cấm, bề ngoài là để đáp trả sự tự do của chủ nghĩa cuồng tín tôn giáo tồn tại trong thành phố, điều mà rõ ràng là một sự xúc phạm liên tục đối với [GetCountry('PAP').GetName]. Tuy nhiên, rõ ràng với chúng tôi rằng đây chỉ là một mưu mẹo mà họ đang sử dụng để thúc đẩy tham vọng của mình."

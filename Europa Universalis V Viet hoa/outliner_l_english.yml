@@ -1,7 +1,7 @@
-﻿l_english: 
+﻿l_english:
  OUTLINER_SHOWHIDE_TOOLTIP: "#T Bật/Tắt Trình phác thảo#!\nTrình phác thảo chứa thông tin truy cập nhanh và trạng thái về những thứ quan trọng như [armies|e], [navies|e], các trận chiến, các nhân vật không trung thành và nhiều hơn nữa."
  OUTLINER_SETTINGS: "#T Cấu hình Outliner#!\nMở ra một menu cho phép bạn cấu hình những gì bạn muốn thấy trong outliner của mình."
- 
+
  OUTLINER_CATEGORY_NAME_PLAYER: "Người chơi"
  OUTLINER_CATEGORY_NAME_COUNTRY: "$game_concept_countries$"
  OUTLINER_CATEGORY_NAME_IO: "$game_concept_international_organizations$"
@@ -32,7 +32,7 @@
 
  OUTLINER_ENTRY_PARLIAMENT_DAYS_LEFT: "[Parliament.GetRemainingParliamentDuration] ngày còn lại"
  OUTLINER_ENTRY_PARLIAMENT_CURRENT_SUPPORT: "[Parliament.GetParliamentIssueSupport|2G%]"
-  
+
  OUTLINER_CATEGORY_CONSTRUCTIONS_ARMIES: "Công trình xây dựng của quân đội"
 
  OUTLINER_CATEGORY_WARS_NAME: "Thể loại Chiến tranh"
@@ -167,31 +167,31 @@
  OUTLINER_ITEM_GEOPOLITICS_PRIVATEERS_TOOLTIP: "Mở tab Privateers"
  OUTLINER_ITEM_GEOPOLITICS_PRIVATEERS_STATUS: "$POWER|2%Y$"
 
- 
+
  INTEGRATION_TEXT_OUTLINER: "$CURR|2Y$/$NEED$"
- INTEGRATE_OUTLINER_TT: "[integration|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do:\n$WHY$\nViệc tích hợp dự kiến sẽ hoàn thành vào khoảng $WHEN|Y$."
+ INTEGRATE_OUTLINER_TT: "[integration|e] tiến triển với  mỗi tháng do:\n$WHY$\nViệc tích hợp dự kiến sẽ hoàn thành vào khoảng $WHEN|Y$.$SPEED|+=/$"
  INTEGRATE_OUTLINER_NEVER_TT: "Quá trình tích hợp diễn ra với tốc độ $SPEED|+=/$ mỗi tháng do:\n$WHY$"
  OUTLINER_IMPROVE_OPINION: "$CURRENT_OPINION|2+$ + $DELTA|2+$ ($TOTAL_IMPROVED|0+$/$MAX|0+$)"
  ANNEXATION_TEXT_OUTLINER: "$TIME$ ($CURR|0Y$/$NEED|0Y$)"
  ANNEXATION_OUTLINER_STALLED: "Bị kẹt"
- ANNEX_OUTLINER_TT: "[annexation|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do:\n$WHY$\nViệc sáp nhập dự kiến sẽ hoàn thành vào khoảng $WHEN|Y$."
- ANNEX_OUTLINER_NEVER_TT: "[annexation|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do:\n$WHY$"
- CREATE_CB_OUTLINER: "$VAL|2%/$ (~$THÁNG|Năm$tháng)"
+ ANNEX_OUTLINER_TT: "[annexation|e] tiến triển với  mỗi tháng do:\n$WHY$\nViệc sáp nhập dự kiến sẽ hoàn thành vào khoảng $WHEN|Y$.$SPEED|+=/$"
+ ANNEX_OUTLINER_NEVER_TT: "[annexation|e] tiến triển với  mỗi tháng do:\n$WHY$$SPEED|+=/$"
+ CREATE_CB_OUTLINER: "$VAL|2%/$ (~tháng)$MONTHS|Y$"
  CREATE_CB_OUTLINER_NO_ETA: "$VAL|2%/$"
  CREATING_CASUS_BELLI_TT: "Tiến độ hàng tháng là #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=/%L$#!"
  SPY_NETWORK_OUTLINER_VAL: "$VAL|0$"
  FAVORS_OUTLINER_VAL: "$VAL|0$"
- 
+
  DAYS_LEFT_IN_OCCUPATION: "$DAYS|Y$ Days(s)"
 
  OUTLINER_IO_LAW_DEBATE: "#L [IOLawOutlinerEntry.GetOutlinerName]#! đang được tranh luận"
  OUTLINER_IO_LAW_DEBATE_SHORT: "[IOLawOutlinerEntry.GetDaysLeft|0]$DAYS_SHORT_LOC$"
- 
+
  OUTLINER_ITEM_WAR: "[WAR.GetName]"
-  
+
  OUTLINER_CATEGORY_HUMAN_PLAYERS: "Người chơi"
  OUTLINER_CATEGORY_HUMAN_PLAYERS_TOOLTIP: "Người chơi"
- OUTLINER_ITEM_HUMAN_PLAYER_TOOLTIP: "$NAME$ ($USER$) đóng vai @[COUNTRY.GetFlag]! [COUNTRY.GetName]"
+ OUTLINER_ITEM_HUMAN_PLAYER_TOOLTIP: "$NAME$ ($USER$) đóng vai @! [COUNTRY.GetName][COUNTRY.GetFlagIconWithNoTooltip]"
  OUTLINER_ITEM_HUMAN_PLAYER_NO_COUNTRY_TOOLTIP: "$USER$ chưa chọn quốc gia nào"
  OUTLINER_ITEM_HUMAN_PLAYER_OBSERVER_TOOLTIP: "$NAME$ ($USER$) đóng vai trò là người quan sát"
  OUTLINER_PLAYER_CURRENT_SCORE: "Hiện tại [score|E]: #Y [Score.GetScore|2L]#!"

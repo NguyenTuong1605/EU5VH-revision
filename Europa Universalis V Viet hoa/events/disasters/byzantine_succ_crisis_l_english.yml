@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   byzantine_succ_crisis.1.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] Yêu cầu bồi thường"
   byzantine_succ_crisis.1.desc: "Trong thời điểm khó khăn này, những kẻ cơ hội tự xưng là [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] nhắc nhở chúng ta rằng [target_character2.GetName] là thành viên của tầng lớp chúng. Với những lời đe dọa mơ hồ và những lời nói suông, chúng đang cố gắng ép buộc thu lợi nhuận bằng tiền để đổi lấy sự ủng hộ ít ỏi và ngày càng giảm sút của chúng."
   byzantine_succ_crisis.1.a: "Khỏe."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  catholic_flavor.1.title: "Nhà thuyết giáo có sức ảnh hưởng"
  catholic_flavor.1.desc: "Một nhà thuyết giáo trẻ mộ đạo tên là [target_character.GetName] gần đây đã lên tiếng về việc chúng ta tuân thủ nghiêm túc những lời dạy của Đức Thánh Cha trong [pope_capital_scope.GetName] như thế nào. Điều này chỉ có thể tốt cho tương lai của chúng ta."
  catholic_flavor.1.a: "Gửi anh ta đến [pope_capital_scope.GetNameWithNoTooltip]."

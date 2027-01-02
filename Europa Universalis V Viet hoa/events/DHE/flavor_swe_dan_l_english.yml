@@ -1,13 +1,13 @@
-﻿l_english: 
+﻿l_english:
  flavor_swe_dan.1.title: "Số phận của miền Nam Halland"
  flavor_swe_dan.1.entry: "$flavor_swe_dan.1.title$"
  flavor_swe_dan.1.desc: "[GetCountry('DAN').GetLongName] vẫn còn nợ, và chúng ta có tiền dư dả. Chúng ta có thể đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')] từ họ, để thống nhất đất đai của chúng ta ở Scania."
  flavor_swe_dan.1.historical_info: "Năm 1341, Vua Magnus IV Eriksson của Thụy Điển đã giành được vùng Halland phía nam từ người Đan Mạch đang nghèo khó. Vụ mua bán này là một thắng lợi về mặt ngoại giao và chiến lược, giúp Thụy Điển củng cố vị thế của mình trên bờ biển phía tây và tiếp cận gần hơn với các tuyến đường thương mại quan trọng. Mặc dù Halland sau này trở thành chiến trường giữa Đan Mạch và Thụy Điển, nhưng việc giành được vùng đất này đánh dấu sự khẳng định ảnh hưởng sớm của Thụy Điển trong khu vực."
  flavor_swe_dan.1.a: "Hãy đưa ra lời đề nghị!"
  flavor_swe_dan.1.b: "Chúng ta có thể sử dụng số tiền đó vào những việc khác hiệu quả hơn."
- 
+
  flavor_swe_dan_offer: "Nếu họ chấp nhận, chúng tôi sẽ trả #Y 250#!@gold!"
- 
+
  flavor_swe_dan.2.title: "$flavor_swe_dan.1.title$"
  flavor_swe_dan.2.desc: "Chúng ta vẫn còn nợ nần, và giờ [GetCountry('SWE').GetLongName] đã đề nghị mua [ShowLocationName('laholm')] và [ShowLocationName('asbo')]. Chúng ta phải làm gì đây?"
  flavor_swe_dan.2.a: "Chúng ta cần tiền!"

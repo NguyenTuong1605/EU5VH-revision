@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
 
   winter_events.4.title: "Cánh đồng lạnh và ẩm ướt"
   winter_events.4.desc: "Giá rét đã bao trùm chúng ta khá lâu rồi. Mùa màng dường như ngày càng thu hẹp trong mắt người dân địa phương khi nhiều kho thóc cạn kiệt lương thực với tốc độ đáng báo động. Nạn nhân mới nhất của nạn đói là [target_province_1.GetName]. Khi mùa hè ngắn lại, các loại ngũ cốc cần ánh nắng mặt trời không cho năng suất như những năm trước. Sẽ thật khôn ngoan nếu cố gắng giảm bớt tình trạng này, nếu không chúng ta sẽ gặp phải rủi ro và dịch bệnh lây lan không kiểm soát!"
@@ -11,7 +11,7 @@
 
   winter_events.5.title: "Băng nổi"
   winter_events.5.desc: "Sự lan rộng của mùa đông và nhiệt độ thấp hơn đã ảnh hưởng đến các tuyến đường quan trọng mà tàu thuyền sử dụng để vận chuyển hàng hóa đến và đi từ [ShowProvinceDefinitionName('icelandic_coast_province')]. Sự tiến triển của băng dường như ngày càng mở rộng và toàn bộ hòn đảo dường như bị bao vây bởi những bức tường trắng.\n\nNhững ngư dân và thợ săn cá voi thường xuyên đi qua vùng biển này báo cáo rằng các tảng băng trôi xung quanh hòn đảo không còn rút lui khi mùa xuân đến, khiến khu vực này trở nên nguy hiểm để đi qua quanh năm."
-  winter_events.5.historical_info: "Trong #italicKỷ băng hà nhỏ#!, bờ biển Iceland thường bị tắc nghẽn bởi băng biển trôi dạt, đặc biệt là từ thế kỷ 17 trở đi. Băng này, được cuốn xuống từ Bắc Cực, thường tồn tại đến tận mùa hè, cắt đứt các tuyến đường đánh bắt cá và thương mại quan trọng.\n\nVới các tàu chở hàng bị chặn, hòn đảo phải đối mặt với những thời kỳ cô lập và khó khăn kéo dài, vật lộn với tình trạng thiếu lương thực và căng thẳng kinh tế. Biển không đóng băng hoàn toàn, nhưng băng đã khiến cuộc sống vốn đã khó khăn của Iceland càng trở nên khó khăn hơn trong những thế kỷ lạnh giá đó."
+  winter_events.5.historical_info: "Trong #italic Kỷ băng hà nhỏ#!, bờ biển Iceland thường bị tắc nghẽn bởi băng biển trôi dạt, đặc biệt là từ thế kỷ 17 trở đi. Băng này, được cuốn xuống từ Bắc Cực, thường tồn tại đến tận mùa hè, cắt đứt các tuyến đường đánh bắt cá và thương mại quan trọng.\n\nVới các tàu chở hàng bị chặn, hòn đảo phải đối mặt với những thời kỳ cô lập và khó khăn kéo dài, vật lộn với tình trạng thiếu lương thực và căng thẳng kinh tế. Biển không đóng băng hoàn toàn, nhưng băng đã khiến cuộc sống vốn đã khó khăn của Iceland càng trở nên khó khăn hơn trong những thế kỷ lạnh giá đó."
   winter_events.5.a: "Một pháo đài băng giá!"
   freeze_iceland_tt: "[seazones|e] bao quanh [ShowProvinceDefinitionNameWithNoTooltip('icelandic_coast_province')] sẽ bị [ShowModifier('floating_ices_modifier')] phân rã [modifier|e]"
 
@@ -23,7 +23,7 @@
 
   winter_events.7.title: "Những đồng cỏ chết ở [ShowAreaNameWithNoTooltip('greenland_area')]"
   winter_events.7.desc: "Nhiều thế kỷ trước, những thủy thủ và người định cư dũng cảm đầu tiên đặt chân lên [ShowAreaName('greenland_area')] đã mang theo cừu và dê. Những con vật này gặm cỏ trên các đồng cỏ ven biển phía nam của hòn đảo, nơi khí hậu, mặc dù lạnh, vẫn cho phép chăn nuôi du mục. Những người định cư đã sử dụng [ShowGoodsName('wool')] để làm quần áo, chăn và các vật dụng thiết yếu khác để sinh tồn trong môi trường khắc nghiệt.\n\nTuy nhiên, vài mùa đông gần đây đã khiến việc duy trì đàn gia súc thích hợp trở nên bất khả thi. Khi các cánh đồng đóng băng, sản lượng chăn nuôi bền vững trước đây của chúng ta giờ gần như biến mất. Đồng thời, các đàn cá từng lấp đầy bờ sông của chúng ta dường như giảm dần theo từng mùa. Cuộc sống dường như vô vị và ảm đạm trong những mùa đông lạnh giá ở [ShowAreaNameWithNoTooltip('greenland_area')]."
-  winter_events.7.historical_info: "Trong thời kỳ Tiểu Băng hà #italic, nhiệt độ lạnh hơn, cũng như mùa vụ ngắn hơn và mùa đông khắc nghiệt hơn, đã khiến việc duy trì chăn nuôi gia súc ngày càng khó khăn. Các đồng cỏ từng nuôi cừu và dê bắt đầu bị thu hẹp dưới sự xâm lấn của băng và tầng đất đóng băng vĩnh cửu, dẫn đến sự suy giảm sản lượng [ShowGoodsNameWithNoTooltip('wool')]. Đồng thời, băng cũng khiến việc duy trì sản lượng đánh bắt cá địa phương trở nên khó khăn hơn, dẫn đến nạn đói lan rộng và sự sụt giảm mạnh nguồn dự trữ lương thực."
+  winter_events.7.historical_info: "Trong thời kỳ Tiểu Băng hà #italic, nhiệt độ lạnh hơn, cũng như mùa vụ ngắn hơn và mùa đông khắc nghiệt hơn, đã khiến việc duy trì chăn nuôi gia súc ngày càng khó khăn. Các đồng cỏ từng nuôi cừu và dê bắt đầu bị thu hẹp dưới sự xâm lấn của băng và tầng đất đóng băng vĩnh cửu, dẫn đến sự suy giảm sản lượng [ShowGoodsNameWithNoTooltip('wool')]. Đồng thời, băng cũng khiến việc duy trì sản lượng đánh bắt cá địa phương trở nên khó khăn hơn, dẫn đến nạn đói lan rộng và sự sụt giảm mạnh nguồn dự trữ lương thực.#!"
   winter_events.7.a: "Quả là một bi kịch."
 
   winter_events.8.title: "Hạn hán ở [target_province_1.GetNameWithNoTooltip]"
@@ -71,7 +71,7 @@
   winter_events.13.desc: "Cái lạnh bao trùm khắp vùng đất của chúng ta và sự thay đổi khí hậu đã ảnh hưởng tiêu cực đến mùa màng [ShowGoodsName('fruit')] trên toàn lãnh thổ. Những nông dân từng bán được vô số bao tải nông sản, giờ đây lại chết đói và chứng kiến trang trại của mình héo mòn.\n\nNhiều người đã đề xuất chuyển đổi trang trại của họ để trồng các loại cây lương thực thay thế rẻ hơn nhằm chống lại nạn đói, đặc biệt là xung quanh các cánh đồng ở [target_location.GetName]. Điều này sẽ đòi hỏi nguồn tài trợ và nỗ lực tập trung từ phía chính phủ."
   winter_events.13.a: "Chúng ta không thể lãng phí thời gian vào những việc phù phiếm như vậy."
   winter_events.13.b: "Hãy cùng nhau đầu tư vào việc chuyển đổi sản xuất."
-  
+
   winter_events.14.title: "Tấm chăn trắng sâu thẳm"
   winter_events.14.desc: "Than ôi, mùa đông vừa qua đã vô cùng khắc nghiệt. Nhiệt độ giảm xuống mức chưa từng có đã dẫn đến những trận bão tuyết thường bao phủ toàn bộ các thị trấn. [target_province.GetName] là nạn nhân mới nhất của thiên nhiên tàn nhẫn, nơi tuyết rơi đã cướp đi sinh mạng của nhiều người, xóa sổ nhà cửa, gia đình và trang trại, nằm ở vùng thấp hơn của tỉnh. Những người nông dân bất hạnh cầu cứu các tỉnh lân cận nhưng sự giúp đỡ gặp khó khăn đối với các làng mạc có ít hoặc không có đường sá."
   winter_events.14.a: "Xin gửi lời chia buồn và cầu nguyện."
@@ -83,7 +83,7 @@
   winter_events.15.a: "Chúng ta sẽ kiên trì."
   winter_events.15.b: "Hãy gửi viện trợ!"
   scales_with_location_tax_base_tt: "Mức trợ cấp được trả theo [tax_base|e] của [target_location.GetName]"
-  
+
   winter_events.100.title: "Đói khát có thể biến bất cứ ai thành kẻ trộm."
   winter_events.100.desc: "Chúng ta đã bị cướp!\n\n Một băng nhóm trộm cướp được sự giúp đỡ của những tên lính canh bất mãn đã đột nhập vào cung điện của chúng ta và cướp bóc thỏa thích. Chúng đã tẩu thoát với một phần kho bạc và toàn bộ lương thực trong kho lương thực của chúng ta.\n\n Tin tức về vụ cướp của chúng đã nhanh chóng lan rộng khắp đất nước khi bọn cướp ẩn náu trong nạn đói [target_province_scope.GetName] và giành được sự ủng hộ của dân chúng bằng cách chia sẻ chiến lợi phẩm với người nghèo và người bệnh.\n Danh tiếng của chúng ta đã bị ảnh hưởng nghiêm trọng vì sự việc này khiến chúng ta trông giống như những kẻ độc tài ngu ngốc tích trữ lương thực cho bản thân trong khi người dân phải chịu khổ."
   winter_events.100.a: "Hãy tìm và treo chúng lên!"
@@ -97,12 +97,12 @@
   winter_events.101.c: "Chúng tôi sẽ không tin vào những câu chuyện mê tín dị đoan."
 
   winter_events.102.title: "Không còn lựa chọn nào khác"
-  winter_events.102.desc: "Một chuỗi năm lạnh giá liên tiếp đã tàn phá đất đai của chúng ta đến mức lương thực chính không còn khả thi nữa. Nhiều gia đình nông dân đang tuyệt vọng cày xới những cánh đồng mà họ biết rằng năm nay cũng sẽ không cho thu hoạch. Chúng ta có thể hướng dẫn họ thay đổi sản phẩm chính sang các loại cây trồng khác, nhưng nhiều người sẽ ngần ngại mạo hiểm sinh kế của gia đình mình bằng một sự thay đổi chưa được kiểm chứng đối với lối sống của họ, nếu không có sự giúp đỡ từ lãnh chúa."
+  winter_events.102.desc: "Một chuỗi năm lạnh giá liên tiếp đã tàn phá đất đai của chúng ta đến mức lương thực chính không còn khả thi nữa. Nhiều gia đình nông dân đang tuyệt vọng cày xới những cánh đồng mà họ biết rằng năm nay cũng sẽ không cho thu hoạch. Chúng ta có thể hướng dẫn họ thay đổi sản phẩm chính sang các loại cây trồng khác, nhưng nhiều người sẽ ngần ngại mạo hiểm sinh kế của gia đình mình bằng một sự thay đổi chưa được kiểm chứng đối với lối sống của họ, nếu không có sự giúp đỡ từ lãnh chúa.[ShowGoodsName('millet')]\n\n"
   winter_events.102.a: "Hãy để họ làm những gì họ muốn."
   winter_events.102.b: "Chúng tôi sẽ chỉ đầu tư vào [target_province_scope.GetNameWithNoTooltip]."
 
   winter_events.16.title: "Mùa đông của [GetCurrentYear]"
-  winter_events.16.desc: "Những mùa đông trước đây luôn khắc nghiệt. Sự tàn phá của băng giá thường cướp đi sinh mạng của con người, mùa màng trên các trang trại. Tuy nhiên, năm nay cái lạnh đã đạt đến mức không thể tưởng tượng nổi, tấn công toàn bộ lục địa với một sức mạnh dường như đóng băng cả thời gian. Những cơn gió lạnh buốt quét qua đất liền, và dần dần, ngay cả những loài động vật và thực vật kiên cường nhất cũng phải khuất phục trước sự thống trị không thể chối cãi của mẹ thiên nhiên. Toàn bộ làng mạc bị chôn vùi dưới tuyết, kho thóc đầy ắp lương thực bị hư hỏng chỉ trong vài ngày. Ngay cả những người quây quần bên lửa cũng khó lòng chống chọi được cái lạnh thấu xương, trong khi động vật chết cóng tại chỗ, thân thể cứng đờ và không còn sự sống..."
+  winter_events.16.desc: "Những mùa đông trước đây luôn khắc nghiệt. Sự tàn phá của băng giá thường cướp đi sinh mạng của con người, mùa màng trên các trang trại. Tuy nhiên, năm nay cái lạnh đã đạt đến mức không thể tưởng tượng nổi, tấn công toàn bộ lục địa với một sức mạnh dường như đóng băng cả thời gian. Những cơn gió lạnh buốt quét qua đất liền, và dần dần, ngay cả những loài động vật và thực vật kiên cường nhất cũng phải khuất phục trước sự thống trị không thể chối cãi của mẹ thiên nhiên. Toàn bộ làng mạc bị chôn vùi dưới tuyết, kho thóc đầy ắp lương thực bị hư hỏng chỉ trong vài ngày. Ngay cả những người quây quần bên lửa cũng khó lòng chống chọi được cái lạnh thấu xương, trong khi động vật chết cóng tại chỗ, thân thể cứng đờ và không còn sự sống...\n\n"
   winter_events.16.historical_info: "Mùa đông năm 1709, được biết đến với tên gọi #italicĐại Băng Giá#!, là một trong những mùa đông lạnh nhất từng được ghi nhận ở châu Âu. Nó càn quét phần lớn lục địa, đặc biệt ảnh hưởng nặng nề đến Pháp, Ý, Anh và Scandinavia. Từ cuối tháng 12 năm 1708 đến tháng 3 năm 1709, nhiệt độ giảm mạnh, bao phủ mặt đất bằng tuyết và băng trong nhiều tuần. Các con sông lớn như sông Thames ở Anh và sông Seine ở Pháp đóng băng hoàn toàn, làm gián đoạn thương mại và đi lại. Cái lạnh thấu xương dẫn đến khó khăn trên diện rộng, để lại dấu ấn lâu dài trong lịch sử châu Âu."
   winter_events.16.a: "Chúng ta đã làm gì để phải gánh chịu hình phạt như vậy!?"
   food_stockpiles_go_bad_depending_on_winter_tt: "[food|e] kho dự trữ trên khắp [provinces|e] của chúng ta sẽ #R bị ảnh hưởng#! tùy thuộc vào [winter_level|e] [locations|e] của chúng"
@@ -117,12 +117,12 @@
   winter_events.18.desc: "Mùa đông vừa qua đã gây thiệt hại cho người dân cũng như sản xuất trên khắp [ShowGoodsNameWithNoTooltip('lumber')] khu vực [ROOT.GetCountry.GetFlavorRank] của chúng tôi. Với đường dây cung ứng ngắn hơn và tai nạn thường xuyên do thời tiết lạnh, ngày càng nhiều người phải chịu đựng sự khắc nghiệt của băng giá.\n\n Ở những nơi mùa đông khắc nghiệt hơn nữa, thật không may, đã có một số tai nạn được báo cáo, với cái chết bi thảm của công nhân do điều kiện làm việc khắc nghiệt và không khoan nhượng."
   winter_events.18.a: "Điều này khá đáng báo động."
   workers_may_quit_or_have_accidents_here_tt: "Công nhân tại $lumber$ [rgo|e] ở [locations|e] đã đề cập ở trên có thể gặp tai nạn chết người hoặc phải chuyển đổi nghề nghiệp"
-  
+
   winter_events.103.title: "Một nơi lạnh lẽo và cay đắng"
   winter_events.103.desc: "Vùng đất lạnh giá và cằn cỗi của [target_province_scope.GetName] đã phá hủy tinh thần của ngay cả những người định cư kiên cường nhất của chúng ta, nhiều người trong số họ đã bắt đầu trở về nhà và những người còn lại phàn nàn rằng lãnh thổ này chỉ là một vùng đất hoang lạnh giá, không có gì để trồng trọt hay khai thác.\n\nThuộc địa này chắc chắn sẽ thất bại nếu không có sự đầu tư mới vào nỗ lực khảo sát tài nguyên của khu vực."
   winter_events.103.a: "Hãy gửi số tiền cần thiết."
   winter_events.103.b: "Chúng ta không thể tiếp tục hỗ trợ nó nữa."
-  
+
   winter_events.104.title: "Một bữa tiệc cho sói"
   winter_events.104.desc: "Mùa hè khô hạn và nhiều gió năm nay đã làm suy yếu nghiêm trọng đàn gia súc trên khắp cả nước, nhưng tỉnh [target_province_scope.GetName] lại chịu ảnh hưởng nặng nề nhất. Nông dân ở đây báo cáo rằng, giờ đây, với sự xuất hiện của mùa đông khắc nghiệt này, nhiều đàn gia súc của họ đang bị tàn phá bởi dịch bệnh khi chúng tụm lại với nhau trong một nỗ lực vô vọng để tránh cái lạnh thấu xương."
   winter_events.104.a: "Hãy gửi cho họ một ít vàng để họ xây dựng lại trang trại."

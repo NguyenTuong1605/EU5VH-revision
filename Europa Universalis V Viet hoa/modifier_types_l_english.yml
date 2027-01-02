@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  MODIFIER_TYPE_NAME_selling_efficiency: "Hiệu quả bán hàng"
  MODIFIER_TYPE_DESC_selling_efficiency: "$game_concept_selling_efficiency_desc$"
  MODIFIER_TYPE_NAME_export_efficiency: "Hiệu quả xuất khẩu"
@@ -233,12 +233,12 @@
  MODIFIER_TYPE_DESC_global_monthly_urban_control: "Đây là mức độ [control|e] sẽ thay đổi trong tất cả [urban_locations|e] trong một [country|e]."
  MODIFIER_TYPE_NAME_global_monthly_rural_control: "Kiểm soát nông thôn hàng tháng"
  MODIFIER_TYPE_DESC_global_monthly_rural_control: "Đây là mức độ [control|e] sẽ thay đổi trong tất cả [rural_locations|e] trong một [country|e]."
- 
+
  MODIFIER_TYPE_NAME_local_monthly_control_decline: "Mức giảm kiểm soát hàng tháng"
  MODIFIER_TYPE_DESC_local_monthly_control_decline: "Đây là mức độ giảm của [control|e] khi nó vượt quá mức tối đa trong [location|e]."
  MODIFIER_TYPE_NAME_global_monthly_control_decline: "Mức giảm kiểm soát hàng tháng"
  MODIFIER_TYPE_DESC_global_monthly_control_decline: "Đây là mức độ giảm của [control|e] khi nó vượt quá mức tối đa trong tất cả [locations|e] trong [country|e]."
- 
+
  MODIFIER_TYPE_NAME_local_rgo_build_time: "Mở rộng thời gian nguyên liệu thô"
  MODIFIER_TYPE_DESC_local_rgo_build_time: "Điều này ảnh hưởng đến thời gian cần thiết để mở rộng số lượng [pops|e] tập hợp [raw_materials|e] trong [location|e]."
  MODIFIER_TYPE_NAME_global_rgo_build_time: "Mở rộng thời gian nguyên liệu thô"
@@ -251,8 +251,8 @@
  MODIFIER_TYPE_DESC_global_maritime_presence_modifier: "Điều này ảnh hưởng đến [maritime_presence|e] trong tất cả [seazones|e] liền kề với tất cả [locations|e] thuộc sở hữu của [country|e]."
  MODIFIER_TYPE_NAME_global_maritime_presence_decay: "Sự suy giảm hiện diện hàng hải"
  MODIFIER_TYPE_DESC_global_maritime_presence_decay: "Điều này ảnh hưởng đến sự suy giảm của [maritime_presence|e] hiện tại trong tất cả [seazones|e] liền kề với tất cả [locations|e] thuộc sở hữu của [country|e]."
- 
- MODIFIER_TYPE_NAME_sea_cost_on_distance_from_capital_when_maritime: "@maritime! Chi phí lân cận với [maritime_presence]"
+
+ MODIFIER_TYPE_NAME_sea_cost_on_distance_from_capital_when_maritime: " Chi phí lân cận với [maritime_presence]@maritime_presence!"
  MODIFIER_TYPE_DESC_sea_cost_on_distance_from_capital_when_maritime: "Điều này ảnh hưởng đến chi phí [proximity|e] giữa [locations|e] khi đi qua [seazone|e] với [maritime_presence|e]."
  MODIFIER_TYPE_NAME_sea_cost_on_distance_from_capital: "Chi phí lân cận không có [maritime_presence]"
  MODIFIER_TYPE_DESC_sea_cost_on_distance_from_capital: "Điều này ảnh hưởng đến chi phí [proximity|e] giữa [locations|e] khi đi qua [seazone|e] không liền kề với bất kỳ vùng đất nào."
@@ -265,7 +265,7 @@
  MODIFIER_TYPE_NAME_port_cost_distance_from_capital: "@port!Chi phí gần qua cảng"
  MODIFIER_TYPE_DESC_port_cost_distance_from_capital: "Điều này ảnh hưởng đến chi phí [proximity|e] giữa [locations|e] khi chuyển từ [port|e] sang [seazone|e] hoặc ngược lại."
  MODIFIER_TYPE_NAME_local_port_cost_distance_impact: "Tác động lân cận thông qua cảng"
- MODIFIER_TYPE_DESC_local_port_cost_distance_impact: "@port!Điều này ảnh hưởng đến [proximity|e] chi phí giữa [locations|e] khi đi vào [seazone|e] hoặc đi ra khỏi đó."
+ MODIFIER_TYPE_DESC_local_port_cost_distance_impact: "@port!Điều này ảnh hưởng đến [proximity|e] chi phí giữa [locations|e] khi đi vào [seazone|e] hoặc đi ra khỏi đó.[port|e]"
  MODIFIER_TYPE_NAME_land_cost_going_downstream: "@river! Chi phí khoảng cách khi đi xuôi dòng sông"
  MODIFIER_TYPE_DESC_land_cost_going_downstream: "Điều này ảnh hưởng đến chi phí [proximity|e] giữa [locations|e] khi đi qua hạ lưu dọc theo [river|e]."
  MODIFIER_TYPE_NAME_land_cost_going_upstream: "@river! Chi phí khoảng cách khi đi ngược dòng sông"
@@ -281,11 +281,11 @@
  MODIFIER_TYPE_NAME_global_road_building_time: "Thời gian xây dựng đường"
  MODIFIER_TYPE_DESC_global_road_building_time: "Điều này ảnh hưởng đến thời gian cần thiết để xây dựng [roads|e] trong [country|e]."
  MODIFIER_TYPE_NAME_local_manpower: "Nhân lực hàng tháng"
- MODIFIER_TYPE_DESC_local_manpower: "Điều này ảnh hưởng đến số tiền mà một [location|e] có thể cung cấp mỗi tháng."
+ MODIFIER_TYPE_DESC_local_manpower: "Điều này ảnh hưởng đến số tiền mà một [location|e] có thể cung cấp mỗi tháng.[manpower|e]"
  MODIFIER_TYPE_NAME_local_sailors_modifier: "Thủy thủ hàng tháng"
  MODIFIER_TYPE_DESC_local_sailors_modifier: "Điều này ảnh hưởng đến số lượng [sailors|e] mà [location|e] có thể cung cấp mỗi tháng."
  MODIFIER_TYPE_NAME_local_manpower_modifier: "Nhân lực hàng tháng"
- MODIFIER_TYPE_DESC_local_manpower_modifier: "Điều này ảnh hưởng đến số tiền mà một [location|e] có thể cung cấp mỗi tháng."
+ MODIFIER_TYPE_DESC_local_manpower_modifier: "Điều này ảnh hưởng đến số tiền mà một [location|e] có thể cung cấp mỗi tháng.[manpower|e]"
  MODIFIER_TYPE_NAME_max_sailors: "Max Sailors"
  MODIFIER_TYPE_DESC_max_sailors: "Điều này làm tăng số lượng tối đa [sailors|e] mà [country|e] có thể có sẵn."
  MODIFIER_TYPE_NAME_max_manpower: "Max Manpower"
@@ -330,7 +330,7 @@
  MODIFIER_TYPE_DESC_local_slaves_pop_growth: "Điều này tác động đến [population_growth|e] của [ShowPopTypeName('slaves')] trong [location|e]."
  MODIFIER_TYPE_NAME_global_slaves_pop_growth: "$slaves$ Tăng trưởng"
  MODIFIER_TYPE_DESC_global_slaves_pop_growth: "Điều này tác động đến [population_growth|e] của [ShowPopTypeName('slaves')] trong [country|e]."
- 
+
  MODIFIER_TYPE_NAME_local_population_capacity: "Năng lực dân số địa phương"
  MODIFIER_TYPE_DESC_local_population_capacity: "Điều này ảnh hưởng đến số lượng [pops|e] có thể sống trong [location|e] này."
  MODIFIER_TYPE_NAME_local_population_capacity_modifier: "Sức chứa dân số địa phương %"
@@ -385,7 +385,7 @@
  MODIFIER_TYPE_DESC_local_merchant_power: "Điều này ảnh hưởng đến số tiền [merchant_power|e] mà [owner|e] sẽ nhận được từ [location|e] này."
  MODIFIER_TYPE_NAME_local_merchant_capacity: "Năng lực thương mại"
  MODIFIER_TYPE_DESC_local_merchant_capacity: "Điều này ảnh hưởng đến số tiền mà [merchant_capacity|e] [owner|e] của [location|e] sẽ nhận được."
- MODIFIER_TYPE_NAME_local_merchant_capacity_modifier: "$MODIFIER_TYPE_NAME_local_merchant_capacity$"
+ MODIFIER_TYPE_NAME_local_merchant_capacity_modifier: ""
  MODIFIER_TYPE_DESC_local_merchant_capacity_modifier: "$MODIFIER_TYPE_DESC_local_merchant_capacity$"
  MODIFIER_TYPE_NAME_merchant_capacity_from_building: "Năng lực giao dịch cho chủ sở hữu"
  MODIFIER_TYPE_DESC_merchant_capacity_from_building: "Điều này ảnh hưởng đến số tiền [merchant_capacity|e] mà chủ sở hữu của [building|e] sẽ nhận được."
@@ -536,7 +536,7 @@
  MODIFIER_TYPE_NAME_artist_monthly_start_chance: "Cơ hội khởi đầu hàng tháng cho nghệ sĩ"
  MODIFIER_TYPE_DESC_artist_monthly_start_chance: "Điều này ảnh hưởng đến khả năng một [artist|e] bắt đầu một [work_of_art|e] mới."
  MODIFIER_TYPE_NAME_global_merchant_power: "$game_concept_merchant_power$"
- MODIFIER_TYPE_DESC_global_merchant_power: "Điều này ảnh hưởng đến số tiền mà một [country|e] nhận được."
+ MODIFIER_TYPE_DESC_global_merchant_power: "Điều này ảnh hưởng đến số tiền mà một [country|e] nhận được.[merchant_power|e]"
  MODIFIER_TYPE_NAME_monthly_legitimacy: "Tính hợp pháp hàng tháng"
  MODIFIER_TYPE_DESC_monthly_legitimacy: "Điều này ảnh hưởng đến số tiền [legitimacy|e] mà [country|e] nhận được mỗi tháng."
  MODIFIER_TYPE_NAME_monthly_republican_tradition: "Truyền thống Cộng hòa hàng tháng"
@@ -564,7 +564,7 @@
  MODIFIER_TYPE_NAME_loyalty_to_overlord: "Lòng trung thành với lãnh chúa"
  MODIFIER_TYPE_DESC_loyalty_to_overlord: "Điều này ảnh hưởng đến [subject_loyalty|e] việc một [country|e] hiển thị [overlord|e] của nó."
  MODIFIER_TYPE_NAME_prevented_from_changing_court_language_by_overlord: "Bị lãnh chúa ngăn cản thay đổi ngôn ngữ tòa án."
- MODIFIER_TYPE_DESC_prevented_from_changing_court_language_by_overlord: "[overlord|e] đã áp đặt [court_language|e] lên [subject|e], ngăn cản họ thay đổi lại trong một thời gian."
+ MODIFIER_TYPE_DESC_prevented_from_changing_court_language_by_overlord: " đã áp đặt [court_language|e] lên , ngăn cản họ thay đổi lại trong một thời gian."
  MODIFIER_TYPE_NAME_diplomatic_range: "Phạm vi ngoại giao"
  MODIFIER_TYPE_DESC_diplomatic_range: "Điều này ảnh hưởng đến [diplomatic_range|e] của [country|e]."
  MODIFIER_TYPE_NAME_diplomatic_range_modifier: "Phạm vi ngoại giao"
@@ -580,7 +580,7 @@
  MODIFIER_TYPE_NAME_subject_opinions: "Ý kiến chủ đề"
  MODIFIER_TYPE_DESC_subject_opinions: "Điều này ảnh hưởng đến [opinion|e] mà [subjects|e] có của [country|e]."
  MODIFIER_TYPE_NAME_antagonism_received_modifier: "Sự đối kháng đã nhận được"
- MODIFIER_TYPE_DESC_antagonism_received_modifier: "Điều này ảnh hưởng đến số tiền mà một [country|e] tạo ra từ các hành động của nó."
+ MODIFIER_TYPE_DESC_antagonism_received_modifier: "Điều này ảnh hưởng đến số tiền mà một [country|e] tạo ra từ các hành động của nó.[antagonism|e]"
  MODIFIER_TYPE_NAME_antagonism_culture_influence: "Ảnh hưởng của văn hóa đối kháng"
  MODIFIER_TYPE_DESC_antagonism_culture_influence: "Điều này ảnh hưởng đến mức độ [culture|e] tác động đến [country|e] của [antagonism|e] đối với người khác."
  MODIFIER_TYPE_NAME_antagonism_societal_value_influence: "Ảnh hưởng của giá trị xã hội và sự đối kháng"
@@ -684,7 +684,7 @@
  MODIFIER_TYPE_DESC_raw_material_in_province_impact: "Điều này ảnh hưởng đến [production_efficiency|e] cho [building|e] nếu [raw_material|e] cần thiết được thực hiện trong cùng một [province|e]."
  MODIFIER_TYPE_NAME_produced_in_market_bonus: "Được sản xuất tại Market Impact"
  MODIFIER_TYPE_DESC_produced_in_market_bonus: "Điều này ảnh hưởng đến [production_efficiency|e] đối với [building|e] nếu đầu vào [goods|e] được tạo ra trong [market|e] hay không."
- 
+
  MODIFIER_TYPE_NAME_local_production_efficiency: "Hiệu quả sản xuất"
  MODIFIER_TYPE_DESC_local_production_efficiency: "Điều này ảnh hưởng đến [production_efficiency|e] trong [location|e] này."
  MODIFIER_TYPE_NAME_global_production_efficiency: "Hiệu quả sản xuất"
@@ -727,10 +727,10 @@
  MODIFIER_TYPE_DESC_global_trade_protection_factor: "$MODIFIER_TYPE_DESC_local_trade_protection_factor$"
  MODIFIER_TYPE_NAME_court_spending_cost_modifier: "Chi phí dự kiến của tòa án"
  MODIFIER_TYPE_DESC_court_spending_cost_modifier: "Điều này ảnh hưởng đến lượng [tax_base|e] dự kiến sẽ là [court_maintenance|e]."
- 
+
  MODIFIER_TYPE_NAME_diplomatic_spending_cost: "Chi tiêu ngoại giao dự kiến"
  MODIFIER_TYPE_DESC_diplomatic_spending_cost: "Điều này ảnh hưởng đến lượng [tax_base|e] dự kiến sẽ là [diplomatic_maintenance|e]."
- 
+
  MODIFIER_TYPE_NAME_allow_subjects: "Có thể tìm được các môn học"
  MODIFIER_TYPE_DESC_allow_subjects: "Điều này cho phép một [country|e] có [subjects|e]."
  MODIFIER_TYPE_NAME_force_convert_created_subjects: "Buộc chuyển đổi đối tượng khi tạo"
@@ -745,21 +745,21 @@
  MODIFIER_TYPE_DESC_stability_cost: "Điều này ảnh hưởng đến chi phí của [stability_investment|e]."
  MODIFIER_TYPE_NAME_local_unrest: "Bất ổn"
  MODIFIER_TYPE_DESC_local_unrest: "Điều này tác động đến [unrest|e] trong [location|e]."
- MODIFIER_TYPE_NAME_local_crown_estate_unrest: "[ShowEstateTypeName('crown_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_crown_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('crown_estate')]"
  MODIFIER_TYPE_DESC_local_crown_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('crown_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_nobles_estate_unrest: "[ShowEstateTypeName('nobles_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_nobles_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('nobles_estate')]"
  MODIFIER_TYPE_DESC_local_nobles_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('nobles_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_clergy_estate_unrest: "[ShowEstateTypeName('clergy_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_clergy_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('clergy_estate')]"
  MODIFIER_TYPE_DESC_local_clergy_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('clergy_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_burghers_estate_unrest: "[ShowEstateTypeName('burghers_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_burghers_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('burghers_estate')]"
  MODIFIER_TYPE_DESC_local_burghers_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('burghers_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_peasants_estate_unrest: "[ShowEstateTypeName('peasants_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_peasants_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('peasants_estate')]"
  MODIFIER_TYPE_DESC_local_peasants_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('peasants_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_dhimmi_estate_unrest: "[ShowEstateTypeName('dhimmi_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_dhimmi_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('dhimmi_estate')]"
  MODIFIER_TYPE_DESC_local_dhimmi_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('dhimmi_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_tribes_estate_unrest: "[ShowEstateTypeName('tribes_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_tribes_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('tribes_estate')]"
  MODIFIER_TYPE_DESC_local_tribes_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('tribes_estate')] trong [location|e]."
- MODIFIER_TYPE_NAME_local_cossacks_estate_unrest: "[ShowEstateTypeName('cossacks_estate')] Bất ổn"
+ MODIFIER_TYPE_NAME_local_cossacks_estate_unrest: " Bất ổn[ShowEstateTypeNameWithNoIcon('cossacks_estate')]"
  MODIFIER_TYPE_DESC_local_cossacks_estate_unrest: "Điều này tác động đến [unrest|e] của [ShowEstateTypeName('cossacks_estate')] trong [location|e]."
  MODIFIER_TYPE_NAME_local_separatism: "Chủ nghĩa ly khai"
  MODIFIER_TYPE_DESC_local_separatism: "Điều này tác động đến [separatism|e] trong [location|e]."
@@ -800,7 +800,7 @@
  MODIFIER_TYPE_NAME_blocked_from_forming_countries: "Bị ngăn cản thành lập quốc gia"
  MODIFIER_TYPE_DESC_blocked_from_forming_countries: "Điều này cấm quốc gia này [formable_country_form|e] bất kỳ quốc gia nào khác."
  MODIFIER_TYPE_NAME_fort_limit: "Giới hạn pháo đài"
- MODIFIER_TYPE_DESC_fort_limit: "Một giới hạn mềm về số lượng [forts|e] mà [country|e] có thể quản lý. Có nhiều pháo đài hơn giới hạn sẽ dẫn đến tăng [ShowModifierTypeName('fort_maintenance_cost')].\n\nVí dụ, một pháo đài không có [zone_of_control|e] sẽ chỉ tốn một nửa $MODIFIER_TYPE_NAME_fort_limit$."
+ MODIFIER_TYPE_DESC_fort_limit: "Một giới hạn mềm về số lượng [forts|e] mà [country|e] có thể quản lý. Có nhiều pháo đài hơn giới hạn sẽ dẫn đến tăng .\n\nVí dụ, một pháo đài không có [zone_of_control|e] sẽ chỉ tốn một nửa $MODIFIER_TYPE_NAME_fort_limit$.[ShowModifierTypeName('fort_maintenance_efficiency')][ShowBuildingTypeName('stockade')]"
  MODIFIER_TYPE_NAME_fort_limit_modifier: "$MODIFIER_TYPE_NAME_fort_limit$"
  MODIFIER_TYPE_DESC_fort_limit_modifier: "$MODIFIER_TYPE_DESC_fort_limit$"
  MODIFIER_TYPE_NAME_fort_maintenance_cost: "Bảo trì công sự"
@@ -898,7 +898,7 @@
  MODIFIER_TYPE_NAME_monthly_religious_influence: "Ảnh hưởng tôn giáo hàng tháng"
  MODIFIER_TYPE_DESC_monthly_religious_influence: "Điều này ảnh hưởng đến số tiền [religious_influence|e] mà [country|e] nhận được mỗi tháng."
  MODIFIER_TYPE_NAME_maximum_religious_influence: "Ảnh hưởng tôn giáo tối đa"
- MODIFIER_TYPE_DESC_maximum_religious_influence: "Điều này ảnh hưởng đến số tiền mà một người có thể tiết kiệm cho nhu cầu trong tương lai."
+ MODIFIER_TYPE_DESC_maximum_religious_influence: "Điều này ảnh hưởng đến số tiền mà một người có thể tiết kiệm cho nhu cầu trong tương lai.[religious_influence|e][country|e]"
  MODIFIER_TYPE_NAME_number_of_allowed_religious_figures: "Các nhân vật tôn giáo được phép"
  MODIFIER_TYPE_DESC_number_of_allowed_religious_figures: "Điều này cho phép cơ chế [religious_figures|e] hoạt động và thiết lập số lượng người mà chúng ta được phép mời."
  MODIFIER_TYPE_NAME_number_of_allowed_avatars: "Ảnh đại diện được cho phép"
@@ -979,7 +979,7 @@
  MODIFIER_TYPE_DESC_may_explore: "Điều này cho phép một [country|e] bắt đầu [explorations|e]."
  MODIFIER_TYPE_NAME_allow_open_sea_exploration: "Cho phép thăm dò biển khơi"
  MODIFIER_TYPE_DESC_allow_open_sea_exploration: "Điều này cho phép một [country|e] bắt đầu [explore|e] [areas|e] ở vùng biển mở."
- 
+
  MODIFIER_TYPE_NAME_may_not_take_land_in_peace_treaties: "Cấm chiếm đất trong các hiệp ước hòa bình"
  MODIFIER_TYPE_DESC_may_not_take_land_in_peace_treaties: "Điều này ngăn cản một [country|e] lấy [locations|e] trong các hiệp ước hòa bình."
  MODIFIER_TYPE_NAME_can_recruit_explorer: "Có thể tuyển mộ nhà thám hiểm"
@@ -1064,7 +1064,7 @@
  MODIFIER_TYPE_DESC_dhimmi_estate_max_tax: "Điều này ảnh hưởng đến [maximum_tax|e] có thể thu thập được từ $dhimmi_estate$."
  MODIFIER_TYPE_NAME_dhimmi_estate_min_tax: "Mức thuế tối thiểu đối với bất động sản Ḏimmī"
  MODIFIER_TYPE_DESC_dhimmi_estate_min_tax: "Điều này ảnh hưởng đến [minimum_tax|e] có thể thu thập được từ $dhimmi_estate$."
- 
+
  MODIFIER_TYPE_NAME_crown_estate_can_participate_in_parliament: "CHƯA SỬ DỤNG, KHÔNG SỬ DỤNG"
  MODIFIER_TYPE_DESC_crown_estate_can_participate_in_parliament: "CHƯA SỬ DỤNG"
  MODIFIER_TYPE_NAME_nobles_estate_can_participate_in_parliament: "$nobles_estate$ trong Quốc hội"
@@ -1077,7 +1077,7 @@
  MODIFIER_TYPE_DESC_peasants_estate_can_participate_in_parliament: "Điều này cho phép $peasants_estate$ đề xuất [parliament_agendas|e]."
  MODIFIER_TYPE_NAME_dhimmi_estate_can_participate_in_parliament: "$dhimmi_estate$ trong Quốc hội"
  MODIFIER_TYPE_DESC_dhimmi_estate_can_participate_in_parliament: "Điều này cho phép $dhimmi_estate$ đề xuất [parliament_agendas|e]."
- 
+
  MODIFIER_TYPE_NAME_crown_estate_blocked_from_parliament: "CHƯA SỬ DỤNG, KHÔNG SỬ DỤNG"
  MODIFIER_TYPE_DESC_crown_estate_blocked_from_parliament: "CHƯA SỬ DỤNG"
  MODIFIER_TYPE_NAME_nobles_estate_blocked_from_parliament: "Không có $nobles_estate$ trong Quốc hội"
@@ -1103,7 +1103,7 @@
  MODIFIER_TYPE_DESC_peasants_estate_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà [parliament_agendas|e] đề xuất từ $peasants_estate$ có."
  MODIFIER_TYPE_NAME_dhimmi_estate_agenda_impact: "Tác động của chương trình nghị sự đối với $dhimmi_estate$"
  MODIFIER_TYPE_DESC_dhimmi_estate_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà [parliament_agendas|e] đề xuất từ $dhimmi_estate$ có."
- 
+
  MODIFIER_TYPE_NAME_global_estate_power: "Điện năng bất động sản"
  MODIFIER_TYPE_DESC_global_estate_power: "Điều này ảnh hưởng đến [estate_power|e] của tất cả [estates|e] trong [country|e]."
  MODIFIER_TYPE_NAME_global_estate_target_satisfaction: "Cân bằng sự hài lòng của các điền trang"
@@ -1136,8 +1136,8 @@
  MODIFIER_TYPE_DESC_peasants_estate_target_satisfaction: "Điều này ảnh hưởng đến [estate_satisfaction_equilibrium|e] của $peasants_estate$ trong [country|e] này."
  MODIFIER_TYPE_NAME_dhimmi_estate_target_satisfaction: "Ḏimmī Estate Satisfaction Equilibrium"
  MODIFIER_TYPE_DESC_dhimmi_estate_target_satisfaction: "Điều này ảnh hưởng đến [estate_satisfaction_equilibrium|e] của $dhimmi_estate$ trong [country|e] này."
- 
- 
+
+
  MODIFIER_TYPE_NAME_nobles_estate_satisfaction_decay: "Sự suy giảm mức độ hài lòng của quý tộc"
  MODIFIER_TYPE_DESC_nobles_estate_satisfaction_decay: "Điều này ảnh hưởng đến tốc độ phân rã của [estate_satisfaction|e] xuống [estate_satisfaction_equilibrium|e] đối với $nobles_estate$ trong [country|e] này."
  MODIFIER_TYPE_NAME_nobles_estate_satisfaction_recovery: "Phục hồi sự hài lòng của Noble Estate"
@@ -1166,7 +1166,7 @@
  MODIFIER_TYPE_DESC_tribes_estate_satisfaction_decay: "Điều này ảnh hưởng đến tốc độ phân rã của [estate_satisfaction|e] xuống [estate_satisfaction_equilibrium|e] đối với $tribes_estate$ trong [country|e] này."
  MODIFIER_TYPE_NAME_tribes_estate_satisfaction_recovery: "$tribes_estate$ Khôi phục sự hài lòng"
  MODIFIER_TYPE_DESC_tribes_estate_satisfaction_recovery: "Điều này ảnh hưởng đến tốc độ phục hồi của [estate_satisfaction|e] về [estate_satisfaction_equilibrium|e] đối với $tribes_estate$ trong [country|e] này."
- 
+
  MODIFIER_TYPE_NAME_tribes_estate_max_tax: "Mức thuế tối đa cho $tribes_estate$"
  MODIFIER_TYPE_DESC_tribes_estate_max_tax: "Điều này ảnh hưởng đến [maximum_tax|e] có thể thu thập được từ $tribes_estate$."
  MODIFIER_TYPE_NAME_tribes_estate_min_tax: "Mức thuế tối thiểu cho $tribes_estate$"
@@ -1476,7 +1476,7 @@
  MODIFIER_TYPE_DESC_empty_unit_maintenance_cost_modifier: "(không sử dụng)"
  MODIFIER_TYPE_NAME_care_about_producing_heirs: "[Localize('game_concept_royal_marriages')]"
  MODIFIER_TYPE_DESC_care_about_producing_heirs: "Nếu [country|e] muốn có [heirs|e], và có thể làm [royal_marriages|e] hay không."
- 
+
  MODIFIER_TYPE_NAME_change_heir_selection_cost_modifier: "Thay đổi chi phí lựa chọn người thừa kế"
  MODIFIER_TYPE_DESC_change_heir_selection_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] thay đổi [heir_selection|e]."
  MODIFIER_TYPE_NAME_expand_rgo_mining_cost_modifier: "Mở rộng chi phí khai thác"
@@ -1493,7 +1493,7 @@
  MODIFIER_TYPE_DESC_expand_aqueduct_system_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để xây dựng [ShowBuildingTypeName('aqueduct_system')] [building|e]."
  MODIFIER_TYPE_NAME_build_hippodrome_price_cost_modifier: "Hệ số điều chỉnh chi phí xây dựng trường đua ngựa"
  MODIFIER_TYPE_DESC_build_hippodrome_price_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để xây dựng [ShowBuildingTypeName('hippodrome')] [building|e]."
- 
+
  MODIFIER_TYPE_NAME_embrace_institution_cost_modifier: "Chấp nhận chi phí của tổ chức"
  MODIFIER_TYPE_DESC_embrace_institution_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] đối với [embrace|e] một [institution|e]."
  MODIFIER_TYPE_NAME_grant_privilege_cost_modifier: "Chi phí đặc quyền cấp phép"
@@ -1507,9 +1507,9 @@
  MODIFIER_TYPE_NAME_set_cabine_action_cost_modifier: "Đặt chi phí hành động của Nội các"
  MODIFIER_TYPE_DESC_set_cabine_action_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để gán [cabinet_action|e] cho [cabinet|e]."
  MODIFIER_TYPE_NAME_set_cabinet_member_cost_modifier: "Chi phí xác định cho thành viên nội các"
- MODIFIER_TYPE_DESC_set_cabinet_member_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để chỉ định một [cabinet|e] thành viên vào một vị trí trống."
+ MODIFIER_TYPE_DESC_set_cabinet_member_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để chỉ định một  thành viên vào một vị trí trống.[cabinet_member|e]"
  MODIFIER_TYPE_NAME_replace_cabinet_member_cost_modifier: "Chi phí thay thế thành viên nội các"
- MODIFIER_TYPE_DESC_replace_cabinet_member_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để thay thế một thành viên [cabinet|e]."
+ MODIFIER_TYPE_DESC_replace_cabinet_member_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để thay thế một thành viên .[cabinet_member|e]"
  MODIFIER_TYPE_NAME_change_naval_doctrine_cost_modifier: "Thay đổi chi phí học thuyết hải quân"
  MODIFIER_TYPE_DESC_change_naval_doctrine_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thay đổi một [naval_doctrine|e]."
  MODIFIER_TYPE_NAME_set_policy_cost_modifier: "Đặt chi phí chính sách"
@@ -1838,7 +1838,7 @@
  MODIFIER_TYPE_NAME_establish_treaty_with_kirishitan_cost_modifier: "Chi phí của hành động $establish_treaty_with_kirishitan$"
  MODIFIER_TYPE_DESC_establish_treaty_with_kirishitan_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('establish_treaty_with_kirishitan')]."
  MODIFIER_TYPE_NAME_limit_movement_of_kirishitan_cost_modifier: "Chi phí của hành động $limit_movement_of_kirishitan$"
- MODIFIER_TYPE_DESC_limit_movement_of_kirishitan_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('limit_movement_of_kirishitan')]."
+ MODIFIER_TYPE_DESC_limit_movement_of_kirishitan_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của .[ShowGenericActionName ('limit_movement_of_kirishitan')]"
  MODIFIER_TYPE_NAME_ban_exports_of_cotton: "Cấm xuất khẩu $cotton$"
  MODIFIER_TYPE_DESC_ban_exports_of_cotton: "Điều này ngăn chặn [export|e] của [ShowGoodsName('cotton')] khỏi tất cả [markets|e] mà [country|e] sở hữu."
  MODIFIER_TYPE_NAME_ban_exports_of_sugar: "Cấm xuất khẩu $sugar$"
@@ -2386,9 +2386,9 @@
  MODIFIER_TYPE_NAME_estate_building_destruction_satisfaction_impact: "Sự hài lòng của chủ trang trại khi phá hủy các công trình trong trang trại."
  MODIFIER_TYPE_DESC_estate_building_destruction_satisfaction_impact: "Điều này ảnh hưởng đến [estate_satisfaction|e] của [estate|e] tạo ra [building|e] khi [country|e] phá hủy nó."
  MODIFIER_TYPE_NAME_local_mercenaries_modifier: "Kích thước lính đánh thuê"
- MODIFIER_TYPE_DESC_local_mercenaries_modifier: "Điều này ảnh hưởng đến quy mô của các công ty có thể tuyển dụng từ [location|e] này."
+ MODIFIER_TYPE_DESC_local_mercenaries_modifier: "Điều này ảnh hưởng đến quy mô của các công ty có thể tuyển dụng từ [location|e] này.[mercenary|e][mercenary|e][location|e][pops|e]"
  MODIFIER_TYPE_NAME_global_mercenaries_modifier: "Kích thước lính đánh thuê"
- MODIFIER_TYPE_DESC_global_mercenaries_modifier: "Điều này ảnh hưởng đến quy mô của các công ty có thể tuyển dụng từ [mercenary|e] một [locations|e] [country|e] [owns|e]."
+ MODIFIER_TYPE_DESC_global_mercenaries_modifier: "Điều này ảnh hưởng đến quy mô của các công ty có thể tuyển dụng từ [mercenary|e] một [locations|e] [country|e] [owns|e].[mercenary|e][locations|e][pops|e]"
  MODIFIER_TYPE_NAME_curia_actions_blocked: "Hành động của Tòa án bị chặn"
  MODIFIER_TYPE_DESC_curia_actions_blocked: "Điều này ảnh hưởng đến việc [curia_actions|e] có được phép trong [religion|e] hay không."
  MODIFIER_TYPE_NAME_no_lowborn_leaders: "Chặn các chỉ huy xuất thân thấp kém"
@@ -2992,15 +2992,15 @@
  MODIFIER_TYPE_DESC_forbid_marrying_lowborn: "Điều này ảnh hưởng đến việc liệu bất kỳ [character|e] nào có thể [marry|e] một [lowborn|e] hay không."
  MODIFIER_TYPE_NAME_block_marrying_lowborn: "Bị cấm kết hôn với người xuất thân thấp kém"
  MODIFIER_TYPE_DESC_block_marrying_lowborn: "Điều này ảnh hưởng đến việc liệu một [character|e] có thể [marry|e] một [lowborn|e] hay không."
- 
- 
+
+
  MODIFIER_TYPE_NAME_local_trades_per_burgher: "$burghers_estate$ Năng lực thương mại"
  MODIFIER_TYPE_DESC_local_trades_per_burgher: "Điều này ảnh hưởng đến mức độ [trade|e] mỗi [population|e] mà [ShowEstateTypeName('burghers_estate')] trong [location|e] này có thể tự làm được."
 
  MODIFIER_TYPE_NAME_global_trades_per_burgher: "$burghers_estate$ Năng lực thương mại"
  MODIFIER_TYPE_DESC_global_trades_per_burgher: "Điều này ảnh hưởng đến mức độ [trade|e] trên [population|e] mà [ShowEstateTypeName('burghers_estate')] trong [country|e] có thể tự làm được."
 
- 
+
  MODIFIER_TYPE_NAME_ruler_must_be_commander_during_war: "Người cai trị phải là người chỉ huy lực lượng quân sự lớn nhất."
  MODIFIER_TYPE_DESC_ruler_must_be_commander_during_war: "Điều này đòi hỏi [ruler|e] của chúng ta phải là [commander|e] của [army|e] hoặc [navy|e] lớn nhất trong [war|e]. Các hình phạt sau đây sẽ được áp dụng nếu chúng không hoạt động:\n[ShowAutoModifierEffect('ruler_is_not_a_commander_during_war')]"
 
@@ -3014,7 +3014,7 @@
  MODIFIER_TYPE_NAME_sheikh_ul_islam_modifier: "$common_string_shaikh_al_islam$"
  MODIFIER_TYPE_DESC_sheikh_ul_islam_modifier: "Nhân vật này được công nhận là một học giả xuất sắc của đạo Hồi và là Mufti trưởng của vương quốc họ."
  MODIFIER_TYPE_NAME_has_appanages_subjects: "Có các phụ lục"
- MODIFIER_TYPE_DESC_has_appanages_subjects: "Mở khóa loại Appanage [subject|e]. Appanage đại diện cho các tước hiệu đất đai được ban cho một thành viên của triều đại cầm quyền."
+ MODIFIER_TYPE_DESC_has_appanages_subjects: "Mở khóa loại Appanage . Appanage đại diện cho các tước hiệu đất đai được ban cho một thành viên của triều đại cầm quyền.[subject_type|e]"
  MODIFIER_TYPE_NAME_appanage_prevented_from_call_to_war: "Không được phép triệu tập Appanage tham chiến."
  MODIFIER_TYPE_DESC_appanage_prevented_from_call_to_war: "Lãnh địa này hoặc đã nhận được đặc quyền từ lãnh chúa của họ, hoặc là bất trung và không thể bị lãnh chúa triệu tập tham chiến."
 
@@ -3025,7 +3025,7 @@
 
  MODIFIER_TYPE_NAME_language_change_threshold_modifier: "Bộ điều chỉnh ngưỡng thay đổi ngôn ngữ"
  MODIFIER_TYPE_DESC_language_change_threshold_modifier: "Điều này ảnh hưởng đến mức độ mạnh mẽ mà một ngôn ngữ cần có trước khi nó được xem xét là ứng cử viên cho ngôn ngữ dùng trong tòa án hoặc nghi lễ tôn giáo."
- 
+
  MODIFIER_TYPE_NAME_can_propose_papal_bulls: "Có thể đề xuất sắc lệnh của Giáo hoàng"
  MODIFIER_TYPE_DESC_can_propose_papal_bulls: "Điều này cho phép một [country|e] đề xuất [papal_bulls|e]."
  MODIFIER_TYPE_NAME_enact_papal_bull_cost_modifier: "Chi phí để ban hành các sắc lệnh của Giáo hoàng"
@@ -3081,7 +3081,7 @@
  MODIFIER_TYPE_NAME_treasure_voyage_cargo_size_modifier: "Bộ điều chỉnh kích thước hàng hóa cho chuyến hành trình tìm kho báu"
  MODIFIER_TYPE_DESC_treasure_voyage_cargo_size_modifier: "Điều này sửa đổi số lượng [gold|e] có thể được gửi qua [ShowGenericActionName('start_a_treasure_voyage')] [action|e]."
  MODIFIER_TYPE_NAME_eunuch_power: "Bộ điều chỉnh sức mạnh hoạn quan"
- MODIFIER_TYPE_DESC_eunuch_power: "Điều này sửa đổi [modifiers|e] được đưa ra bởi [ShowGovernmentReformName('empower_the_eunuchs')] [government_reform|e]. Độ lợi cho $MODIFIER_TYPE_NAME_country_cabinet_efficiency$ là tuyến tính và độ lợi cho $MODIFIER_TYPE_NAME_court_spending_cost_modifier$ là hàm mũ."
+ MODIFIER_TYPE_DESC_eunuch_power: "Điều này sửa đổi [modifiers|e] được đưa ra bởi [ShowGovernmentReformName('empower_the_eunuchs')] [government_reform|e]. Độ lợi cho $MODIFIER_TYPE_NAME_country_cabinet_efficiency$ là tuyến tính và độ lợi cho  là hàm mũ.$MODIFIER_TYPE_NAME_court_spending_efficiency$"
  MODIFIER_TYPE_NAME_global_fine_cloth_pop_demand: "Nhu cầu toàn cầu [ShowGoodsNameWithNoTooltip('fine_cloth')]"
  MODIFIER_TYPE_DESC_global_fine_cloth_pop_demand: "Điều này sửa đổi [pop_needs|e] của [ShowGoodsName('fine_cloth')] [produced_good|e]."
  MODIFIER_TYPE_NAME_global_paper_pop_demand: "Nhu cầu toàn cầu [ShowGoodsNameWithNoTooltip('paper')]"
@@ -3406,7 +3406,7 @@
  MODIFIER_TYPE_NAME_exempt_from_tribute_cost_modifier: "$exempt_from_tribute$ Chi phí"
  MODIFIER_TYPE_DESC_exempt_from_tribute_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('exempt_from_tribute')]."
  MODIFIER_TYPE_NAME_can_create_red_turban_rebellions_cb: "Có [ShowCasusBelliNameWithNoTooltip('cb_red_turban_rebellions')] Nguyên nhân gây chiến"
- MODIFIER_TYPE_DESC_can_create_red_turban_rebellions_cb: "Có quyền truy cập vào [ShowCasusBelliName('cb_red_turban_rebellions')] [casus_belli|e]."
+ MODIFIER_TYPE_DESC_can_create_red_turban_rebellions_cb: "Có quyền truy cập vào [ShowCasusBelliName('cb_red_turban_rebellions')] [casus_belli|e].[ShowSituationName('red_turban_rebellions')][situation|e]"
  MODIFIER_TYPE_NAME_rtr_grant_titles_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('rtr_grant_titles')] Chi phí"
  MODIFIER_TYPE_DESC_rtr_grant_titles_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('rtr_grant_titles')]."
  MODIFIER_TYPE_NAME_rtr_negotiate_with_rebels_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('rtr_negotiate_with_rebels')] Chi phí"
@@ -3484,15 +3484,15 @@
  MODIFIER_TYPE_DESC_excluded_from_paying_tithe: "Điều này loại trừ [country|e] khỏi nghĩa vụ thanh toán [tithe|e]."
  MODIFIER_TYPE_NAME_tithe_cost_modifier: "Bộ điều chỉnh chi phí đóng thuế thập phân"
  MODIFIER_TYPE_DESC_tithe_cost_modifier: "Điều này ảnh hưởng đến số tiền mà chúng ta phải trả cho [costs|e] [estates|e] [tithe|e]."
- 
+
  MODIFIER_TYPE_NAME_join_italian_wars_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('join_a_league')] Chi phí"
  MODIFIER_TYPE_DESC_join_italian_wars_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('join_a_league')]."
  MODIFIER_TYPE_NAME_create_italian_league_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('create_italian_league')] Chi phí"
  MODIFIER_TYPE_DESC_create_italian_league_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('create_italian_league')]."
  MODIFIER_TYPE_NAME_plan_italian_campaign_wars_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('plan_campaign_in_italy')] Chi phí"
  MODIFIER_TYPE_DESC_plan_italian_campaign_wars_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('plan_campaign_in_italy')]."
- MODIFIER_TYPE_NAME_intervene_in_italian_campaign_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('intervene_in_italian_campaign')] Chi phí"
- MODIFIER_TYPE_DESC_intervene_in_italian_campaign_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('intervene_in_italian_campaign')]."
+ MODIFIER_TYPE_NAME_intervene_in_italian_campaign_price_cost_modifier: " Chi phí[ShowGenericActionNameWithNoTooltip('iw_intervene_in_war')]"
+ MODIFIER_TYPE_DESC_intervene_in_italian_campaign_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của .[ShowGenericActionName('iw_intervene_in_war')]"
  MODIFIER_TYPE_NAME_attract_condottieri_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('attract_condottieri')] Chi phí"
  MODIFIER_TYPE_DESC_attract_condottieri_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('attract_condottieri')]."
  MODIFIER_TYPE_NAME_iw_send_aid_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('iw_send_aid')] Chi phí"
@@ -3550,7 +3550,7 @@
  MODIFIER_TYPE_DESC_army_food_gathering: "Đội quân sẽ thu thập được bao nhiêu lương thực cho mỗi 1000 binh lính?"
  MODIFIER_TYPE_NAME_army_food_gathering_modifier: "Bộ điều chỉnh thu thập lương thực cho quân đội"
  MODIFIER_TYPE_DESC_army_food_gathering_modifier: "Nhân số lượng lương thực mà quân đội thu thập được trên mỗi 1000 binh lính."
-  
+
  MODIFIER_TYPE_NAME_crown_estate_blocked_from_cabinet: "$crown_estate$ Bị cấm vào Nội các"
  MODIFIER_TYPE_DESC_crown_estate_blocked_from_cabinet: "Điều này cấm [characters|e] từ [ShowEstateTypeName('crown_estate')] [estate|e] được tuyển dụng trong [cabinet|e]."
  MODIFIER_TYPE_NAME_tribes_estate_blocked_from_cabinet: "$tribes_estate$ Bị cấm vào Nội các"
@@ -3879,7 +3879,7 @@
  MODIFIER_TYPE_DESC_can_extract_olives: "Điều này cho phép trích xuất [ShowGoodsName('olives')] bằng cách cho phép một [rgo|e] trong một [location|e]."
  MODIFIER_TYPE_NAME_can_extract_fruit: "Có thể trồng trái cây"
  MODIFIER_TYPE_DESC_can_extract_fruit: "Điều này cho phép trích xuất [ShowGoodsName('fruit')] bằng cách cho phép một [rgo|e] trong một [location|e]."
- 
+
  MODIFIER_TYPE_NAME_can_extract_cloves: "Có thể thu hoạch đinh hương"
  MODIFIER_TYPE_DESC_can_extract_cloves: "Điều này cho phép trích xuất [ShowGoodsName('cloves')] bằng cách cho phép một [rgo|e] trong một [location|e]."
  MODIFIER_TYPE_NAME_can_extract_pepper: "Có thể thu hoạch tiêu"
@@ -3907,82 +3907,82 @@
  MODIFIER_TYPE_NAME_emperor_can_participate_in_parliament: "$emperor$ trong Quốc hội"
  MODIFIER_TYPE_DESC_emperor_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('emperor')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_emperor_agenda_impact: "Tác động của chương trình nghị sự đối với $emperor$"
- MODIFIER_TYPE_DESC_emperor_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('emperor')] đề xuất."
+ MODIFIER_TYPE_DESC_emperor_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('emperor')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_elector_can_participate_in_parliament: "$elector$ trong Quốc hội"
  MODIFIER_TYPE_DESC_elector_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('elector')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_elector_agenda_impact: "Tác động của chương trình nghị sự đối với $elector$"
- MODIFIER_TYPE_DESC_elector_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('elector')] đề xuất."
+ MODIFIER_TYPE_DESC_elector_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('elector')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_archbishop_elector_can_participate_in_parliament: "$archbishop_elector$ trong Quốc hội"
  MODIFIER_TYPE_DESC_archbishop_elector_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('archbishop_elector')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_archbishop_elector_agenda_impact: "Tác động của chương trình nghị sự đối với $archbishop_elector$"
- MODIFIER_TYPE_DESC_archbishop_elector_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('archbishop_elector')] đề xuất."
+ MODIFIER_TYPE_DESC_archbishop_elector_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('archbishop_elector')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_free_city_can_participate_in_parliament: "$free_city$ trong Quốc hội"
  MODIFIER_TYPE_DESC_free_city_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('free_city')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_free_city_agenda_impact: "Tác động của chương trình nghị sự đối với $free_city$"
- MODIFIER_TYPE_DESC_free_city_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('free_city')] đề xuất."
+ MODIFIER_TYPE_DESC_free_city_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('free_city')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_primas_germaniae_can_participate_in_parliament: "$primas_germaniae$ trong Quốc hội"
  MODIFIER_TYPE_DESC_primas_germaniae_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('primas_germaniae')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_primas_germaniae_agenda_impact: "Tác động của chương trình nghị sự đối với $primas_germaniae$"
- MODIFIER_TYPE_DESC_primas_germaniae_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('primas_germaniae')] đề xuất."
+ MODIFIER_TYPE_DESC_primas_germaniae_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('primas_germaniae')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_legatus_natus_can_participate_in_parliament: "$legatus_natus$ trong Quốc hội"
  MODIFIER_TYPE_DESC_legatus_natus_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('legatus_natus')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_legatus_natus_agenda_impact: "Tác động của chương trình nghị sự đối với $legatus_natus$"
- MODIFIER_TYPE_DESC_legatus_natus_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('legatus_natus')] đề xuất."
+ MODIFIER_TYPE_DESC_legatus_natus_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('legatus_natus')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_imperial_prelate_can_participate_in_parliament: "$imperial_prelate$ trong Quốc hội"
  MODIFIER_TYPE_DESC_imperial_prelate_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('imperial_prelate')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_imperial_prelate_agenda_impact: "Tác động của chương trình nghị sự đối với $imperial_prelate$"
- MODIFIER_TYPE_DESC_imperial_prelate_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('imperial_prelate')] đề xuất."
+ MODIFIER_TYPE_DESC_imperial_prelate_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('imperial_prelate')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_imperial_prince_can_participate_in_parliament: "$imperial_prince$ trong Quốc hội"
  MODIFIER_TYPE_DESC_imperial_prince_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('imperial_prince')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_imperial_prince_agenda_impact: "Tác động của chương trình nghị sự đối với $imperial_prince$"
- MODIFIER_TYPE_DESC_imperial_prince_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('imperial_prince')] đề xuất."
+ MODIFIER_TYPE_DESC_imperial_prince_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('imperial_prince')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_imperial_peasant_republic_can_participate_in_parliament: "$imperial_peasant_republic$ trong Quốc hội"
  MODIFIER_TYPE_DESC_imperial_peasant_republic_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('imperial_peasant_republic')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_imperial_peasant_republic_agenda_impact: "Tác động của chương trình nghị sự đối với $imperial_peasant_republic$"
- MODIFIER_TYPE_DESC_imperial_peasant_republic_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('imperial_peasant_republic')] đề xuất."
+ MODIFIER_TYPE_DESC_imperial_peasant_republic_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('imperial_peasant_republic')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_curia_can_participate_in_parliament: "$curia$ trong Quốc hội"
  MODIFIER_TYPE_DESC_curia_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('curia')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_curia_agenda_impact: "Tác động của chương trình nghị sự đối với $curia$"
- MODIFIER_TYPE_DESC_curia_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('curia')] đề xuất."
+ MODIFIER_TYPE_DESC_curia_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('curia')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_military_order_can_participate_in_parliament: "$military_order$ trong Quốc hội"
  MODIFIER_TYPE_DESC_military_order_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('military_order')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_military_order_agenda_impact: "Tác động của chương trình nghị sự đối với $military_order$"
- MODIFIER_TYPE_DESC_military_order_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('military_order')] đề xuất."
+ MODIFIER_TYPE_DESC_military_order_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('military_order')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_bishopric_can_participate_in_parliament: "$bishopric$ trong Quốc hội"
  MODIFIER_TYPE_DESC_bishopric_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('bishopric')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_bishopric_agenda_impact: "Tác động của chương trình nghị sự đối với $bishopric$"
- MODIFIER_TYPE_DESC_bishopric_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('bishopric')] đề xuất."
+ MODIFIER_TYPE_DESC_bishopric_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('bishopric')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_ilkhan_claimant_can_participate_in_parliament: "$ilkhan_claimant$ trong Quốc hội"
  MODIFIER_TYPE_DESC_ilkhan_claimant_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('ilkhan_claimant')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_ilkhan_claimant_agenda_impact: "Tác động của chương trình nghị sự đối với $ilkhan_claimant$"
- MODIFIER_TYPE_DESC_ilkhan_claimant_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('ilkhan_claimant')] đề xuất."
+ MODIFIER_TYPE_DESC_ilkhan_claimant_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('ilkhan_claimant')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_japanese_emperor_can_participate_in_parliament: "$japanese_emperor$ trong Quốc hội"
  MODIFIER_TYPE_DESC_japanese_emperor_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('japanese_emperor')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_japanese_emperor_agenda_impact: "Tác động của chương trình nghị sự đối với $japanese_emperor$"
- MODIFIER_TYPE_DESC_japanese_emperor_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('japanese_emperor')] đề xuất."
+ MODIFIER_TYPE_DESC_japanese_emperor_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('japanese_emperor')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_shugo_daimyo_can_participate_in_parliament: "$shugo_daimyo$ trong Quốc hội"
  MODIFIER_TYPE_DESC_shugo_daimyo_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('shugo_daimyo')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_shugo_daimyo_agenda_impact: "Tác động của chương trình nghị sự đối với $shugo_daimyo$"
- MODIFIER_TYPE_DESC_shugo_daimyo_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('shugo_daimyo')] đề xuất."
+ MODIFIER_TYPE_DESC_shugo_daimyo_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('shugo_daimyo')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_high_king_can_participate_in_parliament: "$high_king$ trong Quốc hội"
  MODIFIER_TYPE_DESC_high_king_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('high_king')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_high_king_agenda_impact: "Tác động của chương trình nghị sự đối với $high_king$"
- MODIFIER_TYPE_DESC_high_king_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('high_king')] đề xuất."
+ MODIFIER_TYPE_DESC_high_king_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('high_king')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_lieutenant_can_participate_in_parliament: "$lieutenant$ trong Quốc hội"
  MODIFIER_TYPE_DESC_lieutenant_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('lieutenant')] đề xuất [parliament_agendas|e] trong [parliament|e] của [GetUniqueInternationalOrganization('lordship_of_ireland').GetName]."
@@ -3992,7 +3992,7 @@
  MODIFIER_TYPE_NAME_loyalist_can_participate_in_parliament: "$loyalist$ trong Quốc hội"
  MODIFIER_TYPE_DESC_loyalist_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('loyalist')] đề xuất [parliament_agendas|e] trong [parliament|e] của [GetUniqueInternationalOrganization('lordship_of_ireland').GetName]."
  MODIFIER_TYPE_NAME_loyalist_agenda_impact: "Tác động của chương trình nghị sự đối với $loyalist$"
- MODIFIER_TYPE_DESC_loyalist_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà [parliament_agendas|e] đề xuất có trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetName]."
+ MODIFIER_TYPE_DESC_loyalist_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà [parliament_agendas|e] đề xuất có trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetName].[ShowSpecialStatusName('loyalist')]"
 
  MODIFIER_TYPE_NAME_absentee_can_participate_in_parliament: "$absentee$ trong Quốc hội"
  MODIFIER_TYPE_DESC_absentee_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('absentee')] đề xuất [parliament_agendas|e] trong [parliament|e] của [GetUniqueInternationalOrganization('lordship_of_ireland').GetName]."
@@ -4002,12 +4002,12 @@
  MODIFIER_TYPE_NAME_lord_of_ireland_can_participate_in_parliament: "$lord_of_ireland$ trong Quốc hội"
  MODIFIER_TYPE_DESC_lord_of_ireland_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('lord_of_ireland')] đề xuất [parliament_agendas|e] trong [parliament|e] của [GetUniqueInternationalOrganization('lordship_of_ireland').GetName]."
  MODIFIER_TYPE_NAME_lord_of_ireland_agenda_impact: "Tác động của chương trình nghị sự đối với $lord_of_ireland$"
- MODIFIER_TYPE_DESC_lord_of_ireland_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà [parliament_agendas|e] đề xuất có trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetName]."
+ MODIFIER_TYPE_DESC_lord_of_ireland_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà [parliament_agendas|e] đề xuất có trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetName].[ShowSpecialStatusName('lord_of_ireland')]"
 
  MODIFIER_TYPE_NAME_celestial_governor_can_participate_in_parliament: "$celestial_governor$ trong Quốc hội"
  MODIFIER_TYPE_DESC_celestial_governor_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('celestial_governor')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_celestial_governor_agenda_impact: "Tác động của chương trình nghị sự đối với $celestial_governor$"
- MODIFIER_TYPE_DESC_celestial_governor_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('celestial_governor')] đề xuất."
+ MODIFIER_TYPE_DESC_celestial_governor_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('celestial_governor')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_member_can_participate_in_parliament: "Đại biểu Quốc hội"
  MODIFIER_TYPE_DESC_member_can_participate_in_parliament: "Điều này cho phép các thành viên đề xuất [parliament_agendas|e] trong [parliament|e] của [international_organization|e]."
@@ -4017,7 +4017,7 @@
  MODIFIER_TYPE_NAME_tatar_overlord_can_participate_in_parliament: "$tatar_overlord$ trong Quốc hội"
  MODIFIER_TYPE_DESC_tatar_overlord_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('tatar_overlord')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_tatar_overlord_agenda_impact: "Tác động của chương trình nghị sự đối với $tatar_overlord$"
- MODIFIER_TYPE_DESC_tatar_overlord_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('tatar_overlord')] đề xuất."
+ MODIFIER_TYPE_DESC_tatar_overlord_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('tatar_overlord')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_tatar_tax_collector_can_participate_in_parliament: "$tatar_tax_collector$ trong Quốc hội"
  MODIFIER_TYPE_DESC_tatar_tax_collector_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('tatar_tax_collector')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
@@ -4027,12 +4027,12 @@
  MODIFIER_TYPE_NAME_senior_partner_can_participate_in_parliament: "$senior_partner$ trong Quốc hội"
  MODIFIER_TYPE_DESC_senior_partner_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('senior_partner')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_senior_partner_agenda_impact: "Tác động của chương trình nghị sự đối với $senior_partner$"
- MODIFIER_TYPE_DESC_senior_partner_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('senior_partner')] đề xuất."
+ MODIFIER_TYPE_DESC_senior_partner_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('senior_partner')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_junior_partner_can_participate_in_parliament: "$junior_partner$ trong Quốc hội"
  MODIFIER_TYPE_DESC_junior_partner_can_participate_in_parliament: "Điều này cho phép [ShowSpecialStatusName('junior_partner')] gợi ý [parliament_agendas|e] trong [parliament|e] của một [international_organization|e]."
  MODIFIER_TYPE_NAME_junior_partner_agenda_impact: "Tác động của chương trình nghị sự đối với $junior_partner$"
- MODIFIER_TYPE_DESC_junior_partner_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('junior_partner')] đề xuất."
+ MODIFIER_TYPE_DESC_junior_partner_agenda_impact: "Điều này sửa đổi sự hỗ trợ mà nhóm [ShowSpecialStatusName('junior_partner')] đề xuất.[parliament_agendas|e]"
 
  MODIFIER_TYPE_NAME_hre_max_elector: "Max [ShowSpecialStatusNamePluralWithNoTooltip('elector')]"
  MODIFIER_TYPE_DESC_hre_max_elector: "Điều này xác định có bao nhiêu [members|e] có thể là [ShowSpecialStatusName('elector')] trong [GetInternationalOrganizationType('hre').GetName]."
@@ -4044,12 +4044,12 @@
  MODIFIER_TYPE_DESC_hre_enable_leave_hre_peace_treaty: "Điều này cho phép các thành viên của [GetInternationalOrganizationType('hre').GetName] sử dụng [ShowPeaceTreatyTypeName('peace_leave_the_hre')] [peace_treaty|e] trong các cuộc chiến chống lại [hre_emperor|e]."
  MODIFIER_TYPE_NAME_imperial_ban_allowed: "Bật [ShowCasusBelliNameWithNoTooltip('cb_imperial_ban')]"
  MODIFIER_TYPE_DESC_imperial_ban_allowed: "Điều này cho phép [ShowCasusBelliName('cb_imperial_ban')] [casus_belli|e] cho [hre_emperor|e]"
- 
+
  MODIFIER_TYPE_NAME_reject_subjugation_reasons: "Bác bỏ lý do khuất phục"
  MODIFIER_TYPE_DESC_reject_subjugation_reasons: "Điều này quyết định mức độ khó khăn hơn trong việc [subjugate|e] ngoại giao với quốc gia này."
  MODIFIER_TYPE_NAME_accept_subjugation_reasons: "Chấp nhận lý do khuất phục"
  MODIFIER_TYPE_DESC_accept_subjugation_reasons: "Điều này làm tăng khả năng thuyết phục một quốc gia khác trở thành [subject|e] của chúng ta thông qua các biện pháp ngoại giao."
- 
+
  # a bit silly, but needed for code
  MODIFIER_TYPE_NAME_can_extract_tar: "Có thể chiết xuất nhựa đường"
  MODIFIER_TYPE_DESC_can_extract_tar: "Điều này cho phép trích xuất [ShowGoodsName('tar')] bằng cách cho phép một [rgo|e] trong một [location|e]."
@@ -4091,20 +4091,20 @@
  MODIFIER_TYPE_DESC_can_extract_lacquerware: "Điều này cho phép trích xuất [ShowGoodsName('lacquerware')] bằng cách cho phép một [rgo|e] trong một [location|e]."
  MODIFIER_TYPE_NAME_can_extract_slaves_goods: "Có thể bắt giữ nô lệ"
  MODIFIER_TYPE_DESC_can_extract_slaves_goods: "Điều này cho phép trích xuất [ShowGoodsName('slaves_goods')] bằng cách cho phép một [rgo|e] trong một [location|e]."
- 
+
  MODIFIER_TYPE_NAME_block_from_crown_estate: "Bị chặn khỏi $crown_estate$"
  MODIFIER_TYPE_DESC_block_from_crown_estate: "[character|e] này không thể trở thành một phần của [ShowEstateTypeName('crown_estate')] nữa."
  MODIFIER_TYPE_NAME_character_fertility: "Khả năng sinh sản"
  MODIFIER_TYPE_DESC_character_fertility: "Điều này ảnh hưởng đến [fertility|e] của [character|e]."
  MODIFIER_TYPE_NAME_any_pop_can_be_slave: "Chế độ nô lệ không giới hạn"
  MODIFIER_TYPE_DESC_any_pop_can_be_slave: "Bất kỳ [pop|e] nào bị bắt hoặc mua làm nô lệ sẽ mãi là nô lệ."
- 
+
  MODIFIER_TYPE_NAME_reach_compromise_with_huguenots_price_cost_modifier: "[ShowGenericActionNameWithNoTooltip('reach_compromise_with_huguenots')] Chi phí"
  MODIFIER_TYPE_DESC_reach_compromise_with_huguenots_price_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('reach_compromise_with_huguenots')]."
 
  MODIFIER_TYPE_NAME_can_assign_governors: "Có thể bổ nhiệm Thống đốc"
  MODIFIER_TYPE_DESC_can_assign_governors: "Điều này mở khóa [ShowCharacterInteractionName('assign_governor')] [character_interaction|e]"
- 
+
  MODIFIER_TYPE_NAME_take_on_debt_cost_modifier: "Hệ số điều chỉnh chi phí vay nợ"
  MODIFIER_TYPE_DESC_take_on_debt_cost_modifier: "Ảnh hưởng đến chi phí vay nợ từ các quốc gia khác."
 
@@ -4127,21 +4127,21 @@
  MODIFIER_TYPE_DESC_expel_tribals: "Điều này sẽ loại bỏ tất cả [ShowPopTypeName('tribesmen')] khi [colonial_charter|e] lật [location|e] để trở thành [owned|e], và cũng cung cấp [ShowModifier('tribals_expelled')] cho vị trí."
  MODIFIER_TYPE_NAME_make_tribals_peasants: "Quảng bá $tribesmen$"
  MODIFIER_TYPE_DESC_make_tribals_peasants: "Điều này sẽ biến [ShowPopTypeName('tribesmen')] thành [ShowPopTypeName('peasants')] khi [colonial_charter|e] lật [location|e] để trở thành [owned|e]."
- 
- 
+
+
  MODIFIER_TYPE_NAME_allow_rgo_slave_demand: "Nô lệ làm việc với nguyên liệu thô"
  MODIFIER_TYPE_DESC_allow_rgo_slave_demand: "Điều này cho phép chúng ta sử dụng [ShowPopTypeName('slaves')] cho [rgo|e], ngoài [ShowPopTypeName('laborers')]."
- 
- 
- 
+
+
+
  MODIFIER_TYPE_NAME_occupation_time: "Thời gian chiếm dụng"
  MODIFIER_TYPE_DESC_occupation_time: "Điều này ảnh hưởng đến tốc độ cần thiết để [siege|e] một [location|e] mà không có [fortifications|e]."
 
  MODIFIER_TYPE_NAME_max_siege_memory: "Tiến trình vây hãm tối đa"
  MODIFIER_TYPE_DESC_max_siege_memory: "Điều chỉnh số lượng tiến độ tối đa [siege|e] có thể tích lũy được đối với [location|e] này."
- 
- 
- 
+
+
+
  MODIFIER_TYPE_NAME_local_tribesmen_max_literacy: "Chương trình đọc viết tối đa tại địa phương dành cho $tribesmen$"
  MODIFIER_TYPE_DESC_local_tribesmen_max_literacy: "Điều này ảnh hưởng đến [literacy|e] cho tất cả [ShowPopTypeName('tribesmen')] trong [location|e] này."
  MODIFIER_TYPE_NAME_global_tribesmen_max_literacy: "Max Literacy for $tribesmen$"
@@ -4282,10 +4282,10 @@
  MODIFIER_TYPE_DESC_unlock_expand_own_treasury: "Điều này mở khóa [ShowGenericActionName('expand_own_treasury')] cho [international_organization_leader_short|e] của [international_organization|e]."
  MODIFIER_TYPE_NAME_unlock_recruit_organization_manpower: "Mở khóa [ShowGenericActionNameWithNoTooltip('recruit_organization_manpower')]"
  MODIFIER_TYPE_DESC_unlock_recruit_organization_manpower: "Điều này mở khóa [ShowGenericActionName('recruit_organization_manpower')] cho [international_organization_leader_short|e] của [international_organization|e]."
- 
+
  MODIFIER_TYPE_NAME_character_on_task_modifier: "Đang thực hiện nhiệm vụ"
  MODIFIER_TYPE_DESC_character_on_task_modifier: "[character|e] hiện đang thực hiện một nhiệm vụ thay mặt cho lãnh chúa của mình và do đó sẽ không khả dụng trong một thời gian."
- 
+
  MODIFIER_TYPE_NAME_bias_for_administrative_policies: "Thiên vị đối với các chính sách $administrative$"
  MODIFIER_TYPE_DESC_bias_for_administrative_policies: "Sẽ ưu tiên [policies|e] bổ sung cho bản chất #Y $administrative$#! của [ruler|e] và [country|e]."
  MODIFIER_TYPE_NAME_bias_for_balanced_policies: "Thiên vị đối với các chính sách $balanced$"
@@ -4316,7 +4316,7 @@
 
  MODIFIER_TYPE_NAME_coup_attempt_disaster_actions_price_cost_modifier: "[ShowDisasterNameWithNoTooltip('coup_attempt')] Chi phí hành động ứng phó thảm họa"
  MODIFIER_TYPE_DESC_coup_attempt_disaster_actions_price_cost_modifier: "Điều này ảnh hưởng đến [cost|e] của [actions|e] liên quan đến [ShowDisasterName('coup_attempt')] [disaster|e]."
- 
+
  MODIFIER_TYPE_NAME_uc_bey_pays_cost_modifier: "Thu nhập từ Uç Beys"
  MODIFIER_TYPE_DESC_uc_bey_pays_cost_modifier: "Điều này ảnh hưởng đến số tiền mà [ShowSubjectTypeName('uc_bey')] cho [overlord|e] mỗi tháng."
 
@@ -4339,7 +4339,7 @@
  MODIFIER_TYPE_DESC_direct_excommunication_allowed: "Điều này cho phép người lãnh đạo của [GetUniqueInternationalOrganization('catholic_church').GetName] sử dụng [ShowCountryInteractionName('excommunicate')] theo ý muốn."
  MODIFIER_TYPE_NAME_excommunication_disabled: "Bị khai trừ khỏi giáo hội đã bị vô hiệu hóa"
  MODIFIER_TYPE_DESC_excommunication_disabled: "Điều này ngăn cản việc sử dụng [ShowCountryInteractionName('excommunicate')] và [ShowResolutionName('excommunicate_resolution')]."
- 
+
  MODIFIER_TYPE_NAME_tatar_yoke_contribution_price_cost_modifier: "$western_schism_gold_actions_price$"
  MODIFIER_TYPE_DESC_tatar_yoke_contribution_price_cost_modifier: "Điều này ảnh hưởng đến [cost|e] các khoản thanh toán liên quan đến các thành viên [GetInternationalOrganization('tatar_yoke').GetName]."
 
@@ -4350,7 +4350,7 @@
  MODIFIER_TYPE_DESC_join_colonial_federation_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('join_colonial_federation')]."
  MODIFIER_TYPE_NAME_create_colonial_federation_cost_modifier: "Tạo Liên bang Thuộc địa - Chi phí"
  MODIFIER_TYPE_DESC_create_colonial_federation_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('create_colonial_federation')]."
- 
+
  MODIFIER_TYPE_NAME_disallows_female_rulers: "Cấm nữ hoàng cai trị"
  MODIFIER_TYPE_DESC_disallows_female_rulers: "Điều này loại bỏ bất kỳ [rulers|e] hoặc [heirs|e] nữ tiềm năng nào."
 
@@ -4398,10 +4398,10 @@
 
  MODIFIER_TYPE_NAME_lordship_of_ireland_casus_belli_cost_modifier: "[ShowGenericActionNameWithNoTooltip('lordship_of_ireland_casus_belli')] Chi phí"
  MODIFIER_TYPE_DESC_lordship_of_ireland_casus_belli_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('lordship_of_ireland_casus_belli')] trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetNameWithNoTooltip]."
- 
+
  MODIFIER_TYPE_NAME_lordship_of_ireland_invite_planters_cost_modifier: "[ShowGenericActionNameWithNoTooltip('lordship_of_ireland_invite_planters')] Chi phí"
  MODIFIER_TYPE_DESC_lordship_of_ireland_invite_planters_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('lordship_of_ireland_invite_planters')] trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetNameWithNoTooltip]."
- 
+
  MODIFIER_TYPE_NAME_lordship_of_ireland_form_kingdom_cost_modifier: "[ShowGenericActionNameWithNoTooltip('lordship_of_ireland_form_kingdom')] Chi phí"
  MODIFIER_TYPE_DESC_lordship_of_ireland_form_kingdom_cost_modifier: "Điều này ảnh hưởng đến [costs|e] của [ShowGenericActionName('lordship_of_ireland_form_kingdom')] trong [GetUniqueInternationalOrganization('lordship_of_ireland').GetNameWithNoTooltip]."
 
@@ -4798,7 +4798,7 @@
  MODIFIER_TYPE_NAME_allow_bureaucracy: "Cho phép bộ máy quan liêu"
  MODIFIER_TYPE_DESC_allow_bureaucracy: "Điều này cho phép một [government|e] có [bureaucracies|e]."
  MODIFIER_TYPE_NAME_country_allow_canonization: "Cho phép $game_concept_canonization$"
- MODIFIER_TYPE_DESC_country_allow_canonization: "Điều này cho phép một [country|e] [canonize|e] chết [rulers|e] nếu [religion|e] của họ có $game_concept_saints$."
+ MODIFIER_TYPE_DESC_country_allow_canonization: "Điều này cho phép một [country|e] [canonize|e] chết [rulers|e] nếu [religion|e] của họ có $game_concept_saints$.[religious_head|e]"
  MODIFIER_TYPE_NAME_global_estate_satisfaction_from_legitimacy: "Cân bằng sự hài lòng về tài sản dựa trên tính hợp pháp"
  MODIFIER_TYPE_DESC_global_estate_satisfaction_from_legitimacy: "Điều này tác động đến [estate_satisfaction_equilibrium|e] của tất cả [estates|e] trong [country|e] dựa trên [legitimacy|e] của chúng tôi."
  MODIFIER_TYPE_NAME_may_hire_eunuch_advisors: "Có thể thuê thái giám làm cận thần"
@@ -4809,7 +4809,7 @@
  MODIFIER_TYPE_DESC_train_admiral_ability: "Điều này [modifier|e] làm tăng từng [ability|e] trong số [admiral|e] mà chúng ta có được thông qua [ShowGenericActionName('train_admiral')] [action|e]"
 
  MODIFIER_TYPE_NAME_frankokratia_vassal_state_may_declare_war: "Được phép [wars|e] trong Frankokratia."
- MODIFIER_TYPE_DESC_frankokratia_vassal_state_may_declare_war: "Cho phép khả năng tuyên bố [wars|e] là loại [ShowSubjectTypeName('vassal')] [subject|e] đối với các quốc gia lân cận có vị trí trong [ShowScriptedGeographyName('frankokratia_geography')]."
+ MODIFIER_TYPE_DESC_frankokratia_vassal_state_may_declare_war: "Cho phép khả năng tuyên bố [wars|e] là loại [ShowSubjectTypeName('vassal')]  đối với các quốc gia lân cận có vị trí trong [ShowScriptedGeographyName('frankokratia_geography')].[subject_type|e]"
  MODIFIER_TYPE_NAME_lat_access_to_latin_reintegration_cabinet: "Tái hòa nhập tỉnh [cabinet_action|e]"
  MODIFIER_TYPE_DESC_lat_access_to_latin_reintegration_cabinet: "Cho phép [ShowCabinetActionName('lat_reintegrate_province')] [cabinet_action|e]."
  MODIFIER_TYPE_NAME_lat_access_to_reconquest_cb: "Có thể tạo ra cuộc tái chinh phục La Mã [casus_belli|e]"
@@ -4862,24 +4862,24 @@
  MODIFIER_TYPE_DESC_trust_decay: "Điều này ảnh hưởng đến tốc độ phân rã của [trust|e] khi nó ở trên mức cân bằng."
 
  MODIFIER_TYPE_NAME_nomos_empsychos_bureaucracy_impact_modifier: "$nomos_empsychos_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_nomos_empsychos_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_nomos_empsychos_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('nomos_empsychos_bureaucracy')]"
  MODIFIER_TYPE_NAME_honorary_titles_bureaucracy_impact_modifier: "$honorary_titles_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_honorary_titles_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_honorary_titles_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('honorary_titles_bureaucracy')]"
  MODIFIER_TYPE_NAME_court_eunuchs_bureaucracy_impact_modifier: "$court_eunuchs_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_court_eunuchs_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_court_eunuchs_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('court_eunuchs_bureaucracy')]"
  MODIFIER_TYPE_NAME_ritualistic_court_bureaucracy_impact_modifier: "$ritualistic_court_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_ritualistic_court_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_ritualistic_court_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('ritualistic_court_bureaucracy')]"
  MODIFIER_TYPE_NAME_sixty_books_of_the_basilika_bureaucracy_impact_modifier: "$sixty_books_of_the_basilika_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_sixty_books_of_the_basilika_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_sixty_books_of_the_basilika_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('sixty_books_of_the_basilika_bureaucracy')]"
  MODIFIER_TYPE_NAME_romanitas_bureaucracy_impact_modifier: "$romanitas_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_romanitas_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_romanitas_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('romanitas_bureaucracy')]"
  MODIFIER_TYPE_NAME_imperial_senate_bureaucracy_impact_modifier: "$imperial_senate_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_imperial_senate_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_imperial_senate_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('imperial_senate_bureaucracy')]"
  MODIFIER_TYPE_NAME_kephalai_bureaucracy_impact_modifier: "$kephalai_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_kephalai_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_kephalai_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('kephalai_bureaucracy')]"
  MODIFIER_TYPE_NAME_magister_militum_bureaucracy_impact_modifier: "$magister_militum_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_magister_militum_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_magister_militum_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('magister_militum_bureaucracy')]"
  MODIFIER_TYPE_NAME_themata_bureaucracy_impact_modifier: "$themata_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_themata_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_themata_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('themata_bureaucracy')]"
  MODIFIER_TYPE_NAME_allelengyon_bureaucracy_impact_modifier: "$allelengyon_bureaucracy$ Tác động"
- MODIFIER_TYPE_DESC_allelengyon_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?"
+ MODIFIER_TYPE_DESC_allelengyon_bureaucracy_impact_modifier: "[bureaucracy|e] ảnh hưởng đến [country|e] ở mức độ nào?[ShowBureaucracyTypeName('allelengyon_bureaucracy')]"

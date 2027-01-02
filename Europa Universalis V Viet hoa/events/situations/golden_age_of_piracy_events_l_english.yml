@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  golden_age_of_piracy.100.title: "Một mặt trận mạnh mẽ chống lại nạn vi phạm bản quyền"
  golden_age_of_piracy.100.desc: "Một nhà ngoại giao từ [actor.GetName] đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi và đang khẩn cầu chúng tôi thay đổi chính sách [ShowLawName('piracy_law')] của mình sang chính sách [ShowPolicyName('anti_piracy_policy')] để cùng với [actor.GetNameWithNoTooltip] và nhiều người khác, chúng ta có thể chống lại nạn cướp biển cho đến khi nó bị xóa sổ khỏi biển cả."
  golden_age_of_piracy.100.a: "Vâng, chúng tôi sẽ thay đổi luật."

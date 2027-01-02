@@ -1,12 +1,12 @@
-﻿l_english: 
+﻿l_english:
  mission_select_market: "Chọn một [market|e] cho [mission|e]"
  mission_no_markets: "$no_valid_markets$"
- mission_select_goods: "Chọn một [goods|e] cho [mission]"
+ mission_select_goods: "Chọn một  cho [mission][good|e]"
  mission_no_goods: "$no_valid_goods$"
- 
+
  mission_task_select_market: "Chọn một [market|e] cho [task|e]"
  mission_task_no_markets: "$no_valid_markets$"
- mission_task_select_goods: "Chọn một [goods|e] cho [task]"
+ mission_task_select_goods: "Chọn một  cho [task][good|e]"
  mission_task_no_goods: "$no_valid_goods$"
  mission_task_select_town_or_city: "Chọn một [urban_location|e] cho [task]"
  mission_task_no_town_or_city: "$no_valid_town_or_city$"
@@ -64,9 +64,9 @@
  mission_declare_war: "Ra trận!"
  mission_declare_war_desc: "Kế hoạch và sự chuẩn bị của chúng ta sắp hoàn tất. Đã đến lúc chúng ta tuyên chiến và ra tay khi thời cơ chín muồi."
  mission_declare_war_tip: "@arrow_bonus_tier_3! Vào #high Bảng Quốc gia Nước ngoài#! của [country_with_icon|e] quốc gia bạn muốn tấn công và nhấp vào [war_icon] #V Tuyên chiến#! [diplomatic_action|e].\n\n@arrow_bonus_tier_2! Chọn [casus_belli_with_icon|e] của bạn ở cuối bảng.\n\n@arrow_bonus_tier_1! Cẩn thận với bất kỳ [allies_with_icon|e] nào mà kẻ thù của bạn có thể kêu gọi [war].\n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_war', '@hint! War')], [Link('hints', 'selected_hint = hint_siege_and_occupation', '@hint! Sieges')] và [Link('hints', 'selected_hint = hint_battle', '@hint! Battle')] Gợi ý."
- 
+
  justify_religious_war: "Biện minh cho chiến tranh tôn giáo"
- justify_religious_war_desc: "Những kẻ ngoại đạo và vô tín xung quanh biên giới của chúng ta sẽ sớm cảm nhận được sức mạnh thần thánh của quân đội chúng ta. Để hợp thức hóa động thái phát động chiến tranh của chúng ta, chúng ta phải cầu viện đến thẩm quyền cao nhất trong Giáo hội."
+ justify_religious_war_desc: "Những kẻ ngoại đạo và vô tín xung quanh biên giới của chúng ta sẽ sớm cảm nhận được sức mạnh thần thánh của quân đội chúng ta. Để hợp thức hóa động thái phát động chiến tranh của chúng ta, chúng ta phải cầu viện đến thẩm quyền cao nhất trong Giáo hội.[ShowReligionAdjective('catholic')]"
  mobilize_the_clergy: "Huy động [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]"
  mobilize_the_clergy_desc: "Cốt lõi của người dân chúng ta và xương sống của các xã hội vĩ đại của chúng ta chính là đức tin. Được gắn kết bởi những người đàn ông vĩ đại của giáo hội, chúng ta phải trông chờ vào [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] để thúc đẩy dân chúng hướng tới cuộc xung đột sắp tới!"
 
@@ -227,7 +227,7 @@
  affluent_merchants: "Trợ cấp thương mại"
  former_subject_lands_gain_mild_control_bonus_tt: "[locations|e] nhận được từ [annexation|e] sẽ nhận được [ShowModifier('new_lands_modifier')] [modifier|e] trong #Y 10#! năm"
  has_finished_annexing_variable_subject_tt: "Đã hoàn thành việc sáp nhập [ROOT.GetCountry.MakeScope.GetVariable('mission_chosen_vassal_variable').GetCountry.GetName]"
- has_been_diplomatically_insulted_tt: "Đã bị chúng ta xúc phạm về mặt ngoại giao trong 10 năm qua."
+ has_been_diplomatically_insulted_tt: "Đã bị chúng ta xúc phạm về mặt ngoại giao trong 10 năm qua.#Y#!"
  has_humiliated_any_rival_in_the_last_10_years: "Gần đây đã làm nhục một [rival|e] thông qua [ShowPeaceTreatyTypeName('peace_humiliate')] [peace_treaty|e] trong #Y 10#! năm qua"
  none_impacted_by_foreign_destabilization_efforts_modifier_tt: "Mỗi [rival|e] mà chúng ta nhắm mục tiêu bằng [ShowRelationTypeName('sow_discontent')] sẽ bị ảnh hưởng bởi [ShowModifier('foreign_destabilization_efforts_modifier')] [modifier|e] thông qua một [event|e]"
  50_spy_network_on_any_rival: "Chúng tôi có ít nhất #Y 30#! [spy_network|e] trên bất kỳ [rival|e]"
@@ -246,7 +246,7 @@
  plan_campaign_against_target_conquest_province_4_tt: "$goal_of_campaign_key$ [target_conquest_province_4.GetName]"
  plan_campaign_against_target_conquest_province_5_tt: "$goal_of_campaign_key$ [target_conquest_province_5.GetName]"
  clergy_pops_of_prim_culture_gain_pop_satisfaction_tt: "[ShowReligionAdjectiveWithNoTooltip('catholic')] [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] [pops|e] của [ROOT.GetCountry.GetCulture.GetName] [culture|e] sẽ đạt được [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"
- discount_on_parliament_action_tt: "Yêu cầu [ShowGenericActionName('prepare_for_war')] [parliament|e] của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] sẽ rẻ hơn trong suốt thời gian này [mission_task|e]"
+ discount_on_parliament_action_tt: "Yêu cầu [ShowGenericActionName('prepare_for_war')]  của [ROOT.GetCountry.GetGovernment.GetParliament.GetName] sẽ rẻ hơn trong suốt thời gian này [mission_task|e][parliament_request|e]"
  looting_will_be_lessened_in_target_province_tt: "Lính của chúng ta sẽ không cướp bóc nhiều [gold|e] từ [target_loot_province.GetNameWithNoTooltip]"
  has_enabled_parliament_grant_levies_tt: "Đã được cấp [ShowModifier('parliament_approved_extra_levies')] thông qua [parliament_requests|e]"
  monthly_events_about_clergy_mobilizing_tt: "Hàng tháng [events|e] về [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] có thể xảy ra trong khi [mission|e] này đang hoạt động"
@@ -264,7 +264,7 @@
  mission_trade_capacity_desc: "Tầm ảnh hưởng của các thương nhân đang dần mở rộng. Đây là một nghề nghiệp gian khổ và thường nguy hiểm. Họ đi đến những vùng đất xa xôi, mang về những mặt hàng kỳ lạ, truyền bá ý tưởng và trao đổi công nghệ. Nhiệm vụ của chúng ta là tiếp tục hỗ trợ họ và mở rộng khả năng của họ để góp phần vào sự thịnh vượng lâu dài của chúng ta."
  mission_trade_capacity_tip: "@arrow_bonus_tier_3! Truy cập [Link('production', '', '@production_panel! Production Panel > Buildings')] để xem danh sách [buildings_with_icon|e].\n\n@arrow_bonus_tier_2! Lọc theo @burghers![ShowPopTypeName('burghers')] [buildings] và nhấp vào [ShowBuildingTypeName('marketplace')] [building].\n\n@arrow_bonus_tier_1! Xây dựng bao nhiêu tùy thích bằng cách nhấp vào danh sách hoặc trên bản đồ."
 
-#Generic Capital Economy 
+#Generic Capital Economy
  generic_capital_economy: "Phát triển một $capital_economy_focus$"
  generic_capital_economy_DESCRIPTION: "Vì không có từ ngữ nào hay hơn để diễn tả, lòng tham là điều tốt!"
  generic_capital_economy_CRITERIA_DESCRIPTION: "Chúng ta đã thiết lập nền tảng của một nền kinh tế mới tập trung vào việc tạo ra vốn thông qua sản xuất, thương mại hoặc cho vay."
@@ -370,11 +370,11 @@
  meritocratic_approach: "Phương pháp trọng dụng nhân tài"
  meritocratic_approach_desc: "Vì nội các của chúng ta nắm giữ quyền lực to lớn trong việc định hướng cách tiếp cận của chúng ta đối với nhiều vấn đề quan trọng hàng ngày, chúng ta phải đảm bảo rằng các thành viên trong đó đều có năng lực và xuất sắc trong lĩnh vực của mình."
  meritocratic_approach_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government > Cabinet')].\n\n@arrow_bonus_tier_2! Kiểm tra [cabinet_members_with_icon|e] hiện tại của bạn và thay thế chúng nếu [ability_with_icon|e] liên quan đến [cabinet_action_with_icon|e] đã chọn quá thấp.\n\n@arrow_bonus_tier_1! Cân nhắc tuyển dụng [courtier|e] mới nếu chúng ta không có [characters] tốt. \n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_lack_cabinet_for_cabinet_action', '$hint_lack_cabinet_for_cabinet_action$ Hint')].#!"
- 
+
  royal_authority: "Quyền lực Hoàng gia"
  royal_authority_desc: "Sức mạnh mà những lá cờ của chúng ta nắm giữ, những cây bút ký vào luật pháp và việc ban hành các sắc lệnh và luật lệ đều phải được hỗ trợ bởi một cơ quan trung ương hùng mạnh và được kính trọng."
  royal_authority_tip: "@arrow_bonus_tier_3! Đi đến [Link('economy', 'tabcontent = balance', '@economy_panel! Economy > Balance')].\n\n@arrow_bonus_tier_2! Tăng [court_maintenance|e] để tăng [legitimacy|e].\n\n@arrow_bonus_tier_1! Chọn [cabinet_action_with_icon|e] có tên [ShowCabinetActionName('strengthen_government')]. \n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_low_legitimacy', '$hint_low_legitimacy$ Hint')].#!"
- 
+
 
  high_era_of_countryname: "Kỷ nguyên cao của [ROOT.GetCountry.GetNameWithNoTooltip]"
  high_era_of_countryname_desc: "Quản trị tốt, người dân hạnh phúc và một nhà nước quan tâm đầy đủ đến công dân của mình là một số yếu tố sẽ dẫn đến một kỷ nguyên thịnh vượng và yên bình."
@@ -413,7 +413,7 @@
  if_we_complete_as_city_we_gain_x_tt: "@trigger_no! Nếu chúng ta hoàn thành việc này [mission_task|e] với [capital|e] quyền sở hữu [location_rank|e] của #Y Thành phố#!, nó sẽ được hưởng [ShowModifier('center_of_urbanization_modifier')] [modifier|e] trong #Y 10#! năm"
  mission_food_investment: "Đầu tư vào thực phẩm"
  mission_food_investment_desc: "Những người lao động trên đồng ruộng, hầm mỏ và hỗ trợ chính phủ cần được mưu sinh. Vì vậy, chúng ta phải nỗ lực cung cấp lương thực cho người dân và bảo vệ họ khỏi nạn đói."
- mission_food_investment_tip: "@arrow_bonus_tier_3! Truy cập [Link('food_production', '', '@production_panel! Production Panel > Food')] để xem danh sách tình hình của bạn và [food_with_icon|e] của họ.\n\n@arrow_bonus_tier_2! Nhấp vào Thẻ Tỉnh để xem [locations_with_icon] của họ và mở rộng [food_raw_materials|e] ở những tỉnh có [food_productivity_with_icon|e] cao nhất.\n\n@arrow_bonus_tier_1! Bạn cũng có thể nhấp vào nút [building_icon] #V [building] #! để xem [food] [buildings] có sẵn trong [location] đó.\n\n #italic Để tìm hiểu thêm, bạn có thể kiểm tra [Link('hints', 'selected_hint = hint_food', '@hint! Food Hint')]."
+ mission_food_investment_tip: "@arrow_bonus_tier_3! Truy cập [Link('food_production', '', '@production_panel! Production Panel > Food')] để xem danh sách tình hình của bạn và [food_with_icon|e] của họ.\n\n@arrow_bonus_tier_2! Nhấp vào Thẻ Tỉnh để xem [locations_with_icon] của họ và mở rộng [food_raw_materials|e] ở những tỉnh có [food_productivity_with_icon|e] cao nhất.\n\n@arrow_bonus_tier_1! Bạn cũng có thể nhấp vào nút [building_icon] #V [building] #! để xem [food] [buildings] có sẵn trong [location] đó.\n\n #italic Để tìm hiểu thêm, bạn có thể kiểm tra [Link('hints', 'selected_hint = hint_food', '@hint! Food Hint')].[provinces_with_icon|e]"
  every_location_in_cap_prov_food_provisions_modifier: "Mỗi [location|e] được sở hữu trong [province|e] của chúng tôi [capital|e] sẽ được hưởng [ShowModifier('capital_food_provisions_modifier')] trong #Y 5#! năm"
  mission_build_roads: "Mọi con đường đều dẫn đến [ROOT.GetCountry.GetCapital.GetName]"
  mission_build_roads_desc: "Hệ thống đường sá mới, huyết mạch và dây thần kinh của lãnh thổ rộng lớn của chúng ta, sẽ là kết nối kinh đô với các khu định cư lân cận. Hãy mở rộng mạng lưới đường sá để cải thiện khả năng kết nối và thương mại trong khu vực!"
@@ -519,7 +519,7 @@
  mission_connect_location_to_capital_desc: "Trái tim của vương quốc chúng ta phải luôn được kết nối với các chi của nó. Bằng cách đảm bảo trọng tâm nỗ lực hiện tại của chúng ta gắn liền với thủ đô, chúng ta củng cố sự thống nhất và sức mạnh của chính quyền địa phương, cũng như việc thu thuế và khai thác tài nguyên thiên nhiên."
  mission_connect_location_to_capital_tip: "@arrow_bonus_tier_2! Vào [capital_with_icon|e], [Player.GetCapital.GetName] và nhấp vào nút [road_icon] #V Xây dựng đường#!.\n\n@arrow_bonus_tier_1! Nhấp vào [location_with_icon|e] mà bạn muốn xây dựng [road_with_icon|e].\n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_control', '@hint! $hint_control$ Hint')]."
  designated_location_capital_connection_modifier_tt: "Mỗi [location|e] trong [province|e] được chỉ định sẽ được hưởng lợi từ [ShowModifier('capital_connection_modifier')] [modifier|e], mức độ này phụ thuộc vào [proximity|e]"
- 
+
  mission_increase_rgo_level: "Mở rộng sản xuất tài nguyên"
  mission_increase_rgo_level_desc: "Nền tảng của bất kỳ xã hội thịnh vượng nào đều nằm ở khả năng tiếp cận các nguồn tài nguyên thiên nhiên. Chúng ta phải phát triển cơ sở hạ tầng nông thôn và nâng cao sản lượng để đáp ứng nhu cầu của dân số và nền kinh tế đang phát triển."
  mission_increase_rgo_level_tip: "@arrow_bonus_tier_2! Đi đến [location_with_icon|e] mà bạn đã chọn cho Nhiệm vụ.\n\n@arrow_bonus_tier_1! Nhấp vào [rgo_icon] #V $game_concept_rgo$ Nút#! để mở rộng [resource_gathering_operations]."

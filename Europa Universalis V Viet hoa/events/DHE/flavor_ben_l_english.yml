@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_ben.1.title: "$walls_of_benin$"
  flavor_ben.1.desc: "Sự thịnh vượng của [target_location.GetName] phụ thuộc vào những bức tường của nó. Vì lý do đó, [target_character.GetName] đã quyết định rằng đã đến lúc phải mở rộng chúng. Tuy dự án này sẽ tốn kém, nhưng nó sẽ cho phép [target_location.GetRank.GetName] đạt đến tầm cao mới."
  flavor_ben.1.a: "Chúng ta hãy cùng xây những bức tường này."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  # Topography
  flatland: "Vùng đất bằng phẳng"
  mountains: "Núi"
@@ -54,7 +54,7 @@
  COLO_CLIMATE_IMP: "$NUM|V$ [CLIMATE.GetName] [locations|e]: $VAL|+=%$"
  COLO_VEGETATION_IMP: "$NUM|V$ [VEGETATION.GetName] [locations|e]: $VAL|+=%$"
  COLO_TOPOGRAPHY_IMP: "$NUM|V$ [TOPOGRAPHY.GetName] [locations|e]: $VAL|+=%$"
- 
+
  flatland_desc: "Vùng đất bằng phẳng đại diện cho địa hình không có sự thay đổi địa hình lớn, do đó không có trở ngại nào cho [army|e] sự di chuyển hoặc [building|e] sự phát triển."
  mountains_desc: "Địa hình núi có độ cao lớn và độ dốc cao, với diện tích bằng phẳng tương đối ít và hẹp, do đó [armies|e] gặp khó khăn hơn trong việc vượt qua và chiến đấu, cũng như khó khăn hơn trong việc phát triển."
  hills_desc: "Địa hình đồi núi có sự biến đổi về độ cao, nhưng độ dốc không quá lớn và không cao như ở các vùng núi, vì vậy mức độ thiệt hại cũng không quá nặng nề."
@@ -77,7 +77,7 @@
  flatland_wasteland_desc: "$flatland_desc$"
  mesa_wasteland_desc: "$desert_desc$"
  ocean_wasteland_desc: "Đây là vùng biển đại dương nằm ngoài các dòng hải lưu chính, vì vậy đây không phải là tuyến đường thuận tiện cho tàu thuyền đi qua, vì chúng có thể bị mắc cạn giữa biển."
- 
+
  tropical_desc: "$tropical$ biểu thị các khu vực có nhiệt độ trung bình cao và không có mùa đông."
  arid_desc: "$arid$ biểu thị một khu vực đang thiếu nước trầm trọng."
  mediterranean_desc: "$mediterranean$ đại diện cho những khu vực có khí hậu hoàn hảo, nơi mọi người đều muốn sinh sống."
@@ -86,7 +86,7 @@
  cold_arid_desc: "$cold_arid$ biểu thị một khu vực thiếu nước trầm trọng nhưng lại có mùa đông."
  oceanic_desc: "$oceanic$ biểu thị các khu vực có mùa đông ôn hòa nhưng độ ẩm cao."
  subtropical_desc: "$subtropical$ biểu thị các khu vực có nhiệt độ trung bình cao và mùa đông ôn hòa."
- 
+
  desert_desc: "Sa mạc là những vùng đất cằn cỗi với lượng mưa ít ỏi và hầu như không có điều kiện cho sự sống của thực vật hoặc động vật."
  sparse_desc: "Địa hình thưa thớt là những khu vực đất rộng lớn, bằng phẳng, có ít hoặc không có cây cối."
  grasslands_desc: "Đồng cỏ là loại địa hình chủ yếu là cỏ, ít hoặc không có cây cối hay bụi rậm."

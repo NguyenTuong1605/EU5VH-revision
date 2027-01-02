@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  # Hellenism
 
@@ -23,7 +23,7 @@
 
  mithraic_mysteries_aspect: "Bí ẩn Mithraic"
  mithraic_mysteries_aspect_desc: "Những người tham gia vào các nghi lễ bí truyền của giáo phái Mithra, tự xưng là Syndexioi, rất được ưa chuộng ở Rome và Đế chế La Mã phương Tây trong thời kỳ đỉnh cao của đế chế. Các nghi lễ, cuộc tụ họp và tiệc tùng của họ diễn ra trong các đền thờ bí mật dưới lòng đất, nhưng chúng ta có thể đưa chúng trở lại ánh sáng và khôi phục lại truyền thống của họ vì lợi ích của dân tộc chúng ta."
- 
+
  imperial_cult_aspect: "Tín ngưỡng Hoàng đế"
  imperial_cult_aspect_desc: "Giống như các hoàng đế La Mã cổ đại từng được người dân và Viện Nguyên lão tôn thờ như thần thánh, người cai trị của chúng ta và triều đại của họ cũng xứng đáng được xem như vậy. Sự vĩ đại, uy nghiêm và quyền lực của họ cho thấy rõ ràng họ không chỉ được thần thánh ban phước mà còn được xem như những vị thần."
 
@@ -166,7 +166,7 @@
  the_bright_eyed_omen_desc: "Mang biểu tượng con cú, chúng ta thực sự được hưởng ân huệ và trí tuệ của [ShowGodName('athena_god')]."
  the_armed_one_omen: "Người có vũ trang"
  the_armed_one_omen_desc: "Được trang bị vũ khí từ khi mới sinh, [ShowGodName('athena_god')] cho chúng ta thấy rằng luôn sẵn sàng chiến đấu là chiến lược tốt nhất."
- 
+
  hellenism_religion.1.title: "[target_god.GetNameWithNoTooltip] Nụ cười trên chúng ta"
  hellenism_religion.1.desc: "Trong những ngày yên bình này, các vị thần vẫn không rời mắt khỏi chúng ta. Dấu hiệu xuất hiện trong những sự trùng hợp kỳ lạ, trong những vận may bất ngờ và trong những điều thường nhật lan tỏa khắp [ROOT.GetCountry.GetGovernment.GetCourtTitle].\n\nCác thầy tế lễ tuyên bố rằng [target_god.GetName] đang mỉm cười với [ROOT.GetCountry.GetFlavorRank] và [target_character.GetNameWithNoTooltip] người thân yêu của chúng ta. Quả thực, dường như vận may của chúng ta đang thay đổi và những lễ vật chúng ta dâng hiến cuối cùng đã có tác động đến vận mệnh của chúng ta!"
  hellenism_religion.1.a: "Chúng tôi đón nhận phước lành."
@@ -350,7 +350,7 @@
  hellenism_religion.32.b: "Hãy để ý tưởng tự chứng minh giá trị của nó."
 
  hellenism_religion.33.title: "Vấn đề Kitô giáo"
- hellenism_religion.33.desc: "Một giám mục uyên bác đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], không mang theo gươm đao hay lời than phiền nào — chỉ mang theo những câu hỏi. [target_character.GetName] đã dành [target_character.GetHerHis] cả đời cho triết học Platon và lập luận với niềm tin vững chắc rằng Thiên Chúa của người Kitô giáo và nguyên tắc đầu tiên của các triết gia là một và giống nhau. [target_character.GetSheHe] cho rằng Chúa Ba Ngôi chỉ đơn giản là bộ ba Cái Một, Trí Tuệ và Linh Hồn, được khoác lên mình những từ ngữ khác nhau. \n\n Lập luận này không phải là không có sức thuyết phục, và [target_character.GetSheHe] nói với sự bình tĩnh cẩn trọng của một người đã từng nghe mọi lời phản bác trước đây. Cho dù chúng ta tham gia hay từ chối, chuyến thăm của [target_character.GetHerHis] sẽ không trôi qua mà không được chú ý, ở [ROOT.GetCountry.GetCapitalName] hay xa hơn nữa."
+ hellenism_religion.33.desc: "Một giám mục uyên bác đến [ROOT.GetCountry.GetGovernment.GetCourtTitle], không mang theo gươm đao hay lời than phiền nào — chỉ mang theo những câu hỏi. [target_character.GetName] đã dành [target_character.GetHerHis] cả đời cho triết học Platon và lập luận với niềm tin vững chắc rằng Thiên Chúa của người Kitô giáo và nguyên tắc đầu tiên của các triết gia là một và giống nhau. [target_character.GetSheHe] cho rằng Chúa Ba Ngôi chỉ đơn giản là bộ ba Cái Một, Trí Tuệ và Linh Hồn, được khoác lên mình những từ ngữ khác nhau. \n\n Lập luận này không phải là không có sức thuyết phục, và [target_character.GetSheHe] nói với sự bình tĩnh cẩn trọng của một người đã từng nghe mọi lời phản bác trước đây. Cho dù chúng ta tham gia hay từ chối, chuyến thăm của [target_character.GetHerHis] sẽ không trôi qua mà không được chú ý, ở  hay xa hơn nữa.[ROOT.GetCountry.GetCapital.GetName]"
  hellenism_religion.33.a: "Hãy hoan nghênh cuộc đối thoại. Ý tưởng không lây lan."
  hellenism_religion.33.b: "Hãy bác bỏ phương trình đó. Nguyên tắc đầu tiên không phải là Thượng đế của họ."
 

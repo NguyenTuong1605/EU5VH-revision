@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  great_pirate_era.1.title: "[target_country.GetNameWithNoTooltip] Tăng lên"
  great_pirate_era.1.desc: "[target_location.GetName] đã trở thành nạn nhân của nạn cướp biển hoành hành! Bọn sát thủ địa phương thậm chí còn tuyên bố [target_country.GetLongName]. Được tiếp thêm sức mạnh bởi sự vắng mặt của chính quyền hợp pháp trên đảo, chúng đã chiếm giữ pháo đài và tuyên bố thành lập một nước cộng hòa cướp biển.\n\n Đứng đầu là tên thuyền trưởng cướp biển khét tiếng [target_character.GetName] và [target_character2.GetName], quyền kiểm soát mong manh của chúng đối với băng đảng tội phạm trên đảo liên tục bị thử thách bởi các thuộc hạ tàn nhẫn, luôn sẵn sàng khai thác bất kỳ dấu hiệu yếu kém nào.\n\n Cái gọi là nước cộng hòa này không chỉ là sự vi phạm chủ quyền của chúng ta đối với [ShowProvinceDefinitionName('bahamas_province')] mà còn là một thách thức trực tiếp đối với trật tự và các giá trị của tất cả các quốc gia văn minh. Giờ đây, sự hỗn loạn đang ngự trị ở [target_country.GetNameWithNoTooltip]."
@@ -35,7 +35,7 @@
  end_situation_gaop_tt: "[ShowSituationName('golden_age_of_piracy')] [situation|e] kết thúc"
 
  great_pirate_era.200.title: "Kết thúc của [ShowSituationNameWithNoTooltip('golden_age_of_piracy')]"
- great_pirate_era.200.desc: "Trong nhiều thập kỷ, nạn cướp biển đã hoành hành dọc các bờ biển, tàn phá các tuyến đường thương mại thường vận chuyển những hàng hóa quan trọng và có giá trị. May mắn thay, nhờ những nỗ lực hợp tác, những nơi trú ẩn cuối cùng của cướp biển đã bị san bằng và các thủ lĩnh của chúng đang chờ đợi một cuộc hẹn nhanh chóng với đao phủ. \n\n Các băng nhóm cướp biển được gọi là "băng hải tặc bất hảo" giờ đây cúi đầu trước vương miện, hoặc nằm mục rữa trong những ngôi mộ nông. [ShowSituationName('golden_age_of_piracy')] Thời đại của chúng đã kết thúc và đại dương một lần nữa được an toàn khỏi sự kìm kẹp hỗn loạn của chúng."
+ great_pirate_era.200.desc: "Trong nhiều thập kỷ, nạn cướp biển đã hoành hành dọc các bờ biển, tàn phá các tuyến đường thương mại thường vận chuyển những hàng hóa quan trọng và có giá trị. May mắn thay, nhờ những nỗ lực hợp tác, những nơi trú ẩn cuối cùng của cướp biển đã bị san bằng và các thủ lĩnh của chúng đang chờ đợi một cuộc hẹn nhanh chóng với đao phủ. \n\n Các băng nhóm cướp biển được gọi là [ShowSituationName('golden_age_of_piracy')]"
  great_pirate_era.200.a: "Bọn sâu bọ đã biến mất!"
 
  great_pirate_era.300.title: "[ShowSituationNameWithNoTooltip('golden_age_of_piracy')]"

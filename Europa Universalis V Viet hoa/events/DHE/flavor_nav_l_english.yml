@@ -1,8 +1,8 @@
-﻿l_english: 
- flavor_nav.10.title: "Lời kêu gọi của Giáo hội"
- flavor_nav.10.entry: "$flavor_nav.10.title$"
- flavor_nav.10.desc: "[target_character.GetName], con gái đầu lòng và lớn nhất của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] chúng tôi, đang chờ đoàn tùy tùng sẽ cùng cô ấy đến cuộc sống mới ở [ShowLocationName('paris')].\n\nKhi cô ấy sinh ra, dường như số phận đã mỉm cười với cô ấy, trở thành người thừa kế tất cả những gì cha mẹ cô ấy sở hữu, nhưng không hơn. Cuộc hôn nhân của cô ấy với [GetCountry('ARA').GetGovernment.GetRuler.GetName] đã bị hủy bỏ và cô ấy trở thành vật cản cho em gái [target_sister.GetShortName] của mình.\n\nGiờ đây cô ấy sẽ gia nhập [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] ở [ShowLocationNameWithNoTooltip('paris')] và phụng sự Chúa Cứu Thế của chúng ta.\n\nTuy nhiên, một số người tự hỏi liệu cô ấy có còn hữu ích cho vương quốc hay không, và có thể là một tài sản trong các cuộc đàm phán ngoại giao khác."
- flavor_nav.10.a: "Cô ấy sẽ trở thành nữ tu."
+﻿l_english:
+ flavor_nav.10.title: "Lời kêu gọi của Giáo hội[target_location.GetNameWithNoTooltip]"
+ flavor_nav.10.entry: ""
+ flavor_nav.10.desc: ", con gái đầu lòng và lớn nhất của  chúng tôi, đang chờ đoàn tùy tùng sẽ cùng cô ấy đến cuộc sống mới ở .Khi cô ấy sinh ra, dường như số phận đã mỉm cười với cô ấy, trở thành người thừa kế tất cả những gì cha mẹ cô ấy sở hữu, nhưng không hơn. Cuộc hôn nhân của cô ấy với  đã bị hủy bỏ và cô ấy trở thành vật cản cho em gái  của mình.Giờ đây cô ấy sẽ gia nhập  ở  và phụng sự Chúa Cứu Thế của chúng ta.\n\nTuy nhiên, một số người tự hỏi liệu cô ấy có còn hữu ích cho vương quốc hay không, và có thể là một tài sản trong các cuộc đàm phán ngoại giao khác.[ROOT.GetCountry.GetName][ShowDisasterNameWithNoTooltip('castilian_civil_war')][ShowRegionName('iberia_region')][target_location.GetName][target_location.GetRank.GetName][our_ruler.GetNameWithNoTooltip][our_ruler.GetSheHe]"
+ flavor_nav.10.a: "Cô ấy sẽ trở thành nữ tu.[our_ruler.GetShortNameWithNoTooltip]"
  flavor_nav.10.b: "Cô ấy vẫn có thể hữu ích."
  flavor_nav.10.historical_info: "Mặc dù Jeanne đã được hứa hôn với Peter IV của Aragon, nhưng cuộc hôn nhân này chưa bao giờ diễn ra. Các nhà sử học cho rằng bà có thể mắc một số khuyết tật, hoặc có lẽ bà bị bệnh, khiến bà kém hấp dẫn hơn với tư cách là người vợ tương lai của mình. Trong bất kỳ trường hợp nào, Maria, em gái của bà, đã thế chỗ bà và kết hôn với Peter.\n\n Để cuộc hôn nhân diễn ra, Jeanne buộc phải từ bỏ quyền thừa kế của mình và gia nhập Tu viện dòng Phanxicô Longchamp, gần Paris, với tư cách là một nữ tu dòng Clare nghèo."
  flavor_nav.20.title: "San Francisco de Olite"

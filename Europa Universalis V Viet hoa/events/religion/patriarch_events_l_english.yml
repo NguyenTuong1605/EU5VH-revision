@@ -1,7 +1,7 @@
-﻿l_english: 
+﻿l_english:
  patriarch_events.1.title: "Các Thánh của [local_saint_state_province.GetProvince.GetNameWithNoTooltip]"
  patriarch_events.1.desc: "Có sự bất ổn lớn trong tòa giám mục [local_saint_state_province.GetProvince.GetName]. Mặc dù chúng ta thống nhất trong đức tin, nhưng người dân trong tiểu bang, bao gồm nhiều linh mục địa phương, đang từ chối tham gia các lễ hội và các buổi lễ kỷ niệm các vị thánh theo thông lệ trong biên giới của chúng ta. Họ cho rằng những điều này không được giáo luật công nhận và họ sẽ tuân theo các phong tục tôn giáo của tổ tiên họ, bao gồm cả việc tôn kính một số vị thánh bị nghi ngờ trong khu vực."
- patriarch_events.1.a: "Chúng ta phải thực thi các vị thánh và các ngày lễ."
+ patriarch_events.1.a: "Chúng ta phải thực thi các vị thánh và các ngày lễ.[ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  STATIC_MODIFIER_NAME_saints_enforced: "Tuân thủ tôn giáo"
  STATIC_MODIFIER_DESC_saints_enforced: "Chúng tôi đã buộc người dân ở khu vực này phải tuân theo các phong tục tôn giáo của chúng tôi, đổi lại họ rất bất mãn với sự cai trị của chúng tôi. Tuy nhiên, theo thời gian, điều này sẽ cho phép chúng tôi hòa nhập họ tốt hơn vào xã hội của mình."
  patriarch_events.1.b: "Việc khăng khăng đòi hỏi chẳng mang lại lợi ích gì."

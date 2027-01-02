@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  propagate_religion_events.1.title: "[ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Các nhà giao dịch tại [target_location.GetNameWithNoTooltip]"
  propagate_religion_events.1.desc: "[target_country.GetAdjective] [ShowReligionGroupAdjective('muslim')] Các thương nhân ngày càng trở nên phổ biến ở các cảng của chúng ta, và chúng ta đã quen với họ và tôn giáo của họ. Đặc biệt ở [target_location.GetName], những thương nhân này đã trở nên phổ biến đến mức họ đã cảm thấy như một phần không thể thiếu của dân cư địa phương.\n\nGần đây, một số thương nhân này đã tiếp cận [ROOT.GetCountry.GetGovernment.GetCourtTitle], yêu cầu được phép xây dựng một khu định cư riêng của họ, ngay bên ngoài [target_location.GetNameWithNoTooltip] chính quyền."
  propagate_religion_events.1.a: "Điều này chỉ mang lại kết quả tốt đẹp."
@@ -35,7 +35,7 @@
  propagate_religion_events.7.title: "Gia nhập cộng đồng tín hữu"
  propagate_religion_events.7.desc: "Vì [ROOT.GetCountry.GetReligion.GetName] hiện là tôn giáo chính thức của [ROOT.GetCountry.GetName], chúng tôi đã gia nhập cộng đồng những người tín ngưỡng. Mặc dù một số người theo truyền thống còn lại tiếc nuối về sự thay đổi này, nhưng phần lớn dân chúng [ShowReligionGroupAdjective('muslim')] của chúng tôi giờ đây lại vui mừng trước sự cai trị công bằng của [ROOT.GetCountry.GetFlavorRank] chúng tôi."
  propagate_religion_events.7.a: "[ROOT.GetCountry.GetLongNameWithNoTooltip] sẽ chiến thắng!"
- sultan_conversion_tooltip: "Mối quan hệ của chúng ta sẽ được cải thiện thêm 50% đối với tất cả những người đã biết [ShowReligionGroupAdjective('muslim')] [countries|e]."
+ sultan_conversion_tooltip: "Mối quan hệ của chúng ta sẽ được cải thiện thêm 50% đối với tất cả những người đã biết [ShowReligionGroupAdjective('muslim')] [countries|e].#G#!"
 
  propagate_religion_events.8.title: "Học giả du lịch"
  propagate_religion_events.8.desc: "Một học giả [target_character.GetWomanMan] đến từ vùng đất [target_country.GetName] đã đến [ROOT.GetCountry.GetCapital.GetName]. [target_character.GetSheHe|U] tuyên bố đã học tập dưới sự hướng dẫn của các học giả ở nhiều thành phố nổi tiếng, và [target_character.GetSheHe] am hiểu về chính trị của thế giới rộng lớn [ShowReligionGroupAdjective('muslim')] cũng như các vấn đề phức tạp của thần học."

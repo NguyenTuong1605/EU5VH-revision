@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  nobles: "Quý tộc"
  clergy: "Giáo sĩ"
  burghers: "Thị dân"
@@ -17,7 +17,7 @@
  laborers_desc: "Đây là những người làm công việc lao động chân tay trong [towns_and_cities|e] và [rural_locations|e] của chúng ta. Họ canh tác đất đai để tạo ra, thu hoạch và gom góp [raw_materials|e] là xương sống của đất nước, hoặc làm công nhân lao động phổ thông trong các nhà máy."
  soldiers_desc: "Đây là những người dân thường cung cấp [manpower|e] cho [armies|e] và [garrisons|e] của chúng ta cũng như [sailors|e] cho [navies|e] của chúng ta."
 
- 
+
  #
  nobles_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('nobles')]"
  clergy_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('clergy')]"
@@ -27,8 +27,8 @@
  peasants_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('peasants')]"
  slaves_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('slaves')]"
  tribesmen_literacy_impact: "Trung bình [literacy|e] của [ShowPopTypeName('tribesmen')]"
- 
- 
+
+
  nobles_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('nobles')]"
  clergy_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('clergy')]"
  burghers_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('burghers')]"
@@ -37,10 +37,10 @@
  peasants_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('peasants')]"
  slaves_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('slaves')]"
  tribesmen_pop_percentage_impact: "Lượng tương đối của [ShowPopTypeName('tribesmen')]"
- 
- 
- 
- 
+
+
+
+
  #
  POP_TYPE_BELONGS_TO: "Là một phần của [ESTATE.GetName] [estate|e]"
  POP_TYPE_FOOD: "Mỗi #Y 1.000#! [pops|e] ăn $VAL|2Y$ [food|e] mỗi tháng."
@@ -53,4 +53,4 @@
  POP_TYPE_SCALE_FOR_PROMOTE_PRO: "[promotes|e] với tốc độ $VAL|2%V$."
  POP_TYPE_SCALE_FOR_MIGRATE_PRO: "[migrates|e] với tốc độ $VAL|2%V$."
  POP_TYPE_SCALE_FOR_PROMOTE_PRO_BY_TYPE: "[POP_TYPE.GetName] [promote|e] ở tốc độ $SPEED|2%V$.\n"
- 
+

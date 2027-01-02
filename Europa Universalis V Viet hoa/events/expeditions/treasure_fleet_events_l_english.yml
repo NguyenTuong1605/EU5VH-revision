@@ -26,13 +26,13 @@
  treasure_fleet_events.5.desc: "At daybreak, the [target_stop.GetRank.GetName] dwellers of [target_stop.GetName] were greeted with a most terrifying yet astounding sight. The entire horizon over the [coastal_sea_tile.GetName] was covered in ships of none other than the [GetInternationalOrganization('middle_kingdom').GetName], the [expedition_initiator.GetLongName]. The leader of the fleet, $expedition_leader_name$, promptly disembarked at our port and obtained permission to restock over at [target_stop.GetNameWithNoTooltip]. What followed next is truly bizarre, as the [expedition_initiator.GetAdjectiveWithNoTooltip] sailors got in contact with the local bailiffs, showering them in gifts and asking for an audience with the [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  treasure_fleet_events.5.a: "Welcome them to the [ROOT.GetCountry.GetGovernment.GetCourtTitle]!"
  treasure_fleet_events.5.a.entry: "Welcome them to the court!"
- 
+
  treasure_fleet_events.6.title: "Audience of the [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  treasure_fleet_events.6.desc: "$expedition_leader_name$ and $expedition_leader_name_herhis$ retinue have finally managed to get in contact with our benevolent [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Their massive fleet and a shower of gifts have made a great impression on us all and so we were most appalled when they offered us what amounts to a [ShowSubjectTypeName('tributary')] relationship under the [expedition_initiator.GetAdjective] rule. Perhaps, being subject to such a powerful state would offer us more good than it seems."
  treasure_fleet_events.6.a: "Friendship has a price."
  treasure_fleet_events.6.b: "We will have none of that!"
 
- 
+
 
  chinese_expedition_resolution_tt: "For the following months, the Chinese $expedition_name_treasure_voyage$ will stay in our port of [target_stop.GetName]. We will receive [events|e] allowing us to interact with them and that will modify their opinion of us. Depending on the opinion at the end of the stay, we will get different results:\n\nObedient (#y 67#! - #y 100#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_positive', ROOT.GetCountry.MakeScope.Self)]\nFavorable (#y 33#! - #y 66#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_positive', ROOT.GetCountry.MakeScope.Self)]\nLukewarm (#y -32#! - #y 32#!):\n$NOTHING_HAPPENS_EFFECT$\nDisrespectful (#y -66#! - #y -33#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_negative', ROOT.GetCountry.MakeScope.Self)]\nArrogant (#y -100#! - #y -67#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_negative', ROOT.GetCountry.MakeScope.Self)]"
 
@@ -140,7 +140,7 @@
  treasure_fleet_events.23.desc: "During their voyage, our most grand treasure fleet has encountered a most troubling foe during their sail: none other than the powerful forces of nature in the form of a massive storm that has taken our most experienced sailors by surprise. Numerous ships were lost during this calamity, losing many of our gifts and goods in the process."
  treasure_fleet_events.23.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
  treasure_fleet_events.23.a.entry: "$common_string_nothing_we_can_do_about_it$"
- 
+
  treasure_fleet_events.24.title: "Clash with a Pirate Fleet"
  treasure_fleet_events.24.desc: "While sailing through the [target_location.GetTopography.GetName] of [target_location.GetName], our glorious $expedition_name_treasure_voyage$ under the watchful eye of $expedition_leader_name$ has encountered a vile fleet of rowdy pirates. Our brave soldiers would not, of course, cower in fear, and promptly engaged the enemy in a decisive battle where the enemy ruffians were utterly defeated and their leaders captured. However, such an engagement was not without losses in manpower and ships, depriving our grand fleet of many resources."
  treasure_fleet_events.24.a: "This will earn us some appreciation."

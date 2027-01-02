@@ -1,17 +1,17 @@
-﻿l_english: 
+﻿l_english:
  flavor_bng.1.title: "Ảnh hưởng của [target_artist.GetNameWithNoTooltip]"
  flavor_bng.1.entry: "Nur Qutb Alam và Dòng Chishti"
  flavor_bng.1.desc: "[target_artist.GetName], xuất thân từ một gia đình có thế lực, đã nhận được sự hoan nghênh rộng rãi với tư cách là một học giả và nhà văn, người bảo tồn những giáo lý của Dòng Sufi Chishti ở [ROOT.GetCountry.GetName]. Với danh tiếng ngày càng tăng của ông trong số [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], chúng ta có thể nâng cao vị thế của mình trong dân chúng bằng cách mời ông đến triều đình và bảo trợ cho ông. Điều này sẽ làm tăng thêm ảnh hưởng của dòng tu này trong nước ta, củng cố các giá trị của họ trong xã hội."
  flavor_bng.1.a: "Hãy ủng hộ anh ấy!"
  flavor_bng.1.b: "Chúng ta không cần anh ta."
  flavor_bng.1.historical_info: "Nur Qutb Alam là một thủ lĩnh của dòng Sufi Chishti ở Bengal vào cuối thế kỷ 14 và đầu thế kỷ 15. Dòng Chishti được các nhà cai trị Hồi giáo ở Bengal bảo trợ lâu dài. Dưới sự lãnh đạo của ông, dòng này đã duy trì sự hiện diện của người Hồi giáo trong suốt triều đại của Raja Ganesha, một người theo đạo Hindu."
- 
+
  flavor_bng.2.title: "Những nỗ lực văn chương của [target_artist.GetNameWithNoTooltip]"
  flavor_bng.2.entry: "Syed Sultan kết thúc Nabibangsha"
  flavor_bng.2.desc: "Nhờ sự bảo trợ liên tục của chúng tôi, nền văn hóa [ROOT.GetCountry.GetCulture.GetName] đang phát triển mạnh mẽ, và nhiều nghệ sĩ đã chọn [ROOT.GetCountry.GetCapital.GetName] làm nơi cư trú lâu dài. [target_artist.GetName] đã thực hiện một sử thi về các nhà tiên tri của [ShowReligionGroupName('muslim')]. Tác phẩm này là bản dịch của #italic Qaṣaṣ al-anbiyā'#! sang ngôn ngữ [ShowLanguageName('bengali_language')], và nếu chúng tôi tài trợ cho việc xuất bản, nó có thể nâng tầm các tác phẩm văn học bản địa của chúng tôi lên một tầm cao mới."
  flavor_bng.2.a: "Đây sẽ là khởi đầu của một kỷ nguyên văn học mới!"
  flavor_bng.2.b: "Chúng ta không nên tiêu tiền vào việc này."
- 
+
  flavor_bng.3.title: "Thành phố của những nhà thờ Hồi giáo [target_character.GetNameWithNoTooltip]"
  flavor_bng.3.entry: "Khan Jahan Ali - Khalifatabad"
  flavor_bng.3.desc: "Xuất thân từ vùng miền [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng tôi, [target_character.GetName] đã biến khu vực xung quanh [ShowLocationName('khalifatabad')] thành một thành phố xinh đẹp với nhiều nhà thờ Hồi giáo và cầu. Vì thành phố nằm ở Đồng bằng sông Hằng, đây không phải là một nhiệm vụ dễ dàng. Tuy nhiên, dưới bàn tay tài hoa của ông, [ShowLocationNameWithNoTooltip('khalifatabad')] đang nhanh chóng trở thành một trung tâm nổi bật trong số các thị trấn đúc tiền của chúng tôi."
@@ -32,7 +32,7 @@
 
  flavor_bng.6.title: "Các quốc gia láng giềng"
  flavor_bng.6.entry: "$flavor_bng.6.title$"
- flavor_bng.6.desc: "Với mong muốn thống nhất [ShowRegionName('bengal_region')], [target_character.GetHeShe] đã bắt đầu tập hợp quân đội và gây ra các cuộc xung đột biên giới với các quốc gia lân cận, với hy vọng khiêu khích họ vào chiến tranh."
+ flavor_bng.6.desc: "Với mong muốn thống nhất [ShowRegionName('bengal_region')], [target_character.GetHeShe] đã bắt đầu tập hợp quân đội và gây ra các cuộc xung đột biên giới với các quốc gia lân cận, với hy vọng khiêu khích họ vào chiến tranh.[target_character.GetName]"
  flavor_bng.6.a: "Hãy đoàn kết [ShowRegionNameWithNoTooltip('bengal_region')]!"
  flavor_bng.6.b: "Duy trì sự ổn định là điều nên làm."
 
@@ -59,7 +59,7 @@
  flavor_bng.9.b: "Không cần tốn nguồn lực cho việc này."
 
  flavor_bng.10.title: "Ưu tiên [ShowRegionNameWithNoTooltip('bengal_region')]"
- flavor_bng.10.entry: "Ưu tiên khu vực Bengal"
+ flavor_bng.10.entry: "Ưu tiên khu vực Bengal$flavor_bng.10.title$"
  flavor_bng.10.desc: "Vùng đất của khu vực [ShowRegionName('bengal_region')] rất giàu tài nguyên. [target_character.GetName] và [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] mong muốn khai thác những tài nguyên đó, tạo ra các thành phố mới và thiết lập [ROOT.GetCountry.GetName] trở thành bá chủ kinh tế."
  flavor_bng.10.a: "Chúng ta hãy bắt đầu quá trình mở rộng vào bên trong."
  flavor_bng.10.b: "Chúng ta hiện đang ở trong một vị thế kinh tế tốt."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  TRAIT_WHEN_RULER: "[ruler_trait|e]"
  TRAIT_WHEN_GENERAL: "[general_trait|e]"
  TRAIT_WHEN_ADMIRAL: "[admiral_trait|e]"
@@ -22,7 +22,7 @@
  TRAIT_CATEGORY_CABINET: "[cabinet|e]"
  TRAIT_CATEGORY_CHARACTER: "[character|e]"
  TRAIT_CATEGORY_HEALTH: "[health_trait_short|e]"
- # 
+ #
  TRAIT_TOOLTIP_UPGRADES_FROM: "Nâng cấp từ: [Trait.GetName]"
  TRAIT_TOOLTIP_UPGRADES_TO: "Nâng cấp lên: [Trait.GetName]"
  TRAIT_TOOLTIP_CHANCE_ON_BIRTH: "Cơ hội khi sinh ra: $CHANCE|%+$"
@@ -230,11 +230,11 @@
  desc_prescient: "Cảm hứng là nền tảng của một số tác phẩm nghệ thuật hay nhất và nổi tiếng nhất đã định hình lịch sử nhân loại. Những nghệ sĩ sở hữu đặc điểm này thường sẽ có nhiều cảm hứng hơn và do đó có nhiều khả năng bắt đầu sáng tác tác phẩm nghệ thuật thường xuyên hơn."
  desc_idler: "Sáng tạo nghệ thuật không dành cho người yếu tim. Đó là một quá trình đòi hỏi sự kết hợp của một số kỹ năng quan trọng nhất của con người, được hòa quyện cùng cảm hứng và sự tự tin. Tuy nhiên, những nghệ sĩ sở hữu kỹ năng này lại thiếu những yếu tố trên và do đó sẽ ít có khả năng bắt đầu sáng tác những tác phẩm nghệ thuật mới."
  #
- 
+
  blind: "Mù"
  desc_blind: "Người này đã mất khả năng nhìn."
  blind_die_desc: "[CHARACTER.GetHerHis|U] Mù lòa là một tai họa bi thảm, nhưng [CHARACTER.GetSheHe] đã đối mặt với nó bằng lòng dũng cảm và phẩm giá."
- 
+
  one_eyed: "Một mắt"
  desc_one_eyed: "Người này đã mất thị lực ở một mắt."
  one_eyed_die_desc: "[CHARACTER.GetSheHe|U] không thể nhìn bằng mắt [CHARACTER.GetHerHis], nhưng điều đó không ngăn cản quyết tâm [CHARACTER.GetHerHis] của tôi."
@@ -279,13 +279,13 @@
  desc_bubonic_plague_trait: "Người này đã mắc phải bệnh dịch hạch. Căn bệnh khủng khiếp tàn phá cơ thể họ - những vết sưng đen, cơn sốt dữ dội và cái chết đến từ từ."
  bubonic_plague_trait_die_desc: "Cái chết đen đã cướp đi [CHARACTER.GetHerHis] sinh mạng, cũng như đã cướp đi sinh mạng của rất nhiều người khác."
  #
- just_die_desc: "Vương quốc của chúng ta sẽ thiếu những phán quyết công bằng và khách quan."
+ just_die_desc: "Vương quốc của chúng ta sẽ thiếu những phán quyết công bằng và khách quan.[CHARACTER.GetHerHis]"
  righteous_die_desc: "Nhân dân ta thương tiếc sự ra đi của vị lãnh đạo đức độ nhất trong thời đại chúng ta."
  kind_hearted_die_desc: "Người dân của chúng ta nhớ đến [CHARACTER.GetHerHim] như một vị vua nhân từ và yêu thương."
  free_thinker_die_desc: "[CHARACTER.GetSheHe|U] chưa bao giờ sợ phá vỡ những truyền thống cũ để thúc đẩy mục tiêu của chúng tôi."
  well_connected_die_desc: "Không nghi ngờ gì nữa, [CHARACTER.GetSheHe] hiện đang tạo dựng những mối quan hệ quý giá ở thế giới bên kia."
  calm_die_desc: "[CHARACTER.GetSheHe|U] đã mang lại hòa bình và trật tự cho vương quốc của chúng ta."
- secretive_die_desc: "Chắc chắn [CHARACTER.GetSheHe] đã mang theo nhiều bí mật của [CHARACTER.GetHerHis] xuống mồ."
+ secretive_die_desc: "Chắc chắn [CHARACTER.GetSheHe] đã mang theo nhiều bí mật của [CHARACTER.GetHerHis] xuống mồ.[CHARACTER.GetHerHis]"
  intricate_web_weaver_die_desc: "[CHARACTER.GetSheHe|U] được cả một đội ngũ người cung cấp thông tin thương tiếc."
  well_advised_die_desc: "[CHARACTER.GetHerHis|U] Các cố vấn đảm bảo với chúng tôi rằng làm như vậy là tốt nhất."
  benevolent_die_desc: "Thần dân của chúng ta thương tiếc sự ra đi của một vị lãnh chúa nhân từ như vậy."
@@ -313,7 +313,7 @@
  drunkard_die_desc: "[CHARACTER.GetHerHis|U] Những cơn say xỉn và lối sống xa hoa đã khiến đất nước trở nên nghèo hơn và bị cai trị tồi tệ hơn so với thời điểm [CHARACTER.GetSheHe] lên ngôi."
  sinner_die_desc: "[CHARACTER.GetHerHis|U] Cuộc sống tội lỗi chỉ mang lại sự ô nhục cho đất nước chúng ta."
  greedy_die_desc: "[CHARACTER.GetHerHis|U] Lòng tham tiền bạc và của cải vô bờ bến sẽ không thể thiếu."
- tolerant_die_desc: "Các nhóm thiểu số tôn giáo của chúng ta sẽ thương tiếc sự ra đi của một người có bản chất khoan dung tuyệt vời."
+ tolerant_die_desc: "Các nhóm thiểu số tôn giáo của chúng ta sẽ thương tiếc sự ra đi của một người có bản chất khoan dung tuyệt vời.[CHARACTER.GetHerHis]"
  cruel_die_desc: "[CHARACTER.GetHerHis|U] Những hành vi xấu xa sẽ được ghi nhớ qua nhiều thế hệ."
  naive_die_desc: "[CHARACTER.GetHerHis|U] Sự can thiệp ngây thơ vào công việc ngoại giao chỉ mang lại những hiểu lầm và kẻ thù mới."
  craven_die_desc: "[CHARACTER.GetHerHis|U] Hành vi hèn nhát trên chiến trường sẽ mãi mãi là [CHARACTER.GetHerHis] di sản."
@@ -321,15 +321,15 @@
  obsessive_perfectionist_die_desc: "[CHARACTER.GetHerHis|U] Việc can thiệp liên tục vào mọi dự án cơ sở hạ tầng đã để lại cho đất nước chúng ta một danh sách dài các khoản chi phí mà chúng ta sẽ không thể nào bù đắp được."
  malevolent_die_desc: "Thần dân của chúng ta giờ đây có thể yên tâm hơn khi biết rằng triều đại khủng bố độc ác của [CHARACTER.GetHerHis] đã kết thúc."
  conqueror_die_desc: "Kẻ thù của chúng ta chắc chắn sẽ thở phào nhẹ nhõm khi [CHARACTER.GetHerHis] bị diệt vong."
- #Obituaries for Generals/Admirals: 
+ #Obituaries for Generals/Admirals:
  military_theorist_die_desc: "[CHARACTER.GetSheHe|U] đã chết, nhưng [CHARACTER.GetHerHis] lý thuyết sẽ sống mãi!"
  strategist_die_desc: "[CHARACTER.GetHerHis|U] Quốc gia khóc thương trước sự mất mát nặng nề này."
  mamluk_die_desc: "[CHARACTER.GetHerHis|U] những người anh em cùng chiến tuyến sẽ nhớ [CHARACTER.GetHimHer]."
  no_die_desc: "[CHARACTER.GetSheHe|U] đã qua đời quá sớm mà chưa kịp hoàn thành được nhiều việc đáng chú ý."
  glory_seeker_die_desc: "[CHARACTER.GetHerHis|U] Các cuộc tấn công dũng cảm sẽ được quân đội của chúng ta nhớ đến."
  born_to_the_saddle_die_desc: "[CHARACTER.GetHerHis|U] Các binh sĩ kỵ binh thương tiếc [CHARACTER.GetHerHim] như một người trong số họ."
- defensive_planner_die_desc: "Quân đội của chúng ta sẽ rất nhớ sự quan tâm đến an toàn của họ."
- battlefield_medic_die_desc: "Quân đội của chúng ta sẽ rất nhớ sự quan tâm đến sức khỏe của họ."
+ defensive_planner_die_desc: "Quân đội của chúng ta sẽ rất nhớ sự quan tâm đến an toàn của họ.[CHARACTER.GetHerHis]"
+ battlefield_medic_die_desc: "Quân đội của chúng ta sẽ rất nhớ sự quan tâm đến sức khỏe của họ.[CHARACTER.GetHerHis]"
  ruthless_die_desc: "[CHARACTER.GetHerHis|U] Những chiến thuật tàn nhẫn có thể gieo rắc nỗi sợ hãi lớn cho kẻ thù của chúng ta."
  inspirational_leader_general_die_desc: "[CHARACTER.GetHerHis|U] Những bài diễn văn truyền cảm hứng sẽ được các thế hệ binh sĩ ghi nhớ."
  master_of_arms_die_desc: "[CHARACTER.GetHerHis|U] Các binh sĩ bộ binh thương tiếc [CHARACTER.GetHerHim] như một người trong số họ."
@@ -353,7 +353,7 @@
  # Artists
  gold_loving_die_desc: "[CHARACTER.GetHerHis|U] Tình yêu vàng đã gây áp lực lên ngân khố của chúng ta, và các kế toán của chúng ta sẽ không tiếc nuối khi thấy ông ấy."
  humble_die_desc: "[CHARACTER.GetHerHis|U] Sự khiêm nhường đã khiến [CHARACTER.GetHerHis] những thành tựu được mọi người tán dương nhiều hơn."
- workaholic_die_desc: "[CHARACTER.GetHerHis|U] Sự chăm chỉ đã đưa [CHARACTER.GetHerHim] người [CHARACTER.GetHerHis|U] xuống mồ sớm hơn cần thiết, nhưng thành tựu của [CHARACTER.GetHerHis|U] sẽ được ghi nhớ mãi."
+ workaholic_die_desc: " Sự chăm chỉ đã đưa [CHARACTER.GetHerHim] người [CHARACTER.GetHerHis|U] xuống mồ sớm hơn cần thiết, nhưng thành tựu của [CHARACTER.GetHerHis|U] sẽ được ghi nhớ mãi."
  lazy_die_desc: "[CHARACTER.GetHerHis|U] Sự căm ghét công việc là nỗ lực duy nhất [CHARACTER.GetSheHe|U] từng thực hiện."
  prominent_die_desc: "[CHARACTER.GetHerHis|U] Danh tiếng sẽ được ghi nhớ mãi mãi, vì [CHARACTER.GetSheHe] đã làm được rất nhiều điều cho quốc gia chúng ta."
  inconspicious_die_desc: "Công việc của [CHARACTER.GetHerHis|U] quá tầm thường đến nỗi chẳng ai để ý khi [CHARACTER.GetSheHe] qua đời."
@@ -428,11 +428,11 @@
 
  proselytizer: "Người truyền đạo"
  desc_proselytizer: "Trên thế giới có thể có nhiều tín ngưỡng khác nhau, nhưng đức tin chân chính chỉ có một. Lòng nhiệt thành hướng dẫn những linh hồn lạc lối đến với niềm tin đúng đắn không chỉ củng cố cộng đồng mà còn đảm bảo họ bước đi trên con đường chính đạo."
- proselytizer_die_desc: "[CHARACTER.GetName] đã qua đời, và nhiều linh hồn [CHARACTER.GetSheHe] được cứu rỗi nhờ chỉ cho họ đức tin chân chính đang khóc thương [CHARACTER.GetHerHis] khi [CHARACTER.GetHerHis|U] ra đi. Vai trò [CHARACTER.GetHerHis|U] như một ngọn hải đăng của đức tin chắc chắn sẽ được nhớ đến, và nhiều linh hồn sẽ lạc lối nếu không có [CHARACTER.GetHerHis] sự hướng dẫn."
+ proselytizer_die_desc: "[CHARACTER.GetName] đã qua đời, và nhiều linh hồn [CHARACTER.GetSheHe] được cứu rỗi nhờ chỉ cho họ đức tin chân chính đang khóc thương [CHARACTER.GetHerHis] khi  ra đi. Vai trò [CHARACTER.GetHerHis|U] như một ngọn hải đăng của đức tin chắc chắn sẽ được nhớ đến, và nhiều linh hồn sẽ lạc lối nếu không có [CHARACTER.GetHerHis] sự hướng dẫn."
 
  reverend_teacher: "Thầy giáo đáng kính"
  desc_reverend_teacher: "Có rất ít người có thể được coi là những nguồn tri thức vô tận, nhưng những người đó luôn được tìm đến để học hỏi những lời dạy và chỉ dẫn của họ. Nhanh chóng hình thành một nhóm các đệ tử trung thành, những bậc thầy vĩ đại này được tôn kính và trọng vọng hết mực."
- reverend_teacher_die_desc: "Lượng kiến thức của [CHARACTER.GetName] không thể cứu [CHARACTER.GetHerHim] khỏi cái chết. Khi [CHARACTER.GetSheHe] trút hơi thở cuối cùng, [CHARACTER.GetHerHis] nhiều môn đệ thương tiếc [CHARACTER.GetHerHis] sự ra đi của ông, và thế giới sẽ mất đi một chút khôn ngoan."
+ reverend_teacher_die_desc: "Lượng kiến thức của [CHARACTER.GetName] không thể cứu [CHARACTER.GetHerHim] khỏi cái chết. Khi [CHARACTER.GetSheHe] trút hơi thở cuối cùng, [CHARACTER.GetHerHis] nhiều môn đệ thương tiếc [CHARACTER.GetHerHis] sự ra đi của ông, và thế giới sẽ mất đi một chút khôn ngoan.[CHARACTER.GetHerHis]"
 
  ascetic: "Người khổ hạnh"
  desc_ascetic: "Mục đích của đời sống tu hành là cống hiến bản thân cho đức tin, chứ không phải để hưởng lạc trong những thú vui trần tục. Người này khắc ghi những lời dạy đó vào lòng, từ chối tham gia vào bất kỳ thú vui nào, thích sống với càng ít vật chất càng tốt."
@@ -441,7 +441,7 @@
  mystic_seer: "Nhà tiên tri huyền bí"
  desc_mystic_seer: "Gỡ rối những sợi chỉ định mệnh và xuyên thủng bức màn tương lai chắc chắn không phải là điều dễ dàng. Nhiều người cố gắng đều bị nhấn chìm trong điên loạn bởi những gì họ nhìn thấy, nếu họ thực sự nhìn thấy được điều gì đó. Tuy nhiên, đối với những người nắm vững khả năng thấu thị, tương lai không hề có bí mật nào."
  mystic_seer_die_desc: "Ngay cả [CHARACTER.GetHerHis] người có tầm nhìn xa trông rộng nổi tiếng cũng không thể cứu [CHARACTER.GetName] khỏi cái chết. Không rõ liệu trong [CHARACTER.GetHerHis] những linh cảm [CHARACTER.GetSheHe] có thể nhìn thấy [CHARACTER.GetHerHis] sự diệt vong cuối cùng hay không, nhưng nếu [CHARACTER.GetSheHe] có, [CHARACTER.GetSheHe] đã không thể thoát khỏi nó."
- 
+
  literalist: "Người theo nghĩa đen"
  desc_literalist: "Các văn bản thiêng liêng và kinh sách cổ là nền tảng của tôn giáo. Tuy nhiên, người này lại đưa cảm nhận đó đến cực điểm, coi chúng là nền tảng tôn giáo duy nhất. Không chỉ vậy, ngay cả bản thân các văn bản cũng được xem là bất biến và không thể sai phạm, đến mức thứ tự các từ ngữ cũng có mục đích."
  literalist_die_desc: "[CHARACTER.GetName] đã qua đời và cùng với [CHARACTER.GetHerHim] là [CHARACTER.GetHerHis] sự tuân thủ nghiêm ngặt kinh thánh. Nhiều đoạn [CHARACTER.GetHerHis] yêu thích đã được các tín đồ [CHARACTER.GetHerHis] đọc tại [CHARACTER.GetHerHis] tang lễ, để những lời chân thật của đức tin có thể ở lại [CHARACTER.GetHerHim] ngay cả sau khi chết."
@@ -461,8 +461,8 @@
  stargazer: "Người ngắm sao"
  desc_stargazer: "Từ thuở sơ khai, những vì sao đã thu hút ánh nhìn của nhân loại, và nhiều người tìm kiếm sự hiện diện thiêng liêng giữa chúng. Tôi là một trong số đó, luôn hướng tầm nhìn lên bầu trời để tìm kiếm tri thức và câu trả lời. Bởi vì có rất nhiều điều có thể học hỏi từ các vì sao nếu ta chịu khó quan sát."
  stargazer_die_desc: "Ngôi sao từng là nguồn sống của [CHARACTER.GetName] đã lụi tàn, và nhiều người than thở về sự tăm tối của thế giới khi thiếu vắng nó. Kiến thức về bầu trời sẽ không còn được truyền lại qua giọng nói của [CHARACTER.GetHerHis] nữa, và nhiều ánh nhìn từng hướng lên giờ đây sẽ cúi xuống."
- 
- 
+
+
  administrator: "Quản trị viên"
  administrator_die_desc: "Nhiệm vụ do [CHARACTER.GetName] thực hiện đã kết thúc, và cùng với đó, chính quyền của chúng ta đã mất đi một trong những người đóng góp lớn nhất. Nếu không có những hành động và sự giám sát tỉ mỉ và được tính toán kỹ lưỡng của [CHARACTER.GetHerHis], guồng máy chính phủ của chúng ta sẽ vận hành chậm hơn."
  desc_administrator: "Lập kế hoạch, hậu cần, tổ chức... Tất cả những phẩm chất này đều do cá nhân này sở hữu, cho phép chính phủ và đất nước chúng ta hoạt động trơn tru. Mọi nhu cầu và mọi hành động của chính quyền đều được tính toán kỹ lưỡng, giảm thiểu gánh nặng hành chính."

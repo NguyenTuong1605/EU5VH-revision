@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
 #Positive Response
  common_string_brilliant: "Xuất sắc!"
  common_string_excellent: "Xuất sắc."
@@ -20,7 +20,7 @@
  common_string_positive_french: "#italic Rất tốt!#!"
  common_string_positive_german: "#italic Rất tốt!#!"
  common_string_positive_pirate: "#italic Yo ho!#!"
- 
+
 
 #Wonder Response
  common_string_wonderful: "Tuyệt vời!"
@@ -30,7 +30,7 @@
  common_string_wonder_german: "#italic Tuyệt vời!#!"
 
  # OK response
- 
+
  common_string_ok: "Được rồi."
  common_string_alright: "Được rồi."
  common_string_ok_spanish: "#italic Vale.#!"

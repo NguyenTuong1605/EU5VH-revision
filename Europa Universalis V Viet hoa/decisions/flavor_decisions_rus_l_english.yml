@@ -148,7 +148,7 @@
  variable_prikazi_tt: "Hệ thống Prikaz quản lý nhà nước"
  enable_collegium_reform: "Cấp quyền truy cập vào [ShowGovernmentReformName('collegium_reform')] [government_reform|e]"
  mos_collegium_decision.tt1: "[ShowGovernmentReformNameWithNoTooltip('prikazi_reform')] [government_reform|e] và mọi [cabinet_action|e] liên quan đều không khả dụng"
- mos_collegium_decision.tt2: "Các bước được thực hiện để tăng cường quản lý [ShowLocationName('neva')] phù hợp với [ShowPolicyName('dop_law_governing_senate')] [policy|e]" 
+ mos_collegium_decision.tt2: "Các bước được thực hiện để tăng cường quản lý [ShowLocationName('neva')] phù hợp với [ShowPolicyName('dop_law_governing_senate')] [policy|e]"
  mos_collegium_decision.historical_info: "Sau khi thành lập Thượng viện điều hành, Peter 'Đại đế' đã thành lập nhiều trường đại học khác nhau với tư cách là cơ quan hành chính chịu trách nhiệm về các khía cạnh quản lý khác nhau, chẳng hạn như Thượng hội đồng và Ban Hải quân. Nguồn cảm hứng được lấy từ những cải cách tương tự được thực hiện gần đây ở nước láng giềng Thụy Điển. Tính cấp bách của việc cải cách được đẩy nhanh do số lượng lãnh thổ của Đế quốc Nga ngày càng tăng."
 
  mos_sukharev_tower_decision.title: "Tháp Sukharev"

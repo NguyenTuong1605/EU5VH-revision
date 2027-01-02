@@ -1,7 +1,7 @@
-﻿l_english: 
+﻿l_english:
 
- local_governor_tt: "Nếu tổng cộng của [ShowBuildingTypeName('local_governor')] và [ShowBuildingTypeName('lieutenancy')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] nhỏ hơn [SCOPE.sCountry('actor').GetModifierValue('num_local_governors')] (Thống đốc [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('local_governor')|V], Phó thống đốc [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('lieutenancy')|V])."
- lieutenancy_tt: "Nếu tổng của [ShowBuildingTypeName('local_governor')] và [ShowBuildingTypeName('lieutenancy')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] nhỏ hơn [SCOPE.sCountry('actor').GetModifierValue('num_local_governors')] (Thống đốc: [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('local_governor')|V], Phó thống đốc: [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('lieutenancy')|V])."
+ local_governor_tt: "Nếu tổng cộng của [ShowBuildingTypeName('local_governor')] và [ShowBuildingTypeName('lieutenancy')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] nhỏ hơn [SCOPE.sCountry('actor').GetModifierValue('num_local_governors')] (Thống đốc [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('local_governor')|V], Phó thống đốc [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('lieutenancy')|V]).[ShowBuildingTypeName('itinerant_court_seat')][ShowBuildingTypeName('kings_manor')][SCOPE.sCountry('actor').GetModifierValue('num_lieutenancy')][SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('itinerant_court_seat')|V][SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('kings_manor')|V]"
+ lieutenancy_tt: "Nếu tổng của [ShowBuildingTypeName('local_governor')] và [ShowBuildingTypeName('lieutenancy')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] nhỏ hơn [SCOPE.sCountry('actor').GetModifierValue('num_local_governors')] (Thống đốc: [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('local_governor')|V], Phó thống đốc: [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('lieutenancy')|V]).[ShowBuildingTypeName('lieutenancy')][SCOPE.sCountry('actor').GetModifierValue('num_lieutenancy')][ShowBuildingTypeName('itinerant_court_seat')][ShowBuildingTypeName('kings_manor')][SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('itinerant_court_seat')|V][SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('kings_manor')|V]"
  naval_governor_tt: "Nếu có ít hơn [SCOPE.sCountry('actor').GetModifierValue('num_naval_governors')] [ShowBuildingTypeName('naval_governor')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] (Hiện tại [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('naval_governor')|V])."
  local_bailiff_tt: "Nếu có ít hơn [SCOPE.sCountry('actor').GetModifierValue('num_bailiffs')] [ShowBuildingTypeName('bailiff')] trong [SCOPE.sCountry('actor').GetNameWithNoTooltip] (Hiện tại [SCOPE.sCountry('actor').GetTotalBuildingLevelsIncudingUnderConstruction('bailiff')|V])."
 
@@ -25,16 +25,16 @@
 
  trade_company_building: "Tòa nhà Công ty Thương mại"
  satellite_trade_building: "Tòa nhà thương mại vệ tinh"
- 
+
  colonial_administration: "Chính quyền thuộc địa"
  colonial_administration_desc: "Các thuộc địa ở nước ngoài thường là trung tâm trao đổi nhiều loại hàng hóa và sản phẩm. Do đó, các đơn vị hành chính phụ thuộc cũng phát triển mạnh, hỗ trợ và điều tiết các hoạt động của thương nhân thuộc địa."
- 
+
  free_village: "Làng Tự Do"
  free_village_desc: "Một cộng đồng nông dân tự do được thành lập mà không bị ràng buộc bởi các nghĩa vụ đối với địa chủ vốn là đặc trưng của xã hội nông thôn."
- 
+
  merchant_guild_chapel: "Nhà nguyện Hiệp hội Thương gia"
  merchant_guild_chapel_desc: "Một nhà nguyện gắn liền với một khu dân cư đô thị hóa, được tài trợ bởi các thương gia giàu có thu lợi từ hoạt động buôn bán liên tục. Đây là nơi thờ cúng dành riêng cho một vị thánh bảo trợ và hoạt động như một kho lưu trữ tri thức cho cả các bản thảo và kinh sách."
- 
+
  guild: "Hội"
  workshop: "Xưởng"
  midgame_manufactory: "Nhà máy"
@@ -52,24 +52,24 @@
 
  estate_category: "Các tòa nhà trong khu đất"
  estate_category_desc: "Đây là những tòa nhà mà [estates|e] xây dựng vì lợi ích của chính họ."
- 
+
  religious_category: "Các công trình tôn giáo"
  religious_category_desc: "Đây là những công trình kiến trúc dành riêng cho tôn giáo và có ảnh hưởng đến tầm ảnh hưởng của giới tăng lữ trong vương quốc."
  trade_category: "Tòa nhà thương mại"
  trade_category_desc: "Đây là những công trình giúp cải thiện thương mại quốc gia, hỗ trợ các thương nhân hoạt động hiệu quả hơn hoặc thâm nhập vào các thị trường mới."
  village_category: "Làng"
  village_category_desc: "Đây là những ngôi làng chúng ta có thể xây dựng ở vùng nông thôn."
- 
- 
+
+
  # Common Buildings
  irrigation_systems: "Tưới tiêu"
  bridge_infrastructure: "Cầu"
- 
+
  mason: "Mason"
- 
+
  construction_center: "Trung tâm xây dựng"
  construction_center_desc: "Điều này cho phép thực hiện nhiều công việc xây dựng cùng một lúc trong [town_or_city|e]."
- 
+
  # Foreign Buildings
  trade_office: "Văn phòng thương mại"
  embassy: "Đại sứ quán"
@@ -81,9 +81,9 @@
  brothel_desc: "Là nguồn gốc của tệ nạn và trụy lạc, nhà thổ là nơi giải trí của cướp biển, hải tặc và những kẻ côn đồ khác."
  pirate_tavern: "Quán rượu Harbor"
  pirate_tavern_desc: "Những quán rượu này là những điểm tụ tập sôi động và khét tiếng, nơi những người đàn ông hành động, thủy thủ và thương nhân thường lui tới. Nằm ở các cảng hải tặc quan trọng và nhiều thị trấn ven biển khác nhau, những quán rượu này đóng vai trò thiết yếu trong đời sống hải tặc. Tại đây, các thủy thủ đoàn thư giãn, tiêu xài chiến lợi phẩm vào rượu, thức ăn, giải trí và tuyển mộ thành viên mới."
- 
+
  building_trade_hq_only_one: "Chỉ có thể xây dựng một $trade_company_headquarters$ mỗi lần."
- 
+
  trade_company_headquarters: "Trụ sở Công ty Thương mại"
  trade_company_headquarters_desc: "Là nơi đặt trụ sở của bất kỳ [ShowSubjectTypeName('trade_company')] tương lai nào, $trade_company_headquarters$ đóng vai trò là căn cứ hoạt động chính cho bất kỳ hoạt động thương mại quốc tế và ở nước ngoài nào thay mặt cho đất nước."
  trade_company_garrison: "Đồn trú của Đại đội"
@@ -120,13 +120,13 @@
  elephant_hunting_grounds: "Khu vực săn voi"
  kilwan_shipwrights: "$ZAN_ADJ$ Thợ đóng tàu"
  kilwan_shipwrights_desc: "Là những bậc thầy khéo léo trong việc chế tác gỗ cọ và bông thành những con tàu đi biển, công trình này tạo điều kiện thuận lợi cho lực lượng hải quân hùng mạnh dưới sự chỉ huy của chúng ta, hỗ trợ các hoạt động hàng hải của chúng ta."
- 
+
  bog_iron_smelter: "Lò luyện sắt đầm lầy"
  bog_iron_smelter_desc: "Sắt là nền tảng của mọi ngành luyện kim, và mặc dù có nguồn cung cấp sắt tốt và ổn định là điều cần thiết, nhưng cũng có thể khai thác sắt từ những nơi gần nguồn nước, nơi nó tích tụ."
- 
+
  protected_harbor: "Cảng được bảo vệ"
  protected_harbor_desc: "Một số địa điểm có điều kiện tự nhiên thuận lợi hơn những nơi khác để làm cảng, nhưng với cơ sở hạ tầng phù hợp, điều kiện đó có thể được cải thiện ở bất cứ đâu."
- 
+
  #
  # City Buildings
  temple: "Ngôi đền"
@@ -140,8 +140,8 @@
  grand_marketplace_desc: "Đây là một trung tâm thương mại lớn, nơi các giao dịch và trao đổi diễn ra sôi nổi."
  commerce_center: "Trung tâm thương mại"
  commerce_center_desc: "Trung tâm thương mại nhộn nhịp này là nơi hàng hóa từ khắp nơi được trao đổi để lấy vàng. Đây chính là trái tim của hoạt động thương mại địa phương."
- 
- 
+
+
  granary: "Kho"
  qullqa: "Qullqa"
  minting_office: "Văn phòng đúc tiền"
@@ -167,7 +167,7 @@
  funduq_desc: "Một công trình công cộng thường thấy ở các thành phố thương mại quan trọng, nơi các thương nhân có thể nghỉ ngơi, gặp gỡ và cất giữ hàng hóa của họ."
  fortress_granary: "Agadir"
  fortress_granary_desc: "Kho thóc cộng đồng kiên cố là công trình truyền thống được người dân Bắc Phi xây dựng. Được xây dựng trên các ngọn đồi, chúng cung cấp sự bảo vệ và các điểm phòng thủ cho các vùng đất nông nghiệp và đồng cỏ xung quanh."
- 
+
  aqueduct_system: "Hệ thống dẫn nước"
  aqueduct_system_desc: "Thông qua các kênh dẫn nước bằng đá được bố trí cẩn thận và các đường ống dẫn nước bằng trọng lực, công trình này đảm bảo nguồn cung cấp nước ngọt ổn định. Tuy đơn giản về cấu trúc, nhưng công trình này đánh dấu bước đầu tiên hướng tới việc quản lý nước đô thị một cách có hệ thống."
 
@@ -218,7 +218,7 @@
  peasants_hunting_grounds: "Khu săn bắn của nông dân"
  local_schools: "Trường học địa phương"
  local_newspaper: "Báo địa phương"
- 
+
  early_council_hall: "Hội đồng địa phương"
  early_council_hall_desc: "Một người cai trị không thể có mặt ở khắp mọi nơi trong cả nước cùng một lúc. Bằng cách ủy quyền quản lý cho chính quyền địa phương, quyền lực của triều đình có thể được thể hiện ngay cả ở những vùng xa xôi nhất của đất nước."
  council_hall: "Hội trường Hội đồng"
@@ -233,14 +233,14 @@
 
 
 
- 
+
  naval_governor: "Thống đốc Hải quân"
  naval_governor_desc: "$local_governor_desc$"
- 
- 
+
+
  local_governor: "Thống đốc địa phương"
  local_governor_desc: "Đây là trung tâm quyền lực khu vực mở rộng phạm vi ảnh hưởng của nhà nước đến những vùng đất xa xôi nhất, vượt ra ngoài phạm vi xung quanh. Khi được kết nối với thủ đô bằng mạng lưới đường bộ, chúng đóng vai trò là trung tâm quản trị và hành chính."
- 
+
  local_estates: "Bất động sản địa phương"
  local_estates_desc: "Nền tảng quyền lực của giới quý tộc nằm ở khối tài sản khổng lồ của họ, chủ yếu là đất nông nghiệp mà nông dân khai thác, hoặc bằng chế độ nô dịch hoặc bằng tiền thuê đất."
  noble_courts: "Tòa án quý tộc"
@@ -249,18 +249,18 @@
  nobles_mansion_desc: "Giới quý tộc thường sử dụng nhiều dinh thự, rải rác khắp lãnh địa của họ, nhưng cũng có những dinh thự nằm ở các trung tâm quyền lực quan trọng. Những dinh thự này là xương sống của điền trang và đòi hỏi việc bảo trì thường xuyên về tài sản và nhân viên, luôn sẵn sàng phục vụ chủ nhân của họ."
  nobled_sponsored_temple: "Đền thờ do quý tộc tài trợ"
  nobled_sponsored_temple_desc: "Một trong những cách mà giới quý tộc thể hiện lòng sùng đạo trước công chúng là bằng cách tài trợ cho các ngôi đền trong lãnh thổ của họ. Những ngôi đền này thường được điều hành bởi các tăng sĩ thuộc dòng họ hoặc là những người hầu cận thân cận của họ."
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
+
  #
- # 
+ #
  horse_breeders: "Trang trại ngựa giống"
  porcelain_guild: "Lò nung sứ"
  naval_supplies_guild: "Hội Cung cấp Hải quân"
@@ -268,8 +268,8 @@
  wheat_liquor_guild: "Nhà máy chưng cất lúa mì"
  scriptorium: "Scriptorium"
  brewery: "Nhà máy bia"
- 
- 
+
+
  #Guilds
  saltpeter_guild: "Hội muối diêm tiêu"
  paper_guild: "Hội những người làm giấy"
@@ -286,28 +286,28 @@
  cannon_maker: "Nhà sản xuất pháo"
  distillers_guild: "Hiệp hội các nhà chưng cất"
  dyes_guild: "Nhà sản xuất thuốc nhuộm"
- 
+
  # workshops
  pottery_workshop: "Xưởng gốm sứ"
  pottery_workshop_desc: "Đồ gốm là vật dụng thiết yếu trong mọi tầng lớp dân cư, từ những vật dụng đựng đồ đơn giản đến các vật trang trí. Việc tối ưu hóa sản xuất trong các xưởng chuyên biệt sẽ đáp ứng được nhu cầu về đồ gốm của người dân."
  tools_workshop: "Xưởng dụng cụ"
  tools_workshop_desc: "Với sự phát triển của nền kinh tế, người dân không thể chỉ dựa vào các công cụ thủ công nữa. Việc thành lập các xưởng sản xuất công cụ bài bản phục vụ người dân và doanh nghiệp đã trở thành một nhu cầu thiết yếu."
- 
+
  dyes_workshop: "Xưởng nhuộm"
  dyes_workshop_desc: "Thuốc nhuộm và chất tạo màu có thể được tạo ra từ nhiều nguồn khác nhau, nhưng chúng cần được xử lý theo một quy trình nhất định, thường chỉ một số ít người biết."
  dyesworks: "Xưởng nhuộm"
  dyesworks_desc: "Việc sản xuất thuốc nhuộm chuyên dụng và mở rộng sẽ đảm bảo người dân có thể tiếp cận với nhiều loại sắc tố và màu sắc khác nhau theo ý muốn."
  dyes_mill: "Nhà máy nhuộm"
  dyes_mill_desc: "Chỉ bằng cách xây dựng các nhà máy quy mô lớn chuyên sản xuất các loại thuốc nhuộm khác nhau, chúng ta mới có thể đáp ứng được nhu cầu ngày càng tăng về chất tạo màu và màu sắc lạ mắt."
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
  #Manufactories
  cloth_manufactory: "Nhà máy dệt may"
  fine_cloth_manufactory: "Nhà máy sản xuất vải cao cấp"
@@ -334,9 +334,9 @@
  steel_mill: "Nhà máy thép"
  weapon_factory: "Xưởng chế tạo vũ khí"
  fine_cloth_mill: "Nhà máy vải cao cấp"
- 
- 
- 
+
+
+
  furniture_workshop: "Xưởng đồ nội thất"
  furniture_workshop_desc: "Với sự gia tăng giàu có của người dân thị trấn, nhu cầu về hàng hóa như $furniture$ cũng tăng lên. Việc chuyển sản xuất sang các xưởng lớn hơn sẽ đảm bảo sản xuất được nhiều $furniture$ hơn."
  glass_workshop: "Xưởng thủy tinh"
@@ -352,7 +352,7 @@
  naval_supplies_mill: "Nhà máy cung cấp vật tư hải quân"
  naval_supplies_mill_desc: "Sự gia tăng ổn định trong hoạt động thương mại trên toàn cầu đòi hỏi nhiều $naval_supplies$ hơn bao giờ hết và cần có các nhà máy chuyên dụng để cung cấp."
  saltpeter_workshop: "Xưởng sản xuất diêm tiêu"
- saltpeter_workshop_desc: "Với nhu cầu thuốc súng ngày càng tăng của quân đội chúng ta, việc sản xuất thuốc súng nhân tạo một cách đáng tin cậy là điều cần thiết."
+ saltpeter_workshop_desc: "Với nhu cầu thuốc súng ngày càng tăng của quân đội chúng ta, việc sản xuất thuốc súng nhân tạo một cách đáng tin cậy là điều cần thiết.$saltpeter$"
  putrefaction_mill: "Nhà máy thối rữa"
  putrefaction_mill_desc: "Bằng cách tăng số lượng nồi hơi của chúng tôi cho quá trình cô đặc $saltpeter$ và cải thiện độ tin cậy của chúng, chúng tôi sẽ có thể tăng sản lượng thuốc súng cho quân đội mà không cần phụ thuộc vào hàng nhập khẩu đắt đỏ."
  beer_workshop: "Hội thảo về bia"
@@ -381,7 +381,7 @@
  paper_manufactory_desc: "Nhu cầu ngày càng tăng đối với $paper$ do ngành công nghiệp in ấn buộc phải áp dụng các phương pháp đổi mới để tăng sản lượng $paper$."
  paper_mill: "Nhà máy giấy"
  paper_mill_desc: "Sử dụng $cloth$ được làm từ $cotton$, một $paper_mill$ sẽ có thể sản xuất số lượng giấy lớn hơn."
- 
+
 
  winery: "Nhà máy rượu vang"
  winery_desc: "Một hội nghề nghiệp khiêm tốn nơi các loại đường thô được lên men thành những thức uống đậm đà và có mùi thơm nồng. Mặc dù đơn giản hơn rượu vang nho truyền thống, những thức uống này được cả thường dân và quý tộc yêu thích, mỗi vùng đều hoàn thiện hương vị và kỹ thuật riêng biệt của mình."
@@ -408,8 +408,8 @@
  furniture_manufactory_desc: "Nghề mộc thủ công có thể không đủ đáp ứng nhu cầu về đồ nội thất, đặc biệt là ở các khu đô thị với tầng lớp trung lưu ưa chuộng những sản phẩm chuyên biệt hơn. Việc tổ chức sản xuất đồ nội thất trong các xưởng lớn hơn có thể là cần thiết để đáp ứng nhu cầu ngày càng tăng này."
  furniture_mill: "Xưởng sản xuất đồ gỗ"
  furniture_mill_desc: "Sự gia tăng của cải xã hội tạo ra nhu cầu ngày càng tăng đối với hàng hóa sản xuất như đồ nội thất. Cách duy nhất để tiếp tục tăng nguồn cung có thể là sản xuất chúng trong các nhà máy bằng phương pháp công nghiệp."
- 
- 
+
+
  mercury_patio: "Sân hiên Mercury"
  mercury_patio_desc: "$mercury_patio$ là một tổ hợp các tòa nhà được sử dụng để tinh chế bạc và vàng được khai thác từ quặng chất lượng thấp hơn, giúp chúng trở nên có lợi nhuận."
 
@@ -423,12 +423,12 @@
  shipyard: "Xưởng đóng tàu"
  grand_shipyard: "Xưởng đóng tàu lớn"
  naval_base: "Căn cứ hải quân"
- 
+
  #
  # Coastal Forts
  coastal_fort: "Pháo đài ven biển"
  naval_battery: "Pháo đài hải quân"
- 
+
  #
  # Forts
  castle: "Lâu đài"
@@ -445,21 +445,21 @@
  barracks: "Doanh trại"
  regimental_camp: "Trại trung đoàn"
  conscription_center: "Trung tâm Tuyển quân"
- 
+
  #
- # Colonial Buildings 
- 
+ # Colonial Buildings
+
  missionary_building: "Nhiệm vụ"
  slave_center: "Trung tâm nô lệ"
  overseas_trading_post: "Trạm giao dịch nước ngoài"
 
 
- 
+
  # Plantations
  sugar_plantation: "Đồn điền mía"
  cotton_plantation: "Đồn điền bông"
  tobacco_plantation: "Đồn điền thuốc lá"
- 
+
  # Capital Buildings
  royal_court: "Tòa án Hoàng gia"
  admiralty: "Hải quân"
@@ -478,7 +478,7 @@
  royal_garden_desc: "Khu vườn hoàng gia rộng lớn là một thiên đường trên Trái đất, một nơi mà các quý tộc trong triều đình có thể thư giãn và tham gia vào những thú vui xa hoa trong khi tận hưởng vẻ đẹp thiên nhiên được chăm chút tỉ mỉ của khu vườn."
  pirate_stronghold: "Thành trì của hải tặc"
  pirate_stronghold_desc: "Là một ổ chứa đầy rẫy những kẻ cặn bã và tội phạm, những tên cướp biển táo bạo và bất hợp pháp nhất, tòa nhà này chính là trái tim của một nước cộng hòa hải tặc."
- 
+
  # HRE Buildings
  hre_imperial_armory: "Kho vũ khí Hoàng gia"
  hre_imperial_armory_foreign: "$hre_imperial_armory$ (Nước ngoài)"
@@ -494,9 +494,9 @@
  clearing_house: "Trung tâm thanh toán bù trừ"
  market_warehouse: "Kho hàng chợ"
 
- 
- # Event Buildings 
-  
+
+ # Event Buildings
+
  cantonments: "Trại lính"
  grand_palace: "Cung điện lớn"
  great_madrasa: "Đại Madrasa"
@@ -685,7 +685,7 @@
  kings_manor_desc: "Trung tâm hành chính phụ trách các vấn đề tư pháp. Được Hội đồng miền Bắc sử dụng."
  kings_manor_why: "Chỉ có thể xây dựng ở [ShowLocationName('york')] sau khi Hội đồng phía Bắc được thành lập."
  calmecac: "Calmecac"
- calmecac_desc: "#italicCalmecac#!, một trường học quý tộc, cung cấp nền giáo dục nghiêm ngặt về lịch sử, tôn giáo, chiến tranh và nhiều hơn nữa. Nằm gần Đại Đền của [ShowLocationName('tenochtitlan')], nó đóng vai trò quan trọng trong việc đào tạo giáo sĩ. Những người thường dân trẻ tuổi được giáo dục tại #italicTēlpōchcalli#!, trong khi những người lãnh đạo quý tộc tiềm năng trải qua quá trình đào tạo tại #italicCalmecac#!, thường là theo lệnh quân sự."
+ calmecac_desc: "#italic Calmecac#!, một trường học quý tộc, cung cấp nền giáo dục nghiêm ngặt về lịch sử, tôn giáo, chiến tranh và nhiều hơn nữa. Nằm gần Đại Đền của [ShowLocationName('tenochtitlan')], nó đóng vai trò quan trọng trong việc đào tạo giáo sĩ. Những người thường dân trẻ tuổi được giáo dục tại #italic Tēlpōchcalli#!, trong khi những người lãnh đạo quý tộc tiềm năng trải qua quá trình đào tạo tại #italic Calmecac#!, thường là theo lệnh quân sự."
  telpochcalli: "Tēlpōchcalli"
  telpochcalli_desc: "#italic Tēlpōchcalli#!, tiếng Nahuatl nghĩa là 'nhà của những thanh niên', giáo dục thanh niên từ mười lăm tuổi trở lên để phục vụ cộng đồng và chiến tranh. Cuộc sống ở đó bao gồm các hoạt động vất vả, tắm nước lạnh và những bữa ăn đạm bạc để rèn luyện những chiến binh tương lai của quốc gia chúng ta."
  panaqa_building: "Panaqa"
@@ -803,10 +803,10 @@
  tibetan_great_monastery_desc: "Là một trung tâm lớn của [ShowReligionName('tibetan_buddhism')], nó là nguồn gốc của quyền lực tôn giáo và [ShowReligionGroupAdjective('buddhist')] học thuật, cũng như toàn bộ đời sống tu viện."
  schonbrunn_palace_desc: "Được xây dựng trên nền một nhà nghỉ săn bắn cũ của triều đại chúng ta, cung điện này sẽ là nơi ở mùa hè của gia đình nhà vua."
  rural_clothmaker: "Người thợ dệt nông thôn"
- 
+
  house_of_parliament: "Hạ viện"
  house_of_parliament_desc: "Một tòa nhà để chứa một [parliament|e] thường trực, để giữ nó ở vị trí trung tâm và dễ kiểm soát hơn."
- 
+
  royal_court_desc: "Đỉnh cao của quốc gia, $royal_court$ là trung tâm quyền lực và sự huy hoàng của các vị vua."
  order_headquarters_desc: "Dinh thự của Đại Sư phụ đóng vai trò là căn cứ hoạt động và trung tâm chính trị của Hội."
  admiralty_desc: "$admiralty$ có nhiệm vụ bảo vệ lợi ích hàng hải của chúng ta. Với cả quân đội và chính quyền dân sự cùng đại diện trong một, sự cân bằng lợi ích sẽ được thể hiện một cách công bằng."
@@ -825,7 +825,7 @@
  bridge_infrastructure_desc: "Việc kết nối các thị trấn, thành phố và khu định cư khác nhau là rất quan trọng để duy trì pháp quyền và chính quyền trung ương. Bằng cách xây dựng $bridge_infrastructure$, chúng ta sẽ cải thiện việc di chuyển của người dân và hàng hóa."
  pound_lock_canal_infrastructure_desc: "Việc điều khiển thủy triều và bất kỳ con sông nào chảy qua vương quốc của chúng ta đều rất quan trọng cho sự sống còn của chúng ta. Một $pound_lock_canal_infrastructure$ sẽ đảm bảo chúng ta làm chủ nguồn nước mang lại sự sống."
  university_desc: "Là trung tâm của tư tưởng và sự đổi mới, $university$ là nơi quy tụ những bộ óc xuất chúng của các nhà khoa học và các học giả, tất cả đều mong muốn thúc đẩy sự phát triển và trình độ học vấn."
- 
+
  trade_office_desc: "Thương mại là huyết mạch của bất kỳ thành phố thịnh vượng nào. $trade_office$ đảm bảo rằng các thương nhân của chúng ta có thêm nhiều cơ hội để thiết lập các mối quan hệ sinh lợi với các thương nhân nước ngoài."
  missionary_building_desc: "$missionary_building$ là trung tâm địa phương dành cho các sứ giả tôn giáo và các nhà truyền giáo với mục đích cải đạo người dân bản địa sang đức tin chân chính duy nhất."
  slave_center_desc: "Việc buôn bán nô lệ được thực hiện ở $slave_center$. Các doanh nhân giàu có đến đây để mua lao động nô lệ trong khi những kẻ cướp biển và hải tặc bán những người bị chúng bắt được."
@@ -880,7 +880,7 @@
  warrior_monks_training_grounds_desc: "Tận tâm với đức tin không nhất thiết có nghĩa là phải từ bỏ bạo lực. Do đó, có nhiều nhà sư không chỉ cống hiến hết mình cho việc tu tập đức tin mà còn cả rèn luyện quân sự."
  guild_hall_desc: "Các nghệ nhân địa phương luôn gặp khó khăn trong việc đưa sản phẩm của mình đến tay đủ người tiêu dùng nếu có quá nhiều cạnh tranh. Do đó, các hiệp hội nghệ nhân thường thành lập các phường hội để cùng quyết định cách thức sản xuất và phân phối một mặt hàng cụ thể."
  merchants_guild_desc: "Thương mại và buôn bán là động lực thúc đẩy nền kinh tế vận hành. Để vận hành trơn tru và hiệu quả hơn, các thương nhân tự tổ chức thành các phường hội để tránh tắc nghẽn giữa các tuyến đường thương mại khác nhau, mà tất cả đều đóng góp vào sự vận hành mạnh mẽ hơn của nền kinh tế."
- 
+
  local_markets_desc: "Dù khu định cư có hẻo lánh đến đâu, vẫn luôn có những người sẵn lòng đi lại đến đó để vận chuyển hàng hóa và vật tư cần thiết cho khu định cư, cũng như thu lợi từ những sản phẩm mà khu định cư sản xuất ra. Những thương nhân này thiết lập các chợ địa phương để thúc đẩy hoạt động thương mại."
  burgher_mansion_desc: "Ngay cả khi không thuộc tầng lớp quý tộc, một khi đã tích lũy đủ của cải, họ chắc chắn sẽ bắt chước lối sống của những người sinh ra đã giàu có. Vì vậy, những người dân thị trấn giàu có thường xây dựng cho mình những dinh thự xa hoa không kém gì giới quý tộc thượng lưu."
  artisan_guilds_desc: "Việc sản xuất bất kỳ sản phẩm nào cũng đòi hỏi kinh nghiệm và kỹ năng. Những người có khả năng đó thường thành lập các xưởng để dành toàn bộ thời gian cho việc sản xuất, và nhận học việc để truyền lại kỹ năng."
@@ -891,7 +891,7 @@
  peasants_hunting_grounds_desc: "Nếu người dân thường có giấy phép săn bắn hợp pháp, họ sẽ nhanh chóng thiết lập các khu vực cụ thể để có thể khai thác động vật hoang dã trong bất kỳ khu rừng nào trong vùng."
  local_schools_desc: "Một dân số được giáo dục là một dân số năng suất. Do đó, các trường học địa phương sẽ giúp giáo dục người dân thường và đưa họ ngang hàng với tầng lớp thượng lưu. Vì vậy, không có gì đáng ngạc nhiên khi họ có xu hướng ưu tiên những trường học như vậy ở bất cứ nơi nào có thể."
  local_newspaper_desc: "Thông tin là kiến thức, và kiến thức là tiến bộ. Do đó, các cơ quan báo chí địa phương sẽ giúp phổ biến thông tin về tình hình hiện tại đến người dân, mang lại lợi ích cho tất cả mọi người."
- 
+
  cantonments_desc: "Một doanh trại sẽ phục vụ quân đội ta như một trung tâm tuyển quân thường trực và cung cấp chỗ ở cho binh lính."
  grand_palace_desc: "$grand_palace$ mang đến một màn trình diễn hoành tráng về những thành tựu văn hóa của xã hội chúng ta, tất cả đều được chuẩn bị dành cho quốc vương và những người thân cận nhất với ngài."
  great_madrasa_desc: "Là một cơ sở giáo dục bậc cao, $great_madrasa$ cung cấp một nơi để các học giả đáng kính nhất của chúng tôi truyền bá kiến thức của họ về y học, kiến trúc và luật Hồi giáo."
@@ -912,7 +912,7 @@
  dip_vatican_library_desc: "$adm_vatican_library_desc$"
  mil_vatican_library_desc: "$adm_vatican_library_desc$"
  wisselbank_desc: "Ngân hàng $amsterdam$, còn được gọi là $wisselbank$, là một ngân hàng thương mại đóng vai trò quan trọng trong việc tạo ra và bảo vệ các tiêu chuẩn tiền tệ. Là ngân hàng đầu tiên thuộc loại này, $wisselbank$ ảnh hưởng đến các ngân hàng nhà nước mới trên khắp $europe$."
- 
+
  entrepot_desc: "Nằm ở trung tâm của một khu chợ nhộn nhịp và sôi động, $entrepot$ là nơi tốt nhất để các hoạt động thương mại của chúng tôi phát triển mạnh."
  trading_hub_desc: "Là một điểm quan trọng trong mạng lưới thương mại của chúng tôi, $trading_hub$ là một địa điểm tuyệt vời để mua bán nhiều mặt hàng độc đáo và địa phương."
  customs_house_desc: "Vương quốc của chúng ta có một khu chợ nhộn nhịp, với nhiều thương nhân nhập khẩu những mặt hàng hấp dẫn từ những vùng đất xa xôi. Việc điều tiết các mặt hàng này và kiểm soát dòng chảy này thuộc thẩm quyền của $customs_house$."
@@ -922,7 +922,7 @@
  sugar_plantation_desc: "Việc canh tác đất đai và mía đường là một công việc làm ăn phát đạt. Bằng cách xây dựng một $sugar_plantation$, chúng ta có thể thành công trong việc giành được chỗ đứng trong ngành thương mại $sugar$ béo bở."
  cotton_plantation_desc: "Các cánh đồng trên khắp vương quốc của chúng ta có thể được sử dụng để sản xuất một lượng lớn $cotton$, một mặt hàng được săn đón, thông qua các đồn điền có tổ chức."
  tobacco_plantation_desc: "Việc vun đắp $tobacco$ thông qua việc xây dựng $tobacco_plantation$ sẽ không chỉ góp phần vào sự thịnh vượng của chúng ta mà còn mang lại một phần lợi nhuận từ hoạt động thương mại giàu có."
- jewelry_guild_desc: "Việc chế tác đá quý và các loại đá có giá trị thành đồ trang sức chất lượng cao nhất khiến nghề này trở thành một nghề được săn đón do lợi nhuận tiềm năng của nó."
+ jewelry_guild_desc: "Việc chế tác đá quý và các loại đá có giá trị thành đồ trang sức chất lượng cao nhất khiến nghề này trở thành một nghề được săn đón do lợi nhuận tiềm năng của nó.$jewelry_guild$"
 
  north_sea_shipyards_desc: "Các xưởng đóng tàu của Hà Lan có lợi thế là có thể tuyển dụng những nghệ nhân và kỹ sư giỏi nhất châu Âu, điều này giúp họ hoạt động rất hiệu quả và có năng lực."
  dock_desc: "Bến tàu là cơ sở hạ tầng ven biển cơ bản nhất cho phép đóng và sửa chữa tàu thuyền."
@@ -945,7 +945,7 @@
  tannery_desc: "Chịu trách nhiệm sản xuất da, $tannery$ sản xuất các mặt hàng quan trọng như giày dép, yên ngựa và bìa sách. Sử dụng các kỹ thuật tiên tiến để xử lý da động vật, xưởng thuộc da đảm bảo độ bền cũng như tính thẩm mỹ của $leather$."
  paper_guild_desc: "$paper$ là nền tảng của mọi lĩnh vực, vì nó được sử dụng trong mọi khía cạnh, từ hành chính đến giáo dục và thậm chí cả thương mại. Do đó, $paper_guild$ đảm bảo tiêu chuẩn sản xuất và khối lượng phù hợp, cũng như một kỹ thuật độc đáo liên quan đến việc ngâm, nghiền hoặc ép các nguyên liệu cơ bản như lanh, bông hoặc các sợi thực vật khác."
  scriptorium_desc: "Một trung tâm chuyên biệt nơi các nhà chép sách tỉ mỉ sao chép các bản thảo, $scriptorium$ tạo ra nhiều loại văn bản có tính chất tôn giáo, pháp luật hoặc thậm chí văn học, nhằm mục đích bảo tồn và phổ biến kiến thức."
- 
+
  tools_guild_desc: "Dù là từ chiếc búa đơn giản đến những máy công cụ đầu tiên; $tools$ luôn là một phần quan trọng của xã hội chúng ta. $tools_guild$ chuyên sản xuất những thiết bị tiện dụng này."
  porcelain_guild_desc: "$porcelain$ là một loại gốm sứ có đặc điểm là độ bền và độ trong suốt do quá trình thủy tinh hóa vật liệu gây ra bởi nhiệt độ cao. $porcelain_guild$ chuyên về việc tạo ra và trang trí các sản phẩm gốm sứ loại này."
  naval_supplies_guild_desc: "$naval_supplies$ đại diện cho mọi thứ cần thiết trong việc đóng tàu, từ gỗ cơ bản đến nhựa đường, dây thừng, vải lanh, buồm và nhiều vật liệu khác. Mặc dù là một mặt hàng thương mại rộng lớn và đa dạng, $naval_supplies_guild$ bao gồm tất cả các vật liệu cần thiết cho việc đóng tàu."
@@ -956,7 +956,7 @@
  fine_cloth_manufactory_desc: "$fine_cloth$ theo truyền thống là biểu tượng địa vị của giới thượng lưu và tầng lớp giàu có. $fine_cloth_manufactory$ tập trung vào việc chế tác những loại vải quý giá này bằng cách sử dụng $cloth$ hoặc $silk$."
  cloth_manufactory_desc: "$cloth$ đại diện cho các loại vải và quần áo khác nhau được làm từ len và lanh. $cloth_manufactory$ chuyên sản xuất $cloth$ từ nhiều chất liệu khác nhau như $wool$, $cotton$ và $fiber_crops$."
  paper_workshop_desc: "$paper$ là điều cần thiết cho tất cả các loại kế toán nâng cao, quản trị và phổ biến kiến thức. $paper_workshop$ chuyên về việc tạo ra $paper$ mới với khối lượng lớn, $fiber_crops$ và $lumber$."
- 
+
  printing_press_shop_desc: "Sử dụng các bộ phận dễ sản xuất và thay thế, $printing_press_shop$ sẽ giảm cả chi phí nhân công và vật liệu để sản xuất và phổ biến tài liệu viết cho người dân."
  glassworks_desc: "Việc cải tiến các kỹ thuật thổi thủy tinh truyền thống và bổ sung các vật liệu mới giúp việc sản xuất hàng loạt trở nên dễ dàng hơn $glass$."
  perfumery_desc: "Trồng hoa và chiết xuất tinh chất của chúng, $perfumery$ tạo ra một mặt hàng xa xỉ dành cho người giàu."
@@ -967,7 +967,7 @@
  textile_mill_desc: "Được vận hành bằng bánh xe nước, một $textile_mill$ có thể sản xuất hàng loạt $cloth$ với tốc độ nhanh chóng."
  steel_mill_desc: "Việc tăng độ tin cậy của lò nung và quy trình sản xuất đã giúp chúng tôi có thể sản xuất $steel$ trên quy mô có lợi về mặt kinh tế."
  iron_foundry_desc: "$tools$ được làm từ $iron$ sẽ chắc chắn hơn bất kỳ sản phẩm nào khác đã biết mà không cần quy trình chế tạo tốn nhiều thời gian."
- 
+
  weapon_factory_desc: "Tầm quan trọng về mặt quân sự đã tăng lên rất nhiều trong những năm gần đây. Do đó, cần có những phương pháp sản xuất vũ khí tốt hơn và mới hơn cho binh lính của chúng ta, và toàn bộ các nhà máy chuyên dụng cho mục đích này đang được xây dựng."
  monastery_desc: "Là nơi ẩn dật và chiêm nghiệm, các tu viện là chốn nương náu cho những ai muốn hiến dâng cuộc đời mình để giao hòa với trời cao. Khuôn viên của chúng do đó được dành cho việc học tập và suy ngẫm, và tri thức vĩ đại thường được cất giữ sau những bức tường của chúng."
  madrasa_desc: "Là trung tâm tri thức chuyên tâm thúc đẩy việc học tập, các trường madrasa quy tụ rất nhiều học sinh, nhiều người trong số họ đến từ những nơi xa xôi. Cả những vấn đề thế tục và tôn giáo đều được thảo luận bên trong, và trí tuệ của họ được dành cho tất cả mọi người lắng nghe."
@@ -978,7 +978,7 @@
  farming_village_desc: "Lương thực là yếu tố then chốt giúp một nền văn minh vận hành. Ruộng đồng và các trang trại không chỉ cung cấp lương thực cho dân cư mà còn cho phép họ nuôi dưỡng nhiều loại động vật khác và thu được các sản phẩm khác từ chúng. Sự kết hợp này là chìa khóa để bất kỳ khu định cư nào phát triển thịnh vượng."
  forest_village_desc: "Rừng và vùng đất hoang dã không khắc nghiệt như người ta vẫn nghĩ, bởi vì nơi đây có rất nhiều động vật có thể săn bắt, cả để lấy thịt và da. Do đó, con người thường rất muốn định cư gần bất kỳ khu rừng nào có nhiều động vật mà họ có thể khai thác."
  tar_kiln_desc: "Nhựa đường đã được sử dụng từ thời cổ đại, vì đặc tính bịt kín và chống thấm nước của nó là không thể thiếu. Do đó, bất kỳ khu vực rừng nào cũng là mảnh đất màu mỡ cho các lò nung, được sử dụng để chiết xuất nhựa đường từ gỗ bằng phương pháp chưng cất khô."
- 
+
  horse_breeders_desc: "Dù là để phục vụ chiến tranh hay kéo xe chở hàng hóa khắp đất nước, ngựa đều cần thiết ở mọi nơi. Vì lý do này, nhiều gia đình đã bắt đầu nhân giống những chú ngựa tuyệt vời này để đáp ứng nhu cầu đó."
  market_village_desc: "Vì các trung tâm thương mại cần thiết để tập trung toàn bộ hoạt động thương mại ở những khu vực cụ thể, chúng xuất hiện để thực hiện vai trò đó và tạo ra các cộng đồng dân cư nhỏ."
  stone_quarry_desc: "Đá là vật liệu xây dựng tuyệt vời được sử dụng cho nhà cửa, cống dẫn nước, đền thờ, cầu và nhiều công trình khác. Tuy nhiên, đá phải được khai thác, và đá xây dựng chất lượng cao không phải lúc nào cũng dồi dào. Để đáp ứng nhu cầu này, chúng ta có thể xây dựng các mỏ đá ở những khu vực có nguồn nguyên liệu tốt."
@@ -1009,7 +1009,7 @@
  venetian_arsenal_desc: "Đây là một xưởng đóng tàu do nhà nước điều hành, chịu trách nhiệm xây dựng nhanh chóng hạm đội hải quân hùng mạnh, đóng vai trò then chốt trong việc duy trì ưu thế trên biển."
  kurultai_desc: "$kurultai$ là biểu tượng cho quyền lực của hội đồng địa phương, đóng vai trò là trọng tài trong các quyết định quan trọng và việc tập hợp binh lính cho quân đội."
  order_stronghold_desc: "Một căn cứ kiên cố của các dòng tu quân sự, được bố trí chiến lược để phòng thủ và làm điểm xuất phát cho các cuộc thập tự chinh hoặc kiểm soát lãnh thổ."
- 
+
  banking_office_desc: "Thông qua $banking_office$, chúng tôi cung cấp các khoản đầu tư quy mô nhỏ vào dân cư của các quốc gia khác. Đồng thời, nó sẽ đóng vai trò là cơ sở hoạt động cho các thương nhân liên kết của chúng tôi."
  copenhagen_dockyard_desc: "$copenhagen_dockyard$ cung cấp các tàu và thủy thủ cần thiết để đảm bảo ưu thế hải quân của chúng ta. Được xây dựng trong các cảng phù hợp của $copenhagen$, xưởng đóng tàu có thể hoạt động nhanh hơn hầu hết các đối thủ cạnh tranh khác."
  caravanserai_desc: "$caravanserai$ là những cột mốc quan trọng dọc theo Con đường Tơ lụa, cung cấp nơi nghỉ ngơi cho cả thương nhân và động vật chở hàng hóa quý giá."
@@ -1019,7 +1019,7 @@
  uffizi_desc: "$tuscan_uffizi_desc$"
  polders_desc: "$polders_advance_desc$"
  hand_cannon_guild_desc: "$hand_cannon_guild_advance_desc$"
- 
+
  ruined_great_wall_of_china_desc: "Một loạt các bức tường và công sự khổng lồ trải dài dọc biên giới của một Đế chế rộng lớn theo nhiều phần chứ không phải là một bức tường liên tục, $ruined_great_wall_of_china$ bắt đầu được xây dựng từ nhiều thế kỷ trước. Mặc dù nhiều triều đại đã sửa chữa và mở rộng nó, nhưng hàng thế kỷ bị bỏ hoang đã khiến nó bị xuống cấp nghiêm trọng và phần lớn giờ chỉ còn là những tàn tích."
  repaired_great_wall_of_china_desc: "Một hệ thống công sự được sửa chữa và bảo trì tốt sẽ bảo vệ biên giới của chúng ta trước bất kỳ cuộc xâm lược nào của ngoại quốc."
  rural_clothmaker_desc: "Một phường hội nhỏ chuyên sản xuất hàng dệt thủ công bằng nguyên liệu địa phương. Nó đóng vai trò quan trọng trong nền kinh tế địa phương, cung cấp quần áo và hàng hóa thương mại."
@@ -1032,7 +1032,7 @@
  firearms_factory_desc: "Nhu cầu ngày càng tăng về việc bảo vệ biên giới của chúng ta đi kèm với sự gia tăng về sản lượng và hạn ngạch tiêu thụ từ tổ hợp sản xuất quân sự. Nhu cầu này được đáp ứng bởi $firearms_factory$ nơi sản xuất một lượng lớn súng."
  cannons_factory_desc: "Một nhà máy quy mô lớn chuyên sản xuất pháo với số lượng lớn. Việc mở rộng năng lực sản xuất là một cách tuyệt vời để đáp ứng nhu cầu ngày càng tăng của lực lượng quân đội."
 
- 
+
  settlement_building_desc: "Điều này thể hiện việc tạo ra một khu định cư mới với những tiện ích cơ bản như cửa hàng, hỗ trợ xây dựng cơ bản và các trạm giao dịch, nhằm khuyến khích người di cư đến địa điểm này."
  janissary_barracks_desc: "Đây là tòa nhà địa phương nơi các nô lệ trẻ tuổi được huấn luyện quân sự để trở thành lính Janissary."
  ghilman_barracks_desc: "Tòa nhà địa phương nơi những nô lệ trẻ nhận được huấn luyện quân sự để trở thành $a_ghilman$."
@@ -1091,7 +1091,7 @@
  # Bavaria
  herrenchiemsee_abbey_potential: "Tu viện Herrenchiemsee chỉ có thể được xây dựng trên đảo Chiemsee và yêu cầu $BAV$ kiểm soát nó."
  herrenchiemsee_abbey: "Tu viện Herrenchiemsee"
- herrenchiemsee_abbey_desc: "Một tu viện Baroque tráng lệ nằm trên đảo Chiemsee. Nó đóng vai trò là ngọn hải đăng của sự nổi bật về tôn giáo và văn hóa, thúc đẩy việc học đọc viết và quảng bá các truyền thống."
+ herrenchiemsee_abbey_desc: "Một tu viện Baroque tráng lệ nằm trên đảo Chiemsee. Nó đóng vai trò là ngọn hải đăng của sự nổi bật về tôn giáo và văn hóa, thúc đẩy việc học đọc viết và quảng bá các truyền thống.$BAV_ADJ$"
  munich_residenz_founding: "Cư trú thời Trung cổ $munich$"
  munich_residenz_founding_desc: "Đây đánh dấu nền móng của [ShowLocationName('munich')] Residenz, nơi ở tương lai của $BAV_ADJ$ những người cai trị. Được xây dựng như một pháo đài để bảo vệ chống lại thần dân nổi loạn và các phe phái đối địch, tòa nhà này tượng trưng cho sự khởi đầu của $BAV_ADJ$ quyền lực và uy quyền tập trung tại [ShowLocationNameWithNoTooltip('munich')]."
  munich_residenz_founding_potential: "Chỉ có thể xây dựng sau khi sự kiện 'Thành lập Cung điện Munich' được kích hoạt."
@@ -1145,7 +1145,7 @@
  #Orissa
  ori_portuguese_quarters: "Khu phố Bồ Đào Nha"
  ori_portuguese_quarters_desc: "Là nơi nghỉ ngơi cho các thương gia giàu có từ nước ngoài, khu nhà này đóng vai trò là nơi cư trú thường trực của họ tại $india$."
- 
+
  mahmud_gawan_madrasa: "Trường Madrasa Mahmud Gawan"
  mahmud_gawan_madrasa_desc: "Được xây dựng với mục đích cho phép nhiều học giả từ khắp nơi trên thế giới trải nghiệm văn hóa của chúng ta, Madrasa này được coi là một trong những trường cao đẳng tôn giáo vĩ đại nhất ở [ShowRegionName('deccan_region')]."
 
@@ -1164,7 +1164,7 @@
  #Sikhism
  gurgaddi: "Gurgaddi"
  gurgaddi_desc: "Guru Gaddi, có nghĩa là nơi ở của $guru$, là nơi cư ngụ của người lãnh đạo tinh thần của [ShowReligionName('sikhism')]."
- 
+
  #USA
  usa_academy_of_arts_and_sciences: "Viện Hàn lâm Khoa học và Nghệ thuật Hoa Kỳ"
  usa_academy_of_arts_and_sciences_desc: "$usa_academy_of_arts_and_sciences$ sẽ trau dồi mọi nghệ thuật và khoa học có thể góp phần thúc đẩy lợi ích, danh dự, phẩm giá và hạnh phúc của một dân tộc tự do, độc lập và đức hạnh."
@@ -1185,11 +1185,11 @@
  #Middle kingdom
  zhixian: "Zhixiàn"
  zhixian_desc: "Là nơi đặt trụ sở của quan huyện phụ trách quản lý các quận, họ là những người được hoàng đế bổ nhiệm, mở rộng quyền lực của Ngai vàng Rồng đến các tỉnh."
- 
+
  #Anatolia
  seljuk_mint: "Xưởng đúc tiền Seljuk"
  seljuk_mint_desc: "$seljuk_mint$ là một địa điểm hoạt động hiệu quả và an toàn để sản xuất tiền xu, tượng trưng cho quyền lực chính trị và sự ổn định tài chính."
- 
+
  tur_kodjabashi_office: "Văn phòng Kocabaṣı"
  tur_kodjabashi_office_desc: "Bằng cách sử dụng người dân địa phương của những vùng đất bị chinh phục trong [ShowRegionName('balkan_region')], chúng ta có thể giảm bớt áp lực từ bộ máy quan liêu của chính mình, nhưng phải trả giá bằng việc tước đoạt quyền lực của người dân địa phương trong khu vực."
  tur_kodjabashi_office_is_in_balkans: "[location|e] nằm trong [ShowRegionName('balkan_region')] [region|e]"
@@ -1209,12 +1209,12 @@
  woodhenge_of_cahokia: "Woodhenge của Cahokia"
  woodhenge_of_cahokia_desc: "Phù hợp với chuyển động của mặt trời, $woodhenge_of_cahokia$ đóng vai trò là phương pháp theo dõi các sự kiện mặt trời."
  cahokia_woodhenge_why: "$woodhenge_of_cahokia$ chỉ có thể được tạo ra thông qua sự kiện."
- 
+
  #Prussia
  charite_of_berlin: "Charité"
  charite_of_berlin_desc: "$charite_of_berlin$ là địa điểm cách ly bên ngoài bức tường Berlin, giúp ngăn chặn các bệnh dịch tái phát."
 
-#Tlemcen 
+#Tlemcen
  qalat_al_mashwar: "Qal'at al-Mashwār"
  qalat_al_mashwar_desc: "Nằm sâu trong lòng $tlemcen$ là một quần thể cung điện kiên cố và tráng lệ. Là biểu tượng của quyền lực và sự thịnh vượng địa phương, cung điện hoàng gia cũng đóng vai trò là trung tâm hành chính của triều đại đương thời. Bên cạnh vẻ đẹp vô song, nó còn đóng vai trò là công trình phòng thủ chống lại các mối đe dọa từ bên ngoài và những kẻ xâm lược đang rình rập."
 

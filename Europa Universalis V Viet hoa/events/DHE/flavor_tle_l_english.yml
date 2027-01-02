@@ -1,5 +1,5 @@
-﻿l_english: 
- flavor_tle.1.title: "Sự sụp đổ của [capital_scope.GetNameWithNoTooltip]"
- flavor_tle.1.desc: "Thủ đô của [ROOT.GetCountry.GetFlavorRank] thân yêu của chúng ta, [capital_scope.GetName], thật đáng buồn đã rơi vào tay kẻ thù tàn ác của chúng ta, và thêm vào bi kịch đó, vị vua yêu quý của chúng ta [ruler_scope.GetName] và các con trai của ông đã bị giết trong cuộc tấn công.\n\nBi kịch này đã gây ra một làn sóng tuyệt vọng khắp [ROOT.GetCountry.GetFlavorRank] và khiến việc tiếp tục chiến đấu chống lại những kẻ tấn công trở nên khó khăn hơn."
- flavor_tle.1.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+﻿l_english:
+ flavor_tle.1.title: "Sự sụp đổ của [target_war.GetNameWithNoTooltip]"
+ flavor_tle.1.desc: "Thủ đô của  thân yêu của chúng ta, , thật đáng buồn đã rơi vào tay kẻ thù tàn ác của chúng ta, và thêm vào bi kịch đó, vị vua yêu quý của chúng ta  và các con trai của ông đã bị giết trong cuộc tấn công.Bi kịch này đã gây ra một làn sóng tuyệt vọng khắp  và khiến việc tiếp tục chiến đấu chống lại những kẻ tấn công trở nên khó khăn hơn.[ShowRegionName('maghreb_region')][target_siege.GetName][tle_scope.GetAdjective][ShowSubContinentName('north_africa')][target_location.GetRank.GetName][mor_ruler.GetName][mor_ruler.GetHerHis][mor_scope.GetAdjective][target_location.GetName][tle_ruler.GetName][tle_ruler.GetHerHis][tle_scope.GetFlavorRank]"
+ flavor_tle.1.a: ""
  flavor_tle.1.a.entry: "$common_string_curses$"

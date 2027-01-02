@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_hab_tir.1.title: "Ảnh hưởng [GetCountry('BOH').GetAdjectiveWithNoTooltip]"
  flavor_hab_tir.1.entry: "Cuộc hôn nhân đầy sóng gió của Tirol"
@@ -39,7 +39,7 @@
 
  flavor_hab_tir.1000.title: "Cuộc hôn nhân phức tạp của [target_ruler.GetShortNameWithNoTooltip]"
  flavor_hab_tir.1000.entry: "Cuộc hôn nhân đầy sóng gió của Tirol"
- flavor_hab_tir.1000.desc: "[target_ruler.GetName] thân yêu của chúng ta đã bị nguyền rủa bởi cuộc hôn nhân với [#2# ngạo mạn]. Sự không ưa nhau của họ đã được biết đến từ nhiều năm nay, nhưng đến nay nó đã vượt ra ngoài sự không ưa đơn thuần thành lòng thù hận công khai. [target_spouse.GetNameWithNoTooltip] đã thể hiện mong muốn công khai đóng vai trò là người cai trị chính thức của [ROOT.GetCountry.GetFlavorRank] chúng ta. Dường như ngày càng có nhiều khả năng cuộc hôn nhân của họ sẽ không có con, điều này có thể gây ra mối đe dọa đáng kể cho [ROOT.GetCountry.GetName]. Tuy nhiên, chúng ta khó có thể nhận được sự chấp thuận của Giáo hoàng cho việc ly hôn do tình hình chính trị hiện tại của [GetUniqueInternationalOrganization('hre').GetName]. \n\nVới sự hỗ trợ của [GetUniqueInternationalOrganization('hre').GetLeaderCountry.GetName], chúng ta có thể ép buộc ly hôn, nhưng chúng ta sẽ càng rơi vào phạm vi ảnh hưởng của họ."
+ flavor_hab_tir.1000.desc: "[target_ruler.GetName] thân yêu của chúng ta đã bị nguyền rủa bởi cuộc hôn nhân với . Sự không ưa nhau của họ đã được biết đến từ nhiều năm nay, nhưng đến nay nó đã vượt ra ngoài sự không ưa đơn thuần thành lòng thù hận công khai. [target_spouse.GetNameWithNoTooltip] đã thể hiện mong muốn công khai đóng vai trò là người cai trị chính thức của [ROOT.GetCountry.GetFlavorRank] chúng ta. Dường như ngày càng có nhiều khả năng cuộc hôn nhân của họ sẽ không có con, điều này có thể gây ra mối đe dọa đáng kể cho [ROOT.GetCountry.GetName]. Tuy nhiên, chúng ta khó có thể nhận được sự chấp thuận của Giáo hoàng cho việc ly hôn do tình hình chính trị hiện tại của [GetUniqueInternationalOrganization('hre').GetName]. \n\nVới sự hỗ trợ của [GetUniqueInternationalOrganization('hre').GetLeaderCountry.GetName], chúng ta có thể ép buộc ly hôn, nhưng chúng ta sẽ càng rơi vào phạm vi ảnh hưởng của họ.[target_spouse.GetName]"
  flavor_hab_tir.1000.a: "Chúng ta cần ly hôn, mặc kệ sự chấp thuận của Giáo hoàng!"
  flavor_hab_tir.1000.b: "Chúng ta không thể phản bội cuộc hôn nhân này."
 

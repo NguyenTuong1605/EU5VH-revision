@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  #Jurchen Confederation Events
 
@@ -87,4 +87,4 @@
   jurchen_confederation_events.17.title: "Kỷ nguyên Thống nhất vĩ đại"
   jurchen_confederation_events.17.desc: "Nhiều thủ lĩnh tạo nên liên minh của chúng ta đã được hưởng quyền tự trị tương đối và ảnh hưởng đáng kể trong lãnh địa của họ. Tuy nhiên, nếu chúng ta muốn vươn lên và thách thức những kẻ muốn tiếp tục khuất phục chúng ta, chúng ta phải đoàn kết dưới một ngọn cờ. Hôm nay đánh dấu ngày chúng ta đã thành công trong việc áp đặt ý chí của mình lên các thành viên khác của [target_io.GetName]."
   jurchen_confederation_events.17.a: "Thời khắc của chúng ta đã đến!"
-  jurchen_confederation_unification_effort_tt: "Các thành viên của [target_io.GetNameWithNoTooltip] sẽ được lựa chọn trở thành [subject|e] dưới sự chỉ huy của chúng tôi hoặc chấp nhận rủi ro cấp cho chúng tôi [casus_belli|e] chống lại họ."
+  jurchen_confederation_unification_effort_tt: "Các thành viên của [target_io.GetNameWithNoTooltip] sẽ được lựa chọn trở thành [subject|e] dưới sự chỉ huy của chúng tôi hoặc chấp nhận rủi ro cấp cho chúng tôi  chống lại họ."

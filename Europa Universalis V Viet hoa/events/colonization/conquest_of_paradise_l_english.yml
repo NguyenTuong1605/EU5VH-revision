@@ -1,6 +1,6 @@
-﻿l_english: 
+﻿l_english:
  conquest_of_paradise.1.title: "Luật tiền lương cho người xây dựng"
- conquest_of_paradise.1.desc: "Chi phí xây dựng đang tăng lên vì nguồn lao động lành nghề khan hiếm, do lượng người định cư mới đổ về vùng lãnh thổ này rất cần đến dịch vụ của họ. Một đề xuất đã được đưa ra là nên đặt mức lương tối đa cho tất cả thợ mộc, thợ cưa, thợ xây và thợ lát gạch. Mức lương của họ sẽ được giới hạn ở mức công bằng, trong khi bất kỳ ai yêu cầu mức lương cao hơn hoặc đề nghị trả nhiều hơn cho công việc xây dựng sẽ phải chịu phạt. Chúng ta sẽ bỏ phiếu như thế nào?"
+ conquest_of_paradise.1.desc: "Chi phí xây dựng đang tăng lên vì nguồn lao động lành nghề khan hiếm, do lượng người định cư mới đổ về vùng lãnh thổ này rất cần đến dịch vụ của họ. Một đề xuất đã được đưa ra là nên đặt mức lương tối đa cho tất cả thợ mộc, thợ cưa, thợ xây và thợ lát gạch. Mức lương của họ sẽ được giới hạn ở mức công bằng, trong khi bất kỳ ai yêu cầu mức lương cao hơn hoặc đề nghị trả nhiều hơn cho công việc xây dựng sẽ phải chịu phạt. Chúng ta sẽ bỏ phiếu như thế nào?[ROOT.GetCountry.GetName]"
  conquest_of_paradise.1.a: "Hãy bỏ phiếu tán thành. Đó là một ý tưởng hay."
  conquest_of_paradise.1.b: "Chúng ta không cần phải ban hành quy định về điều đó."
  STATIC_MODIFIER_NAME_construction_wages: "Tiền lương ngành xây dựng"

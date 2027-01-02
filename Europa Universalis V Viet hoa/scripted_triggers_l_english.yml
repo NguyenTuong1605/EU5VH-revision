@@ -1,5 +1,5 @@
-﻿l_english: 
- reformation_is_enabled_tt: "Cuộc Cải cách #Y đã bắt đầu"
+﻿l_english:
+ reformation_is_enabled_tt: "Cuộc Cải cách #Y đã bắt đầu#!"
  casus_belli_forbids_non_french_location_conquest_tt: "Chiến tranh Trăm Năm' [war_goal|e] chỉ cho phép chiếm đất trong [ShowRegionName('france_region')] [region|e] hoặc đất thuộc sở hữu của một trong hai [subject|e] hoặc [GetCountry('FRA').GetNameWithNoTooltip] hoặc [GetCountry('ENG').GetNameWithNoTooltip]"
  superiority_lat_reconquest_reconquest_valid_locations: "Chỉ có thể lấy đất trong phạm vi [ShowScriptedGeographyName('frankokratia_geography')] với [ShowCasusBelliName('cb_lat_reconquest')]"
  casus_belli_forbids_location_conquest_tt: "Cuộc chiến này cấm chúng ta chinh phục bất kỳ [location|e] nào trực tiếp"
@@ -316,9 +316,9 @@
  NOT_THIRD_HAS_ENABLED_SITUATION_TRIGGER: "[COUNTRY.GetName] CHƯA kích hoạt [SITUATION.GetName] [situation|e]"
 
  COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] $VALUE|Y0$ năm qua"
- NOT_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chưa tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] năm qua."
- FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng tôi đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] năm qua."
- NOT_FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng tôi KHÔNG tham gia bất kỳ [international_organization|e] nào trong số [TARGET_SITUATION.GetName] năm qua."
+ NOT_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chưa tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] năm qua.$VALUE|Y0$"
+ FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng tôi đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] năm qua.$VALUE|Y0$"
+ NOT_FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng tôi KHÔNG tham gia bất kỳ [international_organization|e] nào trong số [TARGET_SITUATION.GetName] năm qua.$VALUE|Y0$"
  THIRD_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "[COUNTRY.GetName] đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
  NOT_THIRD_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "[COUNTRY.GetName] CHƯA tham gia bất kỳ [international_organization|e] nào trong số [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
 

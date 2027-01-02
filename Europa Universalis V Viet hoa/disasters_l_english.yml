@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 #Common Loc
  DISASTER_BREAKDOWN: "Sự cố nghiêm trọng"
  no_event_occurs_tt: "Không có [event|e] xảy ra"
@@ -51,7 +51,7 @@
 #War of the Roses
  #Disaster
  war_of_the_roses: "Chiến tranh Hoa hồng"
- war_of_the_roses_desc: "[GetCountry('ENG').GetName] đang bị xé nát bởi cuộc xung đột khốc liệt giữa các nhánh phụ của triều đại cầm quyền, "hoa hồng trắng" của [ShowDynastyName('york_dynasty')] và "hoa hồng đỏ" của [ShowDynastyName('lancaster_dynasty')], tranh giành quyền thừa kế ngai vàng mạnh nhất. Cuộc nội chiến này có thể kéo dài hàng thập kỷ và ảnh hưởng đến toàn bộ [GetCountry('ENG').GetGovernment.GetEstateName('nobles_estate')], làm suy yếu hoàn toàn sự ổn định của [GetCountry('ENG').GetFlavorRank]!"
+ war_of_the_roses_desc: "[GetCountry('ENG').GetName] đang bị xé nát bởi cuộc xung đột khốc liệt giữa các nhánh phụ của triều đại cầm quyền, [ShowDynastyName('york_dynasty')][ShowDynastyName('lancaster_dynasty')][GetCountry('ENG').GetGovernment.GetEstateName('nobles_estate')][GetCountry('ENG').GetFlavorRank]"
 
  #Actions
  wotr_bribe_garrison: "Hối lộ một đồn trú"
@@ -94,7 +94,7 @@
  pw_push_for_serfdom: "Đẩy tới [ShowSocietyDirectionNameWithNoTooltip('serfdom')]"
  pw_push_for_serfdom_desc: "Bọn nông dân nổi dậy chống lại chính quyền của chúng ta phải bị chính quyền địa phương đàn áp một cách tàn bạo nhất. Chúng ta không thể để quyền lực của mình suy yếu, nếu không sẽ có nguy cơ trở thành nạn nhân của sự cai trị của đám đông!"
  pw_push_for_free_subjects: "Đẩy tới [ShowSocietyDirectionNameWithNoTooltip('free_subjects')]"
- pw_push_for_free_subjects_desc: "Từ lâu, người dân đã phải chịu đựng xiềng xích của các lãnh chúa phong kiến, những kẻ áp đặt quyền lực bất công của mình bằng sự tàn bạo. Nâng cao đời sống người dân thường và giành tự do cho họ là bổn phận đạo đức của chúng ta!"
+ pw_push_for_free_subjects_desc: "Từ lâu, người dân đã phải chịu đựng xiềng xích của các lãnh chúa phong kiến, những kẻ áp đặt quyền lực bất công của mình bằng sự tàn bạo. Nâng cao đời sống người dân thường và giành tự do cho họ là bổn phận đạo đức của chúng ta![SCOPE.sCountry('actor').GetGovernment.GetEstateName('peasants_estate')]"
 
  pw_crush_rebellion: "Đánh tan cuộc nổi loạn"
  pw_crush_rebellion_desc: "Người dân nổi dậy chống lại chúng ta, đòi quyền lợi và đặc quyền bằng cách hy sinh [actor.GetGovernment.GetRulerOrRegent.GetName] và trật tự xã hội đã được thiết lập. Chúng ta không thể cho phép điều này xảy ra! Bất kỳ sự hỗ trợ nào cho các phong trào như vậy phải bị dập tắt ngay lập tức."
@@ -227,7 +227,7 @@
  pw_push_for_aristocracy_desc: "Các chỉ thị của chúng tôi ngày càng ưu tiên đặc quyền [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')] và hệ thống phân cấp truyền thống. Thanh kiếm và dòng máu xác định vị trí của một người trong xã hội, và các gia tộc lâu đời phải siết chặt quyền lực của mình. Nhưng sự tập trung quyền lực này có thể làm phẫn nộ các tầng lớp quyền lực khác, chẳng hạn như [SCOPE.sCountry('actor').GetGovernment.GetEstateName('burghers_estate')]..."
  pw_push_for_plutocracy: "Đẩy tới [ShowSocietyDirectionNameWithNoTooltip('plutocracy')]"
  pw_push_for_plutocracy_desc: "Sự giàu có, chứ không phải gia sản, trở thành con đường dẫn đến ảnh hưởng. [SCOPE.sCountry('actor').GetGovernment.GetEstateName('burghers_estate')], các nhà tài chính và giới tinh hoa kinh doanh sẽ được ưu ái, định hình lại các thể chế hiện tại của chúng ta thành những ngôi đền của thương mại và lợi nhuận. Động thái như vậy chắc chắn sẽ làm phật lòng những thành viên quyền lực nhất trong số [SCOPE.sCountry('actor').GetGovernment.GetEstateName('nobles_estate')]..."
- 
+
  #Tooltips
  given_more_estate_power_nobles_estate_power_tt: "Chúng tôi đã trao nhiều hơn [estate_power|e] cho [GetCountry('POL').GetGovernment.GetEstateName('nobles_estate')] [estate|e]"
  given_more_estate_power_burghers_estate_power_tt: "Chúng tôi đã trao nhiều hơn [estate_power|e] cho [GetCountry('POL').GetGovernment.GetEstateName('burghers_estate')] [estate|e]"
@@ -280,7 +280,7 @@
 
  cd_inspect_area: "Kiểm tra một khu vực"
  cd_inspect_area_desc: "[actor.GetFlavorRank] của chúng ta đã ngủ quên trên chiến thắng quá lâu rồi. Đã đến lúc nhắc nhở các khu vực nằm trong biên giới của chúng ta rằng chúng ta đang nắm quyền kiểm soát, đập tan mọi tham vọng mà họ có thể có."
- selected_area_inspected_tt: "[area|e] đã chọn sẽ trải qua quá trình kiểm tra, hạ thấp [pop_satisfaction|e] và [complacency|e] đồng thời nâng cao [control|e] của khóa [provinces|e] bên trong nó.\n#italic Hiệu quả của quá trình kiểm tra này phụ thuộc phần lớn vào [population|e] của [area|e] cũng như [ShowModifierTypeName('legislative_efficiency')]#! của chúng tôi"
+ selected_area_inspected_tt: "[area|e] đã chọn sẽ trải qua quá trình kiểm tra, hạ thấp [pop_satisfaction|e] và  đồng thời nâng cao [control|e] của khóa [provinces|e] bên trong nó.\n#italic Hiệu quả của quá trình kiểm tra này phụ thuộc phần lớn vào [population|e] của [area|e] cũng như [ShowModifierTypeName('legislative_efficiency')]#! của chúng tôi"
  cd_purge_cabinet_member: "Thanh trừng thành viên nội các"
  cd_purge_cabinet_member_desc: "Quyền lực tuyệt đối sẽ tha hóa tuyệt đối, và các thành viên nội các của chúng ta hiểu điều đó quá rõ. Nếu muốn chống lại sự suy đồi, chúng ta phải thực hiện những cuộc thanh lọc cần thiết trong chính phủ của mình."
  selected_character_banned_or_executed_tt: "[character|e] đã chọn sẽ bị xóa khỏi [cabinet|e] của chúng tôi bằng bất kỳ phương tiện nào cần thiết"

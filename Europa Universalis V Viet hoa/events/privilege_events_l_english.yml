@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  privilege_events.100.title: "Mời những người định cư Đức"
  privilege_events.100.desc: "Do dịch bệnh và chiến tranh, đất nước chúng ta hầu như bị suy giảm dân số và số lượng nông dân ít ỏi còn lại phân bố rải rác trên lãnh thổ rộng lớn, khiến các hoạt động đòi hỏi số lượng lớn lao động, như thu hoạch mùa màng hoặc khai hoang đất đai mới, trở nên rất khó thực hiện.\n\nChúng ta có thể mời những người định cư và thợ thủ công mới từ vùng đất Đức đến và xây dựng các thị trấn mới trong lãnh thổ của mình bằng cách cung cấp cho họ sự giúp đỡ và các đặc quyền, chẳng hạn như quyền được tự quản lý theo luật riêng và thuế suất thấp hơn."
  privilege_events.100.desc.kulm_law: "[german_province.GetName] khá đông đúc đã trở thành một môi trường sống quá cạnh tranh. Đó là lý do tại sao nhiều người từ [german_province.GetNameWithNoTooltip] và vùng lân cận đã chọn tìm kiếm một cuộc sống tốt hơn ở [target_province.GetName], bị thu hút bởi những đặc quyền hào phóng mà chúng tôi cung cấp như một phần của [ShowEstatePrivilegeName('kulm_law')]."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   #Africa
     #Central Africa
       #Kongo Region
@@ -30,13 +30,13 @@
  malagasy_highlands_area: "Cao nguyên Malagasy"
  north_madagascar_area: "Bắc Madagascar"
  west_madagascar_area: "Tây Madagascar"
-      #Swahili Coast Region 
+      #Swahili Coast Region
  mozambique_area: "Mozambique"
  rufiji_area: "Rufiji"
  ruvuma_lurio_area: "Ruvuma-Lurio"
  tana_area: "Tana"
  wami_area: "Wami"
- 
+
 
     #North Africa
       #Egypt Region
@@ -326,7 +326,7 @@
  taiwan_area: "Táiwān" #台灣
  zhejiang_area: "Chiết Giang" #浙江
  east_china_coastline: "Đường bờ biển Đông Trung Quốc"
-      #Japan Region 
+      #Japan Region
  ezo_area: "Ezo" #蝦夷
  hokurikudou_area: "Hokurikudō" #北陸道
  kinai_area: "Kinai" #畿内
@@ -554,7 +554,7 @@
 
   #Europe
     #Eastern Europe
-      #Balkan Region 
+      #Balkan Region
  aegean_archipelago_area: "Quần đảo Aegean"
  bosnia_area: "Bosnia"
  bulgaria_area: "Bulgaria"
@@ -929,7 +929,7 @@
  tristan_da_cunha_area: "Tristan da Cunha"
  tristan_da_cunha_sea_zones_area: "Biển Tristan da Cunha"
  bouvet_area: "Bouvet"
- 
+
  #Australians
  western_australia_high_sea_zones_area: "Biển Tây Úc"
  northern_australia_high_sea_zones_area: "Biển Bắc Úc"
@@ -941,20 +941,20 @@
  australian_yalanji_area: "Yalanji"
  southeastern_australia_area: "Đông Nam Úc"
  south_australia_area: "Nam Úc"
- 
- 
- 
- 
+
+
+
+
  # unsorted
- 
+
  bermuda_province: "$bermuda$"
  bermuda_area: "$bermuda$"
- 
+
  gulf_of_mexico_area: "Vịnh Mexico"
- 
+
  west_greenland_sea_area: "Bờ biển Tây Greenland"
  east_greenland_sea_area: "Bờ biển Đông Greenland"
- 
+
  coast_of_portugal_province: "Bờ biển Bồ Đào Nha"
  azores_province: "Quần đảo Azores"
  madeira_province: "Madeira"

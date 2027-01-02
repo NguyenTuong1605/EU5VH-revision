@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_csu.100.title: "[ShowBuildingTypeNameWithNoTooltip('panaqa_building')] của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_csu.100.entry: "Tòa nhà Panaqa của $CSU$"
  flavor_csu.100.desc: "Với sự qua đời của vị vua vĩ đại cuối cùng của chúng ta, hoàng tộc đã phân chia đất đai cho [ShowBuildingTypeName('panaqa_building')] cũ. Một lần nữa, chu kỳ lại bắt đầu, và [ROOT.GetCountry.GetGovernment.GetRulerTitle] hiện tại phải thiết lập [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis] di sản của riêng mình thông qua chinh phục."

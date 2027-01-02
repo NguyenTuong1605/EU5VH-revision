@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  AUTO_MODIFIER_NAME_country_base_values: "Giá trị cơ bản cho mỗi [country|e]"
  AUTO_MODIFIER_NAME_country_base_values_with_taxation: "$AUTO_MODIFIER_NAME_country_base_values$"
  AUTO_MODIFIER_NAME_location_tt_name: "[settled_country|e]"
@@ -53,14 +53,14 @@
  AUTO_MODIFIER_NAME_soldier_percentage_in_country: "Phần trăm của [ShowPopTypeName('soldiers')]"
  AUTO_MODIFIER_NAME_burghers_percentage_in_country: "Phần trăm của [ShowPopTypeName('burghers')]"
  AUTO_MODIFIER_NAME_peasants_percentage_in_country: "Phần trăm của [ShowPopTypeName('peasants')]"
- 
+
  AUTO_MODIFIER_NAME_larger_than_expected_army: "Quân đội lớn hơn dự kiến"
 
  AUTO_MODIFIER_NAME_byz_greek_culture: "[primary_culture|e] trong [ShowCultureGroupName('greek_group')] [culture_group|e]"
  AUTO_MODIFIER_NAME_byz_roman_culture: "[primary_culture|e] là [ShowCultureName('roman_culture')]"
  AUTO_MODIFIER_NAME_byz_romance_culture: "[primary_culture|e] của [language|e] là [ShowLanguageFamilyName('romance_language_family')]"
  AUTO_MODIFIER_NAME_byz_capital_constantinople: "[capital|e] là [ShowLocationName('constantinople')]"
- AUTO_MODIFIER_NAME_byz_capital_rome: "[ShowCityName('rome')] [capital|e]"
+ AUTO_MODIFIER_NAME_byz_capital_rome: " [capital|e][ShowLocationName('rome')]"
  AUTO_MODIFIER_NAME_byz_capital_balkans_or_anatolia: "[capital|e] trong [ShowRegionName('balkan_region')] hoặc [ShowRegionName('anatolia_region')] [regions|e]"
  AUTO_MODIFIER_NAME_byz_capital_italy: "[capital|e] nằm trong [ShowRegionName('italy')] [region|e]"
  AUTO_MODIFIER_NAME_byz_capital_eastern_europe: "[capital|e] nằm trong [ShowSubContinentName('eastern_europe')]"

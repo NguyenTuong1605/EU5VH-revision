@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  INTERNATIONAL_ORGANIZATIONS: "Các tổ chức quốc tế"
  LEADER_DEFAULT: "Lãnh đạo"
  LEADERSHIP_CRITERIA: "Để đủ điều kiện trở thành ứng cử viên, quốc gia phải đáp ứng các tiêu chí sau:\n[INTERNATIONAL_ORGANIZATION.GetLeadershipCriteria]"
@@ -34,7 +34,7 @@
  INTERNATIONAL_ORGANIZATION_TT_CURRENCY_DISABLED_EFFECT: "Ngăn chặn sự tích tụ của $CURRENCY$ trong [international_organization|e]"
  INTERNATIONAL_ORGANIZATION_TT_CURRENCY_EFFECT: "$CURRENCY$ Đã bật: $VAL$"
  INTERNATIONAL_ORGANIZATION_TT_HAS_PARLIAMENT: "Có Quốc hội: $VAL$"
- INTERNATIONAL_ORGANIZATION_TT_GIVES_FOOD_ACCESS: "Cung cấp cho [food|e] quyền truy cập cho các thành viên khác: $VAL$"
+ INTERNATIONAL_ORGANIZATION_TT_GIVES_FOOD_ACCESS: "Cung cấp cho  quyền truy cập cho các thành viên khác: $VAL$[food_access|e]"
  INTERNATIONAL_ORGANIZATION_TT_HAS_DYNASTIC_POWER: "Liên quan đến [dynastic_power|e]: $VAL$"
  INTERNATIONAL_ORGANIZATION_TT_CAN_INVITE_COUNTRIES: "Có thể mời thành viên mới [members|e]: $VAL$"
  INTERNATIONAL_ORGANIZATION_TT_CAN_ANNEX_MEMBERS: "Có thể ngoại giao [annex|e] khác [members|e]: $VAL$"
@@ -69,7 +69,7 @@
  INTERNATIONAL_ORGANIZATION_NO_LEADER_1: "[InternationalOrganizationsView.GetInternationalOrganization.GetName] không có người lãnh đạo."
  INTERNATIONAL_ORGANIZATION_NO_LEADER_2: "Cho đến khi tình hình này được giải quyết, sẽ không thể đạt được bất cứ điều gì trong tương lai gần."
  INTERNATIONAL_ORGANIZATION_POWER_STRUGGLE_TITLE: "Tranh giành quyền lực!"
- INTERNATIONAL_ORGANIZATION_POWER_STRUGGLE_1: "Do không có kết quả bỏ phiếu cuối cùng, [InternationalOrganizationsView.GetInternationalOrganization.GetName] hiện không có người lãnh đạo."
+ INTERNATIONAL_ORGANIZATION_POWER_STRUGGLE_1: "Do không có kết quả bỏ phiếu cuối cùng, [InternationalOrganizationsView.GetInternationalOrganization.GetName] hiện không có người lãnh đạo.[international_organization_leader|e]"
  INTERNATIONAL_ORGANIZATION_POWER_STRUGGLE_2: "Điều này sẽ tiếp diễn cho đến khi các tiêu chí sau được đáp ứng:\n[InternationalOrganizationsView.GetVoteFinalizationCriteria]"
  INTERNATIONAL_ORGANIZATION_LEADER_TYPE_INFO: "Thay đổi [leader_type|e] thành $TYPE|Y$"
  INTERNATIONAL_ORGANIZATION_LEADER_CHANGE_METHOD_INFO: "Thay đổi [leader_change_method|e] thành $TYPE|Y$"
@@ -144,7 +144,7 @@
  LEADERSHIP_HAS_NO_RULER_OR_HEIR: "Không có [ruler|e] hoặc [heir|e]"
  LEADERSHIP_HAS_NO_RULER: "[international_organization_leader_short|e] không có [ruler|e]"
  LEADERSHIP_HAS_NO_HEIR: "[international_organization_leader_short|e] không có [heir|e]"
- LEADERSHIP_VOTE_SAME_AREA: "[capital|e] trong [COUNTRY.GetCapital.GetArea.GetName] [area|e]"
+ LEADERSHIP_VOTE_SAME_AREA: "[capital|e] trong  [area|e]"
  LEADERSHIP_RIVAL_OF_RIVAL: "[rival|e] của [rival|e]"
  LEADERSHIP_RIVAL_OF_ENEMY: "[rival|e] của [enemy|e]"
  LEADERSHIP_ENEMY_OF_RIVAL: "[enemy|e] của [rival|e]"
@@ -180,7 +180,7 @@
  INTERNATIONAL_ORGANIZATION_PARLIAMENT_ISSUE_WILL_NOT_FAIL: "#T Vấn đề sẽ được thông qua#!\n [InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetCurrentDebateName] sẽ thông qua [InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetName]."
  CALL_IO_PARLIAMENT: "Gọi [InternationalOrganization.GetParliament.GetName]"
  INTERNATIONAL_ORGANIZATION_PARLIAMENT_IN_SESSION: "[InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetName] trong Phiên"
- INTERNATIONAL_ORGANIZATION_ACTIVE_PARLIAMENT_SUPPORT_POWER: "Cơ sở là lũy thừa của [special_status|e] được sửa đổi bởi những điều sau:"
+ INTERNATIONAL_ORGANIZATION_ACTIVE_PARLIAMENT_SUPPORT_POWER: "Cơ sở là lũy thừa của [special_status|e] được sửa đổi bởi những điều sau:$VAL|2G$"
  INTERNATIONAL_ORGANIZATION_PARLIAMENT_DURATION_TXT: "[InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetRemainingParliamentDuration] ngày còn lại trong [InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetParliamentLocation.GetName]"
  INTERNATIONAL_ORGANIZATION_BASE_SUPPORT_FROM_SPECIAL_STATUS: "Đây là số lượng hỗ trợ trong [parliament|e] của [international_organization|e] được cấp bởi nhóm lãnh đạo của [special_status|e]. Tùy thuộc vào [parliament_issue|e], giá trị này sẽ được thay thế bằng [special_status_power|e] kết hợp của nhóm đề xuất vấn đề đó."
  INTERNATIONAL_ORGANIZATION_LEADER_SPECIAL_STATUS_POWER_TOOLTIP: "[special_status_power|e] của [international_organization_leader_short|e] quốc gia: [InternationalOrganization.GetLeaderSpecialStatusPowerFraction|+=%2]"
@@ -248,7 +248,7 @@
  IO_LEADER_CHANGE_METHOD_VOTE_DESC: "Người đứng đầu tổ chức quốc tế được bầu chọn thông qua hệ thống bỏ phiếu."
  IO_LEADER_CHANGE_METHOD_ROTATION_DESC: "Người đứng đầu Tổ chức Quốc tế được lựa chọn theo hệ thống luân phiên."
  IO_LEADER_CHANGE_METHOD_LOTTERY_DESC: "Người đứng đầu tổ chức quốc tế được lựa chọn bằng hệ thống bốc thăm."
- IO_LEADER_CHANGE_METHOD_SCORE_DESC: "Lãnh đạo của Tổ chức Quốc tế được lựa chọn dựa trên thành viên nào có số [great_power_score|e] cao nhất."
+ IO_LEADER_CHANGE_METHOD_SCORE_DESC: "Lãnh đạo của Tổ chức Quốc tế được lựa chọn dựa trên thành viên nào có số  cao nhất."
  IO_LEADER_CHANGE_METHOD_VOTE_DESC_DATE: "$IO_LEADER_CHANGE_METHOD_VOTE_DESC$ \nLần thay đổi lãnh đạo tiếp theo vào #Y $DATE$#!"
  IO_LEADER_CHANGE_METHOD_ROTATION_DESC_DATE: "$IO_LEADER_CHANGE_METHOD_ROTATION_DESC$ \nLần thay đổi lãnh đạo tiếp theo vào #Y $DATE$#!"
  IO_LEADER_CHANGE_METHOD_LOTTERY_DESC_DATE: "$IO_LEADER_CHANGE_METHOD_LOTTERY_DESC$ \nLần thay đổi lãnh đạo tiếp theo vào #Y $DATE$#!"
@@ -261,7 +261,7 @@
  coalition_desc: "Liên minh là một nhóm [countries|e] liên kết với nhau do [antagonism|e] của họ đối với một [country|e] khác, với mục tiêu ngăn chặn bất kỳ hành động gây hấn tiềm tàng nào. Các thành viên của liên minh sẽ bảo vệ lẫn nhau nếu mục tiêu tấn công một trong số họ và có thể tuyên bố [war|e] chống lại mục tiêu."
  coalition_leader: "Lãnh đạo Liên minh"
  coalition_hint_1: "Một liên minh không thể tồn tại nếu thiếu người lãnh đạo. Nếu quốc gia lãnh đạo quyết định rời đi, liên minh sẽ tan rã ngay lập tức."
- 
+
  defensive_league: "Giải đấu phòng thủ"
  defensive_league_desc: "Liên minh phòng thủ là một nhóm [countries|e] đồng ý cùng nhau bảo vệ lẫn nhau nếu [war|e] được tuyên bố chống lại một trong số họ."
  defensive_league_hint_1: "Rời khỏi một giải đấu phòng thủ không có nghĩa là giải đấu đó bị giải tán, trừ khi số thành viên còn lại ít hơn 2 người."
@@ -379,7 +379,7 @@
  IO_VARIABLE_VALUE: "$VARIABLE|Y$ hiện đang là $AMOUNT$"
  IO_VARIABLE_TITLE: "$VARIABLE_NAME$ là $TEXT|V$."
  IO_VARIABLE_VALUE_TYPE_TITLE: "Số lượng của $VARIABLE_NAME$ là $TEXT|V$."
- IO_VARIABLE_MONTHLY_CHANGE_TITLE: "Thay đổi hàng tháng của [InternationalOrganizationTypeVariable.GetMonthlyChangeValue(InternationalOrganizationsView.GetInternationalOrganization)|+=2] do:"
+ IO_VARIABLE_MONTHLY_CHANGE_TITLE: "Thay đổi hàng tháng của  do:[MonthlySavedVariable.GetMonthlyChangeValue(InternationalOrganizationsView.GetInternationalOrganization.GetBaseClass)|+=2]"
  VARIABLE_CHANGE_FORMAT: "$KEY$: $VALUE|+=2$"
  MULTIPLIER_CHANGE_FORMAT: "$KEY$ nhân tất cả lên: $VALUE|+%2$"
  PERCENTAGE_CHANGE_FORMAT: "$KEY$: $VALUE|+2%$"
@@ -429,7 +429,7 @@
  SUBTAB_IO_MIDDLE_KINGDOM_EXPEDITION_TT_FLAVOR_TEXT: "\"Chúng tôi đã vượt qua hơn một trăm nghìn dặm không gian nước bao la, và đã nhìn thấy trên đại dương những con sóng khổng lồ như những ngọn núi cao ngút trời.\""
  VOYAGE_CARGO: "Hàng hóa vận chuyển bằng đường biển"
  GIFTS_RECEIVED: "Quà tặng đã nhận"
- TREASURE_EXPLORATION_PROGRESS: "Hiện tại, tại [GetUniqueInternationalOrganization('middle_kingdom').GetLeaderCountry.MakeScope.GetVariable('chinese_treasure_fleet_location').GetLocation.GetName]"
+ TREASURE_EXPLORATION_PROGRESS: "Hiện tại, tại [GetUniqueInternationalOrganization('middle_kingdom').GetLeaderCountry.GetExpeditionOfType('treasure_fleet_expedition').GetCurrentLocation.GetName]"
  COUNTRIES_VISITED: "Các quốc gia đã đến thăm"
  NO_CURRENT_EXPEDITION: "Hiện tại không có đoàn thám hiểm nào đang hoạt động."
  EXPEDITION_HOW_TO: "Có thể khởi động thông qua [ShowGenericActionName('start_a_treasure_voyage')] [action|e] trong bảng điều khiển $OVERVIEW$."
@@ -455,7 +455,7 @@
  IO_PAYMENT_SPECIFIC: "$PAYMENT_NAME$ Thanh toán"
  imperial_gold_contribution_desc: "Các đóng góp trong [gold|e] từ các thành viên khác nhau của [GetUniqueInternationalOrganization('hre').GetName]."
  imperial_contribution: "Đóng góp của Đế quốc"
- imperial_contribution_desc: "$imperial_gold_contribution_desc$ Vàng được chuyển trực tiếp đến [hre_emperor|e] hiện tại, hoặc đến [regency|e] trước đó nếu [regency|e] đang hoạt động. Số tiền đóng góp được yêu cầu tăng lên khi $imperial_authority$ của [hre_emperor|e] cao hơn."
+ imperial_contribution_desc: "$imperial_gold_contribution_desc$ Vàng được chuyển trực tiếp đến [hre_emperor|e] hiện tại, hoặc đến  trước đó nếu [regency|e] đang hoạt động. Số tiền đóng góp được yêu cầu tăng lên khi $imperial_authority$ của [hre_emperor|e] cao hơn."
  imperial_contribution_price: "$imperial_contribution$"
  imperial_treasury_contribution: "Đóng góp vào ngân khố hoàng gia"
  imperial_treasury_contribution_desc: "$imperial_gold_contribution_desc$ Vàng được cất giữ trong kho bạc của [GetUniqueInternationalOrganization('hre').GetNameWithNoTooltip] để sử dụng cho [country_interactions|e] Hoàng gia. Số tiền đóng góp được yêu cầu tăng lên khi $imperial_authority$ của [hre_emperor|e] cao hơn."
@@ -478,8 +478,8 @@
  CATHOLIC_CHURCH_CURIA_AND_CARDINAL: "[MemberTypeItem.GetMembersAmount] #L [Localize('game_concept_curia')]#! và [GetDataModelSize(InternationalOrganizationsView.GetInternationalOrganization.GetReligion.GetCardinals)] #L [Localize('game_concept_cardinals')]#!"
  CATHOLIC_CHURCH_CURIA_MEMBER: "[Country.GetName] nằm trong [curia|e] và có [GetDataModelSize(Country.GetCardinals)] [cardinal_s|e]"
  CURIA_BREAKDOWN_TOOLTIP: "#T [Localize('game_concept_curia')] trong [InternationalOrganization.GetNameWithNoTooltip]#!\n[InternationalOrganization.GetName] có các thành viên sau: [curia|e] \n[member|e]: [cardinals|e]"
- CURIA_BREAKDOWN_TOOLTIP_ENTRY: "@[COUNTRY.GetFlag]! [COUNTRY.GetLongName|Y]: #TOOLTIP:$BREAKDOWN_TAG$ $NUMBER|L$#!"
- CURIA_HEADER: "@[COUNTRY.GetFlag]! [COUNTRY.GetLongName|Y] chỗ ngồi của [cardinals|e]:"
+ CURIA_BREAKDOWN_TOOLTIP_ENTRY: "@! [COUNTRY.GetLongName|Y]: #TOOLTIP:$BREAKDOWN_TAG$ $NUMBER|L$#![COUNTRY.GetFlagIconWithNoTooltip]"
+ CURIA_HEADER: "@! [COUNTRY.GetLongName|Y] chỗ ngồi của [cardinals|e]:[COUNTRY.GetFlagIconWithNoTooltip]"
  CURIA_ENTRY: "[LOCATION.GetName]"
 
  #IO Parliaments
@@ -546,7 +546,7 @@
  vote_for_policy_vote_desc: "Chúng tôi sẽ bỏ phiếu tại [international_organization|e] ủng hộ việc thông qua đề xuất [policy|e]."
  vote_against_policy_vote: "Hãy bỏ phiếu chống lại chính sách này."
  vote_against_policy_vote_desc: "Chúng tôi sẽ bỏ phiếu tại [international_organization|e] chống lại việc thông qua đề xuất [policy|e]."
- 
+
  middle_kingdom: "Trung Vương quốc"
  middle_kingdom_desc: "Trung Hoa ở đây dùng để chỉ Trung Quốc, được coi là trung tâm văn hóa của vùng Viễn Đông Á từ thời cổ đại, và do đó nằm ở trung tâm - hay giữa - thế giới."
  EMPEROR_CHINA_MALE: "$chinese_emperor$"
@@ -575,7 +575,7 @@
  jihad_hint_1: "Các thành viên của một nhóm thánh chiến không thể kiện đòi hòa bình riêng cho đến khi 12 tháng trôi qua."
  religious_zeal: "Lòng nhiệt thành tôn giáo"
  religious_zeal_desc: "Thể hiện sự nhiệt huyết của những người tham gia [religious_war|e]."
- RELIGIOUS_ZEAL_DISPLAY: "$VAL|%$"
+ RELIGIOUS_ZEAL_DISPLAY: "$VAL|0$"
  NUMBER_OF_MEMBERS: "Các quốc gia đã tham gia"
  WANE_OVER_TIME: "Giảm dần theo thời gian"
  OPINION_OF_TARGET: "[opinion|e] của [SCOPE.sCountry('target').GetName]"
@@ -616,13 +616,13 @@
  high_kingship_region: "Vùng đất"
  high_kingship_region_desc: "Lãnh thổ nơi [GetInternationalOrganizationType('high_kingship').GetName] thực thi quyền lực của mình."
  high_kingship_leader_title: "Đặc quyền và nhiệm vụ của $high_king$"
- high_kingship_leader_desc: "Nhiệm vụ của [ShowSpecialStatusName('high_king')] là giữ cho các bộ lạc Celtic đoàn kết chống lại sự áp bức của ngoại quốc.\n\nChỉ có thể có một người lãnh đạo của $high_kingship$, và quyền cai trị của người đó có thể bị tranh giành. Do đó, việc nắm giữ một vị trí then chốt như vậy mang lại cả uy tín lớn và nguy hiểm thường trực."
+ high_kingship_leader_desc: "Nhiệm vụ của [ShowSpecialStatusName('high_king')] là giữ cho các bộ lạc Celtic đoàn kết chống lại sự áp bức của ngoại quốc.\n\nChỉ có thể có một người lãnh đạo của $high_kingship$, và quyền cai trị của người đó có thể bị tranh giành. Do đó, việc nắm giữ một vị trí then chốt như vậy mang lại cả uy tín lớn và nguy hiểm thường trực.[ShowSpecialStatusName('high_king')][ShowGenericActionName('reclaim_high_kingship_land')][region|e][ShowCasusBelliName('cb_high_kingship_overthrow')]\n\n\n\n"
  high_kingship_hint_1: "Vương quyền tối cao được gắn kết bởi lời thề trung thành giữa các Tiarna và Rí, một lời thề không thể bị phá vỡ trên đất Ireland."
  high_kingship_land_ownership: "$high_kingship$ Đất"
  high_kingship_land_ownership_desc: "[region|e] gắn liền một cách tự nhiên với Vương quyền tối cao."
  high_kingship_leadership: "Vương quyền tối cao"
  high_kingship_leadership_desc: "Vương quyền tối cao."
- OVER_HALF_OF_VOTES: "Một người [candidate|e] có ít nhất 50% phiếu bầu."
+ OVER_HALF_OF_VOTES: "Một người [candidate|e] có ít nhất 50% phiếu bầu.#W#!"
  HRE_ELECTORS_DEADLOCK: "[electors|e] hoặc không tồn tại hoặc đang trong tình trạng bế tắc bỏ phiếu."
  HIGH_KINGSHIP_REGION_FORMAT: ""
  HIGH_KINGSHIP_NAME: "Vương quyền tối cao của [ROOT.GetVariable('high_kingship_region').GetRegion.GetNameWithNoTooltip]"
@@ -643,7 +643,7 @@
  HAS_LIMITED_DIPLOMACY_IF: "Thành viên là [diplomatically_limited|e] nếu"
  CAN_VOTE_IN_PARLIAMENT_IF: "Các thành viên có thể bỏ phiếu trong [parliament|e] nếu"
  MIN_YEARS_BEFORE_ANNEXATION: "Số năm tối thiểu trong [international_organization|e] trước khi [annexation|e] được phép: $AMOUNT|0Y$"
- 
+
  lordship_of_ireland: "Lãnh địa Ireland"
  lordship_of_ireland_desc: "Chế độ cai trị của Anh đối với Ireland đang trong tình trạng bất ổn. Kể từ cuộc chinh phục ban đầu vào khoảng năm 1170, quyền kiểm soát trực tiếp của Hoàng gia đã bị thu hẹp lại thành một bộ máy hành chính nhỏ xung quanh Dublin. Nó dựa vào một viên Phó Thống đốc trung thành và hiện chỉ thực hiện quyền kiểm soát trên danh nghĩa đối với các chư hầu ngày càng xa cách. Hậu duệ của những nhà thám hiểm chinh phục – mặc dù được tưởng thưởng hậu hĩnh bằng các tước hiệu bá tước và nam tước – đang ngày càng giống với các thủ lĩnh người Gaelic tiền nhiệm của họ cả về ngôn ngữ và văn hóa, trong khi những người khác đã hoàn toàn thoát khỏi sự kiểm soát của Anh."
  lordship_of_ireland_lord_title: "Đặc quyền và nhiệm vụ của $lord$"
@@ -680,7 +680,7 @@
  LORDSHIP_OF_IRELAND_ASCENDANCY_DISPLAY: "$VAL$"
  ascendancy: "Sự thống trị"
  ascendancy_desc: "Mức độ thẩm quyền của [GetInternationalOrganizationType('lordship_of_ireland').GetName]."
- 
+
  autocephalous_patriarchate: "Tòa Thượng phụ Tự trị"
  AUTOCEPHALOUS_PATRIARCHATE_SEAT_NAME: "Tòa Thượng phụ Tự trị của [ROOT.GetVariable('seat').GetLocation.GetNameWithNoTooltip]"
  autocephalous_patriarchate_desc: "Có nghĩa là #italic tự đứng đầu#!, một $autocephalous_patriarchate$ là một giám mục đô thị trong các giáo phái Kitô giáo phương Đông, hoạt động độc lập và không phụ thuộc hoặc chịu trách nhiệm trước bất kỳ cơ quan quyền lực nào khác trong hệ thống cấp bậc của Giáo hội. Các tòa thượng phụ khác nhau sau đó có các hội đồng giám mục riêng để quyết định bất cứ điều gì ảnh hưởng đến quyền tài phán tôn giáo của họ."
@@ -868,10 +868,10 @@
  unification_law_desc: "Văn bản này nêu rõ liệu các bộ lạc trong Liên minh có thể hành động độc lập hay bị buộc phải phục tùng chính quyền trung ương."
  bid_for_unification: "Nỗ lực thống nhất"
  bid_for_unification_desc: "Đã đến lúc thống nhất các bộ lạc phân tán của chúng ta dưới một chính quyền trung ương! Bằng cách áp dụng một khuôn khổ xã hội tinh vi hơn, chúng ta có thể nỗ lực thống nhất tất cả các bộ lạc dưới Liên minh của chúng ta."
- will_ask_members_to_submit_tt: "Tất cả các thành viên thuộc Liên minh #Y của chúng tôi#! sẽ bị buộc phải lựa chọn phục tùng với tư cách là chư hầu của chúng tôi, hoặc bị chinh phục bằng vũ lực."
+ will_ask_members_to_submit_tt: "Tất cả các thành viên thuộc Liên minh #Y của chúng tôi#! sẽ bị buộc phải lựa chọn phục tùng với tư cách là chư hầu của chúng tôi, hoặc bị chinh phục bằng vũ lực.[opinion|e]"
  delegated_authority: "Quyền hạn được ủy quyền"
  delegated_authority_desc: "Mỗi bộ lạc địa phương trong liên minh đều có quyền tự chủ riêng, có thể đưa ra quyết định và hoạt động độc lập."
- 
+
  tatar_yoke: "Ách Tatar"
  tatar_yoke_desc: "Ách Tatar đề cập đến nhiều tiểu quốc của [ShowSubContinentName('eastern_europe')] chịu sự cai trị của người Tatar do cuộc xâm lược của họ vào thế kỷ 13. Người cai trị nổi bật nhất được phong tước hiệu Đại Hoàng tử và có nhiệm vụ thu cống nạp từ các chư hầu khác thay mặt cho Kim Trại $rank_kingdom_horde_ruler_suffix_male$."
  TATAR_YOKE_LEADER_MALE: "Chúa tể Tatar"
@@ -881,7 +881,7 @@
  tatar_yoke_leader_payments: "Thanh toán Tatar"
  tatar_yoke_leader_payments_desc: "Việc thanh toán vàng và nhân lực, được giao cho [GetInternationalOrganization('tatar_yoke').GetLeaderTitle] từ [ShowSpecialStatusName('tatar_tax_collector')]."
  TATAR_YOKE_TAX_COLLECTOR_TITLE: "Đặc quyền và nhiệm vụ của $tatar_tax_collector$"
- TATAR_YOKE_TAX_COLLECTOR_DESC: "Nhiệm vụ của [ShowSpecialStatusName('tatar_tax_collector')] là thu thuế thay mặt cho [ShowSpecialStatusName('tatar_overlord')].\n\n Đổi lại, lãnh thổ của [ShowSpecialStatusNameWithNoTooltip('tatar_tax_collector')] phải chịu đựng đáng kể #Y $migration$#! từ các thành viên khác của Liên minh, những người tìm kiếm sự bảo vệ khỏi các cuộc tấn công [ShowCultureGroupName('mongolian_group')|l]."
+ TATAR_YOKE_TAX_COLLECTOR_DESC: "Nhiệm vụ của [ShowSpecialStatusName('tatar_tax_collector')] là thu thuế thay mặt cho [ShowSpecialStatusName('tatar_overlord')].\n\n Đổi lại, lãnh thổ của [ShowSpecialStatusNameWithNoTooltip('tatar_tax_collector')] phải chịu đựng đáng kể #Y $migration$#! từ các thành viên khác của Liên minh, những người tìm kiếm sự bảo vệ khỏi các cuộc tấn công .[ShowCultureGroupName('mongolian_group')]"
  TATAR_YOKE_HINT_1: "Ách Tatar là tàn dư từ thời trung cổ, củng cố sự cai trị của Mông Cổ đối với các tiểu quốc Đông Âu.\n\nNó không thể được gia nhập.\n\n#T Hành động được đề xuất cho các vai trò khác nhau của Ách#!\n@arrow_bonus_tier_3!Người [ShowSpecialStatusName('tatar_overlord')] nên kiểm soát những người khác, ngăn họ trở nên quá mạnh.\n@arrow_bonus_tier_3!Người [ShowSpecialStatusName('tatar_tax_collector')] có thể tận dụng vị trí của mình để tích lũy của cải và quyền lực, rời đi ở vị trí thuận lợi để lật đổ người [ShowSpecialStatusNameWithNoTooltip('tatar_overlord')].\n@arrow_bonus_tier_3!Một thành viên bình thường khao khát giành lấy vai trò của người [ShowSpecialStatusName('tatar_tax_collector')] hoặc tự mình phá vỡ Ách."
 
 
@@ -909,11 +909,11 @@
  marriage_union_desc: "Một [union|e] đặc biệt được tạo ra thông qua một [royal_marriage|e]. Không giống như một [GetInternationalOrganizationType('union').GetName], $marriage_union$ không thể được tập trung hóa và giống với một [GetInternationalOrganizationType('defensive_league').GetName] hơn."
  marriage_union_disband_tt: "[royal_marriage|e] đã bị hỏng"
  union_recent_policy_change_cd: "Chính sách công đoàn mới đây đã thay đổi."
- union_annexation_rule_tt: "Một [subject|e] [ShowSpecialStatusName('senior_partner')] không phải là [subject|e] đã được thiết lập và [policy|e] thích hợp trong [ShowLawName('union_unification_of_crowns_law')] đã được ban hành"
+ union_annexation_rule_tt: "Một  [ShowSpecialStatusName('senior_partner')] không phải là [subject|e] đã được thiết lập và [policy|e] thích hợp trong [ShowLawName('union_unification_of_crowns_law')] đã được ban hành"
  marriage_union_tooltip_title: "[GetInternationalOrganizationType('marriage_union').GetNameWithNoTooltip]"
  union_integration_level_tooltip: "[union_integration_level|e]: [InternationalOrganizationsView.GetInternationalOrganization.GetModifierValueString('union_integration_level')]"
  marriage_union_mechanic_tooltip: "[GetInternationalOrganizationType('marriage_union').GetName] là một [GetInternationalOrganizationType('union').GetName] phi tập trung, rất giống với [GetInternationalOrganizationType('defensive_league').GetName], vì mỗi [member|e] sẽ bảo vệ lẫn nhau chống lại những kẻ tấn công nước ngoài. Để tạo ra một liên minh, ít nhất hai quốc gia phải có cùng [heir|e] lên ngôi."
- union_mechanic_tooltip: "Các thành viên rời khỏi [union|e] khi họ không còn có cùng [ruler|e] hoặc [heir|e] trong trường hợp [regency|e]. Để củng cố công đoàn, mỗi [member|e] phải có cùng [union_integration_level_short|e] với [ShowSpecialStatusName('senior_partner')]. Các thành viên có cấp bậc thấp hơn phải được thực thi hội nhập thông qua [parliament|e]. \n\n[ShowSpecialStatusNamePlural('junior_partner')] có thể sử dụng [ShowCountryInteractionName('take_over_seniority')] [country_interaction|e] khi họ có #Y 125 %#! hoặc nhiều hơn [great_power_score|e] so với $senior_partner$ hiện tại. \n\n Trụ sở hiện tại của công đoàn nằm ở [InternationalOrganizationsView.GetInternationalOrganization.GetLeaderScopeObjectAtIndex('(int32)0').GetCharacter.GetCourtCountry.GetCapital.GetName] tại [InternationalOrganizationsView.GetInternationalOrganization.GetLeaderScopeObjectAtIndex('(int32)0').GetCharacter.GetCourtCountry.GetName]."
+ union_mechanic_tooltip: "Các thành viên rời khỏi [union|e] khi họ không còn có cùng [ruler|e] hoặc [heir|e] trong trường hợp [regency|e]. Để củng cố công đoàn, mỗi [member|e] phải có cùng [union_integration_level_short|e] với [ShowSpecialStatusName('senior_partner')]. Các thành viên có cấp bậc thấp hơn phải được thực thi hội nhập thông qua [parliament|e]. \n\n[ShowSpecialStatusNamePlural('junior_partner')] có thể sử dụng [ShowCountryInteractionName('take_over_seniority')] [country_interaction|e] khi họ có #Y 125 %#! hoặc nhiều hơn  so với $senior_partner$ hiện tại. \n\n Trụ sở hiện tại của công đoàn nằm ở  tại .[economical_base|e][SelectLocalization(InternationalOrganizationsView.HasSpecialStatusCountry('senior_partner'), 'union_current_seat', 'union_current_seat_unknown')]"
  union_member_integration_level_tooltip: "[union_integration_level_short]: [Country.MakeScope.GetVariable('integrated_in_union').GetValue|YV0]"
  INTEGRATED_UNION_TT: "Thống nhất [GetInternationalOrganizationType('union').GetName]"
  HABSBURG_UNION_NAME: "Liên minh Habsburg"
@@ -979,7 +979,7 @@
  swiss_election_specific_desc: "$swiss_election_desc$"
  vote_in_swiss_election: "Hãy bình chọn cho $swiss_election$"
  vote_in_swiss_election_desc: "Hãy quyết định xem ai trong chúng ta sẽ trở thành [international_organization_leader_short|e] mới của [GetUniqueInternationalOrganization('swiss_confederation').GetName]."
- 
+
  #independence, yeah
  independence_movement: "Phong trào độc lập"
  independence_movement_desc: "Đã đến lúc rũ bỏ xiềng xích của [overlords|e] và đấu tranh cho tự do! Các phong trào độc lập có thể bắt đầu bất cứ lúc nào, nhưng có nhiều khả năng xảy ra hơn nếu [subject|e] không hài lòng với cuộc sống dưới sự lãnh đạo của người đứng đầu hiện tại. Một phong trào độc lập có thể nhanh chóng thu hút được người ủng hộ nếu chúng ta không được lòng dân."

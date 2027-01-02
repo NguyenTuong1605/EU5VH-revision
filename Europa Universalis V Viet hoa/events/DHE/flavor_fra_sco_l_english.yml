@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_fra_sco.101.title: "Vua lưu vong [GetCountry('SCO').GetAdjectiveWithNoTooltip]"
  flavor_fra_sco.101.entry: "Vua lưu vong $SCO_ADJ$"
  flavor_fra_sco.101.desc: "Kể từ Trận chiến Halidon Hill năm 1333, [GetCharacter('sco_david_ii').GetName] và các cố vấn thân cận nhất của ông đã sống lưu vong ở [GetCountry('FRA').GetName] dưới sự bảo hộ của [GetCharacter('fra_philip_vi_valois').GetName]. Trong những năm kể từ khi [GetCharacter('sco_david_ii').GetShortNameWithNoTooltip] bị lưu đày, kẻ mạo danh [GetCharacter('sco_edward_balliol').GetName], được [GetCountry('ENG').GetName] hậu thuẫn, đã chiến đấu chống lại các lực lượng trung thành với [GetCharacter('sco_david_ii').GetShortNameWithNoTooltip] ở [GetCountry('SCO').GetName] nhằm mục đích giành lấy ngai vàng $scottish_group$ cho mình. \n\nKể từ khi ký kết Liên minh Cổ xưa năm 1295, [GetCountry('SCO').GetNameWithNoTooltip] và [GetCountry('FRA').GetNameWithNoTooltip] đã duy trì mối quan hệ thân thiết. Nếu [GetCountry('SBL').GetNameWithNoTooltip] thành công ở [GetCountry('SCO').GetNameWithNoTooltip], chắc chắn Vương quốc sẽ lại một lần nữa chịu ảnh hưởng của [GetCountry('ENG').GetAdjectiveWithNoTooltip]. Nếu phe phái trung thành với [GetCharacter('sco_david_ii').GetShortNameWithNoTooltip] muốn thành công, họ sẽ cần sự hậu thuẫn của triều đình [GetCountry('FRA').GetAdjectiveWithNoTooltip]."
@@ -85,4 +85,3 @@
  fra_three_french_advisors_for_david_tt: "Nhà nước sẽ cung cấp ba cố vấn được đào tạo bài bản [GetCountry('FRA').GetAdjectiveWithNoTooltip] để tham gia [david_ii_bruce.GetNameWithNoTooltip] tại tòa án ở [GetCountry('SCO').GetNameWithNoTooltip]"
  sco_fra_court_education_of_david_II_tt: "Tòa án [GetCountry('FRA').GetAdjectiveWithNoTooltip] sẽ cung cấp cho [david_ii_bruce.GetNameWithNoTooltip] một nền giáo dục vững mạnh!"
  sco_will_be_angry_for_using_david_tt: "Nếu Balliol từ chối, Tòa án [GetCountry('SCO').GetAdjectiveWithNoTooltip] sẽ rất tức giận vì chúng tôi đã cố gắng sử dụng nhà vua của họ như một công cụ mặc cả."
- 

@@ -1,11 +1,11 @@
-﻿l_english: 
+﻿l_english:
  subject_interaction_events.1.title: "Kẻ giả mạo trỗi dậy"
  subject_interaction_events.1.desc: "Vị vua tiền nhiệm của [ROOT.GetCountry.GetName] có [target_previous_ruler.GetHerHis] người ủng hộ, và nhiều người trong số họ tin rằng họ có quyền претен на ngai vàng của [ROOT.GetCountry.GetName] hơn [target_ruler.GetName]. Họ đã tập hợp được một lực lượng khá lớn và đang tiến về [ROOT.GetCountry.GetCapital.GetName], với ý định đưa người cai trị 'thực sự' lên ngai vàng."
  subject_interaction_events.1.a: "Hãy yêu cầu sự giúp đỡ từ The [ROOT.GetCountry.GetDiplomacy.GetOverlord.GetLongNameWithNoTooltip]."
  subject_interaction_events.ask_overlord_for_help: "Chúng ta sẽ cử một sứ giả đến gặp lãnh chúa để cầu xin sự giúp đỡ!"
  subject_interaction_events.1.b: "Chúng ta tự giải quyết thôi."
 
- subject_interaction_events.2.title: "[subject_in_need.GetName] yêu cầu giúp đỡ"
+ subject_interaction_events.2.title: " yêu cầu giúp đỡ[subject_in_need.GetNameWithNoTooltip]"
  subject_interaction_events.2.desc: "Một đội quân nổi dậy do một kẻ tiếm quyền dẫn đầu đang tiến về thủ đô [subject_in_need.GetCapital.GetName] của [subject_in_need.GetName]! Các thành viên gia đình của vị vua bị phế truất của [subject_in_need.GetName] đã tập hợp được một lực lượng khá lớn và hiện đang cố gắng lật đổ [subject_in_need.GetGovernment.GetFullRulerName]."
  subject_interaction_events.2.a: "Hãy gửi cho họ vàng và binh lính."
  opinion_sent_help: "Đã gửi trợ giúp"
@@ -44,7 +44,7 @@
  opinion_purged_manpower: "Thanh trừng những binh lính hữu dụng nhưng thiếu kỷ luật."
  subject_interaction_events.9.b: "Hãy cố gắng dạy cho chúng cư xử đúng mực."
 
- subject_interaction_events.10.title: "Những người lính gây rối trong [subject_target.GetName]"
+ subject_interaction_events.10.title: "Những người lính gây rối trong [subject_target.GetNameWithNoTooltip]"
  subject_interaction_events.10.desc: "Luôn có rắc rối khi những người đến từ các nền văn hóa khác nhau, với ngôn ngữ, truyền thống và đôi khi cả tôn giáo khác nhau cùng nhau làm việc và phải hợp tác với nhau, ngay cả khi có rất nhiều điểm khác biệt. Lực lượng lao động mà chúng tôi gửi đến [subject_target.GetName] đã gây ra nhiều rắc rối hơn mức [subject_target.GetGovernment.GetFullRulerName] sẵn sàng giải quyết, vì vậy một số người đã được gửi trả lại cho chúng tôi."
  subject_interaction_events.10.a: "Người của chúng ta có thể nhận lệnh, nhưng họ đã không cố gắng hết sức!"
 
@@ -55,7 +55,7 @@
  subject_interaction_events.14.b: "Không đáng để mạo hiểm chọc giận lãnh chúa của chúng ta vì chuyện này."
 
  subject_interaction_events.15.title: "Những kẻ buôn lậu của chư hầu chúng ta"
- subject_interaction_events.15.desc: "Các lệnh cấm vận của chúng ta đối với các đối thủ không hiệu quả như chúng ta mong đợi, và một lý do có thể là một trong những chư hầu của chúng ta vẫn đang giao dịch với họ! Họ đang buôn lậu hàng hóa qua lại và do đó can thiệp vào mục tiêu của chúng ta và khiến chúng ta trông yếu thế. Việc buôn lậu rất nhỏ, nhưng có thể gây thiệt hại rất lớn cho chúng ta. Mặt khác, các lợi ích kinh doanh mạnh mẽ sẽ sẵn lòng trả tiền để bỏ qua việc buôn lậu."
+ subject_interaction_events.15.desc: "Các lệnh cấm vận của chúng ta đối với các đối thủ không hiệu quả như chúng ta mong đợi, và một lý do có thể là một trong những chư hầu của chúng ta vẫn đang giao dịch với họ! Họ đang buôn lậu hàng hóa qua lại và do đó can thiệp vào mục tiêu của chúng ta và khiến chúng ta trông yếu thế. Việc buôn lậu rất nhỏ, nhưng có thể gây thiệt hại rất lớn cho chúng ta. Mặt khác, các lợi ích kinh doanh mạnh mẽ sẽ sẵn lòng trả tiền để bỏ qua việc buôn lậu.\n"
  subject_interaction_events.15.a: "Hãy buộc chúng ngừng buôn lậu ngay lập tức!"
  opinion_smuggling_hindered: "Bị ngăn chặn buôn lậu"
  subject_interaction_events.15.b: "Họ có thể tiếp tục nỗ lực nhỏ này."

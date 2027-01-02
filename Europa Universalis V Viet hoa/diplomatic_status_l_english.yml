@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  diplomatic_status_casus_belli_creation_name: "Tạo lập Casus Belli"
  diplomatic_status_casus_belli_creation_tooltip: "#T Tạo Casus Belli#!\nQuốc gia này đang bận rộn tạo ra một [casus_belli|e] về những [countries|e]."
  diplomatic_status_getting_economic_support_name: "Nhận được hỗ trợ kinh tế"
@@ -28,9 +28,9 @@
  diplomatic_status_enemies_name: "Kẻ thù"
  diplomatic_status_enemies_tooltip: "#T Kẻ thù#!\nQuốc gia này đang bị những kẻ [countries|e] này coi là một [rival|e]."
  diplomatic_status_rivals_name: "Đối thủ"
- diplomatic_status_rivals_tooltip: "#T Đối thủ#!\nQuốc gia này coi [rival|e] những [countries|e] này là [rival|e]."
+ diplomatic_status_rivals_tooltip: "#T Đối thủ#!\nQuốc gia này coi  những [countries|e] này là [rival|e]."
  diplomatic_status_historical_enemies_name: "Kẻ thù lịch sử"
- diplomatic_status_historical_enemies_tooltip: "#TKẻ thù lịch sử#!\nQuốc gia này đang bị những kẻ thù lịch sử lâu dài [rival|e] này [countries|e] coi là kẻ thù lịch sử [rival|e]."
+ diplomatic_status_historical_enemies_tooltip: "ẻ thù lịch sử#!\nQuốc gia này đang bị những kẻ thù lịch sử lâu dài  này [countries|e] coi là kẻ thù lịch sử [rival|e].#T"
  diplomatic_status_historical_rivals_name: "Đối thủ lịch sử"
  diplomatic_status_historical_rivals_tooltip: "#T Đối thủ lịch sử#!\nQuốc gia này coi những [countries|e] này là đối thủ lịch sử lâu dài [rivals|e]."
  diplomatic_status_war_name: "Chiến tranh"
@@ -82,7 +82,7 @@
  diplomatic_status_rebels_being_supported_tooltip: "#T Phe nổi dậy ủng hộ#!\nĐiều này [country|e] có [rebels|e] bên trong được hỗ trợ bởi [countries|e] sau đây."
  diplomatic_status_has_food_access_name: "Tiếp cận nguồn thực phẩm"
  diplomatic_status_has_food_access_tooltip: "#T Tiếp cận thực phẩm#!\nQuốc gia này có [food_access|e] những [countries|e] này!"
- 
+
 
  #
  #############################################################################################################
@@ -114,7 +114,7 @@
  annex_list_who_tt: "$WHO$ đang sáp nhập $LIST$ vào quốc gia của họ. Khi việc này hoàn tất, $LIST$ sẽ không còn tồn tại như một [country|e] nữa, mà là một phần bị sáp nhập hoàn toàn của $WHO$."
  annex_target_list_who_tt: "$WHO$ đang sáp nhập $LIST$ vào quốc gia của họ. Khi việc này hoàn tất, $LIST$ sẽ không còn tồn tại như một [country|e] nữa, mà là một phần bị sáp nhập hoàn toàn của $WHO$."
  BEING_ANNEXED_LOYAL: "\nVì $SUBJECT$ không phải là [disloyal_subject|e], nên chúng sẽ tiến bộ mỗi tháng."
- BEING_ANNEXED_DISLOYAL: "Tuy nhiên, chừng nào chúng vẫn còn là [3], chúng sẽ không tiến bộ."
+ BEING_ANNEXED_DISLOYAL: "Tuy nhiên, chừng nào chúng vẫn còn là , chúng sẽ không tiến bộ.[disloyal_subject|e]$SUBJECT$\n"
  ANNEX_PROGRESSING: "Với tốc độ hiện tại, việc sáp nhập sẽ được hoàn thành vào $DATE|Y$."
  ANNEX_STALLED: "Hiện tại, quá trình sáp nhập đang bị đình trệ."
  building_spy_network_list_who_tt: "Đang xây dựng [spy_network|E] ở $WHO$. Hiện tại, ở mức $CURR|2Y$ và tăng thêm $VAL|+=2$ mỗi tháng, do:\n$WHY$"
@@ -235,4 +235,4 @@
  diplomatic_status_receiving_military_sponsorship_tooltip: "#T $diplomatic_status_receiving_military_sponsorship_name$ #!\nLệnh quân sự này được tài trợ bởi các quốc gia sau đây."
  giving_military_sponsorship_list_who_tt: "$WHO$ đang tài trợ cho $LIST$."
  receiving_military_sponsorship_list_who_tt: "$WHO$ được tài trợ bởi $LIST$."
- 
+

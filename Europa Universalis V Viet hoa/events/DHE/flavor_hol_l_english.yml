@@ -1,11 +1,11 @@
-﻿l_english: 
+﻿l_english:
  flavor_hol.1.title: "[target_location.GetNameWithNoTooltip] Đại học"
  flavor_hol.1.entry: "Đại học Leiden"
  flavor_hol.1.desc: "Việc giáo dục người dân [ROOT.GetCountry.GetCulture.GetName] là mối quan tâm lớn của nhà nước. Bộ máy chính phủ luôn cần những cá nhân có kiến thức rộng để phục vụ nhà nước với tư cách là nhà quản lý và thống đốc. Để nâng cao trình độ học vấn và năng lực của các nhà quản lý tiềm năng mới, các cố vấn của [target_character.GetName] đề xuất xây dựng một trường đại học ở [target_location.GetName]."
  flavor_hol.1.historical_info: "William, Hoàng tử xứ Orange, người lãnh đạo cuộc Khởi nghĩa Hà Lan trong Chiến tranh Tám mươi năm, đã thành lập Đại học Leiden vào năm 1575 vì nền Cộng hòa Hà Lan mới thành lập chưa có bất kỳ trường đại học nào. Tây Ban Nha kiểm soát phía nam Leuven, nơi có trường đại học duy nhất ở Hà Lan. Hoàng tử William quyết định thành lập trường đại học đầu tiên của Hà Lan tại Leiden để giáo dục công dân về mục đích tôn giáo và cung cấp cho đất nước và chính phủ những người có học thức trong các lĩnh vực khác. Nghiên cứu học thuật đã trở nên quan trọng khi thời kỳ phục hưng khoa học bắt đầu và Leiden được chọn như một phần thưởng cho sự phòng thủ anh hùng của Leiden chống lại các cuộc tấn công của Tây Ban Nha vào năm trước đó. Philip II của Tây Ban Nha xuất hiện trên giấy chứng nhận thành lập chính thức, vì ông vẫn là bá tước hợp pháp của Hà Lan mặc dù ông cấm bất kỳ thần dân nào học tập tại Leiden."
  flavor_hol.1.a: "Hãy tài trợ cho trường đại học."
  flavor_hol.1.b: "Việc đó không đáng."
- 
+
  flavor_hol.2.title: "Thượng hội đồng [target_location.GetNameWithNoTooltip]"
  flavor_hol.2.entry: "Thượng hội đồng Dordrecht"
  flavor_hol.2.desc: "[ShowReligiousAspectName('arminianism')], một phong trào trong [ShowReligionName('calvinist')] do [loc_jacobus_arminius.GetName] sáng lập với quan điểm đa nguyên và nhân đạo, ngày càng trở nên phổ biến hơn trong số các tín đồ của [ROOT.GetCountry.GetName]. Điều này đã dẫn đến sự ra đời của một phong trào phản đối dưới hình thức [ShowReligiousAspectName('gomarism')], do [loc_franciscus_gomarus.GetName] sáng lập, nhằm bảo vệ các lý tưởng và quan điểm của [ShowReligionNameWithNoTooltip('calvinist')]. Để ngăn chặn cuộc tranh cãi gay gắt trước khi nó leo thang hơn nữa, một Thượng hội đồng Quốc gia ở [target_location.GetName] đã được tổ chức để giải quyết dứt điểm xung đột tôn giáo này."
@@ -15,14 +15,14 @@
  flavor_hol.2.b: "Từ chối [ShowReligiousAspectNameWithNoTooltip('gomarism')]."
  flavor_hol.2.b.tt: "Thay thế [ShowReligiousAspectName('arminianism')] bằng [ShowReligiousAspectName('instituionalized_arminianism')].\n[ShowReligiousAspectName('gomarism')] sẽ không thể truy cập được đối với chúng tôi."
  flavor_hol.2.c: "Việc này không liên quan gì đến chúng ta."
- 
+
  flavor_hol.3.title: "Statenvertaling"
  flavor_hol.3.entry: "$flavor_hol.3.title$"
  flavor_hol.3.desc: "[ROOT.GetCountry.GetReligion.GetName] là tôn giáo thống nhất của [ROOT.GetCountry.GetLongName]. Tuy nhiên, ngôn ngữ của văn bản thiêng liêng, khi được dịch sang [ROOT.GetCountry.GetCulture.GetLanguage.GetName], không truyền tải được ý nghĩa thực sự của từ ngữ. Đó là bản phiên âm từ [ShowLanguageName('latin_language')] sang [ShowLanguageName('german_language')] rồi được điều chỉnh cho phù hợp với [ROOT.GetCountry.GetCulture.GetLanguage.GetNameWithNoTooltip]. Việc thành lập Statenbijbel - #italic Kinh Thánh Quốc Gia #! - sẽ đảm bảo bản dịch chính xác văn bản theo ý muốn của Chúa."
  flavor_hol.3.historical_info: "Công đồng Dort năm 1618-1619 cho rằng cần thiết phải dịch Kinh Thánh sang tiếng Hà Lan vì các bản Kinh Thánh tiếng Hà Lan hiện có chỉ là bản dịch của các bản dịch khác. Bản dịch mới, Statenbijbel, được dựa trên ngôn ngữ gốc theo mô phỏng Kinh Thánh Vua James năm 1611. Bản in đầu tiên phải đợi đến năm 1637 mới được xuất bản, nhưng tác động của nó đến bản sắc văn hóa và sự thống nhất của Hà Lan đã tạo nên nền tảng cho tiếng Hà Lan chuẩn hóa ngày nay."
  flavor_hol.3.a: "Hãy quyên góp cho Statenbijbel."
  flavor_hol.3.b: "Chúng ta không đủ khả năng chi trả."
- 
+
  flavor_hol.4.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hol.4.entry: "Simon Stevin, nhà toán học"
  flavor_hol.4.desc: "Một nhà toán học và nhà khoa học đến từ [ShowLocationName('bruges')], [target_character.GetName] đã đi đến nhiều nơi để mở rộng kiến thức trước khi quyết định định cư tại [ShowLocationName('the_hague')]. Ông ấy đã đề nghị giúp đỡ chúng tôi với tư cách là cố vấn hoặc nhà khoa học."
@@ -30,21 +30,21 @@
  flavor_hol.4.a: "Kiến thức của ông ấy sẽ có giá trị khoa học to lớn."
  flavor_hol.4.b: "Trí tuệ của ông ấy sẽ đóng góp to lớn cho nhà nước."
  flavor_hol.4.b.tt: "[target_character.GetName] trở nên khả dụng cho [cabinet|e]"
- 
+
  flavor_hol.5.title: "Wilhelmus"
  flavor_hol.5.entry: "$flavor_hol.5.title$"
  flavor_hol.5.desc: "Quốc ca là biểu tượng cho tinh thần của một quốc gia và người dân. Trong khi nhiều quốc gia khác đã có quốc ca từ trước, [ROOT.GetCountry.GetName] vẫn chưa có. Thúc đẩy việc sáng tác một bài quốc ca không chỉ nâng cao uy tín quốc tế của chúng ta mà còn mang lại cho người dân [ROOT.GetCountry.GetCulture.GetName] niềm tự hào và sự đoàn kết."
  flavor_hol.5.historical_info: "Bài quốc ca #italic Wilhelmus#! hay #italic Wilhelmus van Nassouwe#! rất phổ biến trong dân chúng Hà Lan và vào năm 1932, nó được công nhận là quốc ca chính thức của Hà Lan. Willem van Oranje hay William xứ Orange là nhân vật chính trong bài quốc ca, kể về cuộc đời ông và lý do ông chiến đấu chống lại vua Tây Ban Nha, được viết theo ngôi thứ nhất. Đối với một bài quốc ca, lời và giai điệu của bài hát lại rất thanh bình."
  flavor_hol.5.a: "Hãy cấp kinh phí cho quốc ca."
  flavor_hol.5.b: "Chúng ta không đủ khả năng chi trả."
- 
+
  flavor_hol.6.title: "Cơn sốt hoa tulip"
  flavor_hol.6.entry: "$flavor_hol.6.title$"
  flavor_hol.6.desc: "Khi [target_country.GetName] mở rộng và kết nối [ShowSubContinentName('middle_east')] với [ShowContinentName('europe')], hoa tulip đã tìm đường từ [ShowLocationName('constantinople')] vào tay các thương nhân [ROOT.GetCountry.GetAdjective]. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã trở nên rất yêu thích loài hoa này không chỉ vì vẻ đẹp mà còn vì giá trị của nó. Sau đó, nhiều thương nhân bắt đầu mua bán và đầu cơ về giá trị của loài hoa này. Tuy nhiên, bàn tay vô hình của thị trường đã nhanh chóng chấm dứt điều đó khi giá hoa tulip sụp đổ - và cùng với đó là sự ổn định tài chính của nhiều thành viên trong [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
  flavor_hol.6.historical_info: "Hoa tulip được du nhập vào châu Âu vào những năm 1550 từ Đế quốc Ottoman. Chúng nhanh chóng trở nên phổ biến trong giới thương gia giàu có ở Hà Lan như một mặt hàng xa xỉ. Thị trường phát triển mạnh, và vào năm 1634, khi nhu cầu tăng cao ở Pháp, các nhà đầu cơ đã tham gia thị trường. Năm 1636, một thị trường tương lai được thành lập, và trong suốt mùa thu và mùa đông, giá cả tăng vọt cho đến khi sụp đổ vào tháng 2 năm 1637. Kết quả là nhiều người phá sản và nền kinh tế rơi vào thảm họa."
  flavor_hol.6.a: "Các bạn chỉ có thể tự trách mình thôi!"
  flavor_hol.6.b: "Nhà nước có thể giảm thiểu thiệt hại."
- 
+
  flavor_hol.7.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hol.7.entry: "Louis Elzevir, Nhà xuất bản"
  flavor_hol.7.desc: "[target_character.GetName], một [target_character.GetWomanMan] tài năng trong lĩnh vực sáng tác sách đã tìm đến [ShowLocationName('amsterdam')] để thành lập [ShowBuildingTypeName('printing_press_shop')]."
@@ -104,7 +104,7 @@
  flavor_hol.14.historical_info: "Nhà địa lý, toán học và nhà bản đồ học người Flemish. Ông học tại Louvain, nơi ông thành lập một cơ sở địa lý (năm 1534). Từ năm 1537 đến năm 1540, ông đã khảo sát và lập bản đồ vùng Flanders. Năm 1538, ông đã tạo ra bản đồ thế giới đầu tiên của mình (dựa trên bản đồ của Ptolemy)."
  flavor_hol.14.a: "Các bản đồ của ông ấy sẽ rất hữu ích cho quân đội."
  flavor_hol.14.b: "Hãy để anh ấy tiếp tục cải tiến bản đồ."
- 
+
  flavor_hol.15.title: "[ShowReligionNameWithNoTooltip('calvinist')] trong [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_hol.15.entry: "Người theo chủ nghĩa Calvin trong $HOL$"
  flavor_hol.15.desc: "Trong nhiều năm, quốc gia chúng ta đã tranh luận giữa một quan điểm bảo thủ hơn [ShowReligionName('calvinist')] hoặc một quan điểm cởi mở hơn, cố gắng dung hòa các tín ngưỡng đa dạng đang hiện diện trong đất nước chúng ta.\n\n Một hội nghị giáo sĩ đang được tổ chức tại [ShowLocationName('dordrecht')], nơi hai đại diện chính của cả hai phía đã gặp nhau để đánh giá giáo lý của đối phương. Đây có thể là một cơ hội tuyệt vời để công khai thể hiện sự ủng hộ của chúng ta đối với một trong hai ứng cử viên và, với điều đó, chấm dứt cuộc tranh luận này mãi mãi."
@@ -167,7 +167,7 @@
  flavor_hol.22.a: "Hãy tiêu diệt bọn phản bội."
  frisian_independence_fighter: "$frisian$ Những chiến sĩ độc lập"
  flavor_hol.22.a.tt: "Tất cả [ShowCultureName('frisian')] [pops|e] sẽ tham gia [target_rebel.GetName] [rebel|e]"
- 
+
  flavor_hol.23.title: "[target_character.GetNameWithNoTooltip] - Hoàng tử của các triết gia"
  flavor_hol.23.entry: "Baruch Spinoza, Hoàng tử của các triết gia"
  flavor_hol.23.desc: "Những ý tưởng và tư tưởng đổi mới được tích cực thúc đẩy ở tiểu bang [ROOT.GetCountry.GetCulture.GetName], từ đó nuôi dưỡng thêm nhiều bộ óc tò mò, những người tìm cách hỗ trợ cộng đồng bằng triết lý của họ. Một trong những trí thức như vậy là [target_character.GetName], người tận tâm với nhiều lĩnh vực triết học."
@@ -207,19 +207,19 @@
  flavor_hol.28.a: "Xây dựng ngân hàng ngoại hối."
  flavor_hol.28.b: "Chúng ta không cần nó."
  flavor_hol.28.historical_info: "Được thành lập vào năm 1609, Ngân hàng Amsterdam, hay Wisselbank, là một trong những ngân hàng thương mại đầu tiên được thành phố Amsterdam bảo trợ. Được một số người coi là ngân hàng trung ương thực sự đầu tiên, nó đóng vai trò quan trọng trong việc bảo vệ các tiêu chuẩn tiền tệ và giới thiệu loại tiền dự trữ quốc tế đầu tiên, đồng guilder ngân hàng. Wisselbank đã ảnh hưởng đến các ngân hàng nhà nước trên khắp châu Âu, nhưng sự thay đổi chính sách và các khoản nợ xấu trong Chiến tranh Anh-Hà Lan lần thứ tư đã dẫn đến việc ngân hàng này phá sản vào năm 1790. Thành phố Amsterdam nắm quyền kiểm soát vào năm 1791, và Ngân hàng Hà Lan (Nederlandsche Bank) tiếp quản nhiệm vụ phát hành tiền vào năm 1814, dẫn đến việc thanh lý Wisselbank vào năm 1819."
- 
+
  flavor_hol.29.title: "Miền Bắc [ShowInstitutionNameWithNoTooltip('renaissance')]"
  flavor_hol.29.entry: "Thời kỳ Phục hưng phương Bắc"
  flavor_hol.29.desc: "Trong khi [ShowInstitutionName('renaissance')] đang hoành hành ở phần còn lại của [ShowContinentName('europe')], [target_character.GetName] đã lên kế hoạch quảng bá các nghệ sĩ để củng cố [target_character.GetHerHis] [ROOT.GetCountry.GetGovernment.GetCourtTitle] và lan tỏa hơn nữa lý tưởng của thời kỳ Phục Hưng ở Vùng đất thấp."
  flavor_hol.29.a: "Chúng ta hãy tài trợ cho nỗ lực này."
  flavor_hol.29.b: "Nó quá tốn kém."
  flavor_hol.29.c: "Họ sẽ giúp chúng ta không chỉ trong lĩnh vực nghệ thuật."
- 
+
  flavor_hol.30.title: "[ShowLocationNameWithNoTooltip('jerusalem')] của phương Tây"
  flavor_hol.30.entry: "Jerusalem của phương Tây"
  flavor_hol.30.desc: "Với [ShowLocationName('amsterdam')] là nơi cư trú của nhiều [ShowReligionAdjective('judaism')] người, họ đã gọi nó là #italic [ShowLocationName('jerusalem')] của phương Tây#!. Mặc dù nó không phải là [ShowReligionAdjectiveWithNoTooltip('judaism')] [target_location.GetRank.GetName], nhưng chắc chắn nó là nhà của nhiều người trong số họ."
  flavor_hol.30.a: "Hãy để họ sống trong hòa bình."
- 
+
  flavor_hol.31.title: "Cảng [target_location.GetNameWithNoTooltip]"
  flavor_hol.31.entry: "Cảng Amsterdam"
  flavor_hol.31.desc: "[target_location.GetRank.GetName] của [target_location.GetName] đã thấy [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của họ lập kế hoạch cho một cảng mới. Điều này sẽ cho phép chúng ta tập trung tốt hơn vào các vấn đề hải quân, nhưng sẽ yêu cầu chúng ta đầu tư vào kế hoạch của họ."
@@ -232,15 +232,15 @@
  flavor_hol.32.a: "Chúng ta hãy cùng tạo ra đồng tiền mới này."
  flavor_hol.32.b: "Không cần thiết phải cải cách tiền tệ."
  flavor_hol.32.historical_info: "Trong thời kỳ trị vì của Công tước Philip "Người tốt" xứ Burgundy, ông đã lấy cảm hứng từ đồng florin của Ý, đồng livre của Pháp và đồng bảng Anh để tạo ra đồng tiền của mình. Được gọi là đồng Guilder Hà Lan, nó nhanh chóng lan rộng khắp các nước vùng Hạ lưu châu Âu, cuối cùng trở thành đơn vị tiền tệ chủ đạo trong nhiều thế kỷ sau đó."
- 
+
  flavor_hol.33.title: "Hành trình tìm kiếm [ShowAreaNameWithNoTooltip('baltic_area')] Hạt ngũ cốc"
- flavor_hol.33.entry: "Hành trình tìm kiếm ngũ cốc vùng Baltic"
+ flavor_hol.33.entry: "Hành trình tìm kiếm ngũ cốc vùng Baltic$flavor_hol.33.title$"
  flavor_hol.33.desc: "Vì sản lượng ngũ cốc của chúng ta không đủ để tự cung tự cấp, chúng ta phải tìm nguồn nhập khẩu. Một trong những nguồn gần nhất là các tỉnh của [ShowAreaName('baltic_area')]. Hai vấn đề chính ngăn cản chúng ta đảm bảo nguồn cung ngũ cốc này. Vấn đề đầu tiên và quan trọng nhất là Thuế đường thủy ở [ShowLocationName('kobenhavn')], ngăn cản bất kỳ [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] nào giao dịch mạnh mẽ hơn ở đó, vì họ phải trả một khoản phí cao để đi qua. Vấn đề quan trọng khác là quyền thống trị mà các quốc gia [ShowCultureGroupName('german_group')] nắm giữ ở đó, khiến cho việc cạnh tranh trở nên khó khăn hơn đối với bất kỳ ai khác. Có lẽ bằng cách sử dụng ngoại giao khéo léo, hoặc bằng cách giải quyết những vấn đề này bằng vũ lực, cuối cùng chúng ta có thể đảm bảo nguồn cung ngũ cốc của mình."
  flavor_hol.33.a: "Chúng ta hãy ra khơi đến [ShowAreaNameWithNoTooltip('baltic_area')]."
  NED_GAIN_GRAIN_SUPPLY_TO_DEAL_WITH_GRAIN_ISSUES: "Vấn đề sẽ tiếp diễn chừng nào [ROOT.GetCountry.GetCapital.GetMarket.GetName] còn thiếu [ShowGoodsName('wheat')] và [merchant_power|e] của chúng ta trong [target_location2.GetMarket.GetName] và [target_location.GetMarket.GetName] còn dưới #Y 25#!."
 
  flavor_hol.34.title: "[ShowAreaNameWithNoTooltip('baltic_area')] Giao dịch được đảm bảo"
- flavor_hol.34.entry: "Thương mại khu vực Baltic được đảm bảo"
+ flavor_hol.34.entry: "Thương mại khu vực Baltic được đảm bảo$flavor_hol.34.title$"
  flavor_hol.34.desc: "Với việc thương mại ở [ShowAreaName('baltic_area')] hiện đã được đảm bảo, chúng ta có thể bắt đầu gửi các chuyến hàng thực phẩm trở lại các nước Vùng đất thấp một cách đáng tin cậy hơn."
  flavor_hol.34.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_hol.34.a.entry: "$common_string_brilliant$"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_mol.1000.title: "[target_character.GetShortNameWithNoTooltip] [target_character.GetNicknameWithNoTooltip]"
  flavor_mol.1000.entry: "Dragoș Vodă, Người sáng lập Moldavia"
  flavor_mol.1000.desc: "Kể từ khi thành lập [target_country.GetLongName], [root_country.GetName] đã liên tục xung đột với những kẻ cướp bóc, [target_country.GetCulture.GetName]. [target_character.GetShortName] của [target_location.GetName] dự định thống nhất [target_area.GetName] dưới ngọn cờ của ông ấy và của chúng ta. [target_character.GetShortNameWithNoTooltip] đã thề trung thành với [root_character.GetName], và hứa sẽ định cư ở vùng biên giới và phục vụ [root_country.GetFlavorRank] với tư cách là một [ShowSubjectTypeName('march')] trung thành."
@@ -16,7 +16,7 @@
  flavor_mol.1001.a.entry: "Chúng ta không thể để xảy ra xung đột với họ về vấn đề này."
  flavor_mol.1001.b: "Đây là lời tuyên chiến!"
 
- flavor_mol.1002.title: "Cuộc đột kích [target_country.GetAdjective]"
+ flavor_mol.1002.title: "Cuộc đột kích [target_country.GetAdjectiveWithNoTooltip]"
  flavor_mol.1002.desc: "Với việc thành lập [release_country.GetName], tầm ảnh hưởng của chúng ta đang giáp ranh với [ShowRegionName('steppes_region')]. Tuy nhiên, [target_country.GetGovernment.GetRulerTitle] của [target_country.GetLongName], [target_character.GetName], coi sự bành trướng này là mối đe dọa đối với chính phủ man rợ của họ. Quân cướp [target_country.GetCulture.GetName] đã xâm nhập vào lãnh thổ của chúng ta, gây ra chiến tranh giữa [target_country.GetNameWithNoTooltip] và [root_country.GetNameWithNoTooltip]."
  flavor_mol.1002.a: "Cầm vũ khí lên!"
 

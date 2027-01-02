@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  decline_of_mali.1.title: "Sự suy tàn của [ROOT.GetCountry.GetNameWithNoTooltip]"
  decline_of_mali.1.desc: "Ban đầu nó diễn ra âm thầm, nhưng ngày qua ngày, tháng qua tháng, năm qua năm, một cảm giác bất an đã lan rộng khắp vùng đất [ROOT.GetCountry.GetLongName]. Cỏ trên đồng ruộng không còn xanh tươi như trước, hàng hóa mà các thương nhân mang đến chợ ngày càng khan hiếm, và việc đi lại bên ngoài các làng mạc và khu định cư trở nên ngày càng nguy hiểm. [ROOT.GetCountry.GetGovernment.GetRulerTitle], đang ngồi tại triều đình [ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis], sẽ đối mặt với thời kỳ đầy điềm báo này như thế nào?"
  decline_of_mali.1.a: "Thời kỳ đen tối đang ở phía trước..."

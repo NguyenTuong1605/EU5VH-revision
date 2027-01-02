@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  HUMAN_PLAYER_RESPONSE: "Cuối cùng, vì đây là người chơi là con người, nên phản hồi thực tế sẽ phụ thuộc vào họ."
  HUMAN_PLAYER_OVERLORD_RESPONSE: "Cuối cùng, vì [overlord|e] của họ là người chơi thật, nên phản hồi thực tế sẽ phụ thuộc vào Overlord của họ."
@@ -12,7 +12,7 @@
 
  THEY_ARE_THREAT_HEADER: "#T [COUNTRY.GetNameWithNoTooltip] là một mối đe dọa#!"
  THEY_ARE_NOT_THREAT_HEADER: "#T [COUNTRY.GetNameWithNoTooltip] KHÔNG phải là [threat|e]#!"
- THREAT_DETAIL: "[COUNTRY.GetLongName] có $VAL|2$ [threat|e] do \nTác động khoảng cách là $DIST|2%$"
+ THREAT_DETAIL: "[COUNTRY.GetLongName] có $VAL|2$ [threat|e] do \nTác động khoảng cách là $DIST|2%$[TARGET_COUNTRY.GetLongName]"
  THREAT_LEVEL_BASE: "Giá trị cơ bản: $VAL|-=2$"
  THREAT_LEVEL_DUE_TO_TAX: "$US|G0$ nền kinh tế so với $THEM|R0$ nền kinh tế tại $DIST|V2%$: $VAL|-=2$"
  THREAT_LEVEL_DUE_TO_MP: "$US|G0$ quân đội đấu với $THEM|R0$ quân đội tại $DIST|2V%$: $VAL|-=2$"
@@ -21,7 +21,7 @@
  THREAT_IMPACT: "Khi chúng ta [rival|e] đạt được"
 
 
- ANNEX_PROGRESS_TT: "[annexation|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do"
+ ANNEX_PROGRESS_TT: "[annexation|e] tiến triển với  mỗi tháng do$SPEED|+=/$"
  ANNEX_INVALID_TT: "[annexation|e] sẽ bị hủy do"
  ANNEX_COST_TT: "Việc sáp nhập [COUNTRY.GetNameWithNoTooltip] tốn $COST|R$ do"
  ANNEX_BASE_COST_FLAT: "Chi phí cơ bản: $COST|-=2$"
@@ -43,7 +43,7 @@
  CATEGORY_HRE_ACTIONS: "Hành động của Đế quốc"
  CATEGORY_CHINA_ACTIONS: "Hành động trên thiên thể"
  #
- DIPLOICON_TIP: "#T $TYPE$ #! $TYPE$ từ $NATION|Y$.\nNếu chúng tôi không phản hồi trước $DATE|Y$, chúng tôi sẽ tự động từ chối."
+ DIPLOICON_TIP: "#T $TYPE$ #! $TYPE$ từ $NATION|Y$.\nNếu chúng tôi không phản hồi trước $DATE|Y$, chúng tôi sẽ tự động từ chối.\n"
  spy_network: "Mạng lưới gián điệp"
  favors: "Quà tặng"
  trust: "Lòng tin"
@@ -65,17 +65,17 @@
 
 
  #
- 
+
  HEGEMONY_GAIN: "[COUNTRY.GetName] cần những điều sau đây để trở thành [HEGEMONY.GetNameWithNoTooltip]:"
  HEGEMONY_LOSE: "[COUNTRY.GetName] đã nắm giữ [HEGEMONY.GetNameWithNoTooltip] kể từ $DATE$ và sẽ tự động mất nó nếu điều sau đây xảy ra:"
  HEGEMONY_LOSE_CONTESTING: "[hegemony|e] đang bị tranh chấp và có thể thay đổi vào $DATE$ bởi một quốc gia có [great_power_score|e] cao hơn."
- 
+
  GREATPOWER_TITLE_HEADER: "Sức mạnh vĩ đại của [Country.GetLongNameWithNoTooltip]"
  NORMALPOWER_TITLE_HEADER: "[Country.GetLongNameWithNoTooltip]"
- POWER_TEXT: "[Country.GetName] là #V ##[Country.GetGreatPowerRank]#! Quyền lực trên thế giới với [Country.GetGreatPowerScore|V]."
+ POWER_TEXT: "[Country.GetName] là #V ##[Country.GetGreatPowerRank]#! Quyền lực trên thế giới với [Country.GetGreatPowerScore|V].[great_power_score|e]"
  GREATPOWER_BENEFITS: "Việc là ##[Country.GetGreatPowerRank] Cường quốc vĩ đại mang lại những lợi ích sau:"
  GREAT_POWER_HIGHEST_RANK_COUNTRY_INFO: "[COUNTRY.GetName] là #V ##[Country.GetGreatPowerRank]#! với $VAL|0V$ [great_power_score|e]."
- GREAT_POWER_HIGHEST_RANK_COUNTRY_INFO_AND_THRESHOLD: "[COUNTRY.GetName] là #V ##[COUNTRY.GetGreatPowerRank]#! với $HIGHEST_POWER|0V$ [great_power_score|e].\n\nHiện tại chúng ta cần thêm $THRESHOLD|0V$ [great_power_score|e] để đạt được trạng thái [great_power|e] vì [TARGET_COUNTRY.GetName] đứng cuối với điểm số $LOWEST_GP|0V$."
+ GREAT_POWER_HIGHEST_RANK_COUNTRY_INFO_AND_THRESHOLD: "[COUNTRY.GetName] là #V ##[COUNTRY.GetGreatPowerRank]#! với $HIGHEST_POWER|0V$ [great_power_score|e].\n\nHiện tại chúng ta cần thêm $THRESHOLD|0V$ [great_power_score|e] để đạt được trạng thái [great_power|e] vì  đứng cuối với điểm số .[great_power|e][regional_power|e]$BULLET$$BULLET$$GP|$$RP|$\n\n"
 
  CURENT_HEGEMENT: "Hiện tại, [ActiveHegemonItem.GetHegemon.GetCurrent.GetLongName]"
  PROCLAIM_HEGEMONY_TT: "Trở thành [HEGEMONY.GetName]"
@@ -101,24 +101,24 @@
  military_hegemon: "Bá quyền quân sự"
  diplomatic_hegemon: "Bá chủ ngoại giao"
  cultural_hegemon: "Bá quyền văn hóa"
- 
+
  economic_hegemon_desc: "Bá quốc kinh tế là [great_power|e] có [income|e] hàng tháng cao nhất."
  naval_hegemon_desc: "Bá quốc hải quân là [great_power|e] có số lượng $navy_heavy_ship$ cao nhất."
  military_hegemon_desc: "Bá quốc quân sự là [great_power|e] có quy mô [army|e] lớn nhất."
  diplomatic_hegemon_desc: "Bá chủ ngoại giao là [great_power|e] có [diplomatic_reputation|e] cao nhất."
  cultural_hegemon_desc: "Bá đạo văn hóa là [great_power|e] có [cultural_influence|e] cao nhất."
- 
- 
+
+
  GP_HEGEMON_LIST_economic_hegemon: "[ShowGreatPowersSortedBy('monthly_income_trade_and_tax')]"
  GP_HEGEMON_LIST_naval_hegemon: "[ShowGreatPowersSortedBy('navy_heavy_ship')]"
  GP_HEGEMON_LIST_military_hegemon: "[ShowGreatPowersSortedBy('regular_army_size')]"
  GP_HEGEMON_LIST_diplomatic_hegemon: "[ShowGreatPowersSortedBy('diplomatic_reputation')]"
  GP_HEGEMON_LIST_cultural_hegemon: "[ShowGreatPowersSortedBy('cultural_influence')]"
- 
- 
+
+
  GP_SORTED_BY_HEADER_monthly_income_trade_and_tax: "Các cường quốc vĩ đại bởi [income|e] từ [trade|e] và [tax|e]"
  GP_SORTED_BY_ENTRY_monthly_income_trade_and_tax: "[COUNTRY.GetLongNameWithFlag]: $VAL|2$@gold!"
- 
+
  GP_SORTED_BY_HEADER_navy_heavy_ship: "Các cường quốc theo số lượng [navy|e]"
  GP_SORTED_BY_ENTRY_navy_heavy_ship: "[COUNTRY.GetLongNameWithFlag]: $VAL|0$@navy_heavy_ship!"
 
@@ -127,25 +127,25 @@
 
  GP_SORTED_BY_HEADER_regular_army_size: "Các cường quốc theo số lượng [regulars|e]"
  GP_SORTED_BY_ENTRY_regular_army_size: "[COUNTRY.GetLongNameWithFlag]: $MEN|0$@army_strength!"
- 
+
  GP_SORTED_BY_HEADER_cultural_influence: "Các cường quốc theo quy mô [cultural_influence|e]"
  GP_SORTED_BY_ENTRY_cultural_influence: "[COUNTRY.GetLongNameWithFlag]: $VAL|2$"
 
  GP_SORTED_BY_HEADER_diplomatic_reputation: "Các cường quốc theo quy mô [diplomatic_reputation|e]"
  GP_SORTED_BY_ENTRY_diplomatic_reputation: "[COUNTRY.GetLongNameWithFlag]: $VAL|2$"
- 
- 
+
+
  HEGEMONS_REQUIRE_AGE: "@trigger_no! Yêu cầu [AGE.GetName] hoặc [age|e] phiên bản mới hơn."
- 
+
  #
- SCRIPTED_RELATION_CASH: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] sẽ trả [TARGET_COUNTRY.GetName] $VAL|2$[gold_i] mỗi tháng."
+ SCRIPTED_RELATION_CASH: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] sẽ trả [TARGET_COUNTRY.GetName] #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2L$#![gold_i] mỗi tháng."
  SCRIPTED_RELATION_DIP_CAP: "$EFFECT_LIST_BULLET$Điều này sẽ tốn $VAL|2$ [diplomatic_capacity|e] cho [COUNTRY.GetName]."
- SCRIPTED_RELATION_TRADE_IMPACT_G: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] đạt được $VAL|+=2%$ [market_attraction|e] trong [TARGET_COUNTRY.GetName]."
- SCRIPTED_RELATION_TRADE_IMPACT: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] thua $VAL|+=2%$ [market_attraction|e] trong [TARGET_COUNTRY.GetName]."
+ SCRIPTED_RELATION_TRADE_IMPACT_G: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] đạt được  [market_attraction|e] trong [TARGET_COUNTRY.GetName].[COUNTRY.GetAdjective][markets|e][TARGET_COUNTRY.GetAdjective]$VAL|+=0%$$OPPVAL|+=0%$"
+ SCRIPTED_RELATION_TRADE_IMPACT: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] thua  [market_attraction|e] trong [TARGET_COUNTRY.GetName].[COUNTRY.GetAdjective][markets|e][TARGET_COUNTRY.GetAdjective]$VAL|+=0%$$OPPVAL|+=0%$"
  SCRIPTED_RELATION_MERCHANTS_PERCENT: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] thua $VAL|-2%$ [merchant_power|e] và [merchant_capacity|e] trước [TARGET_COUNTRY.GetName]."
  SCRIPTED_RELATION_LIFTS_TRADE_PROTECTION: "$EFFECT_LIST_BULLET$Nâng [trade_protection|e] giữa [countries|e]."
  SCRIPTED_RELATION_ALLOWS_MAP_SHARING: "$EFFECT_LIST_BULLET$Cho phép chia sẻ bản đồ giữa [countries|e]."
- SCRIPTED_RELATION_INSTITUTION_SPREAD: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] lan rộng $VAL|+=2%$ [embraced|e] [institutions|e] tới [TARGET_COUNTRY.GetCapital.GetName]."
+ SCRIPTED_RELATION_INSTITUTION_SPREAD: "$EFFECT_LIST_BULLET$[COUNTRY.GetName] lan rộng  [embraced|e] [institutions|e] tới [TARGET_COUNTRY.GetCapital.GetName].$VAL|+=2$"
  SCRIPTED_RELATION_EMBARGO: "$EFFECT_LIST_BULLET$[TARGET_COUNTRY.GetName] chặn [merchants|E] của [COUNTRY.GetName]."
  SCRIPTED_RELATION_EXEMPT_FROM_SOUND_TOLL: "$EFFECT_LIST_BULLET$[TARGET_COUNTRY.GetName] được miễn trừ khỏi [sound_tolls|e] trong [COUNTRY.GetName]."
  SCRIPTED_RELATION_EXEMPT_FROM_ISOLATION: "$EFFECT_LIST_BULLET$[TARGET_COUNTRY.GetName] có thể [trade|e] trong [COUNTRY.GetName] bất chấp sự cô lập của [COUNTRY.GetName]."
@@ -177,11 +177,11 @@
  TRUST_BASE_DECAY: "Sự suy giảm lòng tin: $VAL|+=2$"
  TRUST_BASE_RECOVERY: "Khôi phục niềm tin: $VAL|+=2$"
  TRUST_DIPLOMATIC_REPUTATION_RECOVERY: "[diplomatic_reputation|e]: $VAL|+=2$"
- FAVORS_DECAY: "Ân huệ mà [COUNTRY.GetName] nợ chúng ta đang giảm dần $VAL|+=2$ mỗi tháng."
+ FAVORS_DECAY: "Ân huệ mà [COUNTRY.GetName] nợ chúng ta đang giảm dần $VAL|+=2$ mỗi tháng.[favors|E]"
  FAVOR_CHANGE_TT: "Giá trị cơ bản: $BASE|Y$\n[COUNTRY.GetCulture.GetName] [cultural_influence|e] so với [TARGET_COUNTRY.GetCulture.GetName] [cultural_tradition|e]: $CULTURE|+=2%$"
- CURRY_FAVORSBUILD: "$ACTOR$ đang tích cực cà ri [favors|E] với $RECIPIENT$, vì vậy $WHO$ kiếm được $VAL|+=2$ mỗi tháng nhờ:\n"
+ CURRY_FAVORSBUILD: " đang tích cực cà ri [favors|E] với $RECIPIENT$, vì vậy $WHO$ kiếm được $VAL|+=2$ mỗi tháng nhờ:\n"
  CURRY_FAVORSBUILD_NOT: "Hiện tại không có bất kỳ thay đổi nào trong [favors|E] giữa $ACTOR$ và $RECIPIENT$."
- CURRY_FAVORS_DESC_TT: "Điều này sẽ làm tăng số tiền [favors|E] mà $COUNTRY$ sẽ nợ chúng ta thêm $VAL|+=2$ mỗi tháng, đồng thời làm tăng số ân huệ mà chúng ta nợ họ thêm $VAL2|+=$.\n$LIMIT_DESC$"
+ CURRY_FAVORS_DESC_TT: "Điều này sẽ làm tăng số tiền [favors|E] mà $COUNTRY$ sẽ nợ chúng ta thêm $VAL|+=2$ mỗi tháng, đồng thời làm tăng số ân huệ mà chúng ta nợ họ thêm .\n$LIMIT_DESC$"
  CURRY_FAVORSDESC: "Chúng ta có muốn lấy lòng [favors|E] với $COUNTRY$ không? Chúng ta sẽ nhận được $VAL|+=2$ mỗi tháng. Sau đó, số tiền này có thể được sử dụng để trả công cho sự giúp đỡ của họ trong các hoạt động ngoại giao khác nhau."
  CANCEL_CURRY_FAVORS_DESC_TT: "Điều này sẽ ngăn chặn nỗ lực của chúng ta trong việc kết hợp [favors|E] với $COUNTRY$."
  #
@@ -254,7 +254,7 @@
  PAY_FOR_RELATION_ENTRY: "Quan hệ ngoại giao với [COUNTRY.GetName]: $CHANGE$"
  WAR_REPARATIONS_FROM_ENTRY: "[war_reparations|e] từ [COUNTRY.GetName]: $CHANGE$"
  PAY_WAR_REPARATIONS_ENTRY: "[war_reparations|e] đến [COUNTRY.GetName]: $CHANGE$"
- NORMAL_WAR_NAME: "$NUM$$ORDER$ $FIRSTNAME$–$TÊN HỌ$ Chiến tranh"
+ NORMAL_WAR_NAME: "$NUM$$ORDER$ $FIRSTNAME$– Chiến tranh$SECONDNAME$"
  INDEPENDENCE_WAR_NAME: "$NUM$$ORDER$ Cuộc nổi dậy chống lại $SECONDNAME$"
  AGRESSION_WAR_NAME: "$NUM$$ORDER$ Chiến tranh $FIRSTNAME$ Xâm lược"
  COALITION_WAR_NAME: "Cuộc chiến $NUM$$ORDER$ của Liên minh chống $SECONDNAME$"
@@ -264,7 +264,7 @@
  WE_DONT_WANT_TO_BECOME_PART_OF_YOUR_COUNTRY: "Chúng tôi muốn duy trì sự độc lập [country|e]"
  CRUSADE_WAR_NAME: "Cuộc thập tự chinh $NUM$$ORDER$ chống lại $SECONDNAME$"
  JIHAD_WAR_NAME: "$NUM$$ORDER$ $jihad$ chống lại $SECONDNAME$"
- EXCOM_WAR_NAME: "$NUM$$ORDER$ $FIRSTNAME$–$TÊN THỨ HAI$ Chiến tranh trục xuất"
+ EXCOM_WAR_NAME: "$NUM$$ORDER$ $FIRSTNAME$– Chiến tranh trục xuất$SECONDNAME$"
  HUNDRED_YEARS_WAR_NAME: "Giai đoạn $NUM$$ORDER$ của Chiến tranh Trăm năm"
  TAKE_SHOGUNATE_NAME: "Cuộc chiến $NUM$$ORDER$ giành lấy Shogunate"
  DISSOLVE_TATAR_YOKE_NAME: "Cuộc chiến $NUM$$ORDER$ nhằm giải phóng ách thống trị của người Tatar"
@@ -320,13 +320,13 @@
  SUBJECT_LIBERTY_DESIRE: "Liberty Desire từ Sự kiện: $VAL|+=2$ ($CHANGE|-=2$ hàng tháng)"
  SUBJECT_OPINION_OF_OVERLORD: "Ý kiến chủ đề của [overlord|e]: $VAL|+=2$"
  SUBJECT_TRUST_OF_OVERLORD: "Niềm tin của [overlord|e] đối với Chủ thể: $VAL|+=2$"
- SUBJECTS_STR_VS_OVERLORD: "[country_strength|e] trong số tất cả [SUBJECT_TYPE.GetName] [countries|e] so với [overlord|e]: $VAL|+=2$"
+ SUBJECTS_STR_VS_OVERLORD: "[country_strength|e] trong số tất cả   so với [overlord|e]: $VAL|+=2$[subjects|e]"
  LOYALTY_FROM_INDEPENDENCE_MOVEMENT: "Sức mạnh của Phong trào Độc lập so với [overlord|e]: $VAL|+=2$"
  LOYALTY_DUE_TO_OVERLORD: "Lòng trung thành của đối tượng từ các yếu tố hiện tại trong $NAME$:\n"
  IS_CURRENTLY_DISLOYAL: "@warning_icon! Bên dưới $VAL|0$ lòng trung thành, biến nó thành [disloyal_subject|e]"
  IS_CURRENTLY_LOYAL: "@trigger_yes! Lòng trung thành ít nhất ở mức $VAL|0$, điều này khiến nó trở thành [loyal_subject|e]"
- SubjectTypeDetail_DESC: "[subject_icon] Nó là một [Country.GetSubjectTypeLabel] của @[Country.GetDiplomacy.GetOverlord.GetFlag]! [Country.GetDiplomacy.GetOverlord.GetLongName].\n[loyal_subject_icon] Nó là một [loyal_subject|e] với một [subject_loyalty|e] của #G [Country.GetDiplomacy.GetSubjectLoyalty|2%/]#!."
- SubjectTypeDetail_DESC_NOT: "[subject_icon] Nó là một [Country.GetSubjectTypeLabel] của @[Country.GetDiplomacy.GetOverlord.GetFlag]! [Country.GetDiplomacy.GetOverlord.GetLongName].\n[disloyal_subject_icon] Nó là một [disloyal_subject|e] với một [subject_loyalty|e] của #R [Country.GetDiplomacy.GetSubjectLoyalty|2%/]#!."
+ SubjectTypeDetail_DESC: "[subject_icon] Nó là một [Country.GetSubjectTypeLabel] của @! [Country.GetDiplomacy.GetOverlord.GetLongName].\n[loyal_subject_icon] Nó là một [loyal_subject|e] với một [subject_loyalty|e] của #G [Country.GetDiplomacy.GetSubjectLoyalty|2%/]#!.[Country.GetDiplomacy.GetOverlord.GetFlagIconWithNoTooltip]"
+ SubjectTypeDetail_DESC_NOT: "[subject_icon] Nó là một [Country.GetSubjectTypeLabel] của @! [Country.GetDiplomacy.GetOverlord.GetLongName].\n[disloyal_subject_icon] Nó là một [disloyal_subject|e] với một [subject_loyalty|e] của #R [Country.GetDiplomacy.GetSubjectLoyalty|2%/]#!.[Country.GetDiplomacy.GetOverlord.GetFlagIconWithNoTooltip]"
  AIREASON_MILITARYACCESS: "Họ muốn được cấp quyền tiếp cận quân sự."
  AIREASON_WAR: "Họ muốn khiêu khích [war|e]."
  nation_rank_0: "Đám người di cư"
@@ -346,7 +346,7 @@
  RANK_COUNTRY_TT_B: "Các quy tắc đặc biệt sau đây có thể được sử dụng:\n$RULE$\nVà các hiệu ứng sau đây:\n$EFFECT$"
  NO_AE_TT: "Không có"
  AND_AE_OPINIONS: "Và #R tác động tiêu cực#! đến những ý kiến [countries|e] khác về chúng ta!"
- 
+
  DIPLO_COST_FOR_SUB_BREAKDOWN_TITLE: "#T Chi phí của [SUBJECT_TYPE.GetNameWithNoTooltip] [COUNTRY.GetNameWithNoTooltip]#!\nChi phí là $VALUE|2R$ do"
  DIPLO_COST_FOR_BREAKDOWN_TITLE: "#T Chi phí cho [COUNTRY.GetNameWithNoTooltip]#!\nChi phí là $VALUE|2R$ do"
  DIPLO_COST_FOR_IO_BREAKDOWN_TITLE: "#T Chi phí của [INTERNATIONAL_ORGANIZATION.GetNameWithNoTooltip]#!\nChi phí là $VALUE|2R$ do"
@@ -356,7 +356,7 @@
  AI_WILL_ACCEPT_ENTRY_FORMAT: "$KEY$: $VALUE|+=0$"
  SELECT_TARGET_SORT_BY_ACCEPTANCE_TOTAL: "Sắp xếp theo mức độ chấp nhận"
  AI_WILL_ATTACK_ENTRY_FORMAT: "$KEY$: $VALUE|-=2$"
- DP_MODIFIER_SCALE_FORMAT: "$KEY$: $GIÁ TRỊ+="$"
+ DP_MODIFIER_SCALE_FORMAT: "$KEY$: $VALUE|+=$"
  TWO_DP_NEG_ENTRY_FORMAT: "$KEY$: $VALUE|-=2$"
  TWO_DP_ENTRY_FORMAT: "Của chúng tôi $KEY$: $VALUE|+=2$"
  TWO_DP_ENTRY_FORMAT_PERCENT: "$KEY|Y$: $VALUE|+2%$"
@@ -415,8 +415,8 @@
  PEACEOFFER_SACRIFICE_ACTION_TT_LEFT_SHIFT: "Họ sẵn lòng chấp nhận đến mức nào tùy thích."
  PEACEOFFER_SACRIFICE_ACTION_TT_RIGHT: "Giảm bớt"
  PEACEOFFER_SACRIFICE_ACTION_TT_RIGHT_SHIFT: "Giảm xuống bằng không"
- WAR_DESCRIPTION: "Cuộc chiến này do [COUNTRY.GetName] gây ra đối với $DATE$."
- WAR_DESCRIPTION_WITH_WARGOAL: "Cuộc chiến này bắt đầu bởi [COUNTRY.GetName] vào $DATE$. [war_goal|e] là để [WAR.GetWarGoal.GetName]."
+ WAR_DESCRIPTION: "Cuộc chiến này do [COUNTRY.GetName] gây ra đối với $DATE$.$WAR_DESCRIPTION_NO_CASUS_BELLI$\n"
+ WAR_DESCRIPTION_WITH_WARGOAL: "Cuộc chiến này bắt đầu bởi [COUNTRY.GetName] vào $DATE$. [war_goal|e] là để [WAR.GetWarGoal.GetName].$CASUS_BELLI$\n"
  #
  TRANFER_OCC_TITLE_TT: "#T Chuyển đổi nghề nghiệp#!"
  TRANFER_OCC_TITLE_ACTION: "Chuyển đổi nghề nghiệp"
@@ -432,12 +432,12 @@
  TOTAL_PEACE_COST_HUMAN_TT: "Tổng chi phí hòa bình"
  TOTAL_COST_OF_PEACEOFFER: "Tổng $game_concept_peace_cost$"
  TOTAL_COST_OF_PEACEOFFER_TT_TEXT: "Đây là tổng số [peace_cost|e] của hiệp ước này:"
- TOTAL_COST_OF_PEACE_T: "#T Tổng chi phí của hòa bình#!"
- TOTAL_COST_OF_PEACE_TEXT: "Hiện tại [peace_offer|e] có tổng $game_concept_peace_cost$ là [PeaceOfferLateralView.GetTotalPeaceOfferCost|V0].\nNếu quá cao, quốc gia kia có thể không chấp nhận."
- TOTAL_COST_OF_PEACE_HUMAN_TEXT: "Hiện tại [peace_offer|e] có tổng $game_concept_peace_cost$ là [PeaceOfferLateralView.GetTotalPeaceOfferCost|V0].\nNếu nó quá cao, quốc gia kia, do người chơi khác kiểm soát, có thể không chấp nhận."
- TOTAL_COST_OF_PEACE_REQUIREMENTS_T: "@trigger_no!Cần ít nhất #Y 1#! lý do tích cực#G nhiều hơn #! lý do tiêu cực#R để được chấp nhận."
+ TOTAL_COST_OF_PEACE_T: "#T Tổng chi phí của hòa bình#![peace_cost]"
+ TOTAL_COST_OF_PEACE_TEXT: "Hiện tại [peace_offer|e] có tổng  là [PeaceOfferLateralView.GetTotalPeaceOfferCost|V0].\nNếu quá cao, quốc gia kia có thể không chấp nhận.[peace_cost_icon][war_score_with_icon|e]#W#!\n"
+ TOTAL_COST_OF_PEACE_HUMAN_TEXT: "Hiện tại [peace_offer|e] có tổng $game_concept_peace_cost$ là [PeaceOfferLateralView.GetTotalPeaceOfferCost|V0].\nNếu nó quá cao, quốc gia kia, do người chơi khác kiểm soát, có thể không chấp nhận.[peace_cost_icon][war_score_with_icon|e]#W#!\n"
+ TOTAL_COST_OF_PEACE_REQUIREMENTS_T: "Cần ít nhất #Y 1#! lý do tích cực#G nhiều hơn #! lý do tiêu cực#R để được chấp nhận.#!"
  TOTAL_COST_OF_PEACE_REQUIREMENTS: "Có [PeaceOfferLateralView.GetPeaceOfferPositiveReasons|+0] tín hiệu tích cực và [PeaceOfferLateralView.GetPeaceOfferNegativeReasons|+0] tín hiệu tiêu cực, tổng cộng là [PeaceOfferLateralView.GetTotalPeaceOfferReasons|+0] do:"
- TOTAL_COST_OF_PEACE: "#T Tổng chi phí hòa bình#!\nĐây là số tiền hiện tại [peace_offer|e]. Nếu quá cao, quốc gia kia có thể không chấp nhận.\nTổng chi phí hiện tại: $VAL|Y0$\n\n"
+ TOTAL_COST_OF_PEACE: "#T Tổng chi phí hòa bình#!\nĐây là số tiền hiện tại [peace_offer|e]. Nếu quá cao, quốc gia kia có thể không chấp nhận.\nTổng chi phí hiện tại: $VAL|Y0$\n\n[peace_cost][war_score_with_icon|e]#!#W"
  PEACE_TREATY_INHERIT_WARS_TT: "Điều này [peace_treaty|e] sẽ khiến chúng ta kế thừa [wars|e] từ chủ thể mới của chúng ta."
  PEACE_OFFER_INHERIT_WARS_TT: "Đề nghị hòa bình này sẽ khiến chúng ta thừa hưởng [wars|e] từ những thần dân mới của chúng ta."
  ENEMY_ALLIES: "Đồng minh của kẻ thù"
@@ -662,7 +662,7 @@
  CALLENEMY_T: "Chỉ có thủ lĩnh địch mới có thể gọi địch [countries]."
  CALLALLY_SUBJECT_T: "Đây [country] là một [subject]"
  GOOD_BAD_RATIO_T: "Cần ít nhất #Y 1#! #G lý do tích cực#!."
- GOOD_BAD_RATIO: "Ít nhất cần có nhiều lý do tích cực hơn $THRESHOLD|Y$ so với #R lý do tiêu cực để chấp nhận.\n Lý do họ chấp nhận là do:"
+ GOOD_BAD_RATIO: "Ít nhất cần có nhiều lý do tích cực hơn $THRESHOLD|Y$ so với #R lý do tiêu cực để chấp nhận.\n Lý do họ chấp nhận là do:$RATIO|Y+=$#G#!#!"
  GOOD_BAD_RATIO_TRIGGER_FAIL: "@trigger_no!Ít nhất $THRESHOLD|Y$ cần nhiều #G lý do tích cực#! hơn #R lý do tiêu cực#! để chấp nhận.\nLý do họ chấp nhận là $RATIO|Y+=$ do:"
  GOOD_BAD_RATIO_SUMMARY_HEADER: "#T Lý do chấp nhận#!"
  GOOD_BAD_RATIO_SUMMARY: "Lý do họ chấp nhận là $RATIO|Y+=$ do:"
@@ -704,9 +704,9 @@
  DIPLOREASON_TRUST: "Họ [trust|e] đối với chúng tôi"
  DIPLOREASON_OPINION: "Ý kiến"
  DIPLOREASON_TARGET_OPINION: "Ý kiến mục tiêu"
- DIPLOREASON_WARSCORE: "[war_score|e]"
+ DIPLOREASON_WARSCORE: "[war_score|e][war_score_icon|e]"
  DIPLOREASON_MONTHS_AT_WAR: "Tháng tại [war|e]"
- DIPLOREASON_PEACEOFFER: "Lời đề nghị hòa bình"
+ DIPLOREASON_PEACEOFFER: "Lời đề nghị hòa bình[peace_cost_icon|e][peace_cost|e]"
  DIPLOREASON_PLANNING_DEMISE: "Lên Kế Hoạch Cho Sự Diệt Vong Của Chúng Ta"
  DIPLOREASON_CONFLICTING_INTERESTS: "Xung đột lợi ích"
  DIPLOREASON_STRONGER_THAN_CURRENT_ALLIES: "Mạnh hơn các đồng minh hiện tại"
@@ -834,7 +834,7 @@
  DIPLOREASON_RECIPIENT_GOVERNMENT_POWER: "Của họ [government_power|e]"
  DIPLOREASON_RECIPIENT_LOANS: "Của họ [loans|e]"
  DIPLOREASON_RECIPIENT_NEGATIVE_BALANCE: "Số dư âm hàng tháng của họ"
- DIPLOREASON_ACTOR_AT_WAR: "[COUNTRY.GetName] đang trong chiến tranh"
+ DIPLOREASON_ACTOR_AT_WAR: "[COUNTRY.GetName] đang trong chiến tranh@trigger_no!"
  DIPLOREASON_COUNTRY_ALREADY_EXISTS: "[COUNTRY.GetName] đã tồn tại."
  DIPLOREASON_COUNTRY_CANT_RELEASE: "[COUNTRY.GetName] không thể được phát hành theo cách này."
  DIPLOREASON_RECIPIENT_OCCUPIED_BESEIGED_LOCATIONS: "[TARGET_COUNTRY.GetName] đã chiếm đóng hoặc bao vây [locations|e]."
@@ -933,7 +933,7 @@
  IMPROVE_RELATION_CATEGORY: "CATEGORY_FRIENDLY_ACTIONS"
  IMPROVE_RELATION_ALREADY: "@trigger_no! Chúng tôi đang cố gắng cải thiện quan điểm của họ về chúng tôi."
  IMPROVE_RELATION_DESC: "Điều này sẽ cải thiện quan điểm của họ về chúng ta $VAL|+=$ theo thời gian!"
- IMPROVE_ANTAGONISM_DESC: "Điều này sẽ làm giảm sự thù địch của họ đối với chúng ta theo thời gian!"
+ IMPROVE_ANTAGONISM_DESC: "Điều này sẽ làm giảm sự thù địch của họ đối với chúng ta theo thời gian!$ANTAGONISM|+=$"
  IMPROVE_RELATION_AND_ANTAGONISM_DESC: "Điều này sẽ cải thiện quan điểm của họ về chúng ta bằng $VAL|+=$ và giảm bớt sự thù địch của họ đối với chúng ta bằng $ANTAGONISM|-=$ theo thời gian!"
  IMPROVE_RELATION_AND_ANTAGONISM_MAXED_OUT_DESC: "Điều này sẽ duy trì quan điểm của họ về chúng ta tại $VAL|+=$ và thái độ thù địch của họ đối với $ANTAGONISM|+=$ theo thời gian!"
  IMPROVE_RELATIONDESC: "Chúng ta có muốn cải thiện ý kiến với $COUNTRY$ không? Điều này sẽ cải thiện ý kiến của họ về chúng ta bằng $VAL|+=$ theo thời gian!, nhưng cũng sẽ mang lại cho chúng ta $COST$."
@@ -959,8 +959,8 @@
  CURRY_FAVORS_ALREADY: "@trigger_no! Chúng tôi đã đang làm cà ri [favors|E] với [COUNTRY.GetName]"
  CURRY_FAVORS_SUBJECT: "@trigger_no! [COUNTRY.GetName] là một [subject|e] của $OVERLORD$, thay vào đó hãy dùng cà ri để tạo hương vị cho chúng."
  CURRY_FAVORS_LOW_OPINION: "@trigger_no! Họ đánh giá chúng ta không cao $LIMIT|-+$"
- CURRY_FAVORS_FULL: "@trigger_no! Chúng ta không thể nhờ vả thêm nữa. Giới hạn: $LIMIT$; hiện tại: (Những ân huệ họ nợ chúng ta $WE_OWE$) + (Những ân huệ chúng ta nợ họ $THEY_OWE$)"
- CURRY_FAVORS_LIMIT: "Giới hạn về số lượng ân huệ có thể cùng tồn tại là $LIMIT$. Hiện tại chúng ta nợ $THEY_OWE$ và họ nợ chúng ta $WE_OWE$."
+ CURRY_FAVORS_FULL: "@trigger_no! Chúng ta không thể nhờ vả thêm nữa. Giới hạn: $LIMIT$; hiện tại: (Những ân huệ họ nợ chúng ta ) + (Những ân huệ chúng ta nợ họ )[favors|e][COUNTRY.GetName]$OWED$"
+ CURRY_FAVORS_LIMIT: "Giới hạn về số lượng ân huệ có thể cùng tồn tại là $LIMIT$. Hiện tại chúng ta nợ  và họ nợ chúng ta .[COUNTRY.GetName][favors|e]$OWED$"
  CURRY_FAVORS_LOW_TRUST: "@trigger_no! Họ không [trust|e] đủ tin tưởng chúng ta để chúng ta nợ họ thêm nữa [favors|e]. Ân huệ chỉ có thể đạt được đến mức độ tin tưởng với quốc gia đó, mức độ hiện tại $VALUE|+=2$."
  CURRY_FAVORSTITLE: "Hương vị cà ri"
  CURRY_FAVORS_CATEGORY: "CATEGORY_FRIENDLY_ACTIONS"
@@ -979,7 +979,7 @@
  PROFESS_TRUST_CATEGORY: "CATEGORY_FRIENDLY_ACTIONS"
  PROFESS_TRUST_TOOLTIP_HEADER: "Tuyên bố tin tưởng vào [TARGET_COUNTRY.GetName]"
  PROFESS_TRUST_TOOLTIP_HEADER_NO_TARGET: "Tuyên bố niềm tin vào [country|e]"
- PROFESS_TRUST_FLAVOR: "Bằng cách tận dụng [diplomatic_reputation|e] của chúng ta, chúng ta có thể lấy lòng họ để xây dựng mối quan hệ tin tưởng hơn."
+ PROFESS_TRUST_FLAVOR: "Bằng cách tận dụng  của chúng ta, chúng ta có thể lấy lòng họ để xây dựng mối quan hệ tin tưởng hơn.[prestige|e]"
  PROFESS_TRUST_DESC: "Sự tương hỗ của chúng ta [trust|e] sẽ tăng lên $INCREASE|G$, đồng thời khiến chúng ta phải trả giá:\n$COST$\n Những tác động này có thể cộng dồn và sẽ giảm dần trong $YEARS|0$ năm tới."
  PROFESSTRUSTDESC: "Tăng cường tương hỗ [trust|e] với $COUNTRY$."
  PROFESS_TRUST_ALREADY: "@trigger_no! Chúng tôi đang tăng [trust|e] với [COUNTRY.GetName]"
@@ -1061,7 +1061,7 @@
  NO_WAR_ON_GUARANTEE: "@trigger_no! Chúng ta không thể tuyên bố [war|e] với ai đó mà chúng ta có [guaranteed|e]."
  NO_WAR_ON_SUBJECT: "@trigger_no! Chúng ta không thể tuyên bố [war|e] về các đối tượng của chính mình."
  NO_WAR_ON_REVOLTER: "@trigger_no! Chúng ta không thể tuyên bố [war|e] về một kẻ nổi loạn trong [civil_war|e]."
- NO_WAR_INTERNATIONAL_ORGANIZATION: "@trigger_no! Chúng tôi không được tuyên bố [war|e] với một quốc gia mà chúng tôi đang có quan hệ $TYPE$ do #TOOLTIP:$WHY_TAG$ #L một hoặc nhiều rào cản#!#!"
+ NO_WAR_INTERNATIONAL_ORGANIZATION: "@trigger_no! Chúng tôi không được tuyên bố [war|e] với một quốc gia mà chúng tôi đang có quan hệ  do #TOOLTIP:$WHY_TAG$ #L một hoặc nhiều rào cản#!#![TARGET_COUNTRY.GetName][INTERNATIONAL_ORGANIZATION.GetName]"
  NO_WAR_ALLIED: "@trigger_no! Chúng ta không được phép tuyên bố [war|e] với một quốc gia mà chúng ta có liên minh. Hãy phá vỡ liên minh trước đã."
  NO_WAR_UNION: "@trigger_no! Chúng ta không được phép tuyên bố [war|e] với một quốc gia mà chúng ta có liên minh. Điều đó giống như tuyên bố [war|e] với chính mình!"
  NO_WAR_TOGETHER: "@trigger_no! Chúng ta không được phép tuyên bố [war|e] với một quốc gia mà chúng ta hiện đang chiến đấu cùng phe với một quốc gia khác [war|e]."
@@ -1088,7 +1088,7 @@
  war_no_cb: "[war|e] không có [casus_belli|e]"
  war_on_subject: "Khai báo [war|e] trên Chủ đề của riêng mình!"
  war_on_same_religion_cb: "Tuyên bố [war|e] về cùng một tôn giáo"
- war_on_same_religion_no_cb: "Tuyên bố không chính đáng [war|e] về cùng một tôn giáo"
+ war_on_same_religion_no_cb: "Tuyên bố không chính đáng [war|e] về cùng một tôn giáo[casus_belli|e]"
  war_on_different_religion: "Tuyên bố [war|e] về các tôn giáo khác nhau"
  STABHIT_FROM_TRUCE: "Phá vỡ thỏa thuận ngừng chiến với $TRUCE_COUNTRY$"
  STABHIT_FROM_TRUCE_GUARANTEE: "Phá vỡ thỏa thuận ngừng bắn với $TRUCE_COUNTRY$ (Đảm bảo $TARGET_COUNTRY$)"
@@ -1199,18 +1199,18 @@
  PEACE_ENEMY_PARTICIPANTS: "Những người tham gia phe địch"
  PEACE_TREATY_SELECT_LOCATION: "Thêm $NAME$ vào Hiệp ước hòa bình"
  PEACE_TREATY_DESELECT_LOCATION: "Xóa $NAME$ khỏi Hiệp ước hòa bình"
- 
+
  PEACE_TREATY_RELEASE: "Giải phóng [COUNTRY.GetNameWithFlag] khỏi [COUNTRY.GetCapital.GetOwner.GetNameWithNoTooltip]"
  PEACE_TREATY_RELEASE_short: "Giải phóng [COUNTRY.GetNameWithFlagWithNoTooltip] khỏi [COUNTRY.GetCapital.GetOwner.GetNameWithNoTooltip]"
 
  PEACE_TREATY_RELEASE_AREA: "Giải phóng khu vực [AREA.GetName]"
  PEACE_TREATY_RELEASE_AREA_short: "Giải phóng khu vực [AREA.GetNameWithNoTooltip]"
- 
+
  PEACE_TREATY_CEDE_PROVINCE: "[PROVINCE.GetCountry.GetFlagIcon] [PROVINCE.GetDefinition.GetName] [province|e] đến [TARGET_COUNTRY.GetNameWithFlag]"
- PEACE_TREATY_CEDE_PROVINCE_short: "@[PROVINCE.GetCountry.GetFlag]! [PROVINCE.GetDefinition.GetNameWithNoTooltip] [Localize('game_concept_province')]"
+ PEACE_TREATY_CEDE_PROVINCE_short: "@! [PROVINCE.GetDefinition.GetNameWithNoTooltip] [Localize('game_concept_province')][PROVINCE.GetCountry.GetFlagIconWithNoTooltip]"
 
  PEACE_TREATY_CEDE_AREA: "[COUNTRY.GetFlagIcon][COUNTRY.GetAdjective] một phần của [AREA.GetName] đến [TARGET_COUNTRY.GetNameWithFlag]"
- PEACE_TREATY_CEDE_AREA_short: "@[COUNTRY.GetFlag]! [AREA.GetNameWithNoTooltip] đến [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ PEACE_TREATY_CEDE_AREA_short: "@! [AREA.GetNameWithNoTooltip] đến [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip][COUNTRY.GetFlagIconWithNoTooltip]"
 
  PEACE_TREATY_CEDE_CITY: "[LOCATION.GetName] đến [TARGET_COUNTRY.GetNameWithFlag]"
  PEACE_TREATY_CEDE_CITY_short: "[LOCATION.GetNameWithNoTooltip]"
@@ -1230,11 +1230,11 @@
  PEACE_TREATY_TRANSFER_SUBJECT_short: "Chuyển [COUNTRY.GetNameWithFlag] từ [COUNTRY.GetDiplomacy.GetOverlord.GetNameWithNoTooltip] sang [TARGET_COUNTRY.GetNameWithNoTooltip]"
 
  PEACE_TREATY_SUBJECT_OF: "[TARGET_COUNTRY.GetFlagIcon] [TARGET_COUNTRY.GetName] trở thành [SUBJECT_TYPE.GetName] của [COUNTRY.GetNameWithFlag]"
- PEACE_TREATY_SUBJECT_OF_short: "@[TARGET_COUNTRY.GetFlag]! [TARGET_COUNTRY.GetNameWithNoTooltip] trở thành một [SUBJECT_TYPE.GetNameWithNoTooltip]"
+ PEACE_TREATY_SUBJECT_OF_short: "@! [TARGET_COUNTRY.GetNameWithNoTooltip] trở thành một [SUBJECT_TYPE.GetNameWithNoTooltip][TARGET_COUNTRY.GetFlagIconWithNoTooltip]"
 
  PEACE_TREATY_ROYAL_MARRIAGE: "Một [royal_marriage|e] giữa [CHARACTER.GetName] và [TARGET_CHARACTER.GetName] sẽ củng cố mối liên kết giữa [TARGET_COUNTRY.GetLongNameWithFlag] và [COUNTRY.GetLongNameWithFlag]."
  PEACE_TREATY_ROYAL_MARRIAGE_short: "[Localize('game_concept_royal_marriage')] giữa [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip] và [COUNTRY.GetNameWithFlagWithNoTooltip]."
- 
+
  PEACE_TREATY_UNION: "[COUNTRY.GetNameWithFlag] cài đặt [Character.GetName] như [ruler|e] của [TARGET_COUNTRY.GetNameWithFlag], tạo ra một Liên minh Cá nhân nếu cần thiết,"
  PEACE_TREATY_UNION_short: "[Character.GetShortNameWithNoTooltip] trở thành [ruler] của [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
 
@@ -1249,10 +1249,10 @@
 
  PEACE_TREATY_ANNUL_TREATIES: "[COUNTRY.GetNameWithFlag] hủy bỏ tất cả #L #TOOLTIP:$TREATIES$ treaties#! #! với [TARGET_COUNTRY.GetNameWithFlag] trong #Y $MONTHS$#! tháng"
  PEACE_TREATY_ANNUL_TREATIES_short: "[COUNTRY.GetNameWithFlag] hủy bỏ tất cả #L #TOOLTIP:$TREATIES$ treaties#! #! với [TARGET_COUNTRY.GetNameWithFlag]"
- 
- 
- PEACE_TREATY_FORCE_MIGRATE: "[COUNTRY.GetNameWithFlag] di chuyển ra xa khỏi [PROVINCE.GetName]"
- PEACE_TREATY_FORCE_MIGRATE_short: "[COUNTRY.GetNameWithFlagWithNoTooltip] di chuyển ra xa khỏi [PROVINCE.GetNameWithNoTooltip]"
+
+
+ PEACE_TREATY_FORCE_MIGRATE: "[COUNTRY.GetNameWithFlag] di chuyển ra xa khỏi [LOCATION.GetName]"
+ PEACE_TREATY_FORCE_MIGRATE_short: "[COUNTRY.GetNameWithFlagWithNoTooltip] di chuyển ra xa khỏi [LOCATION.GetNameWithNoTooltip]"
 
 
  PEACE_TREATY_ANNEX_REVOLTER: "[COUNTRY.GetName] sáp nhập [revolter|e] [TARGET_COUNTRY.GetNameWithFlag]"
@@ -1269,7 +1269,7 @@
 
  PEACE_TREATY_GRANT_INDEPENDENCE_SEPARATE: "[COUNTRY.GetNameWithFlag] được trao quyền độc lập"
  PEACE_TREATY_GRANT_INDEPENDENCE_SEPARATE_short: "[COUNTRY.GetNameWithFlagWithNoTooltip] trao quyền độc lập cho họ"
- 
+
  PEACE_TREATY_BLOCKED_NO_UNION_CB: "@trigger_no! Chúng ta không thể thiết lập một Liên minh Cá nhân với họ mà không sử dụng [ShowCasusBelliName('cb_claim_throne')] [casus_belli|e]."
  PEACE_TREATY_BLOCKED_WAR_GOAL: "@trigger_no! [war_goal|e] $NAME|Y$ ngăn chặn hiệp ước này."
  PEACE_TREATY_NO_RULER: "@trigger_no! Người претендент lên ngôi, [CHARACTER.GetName], đã chết."
@@ -1331,7 +1331,7 @@
  UPKEEP_THEY_GREAT_POWER: "Họ là một [great_power|e]"
  UPKEEP_NUM_MEMBERS: "Từ Số lượng thành viên"
  UPKEEP_TOTAL_ECO_BASE: "Tổng [economical_base|e]"
- 
+
  ANTAGONISM_TT_TITLE: "Sự phá vỡ đối kháng"
  ANTAGONISM_TT_NONE_CAUSED: "[AntagonismBombSpecWrap.GetAntagoniser.GetName] sẽ không phải chịu bất kỳ [antagonism|e] nào với hiệp ước này."
  ANTAGONISM_BREAKDOWN_DESC: "[COUNTRY.GetName] sẽ chịu một mức cơ sở [antagonism|e] là $BASE|-=2$."
@@ -1353,9 +1353,9 @@
  ANTAGONISM_NOT_TARGET: "$NAME$ không phải là Mục tiêu: $VAL|-=%$\n"
  PEACE_TREATY_ANTAGONISM_COUNTRY_LOCATIONS: "Điều này là do\nTừ $COUNT$ địa điểm: $VAL$"
  NO_ANTAGONISM_IN_REVOLT_WAR: "Không có [antagonism|e] lợi ích nào từ việc lấy đồ trong [war|e] chống lại [revolter|e]."
- 
- 
- 
+
+
+
  PEACE_TREATY_IN_UI_ENTRY: "$NAME$: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|-=L$#!"
  PEACE_TREATY_IN_UI_ENTRY_POS_NO_BREAKDOWN: "$NAME$: $VAL|2+=$"
  PEACE_TREATY_IN_UI_ENTRY_POS: "$NAME$: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=L$#!"
@@ -1369,14 +1369,14 @@
  PEACECOST_PROV_DEVELOPMENT: "[development|e]: $VAL|<+=$"
  PEACECOST_PROV_CITIZENS: "[population|e]: $VAL|<+=$"
  PEACECOST_PROV_BUILDINGS: "[buildings|e]: $VAL|<+=$"
- 
+
  PEACECOST_INDEPENDENCE_BASE: "Cơ sở: $VAL|V$"
  PEACE_ANNEX_PERC: "Đây là $VAL|Y2%$ trong số tất cả các quốc gia ở [revolt|e] và [subjects|e] đang đấu tranh giành độc lập."
  #
- 
+
  PEACE_COST_EFFICIENCY_MODIFIER: "Tổng của $VAL|2G$ được chia cho $DIV|V2$ do hiệu suất $EFF|+=2%$"
- 
- 
+
+
  PEACE_COST_REVOLT_WAR: "Lấy lại từ Revolter: $VAL|+=%$\n"
  PEACE_COST_ON_SMALL_NATION: "[LOCATION.GetName] là một phần lớn của [COUNTRY.GetNameWithFlag]: $VAL|+=%$\n"
  PEACE_COST_UNOCCUPIED: "[LOCATION.GetName] có một [fort|e] và không bị chiếm dụng: $VAL|+=%$\n"
@@ -1393,17 +1393,17 @@
  PEACE_TREATY_S_WAR_REPARATIONS: "[war_reparations|e]: $VAL|+=$"
  PEACE_TREATY_S_ANNUL_TREATIES: "Hủy bỏ [treaties|e]: $VAL|+=$"
  PEACE_TREATY_S_FORCE_MIGRATE: "Lực [migrate|e]: $VAL|+=$"
- 
+
  #
  PEACE_GOLD_BASE: "Thu nhập trung bình: $BASE|Y$"
  PEACE_GOLD_PER_MONTHLY: "Chi phí hòa bình trên mỗi thu nhập: $COST|2$"
- 
+
  PEACE_WARGOAL_MODIFIER: "[war_goal|e] $NAME$: $VAL|2-=%$"
  PEACE_RETURN_CORE_MULTIPLIER: "Hệ số nhân đối kháng cốt lõi trả về: $VAL|2-=%$"
  PEACE_PLACE_NON_UNION_MAKING_CHARACTER_DISCOUNT: "Giảm giá do không tạo [union|e]: $VAL|2-=%$"
  PEACE_TREATY_TYPE_MODIFIER: "$NAME$: $VAL|2-=%$"
  PEACE_TREATY_SUBJECT_TYPE_MODIFIER: "$NAME$ [subject_type|e]: $VAL|2-=%$"
- 
+
  PEACE_TREATY_MINIMUM_COST: "Chi phí hòa bình tối thiểu: $COST|2R$"
  PT_NAME_RELEASE: "(Release Nation)"
  PT_NAME_CANCEL_SUBJECT: "(Hủy chủ đề)"
@@ -1427,7 +1427,7 @@
  sell_province_final: "[SCOPE.sLocation('target_location').GetName] sẽ được bán cho [SCOPE.sCountry('recipient').GetName] với giá [SCOPE.GetValue('target_price')|0][gold_i]"
  buy_province_final: "Chúng tôi sẽ mua [SCOPE.sLocation('target_location').GetName] từ [SCOPE.sCountry('recipient').GetName] với giá [SCOPE.GetValue('target_price')|0][gold_i]"
  choose_a_location_first: "Chọn [location|e] đầu tiên"
- 
+
  sell_buy_location_price: "Tổng chi phí:"
  sell_buy_send_offer: "$PEACE_OFFER_SEND_OFFER$"
 
@@ -1492,14 +1492,14 @@
  SUBJECT_BENEFITS_FOR_SUBJECT_TT: "Lợi ích cho [subject|e]"
  SUBJECT_MONTHLY_TT: "Ảnh hưởng hàng tháng"
  SUBJECT_DIPLOMATIC_TT: "Quy tắc ngoại giao"
- 
- 
- 
+
+
+
  SUBJECT_OF_HEADER_TT: "[Country.GetNameWithNoTooltip] là một [SubjectType.GetNameWithNoTooltip] của [Country.GetDiplomacy.GetOverlord.GetLongNameWithNoTooltip]"
- 
- 
- 
- SUBJECT_INSTITUTION_SPREAD: "$EFFECT_LIST_BULLET$$NAME$ lan rộng $VAL|+=2%$ [embraced|e] [institutions|e] tới $CAPITAL$."
+
+
+
+ SUBJECT_INSTITUTION_SPREAD: "$EFFECT_LIST_BULLET$$NAME$ lan rộng  [embraced|e] [institutions|e] tới $CAPITAL$.$VAL|+=2$"
 
  SUBJECT_TYPE_SHARES_EXPLORATION: "$EFFECT_LIST_BULLET$$SUBJECT$ chia sẻ bất kỳ phát hiện nào trên bản đồ với $OVERLORD$."
  SUBJECT_TYPE_GIVES_MERCHANT: "$EFFECT_LIST_BULLET$$SUBJECT$ trao $VALUE|2%$ [merchants|e] của họ cho $OVERLORD$."
@@ -1509,7 +1509,7 @@
  SUBJECT_TYPE_OVERLORD_INHERITS: "$EFFECT_LIST_BULLET$$OVERLORD$ sẽ ngay lập tức [annex|e] $SUBJECT$ nếu họ không có [heir|e] khi [ruler|e] của họ chết."
  SUBJECT_TYPE_HAS_OVERLORD_RULER: "\n$EFFECT_LIST_BULLET$$SUBJECT$ có cùng thước kẻ với $OVERLORD$."
  SUBJECT_TYPE_CAN_BE_ANNEXED: "$EFFECT_LIST_BULLET$$SUBJECT$ có thể [annexed|e] trở thành $OVERLORD$ vào một thời điểm nào đó trong tương lai."
- SUBJECT_TYPE_ANNEXATION_SPEED: "$EFFECT_LIST_BULLET$$SUBJECT$ có thể [annexed|e] đạt được tiến độ $VAL|+=2$ mỗi tháng."
+ SUBJECT_TYPE_ANNEXATION_SPEED: "$EFFECT_LIST_BULLET$$SUBJECT$ có thể [annexed|e] đạt được tiến độ $VAL|+=2$ mỗi tháng.\n"
  SUBJECT_TYPE_ANNEXATION_YEARS: "$EFFECT_LIST_BULLET$$SUBJECT$ chỉ có thể là [annexed|e] sau $VAL|V$ năm."
  SUBJECT_TYPE_OPINION: "$EFFECT_LIST_BULLET$$SUBJECT$ chỉ có thể là [annexed|e] nếu họ có ít nhất một $VAL|+=$ [opinion|e] của $OVERLORD$."
  SUBJECT_TYPE_COSTS_DIPLOMATIC_SLOT: "$EFFECT_LIST_BULLET$$OVERLORD$ cần $VAL|R2$ [diplomatic_capacity|e] để duy trì mối quan hệ này."
@@ -1543,10 +1543,10 @@
  NOT_A_SUBJECT_SPECIFIC: "[COUNTRY.GetName] KHÔNG phải là [SUBJECT_TYPE.GetName]."
  DIPLOMACY_SUBJECT_TYPE_NOT_VALID: "Không thể cung cấp [COUNTRY.GetName] một [SUBJECT_TYPE.GetName] do:\n$WHY$"
  DIPLOMACY_SUBJECT_TYPE_REQUEST_NOT_VALID: "Không thể yêu cầu từ [COUNTRY.GetName] để trở thành [SUBJECT_TYPE.GetName] vì:\n$WHY$"
- DIPLOMACY_TARGET_OF_IO: "[COUNTRY.GetName] là mục tiêu của một [international_organization|e]"
+ DIPLOMACY_TARGET_OF_IO: "[COUNTRY.GetName] là mục tiêu của một [international_organization|e]@trigger_no!"
  DIPLOMACY_TARGET_CANNOT_BE_SUBJUGATED: "[COUNTRY.GetName] không thể bị khuất phục do $NAME$ [modifier|e]"
  DIPLOMACY_ACTOR_CANNOT_BE_SUBJUGATED: "Chúng ta không thể trở thành thần dân của bất kỳ ai do $NAME$ [modifier|e]"
- 
+
  # Vassal
  OFFER_vassal_TOOLTIP_HEADER: "Yêu cầu [TARGET_COUNTRY.GetName] trở thành chư hầu"
  OFFER_vassal_TOOLTIP_HEADER_NO_TARGET: "Yêu cầu [country|e] trở thành chư hầu"
@@ -1573,7 +1573,7 @@
  BREAK_vassal_NEWDESC: "Chúng ta có muốn ngừng làm chư hầu của [COUNTRY.GetName] không?\n Điều này sẽ khiến mối quan hệ của chúng ta xấu đi, và họ sẽ có [casus_belli|e] ác cảm với chúng ta!"
  OFFER_vassal_DESC: "Hãy yêu cầu họ trở thành chư hầu của chúng ta, và chúng ta sẽ bảo vệ họ."
  REQUEST_vassal_DESC: "Hãy đề nghị trở thành chư hầu của họ, và họ sẽ bảo vệ chúng ta."
- CANCEL_vassal_DESC: "Chấm dứt trạng thái chư hầu với @[COUNTRY.GetFlag]! [COUNTRY.GetName]."
+ CANCEL_vassal_DESC: "Chấm dứt trạng thái chư hầu với @! [COUNTRY.GetName].[COUNTRY.GetFlagIconWithNoTooltip]"
  CANCEL_appanage_DESC: "Kết thúc trạng thái Appanage."
  BREAK_vassal_DESC: "Hãy chấm dứt thân phận chư hầu."
  OFFER_vassal_REQTITLE: "Yêu cầu biến chúng tôi thành chư hầu"
@@ -1637,7 +1637,7 @@
  REQUEST_march_AT_WAR: "$country_is_at_war$"
  OFFER_march_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
  REQUEST_march_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
- 
+
  #generic change to strings - no need for all that duplication
  OFFER_SUBJECT_TOOLTIP_HEADER: "Yêu cầu [TARGET_COUNTRY.GetName] trở thành [SUBJECT_TYPE.GetName] của chúng tôi"
  REQUEST_SUBJECT_TOOLTIP_HEADER: "Đề nghị trở thành [SUBJECT_TYPE.GetName] của [TARGET_COUNTRY.GetName]"
@@ -1655,7 +1655,7 @@
  secessionists_overlord_modifier: "Những người ly khai"
  colonial_nation_subject_modifier: "Là một quốc gia thuộc địa"
  secessionists_subject_modifier: "Là một người ly khai"
- 
+
   # Dominion
  OFFER_dominion_TOOLTIP_HEADER: "Yêu cầu [TARGET_COUNTRY.GetName] trở thành Lãnh thổ"
  OFFER_dominion_TOOLTIP_HEADER_NO_TARGET: "Yêu cầu [country|e] trở thành Lãnh thổ"
@@ -1700,7 +1700,7 @@
  REQUEST_dominion_AT_WAR: "$country_is_at_war$"
  OFFER_dominion_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
  REQUEST_dominion_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
- 
+
   # Fiefdom
  OFFER_fiefdom_TOOLTIP_HEADER: "Yêu cầu [TARGET_COUNTRY.GetName] trở thành một Lãnh địa"
  OFFER_fiefdom_TOOLTIP_HEADER_NO_TARGET: "Yêu cầu [country|e] trở thành Lãnh địa"
@@ -1745,7 +1745,7 @@
  REQUEST_fiefdom_AT_WAR: "$country_is_at_war$"
  OFFER_fiefdom_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
  REQUEST_fiefdom_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
- 
+
  # Hanseatic Member
  hanseatic_member_overlord_modifier: "Lãnh đạo của Liên minh Hanseatic"
  hanseatic_member_subject_modifier: "Thành viên của Liên minh Hanseatic"
@@ -1762,25 +1762,25 @@
  OFFER_hanseatic_member_CATEGORY: "CATEGORY_FRIENDLY_ACTIONS"
  REQUEST_hanseatic_member_CATEGORY: "CATEGORY_FRIENDLY_ACTIONS"
  CANCEL_hanseatic_member_CATEGORY: "CATEGORY_HOSTILE_ACTIONS"
- 
+
  OFFER_hanseatic_member_NEWDESC: "Chúng tôi có muốn đề nghị [COUNTRY.GetName] trở thành thành viên của Liên đoàn Hanseatic không?"
  REQUEST_hanseatic_member_NEWDESC: "Chúng tôi có muốn xin gia nhập Liên đoàn Hanseatic không?"
  CANCEL_hanseatic_member_NEWDESC: "Chúng ta có muốn chấm dứt tư cách thành viên của [COUNTRY.GetName] trong Liên minh Hanseatic không?"
- 
+
  OFFER_hanseatic_member_DESC: "Hãy đề nghị họ trở thành thành viên của Liên minh Hanseatic."
  REQUEST_hanseatic_member_DESC: "Đề nghị chúng ta trở thành thành viên của Liên minh Hanseatic."
  CANCEL_hanseatic_member_DESC: "Tước bỏ tư cách thành viên của họ trong Liên minh Hanseatic."
- 
+
  OFFER_hanseatic_member_REQDESC: "[COUNTRY.GetName] đang yêu cầu chúng ta trở thành thành viên của Liên minh Hanseatic. Điều này sẽ có tác động sau:\n$INFO$"
  REQUEST_hanseatic_member_REQDESC: "Chúng tôi yêu cầu [COUNTRY.GetName] trở thành thành viên của Liên đoàn Hanseatic. Điều này sẽ có tác động sau:\n$INFO$"
  CANCEL_hanseatic_member_REQDESC: "Chúng tôi sẽ thu hồi tư cách thành viên."
- 
+
  OFFER_hanseatic_member_TOO_LOW: "@trigger_no! Để [COUNTRY.GetLongName] trở thành thành viên của Liên minh Hanseatic, họ phải có ý kiến về chúng ta ít nhất là $NEED|Y$, trong khi hiện tại họ chỉ có ý kiến $VAL|Y0$."
  REQUEST_hanseatic_member_TOO_LOW: "@trigger_no! Để trở thành thành viên của Liên minh Hanseatic, ý kiến của chúng tôi về [COUNTRY.GetLongName] phải ít nhất là $NEED|Y$, trong khi hiện tại chỉ là $VAL|Y0$."
- 
+
  CANCEL_hanseatic_member_NOT_IN_TRUCE: "$not_possible_to_break_subject_in_truce$"
  BREAK_hanseatic_member_NOT_IN_TRUCE: "$not_possible_to_break_subject_in_truce$"
- 
+
  OFFER_hanseatic_member_ALREADY_SUBJECT: "$country_already_a_subject$"
  REQUEST_hanseatic_member_ALREADY_SUBJECT: "$country_already_a_subject$"
  OFFER_hanseatic_member_AT_WAR: "$country_is_at_war$"
@@ -2183,34 +2183,34 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  #########
  AM_hanseatic_member: "$LIST$ Lãnh đạo Liên minh Hanseatic."
  LEAD_hanseatic_member: "$LIST$ là một [SUBJECT_TYPE.GetName]"
- 
+
  LEAD_client_state: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_client_state: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  LEAD_conquistador: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_conquistador: "[SUBJECT_TYPE.GetName] cho $LIST$."
- 
+
  LEAD_dominion: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_dominion: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  LEAD_fiefdom: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_fiefdom: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  LEAD_colonial_nation: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_colonial_nation: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  AM_state_bank: "[SUBJECT_TYPE.GetName] của $LIST$."
  LEAD_state_bank: "$LIST$ là một [SUBJECT_TYPE.GetName]"
- 
+
  LEAD_march: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_march: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  LEAD_secessionists: "$LIST$ là những người ly khai muốn gia nhập phe cầm quyền."
  AM_secessionists: "Những người ly khai muốn tham gia $LIST$"
- 
+
  LEAD_trade_company: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_trade_company: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  LEAD_vassal: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_vassal: "[SUBJECT_TYPE.GetName] của $LIST$."
 
@@ -2222,7 +2222,7 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
 
  LEAD_uc_bey: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_uc_bey: "[SUBJECT_TYPE.GetName] của $LIST$."
- 
+
  LEAD_tusi: "$LIST$ là một [SUBJECT_TYPE.GetName]"
  AM_tusi: "[SUBJECT_TYPE.GetName] của $LIST$."
 
@@ -2311,8 +2311,8 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  generic_war_goal_superiority_desc: "[war_goal|e] là để thể hiện sự vượt trội. Người tham gia sẽ nhận được nhiều hơn [war_score|e] từ việc chiến thắng các trận chiến. \n Tích lũy được nhiều hơn $THRESHOLD|Y%$ [war_score|e] từ các trận chiến thắng sẽ mang lại cho chúng ta một [war_score|e] điểm tích lũy."
  generic_war_goal_enforce_military_access: "$generic_war_goal_superiority$"
  generic_war_goal_enforce_military_access_desc: "$generic_war_goal_superiority_desc$"
- generic_war_goal_independence: "Giải phóng [PROVINCE.GetCountry.GetNameWithNoTooltip]"
- generic_war_goal_independence_desc: "[war_goal|e] đang kiểm soát toàn bộ [country|e] của [PROVINCE.GetCountry.GetName].\n Phe độc lập sẽ giành được [war_score_with_icon|e] nếu họ ngăn cản [overlord|e] cũ của họ khỏi [occupying|e] lãnh thổ của họ.\n\n [subject|e] cũ cần phải củng cố nền độc lập của họ thông qua một [peace_treaty|e]. Một [white_peace_with_icon|e] sẽ khôi phục lại hiện trạng trước [war|e]."
+ generic_war_goal_independence: "Giải phóng [COUNTRY.GetNameWithNoTooltip]"
+ generic_war_goal_independence_desc: "[war_goal|e] đang kiểm soát toàn bộ [country|e] của .\n Phe độc lập sẽ giành được [war_score_with_icon|e] nếu họ ngăn cản [overlord|e] cũ của họ khỏi [occupying|e] lãnh thổ của họ.\n\n [subject|e] cũ cần phải củng cố nền độc lập của họ thông qua một [peace_treaty|e]. Một [white_peace_with_icon|e] sẽ khôi phục lại hiện trạng trước [war|e].[COUNTRY.GetName]"
  generic_war_goal_destroy_army: "Tiêu diệt quân đội"
  generic_war_goal_destroy_army_desc: "[war_goal|e] là tiêu diệt kẻ thù [armies|e]. Nếu một bên có [army|e] và bên kia không có, họ sẽ nhận được một tiếng tích tắc [war_score|e]."
  #
@@ -2417,15 +2417,15 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  war_goal_superiority_horde_desc: "[war_goal|e] nhằm thể hiện ưu thế quân sự. Nhận thưởng [war_score|e] khi thắng các trận chiến trên bộ."
  war_goal_humiliate_desc: "[war_goal|e] là làm nhục đối thủ. Nhận được [war_score|e] từ những chiến thắng trong các trận đánh và từ việc chiếm đóng lãnh thổ địch."
  war_goal_conquer_province: "Lấy [PROVINCE.GetNameWithNoTooltip]"
- war_goal_conquer_province_desc: "[war_goal|e] là lấy [PROVINCE.GetNameWithNoTooltip]."
+ war_goal_conquer_province_desc: "[war_goal|e] là lấy .[PROVINCE.GetName]"
  war_goal_imperial_ban_conquer_province: "$war_goal_conquer_province$"
  war_goal_imperial_ban_conquer_province_desc: "$war_goal_conquer_province_desc$"
  war_goal_parliament_conquer_province: "Lấy [PROVINCE.GetNameWithNoTooltip]"
- war_goal_parliament_conquer_province_desc: "[war_goal|e] là lấy [PROVINCE.GetNameWithNoTooltip]."
+ war_goal_parliament_conquer_province_desc: "[war_goal|e] là lấy .[PROVINCE.GetName]"
  war_goal_fabricated_conquer_province: "Lấy [PROVINCE.GetNameWithNoTooltip]"
- war_goal_fabricated_conquer_province_desc: "[war_goal|e] là lấy [PROVINCE.GetNameWithNoTooltip]."
+ war_goal_fabricated_conquer_province_desc: "[war_goal|e] là lấy .[PROVINCE.GetName]"
  war_goal_religious_conquer_province: "Lấy [PROVINCE.GetNameWithNoTooltip]"
- war_goal_religious_conquer_province_desc: "[war_goal|e] là lấy [PROVINCE.GetNameWithNoTooltip]."
+ war_goal_religious_conquer_province_desc: "[war_goal|e] là lấy .[PROVINCE.GetName]"
  war_goal_superiority_force_migration_desc: "$generic_war_goal_superiority_desc$"
  war_goal_take_capital_imperial_desc: "[war_goal|e] là chiếm kinh đô của kẻ thù."
  war_goal_take_capital_enforce_hegemon_demands_desc: "$generic_war_goal_take_capital_desc$"
@@ -2474,7 +2474,7 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
 
  war_goal_superiority_restore_roman_borders: "Khôi phục $ROM_ADJ$ Đường viền"
  war_goal_superiority_restore_roman_borders_desc: "Vinh quang của $ROM$ đang chờ đợi! Sự kết thúc của một thời kỳ suy tàn báo hiệu sự trở lại huy hoàng và vàng son của một đế chế lừng lẫy nhất. Giờ đây, chúng ta hãy giành lại [ShowScriptedGeographyName('roman_borders_geography')] của mình! \n\nNhận phần thưởng [war_score|e] từ việc chiến thắng các cuộc vây hãm và [occupying|e] lãnh thổ của kẻ thù trong [ShowScriptedGeographyName('roman_borders_geography')]. Kẻ thù nhận được điểm [war_score|e] cho mỗi [locations|e] của chúng trong những khu vực này mà chúng ta chưa [occupied|e]."
- 
+
  WARGOAL_VS_PROV: "[province|e]"
  WARGOAL_VS_COUNTRY: "[country|e]"
  WG_ATT_CONQUER_COST_FACTOR: "[conquer|e] Chi phí cho kẻ tấn công: $VAL|-=%V$"
@@ -2494,24 +2494,24 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  OCCUPATION_SCORE_HEADER: "Chiếm đóng và phong tỏa"
  OCCUPATION_SCORE: "[occupations|e] và [blockades|e]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+=%/$#!"
  MAX_WAR_SCORE: "Max [war_score|e] đang $MAX$ trong một vụ kiện hòa giải riêng biệt."
- BATTLE_SCORE_ENTRY: "$NAME$: $VAL|+=2%/$#!"
- COMPLETE_VICTORY_REASON_UNCONDITIONAL_SURRENDER: "$SIDE$ có [unconditionally_surrendered|e]"
- COMPLETE_VICTORY_REASON_WAR_EXHAUSTION: "$SIDE$ có quá nhiều [war_exhaustion|e]: $VAL|+=2%$"
- COMPLETE_VICTORY_REASON_OCCUPATION: "$SIDE$ đã kín chỗ: $VAL|+=2%$"
- COMPLETE_VICTORY_REASON_NO_ARMY: "$SIDE$ không có quân đội: $VAL|+=2%$"
- CB_WAR_GOAL: "[war_goal|e] $WG$"
+ BATTLE_SCORE_ENTRY: "#TOOLTIP:$BREAKDOWN_TAG$ $NAME$#!: $VAL|+=2%/$#!"
+ COMPLETE_VICTORY_REASON_UNCONDITIONAL_SURRENDER: "$SIDE$ có [unconditionally_surrendered|e]\n"
+ COMPLETE_VICTORY_REASON_WAR_EXHAUSTION: "$SIDE$ có quá nhiều [war_exhaustion|e]: $VAL|+=2%$\n"
+ COMPLETE_VICTORY_REASON_OCCUPATION: "$SIDE$ đã kín chỗ: $VAL|+=2%$\n"
+ COMPLETE_VICTORY_REASON_NO_ARMY: "$SIDE$ không có quân đội: $VAL|+=2%$\n"
+ CB_WAR_GOAL: "[war_goal|e] $WG$\n"
  WAR_GOAL: "[war_goal|e]"
  WAR_GOAL_PROGRESS: "$PROGRESS|%Y$ trong số [war_goal|e] đã hoàn thành."
  WAR_GOALS: "[war_goals|e]"
- WARSCORE_FROM_TICKING: "$SIDE$ Tích tắc: $VAL|+=2%/$"
- WARSCORE_FROM_BONUSES: "$SIDE$ Tiền thưởng: $VAL|+=2%/$"
+ WARSCORE_FROM_TICKING: "$SIDE$ Tích tắc: $VAL|+=2%/$\n"
+ WARSCORE_FROM_BONUSES: "$SIDE$ Tiền thưởng: $VAL|+=2%/$\n"
  WARSCORE_OCCUPATION: "$WHO$ $ADJ$ Nghề nghiệp của $NAME$: $VAL|+=2$\n"
- WARSCORE_B_OCCUPATION: "$WHO$ $ADJ$ Kiểm soát $NAME$: $VAL|+=2$\n"
+ WARSCORE_B_OCCUPATION: "$WHO$ $ADJ$ Kiểm soát $NAME$: $VAL|+=2$\n$OWNER$"
  WAR_GOAL_NAVALSUPERIORITY_BONUS_WARSCORE_DESC: "Người tấn công nhận được điểm thưởng chiến đấu $ASCORE|Y$ từ [war_goal|e]. \n Người phòng thủ nhận được điểm thưởng chiến đấu $DSCORE|Y$ từ [war_goal|e]."
  WAR_GOAL_SUPERIORITY_BONUS_WARSCORE_DESC: "Người tấn công nhận được điểm thưởng chiến đấu $ASCORE$ từ [war_goal|e]. \n Người phòng thủ nhận được điểm thưởng chiến đấu $DSCORE|Y$ từ [war_goal|e]."
- WAR_GOAL_CONTROLLER_ATTACKER: "[war_goal|e] Kẻ tấn công điều khiển $WHICH|Y$"
- WAR_GOAL_CONTROLLER_DEFENDER: "[war_goal|e] Điều khiển Defender $WHICH|Y$"
- WAR_GOAL_CONTROLLER_NOONE: "Không ai kiểm soát [war_goal|e]$WHICH|Y$"
+ WAR_GOAL_CONTROLLER_ATTACKER: "[war_goal|e] Kẻ tấn công điều khiển $WHICH|Y$\n"
+ WAR_GOAL_CONTROLLER_DEFENDER: "[war_goal|e] Điều khiển Defender $WHICH|Y$\n"
+ WAR_GOAL_CONTROLLER_NOONE: "Không ai kiểm soát [war_goal|e]$WHICH|Y$\n"
 
  WAR_GOAL_CONTROLLER_ATTACKER_HAS_ARMY: "[war_goal|e] Các hậu vệ không có [armies|e]"
  WAR_GOAL_CONTROLLER_DEFENDER_HAS_ARMY: "[war_goal|e] Kẻ tấn công không có [armies|e]"
@@ -2575,10 +2575,10 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  ROYAL_MARRIAGE_TOOLTIP_HEADER: "Đề xuất hôn nhân hoàng gia với [TARGET_COUNTRY.GetName]."
  ROYAL_MARRIAGE_TOOLTIP_HEADER_NO_TARGET: "Đề xuất hôn nhân hoàng gia với một [country|e]."
  ROYAL_MARRIAGE_FLAVOR: "Việc này sẽ kết hôn một nhân vật từ hoàng gia của chúng ta với một nhân vật từ hoàng gia của họ, giúp chúng ta xích lại gần nhau hơn."
- ROYAL_MARRIAGE_NOT_ROYAL_MARRIAGE: "@trigger_no![COUNTRY.GetName] là một [COUNTRY.GetGovernment.GetGovernmentType.GetName], và họ không làm [royal_marriages|e]"
- ROYAL_MARRIAGE_NOT_SAME_GROUP: "@trigger_no!Cái [TARGET_COUNTRY.GetLongName] không phải là [COUNTRY.GetReligion.GetGroup.GetAdjective], nên chúng ta không thể làm [royal_marriages|e] với chúng."
- ROYAL_MARRIAGE_NOT_SAME: "@trigger_no![COUNTRY.GetName] là một [COUNTRY.GetGovernment.GetGovernmentType.GetName], và kiểu [ruler|e] của họ không phải là người mà chúng ta làm [royal_marriages|e] với."
- ROYAL_MARRIAGE_ALREADY: "@trigger_no! Chúng ta đã có một cuộc hôn nhân hoàng gia giữa các quốc gia của chúng ta rồi."
+ ROYAL_MARRIAGE_NOT_ROYAL_MARRIAGE: "@trigger_no![COUNTRY.GetName] là một [COUNTRY.GetGovernment.GetGovernmentType.GetName], và họ không làm [royal_marriages|e][betrothals|e]"
+ ROYAL_MARRIAGE_NOT_SAME_GROUP: "@trigger_no!Cái [TARGET_COUNTRY.GetLongName] không phải là [COUNTRY.GetReligion.GetGroup.GetAdjective], nên chúng ta không thể làm [royal_marriages|e] với chúng.[betrothals|e]"
+ ROYAL_MARRIAGE_NOT_SAME: "@trigger_no![COUNTRY.GetName] là một [COUNTRY.GetGovernment.GetGovernmentType.GetName], và kiểu [ruler|e] của họ không phải là người mà chúng ta làm  với.[royal_marriage|e][betrothal|e]"
+ ROYAL_MARRIAGE_ALREADY: "@trigger_no! Chúng ta đã có một cuộc hôn nhân hoàng gia giữa các quốc gia của chúng ta rồi.[royal_marriage|e]"
  ROYAL_MARRIAGE_UNION_ALREADY: "@trigger_no! Chúng ta đã có một [union|e] giữa các quốc gia của chúng ta"
  ROYAL_MARRIAGE_PROPOSE: "Chúng ta có muốn đề nghị $RECIPIENT$ một cuộc hôn nhân hoàng gia giữa [CHARACTER.GetName] và [TARGET_CHARACTER.GetName] không? Điều này sẽ mang lại cho chúng ta #TOOLTIP:$US_BREAKDOWN_TAG$ $US|+=2$#! [prestige_i], trong khi họ được lợi #TOOLTIP:$THEM_BREAKDOWN_TAG$ $THEM|+=2$#! [prestige_i]"
  ROYAL_MARRIAGE_PROPOSE_PRESTIGE_LOSS: "Điều này sẽ mang lại cho chúng ta #TOOLTIP:$US_BREAKDOWN_TAG$ $US|+=2$#! [prestige_i], trong khi họ nhận được #TOOLTIP:$THEM_BREAKDOWN_TAG$ $THEM|+=2$#! [prestige_i]"
@@ -2651,7 +2651,7 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  COALITION_DECLARE_WAR_TOTAL_COMPARISON_SLIGHTLY_STRONGER: "Liên minh có thể giành chiến thắng trong cuộc chiến này."
  COALITION_DECLARE_WAR_TOTAL_COMPARISON_STRONGER: "Liên minh có thể sẽ thắng trong cuộc chiến này."
  INDEPENDENCE_MOVEMENT_BACKING_TITLE: "[InternationalOrganizationsView.GetInternationalOrganization.GetType.GetNameWithNoTooltip] cơ hội thắng"
- INDEPENDENCE_MOVEMENT_BACKING_DESC: "[InternationalOrganizationsView.GetInternationalOrganization.GetType.GetName] đang ước tính cơ hội chiến thắng của mình là [InternationalOrganizationsView.GetIndependenceMovementWinChance|%Y].\n\n[InternationalOrganizationsView.GetInternationalOrganization.GetName] có thể tuyên bố [war|e] một khi cơ hội chiến thắng đạt đến [InternationalOrganizationsView.GetAiIndependenceMovementThreshold|%Y].\n\n"
+ INDEPENDENCE_MOVEMENT_BACKING_DESC: "[InternationalOrganizationsView.GetInternationalOrganization.GetType.GetName] đang ước tính cơ hội chiến thắng của mình là .\n\n[InternationalOrganizationsView.GetInternationalOrganization.GetName] có thể tuyên bố [war|e] một khi cơ hội chiến thắng đạt đến .\n\n[InternationalOrganizationsView.GetIndependenceMovementView.GetIndependenceMovementWinChance|%Y][InternationalOrganizationsView.GetIndependenceMovementView.GetAiIndependenceMovementThreshold|%Y]"
 
  CASUS_BELLI_AND_WARGOAL: "[casus_belli|e] và [war_goal|e]"
  ATTACKER_WARGOAL: "$game_concept_attacker$ [war_goal|e]"
@@ -2703,14 +2703,14 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  CALL_ALLY_PROMISED_TITLE: "Gọi điện với vùng đất hứa vào $WAR$"
  CALL_CATEGORY: "CATEGORY_FRIENDLY_ACTIONS"
  CALLREQDESCTITLE: "Lời kêu gọi vũ trang"
- CALLREQDESC: "$COUNTRY$ kêu gọi chúng ta tham gia cùng họ trong [war|e] chống lại $LIST$."
+ CALLREQDESC: "$COUNTRY$ kêu gọi chúng ta tham gia cùng họ trong  chống lại $LIST$.$WAR$"
  CALLREQ_LIST: "$DATA$"
  WE_BECOME_WARLEADER_FROM_CALL: "@trigger_yes!Chúng tôi sẽ nắm quyền lãnh đạo trong việc này [war|e], và có thể được phép kêu gọi các đồng minh của chúng tôi tham gia!"
  CALLDESC: "[TARGET_COUNTRY.GetName] đáp lại lời kêu gọi của [COUNTRY.GetName] để giúp đỡ họ trong cuộc xung đột này."
  CALLNEWDESC: "Chúng ta có muốn kêu gọi sự giúp đỡ từ các Đồng minh trong thời điểm [war|e] này không?"
  CALL_TRUCE: "Họ đã đạt được thỏa thuận ngừng bắn với kẻ thù của chúng ta."
- WCRD_ATT: "Đây là một [war|e] mà họ đã bắt đầu.\nTừ chối cuộc gọi sẽ phá vỡ hiệp ước của chúng ta với người gọi, làm giảm [COUNTRY.GetBiasConfig('opinion_dishonored_alliance').GetValue|+=0] ý kiến của họ và [GetDefine('NDiplomacy', 'TRUST_CHANGE_CALL_TO_ARMS_REJECTED')|+=0] lòng tin."
- WCRD_DEF: "Đây là một hành động phòng thủ [war|e]\nTừ chối cuộc gọi sẽ phá vỡ hiệp ước của chúng ta với người gọi, làm giảm [COUNTRY.GetBiasConfig('opinion_dishonored_alliance').GetValue|+=0] ý kiến của họ và [GetDefine('NDiplomacy', 'TRUST_CHANGE_CALL_TO_ARMS_REJECTED')|+=0] lòng tin."
+ WCRD_ATT: "Đây là một [war|e] mà họ đã bắt đầu.\nTừ chối cuộc gọi sẽ phá vỡ hiệp ước của chúng ta với người gọi, làm giảm  ý kiến của họ và  lòng tin.[COUNTRY.GetBiasConfig('opinion_dishonored_alliance_offensive').GetValue|+=0][COUNTRY.GetBiasConfig('trust_call_to_arms_rejected_offensive').GetValue|+=0]"
+ WCRD_DEF: "Đây là một hành động phòng thủ [war|e]\nTừ chối cuộc gọi sẽ phá vỡ hiệp ước của chúng ta với người gọi, làm giảm  ý kiến của họ và  lòng tin.[COUNTRY.GetBiasConfig('opinion_dishonored_alliance_defensive').GetValue|+=0][COUNTRY.GetBiasConfig('trust_call_to_arms_rejected_defensive').GetValue|+=0][casus_belli|e]"
  RELEASETITLE: "Thả tù nhân"
  RELEASE_DESC: "Thả tù nhân trở về quê hương của họ"
  RELEASENEWDESC: "Chúng ta có muốn trả lại $NAME$ cho $COUNTRY$ không?"
@@ -2760,7 +2760,7 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
 #
  buy_military_access: "Mua quyền truy cập quân sự"
  buy_fleet_basing_rights: "Mua quyền đặt căn cứ hạm đội"
- 
+
 ### New diplomacy window
  NO_DIPLO_RELATIONS: "@trigger_no! Không có quan hệ ngoại giao với chúng tôi."
  DIPLO_RELATIONS_TT: "[country|e] này có $AMOUNT$ quan hệ ngoại giao với chúng tôi:"
@@ -2835,8 +2835,8 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  NOT_GREAT_POWER_BANNER: "Quốc gia này không phải là một [great_power|e]"
  SELECT_ACTIONS: "Mở tất cả các hoạt động ngoại giao"
  DIPLOMATIC_REPUTATION: "Danh tiếng ngoại giao"
- VOTED_ENTRY: "$EFFECT_LIST_BULLET$@[COUNTRY.GetFlag]! [COUNTRY.GetName|Y] đã bình chọn cho @[TARGET_COUNTRY.GetFlag]! [TARGET_COUNTRY.GetName] với #TOOLTIP:$BREAKDOWN_TAG$ $AMOUNT|L0$#! phiếu bầu"
- NOT_VOTED_ENTRY: "$EFFECT_LIST_BULLET$@[COUNTRY.GetFlag]! [COUNTRY.GetName|Y] có $AMOUNT|0$ phiếu chưa được sử dụng"
+ VOTED_ENTRY: "@!  đã bình chọn cho @!  với #TOOLTIP:$BREAKDOWN_TAG$ $AMOUNT|L0$#! phiếu bầu[COUNTRY.GetFlagIconWithNoTooltip][COUNTRY.GetName]"
+ NOT_VOTED_ENTRY: "$EFFECT_LIST_BULLET$@! [COUNTRY.GetName|Y] có $AMOUNT|0$ phiếu chưa được sử dụng[COUNTRY.GetFlagIconWithNoTooltip]"
  VOTED_ENTRY_BREAKDOWN_FORMAT: "$KEY$: $VALUE|0$"
  ONE_VOTE_PER_COUNTRY: "Mỗi quốc gia có một phiếu bầu."
  TRUST_MODIFIER: "[trust|e]: $VALUE|-=%Y$"
@@ -2902,7 +2902,7 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  DIPLOMACY_WILL_NOT_ACCEPT: "Sẽ KHÔNG chấp nhận"
  DIPLOMACY_PLAYER_ACTION_CLICK: "Nhấp chuột để chọn [country|e] đến $ACTION$."
  DIPLOMACY_NO_COUNTRIES: "@trigger_no! Không có [countries|e] lựa chọn nào cho hành động ngoại giao này."
- 
+
  RIVALS_SELECT_RIVAL: "Chọn [rival|e]"
  RIVALS_SELECT_RIVAL_DESC: "$game_concept_rival_desc$"
  RIVALS_SELECT_RIVAL_SPECIFIC_DESC: "Chọn [COUNTRY.GetName] làm [rival|e]."
@@ -3013,7 +3013,7 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  ANTAGONISM_SAMELANGUAGE: "Nói giống nhau [language|e]"
  ANTAGONISM_SAMELANGUAGEFAMILY: "Giống nhau [language_family|e]"
  ANTAGONISM_FOREIGN_LANGUAGE: "Nước ngoài [language_family|e]"
- 
+
  CALL_TO_WAR_DISLOYAL_SUBJECT: "[COUNTRY.GetName] không thể được gọi vào vì họ không trung thành."
  CALL_TO_WAR_ALREADY_DECLINED: "[COUNTRY.GetName] không thể được triệu tập vì họ đã từ chối lời kêu gọi tham chiến."
 
@@ -3058,5 +3058,5 @@ REQUEST_samanta_REQDESC: "[COUNTRY.GetName] đang đề nghị trở thành [SUB
  REQUEST_uc_bey_LOWER_IN_SUBJECT_CHAIN: "$country_lower_in_subject_chain$"
  COST_OF_RELATION: "Chi phí của mối quan hệ"
  REASONS_TO_KEEP_RELATION_TT: "#T Lý do nên giữ lại#!"
- 
+
  TEU_POL_BOH_truce: "@trigger_no! Hiệp định đình chiến với [COUNTRY.GetName] cấm họ can thiệp vào cuộc chiến"

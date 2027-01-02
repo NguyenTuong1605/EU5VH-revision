@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
  succession_desc_key: "Truyền thống của dân tộc chúng tôi kỳ vọng rằng chỉ những người phù hợp nhất và có năng lực nhất mới được lên ngôi, bất kể họ đạt được điều đó bằng cách nào. Điều này thường có nghĩa là con cháu của những người cũ [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ giết lẫn nhau cho đến khi chỉ còn một người cai trị mà không gặp phải sự phản đối nào."
  succession.1.title: "Cuộc thanh trừng các con trai của [old_ruler.GetNameWithNoTooltip]"
  succession.1.title_fallback: "Cuộc thanh trừng các con trai"
@@ -16,7 +16,7 @@
  succession.1.e: "Điều này thật vô lý, một thành viên khác của [old_ruler.GetDynasty.GetNameWithNoTooltip] sẽ phù hợp."
 
  succession.2.title: "Cố vấn quyền lực"
- succession.2.desc: "Sự trỗi dậy của [new_ruler.GetName] mới của chúng ta sau cái chết của [old_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] rơi vào tình trạng hỗn loạn. Các phe phái khác nhau trong nước đều đang cố gắng lấy lòng [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới, đồng thời phá hoại hoặc tiêu diệt các phe phái khác, điều này đã nhanh chóng đẩy chính phủ vào tình trạng hỗn loạn. \n\nMay mắn thay cho [ROOT.GetCountry.GetName], [usurper_scope.GetName] được kính trọng có đủ quyền lực để kiềm chế các phe phái bất mãn và trở thành người giữ họ lại với nhau trong khi [new_ruler.GetShortNameWithNoTooltip] phát triển vai trò [new_ruler.GetHisHer], mặc dù một số người lo sợ [usurper_scope.GetShortNameWithNoTooltip] sẽ không tự nguyện từ bỏ quyền lực mới khi thời điểm đến."
+ succession.2.desc: "Sự trỗi dậy của [new_ruler.GetName] mới của chúng ta sau cái chết của [old_ruler.GetName] đã khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] rơi vào tình trạng hỗn loạn. Các phe phái khác nhau trong nước đều đang cố gắng lấy lòng [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới, đồng thời phá hoại hoặc tiêu diệt các phe phái khác, điều này đã nhanh chóng đẩy chính phủ vào tình trạng hỗn loạn. \n\nMay mắn thay cho [ROOT.GetCountry.GetName], [usurper_scope.GetName] được kính trọng có đủ quyền lực để kiềm chế các phe phái bất mãn và trở thành người giữ họ lại với nhau trong khi [new_ruler.GetShortNameWithNoTooltip] phát triển vai trò [new_ruler.GetHisHer], mặc dù một số người lo sợ [usurper_scope.GetShortNameWithNoTooltip] sẽ không tự nguyện từ bỏ quyền lực mới khi thời điểm đến.[usurper_scope.GetHisHer]"
  succession.2.a: "[new_ruler.GetNameWithNoTooltip] trở thành người đứng đầu trên danh nghĩa."
 
  succession.3.title: "Một sự thay thế phù hợp"
@@ -34,7 +34,7 @@
  succession.5.title.new_ruler_son: "Sự Thăng Thiên của [new_ruler_son.GetNameWithNoTooltip]"
  succession.5.title.new_ruler_regent: "[new_ruler_regent.GetNameWithNoTooltip] chiếm đoạt Ngai vàng"
  succession.5.title.no_ruler: "Sự kế vị của [ROOT.GetCountry.GetNameWithNoTooltip]"
- succession.5.desc.new_ruler_son: "Cuối cùng, [new_ruler_son.GetName], [new_ruler_son.GetDaugtherSon] của [old_ruler.GetName], đã đến tuổi trưởng thành và đủ điều kiện lên ngôi [ROOT.GetCountry.GetName]. Là hành động đầu tiên của [new_ruler_son.GetHerHis], các mối đe dọa đối với việc [new_ruler_son.GetHerHis] lên ngôi sẽ bị chấm dứt trong khi [new_ruler_son.GetHerHis] củng cố quyền lực ở [ROOT.GetCountry.GetCapital.GetName]."
+ succession.5.desc.new_ruler_son: "Cuối cùng, [new_ruler_son.GetName],  của [old_ruler.GetName], đã đến tuổi trưởng thành và đủ điều kiện lên ngôi [ROOT.GetCountry.GetName]. Là hành động đầu tiên của [new_ruler_son.GetHerHis], các mối đe dọa đối với việc [new_ruler_son.GetHerHis] lên ngôi sẽ bị chấm dứt trong khi [new_ruler_son.GetHerHis] củng cố quyền lực ở [ROOT.GetCountry.GetCapital.GetName].[new_ruler_son.GetDaughterSon]"
  succession.5.desc.new_ruler_regent: "$succession.4.desc.default$\n\n[new_ruler_regent.GetName] từ triều đại [new_ruler_regent.GetDynasty.GetName] đã vươn lên từ [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] với tư cách là người có ảnh hưởng và quyền lực nhất trong số họ, kiềm chế mọi phe phái bất mãn và tránh cho đất nước rơi vào hỗn loạn."
  succession.5.desc.no_ruler: "$succession.4.desc.default$"
  succession.5.a: "[new_ruler_son.GetDynasty.GetNameWithNoTooltip] sẽ thắng!"

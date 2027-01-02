@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_mug.1.title: "[ShowReligiousSchoolNameWithNoTooltip('din_i_ilahi_school')]"
  flavor_mug.1.entry: "Trường Din I Ilahi"
  flavor_mug.1.desc: "Với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetFlavorRank] là nơi hội tụ của nhiều tín ngưỡng khác nhau, [target_character.GetName] đã nghĩ đến việc từ bỏ các tín ngưỡng của [target_religious_school.GetName]. Thay vào đó, [target_character.GetSheHe] muốn tạo ra [target_character.GetHerHis] tín ngưỡng riêng của mình. Trường phái này sẽ gần giống với một tôn giáo mới, nơi tất cả các giáo phái được coi là một. Được gọi là [ShowReligiousSchoolName('din_i_ilahi_school')], mục đích của nó là đoàn kết những người sinh sống tại [ROOT.GetCountry.GetFlavorRank]."

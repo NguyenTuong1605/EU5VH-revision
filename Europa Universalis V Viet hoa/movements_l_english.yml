@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  roman_culture_movement: "Phục hưng Latinh"
  hellenism_religion_movement: "Sự phục hưng Platon"
  hellenism_religion_movement_allow_tt: "[GetCountry('BYZ').GetName] phải thực hiện điều này thông qua hành động [ShowGenericActionName('reestablish_hellenism')] hoặc Gemistos Plethon [events|e]."
@@ -47,4 +47,3 @@
  SPREADABLE_TOOLTIP_LOCAL_CONTROL_NEG: "[control|e]: #R Phủ định#!"
  SPREADABLE_TOOLTIP_POP_SATISFACTION_POS: "[pop_satisfaction|e]: #G Tích cực#!"
  SPREADABLE_TOOLTIP_POP_SATISFACTION_NEG: "[pop_satisfaction|e]: #R Phủ định#!"
-  

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_dan_corfitz_ulfeldt.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_dan_corfitz_ulfeldt.1.entry: "Corfits Ulfeldt"
  flavor_dan_corfitz_ulfeldt.1.desc: "[target_character.GetName] đã trở về [ROOT.GetCountry.GetName] sau khi du học tại [ShowLocationName('padova')], và bằng cách đó, anh ấy đã nhanh chóng giới thiệu [target_character.GetHerselfHimself] với [target_ruler.GetName] tốt bụng của chúng ta. Anh ấy đề nghị phục vụ [ROOT.GetCountry.GetFlavorRank], và hứa sẽ có rất nhiều việc."
@@ -19,7 +19,7 @@
  flavor_dan_corfitz_ulfeldt.3.desc: "$flavor_dan_corfitz_ulfeldt_flight_common$ Giờ đây, để chứng minh [target_character.GetHerHis] thiện chí, [target_character.GetSheHe] đã đề nghị một khoản tiền khổng lồ cho [target_ruler.GetName].\n\nRất có thể số tiền này đã được lấy từ [GetCountry('DAN').GetAdjectiveWithNoTooltip] kho bạc, nhưng đồng thời nó sẽ rất hữu ích để tài trợ cho một cuộc chiến chống lại họ."
  flavor_dan_corfitz_ulfeldt.3.a: "Đây quả là một bất ngờ, nhưng là một bất ngờ đáng mừng."
  flavor_dan_corfitz_ulfeldt.3.b: "Chúng tôi không thể nhận tiền từ những kẻ phản bội."
- 
+
  flavor_dan_corfitz_ulfeldt.4.title: "Cái nhìn sâu sắc của [target_character.GetNameWithNoTooltip]"
  flavor_dan_corfitz_ulfeldt.4.entry: "Corfits Ulfeldt Insight"
  flavor_dan_corfitz_ulfeldt.4.desc: "$flavor_dan_corfitz_ulfeldt_flight_common$\n\n[target_character.GetHerHis|U] Kiến thức về vùng đất này đã tỏ ra rất hữu ích khi chúng ta đang trong cuộc chiến với [GetCountry('DAN').GetNameWithNoTooltip]. Thông tin [target_character.GetSheHe] được cung cấp đã dẫn đến việc nhanh chóng bắt giữ và buộc quân phòng thủ tại [target_location.GetName] phải đầu hàng, và đó có thể là yếu tố quyết định giữa thắng và thua trong cuộc chiến này."

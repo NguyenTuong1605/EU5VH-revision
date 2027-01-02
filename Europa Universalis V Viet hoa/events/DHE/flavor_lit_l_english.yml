@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_lit.1.title: "Sự xuất hiện của [ShowReligionNameWithNoTooltip('lutheran')]"
  flavor_lit.1.entry: "Sự xuất hiện của Giáo hội Luther"
  flavor_lit.1.desc: "Sự xuất hiện của [ShowReligionName('lutheran')] ở [ShowContinentName('europe')] đã tạo ra những làn sóng lan tỏa khắp mọi cộng đồng [ShowReligionAdjective('catholic')]. Khi những người theo tín ngưỡng mới này bị đàn áp và buộc phải di cư, nhiều người trong số họ đã đến vùng đất của chúng ta nhờ sự giàu có của mình. Những người ưu tú về văn hóa này đã mang đến những ý tưởng mới mẻ cho [GetCountry('LIT').GetLongName], khi chúng ta đang đứng trước ngã ba đường tôn giáo giữa Đông và Tây. \n\n Khi họ định cư khắp các trung tâm đô thị của chúng ta, ngày càng có nhiều áp lực buộc chúng ta phải chấp nhận phong trào của họ và cảm thông với cuộc đấu tranh của họ, với cái giá là vị thế của chúng ta với những người hàng xóm [ShowReligionAdjectiveWithNoTooltip('catholic')] quyền lực. Chỉ có thời gian mới cho biết liệu sự nổi lên của một phong trào tôn giáo mạnh mẽ như vậy có mang lại lợi ích cho chúng ta hay không."
@@ -41,7 +41,7 @@
  flavor_lit.5.b: "[ROOT.GetCountry.GetLongNameWithNoTooltip] không cần hoàng gia nước ngoài."
  flavor_lit.5.b.entry: "Chúng ta không cần hoàng gia nước ngoài."
  lit_should_poland_accept_tt: "Nếu [GetCountry('POL').GetName] chấp nhận lời đề nghị của chúng tôi, chúng tôi có thể hưởng lợi từ việc lan rộng [institutions|e] và sự thịnh vượng."
- flavor_lit.5.historical_info: "Được biết đến chính thức với tên gọi #italicLiên minh Krewo#!, cuộc hôn nhân giữa Đại Công tước Litva Jogaila và Nữ hoàng Jadwiga của Ba Lan là đỉnh điểm của quá trình Công giáo hóa và nỗ lực ngoại giao kéo dài hàng thập kỷ, nhân danh Đại Công tước. Điều này đánh dấu sự kết thúc dứt khoát của bản sắc ngoại giáo của nhà nước Litva."
+ flavor_lit.5.historical_info: "Được biết đến chính thức với tên gọi #italic Liên minh Krewo#!, cuộc hôn nhân giữa Đại Công tước Litva Jogaila và Nữ hoàng Jadwiga của Ba Lan là đỉnh điểm của quá trình Công giáo hóa và nỗ lực ngoại giao kéo dài hàng thập kỷ, nhân danh Đại Công tước. Điều này đánh dấu sự kết thúc dứt khoát của bản sắc ngoại giáo của nhà nước Litva."
 
  flavor_lit.6.title: "Sự dao động giữa phương Đông và phương Tây"
  flavor_lit.6.entry: "$flavor_lit.6.title$"
@@ -50,7 +50,7 @@
  flavor_lit.6.b: "Một sự chuyển đổi thực sự để bảo vệ tương lai của chúng ta!"
  flavor_lit.6.c: "[ROOT.GetCountry.GetLongNameWithNoTooltip] sẽ vẫn là [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip]!"
  flavor_lit.6.c.entry: "Chúng ta sẽ giữ vững lòng trung thành!"
- neighbor_catholics_lose_opinion_tt: "Tất cả các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')] sẽ mất [ShowBiasValue('religious_friction_modifier')|-=0] [opinion|e] về phía chúng ta và có thể tuyên chiến #R với chúng ta"
+ neighbor_catholics_lose_opinion_tt: "Tất cả các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')] sẽ mất [ShowBiasValue('religious_friction_modifier')|-=0] [opinion|e] về phía chúng ta và có thể tuyên chiến #R với chúng ta#!"
  flavor_lit.6.historical_info: "Quá trình Kitô hóa Litva, thành trì cuối cùng của tín ngưỡng đa thần, là một quá trình vô cùng hỗn loạn. Suốt thế kỷ 14, đã có nhiều nỗ lực để cải đạo sang Công giáo và được rửa tội theo yêu cầu của các Đại công tước Litva. Tuy nhiên, những nỗ lực này đều không thành công, vì nhiều nỗ lực đã bị Hiệp sĩ Teuton phản đối hoặc kết thúc bất thành do xung đột. Mãi đến triều đại của Jogaila và người anh em họ Vytautas "Đại đế", Litva mới chính thức chấp nhận đức tin Công giáo."
 
  flavor_lit.7.title: "Thư từ [target_character1.GetShortNameWithNoTooltip]"
@@ -141,7 +141,7 @@
  flavor_lit.19.b: "Chúng ta không cần sự ảnh hưởng từ nước ngoài này."
  lit_fancy_new_dishes: "Những món ăn mới lạ"
  flavor_lit.19.historical_info: "Với sự xuất hiện của bà Bona Sforza người Ý trên cương vị Đại Công nương phu nhân của Litva, nhiều cải tiến về ẩm thực đã được mang đến triều đình Litva, chẳng hạn như chiếc nĩa và nhiều công thức nấu ăn truyền thống của Ý."
- 
+
  flavor_lit.20.title: "Supremus Dux Lithuaniae"
  flavor_lit.20.entry: "$flavor_lit.20.title$"
  flavor_lit.20.desc: "Mặc dù [ROOT.GetCountry.GetFlavorRank] của chúng ta đã mở rộng ra ngoài biên giới ban đầu và hiện nay bao gồm nhiều dân tộc, nhưng chúng ta chưa bao giờ thực sự tự xưng là hơn một [ROOT.GetCountry.GetGovernment.GetRulerTitle], mặc dù mạnh hơn nhiều người ở [ShowContinentName('europe')]. [target_character.GetName] không chấp nhận rằng [target_character.GetHerHis] tước hiệu thấp kém hơn so với [target_character.GetHerHis] kẻ thù. Vì lý do đó, [target_character.GetSheHe] muốn tự xưng là [target_character.GetHerselfHimself] cao hơn — cao hơn cả Công tước, và chắc chắn ngang bằng với Vua. \n\nNỗ lực như vậy chắc chắn sẽ làm tổn hại đến tính hợp pháp của chúng ta trong ngắn hạn. Tuy nhiên, duy trì một mức độ khiêm nhường sẽ ngăn cản thần dân của chúng ta coi chúng ta là những kẻ thống trị coi thường họ. Tuy nhiên, trong cuộc đấu tranh giành quyền lực bên trong [ShowContinentNameWithNoTooltip('europe')], sự khiêm nhường thường dẫn đến sự suy tàn."

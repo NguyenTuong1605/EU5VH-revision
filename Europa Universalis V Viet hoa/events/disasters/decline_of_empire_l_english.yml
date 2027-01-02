@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
   decline_of_empire.1.title: "Sự suy giảm của [ROOT.GetCountry.GetLongNameWithNoTooltip]"
   decline_of_empire.1.desc: "Khi [ROOT.GetCountry.GetLongName] trở nên mỏng manh, những vết nứt bắt đầu xuất hiện. [ROOT.GetCountry.GetGovernment.GetCourtTitle] bị tê liệt dưới sự lãnh đạo yếu kém, các hội trường đầy rẫy tham nhũng và sự thiếu quyết đoán. Các tỉnh xa xôi, ngay cả ở [target_region.GetName], cũng bị bỏ bê, trong khi sự bất mãn lan rộng khắp các vùng trung tâm. Những lời thì thầm nổi loạn vang vọng trên đường phố, và bộ máy quan liêu từng hùng mạnh dưới thời [target_character.GetName] đang phải vật lộn để duy trì quyền kiểm soát. \n\n [ROOT.GetCountry.GetFlavorRank] đang chênh vênh trên bờ vực. Người dân trở nên bất an, nạn đói và suy thoái kinh tế càng làm tăng thêm sự tức giận của họ, và các đối thủ đầy tham vọng nhìn thấy điểm yếu. Nếu trật tự không được lập lại, sự sụp đổ là điều không thể tránh khỏi. Những năm tới sẽ thử thách khả năng phục hồi của chúng ta hơn bao giờ hết. Những gì được xây dựng bằng máu và mồ hôi giờ đây phải đối mặt với sự hủy diệt hoàn toàn, khi thời gian lại chống lại một [ROOT.GetCountry.GetFlavorRank] khác."
   decline_of_empire.1.a: "Những vì sao rơi xuống, cùng với cả trái tim ta."
@@ -30,7 +30,7 @@
   decline_of_empire.6.a: "Hãy cho họ một mức độ tự chủ nhất định."
   decline_of_empire.6.b: "Họ quên mất vị trí của mình!"
   explain_decline_of_empires_events.6_tt: "Việc giảm [control|e] của chúng ta trên những [locations|e] này sẽ làm tổn hại đến khả năng kiểm soát tổng thể của chúng ta trong ngắn hạn. Tuy nhiên, việc tăng [pop_satisfaction|e] của [target_culture.GetNameWithNoTooltip] [pops|e] có thể dẫn đến lợi ích [control|e] dài hạn."
-  
+
   show_num_pops_affected_a_tt: "Khoảng [ROOT.GetVariable('pop_size_variable').GetValue|V0]#Y K#! [pops|e] trong số [target_culture.GetNameWithNoTooltip] [culture|e] sẽ đạt được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
   showcase_affected_locations_num_tt: "Khoảng #Y [ROOT.GetVariable('num_locations_affected_variable').GetValue]#! [locations|e] với [target_culture.GetNameWithNoTooltip] [pops|e] sẽ thua [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"
   show_num_pops_affected_b_tt: "Khoảng [ROOT.GetVariable('pop_size_variable').GetValue|V0]#Y K#! [pops|e] trong số [target_culture.GetNameWithNoTooltip] [culture|e] sẽ thua [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
@@ -40,7 +40,7 @@
   decline_of_empire.7.a: "Hãy cử các thanh tra viên đi."
   area_size_and_legislative_efficiency_tt: "Hiệu ứng tỷ lệ thuận với [target_area.GetName] [population|e] và [legislative_efficiency|e] của chúng tôi."
   amount_of_provinces_receive_bonus_depends_legislative_efficiency_tt: "Số lượng [provinces|e] nhận được [ShowModifier('recent_inspection_modifier')] [modifier|e] thay đổi dựa trên [ShowModifierTypeName('legislative_efficiency')] của chúng tôi"
-  removal_of_head_of_cabinet_takes_stab_tt: "Do [target_character.GetShortName] đóng vai trò là [head_of_the_cabinet|e] của chúng ta, điều này [action|e] sẽ khiến chúng ta tốn thêm chi phí [ShowNamedValue('stability_mild_penalty')|+=2] [stability|e] đồng thời gây ra tổn thất lớn hơn là [complacency|e]"
+  removal_of_head_of_cabinet_takes_stab_tt: "Do [target_character.GetShortName] đóng vai trò là [head_of_the_cabinet|e] của chúng ta, điều này [action|e] sẽ khiến chúng ta tốn thêm chi phí [ShowNamedValue('stability_mild_penalty')|+=2] [stability|e] đồng thời gây ra tổn thất lớn hơn là "
 
   decline_of_empire.8.title: "Cuộc thanh trừng của [target_character.GetNameWithNoTooltip]"
   decline_of_empire.8.desc: "[target_character.GetName] đã nắm giữ vị trí [target_character.GetHerHis] quá lâu, cho phép tham nhũng và trì trệ bén rễ. Nhân danh sự đổi mới và ổn định trong [ROOT.GetCountry.GetFlavorRank], đã đến lúc phải loại bỏ những kẻ chống lại nhân dân và chính quyền của [target_character2.GetName]."
@@ -48,11 +48,11 @@
 
   target_character_banned_tt: "Phương pháp loại bỏ này không gây chảy máu nhưng vẫn hiệu quả."
   target_character_violently_purged_tt: "Cuộc thanh trừng trở nên bạo lực."
-  purging_entrenched_cabinet_member_tt: "Vì [target_character.GetName] là một [ShowModifier('entrenched_cabinet_member')], nên lượng [complacency|e] bị mất đi sẽ lớn hơn đáng kể."
+  purging_entrenched_cabinet_member_tt: "Vì [target_character.GetName] là một [ShowModifier('entrenched_cabinet_member')], nên lượng  bị mất đi sẽ lớn hơn đáng kể."
 
   decline_of_empire.9.title: "Sức mạnh ngày càng tăng của [target_character.GetNameWithNoTooltip]"
   decline_of_empire.9.desc: "Qua một nhiệm kỳ dài và bề ngoài thành công trong chính phủ, [target_character.GetName] đã củng cố ảnh hưởng vượt xa giới hạn của chức vụ [target_character.GetHerHis]. Một mạng lưới những người ủng hộ trung thành và các quan chức tuân phục hiện chủ yếu chịu sự chỉ đạo của [target_character.GetHerHim], làm méo mó quyền lực trung ương. Trong một thời đại vốn đã bất ổn, sự tập trung quyền lực cá nhân này đe dọa làm trầm trọng thêm tình trạng hỗn loạn, gây tổn hại đến [ROOT.GetCountry.GetFlavorRank] của chúng ta."
   decline_of_empire.9.a: "Điều này không thể bị phớt lờ."
   character_can_only_be_removed_via_purge_action_tt: "Ảnh hưởng ngày càng tăng của [target_character.GetShortName] chỉ có thể được loại bỏ thông qua [ShowGenericActionName('cd_purge_cabinet_member')] [action|e] trong bảng [disaster|e]"
 
- 
+

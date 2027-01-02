@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
   fall_of_delhi.1.entry: "$delhi_situation.1.title$"
   fall_of_delhi.18.entry: "$delhi_situation.18.title$"
@@ -15,7 +15,7 @@
   side_with_delhi_tt: "Chúng tôi sẽ đứng về phía #G #! [GetCountry('DLH').GetNameWithNoTooltip] trong [GetSituationByKey('fall_of_delhi').GetName] [situation|e]"
 
   delhi_situation.3.title: "Giờ khắc đen tối nhất"
-  delhi_situation.3.desc: "Than ôi, nhiều năm suy tàn, quản lý yếu kém và sự lạm dụng quyền lực hoàng gia đã dẫn đến thời khắc này. Vô tình và với những ham muốn đen tối, những kẻ muốn xâm chiếm đất đai của chúng ta đã bước ra từ bóng tối và tuyên bố ý định của chúng. Vài thập kỷ tới chắc chắn sẽ đầy rẫy hiểm nguy, chỉ có đức tin và sức mạnh của chúng ta mới có thể giúp chúng ta vượt qua. Tuy nhiên, chúng ta là một dân tộc kiêu hãnh, di sản của chúng ta là sự chinh phục một lãnh thổ rộng lớn, một điều mà lịch sử của chúng ta có lẽ chưa từng chứng kiến. Chúng ta sẽ không chết mà không chiến đấu!"
+  delhi_situation.3.desc: "Than ôi, nhiều năm suy tàn, quản lý yếu kém và sự lạm dụng quyền lực hoàng gia đã dẫn đến thời khắc này. Vô tình và với những ham muốn đen tối, những kẻ muốn xâm chiếm đất đai của chúng ta đã bước ra từ bóng tối và tuyên bố ý định của chúng. Vài thập kỷ tới chắc chắn sẽ đầy rẫy hiểm nguy, chỉ có đức tin và sức mạnh của chúng ta mới có thể giúp chúng ta vượt qua. Tuy nhiên, chúng ta là một dân tộc kiêu hãnh, di sản của chúng ta là sự chinh phục một lãnh thổ rộng lớn, một điều mà lịch sử của chúng ta có lẽ chưa từng chứng kiến. Chúng ta sẽ không chết mà không chiến đấu!\n\n"
   delhi_situation.3.a: "Điều tồi tệ nhất vẫn chưa đến..."
   dlh_situation_commences_tt: "Một số nước láng giềng và thần dân của chúng ta đã chọn cách cầm vũ khí chống lại chúng ta. Nếu chúng ta đánh bại họ hoặc bảo vệ được chủ quyền của mình, điều này sẽ giúp chúng ta rất nhiều trong việc vượt qua thảm họa này."
 
@@ -63,7 +63,7 @@
   opposers_lose_1_sop_tt: "Kẻ thù của chúng ta [share_of_power_gc|e] sẽ phải chịu #R -1%#!"
 
   delhi_situation.12.title: "Chiến thắng trước [target_country2.GetNameWithNoTooltip]"
-  delhi_situation.12.desc: "Đúng là những gã khổng lồ không sụp đổ trong một ngày. Tuy nhiên, hôm nay đánh dấu một cột mốc củng cố sự suy tàn đã bao trùm khắp các sảnh đường của [GetCountry('DLH').GetName]. Chiến thắng gần đây của chúng ta trước sự thất bại của họ đã nhường chỗ cho những lời thì thầm và xì xào, nói về sự kết thúc của [#2# vĩ đại] của họ. Điều ước duy nhất của chúng ta là sự vươn lên vĩ đại của chúng ta được xây dựng trên sự sụp đổ của họ!"
+  delhi_situation.12.desc: "Đúng là những gã khổng lồ không sụp đổ trong một ngày. Tuy nhiên, hôm nay đánh dấu một cột mốc củng cố sự suy tàn đã bao trùm khắp các sảnh đường của [GetCountry('DLH').GetName]. Chiến thắng gần đây của chúng ta trước sự thất bại của họ đã nhường chỗ cho những lời thì thầm và xì xào, nói về sự kết thúc của  của họ. Điều ước duy nhất của chúng ta là sự vươn lên vĩ đại của chúng ta được xây dựng trên sự sụp đổ của họ![GetCountry('DLH').GetFlavorRank]"
   delhi_situation.12.a: "Ngày tàn của họ đang đến gần..."
   delhi_loses_opposers_gain_1_tt: "[share_of_power_gc|e] của chúng ta sẽ tăng thêm #G 5%#! với chi phí là [target_country2.GetNameWithNoTooltip]. Nếu nó đạt đến #R 50%#! thì [ShowDisasterName('dissolution_of_delhi')] [disaster|e] có thể xảy ra trong [target_country2.GetNameWithNoTooltip]"
 
@@ -116,7 +116,7 @@
   delhi_situation.19.b: "Hãy đuổi chúng đi."
 
   delhi_situation.20.title: "Sự trỗi dậy của Ḥabshī"
-  delhi_situation.20.desc: "Đúng là không ai có thể làm chủ số phận của mình suốt đời. Điều này càng rõ ràng hơn đối với những người không may mắn bị đẩy vào cảnh nô lệ. Tuy nhiên, không giống như hầu hết nô lệ từ [ShowSubContinentName('east_africa')], người Ḥabshī đang dần dần có ảnh hưởng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Thông thạo về quản lý và có năng khiếu quân sự, họ đang dần trở thành một phần không thể thiếu của [ROOT.GetCountry.GetFlavorRank] chúng ta. Một [target_character2.GetWomanMan] gương mẫu xuất thân từ [target_character2.GetName] tên là [target_character2.GetName] gần đây đã xuất hiện, sẵn sàng phục vụ chúng ta một cách trung thành."
+  delhi_situation.20.desc: "Đúng là không ai có thể làm chủ số phận của mình suốt đời. Điều này càng rõ ràng hơn đối với những người không may mắn bị đẩy vào cảnh nô lệ. Tuy nhiên, không giống như hầu hết nô lệ từ [ShowSubContinentName('east_africa')], người Ḥabshī đang dần dần có ảnh hưởng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Thông thạo về quản lý và có năng khiếu quân sự, họ đang dần trở thành một phần không thể thiếu của [ROOT.GetCountry.GetFlavorRank] chúng ta. Một [target_character2.GetWomanMan] gương mẫu xuất thân từ  tên là [target_character2.GetName] gần đây đã xuất hiện, sẵn sàng phục vụ chúng ta một cách trung thành."
   delhi_situation.20.historical_info: "Người Ḥabshī, vốn là người châu Phi có nguồn gốc từ Abyssinia, lần đầu tiên đến Ấn Độ với tư cách là nô lệ và người hầu dưới thời các nhà cai trị Hồi giáo đầu tiên. Mặc dù một số ít, như Jamal-ud-Din Yaqut, đã nổi lên ở Delhi, nhưng ảnh hưởng chính trị lớn của họ xuất hiện muộn hơn—đặc biệt là ở Bengal vào giữa thế kỷ 15. Vươn lên từ thân phận nô lệ đến quyền lực, những người lính và nhà quản lý tài ba này đã để lại dấu ấn không thể xóa nhòa trong lịch sử tiểu lục địa, tượng trưng cho sự kết hợp độc đáo giữa di sản châu Phi với văn hóa và chính trị Nam Á."
   delhi_situation.20.a: "Họ sẽ là những tài sản quý giá trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta!"
   periodically_gain_habshi_advisors_tt: "Chừng nào [estate_privilege|e] này còn hoạt động, những nô lệ Ḥabshī tài năng sẽ xuất hiện thông qua [events|e] trong suốt thời gian [ShowSituationName('fall_of_delhi')] [situation|e]"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_pal.1.title: "Một sự lựa chọn tốt"
  flavor_pal.1.entry: "$flavor_pal.1.title$"
  flavor_pal.1.desc: "Sự ủng hộ của chúng tôi đối với [GetCountry('PAP').GetGovernment.GetRulerTitle] thực sự ở [ShowSituationName('western_schism')] đã giúp chúng tôi nhận được thiện cảm của [ShowLocationName('rome')], điều này đã khiến [pope_ruler.GetName] vinh hiển ban cho chúng tôi một sắc lệnh giáo hoàng mới cho phép xây dựng một [ShowBuildingTypeName('university')] mới ở [ShowLocationName('heidelberg')] theo mô hình của trường đại học [ShowLocationName('paris')]."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #Scripted Effects
  GetHookFactionInfluence: "(hiện tại: #Y [ROOT.GetCountry.MakeScope.GetVariable('hacw_hook_faction_power').GetValue]#!)"
  GetCodFactionInfluence: "(hiện tại: #Y [ROOT.GetCountry.MakeScope.GetVariable('hacw_cod_faction_power').GetValue]#!)"
@@ -65,7 +65,7 @@
  hook_and_cod_wars.1001.a: "Chúng ta sẽ thống trị [holland.GetNameWithNoTooltip] hoặc chứng kiến nó bị thiêu rụi thành tro bụi."
  hook_and_cod_wars.1001.b: "Chúng ta không có lợi ích gì khi can thiệp vào công việc của [holland.GetAdjectiveWithNoTooltip]."
  hook_and_cod_wars.1001.c: "Chúng tôi sẽ ủng hộ các quyền thừa kế của người thừa kế."
- hook_and_cod_wars.1001.d: "Đây không phải là việc của ai cả."
+ hook_and_cod_wars.1001.d: "Đây không phải là việc của ai cả.[ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  hook_and_cod_wars.1001.e: "[hacw_claimant.GetShortNameWithNoTooltip] nhận được sự ủng hộ của [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetFlavorRank]."
  hook_and_cod_wars.1001.f: "[hacw_claimant.GetShortNameWithNoTooltip] cần thiết trong tòa án của chúng tôi."
  hook_and_cod_wars.1002.title: "Những người yêu nước Hà Lan"
@@ -208,10 +208,10 @@
  hook_and_cod_wars.1405.a: "[faction_enemy_country.GetLongNameWithNoTooltip] sẽ trả tiền cho việc đó."
 
  hook_and_cod_wars.100.title: "Kết thúc của [ShowDisasterNameWithNoTooltip('hook_and_cod_wars')]"
- hook_and_cod_wars.100.desc.a: "$hook_and_cod_wars.100.desc$ Bất chấp những nỗ lực tốt nhất của chúng tôi, #Y tộc Hook#! không thể vượt qua ảnh hưởng và quyền lực của #Y tộc Cods#!. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] chúng đang cai trị các thị trấn và thành phố bằng bàn tay sắt trong khi người cai trị mới của chúng tôi, [new_ruler.GetName], lại quỳ gối trước các thế lực ngoại quốc..."
+ hook_and_cod_wars.100.desc.a: "$hook_and_cod_wars.100.desc$ Bất chấp những nỗ lực tốt nhất của chúng tôi, #Y tộc Hook#! không thể vượt qua ảnh hưởng và quyền lực của #Y tộc Cods#!. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] chúng đang cai trị các thị trấn và thành phố bằng bàn tay sắt trong khi người cai trị mới của chúng tôi, [new_ruler.GetName], lại quỳ gối trước các thế lực ngoại quốc...[new_ruler.GetHisHer]"
  hook_and_cod_wars.100.desc.b: "$hook_and_cod_wars.100.desc$ Bất chấp #Y nỗ lực hết sức của Cá tuyết#!, cuối cùng họ vẫn không thể địch lại #Y Móc câu#!, những người tuyên bố chiến thắng chung cuộc trong cuộc xung đột này. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vui mừng vì quyền lợi của họ giờ đây được bảo vệ bởi người cai trị công bằng [new_ruler.GetName]."
  hook_and_cod_wars.100.desc.c: "$hook_and_cod_wars.100.desc$ Bất chấp #Y nỗ lực hết sức của Hooks#!, cuối cùng họ vẫn không thể địch lại #Y Cods#!, những người tuyên bố giành chiến thắng chung cuộc trong cuộc xung đột này. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] vui mừng vì quyền lợi của họ giờ đây được bảo vệ bởi người cai trị công bằng [new_ruler.GetName]."
- hook_and_cod_wars.100.desc.d: "$hook_and_cod_wars.100.desc$ Bất chấp những nỗ lực tốt nhất của chúng tôi, #Y tộc Cá Tuyết#! không thể vượt qua ảnh hưởng và quyền lực của #Y tộc Móc Câu#!. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chúng đang cai trị vùng nông thôn bằng bàn tay sắt trong khi người cai trị mới của chúng tôi, [new_ruler.GetName], lại quỳ gối trước các thế lực ngoại quốc..."
+ hook_and_cod_wars.100.desc.d: "$hook_and_cod_wars.100.desc$ Bất chấp những nỗ lực tốt nhất của chúng tôi, #Y tộc Cá Tuyết#! không thể vượt qua ảnh hưởng và quyền lực của #Y tộc Móc Câu#!. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] chúng đang cai trị vùng nông thôn bằng bàn tay sắt trong khi người cai trị mới của chúng tôi, [new_ruler.GetName], lại quỳ gối trước các thế lực ngoại quốc...[new_ruler.GetHisHer]"
  hook_and_cod_wars.100.desc.e: "Dù là định mệnh, sự can thiệp của thần thánh từ [ROOT.GetCountry.GetReligion.GetGodName] hay chỉ là may mắn thuần túy, nhưng vì những lý do nằm ngoài sự hiểu biết của con người, cả hai phe phái đều đã bầu [new_ruler.GetName] làm đại diện của họ. Do đó, tình trạng bất ổn trong tiểu bang của chúng ta đang chấm dứt vì giờ đây chúng ta đã tìm được người kế vị hợp pháp."
  hook_and_cod_wars.100.desc: "Cuối cùng, [ShowDisasterName('hook_and_cod_wars')] đã tìm thấy kết cục của mình. Sự kế vị của [ROOT.GetCountry.GetName] cuối cùng đã được đảm bảo, và các phe phái chấm dứt các hoạt động thù địch."
  hook_and_cod_wars.100.a: "Ít nhất thì đường phố cũng tạm yên bình..."

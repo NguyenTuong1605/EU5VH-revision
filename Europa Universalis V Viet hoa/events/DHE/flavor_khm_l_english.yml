@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_khm.1000.title: "[ShowBuildingTypeNameWithNoTooltip('khmer_baray')] của [target_location.GetNameWithNoTooltip]"
  flavor_khm.1000.entry: "Bảo trì hệ thống thủy lợi Angkor"
  flavor_khm.1000.desc: "[ShowBuildingTypeName('khmer_baray')] của [target_location.GetName] cung cấp cho [target_location.GetRank.GetName] một nguồn nước quan trọng. Trong những biến động của những thập kỷ qua và sự kế vị của [target_old_ruler.GetName], nó đã không nhận được sự quan tâm và chăm sóc cần thiết và đang dần mất đi hiệu quả. Nếu chúng ta không hành động ngay bây giờ, hồ chứa nước lớn này có thể trở nên vô dụng trong tương lai."

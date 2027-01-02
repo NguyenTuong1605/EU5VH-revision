@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 flavor_iro.1.title: "Di sản của người kiến tạo hòa bình vĩ đại"
  flavor_iro.1.entry: "$flavor_iro.1.title$"
 flavor_iro.1.desc: "Từng là một dân tộc bị chia rẽ, Liên minh [ShowCultureGroupName('haudenosaunee_group')] đã đoàn kết lại nhờ công lao của vị Hòa giải vĩ đại, Deganawida, người đã thống nhất các bộ lạc từng thù địch thành một liên minh gia đình. Mặc dù kể từ khi thành lập liên minh, các bộ lạc của [ShowCultureGroupNameWithNoTooltip('haudenosaunee_group')] vẫn đoàn kết và cùng tồn tại, nhưng đã xuất hiện một số lời bàn tán rằng một bộ lạc thống trị nên nổi lên để làm người lãnh đạo chính. Tuy nhiên, một hành động như vậy sẽ có nguy cơ làm tổn hại đến chính những nguyên tắc nền tảng mà Deganawida đã dựa vào để thành lập Liên minh [ShowCultureGroupNameWithNoTooltip('haudenosaunee_group')]."
@@ -23,7 +23,7 @@ flavor_iro.10.a: "Không thể phủ nhận rằng Jigonsaseh là một người
 
 flavor_iro.13.title: "Huyền thoại Hiawatha"
  flavor_iro.13.entry: "$flavor_iro.13.title$"
-flavor_iro.13.desc: "Việc tổ chức một lễ hội địa phương trong [ROOT.GetCountry.GetCapital.GetName] đã khuyến khích [target_character.GetName] kể câu chuyện về Hiawatha, một trong những thành viên sáng lập của liên minh [ShowCultureGroupName('haudenosaunee_group')].\n\nHiawatha từng là một người đàn ông hoang dã lang thang trên vùng đất [ShowAreaName('haudenosaunee_area')] cho đến khi gặp Đại Hòa Bình. Qua cuộc gặp gỡ tại túp lều của mình, Đại Hòa Bình Deganawida đã thuyết phục người đàn ông hoang dã chấp nhận những ý tưởng được đề xướng bởi Đại Luật Hòa Bình. Giờ đây, với mong muốn thực hiện tầm nhìn của Đại Hòa Bình, Deganawida đã ban cho người đàn ông hoang dã cái tên 'Hiawatha' và phái anh ta ra thế giới để truyền bá lời hứa về Đại Luật Hòa Bình."
+flavor_iro.13.desc: "Việc tổ chức một lễ hội địa phương trong [ROOT.GetCountry.GetCapital.GetName] đã khuyến khích [target_character.GetName] kể câu chuyện về Hiawatha, một trong những thành viên sáng lập của liên minh [ShowCultureGroupName('haudenosaunee_group')].\n\nHiawatha từng là một người đàn ông hoang dã lang thang trên vùng đất [ShowAreaName('haudenosaunee_area')] cho đến khi gặp Đại Hòa Bình. Qua cuộc gặp gỡ tại túp lều của mình, Đại Hòa Bình Deganawida đã thuyết phục người đàn ông hoang dã chấp nhận những ý tưởng được đề xướng bởi Đại Luật Hòa Bình. Giờ đây, với mong muốn thực hiện tầm nhìn của Đại Hòa Bình, Deganawida đã ban cho người đàn ông hoang dã cái tên 'Hiawatha' và phái anh ta ra thế giới để truyền bá lời hứa về Đại Luật Hòa Bình.[our_ruler.GetName]"
 flavor_iro.13.a: "Hiawatha là một trong những tổ tiên quan trọng nhất của chúng ta."
 
 flavor_iro.15.title: "Cuộc thanh tẩy Tadodaho"
@@ -75,7 +75,7 @@ flavor_iro.42.title: "[neighbor_country.GetNameWithNoTooltip] Ấn tượng bở
  flavor_iro.42.entry: "Những người thực dân ấn tượng trước sự đoàn kết của người Iroquois."
 flavor_iro.42.desc: "Đến từ một ngôi làng [neighbor_country.GetAdjective] gần đó, [colonial_settler.GetName] đã bày tỏ [colonial_settler.GetHisHer] sự ngạc nhiên trước sự đoàn kết mà người dân [ROOT.GetCountry.GetAdjective] thể hiện, cho rằng sự đoàn kết của chúng ta giống như một sợi dây không thể phá vỡ. Cùng với những câu chuyện về các cuộc xung đột bên kia biển, [our_ruler.GetName] đã yêu cầu [colonial_settler.GetNameWithNoTooltip] trở về làng [colonial_settler.GetHisHer] và truyền bá thông tin rằng nếu một bộ tộc đạt được sự đoàn kết như người dân [ROOT.GetCountry.GetAdjectiveWithNoTooltip], họ cũng có thể đạt được những kỳ tích vĩ đại."
 flavor_iro.42.a: "Mời [colonial_settler.GetNameWithNoTooltip] quay lại bất cứ lúc nào."
-flavor_iro.42.b: "Cấm bất kỳ người định cư nào khác vào vùng đất của chúng tôi."
+flavor_iro.42.b: "Cấm bất kỳ người định cư nào khác vào vùng đất của chúng tôi.[neighbor_country.GetAdjectiveWithNoTooltip]"
 
 flavor_iro.43.title: "Nhận nuôi tù nhân"
  flavor_iro.43.entry: "$flavor_iro.43.title$"

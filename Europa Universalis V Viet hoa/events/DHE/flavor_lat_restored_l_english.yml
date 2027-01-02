@@ -1,8 +1,8 @@
-﻿l_english: 
+﻿l_english:
  flavor_lat.1.title: "Xây dựng một bộ máy quan liêu mới [latin_country.GetAdjectiveWithNoTooltip]"
  flavor_lat.1.entry: "Bộ máy quan liêu Latinh mới"
  flavor_lat.1.desc: "Với việc quyền cai trị của chúng ta đối với [constantinople_location.GetName] hiện đã được khôi phục, nhiều người thuộc tầng lớp tinh hoa [latin_country.GetAdjective] hiện đang đặt nền móng cho một bộ máy quan liêu mới để thay thế hệ thống [GetCountry('BYZ').GetAdjectiveWithNoTooltip] đã mục nát. Một thiếu sót của [ROOT.GetCountry.GetLongNameWithNoTooltip] ban đầu là áp lực khu vực vào thời điểm đó đã ngăn cản [ROOT.GetCountry.GetFlavorRank] hình thành một cấu trúc cai trị thống nhất. \n\nDưới sự lãnh đạo của [scope_ruler.GetName], [ROOT.GetCountry.GetFlavorRank] có thể đi theo một con đường khác và hình thành một bộ máy quan liêu [ROOT.GetCountry.GetCulture.GetName] thống nhất."
- flavor_lat.1.a: "Thành lập một cơ quan hành chính riêng biệt mới."
+ flavor_lat.1.a: "Thành lập một cơ quan hành chính riêng biệt mới.[ROOT.GetCountry.GetCulture.GetNameWithNoTooltip]"
  flavor_lat.1.a.entry: "Thành lập một cơ cấu hành chính riêng biệt mới."
  flavor_lat.1.b: "Hãy xây dựng mô hình hành chính mới dựa trên các quốc gia Thập tự chinh xưa."
  flavor_lat.1.c: "Áp dụng các khía cạnh của bộ máy quan liêu [GetCountry('BYZ').GetAdjectiveWithNoTooltip]."

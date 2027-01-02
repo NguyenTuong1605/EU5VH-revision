@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  or: "Ít nhất một trong những điều sau đây phải đúng:"
  always: "Luôn luôn"
  NOT_always: "Không bao giờ"
@@ -359,7 +359,7 @@
  NOT_IS_FULL_EXPANDED_TRIGGER_RGO: "Việc chiết xuất [rgo|e] của nó CHƯA được mở rộng hoàn toàn"
  THIRD_IS_FULL_EXPANDED_TRIGGER_RGO: "[LOCATION.GetName] có [rgo|e] quá trình trích xuất được mở rộng hoàn toàn"
  NOT_THIRD_IS_FULL_EXPANDED_TRIGGER_RGO: "[LOCATION.GetName] CHƯA [rgo|e] được trích xuất hoàn toàn"
- 
+
  customer_equal: "Khách hàng là [TARGET_COUNTRY.GetName]"
  NOT_customer_equal: "Khách hàng KHÔNG phải là [TARGET_COUNTRY.GetName]"
 
@@ -399,7 +399,7 @@
  mission_this_equal: "[mission|e] hiện đang hoạt động là [TARGET_MISSION.GetName]"
  NOT_mission_this_equal: "[mission|e] hiện đang hoạt động KHÔNG phải là [TARGET_MISSION.GetName]"
  mission_this_not_equal: "[mission|e] hiện đang hoạt động KHÔNG phải là [TARGET_MISSION.GetName]"
- 
+
  province_equal: "Nằm trong [TARGET_PROVINCE.GetName]"
  NOT_province_equal: "KHÔNG có trong [TARGET_PROVINCE.GetName]"
  province_this_equal: "Liệu [TARGET_PROVINCE.GetName] [province|e] có phải là"
@@ -1253,7 +1253,7 @@
  NOT_any_active_resolution_count: "Không $PARAMETERS$ hoạt động [resolutions|e]"
  any_active_resolution_percent: "$PARAMETERS$ đang hoạt động [resolutions|e]"
  NOT_any_active_resolution_percent: "Không $PARAMETERS$ hoạt động [resolutions|e]"
- 
+
  any_merchant_in_market: "Bất kỳ quốc gia nào giao dịch trong [MARKET.GetName]"
  any_attacker: "Bất kỳ quốc gia tấn công nào"
  any_attacker_all: "Tất cả các quốc gia tấn công"
@@ -1306,7 +1306,7 @@
  NOT_any_subject_percent: "Không $PARAMETERS$ [subjects|e]"
  every_subject: "Mỗi [subject|e]"
 
- 
+
  any_loyal_subject: "Bất kỳ [loyal_subject|e]"
  NOT_any_loyal_subject: "Không [loyal_subject|e]"
  any_loyal_subject_all: "Tất cả [loyal_subjects|e]"
@@ -1389,8 +1389,8 @@
  NOT_any_other_core_country_count: "Không $PARAMETERS$ quốc gia khác có [core|e] trên chúng tôi"
  any_buildings_in_location: "Bất kỳ [buildings|e] nào trong [LOCATION.GetName]"
  NOT_any_buildings_in_location: "Không có [building|e] trong [LOCATION.GetName]"
- any_friendly_coast_border_location: "Có ai thân thiện ở gần đây không [coastal|e] [location|e]"
- any_coast_border_location: "Bất kỳ [coastal|e] [location|e] nào gần đó"
+ any_friendly_coast_border_location: "Có ai thân thiện ở gần đây không  [location|e]"
+ any_coast_border_location: "Bất kỳ  [location|e] nào gần đó"
  any_export: "Bất kỳ xuất khẩu nào trong [MARKET.GetName]"
  NOT_any_export: "Không xuất khẩu trong [MARKET.GetName]"
  any_export_all: "Tất cả các mặt hàng xuất khẩu trong [MARKET.GetName]"
@@ -1665,7 +1665,7 @@
  NOT_ANY_INTERNATIONAL_ORGANIZATION_MEMBER_TRIGGER: "Không có thành viên nào"
  THIRD_ANY_INTERNATIONAL_ORGANIZATION_MEMBER_TRIGGER: "Bất kỳ thành viên nào của [INTERNATIONAL_ORGANIZATION.GetName]"
  NOT_THIRD_ANY_INTERNATIONAL_ORGANIZATION_MEMBER_TRIGGER: "Không có thành viên nào của [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  ANY_INTERNATIONAL_ORGANIZATION_MEMBER_PERCENT_TRIGGER: "$PARAMETERS$ của các thành viên"
  NOT_ANY_INTERNATIONAL_ORGANIZATION_MEMBER_PERCENT_TRIGGER: "Không phải $PARAMETERS$ thành viên"
  THIRD_ANY_INTERNATIONAL_ORGANIZATION_MEMBER_PERCENT_TRIGGER: "$PARAMETERS$ của các thành viên của [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -1681,7 +1681,7 @@
  NOT_any_colonial_country_all: "Không phải tất cả [countries|e] đều là thuộc địa [subjects|e]"
  every_colonial_country: "Mỗi [country|e] là một thuộc địa [subject|e]"
  random_colonial_country: "Ngẫu nhiên [country|e] đó là một thuộc địa [subject|e]"
- 
+
  any_colonial_overlord: "Bất kỳ [country|e] nào là [overlord|e] của một thuộc địa [subject|e]"
  NOT_any_colonial_overlord: "Không [country|e] là [overlord|e] của một thuộc địa [subject|e]"
  any_colonial_overlord_count: "$PARAMETERS$ [countries|e] là [overlords|e] của một thuộc địa [subject|e]"
@@ -1692,7 +1692,7 @@
  NOT_any_colonial_overlord_all: "Không phải tất cả [countries|e] đều là [overlords|e] thuộc địa [subject|e]"
  every_colonial_overlord: "Mỗi [country|e] đó là [overlord|e] của một thuộc địa [subject|e]"
  random_colonial_overlord: "Ngẫu nhiên [country|e] đó là [overlord|e] của một thuộc địa [subject|e]"
- 
+
  any_colonial_top_overlord: "Bất kỳ [country|e] nào là đỉnh [overlord|e] của một thuộc địa [subject|e]"
  NOT_any_colonial_top_overlord: "Không [country|e] là đỉnh [overlord|e] của một thuộc địa [subject|e]"
  any_colonial_top_overlord_count: "$PARAMETERS$ [countries|e] là đỉnh [overlords|e] của một thuộc địa [subject|e]"
@@ -1791,7 +1791,7 @@
  NOT_POPULATION_TRIGGER: "KHÔNG có tổng dân số là $COMPARATOR$ $NUM$ $CURRENT_VALUE$"
  THIRD_POPULATION_TRIGGER: "$GEOGRAPHY$ có tổng dân số là $COMPARATOR$ $NUM$ $CURRENT_VALUE$"
  NOT_THIRD_POPULATION_TRIGGER: "$GEOGRAPHY$ KHÔNG có tổng dân số là $COMPARATOR$ $NUM$ $CURRENT_VALUE$"
- 
+
  religion_population: "Số lượng dân số là [TARGET_RELIGION.GetName] là $COMPARATOR$ $NUM|%Y$ $current_value_2percentY$"
  culture_population: "Số lượng dân số là [TARGET_CULTURE.GetName] là $COMPARATOR$ $NUM|%Y$ $current_value_2percentY$"
  religion_group_population: "Số lượng dân số là [TARGET_RELIGION_GROUP.GetName] là $COMPARATOR$ $NUM|%Y$ $current_value_2percentY$"
@@ -1809,49 +1809,49 @@
  NOT_RELIGION_POPULATION_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION.GetName] $current_value_V0$"
  THIRD_RELIGION_POPULATION_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION.GetName] $current_value_V0$"
  NOT_THIRD_RELIGION_POPULATION_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION.GetName] $current_value_V0$"
- 
+
  NONE_RELIGION_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION.GetName]"
  NOT_NONE_RELIGION_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION.GetName]"
  RELIGION_POPULATION_PERCENTAGE_TRIGGER: "Có $COMPARATOR$ $NUM|%Y$ số lượng pop là [TARGET_RELIGION.GetName] $current_value_2percentY$"
  NOT_RELIGION_POPULATION_PERCENTAGE_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION.GetName] $current_value_2percentY$"
  THIRD_RELIGION_POPULATION_PERCENTAGE_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION.GetName] $current_value_2percentY$"
  NOT_THIRD_RELIGION_POPULATION_PERCENTAGE_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION.GetName] $current_value_2percentY$"
- 
+
  NONE_RELIGION_GROUP_POPULATION_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION_GROUP.GetName]"
  NOT_NONE_RELIGION_GROUP_POPULATION_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION_GROUP.GetName]"
  RELIGION_GROUP_POPULATION_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ số lượng pop là [TARGET_RELIGION_GROUP.GetName] $current_value_V0$"
  NOT_RELIGION_GROUP_POPULATION_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION_GROUP.GetName] $current_value_V0$"
  THIRD_RELIGION_GROUP_POPULATION_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION_GROUP.GetName] $current_value_V0$"
  NOT_THIRD_RELIGION_GROUP_POPULATION_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_RELIGION_GROUP.GetName] $current_value_V0$"
- 
+
  NONE_RELIGION_GROUP_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION_GROUP.GetName]"
  NOT_NONE_RELIGION_GROUP_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION_GROUP.GetName]"
  RELIGION_GROUP_POPULATION_PERCENTAGE_TRIGGER: "Có $COMPARATOR$ $NUM|%Y$ số lượng pop là [TARGET_RELIGION_GROUP.GetName] $current_value_2percentY$"
  NOT_RELIGION_GROUP_POPULATION_PERCENTAGE_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION_GROUP.GetName] $current_value_2percentY$"
  THIRD_RELIGION_GROUP_POPULATION_PERCENTAGE_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION_GROUP.GetName] $current_value_2percentY$"
  NOT_THIRD_RELIGION_GROUP_POPULATION_PERCENTAGE_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_RELIGION_GROUP.GetName] $current_value_2percentY$"
- 
+
  NONE_CULTURE_POPULATION_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE.GetName]"
  NOT_NONE_CULTURE_POPULATION_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE.GetName]"
  CULTURE_POPULATION_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ số lượng pop là [TARGET_CULTURE.GetName] $current_value_V0$"
  NOT_CULTURE_POPULATION_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE.GetName] $current_value_V0$"
  THIRD_CULTURE_POPULATION_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE.GetName] $current_value_V0$"
  NOT_THIRD_CULTURE_POPULATION_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE.GetName] $current_value_V0$"
- 
+
  NONE_CULTURE_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE.GetName]"
  NOT_NONE_CULTURE_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE.GetName]"
  CULTURE_POPULATION_PERCENTAGE_TRIGGER: "Có $COMPARATOR$ $NUM|%Y$ số lượng pop là [TARGET_CULTURE.GetName] $current_value_2percentY$"
  NOT_CULTURE_POPULATION_PERCENTAGE_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE.GetName] $current_value_2percentY$"
  THIRD_CULTURE_POPULATION_PERCENTAGE_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE.GetName] $current_value_2percentY$"
  NOT_THIRD_CULTURE_POPULATION_PERCENTAGE_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE.GetName] $current_value_2percentY$"
- 
+
  NONE_CULTURE_GROUP_POPULATION_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE_GROUP.GetName]"
  NOT_NONE_CULTURE_GROUP_POPULATION_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE_GROUP.GetName]"
  CULTURE_GROUP_POPULATION_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ số lượng pop là [TARGET_CULTURE_GROUP.GetName] $current_value_V0$"
  NOT_CULTURE_GROUP_POPULATION_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE_GROUP.GetName] $current_value_V0$"
  THIRD_CULTURE_GROUP_POPULATION_TRIGGER: "$GEOGRAPHY$ có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE_GROUP.GetName] $current_value_V0$"
  NOT_THIRD_CULTURE_GROUP_POPULATION_TRIGGER: "$GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|V0$ của pop là [TARGET_CULTURE_GROUP.GetName] $current_value_V0$"
- 
+
  NONE_CULTURE_GROUP_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE_GROUP.GetName]"
  NOT_NONE_CULTURE_GROUP_PERCENTAGE_TRIGGER: "$NONE_GEOGRAPHY$ KHÔNG có $COMPARATOR$ $NUM|%Y$ của pop là [TARGET_CULTURE_GROUP.GetName]"
  CULTURE_GROUP_POPULATION_PERCENTAGE_TRIGGER: "Có $COMPARATOR$ $NUM|%Y$ số lượng pop là [TARGET_CULTURE_GROUP.GetName] $current_value_2percentY$"
@@ -1893,13 +1893,13 @@
  THIRD_IS_PORT_TRIGGER: "[LOCATION.GetName] là một Cảng"
  NOT_IS_PORT_TRIGGER: "Đây KHÔNG PHẢI là một cảng"
  NOT_THIRD_IS_PORT_TRIGGER: "[LOCATION.GetName] KHÔNG PHẢI là một Cổng"
- 
- 
+
+
  HAS_ROAD_TO_CAPITAL_TRIGGER: "Có [road|e] được kết nối với [capital|e] thông qua [owned] [locations]."
  NOT_HAS_ROAD_TO_CAPITAL_TRIGGER: "KHÔNG có [road|e] được kết nối với [capital|e] thông qua [owned] [locations]."
  THIRD_HAS_ROAD_TO_CAPITAL_TRIGGER: "[LOCATION.GetName] có [road|e] được kết nối với [capital|e] thông qua [owned] [locations]."
  NOT_THIRD_HAS_ROAD_TO_CAPITAL_TRIGGER: "[LOCATION.GetName] KHÔNG có [road|e] được kết nối với [capital|e] thông qua [owned] [locations]."
- 
+
 
  IS_UNIFIED_CULTURE_TRIGGER: "Ít nhất [GetDefine('NCulture','CORE_THRESHOLD')] trong số [culture|e] là một [accepted_culture|e] trong [country|e] của nó"
  THIRD_IS_UNIFIED_CULTURE_TRIGGER: "Ít nhất [GetDefine('NCulture','CORE_THRESHOLD')] trong số [culture|e] ở [LOCATION.GetName] là một [accepted_culture|e] trong [country|e] của nó"
@@ -1910,7 +1910,7 @@
  THIRD_HAS_MARKET_CONSTRUCTION_TRIGGER: "[LOCATION.GetName] đang xây dựng một [market|e]"
  NOT_HAS_MARKET_CONSTRUCTION_TRIGGER: "KHÔNG xây dựng một [market|e]"
  NOT_THIRD_HAS_MARKET_CONSTRUCTION_TRIGGER: "[LOCATION.GetName] KHÔNG phải là việc xây dựng một [market|e]"
- 
+
  IS_PROVINCE_CAPITAL_TRIGGER: "Thủ đô của một [province|e] là gì?"
  THIRD_IS_PROVINCE_CAPITAL_TRIGGER: "[LOCATION.GetName] là thủ đô của một [province|e]"
  NOT_IS_PROVINCE_CAPITAL_TRIGGER: "KHÔNG phải là thủ đô của một [province|e]"
@@ -1941,7 +1941,7 @@
  NOT_IS_OWNED_OR_OWNED_BY_SUBJECTS_OR_BELOW_OF_TRIGGER: "KHÔNG phải là [owned|e] bởi [TARGET_COUNTRY.GetName], [subjects|e] của nó, hoặc các chủ thể của chủ thể của nó"
  THIRD_IS_OWNED_OR_OWNED_BY_SUBJECTS_OR_BELOW_OF_TRIGGER: "[LOCATION.GetName] là [owned|e] bởi [TARGET_COUNTRY.GetName], [subjects|e] của nó, hoặc các Chủ thể của nó"
  NOT_THIRD_IS_OWNED_OR_OWNED_BY_SUBJECTS_OR_BELOW_OF_TRIGGER: "[LOCATION.GetName] KHÔNG phải là [owned|e] bởi [TARGET_COUNTRY.GetName], [subjects|e] của nó, hoặc các Chủ thể của nó"
- 
+
  IS_OWNED_OR_OWNED_BY_SUBJECTS_OF_TRIGGER: "Liệu [owned|e] có phải do [TARGET_COUNTRY.GetName] hay [subjects|e] của nó không?"
  NOT_IS_OWNED_OR_OWNED_BY_SUBJECTS_OF_TRIGGER: "KHÔNG PHẢI là [owned|e] bởi [TARGET_COUNTRY.GetName] hoặc [subjects|e] của nó"
  THIRD_IS_OWNED_OR_OWNED_BY_SUBJECTS_OF_TRIGGER: "[LOCATION.GetName] là [owned|e] bởi [TARGET_COUNTRY.GetName] hoặc [subjects|e] của nó"
@@ -1977,20 +1977,20 @@
  NOT_DEVELOPMENT_TRIGGER: "Không có $COMPARATOR$ $NUM|Y$ [development|e]"
  THIRD_DEVELOPMENT_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|Y$ [development|e]"
  NOT_THIRD_DEVELOPMENT_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|Y$ [development|e]"
- 
+
  RGO_LEVEL_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ cấp độ [rgo|e]"
  NOT_RGO_LEVEL_TRIGGER: "Không có cấp độ $COMPARATOR$ $NUM|V0$ [rgo|e]"
  THIRD_RGO_LEVEL_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|V0$ cấp độ [rgo|e]"
  NOT_THIRD_RGO_LEVEL_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|V0$ cấp độ [rgo|e]"
- 
- 
- 
- 
+
+
+
+
  MAX_RGO_WORKERS_TRIGGER: "Có thể có $COMPARATOR$ $NUM|V0$ trong $RGO$"
  NOT_MAX_RGO_WORKERS_TRIGGER: "Không thể có $COMPARATOR$ $NUM|%Y$ trong $RGO$"
  THIRD_MAX_RGO_WORKERS_TRIGGER: "[LOCATION.GetName] có thể có $COMPARATOR$ $NUM|V0$ trong $RGO$"
  NOT_THIRD_MAX_RGO_WORKERS_TRIGGER: "[LOCATION.GetName] KHÔNG thể có $COMPARATOR$ $NUM|V0$ trong $RGO$"
- 
+
  LOCATION_NUM_HOLY_SITES_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ [holy_sites|e]"
  NOT_LOCATION_NUM_HOLY_SITES_TRIGGER: "Không có $COMPARATOR$ $NUM|V0$ [holy_sites|e]"
  THIRD_LOCATION_NUM_HOLY_SITES_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|V0$ [holy_sites|e]"
@@ -2000,7 +2000,7 @@
  NOT_LOCATION_NUM_WORKS_OF_ART_TRIGGER: "Không có $COMPARATOR$ $NUM|V0$ [works_of_art|e]"
  THIRD_LOCATION_NUM_WORKS_OF_ART_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|V0$ [works_of_art|e]"
  NOT_THIRD_LOCATION_NUM_WORKS_OF_ART_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|V0$ [works_of_art|e]"
- 
+
  LOCATION_WORKS_OF_ART_STAR_RATING_TRIGGER: "Có xếp hạng chất lượng [work_of_art|e] là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  NOT_LOCATION_WORKS_OF_ART_STAR_RATING_TRIGGER: "KHÔNG có xếp hạng chất lượng [work_of_art|e] là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  THIRD_LOCATION_WORKS_OF_ART_STAR_RATING_TRIGGER: "[LOCATION.GetName] có xếp hạng chất lượng là [work_of_art|e] $COMPARATOR$ $NUM|V0$ $current_value_V0$"
@@ -2044,17 +2044,17 @@
  NOT_LOCATION_MAX_WINTER_LEVEL_TRIGGER: "Không có mức độ mùa đông tối đa là $WINTERLVL|Y$"
  LOCATION_MAX_WINTER_LEVEL_TRIGGER_THIRD: "[LOCATION.GetName] có mức độ mùa đông tối đa là $WINTERLVL|Y$"
  NOT_LOCATION_MAX_WINTER_LEVEL_TRIGGER_THIRD: "[LOCATION.GetName] không có mức độ mùa đông tối đa là $WINTERLVL|Y$"
- 
+
  NUM_POP_TYPE_TRIGGER_GLOBAL: "Có $COMPARATOR$ $NUM|Y$ $NAME$"
  NOT_NUM_POP_TYPE_TRIGGER_GLOBAL: "KHÔNG CÓ $COMPARATOR$ $NUM|Y$ $NAME$"
  NUM_POP_TYPE_TRIGGER_THIRD: "Có $COMPARATOR$ $NUM|Y$ $NAME$ trong [LOCATION.GetName]"
  NOT_NUM_POP_TYPE_TRIGGER_THIRD: "KHÔNG CÓ $COMPARATOR$ $NUM|Y$ $NAME$ trong [LOCATION.GetName]"
- 
+
  NUM_POP_TYPE_IN_COUNTRY_TRIGGER_GLOBAL: "Có $COMPARATOR$ $NUM|Y$ $NAME$"
  NOT_NUM_POP_TYPE_IN_COUNTRY_TRIGGER_GLOBAL: "KHÔNG CÓ $COMPARATOR$ $NUM|Y$ $NAME$"
  NUM_POP_TYPE_IN_COUNTRY_TRIGGER_THIRD: "Có $COMPARATOR$ $NUM|Y$ $NAME$ trong [COUNTRY.GetName]"
  NOT_NUM_POP_TYPE_IN_COUNTRY_TRIGGER_THIRD: "KHÔNG CÓ $COMPARATOR$ $NUM|Y$ $NAME$ trong [COUNTRY.GetName]"
- 
+
  NUM_POP_TYPE_IN_PROVINCE_TRIGGER_GLOBAL: "Có $COMPARATOR$ $NUM|Y$ $NAME$"
  NOT_NUM_POP_TYPE_IN_PROVINCE_TRIGGER_GLOBAL: "KHÔNG CÓ $COMPARATOR$ $NUM|Y$ $NAME$"
  NUM_POP_TYPE_IN_PROVINCE_TRIGGER_THIRD: "Có $COMPARATOR$ $NUM|Y$ $NAME$ trong [PROVINCE.GetName]"
@@ -2064,14 +2064,14 @@
  NOT_EMPLOYMENT_PERCENTAGE_TRIGGER: "KHÔNG có [employment|e] phần trăm của $COMPARATOR$ $NUM|%2Y$ $current_value_2percentY$"
  THIRD_EMPLOYMENT_PERCENTAGE_TRIGGER: "[LOCATION.GetName] có [employment|e] phần trăm của $COMPARATOR$ $NUM|%2Y$ $current_value_2percentY$"
  NOT_THIRD_EMPLOYMENT_PERCENTAGE_TRIGGER: "[LOCATION.GetName] KHÔNG có [employment|e] phần trăm của $COMPARATOR$ $NUM|%2Y$ $current_value_2percentY$"
- 
+
  PERCENTAGE_POP_TYPE_IN_COUNTRY_TRIGGER_GLOBAL: "Có $COMPARATOR$ $NUM|%2Y$ $NAME$"
  NOT_PERCENTAGE_POP_TYPE_IN_COUNTRY_TRIGGER_GLOBAL: "KHÔNG CÓ $COMPARATOR$ $NUM|%2Y$ $NAME$"
  PERCENTAGE_POP_TYPE_IN_COUNTRY_TRIGGER_THIRD: "Có $COMPARATOR$ $NUM|%2Y$ $NAME$ trong [COUNTRY.GetName]"
  NOT_PERCENTAGE_POP_TYPE_IN_COUNTRY_TRIGGER_THIRD: "KHÔNG CÓ $COMPARATOR$ $NUM|%2Y$ $NAME$ trong [COUNTRY.GetName]"
 
  pop_type_equal: "Là [TARGET_POP_TYPE.GetName]"
- 
+
  LOCATION_RANK_TRIGGER: "Là một $NAME$"
  NOT_LOCATION_RANK_TRIGGER: "KHÔNG phải là $NAME$"
  THIRD_LOCATION_RANK_TRIGGER: "[LOCATION.GetName] là một $NAME$"
@@ -2172,12 +2172,12 @@
  NOT_IS_NEIGHBOR_OF_LOCATION_TRIGGER: "KHÔNG phải là hàng xóm của [TARGET_LOCATION.GetName]"
  THIRD_IS_NEIGHBOR_OF_LOCATION_TRIGGER: "[LOCATION.GetName] là hàng xóm của [TARGET_LOCATION.GetName]"
  NOT_THIRD_IS_NEIGHBOR_OF_LOCATION_TRIGGER: "[LOCATION.GetName] KHÔNG phải là hàng xóm của [TARGET_LOCATION.GetName]"
- 
+
  IS_NEIGHBOR_OF_LOCATION_OR_ACROSS_ONE_SEAZONE: "Là láng giềng hoặc nằm bên kia vùng biển với [TARGET_LOCATION.GetName]"
  NOT_IS_NEIGHBOR_OF_LOCATION_OR_ACROSS_ONE_SEAZONE: "KHÔNG phải là hàng xóm hoặc nằm bên kia vùng biển với [TARGET_LOCATION.GetName]"
  THIRD_IS_NEIGHBOR_OF_LOCATION_OR_ACROSS_ONE_SEAZONE: "[LOCATION.GetName] là láng giềng hoặc nằm bên kia vùng biển so với [TARGET_LOCATION.GetName]"
  NOT_THIRD_IS_NEIGHBOR_OF_LOCATION_OR_ACROSS_ONE_SEAZONE: "[LOCATION.GetName] KHÔNG phải là hàng xóm hoặc nằm bên kia vùng biển so với [TARGET_LOCATION.GetName]"
- 
+
 
  RAW_MATERIAL_OUTPUT_TRIGGER: "Đầu ra [raw_material|e] là $COMPARATOR$ $NUM|Y$ $current_value$"
  NOT_RAW_MATERIAL_OUTPUT_TRIGGER: "Đầu ra [raw_material|e] KHÔNG phải là $COMPARATOR$ $NUM|Y$ $current_value$"
@@ -2213,7 +2213,7 @@
  NOT_GARRISON_PERCENTAGE_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V%2$ trong số [garrison|e] công suất $current_value_Vpercent2$"
  THIRD_GARRISON_PERCENTAGE_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|V%2$ dung lượng [garrison|e] $current_value_Vpercent2$"
  NOT_THIRD_GARRISON_PERCENTAGE_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|V%2$ của [garrison|e] dung lượng $current_value_Vpercent2$"
- 
+
  GARRISON_STRENGTH_TRIGGER: "Hiện tại có kích thước [garrison|e] là $COMPARATOR$ $NUM|0Y$ $current_value_0Y$"
  NOT_GARRISON_STRENGTH_TRIGGER: "Hiện KHÔNG có kích thước [garrison|e] là $COMPARATOR$ $NUM|0Y$ $current_value_0Y$"
  THIRD_GARRISON_STRENGTH_TRIGGER: "[LOCATION.GetName] hiện có kích thước [garrison|e] là $COMPARATOR$ $NUM|0Y$ $current_value_0Y$"
@@ -2223,7 +2223,7 @@
  NOT_MAX_GARRISON_STRENGTH_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|0Y$ trong số [garrison|e] công suất $current_value_0Y$"
  THIRD_MAX_GARRISON_STRENGTH_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|0Y$ dung lượng [garrison|e] $current_value_0Y$"
  NOT_THIRD_MAX_GARRISON_STRENGTH_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|0Y$ của [garrison|e] dung lượng $current_value_0Y$"
- 
+
  LOCATION_SIZE_TRIGGER: "Có một [location_size|e] của $COMPARATOR$ $NUM|V0$"
  NOT_LOCATION_SIZE_TRIGGER: "Không có [location_size|e] của $COMPARATOR$ $NUM|V0$"
  THIRD_LOCATION_SIZE_TRIGGER: "[LOCATION.GetName] có một [location_size|e] của $COMPARATOR$ $NUM|V0$"
@@ -2326,12 +2326,12 @@
  NOT_IS_LAND_TRIGGER: "Đây KHÔNG phải là một địa điểm trên đất liền."
  THIRD_IS_LAND_TRIGGER: "[LOCATION.GetName] là một vị trí trên đất liền"
  NOT_THIRD_IS_LAND_TRIGGER: "[LOCATION.GetName] KHÔNG phải là vị trí trên đất liền"
- 
+
  IS_OVERSEAS_FOR_OWNER_TRIGGER: "Là [overseas|e]"
  NOT_IS_OVERSEAS_FOR_OWNER_TRIGGER: "KHÔNG PHẢI là [overseas|e]"
  THIRD_IS_OVERSEAS_FOR_OWNER_TRIGGER: "$WHAT$ là [overseas|e]"
  NOT_THIRD_IS_OVERSEAS_FOR_OWNER_TRIGGER: "$WHAT$ KHÔNG phải là [overseas|e]"
- 
+
 
  TAX_BASE_TRIGGER: "Có $COMPARATOR$ $NUM|Y$ [tax_base|e]"
  NOT_TAX_BASE_TRIGGER: "Không có $COMPARATOR$ $NUM|Y$ [tax_base|e]"
@@ -2346,7 +2346,7 @@
  NOT_FIRST_ECO_BASE_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|Y$ [economical_base|e]"
  THIRD_ECO_BASE_TRIGGER: "[COUNTRY.GetName] có $COMPARATOR$ $NUM|Y$ [economical_base|e]"
  NOT_THIRD_ECO_BASE_TRIGGER: "[COUNTRY.GetName] KHÔNG có $COMPARATOR$ $NUM|Y$ [economical_base|e]"
- 
+
  CAPITAL_WEALTH_TRIGGER: "Có $COMPARATOR$ $NUM|Y$ [wealth|e] trong [province|e] của [capital|e]"
  NOT_CAPITAL_WEALTH_TRIGGER: "Không có $COMPARATOR$ $NUM|Y$ [wealth|e] trong [province|e] của [capital|e]"
  FIRST_CAPITAL_WEALTH_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|Y$ [wealth|e] trong [province|e] của [capital|e]"
@@ -2382,22 +2382,22 @@
  NOT_CURRENCY_UTILITY_TRIGGER: "Công dụng của $CURRENCY$ KHÔNG phải là $COMPARATOR$ $NUM|Y$"
  THIRD_CURRENCY_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích của $CURRENCY$ là $COMPARATOR$ $NUM|Y$"
  NOT_THIRD_CURRENCY_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích của $CURRENCY$ mà KHÔNG phải là $COMPARATOR$ $NUM|Y$"
- 
+
  ADD_ESTATE_SATISFACTION_UTILITY_TRIGGER: "Lợi ích của việc thêm sự hài lòng $AMOUNT$ vào $ESTATE$ là $COMPARATOR$ $NUM|Y$"
  NOT_ADD_ESTATE_SATISFACTION_UTILITY_TRIGGER: "Lợi ích của việc thêm sự hài lòng $AMOUNT$ vào $ESTATE$ KHÔNG phải là $COMPARATOR$ $NUM|Y$"
  THIRD_ADD_ESTATE_SATISFACTION_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích bổ sung $AMOUNT$ sự hài lòng cho $ESTATE$ đó là $COMPARATOR$ $NUM|Y$"
  NOT_THIRD_ADD_ESTATE_SATISFACTION_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích bổ sung $AMOUNT$ sự hài lòng cho $ESTATE$ mà KHÔNG phải là $COMPARATOR$ $NUM|Y$"
- 
+
  EXPLORATION_UTILITY_TRIGGER: "Lợi ích của việc gửi [TARGET_CHARACTER.GetName] để khám phá [TARGET_AREA.GetName] là $COMPARATOR$ $NUM|Y$"
  NOT_EXPLORATION_UTILITY_TRIGGER: "Lợi ích của việc gửi [TARGET_CHARACTER.GetName] để khám phá [TARGET_AREA.GetName] KHÔNG phải là $COMPARATOR$ $NUM|Y$"
  THIRD_EXPLORATION_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích gửi [TARGET_CHARACTER.GetName] để khám phá [TARGET_AREA.GetName] đó là $COMPARATOR$ $NUM|Y$"
  NOT_THIRD_EXPLORATION_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích gửi [TARGET_CHARACTER.GetName] để khám phá [TARGET_AREA.GetName] mà KHÔNG phải là $COMPARATOR$ $NUM|Y$"
- 
+
  CANCEL_EXPLORATION_UTILITY_TRIGGER: "Lợi ích của việc hủy bỏ quá trình khám phá [TARGET_AREA.GetName] là $COMPARATOR$ $NUM|Y$"
  NOT_CANCEL_EXPLORATION_UTILITY_TRIGGER: "Lợi ích của việc hủy bỏ quá trình khám phá [TARGET_AREA.GetName] KHÔNG phải là $COMPARATOR$ $NUM|Y$"
  THIRD_CANCEL_EXPLORATION_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích hủy bỏ việc khám phá [TARGET_AREA.GetName] tức là $COMPARATOR$ $NUM|Y$"
  NOT_THIRD_CANCEL_EXPLORATION_UTILITY_TRIGGER: "[COUNTRY.GetName|U] có tiện ích hủy bỏ việc khám phá [TARGET_AREA.GetName] mà KHÔNG phải là $COMPARATOR$ $NUM|Y$"
- 
+
  ESTATE_MAX_TAX_TRIGGER: "[maximum_tax|e] cho $ESTATE_TYPE$ là $COMPARATOR$ $NUM|%2Y$"
  NOT_ESTATE_MAX_TAX_TRIGGER: "[maximum_tax|e] cho $ESTATE_TYPE$ KHÔNG phải là $COMPARATOR$ $NUM|%2Y$"
  PLAYER_ESTATE_MAX_TAX_TRIGGER: "Chúng tôi có một [maximum_tax|e] cho $ESTATE_TYPE$ tại $COMPARATOR$ $NUM|%2Y$"
@@ -2433,7 +2433,7 @@
  THIRD_COUNTRY_STRENGTH_TRIGGER: "Sức mạnh của $COUNTRY$ là $COMPARATOR$ $NUM|2Y$"
  NOT_THIRD_COUNTRY_STRENGTH_TRIGGER: "Sức mạnh của $COUNTRY$ KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
 
- 
+
  yearly_currency: "Hàng năm $CURRENCY$ $COMPARATOR$ $NUM|Y$"
 
  NUM_SUBJECTS_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ [subjects|e]"
@@ -2456,13 +2456,13 @@
  NOT_IS_DISCOVERED_BY_TRIGGER: "KHÔNG PHẢI là [discovered|e] bởi [TARGET_COUNTRY.GetName]"
  THIRD_IS_DISCOVERED_BY_TRIGGER: "[LOCATION.GetName] là [discovered|e] bởi [TARGET_COUNTRY.GetName]"
  NOT_THIRD_IS_DISCOVERED_BY_TRIGGER: "[LOCATION.GetName] KHÔNG phải là [discovered|e] bởi [TARGET_COUNTRY.GetName]"
- 
+
  CAN_BECOME_RANK_TRIGGER: "Có thể trở thành một [TARGET_LOCATION_RANK.GetName]"
  NOT_CAN_BECOME_RANK_TRIGGER: "KHÔNG THỂ trở thành [TARGET_LOCATION_RANK.GetName]"
  THIRD_CAN_BECOME_RANK_TRIGGER: "[LOCATION.GetName] có thể trở thành một [TARGET_LOCATION_RANK.GetName]"
  NOT_THIRD_CAN_BECOME_RANK_TRIGGER: "[LOCATION.GetName] KHÔNG thể trở thành [TARGET_LOCATION_RANK.GetName]"
- 
- 
+
+
  LOCATION_GT_MODIFIER_TRIGGER: "Có nhiều hơn $VALUE|V0$ $MODIFIER_NAME$"
  NOT_LOCATION_GT_MODIFIER_TRIGGER: "KHÔNG có nhiều hơn $VALUE|V0$ $MODIFIER_NAME$"
  THIRD_LOCATION_GT_MODIFIER_TRIGGER: "[LOCATION.GetName] có nhiều hơn $VALUE|V0$ $MODIFIER_NAME$"
@@ -2495,12 +2495,12 @@
  THIRD_CLIMATE_TRIGGER: "[LOCATION.GetName] là $CLIMATE|Y$ [climate|e]"
  NOT_CLIMATE_TRIGGER: "KHÔNG PHẢI là $CLIMATE|Y$ [climate|e]"
  NOT_THIRD_CLIMATE_TRIGGER: "[LOCATION.GetName] KHÔNG phải là $CLIMATE|Y$ [climate|e]"
- 
+
  HAS_INSTITUTION_TRIGGER: "Có [TARGET_INSTITUTION.GetName]"
  NOT_HAS_INSTITUTION_TRIGGER: "KHÔNG có [TARGET_INSTITUTION.GetName]"
  THIRD_HAS_INSTITUTION_TRIGGER: "[LOCATION.GetName] có [TARGET_INSTITUTION.GetName]"
  NOT_THIRD_HAS_INSTITUTION_TRIGGER: "[LOCATION.GetName] KHÔNG có [TARGET_INSTITUTION.GetName]"
- 
+
  HAS_PRIVATEER_FROM_TRIGGER: "Có [privateers|e] từ [TARGET_COUNTRY.GetName]"
  NOT_HAS_PRIVATEER_FROM_TRIGGER: "KHÔNG có [privateers|e] từ [TARGET_COUNTRY.GetName]"
  THIRD_HAS_PRIVATEER_FROM_TRIGGER: "[LOCATION.GetName] có [privateers|e] từ [TARGET_COUNTRY.GetName]"
@@ -2509,12 +2509,12 @@
  NOT_AVERAGE_SATISFACTION_TRIGGER: "Không có $COMPARATOR$ $NUM|%Y$ [average_satisfaction|e]"
  THIRD_AVERAGE_SATISFACTION_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|%Y$ [average_satisfaction|e]"
  NOT_THIRD_AVERAGE_SATISFACTION_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|%Y$ [average_satisfaction|e]"
- 
+
  IS_CURRENTLY_BEING_INTEGRATED_TRIGGER: "Đang được [integrated|e]."
  NOT_IS_CURRENTLY_BEING_INTEGRATED_TRIGGER: "KHÔNG phải là [integrated|e]."
  THIRD_IS_CURRENTLY_BEING_INTEGRATED_TRIGGER: "[LOCATION.GetName] đang được [integrated|e]."
  NOT_THIRD_IS_CURRENTLY_BEING_INTEGRATED_TRIGGER: "[LOCATION.GetName] KHÔNG phải là [integrated|e]."
-  
+
  MONTHLY_CONVERSION_TRIGGER: "Lên đến $COMPARATOR$ $VALUE|Y$ [pops|e] [convert|e] mỗi tháng"
  NOT_MONTHLY_CONVERSION_TRIGGER: "Lên tới $COMPARATOR$ $VALUE|Y$ [pops|e] KHÔNG [convert|e] mỗi tháng"
  THIRD_MONTHLY_CONVERSION_TRIGGER: "Lên tới $COMPARATOR$ $VALUE|Y$ [pops|e] [convert|e] trong [LOCATION.GetName] mỗi tháng"
@@ -2524,7 +2524,7 @@
  THIRD_HAS_RIVER_TRIGGER: "[LOCATION.GetName] có một dòng sông"
  NOT_HAS_RIVER_TRIGGER: "Nơi này KHÔNG có sông."
  NOT_THIRD_HAS_RIVER_TRIGGER: "[LOCATION.GetName] KHÔNG có sông"
-  
+
  HAS_ANY_TOWN_RIGHTS_TRIGGER: "Có quyền đô thị"
  THIRD_HAS_ANY_TOWN_RIGHTS_TRIGGER: "[LOCATION.GetName] có Quyền Đô thị"
  NOT_HAS_ANY_TOWN_RIGHTS_TRIGGER: "Không có bất kỳ quyền nào thuộc về đô thị."
@@ -2544,7 +2544,7 @@
  NOT_IS_CONNECTED_TO_TRIGGER: "Không được kết nối với [TARGET_LOCATION.GetName] bằng đường bộ hoặc eo biển trong cùng [country|e]"
  THIRD_IS_CONNECTED_TO_TRIGGER: "[LOCATION.GetName] được kết nối với [TARGET_LOCATION.GetName] bằng đường bộ hoặc eo biển trong cùng [country|e]"
  NOT_THIRD_IS_CONNECTED_TO_TRIGGER: "[LOCATION.GetName] KHÔNG được kết nối với [TARGET_LOCATION.GetName] bằng đường bộ hoặc eo biển trong cùng [country|e]"
- 
+
  IS_EAST_OF_TRIGGER: "Nằm ở phía đông của [TARGET_LOCATION.GetName]"
  NOT_IS_EAST_OF_TRIGGER: "Nằm ở phía tây của [TARGET_LOCATION.GetName]"
  THIRD_IS_EAST_OF_TRIGGER: "[LOCATION.GetName] nằm ở phía đông của [TARGET_LOCATION.GetName]"
@@ -2555,8 +2555,8 @@
  NOT_AVERAGE_PROSPERITY_TRIGGER: "Không có $COMPARATOR$ $NUM|%Y$ trung bình [prosperity|e]"
  THIRD_AVERAGE_PROSPERITY_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|%Y$ trung bình [prosperity|e]"
  NOT_THIRD_AVERAGE_PROSPERITY_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|%Y$ trung bình [prosperity|e]"
- 
- 
+
+
  LOCAL_RELIGIOUS_UNITY_TRIGGER: "[dominant_religion|e] có $COMPARATOR$ $NUM|V0%2$ của [population|e]"
  NOT_LOCAL_RELIGIOUS_UNITY_TRIGGER: "[dominant_religion|e] KHÔNG có $COMPARATOR$ $NUM|V0%2$ của [population|e]"
  THIRD_LOCAL_RELIGIOUS_UNITY_TRIGGER: "[dominant_religion|e] có $COMPARATOR$ $NUM|V0%2$ của [population|e] của [LOCATION.GetName]"
@@ -2578,7 +2578,7 @@
  NOT_NUM_BUILDINGS_TRIGGER: "Không có $COMPARATOR$ $NUM|0Y$ [building|e]"
  THIRD_NUM_BUILDINGS_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|0Y$ [buildings|e]"
  NOT_THIRD_NUM_BUILDINGS_TRIGGER: "[LOCATION.GetName] KHÔNG có $COMPARATOR$ $NUM|0Y$ [buildings|e]"
- 
+
  TOTAL_BUILDING_LEVELS_TRIGGER: "Có $COMPARATOR$ $NUM|0Y$ [building|e] cấp độ $current_value_0Y$"
  NOT_TOTAL_BUILDING_LEVELS_TRIGGER: "Không có $COMPARATOR$ $NUM|0Y$ [building|e] cấp độ $current_value_0Y$"
  THIRD_TOTAL_BUILDING_LEVELS_TRIGGER: "[LOCATION.GetName] có $COMPARATOR$ $NUM|0Y$ [buildings|e] cấp độ $current_value_0Y$"
@@ -2727,35 +2727,35 @@
  NOT_FIRST_TOPOGRAPHY_COUNT_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_V0$"
  THIRD_TOPOGRAPHY_COUNT_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_V0$"
  NOT_THIRD_TOPOGRAPHY_COUNT_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_V0$"
- 
+
  TOPOGRAPHY_PERCENT_TRIGGER: "Có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_Vpercent2$"
  NOT_TOPOGRAPHY_PERCENT_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_Vpercent2$"
  FIRST_TOPOGRAPHY_PERCENT_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_Vpercent2$"
  NOT_FIRST_TOPOGRAPHY_PERCENT_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_Vpercent2$"
  THIRD_TOPOGRAPHY_PERCENT_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_Vpercent2$"
  NOT_THIRD_TOPOGRAPHY_PERCENT_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_TOPOGRAPHY.GetName] $current_value_Vpercent2$"
- 
+
  VEGETATION_COUNT_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_V0$"
  NOT_VEGETATION_COUNT_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_V0$"
  FIRST_VEGETATION_COUNT_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_V0$"
  NOT_FIRST_VEGETATION_COUNT_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_V0$"
  THIRD_VEGETATION_COUNT_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_V0$"
  NOT_THIRD_VEGETATION_COUNT_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_V0$"
- 
+
  VEGETATION_PERCENT_TRIGGER: "Có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_Vpercent2$"
  NOT_VEGETATION_PERCENT_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_Vpercent2$"
  FIRST_VEGETATION_PERCENT_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_Vpercent2$"
  NOT_FIRST_VEGETATION_PERCENT_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_Vpercent2$"
  THIRD_VEGETATION_PERCENT_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_Vpercent2$"
  NOT_THIRD_VEGETATION_PERCENT_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_VEGETATION.GetName] $current_value_Vpercent2$"
- 
+
  CLIMATE_COUNT_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_V0$"
  NOT_CLIMATE_COUNT_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_V0$"
  FIRST_CLIMATE_COUNT_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_V0$"
  NOT_FIRST_CLIMATE_COUNT_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_V0$"
  THIRD_CLIMATE_COUNT_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_V0$"
  NOT_THIRD_CLIMATE_COUNT_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_V0$"
- 
+
  CLIMATE_PERCENT_TRIGGER: "Có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_Vpercent2$"
  NOT_CLIMATE_PERCENT_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_Vpercent2$"
  FIRST_CLIMATE_PERCENT_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V2%$ [locations|e] là [TARGET_CLIMATE.GetName] $current_value_Vpercent2$"
@@ -2915,14 +2915,14 @@
  NOT_FIRST_HAS_UNLOCKED_ANY_UNIT_OF_CATEGORY_TRIGGER: "Chúng tôi chưa mở khóa [SUBUNITCATEGORY.GetName] [unit_category|e]"
  THIRD_HAS_UNLOCKED_ANY_UNIT_OF_CATEGORY_TRIGGER: "[COUNTRY.GetName|U] đã mở khóa [SUBUNITCATEGORY.GetName] [unit_category|e]"
  NOT_THIRD_HAS_UNLOCKED_ANY_UNIT_OF_CATEGORY_TRIGGER: "[COUNTRY.GetName|U] CHƯA mở khóa [SUBUNITCATEGORY.GetName] [unit_category|e]"
-  
+
  HAS_COLONIAL_CLAIM_TRIGGER: "Có yêu cầu tại [TARGET_PROVINCE_DEFINITION.GetName]"
  NOT_HAS_COLONIAL_CLAIM_TRIGGER: "KHÔNG có yêu sách nào trong [TARGET_PROVINCE_DEFINITION.GetName]"
  FIRST_HAS_COLONIAL_CLAIM_TRIGGER: "Chúng tôi có yêu cầu bồi thường tại [TARGET_PROVINCE_DEFINITION.GetName]"
  NOT_FIRST_HAS_COLONIAL_CLAIM_TRIGGER: "Chúng tôi KHÔNG có yêu sách nào tại [TARGET_PROVINCE_DEFINITION.GetName]"
  THIRD_HAS_COLONIAL_CLAIM_TRIGGER: "[COUNTRY.GetName|U] có yêu cầu ở [TARGET_PROVINCE_DEFINITION.GetName]"
  NOT_THIRD_HAS_COLONIAL_CLAIM_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có yêu sách nào trong [TARGET_PROVINCE_DEFINITION.GetName]"
-  
+
  IS_REGENCY_EXTENDED_TRIGGER: "Có phần mở rộng [regency|e]"
  NOT_IS_REGENCY_EXTENDED_TRIGGER: "KHÔNG có phần mở rộng [regency|e]"
  FIRST_IS_REGENCY_EXTENDED_TRIGGER: "Chúng tôi có một phần mở rộng [regency|e]"
@@ -2955,7 +2955,7 @@
  NOT_PLAYER_ADVANCE_TRIGGER: "Chúng tôi KHÔNG có $ADVANCE$ [advance|e]"
  THIRD_ADVANCE_TRIGGER: "[COUNTRY.GetName|U] có $ADVANCE$ [advance|e]"
  NOT_THIRD_ADVANCE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $ADVANCE$ [advance|e]"
- 
+
  HAS_ADVANCE_AVAILABLE: "Liệu $ADVANCE$ [advance|e] có sẵn để nghiên cứu không?"
  NOT_HAS_ADVANCE_AVAILABLE: "KHÔNG có $ADVANCE$ [advance|e] để nghiên cứu"
  FIRST_HAS_ADVANCE_AVAILABLE: "Chúng tôi có $ADVANCE$ [advance|e] sẵn sàng để nghiên cứu"
@@ -2976,15 +2976,15 @@
  NOT_FIRST_CAN_RESEARCH_ADVANCE: "Chúng tôi KHÔNG thể nghiên cứu $ADVANCE$ [advance|e]"
  THIRD_CAN_RESEARCH_ADVANCE: "[COUNTRY.GetName|U] có thể nghiên cứu $ADVANCE$ [advance|e]"
  NOT_THIRD_CAN_RESEARCH_ADVANCE: "[COUNTRY.GetName|U] KHÔNG thể nghiên cứu $ADVANCE$ [advance|e]"
- 
+
  HAS_EMBRACED_INSTITUTION_TRIGGER: "Có [embraced|e] [TARGET_INSTITUTION.GetName]"
  NOT_HAS_EMBRACED_INSTITUTION_TRIGGER: "KHÔNG có [embraced|e] [TARGET_INSTITUTION.GetName]"
  PLAYER_HAS_EMBRACED_INSTITUTION_TRIGGER: "Chúng ta có [embraced|e] [TARGET_INSTITUTION.GetName]"
  NOT_PLAYER_HAS_EMBRACED_INSTITUTION_TRIGGER: "Chúng tôi KHÔNG có [embraced|e] [TARGET_INSTITUTION.GetName]"
  THIRD_HAS_EMBRACED_INSTITUTION_TRIGGER: "[COUNTRY.GetName|U] có [embraced|e] [TARGET_INSTITUTION.GetName]"
  NOT_THIRD_HAS_EMBRACED_INSTITUTION_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có [embraced|e] [TARGET_INSTITUTION.GetName]"
- 
- 
+
+
  KNOWS_ABOUT_INSTITUTION_TRIGGER: "Biết về [TARGET_INSTITUTION.GetName]"
  NOT_KNOWS_ABOUT_INSTITUTION_TRIGGER: "Không biết về [TARGET_INSTITUTION.GetName]"
  PLAYER_KNOWS_ABOUT_INSTITUTION_TRIGGER: "Chúng tôi biết về [TARGET_INSTITUTION.GetName]"
@@ -3012,7 +3012,7 @@
  NOT_FIRST_IS_IN_LOSING_WAR_TRIGGER: "Chúng ta KHÔNG ở trong tình thế thua cuộc [war|e]"
  THIRD_IS_IN_LOSING_WAR_TRIGGER: "[COUNTRY.GetName|U] đang thua [war|e]"
  NOT_THIRD_IS_IN_LOSING_WAR_TRIGGER: "[COUNTRY.GetName|U] KHÔNG ở trong tình thế thua cuộc [war|e]"
- 
+
  COUNTRY_LITERACY_TRIGGER: "Có $COMPARATOR$ $NUM|V0/%2$ Trình độ đọc viết trung bình"
  NOT_COUNTRY_LITERACY_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0/%2$ Trình độ đọc viết trung bình"
  FIRST_COUNTRY_LITERACY_TRIGGER: "Chúng tôi có $COMPARATOR$ $NUM|V0/%2$ Mức độ biết chữ trung bình"
@@ -3213,7 +3213,7 @@
  NOT_FIRST_CAN_LEAD_INTERNATIONAL_ORGANIZATION_TRIGGER: "Chúng ta KHÔNG thể lãnh đạo [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
  THIRD_CAN_LEAD_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] có thể dẫn đến [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
  NOT_THIRD_CAN_LEAD_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] KHÔNG thể dẫn đầu [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  IS_LEADER_OF_INTERNATIONAL_ORGANIZATION_TRIGGER: "Là người lãnh đạo của [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
  NOT_IS_LEADER_OF_INTERNATIONAL_ORGANIZATION_TRIGGER: "KHÔNG phải là người lãnh đạo của [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
  FIRST_IS_LEADER_OF_INTERNATIONAL_ORGANIZATION_TRIGGER: "Chúng tôi là người lãnh đạo của [TARGET_INTERNATIONAL_ORGANIZATION.GetName]"
@@ -3276,14 +3276,14 @@
  NOT_FIRST_CAN_RAISE_LEVIES_TRIGGER: "Chúng ta KHÔNG thể nâng [levies|e]"
  THIRD_CAN_RAISE_LEVIES_TRIGGER: "[COUNTRY.GetName|U] có thể nâng [levies|e]"
  NOT_THIRD_CAN_RAISE_LEVIES_TRIGGER: "[COUNTRY.GetName|U] KHÔNG thể nâng [levies|e]"
- 
+
  CAN_RAISE_ARMY_LEVIES_TRIGGER: "Có thể nâng [army_levies|e]"
  NOT_CAN_RAISE_ARMY_LEVIES_TRIGGER: "Không thể nâng [army_levies|e]"
  FIRST_CAN_RAISE_ARMY_LEVIES_TRIGGER: "Chúng ta có thể nâng [army_levies|e]"
  NOT_FIRST_CAN_RAISE_ARMY_LEVIES_TRIGGER: "Chúng ta KHÔNG thể nâng [army_levies|e]"
  THIRD_CAN_RAISE_ARMY_LEVIES_TRIGGER: "[COUNTRY.GetName|U] có thể nâng [army_levies|e]"
  NOT_THIRD_CAN_RAISE_ARMY_LEVIES_TRIGGER: "[COUNTRY.GetName|U] KHÔNG thể nâng [army_levies|e]"
- 
+
  CAN_RAISE_NAVY_LEVIES_TRIGGER: "Có thể nâng [navy_levies|e]"
  NOT_CAN_RAISE_NAVY_LEVIES_TRIGGER: "Không thể nâng [navy_levies|e]"
  FIRST_CAN_RAISE_NAVY_LEVIES_TRIGGER: "Chúng ta có thể nâng [navy_levies|e]"
@@ -3297,7 +3297,7 @@
  NOT_FIRST_IS_SUBJECT_TYPE_TRIGGER: "Chúng tôi KHÔNG phải là [SUBJECT_TYPE.GetName]"
  THIRD_IS_SUBJECT_TYPE_TRIGGER: "[COUNTRY.GetName|U] là một [SUBJECT_TYPE.GetName]"
  NOT_THIRD_IS_SUBJECT_TYPE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG phải là [SUBJECT_TYPE.GetName]"
- 
+
  HAS_AVATAR_TRIGGER: "Có [TARGET_AVATAR.GetName] [avatar|e]"
  NOT_HAS_AVATAR_TRIGGER: "Không có [TARGET_AVATAR.GetName] [avatar|e]"
  WE_HAS_AVATAR_TRIGGER: "Chúng tôi có [TARGET_AVATAR.GetName] [avatar|e]"
@@ -3318,14 +3318,14 @@
  NOT_FIRST_IS_WAR_LEADER_OF_TRIGGER: "Chúng tôi KHÔNG phải là một [war_leader|e] của [TARGET_WAR.GetName]"
  THIRD_IS_WAR_LEADER_OF_TRIGGER: "[COUNTRY.GetName|U] là một [war_leader|e] của [TARGET_WAR.GetName]"
  NOT_THIRD_IS_WAR_LEADER_OF_TRIGGER: "[COUNTRY.GetName|U] KHÔNG phải là [war_leader|e] của [TARGET_WAR.GetName]"
- 
+
  IN_CIVIL_WAR_TRIGGER: "Nằm trong [civil_war|e]"
  FIRST_IN_CIVIL_WAR_TRIGGER: "Chúng ta đang ở trong [civil_war|e]"
  THIRD_IN_CIVIL_WAR_TRIGGER: "[COUNTRY.GetName|U] nằm trong [civil_war|e]"
  NOT_IN_CIVIL_WAR_TRIGGER: "Nằm trong [civil_war|e]"
  NOT_FIRST_IN_CIVIL_WAR_TRIGGER: "Chúng ta không ở trong [civil_war|e]"
  NOT_THIRD_IN_CIVIL_WAR_TRIGGER: "[COUNTRY.GetName|U] không nằm trong [civil_war|e]"
- 
+
  HAS_ADVANCE_FOR_SUCCESSION_LAW_TRIGGER: "Đã có sự chuẩn bị cần thiết để có thể áp dụng luật kế vị [TARGET_HEIR_SELECTION.GetName]"
  NOT_HAS_ADVANCE_FOR_SUCCESSION_LAW_TRIGGER: "Không có đủ điều kiện để áp dụng luật thừa kế [TARGET_HEIR_SELECTION.GetName]"
  FIRST_HAS_ADVANCE_FOR_SUCCESSION_LAW_TRIGGER: "Chúng ta đã có sự tiến bộ cần thiết để có thể thông qua luật kế vị [TARGET_HEIR_SELECTION.GetName]"
@@ -3379,8 +3379,8 @@
  NOT_CAN_SHARE_MAPS_WITH_TRIGGER: "KHÔNG có [alliance|e] với và KHÔNG là [overlord|e] của [TARGET_COUNTRY.GetName]"
  FIRST_CAN_SHARE_MAPS_WITH_TRIGGER: "Chúng ta có [alliance|e] với hoặc là [overlord|e] của [TARGET_COUNTRY.GetName]"
  NOT_FIRST_CAN_SHARE_MAPS_WITH_TRIGGER: "Chúng ta KHÔNG có [alliance|e] với và KHÔNG là [overlord|e] của [TARGET_COUNTRY.GetName]"
- THIRD_CAN_SHARE_MAPS_WITH_TRIGGER: "[COUNTRY.GetName] có [alliance|e] với hoặc là [overlord|e] của [TARGET_COUNTRY.GetName]"
- NOT_THIRD_CAN_SHARE_MAPS_WITH_TRIGGER: "[COUNTRY.GetName] KHÔNG có [alliance|e] với và KHÔNG là [overlord|e] của [TARGET_COUNTRY.GetName]"
+ THIRD_CAN_SHARE_MAPS_WITH_TRIGGER: " có [alliance|e] với hoặc là [overlord|e] của [TARGET_COUNTRY.GetName][COUNTRY.GetName|U]"
+ NOT_THIRD_CAN_SHARE_MAPS_WITH_TRIGGER: " KHÔNG có [alliance|e] với và KHÔNG là [overlord|e] của [TARGET_COUNTRY.GetName][COUNTRY.GetName|U]"
 
  IS_NEIGHBOUR_OF_TRIGGER: "Là hàng xóm của [TARGET_COUNTRY.GetName]"
  NOT_IS_NEIGHBOUR_OF_TRIGGER: "KHÔNG phải là hàng xóm của [TARGET_COUNTRY.GetName]"
@@ -3458,9 +3458,9 @@
  NOT_FIRST_IS_A_THREAT_FOR_US_TRIGGER: "Chúng tôi KHÔNG coi [TARGET_COUNTRY.GetName] là [threat|e]"
  THIRD_IS_A_THREAT_FOR_US_TRIGGER: "[COUNTRY.GetName|U] xem [TARGET_COUNTRY.GetName] như một [threat|e]"
  NOT_THIRD_IS_A_THREAT_FOR_US_TRIGGER: "[COUNTRY.GetName|U] KHÔNG coi [TARGET_COUNTRY.GetName] là [threat|e]"
- 
- 
- 
+
+
+
  HAS_ROYAL_MARRIAGE_WITH_TRIGGER: "Có [royal_marriage|e] với [TARGET_COUNTRY.GetName]"
  NOT_HAS_ROYAL_MARRIAGE_WITH_TRIGGER: "KHÔNG có [royal_marriage|e] với [TARGET_COUNTRY.GetName]"
  FIRST_HAS_ROYAL_MARRIAGE_WITH_TRIGGER: "Chúng ta có một [royal_marriage|e] với [TARGET_COUNTRY.GetName]"
@@ -3503,7 +3503,7 @@
  NOT_FIRST_ARMY_SIZE_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ người trong Quân đội"
  THIRD_ARMY_SIZE_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ người trong Quân đội"
  NOT_THIRD_ARMY_SIZE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ người trong Quân đội"
- 
+
  NUM_REGIMENTS_TRIGGER: "Có tổng cộng $COMPARATOR$ $NUM|V0$ [regiments|e]"
  NOT_NUM_REGIMENTS_TRIGGER: "Tổng cộng KHÔNG có $COMPARATOR$ $NUM|V0$ [regiments|e]"
  FIRST_NUM_REGIMENTS_TRIGGER: "Chúng tôi có tổng cộng $COMPARATOR$ $NUM|V0$ [regiments|e]"
@@ -3533,7 +3533,7 @@
  NOT_THIRD_VOTE_PERCENTAGE_IMPACT_IN_RESOLUTION_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có tác động về tỷ lệ phiếu bầu đối với $RESOLUTION$ trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] của $COMPARATOR$ $NUM|V02%$ $current_value_V0percent2$"
 
  vote_percentage_impact_in_resolution_greater_than: "Tác động của tỷ lệ phiếu bầu trong [international_organization|e] đối với [resolution|e] lớn hơn $NUM|V02%$ $current_value_V0percent2$"
- 
+
  REGULAR_ARMY_SIZE_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ @army_strength! [regulars|e] khi được gia cố hoàn toàn"
  NOT_REGULAR_ARMY_SIZE_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ @army_strength! [regulars|e] khi được gia cố hoàn toàn"
  FIRST_REGULAR_ARMY_SIZE_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ @army_strength! [regulars|e] khi được gia cố hoàn toàn"
@@ -3600,63 +3600,63 @@
  NOT_FIRST_IS_HEGEMON_TRIGGER: "Chúng tôi KHÔNG phải là [hegemon|E]"
  THIRD_IS_HEGEMON_TRIGGER: "[COUNTRY.GetName|U] là một [hegemon|E]"
  NOT_THIRD_IS_HEGEMON_TRIGGER: "[COUNTRY.GetName|U] KHÔNG phải là [hegemon|E]"
- 
- 
+
+
  NUM_RIVALS_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ [rivals|e]"
  NOT_NUM_RIVALS_TRIGGER: "Không có $COMPARATOR$ $NUM|V0$ [rivals|e]"
  FIRST_NUM_RIVALS_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ [rivals|e]"
  NOT_FIRST_NUM_RIVALS_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ [rivals|e]"
  THIRD_NUM_RIVALS_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ [rivals|e]"
  NOT_THIRD_NUM_RIVALS_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ [rivals|e]"
- 
+
  NUM_POSSIBLE_RIVALS_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ khả thi [rivals|e] để thực hiện"
  NOT_NUM_POSSIBLE_RIVALS_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ khả thi [rivals|e] để tạo ra"
  FIRST_NUM_POSSIBLE_RIVALS_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ khả năng [rivals|e] để làm"
  NOT_FIRST_NUM_POSSIBLE_RIVALS_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ khả năng [rivals|e] để thực hiện"
  THIRD_NUM_POSSIBLE_RIVALS_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ khả thi [rivals|e] để thực hiện"
  NOT_THIRD_NUM_POSSIBLE_RIVALS_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ khả thi [rivals|e] để tạo ra"
- 
+
  COUNTRY_TOTAL_DEVELOPMENT_TRIGGER: "Có tổng cộng $COMPARATOR$ $NUM|V0$ [development|e]"
  NOT_COUNTRY_TOTAL_DEVELOPMENT_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ tổng [development|e]"
  FIRST_COUNTRY_TOTAL_DEVELOPMENT_TRIGGER: "Chúng tôi có tổng cộng $COMPARATOR$ $NUM|V0$ [development|e]"
  NOT_FIRST_COUNTRY_TOTAL_DEVELOPMENT_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ tổng [development|e]"
  THIRD_COUNTRY_TOTAL_DEVELOPMENT_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ tổng [development|e]"
  NOT_THIRD_COUNTRY_TOTAL_DEVELOPMENT_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ tổng [development|e]"
- 
+
  NUM_ACCEPTED_CULTURES_TRIGGER: "Công dụng $COMPARATOR$ $NUM|V2$ [cultural_capacity|e]"
  NOT_NUM_ACCEPTED_CULTURES_TRIGGER: "KHÔNG sử dụng $COMPARATOR$ $NUM|V2$ [cultural_capacity|e]"
  FIRST_NUM_ACCEPTED_CULTURES_TRIGGER: "Chúng tôi sử dụng $COMPARATOR$ $NUM|V2$ [cultural_capacity|e]"
  NOT_FIRST_NUM_ACCEPTED_CULTURES_TRIGGER: "Chúng tôi KHÔNG sử dụng $COMPARATOR$ $NUM|V2$ [cultural_capacity|e]"
  THIRD_NUM_ACCEPTED_CULTURES_TRIGGER: "[COUNTRY.GetName|U] sử dụng $COMPARATOR$ $NUM|V2$ [cultural_capacity|e]"
  NOT_THIRD_NUM_ACCEPTED_CULTURES_TRIGGER: "[COUNTRY.GetName|U] sử dụng KHÔNG có $COMPARATOR$ $NUM|V2$ [cultural_capacity|e]"
- 
+
  CURRENT_RULER_TERM_YEARS_TRIGGER: "[ruler|e] đã cai trị trong $COMPARATOR$ $NUM|V2$ năm"
  NOT_CURRENT_RULER_TERM_YEARS_TRIGGER: "[ruler|e] KHÔNG cai trị trong $COMPARATOR$ $NUM|V2$ năm"
  FIRST_CURRENT_RULER_TERM_YEARS_TRIGGER: "[ruler|e] của chúng ta đã cai trị trong $COMPARATOR$ $NUM|V2$ năm"
  NOT_FIRST_CURRENT_RULER_TERM_YEARS_TRIGGER: "[ruler|e] của chúng ta KHÔNG cai trị trong $COMPARATOR$ $NUM|V2$ năm"
  THIRD_CURRENT_RULER_TERM_YEARS_TRIGGER: "[COUNTRY.GetName|U] của [ruler|e] đã cai trị trong $COMPARATOR$ $NUM|V2$ năm"
  NOT_THIRD_CURRENT_RULER_TERM_YEARS_TRIGGER: "[COUNTRY.GetName|U] của [ruler|e] KHÔNG cai trị trong $COMPARATOR$ $NUM|V2$ năm"
- 
- 
- 
+
+
+
  NUM_OF_RELIGIOUS_ASPECTS_TRIGGER: "Có tổng cộng $COMPARATOR$ $NUM|V0$ [religious_aspects|e]"
  NOT_NUM_OF_RELIGIOUS_ASPECTS_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ tổng [religious_aspects|e]"
  FIRST_NUM_OF_RELIGIOUS_ASPECTS_TRIGGER: "Chúng tôi có tổng cộng $COMPARATOR$ $NUM|V0$ [religious_aspects|e]"
  NOT_FIRST_NUM_OF_RELIGIOUS_ASPECTS_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ tổng [religious_aspects|e]"
  THIRD_NUM_OF_RELIGIOUS_ASPECTS_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ tổng [religious_aspects|e]"
  NOT_THIRD_NUM_OF_RELIGIOUS_ASPECTS_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ tổng [religious_aspects|e]"
- 
- 
+
+
  COUNTRY_HIGHEST_RATED_SPECIAL_STATUS_POWER_TRIGGER: "Có $COMPARATOR$ $NUM|Y2$ [special_status_power|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
  NOT_COUNTRY_HIGHEST_RATED_SPECIAL_STATUS_POWER_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|Y2$ [special_status_power|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
  FIRST_COUNTRY_HIGHEST_RATED_SPECIAL_STATUS_POWER_TRIGGER: "Chúng tôi có $COMPARATOR$ $NUM|Y2$ [special_status_power|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
  NOT_FIRST_COUNTRY_HIGHEST_RATED_SPECIAL_STATUS_POWER_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|Y2$ [special_status_power|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
  THIRD_COUNTRY_HIGHEST_RATED_SPECIAL_STATUS_POWER_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|Y2$ [special_status_power|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
  NOT_THIRD_COUNTRY_HIGHEST_RATED_SPECIAL_STATUS_POWER_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|Y2$ [special_status_power|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
- 
+
  country_highest_rated_special_status_power_greater_than: "Có ít nhất $NUM|Y2$ [special_status_power|e] dựa trên xếp hạng cao nhất [special_status|e] $current_value_Y2$"
  country_combined_special_status_power_greater_than: "Có nhiều hơn $NUM|Y2$ [special_status_power|e] từ tất cả [special_statuses|e] cộng lại $current_value_Y2$"
- 
+
 
  COUNTRY_RANK_TRIGGER: "Là $RANK$"
  NOT_COUNTRY_RANK_TRIGGER: "KHÔNG phải là $RANK$"
@@ -3706,21 +3706,21 @@
  NOT_FIRST_MONTHLY_POPULATION_CHANGE_TRIGGER: "Chúng tôi KHÔNG có sự thay đổi dân số hàng tháng là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  THIRD_MONTHLY_POPULATION_CHANGE_TRIGGER: "[COUNTRY.GetName|U] có sự thay đổi dân số hàng tháng là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  NOT_THIRD_MONTHLY_POPULATION_CHANGE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có sự thay đổi dân số hàng tháng là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
- 
+
  TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "Có tổng dân số là $COMPARATOR$ $NUM|V0$ tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0$"
  NOT_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "KHÔNG có tổng dân số là $COMPARATOR$ $NUM|V0$ trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0$"
  FIRST_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "Chúng tôi có tổng dân số là $COMPARATOR$ $NUM|V0$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0$"
  NOT_FIRST_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "Chúng tôi KHÔNG có tổng dân số là $COMPARATOR$ $NUM|V0$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0$"
  THIRD_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] có tổng dân số là $COMPARATOR$ $NUM|V0$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0$"
  NOT_THIRD_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có tổng dân số là $COMPARATOR$ $NUM|V0$ trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0$"
- 
+
  TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_PERCENTAGE_TRIGGER: "Có tỷ lệ dân số là $COMPARATOR$ $NUM|V%2$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0percent2$"
  NOT_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_PERCENTAGE_TRIGGER: "KHÔNG có tỷ lệ dân số $COMPARATOR$ $NUM|V%2$ trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0percent2$"
  FIRST_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_PERCENTAGE_TRIGGER: "Chúng tôi có tỷ lệ dân số là $COMPARATOR$ $NUM|V%2$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0percent2$"
  NOT_FIRST_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_PERCENTAGE_TRIGGER: "Chúng tôi KHÔNG có tỷ lệ phần trăm dân số $COMPARATOR$ $NUM|V%2$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0percent2$"
  THIRD_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_PERCENTAGE_TRIGGER: "[COUNTRY.GetName|U] có tỷ lệ dân số là $COMPARATOR$ $NUM|V%2$ ở [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0percent2$"
  NOT_THIRD_TOTAL_POPULATION_IN_INTERNATIONAL_ORGANIZATION_PERCENTAGE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có tỷ lệ dân số là $COMPARATOR$ $NUM|V%2$ trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_V0percent2$"
- 
+
  COUNTRY_CONTROL_SCALED_POP_TRIGGER: "Có [population|e] được chia tỷ lệ bởi [control|e] của $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  NOT_COUNTRY_CONTROL_SCALED_POP_TRIGGER: "KHÔNG có [population|e] được chia tỷ lệ bởi [control|e] của $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  FIRST_COUNTRY_CONTROL_SCALED_POP_TRIGGER: "Chúng ta có [population|e] được chia tỷ lệ bởi [control|e] của $COMPARATOR$ $NUM|V0$ $current_value_V0$"
@@ -3832,7 +3832,7 @@
  NOT_ESTATE_NUM_BUILDINGS_TRIGGER: "Không có $COMPARATOR$ $NUM|0Y$ [building|e]"
  THIRD_ESTATE_NUM_BUILDINGS_TRIGGER: "[ESTATE.GetName] sở hữu $COMPARATOR$ $NUM|0Y$ [building|e]"
  NOT_THIRD_ESTATE_NUM_BUILDINGS_TRIGGER: "[ESTATE.GetName] KHÔNG có $COMPARATOR$ $NUM|0Y$ [building|e]"
- 
+
 
  ESTATE_TAX_TRIGGER: "Hiện tại [tax|e] là $COMPARATOR$ $NUM|2Y$[gold_i]"
  NOT_ESTATE_TAX_TRIGGER: "Hiện KHÔNG có [tax|e] của $COMPARATOR$ $NUM|2Y$[gold_i]"
@@ -3850,7 +3850,7 @@
  NOT_FIRST_ESTATE_TAX_BASE_TRIGGER: "$NAME$ Của chúng tôi KHÔNG có [estate_tax_base|E] của $COMPARATOR$ $NUM|2V$[gold_i]"
  THIRD_ESTATE_TAX_BASE_TRIGGER: "$NAME$ trong [COUNTRY.GetName] có [estate_tax_base|E] của $COMPARATOR$ $NUM|2V$[gold_i]"
  NOT_THIRD_ESTATE_TAX_BASE_TRIGGER: "$NAME$ trong [COUNTRY.GetName] có [estate_tax_base|E] của $COMPARATOR$ $NUM|2V$[gold_i]"
- 
+
  ESTATE_NUM_PRIVILEGES_TRIGGER: "$NAME$ có $COMPARATOR$ $VAL|0V$ [estate_privileges|e]"
  NOT_ESTATE_NUM_PRIVILEGES_TRIGGER: "$NAME$ KHÔNG có $COMPARATOR$ $VAL|0V$ [estate_privileges|e]!"
  FIRST_ESTATE_NUM_PRIVILEGES_TRIGGER: "Của chúng tôi $NAME$ có $COMPARATOR$ $VAL|0V$ [estate_privileges|e]"
@@ -3864,11 +3864,11 @@
  NOT_FIRST_ESTATE_NUM_POS_PRIVILEGES_TRIGGER: "$NAME$ của chúng ta KHÔNG thể có thêm $COMPARATOR$ $VAL|0V$ [estate_privileges|e]"
  THIRD_ESTATE_NUM_POS_PRIVILEGES_TRIGGER: "$NAME$ trong [COUNTRY.GetName] có thể có $COMPARATOR$ $VAL|0V$ nhiều hơn [estate_privileges|e]"
  NOT_THIRD_ESTATE_NUM_POS_PRIVILEGES_TRIGGER: "$NAME$ trong [COUNTRY.GetName] KHÔNG thể có $COMPARATOR$ $VAL|0V$ nhiều hơn [estate_privileges|e]"
- 
- 
- 
- 
- 
+
+
+
+
+
 
  HAS_CASUS_BELLI_TRIGGER: "Có [casus_belli|E] trên [TARGET_COUNTRY.GetName]"
  NOT_HAS_CASUS_BELLI_TRIGGER: "KHÔNG có [casus_belli|E] trên [TARGET_COUNTRY.GetName]"
@@ -4081,7 +4081,7 @@
  NOT_FIRST_NUM_PROVINCES_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ [provinces|E]"
  THIRD_NUM_PROVINCES_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ [provinces|E]"
  NOT_THIRD_NUM_PROVINCES_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ [provinces|E]"
- 
+
  SOCIETAL_VALUE_TRIGGER_GLOBAL: "Có $COMPARATOR$ $VAL|V0$ $NAME$"
  NOT_SOCIETAL_VALUE_TRIGGER_GLOBAL: "Không có $NOT_COMPARATOR$ $VAL|V0$ $NAME$"
  SOCIETAL_VALUE_TRIGGER_FIRST: "Chúng ta có $COMPARATOR$ $VAL|V0$ $NAME$"
@@ -4095,19 +4095,19 @@
  NOT_HAS_SOCIETAL_VALUE_TRIGGER_FIRST: "Chúng tôi KHÔNG có [TARGET_SOCIETAL_VALUE.GetName] [societal_value|e]"
  HAS_SOCIETAL_VALUE_TRIGGER_THIRD: "[COUNTRY.GetName|U] có [TARGET_SOCIETAL_VALUE.GetName] [societal_value|e]"
  NOT_HAS_SOCIETAL_VALUE_TRIGGER_THIRD: "[COUNTRY.GetName|U] KHÔNG có [TARGET_SOCIETAL_VALUE.GetName] [societal_value|e]"
- 
+
  NUM_LOCATION_RANK_TRIGGER_GLOBAL: "Có $COMPARATOR$ $NUM|V0$ $NAME$"
  NOT_NUM_LOCATION_RANK_TRIGGER_GLOBAL: "Không có $COMPARATOR$ $NUM|V0$ $NAME$"
  NUM_LOCATION_RANK_TRIGGER_FIRST: "Chúng ta có $COMPARATOR$ $NUM|V0$ $NAME$"
  NOT_NUM_LOCATION_RANK_TRIGGER_FIRST: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ $NAME$"
  NUM_LOCATION_RANK_TRIGGER_THIRD: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ $NAME$"
  NOT_NUM_LOCATION_RANK_TRIGGER_THIRD: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ $NAME$"
- 
+
  INSTITUTION_PROGRESS_TRIGGER_GLOBAL: "Tiến trình hướng tới $NAME$ là $COMPARATOR$ $VAL|V0%$"
  NOT_INSTITUTION_PROGRESS_TRIGGER_GLOBAL: "Tiến trình hướng tới $NAME$ KHÔNG phải là $COMPARATOR$ $VAL|V0%$"
  INSTITUTION_PROGRESS_TRIGGER_THIRD: "Tiến trình hướng tới $NAME$ trong [LOCATION.GetName] là $COMPARATOR$ $VAL|V0%$"
  NOT_INSTITUTION_PROGRESS_TRIGGER_THIRD: "Tiến trình hướng tới $NAME$ trong [LOCATION.GetName] KHÔNG phải là $COMPARATOR$ $VAL|V0%$"
- 
+
  RELATIVE_STRENGTH_TRIGGER: "Có $COMPARATOR$ $NUM|V0%$ tổng sức mạnh kết hợp của chúng và [TARGET_COUNTRY.GetName]"
  NOT_RELATIVE_STRENGTH_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0%$ tổng sức mạnh kết hợp của chúng và [TARGET_COUNTRY.GetName]"
  FIRST_RELATIVE_STRENGTH_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0%$ tổng sức mạnh kết hợp của họ và [TARGET_COUNTRY.GetName]"
@@ -4149,21 +4149,21 @@
  NOT_ESTATE_SATISFACTION_TRIGGER_FIRST: "$NAME$ [estate|e] CỦA CHÚNG TÔI KHÔNG CÓ $COMPARATOR$ $VAL|V2%$ Sự hài lòng"
  ESTATE_SATISFACTION_TRIGGER_THIRD: "$NAME$ [estate|e] trong [COUNTRY.GetName] có $COMPARATOR$ $VAL|V2%$ Sự hài lòng"
  NOT_ESTATE_SATISFACTION_TRIGGER_THIRD: "$NAME$ [estate|e] trong [COUNTRY.GetName] KHÔNG có $COMPARATOR$ $VAL|V2%$ Sự hài lòng"
- 
+
  ESTATE_POWER_TRIGGER_GLOBAL: "$NAME$ [estate|e] có $COMPARATOR$ $VAL|V2%$ [estate_power|e]"
  NOT_ESTATE_POWER_TRIGGER_GLOBAL: "$NAME$ [estate|e] KHÔNG có $COMPARATOR$ $VAL|V2%$ [estate_power|e]"
  ESTATE_POWER_TRIGGER_FIRST: "$NAME$ [estate|e] của chúng tôi có $COMPARATOR$ $VAL|V2%$ [estate_power|e]"
  NOT_ESTATE_POWER_TRIGGER_FIRST: "$NAME$ [estate|e] của chúng tôi KHÔNG có $COMPARATOR$ $VAL|V2%$ [estate_power|e]"
  ESTATE_POWER_TRIGGER_THIRD: "$NAME$ [estate|e] trong [COUNTRY.GetName] có $COMPARATOR$ $VAL|V2%$ [estate_power|e]"
  NOT_ESTATE_POWER_TRIGGER_THIRD: "$NAME$ [estate|e] trong [COUNTRY.GetName] KHÔNG có $COMPARATOR$ $VAL|V2%$ [estate_power|e]"
- 
+
  ESTATE_GOLD_TRIGGER_GLOBAL: "$NAME$ [estate|e] có $COMPARATOR$ $VAL|V0$ Vàng"
  NOT_ESTATE_GOLD_TRIGGER_GLOBAL: "$NAME$ [estate|e] KHÔNG có $COMPARATOR$ $VAL|V0$ Vàng"
  ESTATE_GOLD_TRIGGER_FIRST: "$NAME$ [estate|e] Của chúng tôi có $COMPARATOR$ $VAL|V0$ Vàng"
  NOT_ESTATE_GOLD_TRIGGER_FIRST: "$NAME$ [estate|e] Của chúng tôi KHÔNG có $COMPARATOR$ $VAL|V0$ Vàng"
  ESTATE_GOLD_TRIGGER_THIRD: "$NAME$ [estate|e] trong [COUNTRY.GetName] có $COMPARATOR$ $VAL|V0$ Vàng"
  NOT_ESTATE_GOLD_TRIGGER_THIRD: "$NAME$ [estate|e] trong [COUNTRY.GetName] KHÔNG có $COMPARATOR$ $VAL|V0$ Vàng"
- 
+
  ESTATE_TAX_BASE_TRIGGER_GLOBAL: "$NAME$ [estate|e] có $COMPARATOR$ $VAL|V0$ [estate_tax_base|E]"
  NOT_ESTATE_TAX_BASE_TRIGGER_GLOBAL: "$NAME$ [estate|e] KHÔNG có $COMPARATOR$ $VAL|V0$ [estate_tax_base|E]"
  ESTATE_TAX_BASE_TRIGGER_FIRST: "$NAME$ [estate|e] của chúng tôi có $COMPARATOR$ $VAL|V0$ [estate_tax_base|E]"
@@ -4177,7 +4177,7 @@
  NOT_FIRST_ESTATE_TAX_PERCENTAGE_TRIGGER: "$NAME$ [estate|e] của chúng tôi KHÔNG bị đánh thuế ở mức $COMPARATOR$ $VAL|V0%$"
  THIRD_ESTATE_TAX_PERCENTAGE_TRIGGER: "$NAME$ [estate|e] ở [COUNTRY.GetName] đang bị đánh thuế ở mức $COMPARATOR$ $VAL|V0%$"
  NOT_THIRD_ESTATE_TAX_PERCENTAGE_TRIGGER: "$NAME$ [estate|e] trong [COUNTRY.GetName] KHÔNG bị đánh thuế ở $COMPARATOR$ $VAL|V0%$"
- 
+
  ESTATE_PRIVLEGE_TRIGGER: "$TYPE$ [estate|e] có $NAME$"
  NOT_ESTATE_PRIVLEGE_TRIGGER: "$TYPE$ [estate|e] KHÔNG có $NAME$"
  PLAYER_ESTATE_PRIVLEGE_TRIGGER: "$TYPE$ [estate|e] của chúng tôi có $NAME$"
@@ -4253,7 +4253,7 @@
  NOT_FIRST_OWNS_OR_NON_SOVEREIGN_SUBJECT_OWNS_ENTIRE_PROVINCE_TRIGGER: "Chúng tôi hoặc bất kỳ ai trong số [non_sovereign_subjects|e] của chúng tôi KHÔNG sở hữu toàn bộ [TARGET_PROVINCE_DEFINITION.GetName]"
  THIRD_OWNS_OR_NON_SOVEREIGN_SUBJECT_OWNS_ENTIRE_PROVINCE_TRIGGER: "[COUNTRY.GetName|U] hoặc bất kỳ [non_sovereign_subjects|e] nào của nó sở hữu tất cả [TARGET_PROVINCE_DEFINITION.GetName]"
  NOT_THIRD_OWNS_OR_NON_SOVEREIGN_SUBJECT_OWNS_ENTIRE_PROVINCE_TRIGGER: "[COUNTRY.GetName|U] hoặc bất kỳ [non_sovereign_subjects|e] nào của nó KHÔNG sở hữu toàn bộ [TARGET_PROVINCE_DEFINITION.GetName]"
- 
+
  CONTROLS_TRIGGER: "Điều khiển [TARGET_LOCATION.GetName]"
  NOT_CONTROLS_TRIGGER: "KHÔNG kiểm soát [TARGET_LOCATION.GetName]"
  FIRST_CONTROLS_TRIGGER: "Chúng tôi kiểm soát [TARGET_LOCATION.GetName]"
@@ -4607,12 +4607,12 @@
  THIRD_RELIGIOUS_UNITY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|%V$ [religious_unity|E]"
  NOT_THIRD_RELIGIOUS_UNITY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|%V$ [religious_unity|E]"
 
- 
+
  HAS_CARDINAL_TRIGGER: "Có Hồng y"
  THIRD_HAS_CARDINAL_TRIGGER: "[LOCATION.GetName] có một Hồng y"
  NOT_HAS_CARDINAL_TRIGGER: "Không có Hồng y"
- 
- 
+
+
  CULTURAL_UNITY_TRIGGER: "Có $COMPARATOR$ $NUM|%V$ [cultural_unity|E]"
  NOT_CULTURAL_UNITY_TRIGGER: "Không có $COMPARATOR$ $NUM|%V$ [cultural_unity|E]"
  FIRST_CULTURAL_UNITY_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|%V$ [cultural_unity|E]"
@@ -4648,7 +4648,7 @@
  FIRST_COUNTRY_BOOL_MODIFIER_NO_TRIGGER: "Chúng tôi KHÔNG có $MODIFIER_NAME$"
  NOT_FIRST_COUNTRY_BOOL_MODIFIER_NO_TRIGGER: "Chúng tôi có $MODIFIER_NAME$"
 
- 
+
  INTERNATIONAL_ORGANIZATION_BOOL_MODIFIER_YES_TRIGGER: "Có $MODIFIER_NAME$"
  NOT_INTERNATIONAL_ORGANIZATION_BOOL_MODIFIER_YES_TRIGGER: "KHÔNG có $MODIFIER_NAME$"
  THIRD_INTERNATIONAL_ORGANIZATION_BOOL_MODIFIER_YES_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] có $MODIFIER_NAME$"
@@ -4830,7 +4830,7 @@
  THIRD_NUM_OPEN_BUREAUCRACY_SLOTS_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ vị trí trống [bureaucracy|e]"
  NOT_THIRD_NUM_OPEN_BUREAUCRACY_SLOTS_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ vị trí trống [bureaucracy|e]"
 
- MAX_BUREAUCRACY_SLOTS_TRIGGER: "Có tối đa $COMPARATOR$ $NUM|V0$ khe cắm"
+ MAX_BUREAUCRACY_SLOTS_TRIGGER: "Có tối đa $COMPARATOR$ $NUM|V0$ khe cắm[bureaucracy|e]"
  NOT_MAX_BUREAUCRACY_SLOTS_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0$ khe cắm tối đa [bureaucracy|e]"
  FIRST_MAX_BUREAUCRACY_SLOTS_TRIGGER: "Chúng tôi có tối đa $COMPARATOR$ $NUM|V0$ vị trí [bureaucracy|e]"
  NOT_FIRST_MAX_BUREAUCRACY_SLOTS_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ số lượng tối đa [bureaucracy|e] chỗ"
@@ -4897,14 +4897,14 @@
  THIRD_YEARS_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] đã $COMPARATOR$ $NUM|Y$ Năm trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
  NOT_THIRD_YEARS_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] KHÔNG phải là $COMPARATOR$ $NUM|Y$ Năm trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
 
- 
+
  NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER: "Sở hữu $COMPARATOR$ $NUM|Y$ địa điểm tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
  NOT_NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER: "KHÔNG sở hữu $COMPARATOR$ $NUM|Y$ địa điểm tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
  FIRST_NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER: "Chúng tôi sở hữu $COMPARATOR$ $NUM|Y$ địa điểm tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
  NOT_FIRST_NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER: "Chúng tôi KHÔNG sở hữu $COMPARATOR$ $NUM|Y$ địa điểm tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
  THIRD_NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER: "[COUNTRY.GetName|U] sở hữu $COMPARATOR$ $NUM|Y$ địa điểm tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
  NOT_THIRD_NUM_OF_LOCATIONS_OWNED_BY_IO_TRIGGER: "[COUNTRY.GetName|U] sở hữu $COMPARATOR$ $NUM|Y$ địa điểm tại [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $current_value_0Y$"
- 
+
  IS_SELECTABLE_ISSUE_FOR_TRIGGER: "Có thể được chọn là [parliament_issue|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] bởi [COUNTRY.GetName]"
  NOT_IS_SELECTABLE_ISSUE_FOR_TRIGGER: "KHÔNG THỂ được chọn là [parliament_issue|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] bởi [COUNTRY.GetName]"
  FIRST_IS_SELECTABLE_ISSUE_FOR_TRIGGER: "$PARLIAMENT_ISSUE$ có thể được chọn làm [parliament_issue|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] bởi chúng tôi"
@@ -4965,10 +4965,10 @@
 
  POTENTIAL_RM_WITH_TRIGGER: "Có thể đề nghị [royal_marriage|e] với [TARGET_COUNTRY.GetName]"
  NOT_POTENTIAL_RM_WITH_TRIGGER: "KHÔNG thể đề nghị [royal_marriage|e] với [TARGET_COUNTRY.GetName]"
- FIRST_POTENTIAL_RM_WITH_TRIGGER: "Chúng tôi có thể cung cấp [royal_marriage] cho [TARGET_COUNTRY.GetName]"
- NOT_FIRST_POTENTIAL_RM_WITH_TRIGGER: "Chúng tôi KHÔNG thể cung cấp [royal_marriage] cho [TARGET_COUNTRY.GetName]"
- THIRD_POTENTIAL_RM_WITH_TRIGGER: "[COUNTRY.GetName] có thể cung cấp [royal_marriage] cho [TARGET_COUNTRY.GetName]"
- NOT_THIRD_POTENTIAL_RM_WITH_TRIGGER: "[COUNTRY.GetName] KHÔNG thể cung cấp [royal_marriage] cho [TARGET_COUNTRY.GetName]"
+ FIRST_POTENTIAL_RM_WITH_TRIGGER: "Chúng tôi có thể cung cấp  cho [TARGET_COUNTRY.GetName][royal_marriage|e]"
+ NOT_FIRST_POTENTIAL_RM_WITH_TRIGGER: "Chúng tôi KHÔNG thể cung cấp  cho [TARGET_COUNTRY.GetName][royal_marriage|e]"
+ THIRD_POTENTIAL_RM_WITH_TRIGGER: " có thể cung cấp  cho [TARGET_COUNTRY.GetName][COUNTRY.GetName|U][royal_marriage|e]"
+ NOT_THIRD_POTENTIAL_RM_WITH_TRIGGER: " KHÔNG thể cung cấp  cho [TARGET_COUNTRY.GetName][COUNTRY.GetName|U][royal_marriage|e]"
 
 
  HAS_POSSIBLE_NOMAD_TARGETS_TRIGGER: "Có thể chuyển sang [TARGET_PROVINCE_DEFINITION.GetName]"
@@ -5055,7 +5055,7 @@
  AI_POLICY_RESOLUTION_PROPOSE_BIAS_TRIGGER: "Lý do [TARGET_COUNTRY.GetName|U] đề xuất [POLICY.GetName] trong $CONTAINER$ là $COMPARATOR$ $NUM|V$ $current_value_V$"
  AI_POLICY_RESOLUTION_KEEP_BIAS_TRIGGER: "Lý do [TARGET_COUNTRY.GetName|U] giữ [POLICY.GetName] ở $CONTAINER$ là $COMPARATOR$ $NUM|V$ $current_value_V$"
  AI_POLICY_REASON_TO_JOIN_TRIGGER: "Lý do [TARGET_COUNTRY.GetName|U] tham gia $CONTAINER$ là vì [POLICY.GetName] $COMPARATOR$ $NUM|V$ $current_value_V$"
- 
+
  HAS_SOUND_TOLLS_TRIGGER: "Có một [sound_toll|E]"
  NOT_HAS_SOUND_TOLLS_TRIGGER: "KHÔNG có [sound_toll|E]"
  FIRST_HAS_SOUND_TOLLS_TRIGGER: "Chúng tôi có một [sound_toll|E]"
@@ -5141,7 +5141,7 @@
  NOT_FIRST_HAS_CLAIM_ON_PROVINCE_TRIGGER: "Chúng tôi KHÔNG có [casus_belli|e] cho [TARGET_PROVINCE.GetName]"
  THIRD_HAS_CLAIM_ON_PROVINCE_TRIGGER: "[COUNTRY.GetName|U] có [casus_belli|e] cho [TARGET_PROVINCE.GetName]"
  NOT_THIRD_HAS_CLAIM_ON_PROVINCE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có [casus_belli|e] cho [TARGET_PROVINCE.GetName]"
- 
+
  HAS_BLOCKED_TREATIES_WITH_TRIGGER: "Có [blocked_treaties|e] với [TARGET_COUNTRY.GetName]"
  NOT_HAS_BLOCKED_TREATIES_WITH_TRIGGER: "KHÔNG có [blocked_treaties|e] với [TARGET_COUNTRY.GetName]"
  FIRST_HAS_BLOCKED_TREATIES_WITH_TRIGGER: "Chúng ta có [blocked_treaties|e] với [TARGET_COUNTRY.GetName]"
@@ -5149,12 +5149,12 @@
  THIRD_HAS_BLOCKED_TREATIES_WITH_TRIGGER: "[COUNTRY.GetName|U] có [blocked_treaties|e] với [TARGET_COUNTRY.GetName]"
  NOT_THIRD_HAS_BLOCKED_TREATIES_WITH_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có [blocked_treaties|e] với [TARGET_COUNTRY.GetName]"
 
- RELIGION_POPS_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] $current_value_0Y$"
- NOT_RELIGION_POPS_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] $current_value_0Y$"
- WE_RELIGION_POPS_IN_COUNTRY_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] $current_value_0Y$"
- NOT_WE_RELIGION_POPS_IN_COUNTRY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] $current_value_0Y$"
- THIRD_RELIGION_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] $current_value_0Y$"
- NOT_THIRD_RELIGION_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|0Y$ [TARGET_RELIGION.GetName] [population|e] $current_value_0Y$"
+ RELIGION_POPS_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$  [TARGET_RELIGION.GetName] [population|e] $NUM$$current_value$"
+ NOT_RELIGION_POPS_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$  [TARGET_RELIGION.GetName] [population|e] $NUM$$current_value$"
+ WE_RELIGION_POPS_IN_COUNTRY_TRIGGER: "Chúng ta có $COMPARATOR$  [TARGET_RELIGION.GetName] [population|e] $NUM$$current_value$"
+ NOT_WE_RELIGION_POPS_IN_COUNTRY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$  [TARGET_RELIGION.GetName] [population|e] $NUM$$current_value$"
+ THIRD_RELIGION_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$  [TARGET_RELIGION.GetName] [population|e] $NUM$$current_value$"
+ NOT_THIRD_RELIGION_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$  [TARGET_RELIGION.GetName] [population|e] $NUM$$current_value$"
 
  RELIGION_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$ một $NUM|Y2%$ [TARGET_RELIGION.GetAdjective] [population|e] $current_value_2percentY$"
  NOT_RELIGION_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$ một $NUM|Y2%$ [TARGET_RELIGION.GetAdjective] [population|e] $current_value_2percentY$"
@@ -5176,12 +5176,12 @@
  THIRD_RELIGION_GROUP_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ một $NUM|Y2%$ [TARGET_RELIGION_GROUP.GetName] [population|e] $current_value_2percentY$"
  NOT_THIRD_RELIGION_GROUP_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ một $NUM|Y2%$ [TARGET_RELIGION_GROUP.GetName] [population|e] $current_value_2percentY$"
 
- CULTURE_POPS_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] $current_value_0Y$"
- NOT_CULTURE_POPS_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] $current_value_0Y$"
- WE_CULTURE_POPS_IN_COUNTRY_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] $current_value_0Y$"
- NOT_WE_CULTURE_POPS_IN_COUNTRY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] $current_value_0Y$"
- THIRD_CULTURE_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] $current_value_0Y$"
- NOT_THIRD_CULTURE_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|0Y$ [TARGET_CULTURE.GetName] [population|e] $current_value_0Y$"
+ CULTURE_POPS_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$  [TARGET_CULTURE.GetName] [population|e] $NUM$$current_value$"
+ NOT_CULTURE_POPS_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$  [TARGET_CULTURE.GetName] [population|e] $NUM$$current_value$"
+ WE_CULTURE_POPS_IN_COUNTRY_TRIGGER: "Chúng ta có $COMPARATOR$  [TARGET_CULTURE.GetName] [population|e] $NUM$$current_value$"
+ NOT_WE_CULTURE_POPS_IN_COUNTRY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$  [TARGET_CULTURE.GetName] [population|e] $NUM$$current_value$"
+ THIRD_CULTURE_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$  [TARGET_CULTURE.GetName] [population|e] $NUM$$current_value$"
+ NOT_THIRD_CULTURE_POPS_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$  [TARGET_CULTURE.GetName] [population|e] $NUM$$current_value$"
 
  CULTURE_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$ một $NUM|Y2%$ [TARGET_CULTURE.GetName] [population|e] $current_value_2percentY$"
  NOT_CULTURE_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$ một $NUM|Y2%$ [TARGET_CULTURE.GetName] [population|e] $current_value_2percentY$"
@@ -5204,12 +5204,12 @@
  THIRD_CULTURE_GROUP_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ một $NUM|Y2%$ [TARGET_CULTURE_GROUP.GetName] [population|e] $current_value_2percentY$"
  NOT_THIRD_CULTURE_GROUP_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ một $NUM|Y2%$ [TARGET_CULTURE_GROUP.GetName] [population|e] $current_value_2percentY$"
 
- POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_0Y$"
- NOT_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_0Y$"
- FIRST_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_0Y$"
- NOT_FIRST_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_0Y$"
- THIRD_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_0Y$"
- NOT_THIRD_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|0Y$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_0Y$"
+ POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$  [TARGET_POP_TYPE.GetName] [population|e] $NUM$$current_value$"
+ NOT_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$  [TARGET_POP_TYPE.GetName] [population|e] $NUM$$current_value$"
+ FIRST_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Chúng ta có $COMPARATOR$  [TARGET_POP_TYPE.GetName] [population|e] $NUM$$current_value$"
+ NOT_FIRST_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$  [TARGET_POP_TYPE.GetName] [population|e] $NUM$$current_value$"
+ THIRD_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$  [TARGET_POP_TYPE.GetName] [population|e] $NUM$$current_value$"
+ NOT_THIRD_POP_TYPE_POPULATION_IN_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$  [TARGET_POP_TYPE.GetName] [population|e] $NUM$$current_value$"
 
  POP_TYPE_PERCENTAGE_IN_COUNTRY_TRIGGER: "Có $COMPARATOR$ một $NUM|Y2%$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_2percentY$"
  NOT_POP_TYPE_PERCENTAGE_IN_COUNTRY_TRIGGER: "Không có $COMPARATOR$ một $NUM|Y2%$ [TARGET_POP_TYPE.GetName] [population|e] $current_value_2percentY$"
@@ -5259,14 +5259,14 @@
  NOT_WE_COUNTRY_ART_QUALITY_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|2Y$ tổng [art_quality|e]"
  THIRD_COUNTRY_ART_QUALITY_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|2Y$ tổng [art_quality|e]"
  NOT_THIRD_COUNTRY_ART_QUALITY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|2Y$ tổng [art_quality|e]"
- 
+
  KNOWS_COUNTRY_TRIGGER: "Biết [TARGET_COUNTRY.GetName]"
  NOT_KNOWS_COUNTRY_TRIGGER: "Không biết [TARGET_COUNTRY.GetName]"
  FIRST_KNOWS_COUNTRY_TRIGGER: "Chúng tôi biết [TARGET_COUNTRY.GetName]"
  NOT_FIRST_KNOWS_COUNTRY_TRIGGER: "Chúng tôi KHÔNG biết [TARGET_COUNTRY.GetName]"
  THIRD_KNOWS_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] biết [TARGET_COUNTRY.GetName]"
  NOT_THIRD_KNOWS_COUNTRY_TRIGGER: "[COUNTRY.GetName|U] KHÔNG biết [TARGET_COUNTRY.GetName]"
- 
+
  HAS_ANY_ACTIVE_DISASTER_TRIGGER: "Có [disaster|e] đang hoạt động"
  NOT_HAS_ANY_ACTIVE_DISASTER_TRIGGER: "KHÔNG có [disaster|e] đang hoạt động"
  FIRST_HAS_ANY_ACTIVE_DISASTER_TRIGGER: "Chúng tôi có một [disaster|e] đang hoạt động"
@@ -5280,7 +5280,7 @@
  NOT_FIRST_HAS_ANY_POSSIBLE_DISASTER_TRIGGER: "Chúng tôi KHÔNG có bất kỳ [disaster|e] mối nguy hiểm nào sắp xảy ra"
  THIRD_HAS_ANY_POSSIBLE_DISASTER_TRIGGER: "[COUNTRY.GetName|U] có bất kỳ [disaster|e] nào sắp xảy ra"
  NOT_THIRD_HAS_ANY_POSSIBLE_DISASTER_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có bất kỳ [disaster|e] mối nguy hiểm nào sắp xảy ra"
- 
+
  country_revolutionary_target_equal: "Liệu [revolutionary_target|e] có phải là"
  #
  # Rebel
@@ -5303,7 +5303,7 @@
  NOT_NUM_OF_REBEL_SUPPORTERS_TRIGGER: "KHÔNG hỗ trợ $COMPARATOR$ $NUM|Y$ [countries|e] $current_value_Y$"
  THIRD_NUM_OF_REBEL_SUPPORTERS_TRIGGER: "[REBEL.GetName] có $COMPARATOR$ $NUM|Y$ hỗ trợ [countries|e] $current_value_Y$"
  NOT_THIRD_NUM_OF_REBEL_SUPPORTERS_TRIGGER: "[REBEL.GetName] KHÔNG hỗ trợ $COMPARATOR$ $NUM|Y$ [countries|e] $current_value_Y$"
- 
+
  IS_SUPPORTED_BY_COUNTRY_TRIGGER: "Được hỗ trợ bởi [TARGET_COUNTRY.GetName]"
  NOT_IS_SUPPORTED_BY_COUNTRY_TRIGGER: "KHÔNG được hỗ trợ bởi [TARGET_COUNTRY.GetName]"
  THIRD_IS_SUPPORTED_BY_COUNTRY_TRIGGER: "[REBEL.GetName] được hỗ trợ bởi [TARGET_COUNTRY.GetName]"
@@ -5328,12 +5328,12 @@
  NOT_REBEL_SIZE_TRIGGER: "KHÔNG được hỗ trợ bởi $COMPARATOR$ $NUM|V0$ người $current_value_V0$"
  THIRD_REBEL_SIZE_TRIGGER: "[REBEL.GetName] được hỗ trợ bởi $COMPARATOR$ $NUM|V0$ người $current_value_V0$"
  NOT_THIRD_REBEL_SIZE_TRIGGER: "[REBEL.GetName] KHÔNG được hỗ trợ bởi $COMPARATOR$ $NUM|V0$ người $current_value_V0$"
- 
+
  REBEL_NAME_KEY_TRIGGER: "Là $NAME$"
  NOT_REBEL_NAME_KEY_TRIGGER: "KHÔNG PHẢI là $NAME$"
  THIRD_REBEL_NAME_KEY_TRIGGER: "[REBEL.GetName] là $NAME$"
  NOT_THIRD_REBEL_NAME_KEY_TRIGGER: "[REBEL.GetName] KHÔNG phải là $NAME$"
- 
+
  REBEL_BOOL_MODIFIER_YES_TRIGGER: "Có $MODIFIER_NAME$"
  NOT_REBEL_BOOL_MODIFIER_YES_TRIGGER: "KHÔNG có $MODIFIER_NAME$"
  THIRD_REBEL_BOOL_MODIFIER_YES_TRIGGER: "[REBEL.GetName] có $MODIFIER_NAME$"
@@ -5358,7 +5358,7 @@
  NOT_REBEL_LT_MODIFIER_TRIGGER: "KHÔNG có ít hơn $VALUE|V0$ $MODIFIER_NAME$"
  THIRD_REBEL_LT_MODIFIER_TRIGGER: "[REBEL.GetName] có ít hơn $VALUE|V0$ $MODIFIER_NAME$"
  NOT_THIRD_REBEL_LT_MODIFIER_TRIGGER: "[REBEL.GetName] KHÔNG có ít hơn $VALUE|V0$ $MODIFIER_NAME$"
-  
+
  REBEL_HAS_MODIFIER_TRIGGER: "Có $MODIFIER|Y$"
  NOT_REBEL_HAS_MODIFIER_TRIGGER: "KHÔNG có $MODIFIER|Y$"
  FIRST_REBEL_HAS_MODIFIER_TRIGGER: "Chúng tôi có $MODIFIER|Y$"
@@ -5415,7 +5415,7 @@
  NOT_CULTURAL_INFLUENCE_TRIGGER: "Không có $COMPARATOR$ $NUM|%Y$ [cultural_influence|e]"
  THIRD_CULTURAL_INFLUENCE_TRIGGER: "[CULTURE.GetName] có $COMPARATOR$ $NUM|V0$ [cultural_influence|e]"
  NOT_THIRD_CULTURAL_INFLUENCE_TRIGGER: "[CULTURE.GetName] KHÔNG có $COMPARATOR$ $NUM|V0$ [cultural_influence|e]"
- 
+
  NONE_CULTURAL_VIEW_TRIGGER: "[culture|e] có $COMPARATOR$ $RELATION|V0$ tầm nhìn về [TARGET_CULTURE.GetName]"
  NOT_NONE_CULTURAL_VIEW_TRIGGER: "[culture|e] KHÔNG có $COMPARATOR$ $RELATION|V0$ tầm nhìn về [TARGET_CULTURE.GetName]"
  CULTURAL_VIEW_TRIGGER: "Có tầm nhìn $COMPARATOR$ $RELATION|V0$ về [TARGET_CULTURE.GetName]"
@@ -5429,7 +5429,7 @@
  NOT_REVERSE_CULTURAL_VIEW_TRIGGER: "KHÔNG có $COMPARATOR$ $RELATION|V0$ tầm nhìn về [CULTURE.GetName]"
  THIRD_REVERSE_CULTURAL_VIEW_TRIGGER: "[TARGET_CULTURE.GetName] có $COMPARATOR$ $RELATION|V0$ tầm nhìn về [CULTURE.GetName]"
  NOT_THIRD_REVERSE_CULTURAL_VIEW_TRIGGER: "[TARGET_CULTURE.GetName] KHÔNG có $COMPARATOR$ $RELATION|V0$ tầm nhìn về [CULTURE.GetName]"
- 
+
  NONE_CULTURE_ACCEPTED_TRIGGER: "[culture|e] là một [accepted_culture|e] trong [TARGET_COUNTRY.GetName]"
  NOT_NONE_CULTURE_ACCEPTED_TRIGGER: "[culture|e] KHÔNG phải là một [accepted_culture|e] trong [TARGET_COUNTRY.GetName]"
  CULTURE_ACCEPTED_TRIGGER: "Là một [accepted_culture|e] trong [TARGET_COUNTRY.GetName]"
@@ -5639,33 +5639,33 @@
  NOT_HAS_KARMA_TRIGGER: "KHÔNG sử dụng [karma|E]"
  THIRD_HAS_KARMA_TRIGGER: "[RELIGION.GetName] sử dụng [karma|E]"
  NOT_THIRD_HAS_KARMA_TRIGGER: "[RELIGION.GetName] KHÔNG sử dụng [karma|E]"
- 
+
  HAS_PATRIARCHS_TRIGGER: "Sử dụng [patriarchs|E]"
  NOT_HAS_PATRIARCHS_TRIGGER: "KHÔNG sử dụng [patriarchs|E]"
  THIRD_HAS_PATRIARCHS_TRIGGER: "[RELIGION.GetName] sử dụng [patriarchs|E]"
  NOT_THIRD_HAS_PATRIARCHS_TRIGGER: "[RELIGION.GetName] KHÔNG sử dụng [patriarchs|E]"
- 
+
  HAS_AUTOCEPHALOUS_PATRIARCHATES_TRIGGER: "Sử dụng [autocephalous_patriarchates|E]"
  NOT_HAS_AUTOCEPHALOUS_PATRIARCHATES_TRIGGER: "KHÔNG sử dụng [autocephalous_patriarchates|E]"
  THIRD_HAS_AUTOCEPHALOUS_PATRIARCHATES_TRIGGER: "[RELIGION.GetName] sử dụng [autocephalous_patriarchates|E]"
  NOT_THIRD_HAS_AUTOCEPHALOUS_PATRIARCHATES_TRIGGER: "[RELIGION.GetName] KHÔNG sử dụng [autocephalous_patriarchates|E]"
- 
+
  HAS_SECTS_TRIGGER: "Sử dụng [sects|E]"
  NOT_HAS_SECTS_TRIGGER: "KHÔNG sử dụng [sects|E]"
  THIRD_HAS_SECTS_TRIGGER: "[RELIGION.GetName] sử dụng [sects|E]"
  NOT_THIRD_HAS_SECTS_TRIGGER: "[RELIGION.GetName] KHÔNG sử dụng [sects|E]"
- 
+
  MAX_SECTS_TRIGGER: "Cho phép $COMPARATOR$ $NUM|0V$ [sects|E]"
  NOT_MAX_SECTS_TRIGGER: "KHÔNG cho phép $COMPARATOR$ $NUM|0V$ [sects|E]"
  THIRD_MAX_SECTS_TRIGGER: "[RELIGION.GetName] cho phép $COMPARATOR$ $NUM|0V$ [sects|E]"
  NOT_THIRD_MAX_SECTS_TRIGGER: "[RELIGION.GetName] KHÔNG cho phép $COMPARATOR$ $NUM|0V$ [sects|E]"
- 
+
  MAX_CHURCH_ASPECTS_TRIGGER: "Cho phép $COMPARATOR$ $NUM|0V$ [religious_aspects|e]"
  NOT_MAX_CHURCH_ASPECTS_TRIGGER: "KHÔNG cho phép $COMPARATOR$ $NUM|0V$ [religious_aspects|e]"
  THIRD_MAX_CHURCH_ASPECTS_TRIGGER: "[RELIGION.GetName] cho phép $COMPARATOR$ $NUM|0V$ [religious_aspects|e]"
  NOT_THIRD_MAX_CHURCH_ASPECTS_TRIGGER: "[RELIGION.GetName] KHÔNG cho phép $COMPARATOR$ $NUM|0V$ [religious_aspects|e]"
- 
- 
+
+
  NUM_COUNTRIES_IN_RELIGION_TRIGGER: "Có $COMPARATOR$ $NUM|0V$ [countries|e]"
  NOT_NUM_COUNTRIES_IN_RELIGION_TRIGGER: "Không có $COMPARATOR$ $NUM|0V$ [countries|e]"
  THIRD_NUM_COUNTRIES_IN_RELIGION_TRIGGER: "$COMPARATOR$ $NUM|0V$ [countries|e] tiếp theo [RELIGION.GetName]"
@@ -5700,7 +5700,7 @@
  NOT_IN_TRADE_RANGE_OF_TRIGGER: "KHÔNG nằm trong phạm vi giao dịch của [TARGET_COUNTRY.GetName]"
  THIRD_IN_TRADE_RANGE_OF_TRIGGER: "[MARKET.GetName] nằm trong phạm vi giao dịch của [TARGET_COUNTRY.GetName]"
  NOT_THIRD_IN_TRADE_RANGE_OF_TRIGGER: "[MARKET.GetName] KHÔNG nằm trong phạm vi giao dịch của [TARGET_COUNTRY.GetName]"
- 
+
  HAS_NEW_WORLD_GOODS_IN_MARKET_TRIGGER: "Có nguồn cung cấp thế giới mới [goods|e]"
  NOT_HAS_NEW_WORLD_GOODS_IN_MARKET_TRIGGER: "Không có nguồn cung thế giới mới [goods|e]"
  THIRD_HAS_NEW_WORLD_GOODS_IN_MARKET_TRIGGER: "[MARKET.GetName] có nguồn cung cấp thế giới mới [goods|e]"
@@ -5716,12 +5716,12 @@
  NOT_DEMANDS_GOODS_TRIGGER: "KHÔNG có nhu cầu đối với [TARGET_GOODS.GetName]"
  THIRD_DEMANDS_GOODS_TRIGGER: "[MARKET.GetName] có nhu cầu về [TARGET_GOODS.GetName]"
  NOT_THIRD_DEMANDS_GOODS_TRIGGER: "[MARKET.GetName] KHÔNG có nhu cầu đối với [TARGET_GOODS.GetName]"
- 
+
  DEMANDS_GOODS_BY_POPS_TRIGGER: "[pops|E] có nhu cầu về [TARGET_GOODS.GetName] vượt quá nguồn cung của nó"
  NOT_DEMANDS_GOODS_BY_POPS_TRIGGER: "[pops|E] KHÔNG có nhu cầu về [TARGET_GOODS.GetName] vượt quá nguồn cung của nó"
  THIRD_DEMANDS_GOODS_BY_POPS_TRIGGER: "[pops|E] ở [MARKET.GetName] có nhu cầu về [TARGET_GOODS.GetName] vượt quá nguồn cung của nó"
  NOT_THIRD_DEMANDS_GOODS_BY_POPS_TRIGGER: "[pops|E] ở [MARKET.GetName] KHÔNG có nhu cầu về [TARGET_GOODS.GetName] vượt quá nguồn cung của nó"
- 
+
  GOODS_PRODUCED_IN_MARKET_TRIGGER: "[TARGET_GOODS.GetName] được sản xuất trong [market|E] này"
  NOT_GOODS_PRODUCED_IN_MARKET_TRIGGER: "[TARGET_GOODS.GetName] KHÔNG được sản xuất trong [market|E] này"
  THIRD_GOODS_PRODUCED_IN_MARKET_TRIGGER: "[TARGET_GOODS.GetName] được sản xuất tại [MARKET.GetName]"
@@ -5751,12 +5751,12 @@
  NOT_NUM_GOODS_PRODUCED_IN_MARKET_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|Y0$ $NAME$ được sản xuất trong [market|E] này"
  THIRD_NUM_GOODS_PRODUCED_IN_MARKET_TRIGGER: "Có $COMPARATOR$ $NUM|Y0$ $NAME$ được sản xuất trong [MARKET.GetName]"
  NOT_THIRD_NUM_GOODS_PRODUCED_IN_MARKET_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|Y0$ $NAME$ được sản xuất tại [MARKET.GetName]"
- 
+
  NUM_GOODS_TRADED_IN_MARKET_TRIGGER: "Có $COMPARATOR$ $NUM|Y0$ $NAME$ được giao dịch trong [market|E] này"
  NOT_NUM_GOODS_TRADED_IN_MARKET_TRIGGER: "KHÔNG CÓ $COMPARATOR$ $NUM|Y0$ $NAME$ được giao dịch trong [market|E] này"
  THIRD_NUM_GOODS_TRADED_IN_MARKET_TRIGGER: "Có $COMPARATOR$ $NUM|Y0$ $NAME$ được giao dịch trong [MARKET.GetName]"
  NOT_THIRD_NUM_GOODS_TRADED_IN_MARKET_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|Y0$ $NAME$ được giao dịch trong [MARKET.GetName]"
- 
+
  NUM_GOODS_STOCKPILE_IN_MARKET_TRIGGER: "Có $COMPARATOR$ $NUM|Y0$ $NAME$ được tích trữ trong [market|E] này"
  NOT_NUM_GOODS_STOCKPILE_IN_MARKET_TRIGGER: "KHÔNG CÓ $COMPARATOR$ $NUM|Y0$ $NAME$ được tích trữ trong [market|E] này"
  THIRD_NUM_GOODS_STOCKPILE_IN_MARKET_TRIGGER: "Có $COMPARATOR$ $NUM|Y0$ $NAME$ được tích trữ ở [MARKET.GetName]"
@@ -5771,7 +5771,7 @@
  NOT_FIRST_HAS_MERCHANT_POWER_TRIGGER: "Các thương nhân của chúng tôi KHÔNG có $NAME|Y$ ở [MARKET.GetName]"
  THIRD_HAS_MERCHANT_POWER_TRIGGER: "Các thương nhân [COUNTRY.GetAdjective] có $NAME|Y$ ở [MARKET.GetName]"
  NOT_THIRD_HAS_MERCHANT_POWER_TRIGGER: "Các thương nhân [COUNTRY.GetAdjective] KHÔNG có $NAME|Y$ ở [MARKET.GetName]"
- 
+
  NONE_HAS_MERCHANT_TRIGGER: "[market|e] có [TARGET_COUNTRY.GetName] thương nhân"
  NOT_NONE_HAS_MERCHANT_TRIGGER: "[market|e] KHÔNG có [TARGET_COUNTRY.GetName] người bán"
  HAS_MERCHANT_TRIGGER: "Có [TARGET_COUNTRY.GetName] thương nhân"
@@ -5802,12 +5802,12 @@
  THIRD_MARKET_FOOD_TRIGGER: "[MARKET.GetName] có $COMPARATOR$ $NUM|V02$ [food|e]"
  NOT_THIRD_MARKET_FOOD_TRIGGER: "[MARKET.GetName] KHÔNG có $COMPARATOR$ $NUM|V02$ [food|e]"
 
- NONE_MARKET_MAX_FOOD_TRIGGER: "[market|e] có [food|e] dung lượng là $COMPARATOR$ $NUM|V02$"
- NOT_NONE_MARKET_MAX_FOOD_TRIGGER: "[market|e] KHÔNG có [food|e] dung lượng $COMPARATOR$ $NUM|V02$"
- MARKET_MAX_FOOD_TRIGGER: "Có dung lượng [food|e] là $COMPARATOR$ $NUM|V02$"
- NOT_MARKET_MAX_FOOD_TRIGGER: "KHÔNG có [food|e] dung lượng $COMPARATOR$ $NUM|V02$"
- THIRD_MARKET_MAX_FOOD_TRIGGER: "[MARKET.GetName] có [food|e] dung lượng là $COMPARATOR$ $NUM|V02$"
- NOT_THIRD_MARKET_MAX_FOOD_TRIGGER: "[MARKET.GetName] KHÔNG có [food|e] dung lượng $COMPARATOR$ $NUM|V02$"
+ NONE_MARKET_MAX_FOOD_TRIGGER: "[market|e] có  dung lượng là $COMPARATOR$ $NUM|V02$[food_capacity|e]"
+ NOT_NONE_MARKET_MAX_FOOD_TRIGGER: "[market|e] KHÔNG có  dung lượng $COMPARATOR$ $NUM|V02$[food_capacity|e]"
+ MARKET_MAX_FOOD_TRIGGER: "Có dung lượng  là $COMPARATOR$ $NUM|V02$[food_capacity|e]"
+ NOT_MARKET_MAX_FOOD_TRIGGER: "KHÔNG có  dung lượng $COMPARATOR$ $NUM|V02$[food_capacity|e]"
+ THIRD_MARKET_MAX_FOOD_TRIGGER: "[MARKET.GetName] có  dung lượng là $COMPARATOR$ $NUM|V02$[food_capacity|e]"
+ NOT_THIRD_MARKET_MAX_FOOD_TRIGGER: "[MARKET.GetName] KHÔNG có  dung lượng $COMPARATOR$ $NUM|V02$[food_capacity|e]"
 
  NONE_MARKET_FOOD_PERCENTAGE_TRIGGER: "[market|e] có $COMPARATOR$ $NUM|V02%$ của nó [food_capacity|e]"
  NOT_NONE_MARKET_FOOD_PERCENTAGE_TRIGGER: "[market|e] KHÔNG có $COMPARATOR$ $NUM|V02%$ của [food_capacity|e]"
@@ -5836,14 +5836,14 @@
  NOT_MARKET_FOOD_TRADED_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V02$ [food|e] được trao đổi"
  THIRD_MARKET_FOOD_TRADED_TRIGGER: "[MARKET.GetName] đã $COMPARATOR$ $NUM|V02$ [food|e] giao dịch trong"
  NOT_THIRD_MARKET_FOOD_TRADED_TRIGGER: "[MARKET.GetName] KHÔNG có $COMPARATOR$ $NUM|V02$ [food|e] được trao đổi"
- 
+
  NONE_MARKET_MONTHLY_FOOD_BALANCE_TRIGGER: "[market|e] có số dư [food|e] là $COMPARATOR$ $NUM|V02$"
  NOT_NONE_MARKET_MONTHLY_FOOD_BALANCE_TRIGGER: "[market|e] KHÔNG có số dư [food|e] là $COMPARATOR$ $NUM|V02$"
  MARKET_MONTHLY_FOOD_BALANCE_TRIGGER: "Có số dư [food|e] là $COMPARATOR$ $NUM|V02$"
  NOT_MARKET_MONTHLY_FOOD_BALANCE_TRIGGER: "KHÔNG có số dư [food|e] là $COMPARATOR$ $NUM|V02$"
  THIRD_MARKET_MONTHLY_FOOD_BALANCE_TRIGGER: "[MARKET.GetName] có số dư [food|e] là $COMPARATOR$ $NUM|V02$"
  NOT_THIRD_MARKET_MONTHLY_FOOD_BALANCE_TRIGGER: "[MARKET.GetName] KHÔNG có số dư [food|e] là $COMPARATOR$ $NUM|V02$"
- 
+
  NONE_MARKET_POPULATION_TRIGGER: "[market|e] có tổng dân số là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  NOT_NONE_MARKET_POPULATION_TRIGGER: "[market|e] KHÔNG có tổng dân số là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
  MARKET_POPULATION_TRIGGER: "Có tổng dân số là $COMPARATOR$ $NUM|V0$ $current_value_V0$"
@@ -5955,7 +5955,7 @@
  NOT_HAS_CUSTOMER_TRIGGER: "Không có việc làm"
  THIRD_HAS_CUSTOMER_TRIGGER: "[MERCENARY.GetName] được tuyển dụng"
  NOT_THIRD_HAS_CUSTOMER_TRIGGER: "[MERCENARY.GetName] KHÔNG được tuyển dụng"
- 
+
  MONTHLY_COST_TRIGGER: "Có $COMPARATOR$ $NUM|2Y$[gold_i] trong chi phí hàng tháng"
  NOT_MONTHLY_COST_TRIGGER: "Không bao gồm $COMPARATOR$ $NUM|2Y$[gold_i] trong chi phí hàng tháng"
  THIRD_MONTHLY_COST_TRIGGER: "[MERCENARY.GetName] có $COMPARATOR$ $NUM|2Y$[gold_i] trong chi phí hàng tháng"
@@ -5974,7 +5974,7 @@
  NOT_ART_DESTROYED_TRIGGER: "KHÔNG bị phá hủy"
  THIRD_ART_DESTROYED_TRIGGER: "[WORK_OF_ART.GetName] bị phá hủy"
  NOT_THIRD_ART_DESTROYED_TRIGGER: "[WORK_OF_ART.GetName] KHÔNG bị phá hủy"
- 
+
  NONE_ART_QUALITY_TRIGGER: "[work_of_art|e] có $COMPARATOR$ $NUM|Y2/%$ [art_quality|e]"
  NOT_NONE_ART_QUALITY_TRIGGER: "[work_of_art|e] KHÔNG có $COMPARATOR$ $NUM|Y2/%$ [art_quality|e]"
  ART_QUALITY_TRIGGER: "Có $COMPARATOR$ $NUM|Y2/%$ [art_quality|e]"
@@ -5988,7 +5988,7 @@
  NOT_HAS_PERIPHORA_TRIGGER: "KHÔNG có trên Periphora"
  THIRD_HAS_PERIPHORA_TRIGGER: "[WORK_OF_ART.GetName] nằm trên Periphora"
  NOT_THIRD_HAS_PERIPHORA_TRIGGER: "[WORK_OF_ART.GetName] KHÔNG có trên Periphora"
- 
+
  #
  # Disaster
  DISASTER_IS_ACTIVE_TRIGGER: "Đang hoạt động"
@@ -6000,22 +6000,22 @@
  NOT_DISASTER_HAS_ENDED_TRIGGER: "Chưa kết thúc"
  THIRD_DISASTER_HAS_ENDED_TRIGGER: "[DISASTER.GetName] đã kết thúc"
  NOT_THIRD_DISASTER_HAS_ENDED_TRIGGER: "[DISASTER.GetName] CHƯA KẾT THÚC"
- 
+
  YEARS_SINCE_DISASTER_START_TRIGGER: "[disaster|e] đã hoạt động trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
  NOT_YEARS_SINCE_DISASTER_START_TRIGGER: "[disaster|e] đã KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
  THIRD_YEARS_SINCE_DISASTER_START_TRIGGER: "[DISASTER.GetName] [disaster|e] đã hoạt động trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
  NOT_THIRD_YEARS_SINCE_DISASTER_START_TRIGGER: "[DISASTER.GetName] [disaster|e] đã KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
- 
+
  DAYS_SINCE_DISASTER_START_TRIGGER: "[disaster|e] đã hoạt động trong $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
  NOT_DAYS_SINCE_DISASTER_START_TRIGGER: "[disaster|e] KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
  THIRD_DAYS_SINCE_DISASTER_START_TRIGGER: "[DISASTER.GetName] [disaster|e] đã hoạt động trong $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
  NOT_THIRD_DAYS_SINCE_DISASTER_START_TRIGGER: "[DISASTER.GetName] [disaster|e] KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
- 
+
  YEARS_SINCE_DISASTER_END_TRIGGER: "[disaster|e] đã được kết luận trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
  NOT_YEARS_SINCE_DISASTER_END_TRIGGER: "[disaster|e] CHƯA được kết luận trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
  THIRD_YEARS_SINCE_DISASTER_END_TRIGGER: "[DISASTER.GetName] [disaster|e] đã kết thúc được $COMPARATOR$ $NUM|Y$ năm $current_value_Y$"
  NOT_THIRD_YEARS_SINCE_DISASTER_END_TRIGGER: "[DISASTER.GetName] [disaster|e] vẫn CHƯA được kết thúc trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
- 
+
  DAYS_SINCE_DISASTER_END_TRIGGER: "[disaster|e] đã kết thúc trong $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
  NOT_DAYS_SINCE_DISASTER_END_TRIGGER: "[disaster|e] CHƯA được kết luận trong $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
  THIRD_DAYS_SINCE_DISASTER_END_TRIGGER: "[DISASTER.GetName] [disaster|e] đã kết thúc được $COMPARATOR$ $NUM|Y$ Ngày $current_value_Y$"
@@ -6148,17 +6148,17 @@
  TRIGGER_HAS_CHILD_EDUCATION_SELECTED_THIRD: "[CHARACTER.GetName] đã chọn một chương trình giáo dục"
  NOT_TRIGGER_HAS_CHILD_EDUCATION_SELECTED: "Không có bằng cấp được chọn."
  NOT_TRIGGER_HAS_CHILD_EDUCATION_SELECTED_THIRD: "[CHARACTER.GetName] KHÔNG có trình độ học vấn được chọn"
- 
+
  CHARACTER_AGE_TRIGGER: "$COMPARATOR$ $NUM|Y$ Tuổi"
  NOT_CHARACTER_AGE_TRIGGER: "KHÔNG PHẢI là $COMPARATOR$ $NUM|Y$ tuổi"
  THIRD_CHARACTER_AGE_TRIGGER: "[CHARACTER.GetName] là $COMPARATOR$ $NUM|Y$ tuổi"
  NOT_THIRD_CHARACTER_AGE_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là $COMPARATOR$ $NUM|Y$ Tuổi"
- 
+
  CHARACTER_AGE_IN_DAYS_TRIGGER: "$COMPARATOR$ $NUM|Y$ Ngày tuổi"
  NOT_CHARACTER_AGE_IN_DAYS_TRIGGER: "KHÔNG PHẢI là $COMPARATOR$ $NUM|Y$ Ngày tuổi"
  THIRD_CHARACTER_AGE_IN_DAYS_TRIGGER: "[CHARACTER.GetName] là $COMPARATOR$ $NUM|Y$ Ngày tuổi"
  NOT_THIRD_CHARACTER_AGE_IN_DAYS_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là $COMPARATOR$ $NUM|Y$ Ngày tuổi"
- 
+
  YEARLY_SALARY_TRIGGER: "Kiếm được $COMPARATOR$ $NUM|Y$[gold_i] mỗi năm"
  NOT_YEARLY_SALARY_TRIGGER: "Không kiếm được $COMPARATOR$ $NUM|Y$[gold_i] mỗi năm"
  THIRD_YEARLY_SALARY_TRIGGER: "[CHARACTER.GetName] kiếm được $COMPARATOR$ $NUM|Y$[gold_i] mỗi năm"
@@ -6276,12 +6276,12 @@
  NOT_YEARS_OF_SERVICE_AS_GENERAL_TRIGGER: "Chưa từng phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là [general|e] $current_value_0Y$"
  THIRD_YEARS_OF_SERVICE_AS_GENERAL_TRIGGER: "[CHARACTER.GetName] đã phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là [general|e] $current_value_0Y$"
  NOT_THIRD_YEARS_OF_SERVICE_AS_GENERAL_TRIGGER: "[CHARACTER.GetName] CHƯA phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là [general|e] $current_value_0Y$"
- 
+
  YEARS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "Đã phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là một [admiral|e] $current_value_0Y$"
  NOT_YEARS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "Chưa từng phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là [admiral|e] $current_value_0Y$"
  THIRD_YEARS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "[CHARACTER.GetName] đã phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là một [admiral|e] $current_value_0Y$"
  NOT_THIRD_YEARS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "[CHARACTER.GetName] CHƯA phục vụ trong $COMPARATOR$ $NUM|Y0$ năm với tư cách là [admiral|e] $current_value_0Y$"
- 
+
  YEARS_OF_SERVICE_IN_CABINET_TRIGGER: "Đã phục vụ trong $COMPARATOR$ $NUM|Y0$ năm tại [cabinet|e] $current_value_0Y$"
  NOT_YEARS_OF_SERVICE_IN_CABINET_TRIGGER: "Chưa từng phục vụ trong $COMPARATOR$ $NUM|Y0$ năm tại [cabinet|e] $current_value_0Y$"
  THIRD_YEARS_OF_SERVICE_IN_CABINET_TRIGGER: "[CHARACTER.GetName] đã phục vụ trong $COMPARATOR$ $NUM|Y0$ năm tại [cabinet|e] $current_value_0Y$"
@@ -6291,17 +6291,17 @@
  NOT_YEARS_AS_REBEL_TRIGGER: "Chưa từng là [rebel|e] trong $COMPARATOR$ $NUM|Y0$ năm $current_value_0Y$"
  THIRD_YEARS_AS_REBEL_TRIGGER: "[CHARACTER.GetName] đã là [rebel|e] trong $COMPARATOR$ $NUM|Y0$ năm $current_value_0Y$"
  NOT_THIRD_YEARS_AS_REBEL_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [rebel|e] trong $COMPARATOR$ $NUM|Y0$ năm $current_value_0Y$"
- 
+
  DAYS_OF_SERVICE_AS_GENERAL_TRIGGER: "Đã phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [general|e] $current_value_0Y$"
  NOT_DAYS_OF_SERVICE_AS_GENERAL_TRIGGER: "Chưa từng phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [general|e] $current_value_0Y$"
  THIRD_DAYS_OF_SERVICE_AS_GENERAL_TRIGGER: "[CHARACTER.GetName] đã phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [general|e] $current_value_0Y$"
  NOT_THIRD_DAYS_OF_SERVICE_AS_GENERAL_TRIGGER: "[CHARACTER.GetName] CHƯA phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [general|e] $current_value_0Y$"
- 
+
  DAYS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "Đã phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [admiral|e] $current_value_0Y$"
  NOT_DAYS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "Chưa từng phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [admiral|e] $current_value_0Y$"
  THIRD_DAYS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "[CHARACTER.GetName] đã phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là một [admiral|e] $current_value_0Y$"
  NOT_THIRD_DAYS_OF_SERVICE_AS_ADMIRAL_TRIGGER: "[CHARACTER.GetName] CHƯA phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày với tư cách là [admiral|e] $current_value_0Y$"
- 
+
  DAYS_OF_SERVICE_IN_CABINET_TRIGGER: "Đã phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày tại [cabinet|e] $current_value_0Y$"
  NOT_DAYS_OF_SERVICE_IN_CABINET_TRIGGER: "Chưa phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày trong [cabinet|e] $current_value_0Y$"
  THIRD_DAYS_OF_SERVICE_IN_CABINET_TRIGGER: "[CHARACTER.GetName] đã phục vụ trong $COMPARATOR$ $NUM|Y0$ ngày tại [cabinet|e] $current_value_0Y$"
@@ -6340,22 +6340,22 @@
  NOT_CHARACTER_CAN_MARRY_TRIGGER: "Nhân vật không thể kết hôn với nhiều người."
  THIRD_CHARACTER_CAN_MARRY_TRIGGER: "[CHARACTER.GetName] có thể kết hôn với nhiều người hơn"
  NOT_THIRD_CHARACTER_CAN_MARRY_TRIGGER: "[CHARACTER.GetName] không thể kết hôn với nhiều người hơn"
- 
+
  IS_ELIGIBLE_FOR_ROYAL_MARRIAGE_TRIGGER: "Có thể làm một [royal_marriage|e]"
  NOT_IS_ELIGIBLE_FOR_ROYAL_MARRIAGE_TRIGGER: "Không thể làm [royal_marriage|e]"
  THIRD_IS_ELIGIBLE_FOR_ROYAL_MARRIAGE_TRIGGER: "[CHARACTER.GetName] có thể làm một [royal_marriage|e]"
  NOT_THIRD_IS_ELIGIBLE_FOR_ROYAL_MARRIAGE_TRIGGER: "[CHARACTER.GetName] KHÔNG thể làm [royal_marriage|e]"
- 
+
  IS_ELIGIBLE_FOR_MARRIAGE: "Đủ điều kiện kết hôn với bất kỳ hình thức nào."
  NOT_IS_ELIGIBLE_FOR_MARRIAGE: "Không đủ điều kiện để kết hôn dưới bất kỳ hình thức nào."
  THIRD_IS_ELIGIBLE_FOR_MARRIAGE: "[CHARACTER.GetName] đủ điều kiện kết hôn với bất kỳ ai."
  NOT_THIRD_IS_ELIGIBLE_FOR_MARRIAGE: "[CHARACTER.GetName] KHÔNG đủ điều kiện để kết hôn dưới bất kỳ hình thức nào."
- 
+
  CAN_MARRY_CHARACTER_TRIGGER: "Có thể kết hôn [TARGET_CHARACTER.GetName]"
  NOT_CAN_MARRY_CHARACTER_TRIGGER: "Không thể kết hôn [TARGET_CHARACTER.GetName]"
  THIRD_CAN_MARRY_CHARACTER_TRIGGER: "[CHARACTER.GetName] có thể kết hôn với [TARGET_CHARACTER.GetName]"
  NOT_THIRD_CAN_MARRY_CHARACTER_TRIGGER: "[CHARACTER.GetName] KHÔNG thể kết hôn với [TARGET_CHARACTER.GetName]"
- 
+
  CHARACTER_ADULT_TRIGGER: "Là một [adult|e]"
  NOT_CHARACTER_ADULT_TRIGGER: "Là một [child|e]"
  THIRD_CHARACTER_ADULT_TRIGGER: "[CHARACTER.GetName] là một [adult|e]"
@@ -6364,18 +6364,18 @@
  NOT_CHARACTER_COURTIER_TRIGGER: "KHÔNG phải là [courtier|e]"
  THIRD_CHARACTER_COURTIER_TRIGGER: "[CHARACTER.GetName] là một [courtier|e]"
  NOT_THIRD_CHARACTER_COURTIER_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [courtier|e]"
- CHARACTER_RULER_TRIGGER: "Liệu [CHARACTER.GetCourtCountry.GetGovernment.GetRulerTitle] của [CHARACTER.GetCourtCountry.GetName] có phải là"
- NOT_CHARACTER_RULER_TRIGGER: "KHÔNG PHẢI là [CHARACTER.GetCourtCountry.GetGovernment.GetRulerTitle]"
- THIRD_CHARACTER_RULER_TRIGGER: "[CHARACTER.GetName] là [CHARACTER.GetCourtCountry.GetGovernment.GetRulerTitle] của [CHARACTER.GetCourtCountry.GetName]"
- NOT_THIRD_CHARACTER_RULER_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [CHARACTER.GetCourtCountry.GetGovernment.GetRulerTitle]"
+ CHARACTER_RULER_TRIGGER: "Liệu  của [CHARACTER.GetCourtCountry.GetName] có phải là"
+ NOT_CHARACTER_RULER_TRIGGER: "KHÔNG PHẢI là "
+ THIRD_CHARACTER_RULER_TRIGGER: "[CHARACTER.GetName] là  của [CHARACTER.GetCourtCountry.GetName]"
+ NOT_THIRD_CHARACTER_RULER_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là "
  CHARACTER_CONSORT_TRIGGER: "Là [CHARACTER.GetCourtCountry.GetGovernment.GetConsortTitle] của [CHARACTER.GetCourtCountry.GetName]"
  NOT_CHARACTER_CONSORT_TRIGGER: "KHÔNG phải là [CHARACTER.GetCourtCountry.GetGovernment.GetConsortTitle]"
  THIRD_CHARACTER_CONSORT_TRIGGER: "[CHARACTER.GetName] là [CHARACTER.GetCourtCountry.GetGovernment.GetConsortTitle] của [CHARACTER.GetCourtCountry.GetName]"
  NOT_THIRD_CHARACTER_CONSORT_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [CHARACTER.GetCourtCountry.GetGovernment.GetConsortTitle]"
- CHARACTER_HEIR_TRIGGER: "Là [CHARACTER.GetCourtCountry.GetGovernment.GetHeirTitle] của [CHARACTER.GetCourtCountry.GetName]"
- NOT_CHARACTER_HEIR_TRIGGER: "KHÔNG PHẢI là [CHARACTER.GetCourtCountry.GetGovernment.GetHeirTitle]"
- THIRD_CHARACTER_HEIR_TRIGGER: "[CHARACTER.GetName] là [CHARACTER.GetCourtCountry.GetGovernment.GetHeirTitle] của [CHARACTER.GetCourtCountry.GetName]"
- NOT_THIRD_CHARACTER_HEIR_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [CHARACTER.GetCourtCountry.GetGovernment.GetHeirTitle]"
+ CHARACTER_HEIR_TRIGGER: "Là  của [heir|e]"
+ NOT_CHARACTER_HEIR_TRIGGER: "KHÔNG PHẢI là [heir|e]"
+ THIRD_CHARACTER_HEIR_TRIGGER: "[CHARACTER.GetName] là  của [heir|e]"
+ NOT_THIRD_CHARACTER_HEIR_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [heir|e]"
  CHARACTER_DYNASTY_TRIGGER: "Là một phần của [dynasty|e]"
  NOT_CHARACTER_DYNASTY_TRIGGER: "Là [lowborn|e]"
  THIRD_CHARACTER_DYNASTY_TRIGGER: "[CHARACTER.GetName] là một phần của [dynasty|e]"
@@ -6420,7 +6420,7 @@
  NOT_CHARACTER_IS_MATRILINEAL_DESCENDANT_OF_TRIGGER: "KHÔNG phải là hậu duệ dòng dõi mẫu hệ của [TARGET_DYNASTY.GetName]"
  THIRD_CHARACTER_IS_MATRILINEAL_DESCENDANT_OF_TRIGGER: "[CHARACTER.GetName] là hậu duệ dòng dõi mẫu hệ của [TARGET_DYNASTY.GetName]"
  NOT_THIRD_CHARACTER_MATRILINEAL_DESCENDANT_OF_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là hậu duệ dòng dõi mẫu hệ của [TARGET_DYNASTY.GetName]"
- 
+
  CHARACTER_IS_SPOUSE_OF_TRIGGER: "Là vợ/chồng của [TARGET_CHARACTER.GetName]"
  NOT_CHARACTER_IS_SPOUSE_OF_TRIGGER: "KHÔNG phải là vợ/chồng của [TARGET_CHARACTER.GetName]"
  THIRD_CHARACTER_IS_SPOUSE_OF_TRIGGER: "[CHARACTER.GetName] là vợ/chồng của [TARGET_CHARACTER.GetName]"
@@ -6568,25 +6568,25 @@
  NOT_CHARACTER_EDUCATION_TRIGGER: "KHÔNG có $EDUCATION$ [child_education|e]"
  THIRD_CHARACTER_EDUCATION_TRIGGER: "[CHARACTER.GetName] có $EDUCATION$ [child_education|e]"
  NOT_THIRD_CHARACTER_EDUCATION_TRIGGER: "[CHARACTER.GetName] KHÔNG có $EDUCATION$ [child_education|e]"
- 
+
  CHARACTER_EXPLORER_TRIGGER: "Là một [explorer|e]"
  NOT_CHARACTER_EXPLORER_TRIGGER: "KHÔNG phải là một [explorer|e]"
  THIRD_CHARACTER_EXPLORER_TRIGGER: "[CHARACTER.GetName] là một [explorer|e]"
  NOT_THIRD_CHARACTER_EXPLORER_TRIGGER: "[CHARACTER.GetName] KHÔNG phải là [explorer|e]"
- 
+
  CHARACTER_CAN_NEW_EXPLORATION_TRIGGER: "Có thể tham gia một [exploration|e] mới"
  NOT_CHARACTER_CAN_NEW_EXPLORATION_TRIGGER: "Không thể tham gia [exploration|e] mới"
  THIRD_CHARACTER_CAN_NEW_EXPLORATION_TRIGGER: "[CHARACTER.GetName] có thể tham gia một [exploration|e] mới"
  NOT_THIRD_CHARACTER_CAN_NEW_EXPLORATION_TRIGGER: "[CHARACTER.GetName] KHÔNG thể tham gia một nhóm mới [exploration|e]"
- 
+
  FERTILITY_TRIGGER: "Có $COMPARATOR$ $NUM|/Y$ khả năng sinh sản"
  NOT_FERTILITY_TRIGGER: "KHÔNG có khả năng sinh sản $COMPARATOR$ $NUM|/Y$"
  THIRD_FERTILITY_TRIGGER: "[CHARACTER.GetName] có $COMPARATOR$ $NUM|/Y$ khả năng sinh sản"
  NOT_THIRD_FERTILITY_TRIGGER: "[CHARACTER.GetName] KHÔNG có $COMPARATOR$ $NUM|/Y$ khả năng sinh sản"
- 
+
  character_named_script_value_greater_than: "[CHARACTER.GetName] cũ hơn $VALUE|0$"
  NOT_character_named_script_value_greater_than: "[CHARACTER.GetName] bằng tuổi hoặc nhỏ hơn $VALUE|0$"
- 
+
  #
  # Dynasty
  DYNASTY_NAME_TRIGGER: "Là của $NAME|Y$ [dynasty|e]"
@@ -6647,7 +6647,7 @@
  NOT_DYNASTY_LT_MODIFIER_TRIGGER: "KHÔNG có ít hơn $VALUE|V0$ $MODIFIER_NAME$"
  THIRD_DYNASTY_LT_MODIFIER_TRIGGER: "[DYNASTY.GetName] có ít hơn $VALUE|V0$ $MODIFIER_NAME$"
  NOT_THIRD_DYNASTY_LT_MODIFIER_TRIGGER: "[DYNASTY.GetName] KHÔNG có ít hơn $VALUE|V0$ $MODIFIER_NAME$"
-  
+
  DYNASTY_HAS_MODIFIER_TRIGGER: "Có $MODIFIER|Y$"
  NOT_DYNASTY_HAS_MODIFIER_TRIGGER: "KHÔNG có $MODIFIER|Y$"
  FIRST_DYNASTY_HAS_MODIFIER_TRIGGER: "Chúng tôi có $MODIFIER|Y$"
@@ -6730,17 +6730,17 @@
  NOT_BUILDING_COST_IN_GOLD: "Chi phí cơ bản bằng vàng KHÔNG phải là $COMPARATOR$ $NUM|Y0$"
  THIRD_BUILDING_COST_IN_GOLD: "[BUILDING.GetName] giá gốc bằng vàng là $COMPARATOR$ $NUM|Y0$"
  NOT_THIRD_BUILDING_COST_IN_GOLD: "[BUILDING.GetName] chi phí cơ bản bằng vàng KHÔNG phải là $COMPARATOR$ $NUM|Y0$"
- 
+
  BUILDING_PROFIT_TRIGGER: "Lợi nhuận là $COMPARATOR$ $NUM|Y2$[gold_i]"
  NOT_BUILDING_PROFIT_TRIGGER: "Lợi nhuận KHÔNG phải là $COMPARATOR$ $NUM|Y2$[gold_i]"
  THIRD_BUILDING_PROFIT_TRIGGER: "[BUILDING.GetName] lợi nhuận là $COMPARATOR$ $NUM|Y2$[gold_i]"
  NOT_THIRD_BUILDING_PROFIT_TRIGGER: "[BUILDING.GetName] lợi nhuận KHÔNG phải là $COMPARATOR$ $NUM|Y2$[gold_i]"
- 
+
  BUILDING_POTENTIAL_PROFIT_TRIGGER: "Lợi nhuận tiềm năng khi đạt công suất tối đa của người lao động là $COMPARATOR$ $NUM|Y2$[gold_i]"
  NOT_BUILDING_POTENTIAL_PROFIT_TRIGGER: "Lợi nhuận tiềm năng khi đạt công suất lao động tối đa KHÔNG phải là $COMPARATOR$ $NUM|Y2$[gold_i]"
  THIRD_BUILDING_POTENTIAL_PROFIT_TRIGGER: "[BUILDING.GetName] lợi nhuận tiềm năng khi đạt công suất tối đa của người lao động là $COMPARATOR$ $NUM|Y2$[gold_i]"
  NOT_THIRD_BUILDING_POTENTIAL_PROFIT_TRIGGER: "[BUILDING.GetName] lợi nhuận tiềm năng khi đạt công suất tối đa của người lao động KHÔNG phải là $COMPARATOR$ $NUM|Y2$[gold_i]"
- 
+
  BUILDING_INDEX_TRIGGER: "Thứ tự xây dựng là $COMPARATOR$ $NUM|Y2$"
  NOT_BUILDING_INDEX_TRIGGER: "Thứ tự xây dựng KHÔNG phải là $COMPARATOR$ $NUM|Y2$"
  THIRD_BUILDING_INDEX_TRIGGER: "[BUILDING.GetName] Thứ tự xây dựng là $COMPARATOR$ $NUM|Y2$"
@@ -6750,7 +6750,7 @@
  NOT_BUILDING_PRODUCED_GOODS_TRIGGER: "KHÔNG tạo ra [TARGET_GOODS.GetName]"
  THIRD_BUILDING_PRODUCED_GOODS_TRIGGER: "[BUILDING.GetName] tạo ra [TARGET_GOODS.GetName]"
  NOT_THIRD_BUILDING_PRODUCED_GOODS_TRIGGER: "[BUILDING.GetName] KHÔNG tạo ra [TARGET_GOODS.GetName]"
- 
+
  BUILDING_GOODS_INPUT_TRIGGER: "Có đầu vào [TARGET_GOODS.GetName] là $COMPARATOR$ $NUM|V02$"
  NOT_BUILDING_GOODS_INPUT_TRIGGER: "KHÔNG có đầu vào [TARGET_GOODS.GetName] của $COMPARATOR$ $NUM|V02$"
  THIRD_BUILDING_GOODS_INPUT_TRIGGER: "Đầu vào của [BUILDING.GetName] là [TARGET_GOODS.GetName] $COMPARATOR$ $NUM|V02$"
@@ -6760,7 +6760,7 @@
  NOT_BUILDING_EMPLOYMENT_SIZE_TRIGGER: "Quy mô việc làm KHÔNG phải là $COMPARATOR$ $NUM|Y2$"
  THIRD_BUILDING_EMPLOYMENT_SIZE_TRIGGER: "[BUILDING.GetName] quy mô việc làm là $COMPARATOR$ $NUM|Y2$"
  NOT_THIRD_BUILDING_EMPLOYMENT_SIZE_TRIGGER: "[BUILDING.GetName] quy mô việc làm KHÔNG phải là $COMPARATOR$ $NUM|Y2$"
- 
+
  BUILDING_EMPLOYED_AMOUNT_TRIGGER: "Số lượng lao động là $COMPARATOR$ $NUM|Y2$"
  NOT_BUILDING_EMPLOYED_AMOUNT_TRIGGER: "Số lượng lao động KHÔNG phải là $COMPARATOR$ $NUM|Y2$"
  THIRD_BUILDING_EMPLOYED_AMOUNT_TRIGGER: "[BUILDING.GetName] số lượng nhân viên là $COMPARATOR$ $NUM|Y2$"
@@ -6780,7 +6780,7 @@
  NOT_LAW_POLICY: "[Policy|e] cho [LAW.GetName] KHÔNG phải là [POLICY.GetName]"
  THIRD_LAW_POLICY: "[Policy|e] cho [LAW.GetName] là [POLICY.GetName]"
  NOT_THIRD_LAW_POLICY: "[Policy|e] cho [LAW.GetName] KHÔNG phải là [POLICY.GetName]"
- 
+
  #
  # Pop
  NONE_IS_POP_TYPE_TRIGGER: "[pop|e] là $NAME$"
@@ -6789,7 +6789,7 @@
  NOT_IS_POP_TYPE_TRIGGER: "KHÔNG PHẢI là $NAME$"
  THIRD_IS_POP_TYPE_TRIGGER: "[POP.GetName] là $NAME$"
  NOT_THIRD_IS_POP_TYPE_TRIGGER: "[POP.GetName] KHÔNG phải là $NAME$"
- 
+
  NONE_POP_SIZE_TRIGGER: "[pop|e] là $COMPARATOR$ $NUM|Y$ người"
  NOT_NONE_POP_SIZE_TRIGGER: "[pop|e] KHÔNG phải là $COMPARATOR$ $NUM|Y$ người"
  POP_SIZE_TRIGGER: "Là $COMPARATOR$ $NUM|Y$ người"
@@ -6803,13 +6803,13 @@
  NOT_HAS_REBEL_TRIGGER: "Trung thành"
  THIRD_HAS_REBEL_TRIGGER: "[POP.GetName] có lòng trung thành với phe nổi dậy"
  NOT_THIRD_HAS_REBEL_TRIGGER: "[POP.GetName] trung thành"
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
 
  NONE_POP_SATISFACTION_TRIGGER: "[pop|e] có $COMPARATOR$ $NUM|Y%2$ [pop_satisfaction|e]"
  NOT_NONE_POP_SATISFACTION_TRIGGER: "[pop|e] KHÔNG có $COMPARATOR$ $NUM|Y%2$ [pop_satisfaction|e]"
@@ -6831,7 +6831,7 @@
  NOT_POP_LITERACY_TRIGGER: "Không có $COMPARATOR$ $NUM|Y/2$ [literacy|e]"
  THIRD_POP_LITERACY_TRIGGER: "[POP.GetName] có $COMPARATOR$ $NUM|Y/2$ [literacy|e]"
  NOT_THIRD_POP_LITERACY_TRIGGER: "[POP.GetName] KHÔNG có $COMPARATOR$ $NUM|Y/2$ [literacy|e]"
- 
+
  NONE_IS_UPPER_CLASS_TRIGGER: "[pop|e] là [upper_class|e]"
  NOT_NONE_IS_UPPER_CLASS_TRIGGER: "[pop|e] là [lower_class|e]"
  IS_UPPER_CLASS_TRIGGER: "Là [upper_class|e]"
@@ -6846,15 +6846,15 @@
  NOT_IS_LINKED_TO_FOREIGN_BUILDING_TRIGGER: "KHÔNG nằm trong [foreign_building|e]"
  THIRD_IS_LINKED_TO_FOREIGN_BUILDING_TRIGGER: "[POP.GetName] nằm trong [foreign_building|e]"
  NOT_THIRD_IS_LINKED_TO_FOREIGN_BUILDING_TRIGGER: "[POP.GetName] KHÔNG nằm trong [foreign_building|e]"
- 
- 
+
+
  NONE_POP_KNOWS_ABOUT_GOODS_TRIGGER: "[pop|e] biết về [TARGET_GOODS.GetName]"
  NOT_NONE_POP_KNOWS_ABOUT_GOODS_TRIGGER: "[pop|e] KHÔNG biết về [TARGET_GOODS.GetName]"
  POP_KNOWS_ABOUT_GOODS_TRIGGER: "Có biết về [TARGET_GOODS.GetName] không?"
  NOT_POP_KNOWS_ABOUT_GOODS_TRIGGER: "Không biết về [TARGET_GOODS.GetName]"
  THIRD_POP_KNOWS_ABOUT_GOODS_TRIGGER: "[POP.GetName] biết về [TARGET_GOODS.GetName]"
  NOT_THIRD_POP_KNOWS_ABOUT_GOODS_TRIGGER: "[POP.GetName] KHÔNG biết về [TARGET_GOODS.GetName]"
- 
+
  #
  # Disease Outbreak
  NUM_AFFECTED_LOCATIONS_TRIGGER: "Ảnh hưởng đến $COMPARATOR$ $NUM|0Y$ [locations|e]"
@@ -6866,41 +6866,41 @@
  NOT_DISEASE_PRESENCE_TRIGGER: "[TARGET_DISEASE.GetName] sự hiện diện KHÔNG phải là $COMPARATOR$ $NUM|2%Y$"
  THIRD_DISEASE_PRESENCE_TRIGGER: "[TARGET_DISEASE.GetName] sự hiện diện trong $SOURCE$ là $COMPARATOR$ $NUM|2%Y$"
  NOT_THIRD_DISEASE_PRESENCE_TRIGGER: "[TARGET_DISEASE.GetName] sự hiện diện trong $SOURCE$ KHÔNG phải là $COMPARATOR$ $NUM|2%Y$"
- 
+
  DISEASE_OUTBREAK_PRESENCE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] sự hiện diện là $COMPARATOR$ $NUM|2%Y$"
  NOT_DISEASE_OUTBREAK_PRESENCE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] sự hiện diện KHÔNG phải là $COMPARATOR$ $NUM|2%Y$"
  THIRD_DISEASE_OUTBREAK_PRESENCE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] sự hiện diện trong $SOURCE$ là $COMPARATOR$ $NUM|2%Y$"
  NOT_THIRD_DISEASE_OUTBREAK_PRESENCE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] sự hiện diện trong $SOURCE$ KHÔNG phải là $COMPARATOR$ $NUM|2%Y$"
- 
+
  DISEASE_COUNTRY_DEATHS_TRIGGER: "Số ca tử vong từ [TARGET_DISEASE.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_DISEASE_COUNTRY_DEATHS_TRIGGER: "Tử vong do [TARGET_DISEASE.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
  FIRST_DISEASE_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết của chúng ta từ [TARGET_DISEASE.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_FIRST_DISEASE_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết của chúng ta từ [TARGET_DISEASE.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
  THIRD_DISEASE_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết ở [COUNTRY.GetName] từ [TARGET_DISEASE.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_THIRD_DISEASE_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết ở [COUNTRY.GetName] từ [TARGET_DISEASE.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
- 
+
  DISEASE_OUTBREAK_COUNTRY_DEATHS_TRIGGER: "Số ca tử vong từ [TARGET_DISEASE_OUTBREAK.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_DISEASE_OUTBREAK_COUNTRY_DEATHS_TRIGGER: "Tử vong do [TARGET_DISEASE_OUTBREAK.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
  FIRST_DISEASE_OUTBREAK_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết của chúng ta từ [TARGET_DISEASE_OUTBREAK.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_FIRST_DISEASE_OUTBREAK_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết của chúng ta từ [TARGET_DISEASE_OUTBREAK.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
  THIRD_DISEASE_OUTBREAK_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết ở [COUNTRY.GetName] từ [TARGET_DISEASE_OUTBREAK.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_THIRD_DISEASE_OUTBREAK_COUNTRY_DEATHS_TRIGGER: "Tổng số người chết ở [COUNTRY.GetName] từ [TARGET_DISEASE_OUTBREAK.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
- 
+
  DISEASE_TOTAL_DEATHS_TRIGGER: "Tổng số ca tử vong là $COMPARATOR$ $NUM|2Y$"
  NOT_DISEASE_TOTAL_DEATHS_TRIGGER: "Tổng số ca tử vong KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
  THIRD_DISEASE_TOTAL_DEATHS_TRIGGER: "Tổng số người bị giết bởi [DISEASE.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_THIRD_DISEASE_TOTAL_DEATHS_TRIGGER: "Tổng số người bị giết bởi [DISEASE.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
- 
+
  DISEASE_OUTBREAK_TOTAL_DEATHS_TRIGGER: "Tổng số ca tử vong là $COMPARATOR$ $NUM|2Y$"
  NOT_DISEASE_OUTBREAK_TOTAL_DEATHS_TRIGGER: "Tổng số ca tử vong KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
  THIRD_DISEASE_OUTBREAK_TOTAL_DEATHS_TRIGGER: "Tổng số người bị giết bởi [DISEASE_OUTBREAK.GetName] là $COMPARATOR$ $NUM|2Y$"
  NOT_THIRD_DISEASE_OUTBREAK_TOTAL_DEATHS_TRIGGER: "Tổng số người bị giết bởi [DISEASE_OUTBREAK.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2Y$"
- 
+
  DISEASE_RESISTANCE_TRIGGER: "Kháng cự với [TARGET_DISEASE.GetName] là $COMPARATOR$ $NUM|2%Y$"
  NOT_DISEASE_RESISTANCE_TRIGGER: "Kháng cự với [TARGET_DISEASE.GetName] KHÔNG phải là $COMPARATOR$ $NUM|2%Y$"
  THIRD_DISEASE_RESISTANCE_TRIGGER: "Kháng cự với [TARGET_DISEASE.GetName] trong $SOURCE$ là $COMPARATOR$ $NUM|2%Y$"
  NOT_THIRD_DISEASE_RESISTANCE_TRIGGER: "Kháng cự với [TARGET_DISEASE.GetName] trong $SOURCE$ KHÔNG phải là $COMPARATOR$ $NUM|2%Y$"
- 
+
  DISEASE_HAS_STAGNATED_TRIGGER: "[TARGET_DISEASE.GetName] đã bị đình trệ"
  NOT_DISEASE_HAS_STAGNATED_TRIGGER: "[TARGET_DISEASE.GetName] KHÔNG bị trì trệ"
  THIRD_DISEASE_HAS_STAGNATED_TRIGGER: "[TARGET_DISEASE.GetName] đã bị đình trệ ở $SOURCE$"
@@ -6910,36 +6910,36 @@
  NOT_HAS_ANY_DISEASE_PRESENT_TRIGGER: "Không có bất kỳ [disease|e] nào hiện diện"
  THIRD_HAS_ANY_DISEASE_PRESENT_TRIGGER: "$SOURCE$ có bất kỳ [disease|e] nào hiện diện"
  NOT_THIRD_HAS_ANY_DISEASE_PRESENT_TRIGGER: "$SOURCE$ KHÔNG có bất kỳ [disease|e] nào hiện diện"
- 
+
  DISEASE_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE.GetName] đang hoạt động"
  NOT_DISEASE_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE.GetName] KHÔNG hoạt động"
  THIRD_DISEASE_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE.GetName] đang hoạt động"
  NOT_THIRD_DISEASE_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE.GetName] KHÔNG hoạt động"
- 
+
  DISEASE_OUTBREAK_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] đang hoạt động"
  NOT_DISEASE_OUTBREAK_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] KHÔNG hoạt động"
  THIRD_DISEASE_OUTBREAK_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] đang hoạt động"
  NOT_THIRD_DISEASE_OUTBREAK_IS_ACTIVE_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] KHÔNG hoạt động"
- 
+
  COUNTRY_HAS_DISEASE_TRIGGER: "[TARGET_DISEASE.GetName] hiện diện"
  NOT_COUNTRY_HAS_DISEASE_TRIGGER: "[TARGET_DISEASE.GetName] KHÔNG có mặt"
  WE_COUNTRY_HAS_DISEASE_TRIGGER: "[TARGET_DISEASE.GetName] hiện có mặt ở nước ta"
  NOT_WE_COUNTRY_HAS_DISEASE_TRIGGER: "[TARGET_DISEASE.GetName] KHÔNG có mặt ở nước ta"
  THIRD_COUNTRY_HAS_DISEASE_TRIGGER: "[TARGET_DISEASE.GetName] có mặt trong [COUNTRY.GetName]"
  NOT_THIRD_COUNTRY_HAS_DISEASE_TRIGGER: "[TARGET_DISEASE.GetName] KHÔNG có mặt trong [COUNTRY.GetName]"
- 
+
  COUNTRY_HAS_DISEASE_OUTBREAK_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] hiện diện"
  NOT_COUNTRY_HAS_DISEASE_OUTBREAK_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] KHÔNG có mặt"
  WE_COUNTRY_HAS_DISEASE_OUTBREAK_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] hiện có mặt ở nước ta"
  NOT_WE_COUNTRY_HAS_DISEASE_OUTBREAK_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] KHÔNG có mặt ở nước ta"
  THIRD_COUNTRY_HAS_DISEASE_OUTBREAK_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] có mặt trong [COUNTRY.GetName]"
  NOT_THIRD_COUNTRY_HAS_DISEASE_OUTBREAK_TRIGGER: "[TARGET_DISEASE_OUTBREAK.GetName] KHÔNG có mặt trong [COUNTRY.GetName]"
- 
+
  ACTIVE_OUTBREAK_TRIGGER: "[disease_outbreak|e] đang hoạt động là $DISEASE_OUTBREAK|Y$"
  NOT_ACTIVE_OUTBREAK_TRIGGER: "[disease_outbreak|e] đang hoạt động KHÔNG phải là $DISEASE_OUTBREAK|Y$"
  THIRD_ACTIVE_OUTBREAK_TRIGGER: "[disease_outbreak|e] đang hoạt động trong $IN|Y$ là $DISEASE_OUTBREAK|Y$"
  NOT_THIRD_ACTIVE_OUTBREAK_TRIGGER: "[disease_outbreak|e] đang hoạt động trong $IN|Y$ KHÔNG phải là $DISEASE_OUTBREAK|Y$"
- 
+
  #
  # Province
  PROVINCE_CAPITAL_EQUAL: "Liệu [province_capital|e] của [PROVINCE.GetName]"
@@ -6989,7 +6989,7 @@
  NOT_FIRST_IS_IN_ANY_SAME_INTERNATIONAL_ORGANIZATION_TRIGGER: "Chúng ta KHÔNG ở trong bất kỳ tình huống nào giống [international_organization|e] với [TARGET_COUNTRY.GetName]"
  THIRD_IS_IN_ANY_SAME_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] có cùng [international_organization|e] với [TARGET_COUNTRY.GetName]"
  NOT_THIRD_IS_IN_ANY_SAME_INTERNATIONAL_ORGANIZATION_TRIGGER: "[COUNTRY.GetName|U] KHÔNG giống với [international_organization|e] [TARGET_COUNTRY.GetName]"
- 
+
  IS_IN_SAME_INTERNATIONAL_ORGANIZATION_TRIGGER: "Nằm trong $ORGANIZATION$ như [TARGET_COUNTRY.GetName]"
  NOT_IS_IN_SAME_INTERNATIONAL_ORGANIZATION_TRIGGER: "KHÔNG nằm trong $ORGANIZATION$ như [TARGET_COUNTRY.GetName]"
  FIRST_IS_IN_SAME_INTERNATIONAL_ORGANIZATION_TRIGGER: "Chúng tôi đang ở $ORGANIZATION$ với tư cách là [TARGET_COUNTRY.GetName]"
@@ -7053,7 +7053,7 @@
  NOT_PROVINCE_FOOD_TRIGGER: "Không có $COMPARATOR$ $NUM|V02$ [food|e] $current_valueV02$"
  THIRD_PROVINCE_FOOD_TRIGGER: "[PROVINCE.GetName] có $COMPARATOR$ $NUM|V02$ [food|e] $current_valueV02$"
  NOT_THIRD_PROVINCE_FOOD_TRIGGER: "[PROVINCE.GetName] KHÔNG có $COMPARATOR$ $NUM|V02$ [food|e] $current_valueV02$"
- 
+
  NONE_PROVINCE_FOOD_PERCENTAGE_TRIGGER: "[province|e] có $COMPARATOR$ $NUM|V02%$ của nó [food_capacity|e]"
  NOT_NONE_PROVINCE_FOOD_PERCENTAGE_TRIGGER: "[province|e] KHÔNG có $COMPARATOR$ $NUM|V02%$ của [food_capacity|e]"
  PROVINCE_FOOD_PERCENTAGE_TRIGGER: "Có $COMPARATOR$ $NUM|V02%$ của nó [food_capacity|e]"
@@ -7074,14 +7074,14 @@
  NOT_PROVINCE_MONTHLY_FOOD_PRODUCTION_TRIGGER: "Không sản xuất $COMPARATOR$ $NUM|V02$ [food|e] mỗi tháng $current_valueV02$"
  THIRD_PROVINCE_MONTHLY_FOOD_PRODUCTION_TRIGGER: "[PROVINCE.GetName] sản xuất $COMPARATOR$ $NUM|V02$ [food|e] mỗi tháng $current_valueV02$"
  NOT_THIRD_PROVINCE_MONTHLY_FOOD_PRODUCTION_TRIGGER: "[PROVINCE.GetName] KHÔNG tạo ra $COMPARATOR$ $NUM|V02$ [food|e] mỗi tháng $current_valueV02$"
- 
+
  NONE_IS_STARVING_TRIGGER: "[province|e] đang đói"
  NOT_NONE_IS_STARVING_TRIGGER: "[province|e] KHÔNG bị đói"
  IS_STARVING_TRIGGER: "Đó là đói khát"
  NOT_IS_STARVING_TRIGGER: "Không phải là đang chết đói"
  THIRD_IS_STARVING_TRIGGER: "[PROVINCE.GetName] đang đói"
  NOT_THIRD_IS_STARVING_TRIGGER: "[PROVINCE.GetName] KHÔNG bị đói"
- 
+
  NONE_PROVINCE_TAX_BASE_TRIGGER: "[province|e] có $COMPARATOR$ $NUM|V2$ [tax_base|e]"
  NOT_NONE_PROVINCE_TAX_BASE_TRIGGER: "[province|e] KHÔNG có $COMPARATOR$ $NUM|V2$ [tax_base|e]"
  PROVINCE_TAX_BASE_TRIGGER: "Có $COMPARATOR$ $NUM|V2$ [tax_base|e]"
@@ -7102,8 +7102,8 @@
  NOT_HAS_HAS_PROVINCE_POPULATION_TRIGGER: "KHÔNG có $COMPARATOR$ $NUM|V0%2$ của [population|e]"
  THIRD_HAS_PROVINCE_POPULATION_TRIGGER: "[PROVINCE.GetName] có $COMPARATOR$ $NUM|V0%2$ của [population|e]"
  NOT_THIRD_HAS_PROVINCE_POPULATION_TRIGGER: "[PROVINCE.GetName] KHÔNG có $COMPARATOR$ $NUM|V0%2$ của [population|e]"
- 
- 
+
+
  #
  # Subunits
  IS_REGIMENT_TRIGGER: "Là một [regiment|e]"
@@ -7151,70 +7151,70 @@
  THIRD_SUBUNIT_NUMBER_TRIGGER: "Số hiệu trung đoàn của [SUBUNIT.GetName] là $COMPARATOR$ $NUM|Y$"
  NOT_THIRD_SUBUNIT_NUMBER_TRIGGER: "Số hiệu trung đoàn của [SUBUNIT.GetName] KHÔNG phải là $COMPARATOR$ $NUM|Y$"
  #
- # Units 
+ # Units
  NONE_UNIT_IS_MOVING_TRIGGER: "[unit|e] hiện đang di chuyển"
  NOT_NONE_UNIT_IS_MOVING_TRIGGER: "[unit|e] đang đứng yên"
  UNIT_IS_MOVING_TRIGGER: "Hiện đang di chuyển"
  NOT_UNIT_IS_MOVING_TRIGGER: "Đang đứng yên"
  THIRD_UNIT_IS_MOVING_TRIGGER: "[UNIT.GetName] hiện đang di chuyển"
  NOT_THIRD_UNIT_IS_MOVING_TRIGGER: "[UNIT.GetName] đang đứng yên"
- 
+
  NONE_UNIT_IS_ARMY_TRIGGER: "[unit|e] là một [army|e]"
  NOT_NONE_UNIT_IS_ARMY_TRIGGER: "[unit|e] là một [navy|e]"
  UNIT_IS_ARMY_TRIGGER: "Là một [army|e]"
  NOT_UNIT_IS_ARMY_TRIGGER: "Là một [navy|e]"
  THIRD_UNIT_IS_ARMY_TRIGGER: "[UNIT.GetName] là một [army|e]"
  NOT_THIRD_UNIT_IS_ARMY_TRIGGER: "[UNIT.GetName] là một [navy|e]"
- 
+
  NONE_UNIT_IS_MOVEMENT_LOCKED: "[unit|e] bị khóa chuyển động"
  UNIT_IS_MOVEMENT_LOCKED: "Đã bị khóa chuyển động"
  NOT_NONE_UNIT_IS_MOVEMENT_LOCKED: "[unit|e] không bị khóa di chuyển"
  NOT_UNIT_IS_MOVEMENT_LOCKED: "Không bị khóa chuyển động"
  THIRD_UNIT_IS_MOVEMENT_LOCKED: "[UNIT.GetName] bị khóa chuyển động"
  NOT_THIRD_UNIT_IS_MOVEMENT_LOCKED: "[UNIT.GetName] không bị khóa di chuyển"
- 
+
  MORALE_PERCENTAGE: "Có $COMPARATOR$ $NUM|%Y$ [morale|e]"
  NONE_MORALE_PERCENTAGE: "[unit|e] có $COMPARATOR$ $NUM|%Y$ [morale|e]"
  NOT_MORALE_PERCENTAGE: "Không có $COMPARATOR$ $NUM|%Y$ [morale|e]"
  NOT_NONE_MORALE_PERCENTAGE: "[unit|e] KHÔNG có $COMPARATOR$ $NUM|%Y$ [morale|e]"
  THIRD_MORALE_PERCENTAGE: "[UNIT.GetName] có $COMPARATOR$ $NUM|%Y$ [morale|e]"
  NOT_THIRD_MORALE_PERCENTAGE: "[UNIT.GetName] KHÔNG có $COMPARATOR$ $NUM|%Y$ [morale|e]"
- 
+
  NONE_STRENGTH_PERCENTAGE: "[unit|e] có $COMPARATOR$ $NUM|%Y$ Sức mạnh"
  NOT_NONE_STRENGTH_PERCENTAGE: "[unit|e] KHÔNG có $COMPARATOR$ $NUM|%Y$ Sức mạnh"
  STRENGTH_PERCENTAGE: "Có $COMPARATOR$ $NUM|%Y$ Sức mạnh"
  NOT_STRENGTH_PERCENTAGE: "Không có $COMPARATOR$ $NUM|%Y$ Sức mạnh"
  THIRD_STRENGTH_PERCENTAGE: "[UNIT.GetName] có $COMPARATOR$ $NUM|%Y$ Sức mạnh"
  NOT_THIRD_STRENGTH_PERCENTAGE: "[UNIT.GetName] KHÔNG có $COMPARATOR$ $NUM|%Y$ Sức mạnh"
- 
+
  NONE_EXPRIENCE_PERCENTAGE: "[unit|e] có $COMPARATOR$ $NUM|%Y$ Kinh nghiệm"
  NOT_NONE_EXPRIENCE_PERCENTAGE: "[unit|e] KHÔNG có $COMPARATOR$ $NUM|%Y$ Kinh nghiệm"
  EXPRIENCE_PERCENTAGE: "Đã có $COMPARATOR$ $NUM|%Y$ kinh nghiệm"
  NOT_EXPRIENCE_PERCENTAGE: "Không có $COMPARATOR$ $NUM|%Y$ Kinh nghiệm"
  THIRD_EXPRIENCE_PERCENTAGE: "[UNIT.GetName] có $COMPARATOR$ $NUM|%Y$ Kinh nghiệm"
  NOT_THIRD_EXPRIENCE_PERCENTAGE: "[UNIT.GetName] KHÔNG có $COMPARATOR$ $NUM|%Y$ Kinh nghiệm"
- 
+
  NONE_UNIT_IS_LOCKED_TRIGGER: "[unit|e] là [locked|e]"
  NOT_NONE_UNIT_IS_LOCKED_TRIGGER: "[unit|e] KHÔNG phải là [locked|e]"
  UNIT_IS_LOCKED_TRIGGER: "Là [locked|e]"
  NOT_UNIT_IS_LOCKED_TRIGGER: "KHÔNG PHẢI là [locked|e]"
  THIRD_UNIT_IS_LOCKED_TRIGGER: "[UNIT.GetName] là [locked|e]"
  NOT_THIRD_UNIT_IS_LOCKED_TRIGGER: "[UNIT.GetName] KHÔNG phải là [locked|e]"
- 
+
  NONE_UNIT_IS_EXILED_TRIGGER: "[unit|e] bị lưu đày"
  NOT_NONE_UNIT_IS_EXILED_TRIGGER: "[unit|e] Không bị lưu đày"
  UNIT_IS_EXILED_TRIGGER: "Bị lưu đày"
  NOT_UNIT_IS_EXILED_TRIGGER: "Không bị lưu đày"
  THIRD_UNIT_IS_EXILED_TRIGGER: "[UNIT.GetName] bị lưu đày"
  NOT_THIRD_UNIT_IS_EXILED_TRIGGER: "[UNIT.GetName] Không bị lưu đày"
- 
+
  NONE_UNIT_FOOD_PERCENTAGE_TRIGGER: "[unit|e] có $COMPARATOR$ $NUM|%Y$ [food|e]"
  NOT_NONE_UNIT_FOOD_PERCENTAGE_TRIGGER: "[unit|e] KHÔNG có $COMPARATOR$ $NUM|%Y$ [food|e]"
  UNIT_FOOD_PERCENTAGE_TRIGGER: "Có $COMPARATOR$ $NUM|%Y$ [food|e]"
  NOT_UNIT_FOOD_PERCENTAGE_TRIGGER: "Không có $COMPARATOR$ $NUM|%Y$ [food|e]"
  THIRD_UNIT_FOOD_PERCENTAGE_TRIGGER: "[UNIT.GetName] có $COMPARATOR$ $NUM|%Y$ [food|e]"
  NOT_THIRD_UNIT_FOOD_PERCENTAGE_TRIGGER: "[UNIT.GetName] KHÔNG có $COMPARATOR$ $NUM|%Y$ [food|e]"
- 
+
  NONE_UNIT_CARRY_TROOPS_TRIGGER: "[unit|e] đang chở quân lính"
  NOT_NONE_UNIT_CARRY_TROOPS_TRIGGER: "[unit|e] KHÔNG chở quân lính"
  UNIT_CARRY_TROOPS_TRIGGER: "Đang chở quân"
@@ -7286,7 +7286,7 @@
  THIRD_UNIT_HAS_MODIFIER_TRIGGER: "[UNIT.GetName] có $MODIFIER|Y$"
  NOT_FIRST_UNIT_HAS_MODIFIER_TRIGGER: "Chúng tôi KHÔNG có $MODIFIER|Y$"
  NOT_THIRD_UNIT_HAS_MODIFIER_TRIGGER: "[UNIT.GetName] KHÔNG có $MODIFIER|Y$"
- 
+
  NONE_UNIT_HAS_COMMANDER_TRIGGER: "[unit|e] có một chỉ huy"
  NOT_NONE_UNIT_HAS_COMMANDER_TRIGGER: "[unit|e] KHÔNG có chỉ huy"
  UNIT_HAS_COMMANDER_TRIGGER: "Có một người chỉ huy"
@@ -7302,21 +7302,21 @@
  NOT_THIRD_UNIT_IN_RETREAT_TRIGGER: "[UNIT.GetName] KHÔNG phải là [retreating|e]"
 
 
- 
+
  NONE_UNIT_IN_COMBAT_TRIGGER: "[unit|e] nằm trong [battle|e]"
  NOT_NONE_UNIT_IN_COMBAT_TRIGGER: "[unit|e] KHÔNG nằm trong [battle|e]"
  UNIT_IN_COMBAT_TRIGGER: "Nằm trong [battle|e]"
  NOT_UNIT_IN_COMBAT_TRIGGER: "KHÔNG có trong [battle|e]"
  THIRD_UNIT_IN_COMBAT_TRIGGER: "[UNIT.GetName] nằm trong [battle|e]"
  NOT_THIRD_UNIT_IN_COMBAT_TRIGGER: "[UNIT.GetName] KHÔNG nằm trong [battle|e]"
- 
+
  NONE_UNIT_IN_SIEGE_TRIGGER: "[unit|e] nằm trong [siege|e]"
  NOT_NONE_UNIT_IN_SIEGE_TRIGGER: "[unit|e] KHÔNG nằm trong [siege|e]"
  UNIT_IN_SIEGE_TRIGGER: "Nằm trong [siege|e]"
  NOT_UNIT_IN_SIEGE_TRIGGER: "KHÔNG nằm trong [siege|e]"
  THIRD_UNIT_IN_SIEGE_TRIGGER: "[UNIT.GetName] nằm trong [siege|e]"
  NOT_THIRD_UNIT_IN_SIEGE_TRIGGER: "[UNIT.GetName] KHÔNG nằm trong [siege|e]"
- 
+
  NONE_UNIT_CATEGORY_FRACTION_TRIGGER: "[unit|e] có $COMPARATOR$ $NUM|2%V$ $NAME$"
  NOT_NONE_UNIT_CATEGORY_FRACTION_TRIGGER: "[unit|e] KHÔNG có $COMPARATOR$ $NUM|2%V$ $NAME$"
  UNIT_CATEGORY_FRACTION_TRIGGER: "Có $COMPARATOR$ $NUM|2%V$ $NAME$"
@@ -7330,14 +7330,14 @@
  NOT_NUM_SUBUNITS_TRIGGER: "Không có $COMPARATOR$ $NUM|0V$ [sub_units|e]"
  THIRD_NUM_SUBUNITS_TRIGGER: "[UNIT.GetName] có $COMPARATOR$ $NUM|0V$ [sub_units|e]"
  NOT_THIRD_NUM_SUBUNITS_TRIGGER: "[UNIT.GetName] KHÔNG có $COMPARATOR$ $NUM|0V$ [sub_units|e]"
- 
+
  NONE_UNIT_CATEGORY_COUNT_TRIGGER: "[unit|e] có $COMPARATOR$ $NUM|V0$ $NAME$"
  NOT_NONE_UNIT_CATEGORY_COUNT_TRIGGER: "[unit|e] KHÔNG có $COMPARATOR$ $NUM|V0$ $NAME$"
  UNIT_CATEGORY_COUNT_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ $NAME$"
  NOT_UNIT_CATEGORY_COUNT_TRIGGER: "Không có $COMPARATOR$ $NUM|V0$ $NAME$"
  THIRD_UNIT_CATEGORY_COUNT_TRIGGER: "[UNIT.GetName] có $COMPARATOR$ $NUM|V0$ $NAME$"
  NOT_THIRD_UNIT_CATEGORY_COUNT_TRIGGER: "[UNIT.GetName] KHÔNG có $COMPARATOR$ $NUM|V0$ $NAME$"
- 
+
  NONE_UNIT_CATEGORY_STRENGTH_TRIGGER: "[unit|e] có $COMPARATOR$ $SIZE|V0$ $NAME$"
  NOT_NONE_UNIT_CATEGORY_STRENGTH_TRIGGER: "[unit|e] KHÔNG có $COMPARATOR$ $SIZE|V0$ $NAME$"
  UNIT_CATEGORY_STRENGTH_TRIGGER: "Có $COMPARATOR$ $SIZE|V0$ $NAME$"
@@ -7436,17 +7436,17 @@
  NOT_WAR_LENGTH_TRIGGER: "Đã KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ tháng $current_value_Y$"
  THIRD_WAR_LENGTH_TRIGGER: "[WAR.GetName] đã diễn ra trong $COMPARATOR$ $NUM|Y$ tháng $current_value_Y$"
  NOT_THIRD_WAR_LENGTH_TRIGGER: "[WAR.GetName] KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ tháng $current_value_Y$"
- 
+
  WAR_LENGTH_IN_YEARS_TRIGGER: "Đã diễn ra trong $COMPARATOR$ $NUM|Y$ năm $current_value_Y$"
  NOT_WAR_LENGTH_IN_YEARS_TRIGGER: "Đã KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ năm $current_value_Y$"
  THIRD_WAR_LENGTH_IN_YEARS_TRIGGER: "[WAR.GetName] đã diễn ra trong $COMPARATOR$ $NUM|Y$ năm $current_value_Y$"
  NOT_THIRD_WAR_LENGTH_IN_YEARS_TRIGGER: "[WAR.GetName] KHÔNG hoạt động trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
- 
+
  WAR_STALLING_LENGTH_TRIGGER: "Đã bị trì hoãn trong $COMPARATOR$ $NUM|Y$ tháng $current_value_Y$"
  NOT_WAR_STALLING_LENGTH_TRIGGER: "Đã KHÔNG bị trì hoãn trong $COMPARATOR$ $NUM|Y$ tháng $current_value_Y$"
  THIRD_WAR_STALLING_LENGTH_TRIGGER: "[WAR.GetName] đã bị trì hoãn trong $COMPARATOR$ $NUM|Y$ tháng $current_value_Y$"
  NOT_THIRD_WAR_STALLING_LENGTH_TRIGGER: "[WAR.GetName] KHÔNG bị trì hoãn trong $COMPARATOR$ $NUM|Y$ Tháng $current_value_Y$"
- 
+
  WAR_STALLING_LENGTH_IN_YEARS_TRIGGER: "Đã bị trì hoãn trong $COMPARATOR$ $NUM|Y$ năm $current_value_Y$"
  NOT_WAR_STALLING_LENGTH_IN_YEARS_TRIGGER: "Đã KHÔNG bị trì hoãn trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
  THIRD_WAR_STALLING_LENGTH_IN_YEARS_TRIGGER: "[WAR.GetName] đã bị trì hoãn trong $COMPARATOR$ $NUM|Y$ Năm $current_value_Y$"
@@ -7488,12 +7488,12 @@
  NOT_IS_AREA_COASTAL_SEA_TRIGGER: "Đây KHÔNG phải là vùng biển ven bờ."
  THIRD_IS_AREA_COASTAL_SEA_TRIGGER: "[AREA.GetName] là Biển ven bờ"
  NOT_THIRD_IS_AREA_COASTAL_SEA_TRIGGER: "[AREA.GetName] KHÔNG phải là Biển ven bờ"
- 
+
  HAS_ACCESSIBLE_COAST_TRIGGER: "Có đường bờ biển dễ tiếp cận"
  NOT_HAS_ACCESSIBLE_COAST_TRIGGER: "Không có đường bờ biển có thể tiếp cận được"
  THIRD_HAS_ACCESSIBLE_COAST_TRIGGER: "[AREA.GetName] có đường bờ biển dễ tiếp cận"
  NOT_THIRD_HAS_ACCESSIBLE_COAST_TRIGGER: "[AREA.GetName] KHÔNG có đường bờ biển có thể tiếp cận"
- 
+
  AREA_EXPLORATION_PROGRESS_TRIGGER: "[TARGET_COUNTRY.GetName|U] có $COMPARATOR$ $NUM|2Y$ tổng tiến độ khám phá"
  NOT_AREA_EXPLORATION_PROGRESS_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|2Y$ tổng tiến độ khám phá"
  THIRD_AREA_EXPLORATION_PROGRESS_TRIGGER: "[TARGET_COUNTRY.GetName|U] có $COMPARATOR$ $NUM|2Y$ tổng tiến độ khám phá trong [AREA.GetName]"
@@ -7523,17 +7523,17 @@
  NOT_IS_OWNED_BY_TRIGGER: "KHÔNG liền kề với bất kỳ nơi nào thuộc sở hữu của [TARGET_COUNTRY.GetName]"
  THIRD_IS_OWNED_BY_TRIGGER: "$TARGET|Y$ nằm liền kề với một địa điểm thuộc sở hữu của [TARGET_COUNTRY.GetName]"
  NOT_THIRD_IS_OWNED_BY_TRIGGER: "$TARGET|Y$ KHÔNG liền kề với bất kỳ nơi nào thuộc sở hữu của [TARGET_COUNTRY.GetName]"
- 
+
  ADJACENT_TO_OWNED_OR_OWNED_BY_SUBJECT_TRIGGER: "Nằm liền kề với một địa điểm nào đó thuộc sở hữu của [TARGET_COUNTRY.GetName] hoặc một trong những [subjects|e] của nó"
  NOT_ADJACENT_TO_OWNED_OR_OWNED_BY_SUBJECT_TRIGGER: "KHÔNG liền kề với bất kỳ nơi nào thuộc sở hữu của [TARGET_COUNTRY.GetName] hoặc một trong những [subjects|e] của nó"
  THIRD_ADJACENT_TO_OWNED_OR_OWNED_BY_SUBJECT_TRIGGER: "$TARGET|Y$ liền kề với một địa điểm thuộc sở hữu của [TARGET_COUNTRY.GetName] hoặc một trong những [subjects|e] của nó."
  NOT_THIRD_ADJACENT_TO_OWNED_OR_OWNED_BY_SUBJECT_TRIGGER: "$TARGET|Y$ KHÔNG liền kề với bất kỳ địa điểm nào thuộc sở hữu của [TARGET_COUNTRY.GetName] hoặc một trong những [subjects|e] của nó."
- 
+
  AREA_IS_ADJACENT_TO_SEA_OR_OWNED_BY_TRIGGER: "Là một khu vực biển hoặc liền kề với khu vực có sự hiện diện của [TARGET_COUNTRY.GetName]"
  NOT_AREA_IS_ADJACENT_TO_SEA_OR_OWNED_BY_TRIGGER: "KHÔNG phải là khu vực biển hoặc liền kề với khu vực có sự hiện diện của [TARGET_COUNTRY.GetName]"
  THIRD_AREA_IS_ADJACENT_TO_SEA_OR_OWNED_BY_TRIGGER: "[AREA.GetName] là một khu vực biển hoặc liền kề với một khu vực có sự hiện diện của [TARGET_COUNTRY.GetName]"
  NOT_THIRD_AREA_IS_ADJACENT_TO_SEA_OR_OWNED_BY_TRIGGER: "[AREA.GetName] KHÔNG phải là khu vực biển hoặc liền kề với khu vực có sự hiện diện của [TARGET_COUNTRY.GetName]"
- 
+
  IS_AREA_PASSABLE_TRIGGER: "Nó KHÔNG phải là một [impassable|e] [area|e]"
  NOT_IS_AREA_PASSABLE_TRIGGER: "Đó là một [impassable|e] [area|e]"
  THIRD_IS_AREA_PASSABLE_TRIGGER: "[AREA.GetName] KHÔNG phải là một [impassable|e] [area|e]"
@@ -7544,12 +7544,12 @@
  NOT_IS_AREA_SEA_TRIGGER: "Đây KHÔNG phải là biển [area|e]"
  THIRD_IS_AREA_SEA_TRIGGER: "[AREA.GetName] là một biển [area|e]"
  NOT_THIRD_IS_AREA_SEA_TRIGGER: "[AREA.GetName] KHÔNG phải là biển [area|e]"
- 
+
  HAS_EXTENDED_WINTER_TRIGGER: "Đã mở rộng [winters|e]"
  NOT_HAS_EXTENDED_WINTER_TRIGGER: "KHÔNG có phần mở rộng [winters|e]"
  THIRD_HAS_EXTENDED_WINTER_TRIGGER: "[AREA.GetName] đã mở rộng [winters|e]"
  NOT_THIRD_HAS_EXTENDED_WINTER_TRIGGER: "[AREA.GetName] KHÔNG có phần mở rộng [winters|e]"
- 
+
  #
  # Peace Treaties
  PEACE_TREATY_TARGET_COST: "với $TARGET$ là mục tiêu chính"
@@ -7560,7 +7560,7 @@
  NOT_FIRST_PEACE_TREATY_WAR_SCORE_COST_TRIGGER: "$PEACE_TREATY$ [peace_treaty|e] KHÔNG có [war_score|e] chi phí là $COMPARATOR$ $NUM|2Y$ so với [TARGET_COUNTRY.GetName] đối với chúng tôi $TARGET$"
  THIRD_PEACE_TREATY_WAR_SCORE_COST_TRIGGER: "$PEACE_TREATY$ [peace_treaty|e] có chi phí [war_score|e] là $COMPARATOR$ $NUM|2Y$ so với [TARGET_COUNTRY.GetName] cho [COUNTRY.GetName] $TARGET$"
  NOT_THIRD_PEACE_TREATY_WAR_SCORE_COST_TRIGGER: "$PEACE_TREATY$ [peace_treaty|e] KHÔNG có [war_score|e] chi phí là $COMPARATOR$ $NUM|2Y$ so với [TARGET_COUNTRY.GetName] cho [COUNTRY.GetName] $TARGET$"
- 
+
  PEACE_TREATY_ANTAGONISM_TRIGGER: "$PEACE_TREATY$ [peace_treaty|e] sẽ gây ra $COMPARATOR$ $NUM|2Y$ [antagonism|e] chống lại [TARGET_COUNTRY.GetName] $TARGET$"
  NOT_PEACE_TREATY_ANTAGONISM_TRIGGER: "$PEACE_TREATY$ [peace_treaty|e] sẽ KHÔNG gây ra $COMPARATOR$ $NUM|2Y$ [antagonism|e] chống lại [TARGET_COUNTRY.GetName] $TARGET$"
  FIRST_PEACE_TREATY_ANTAGONISM_TRIGGER: "$PEACE_TREATY$ [peace_treaty|e] sẽ gây ra $COMPARATOR$ $NUM|2Y$ [antagonism|e] chống lại [TARGET_COUNTRY.GetName] chúng ta $TARGET$"
@@ -7586,13 +7586,13 @@
  THIRD_BUREAUCRACY_ENTRENCHMENT_TRIGGER: "[BUREAUCRACY.GetName] hiện có [entrenchment|e] là $COMPARATOR$ $NUM|0Y$"
  NOT_THIRD_BUREAUCRACY_ENTRENCHMENT_TRIGGER: "[BUREAUCRACY.GetName] KHÔNG có [entrenchment|e] hiện tại của $COMPARATOR$ $NUM|0Y$"
 
- HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "Có một [BUREAUCRACY_TYPE.GetName] [bureaucracy|e]"
- NOT_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "KHÔNG có [BUREAUCRACY_TYPE.GetName] [bureaucracy|e]"
- FIRST_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "Chúng tôi có một [BUREAUCRACY_TYPE.GetName] [bureaucracy|e]"
- NOT_FIRST_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "Chúng tôi KHÔNG có [BUREAUCRACY_TYPE.GetName] [bureaucracy|e]"
- THIRD_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "[COUNTRY.GetName] có một [BUREAUCRACY_TYPE.GetName] [bureaucracy|e]"
- NOT_THIRD_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "[COUNTRY.GetName] KHÔNG có [BUREAUCRACY_TYPE.GetName] [bureaucracy|e]"
-  
+ HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "Có một  [bureaucracy|e][TARGET_BUREAUCRACY_TYPE.GetName]"
+ NOT_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "KHÔNG có  [bureaucracy|e][TARGET_BUREAUCRACY_TYPE.GetName]"
+ FIRST_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "Chúng tôi có một  [bureaucracy|e][TARGET_BUREAUCRACY_TYPE.GetName]"
+ NOT_FIRST_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: "Chúng tôi KHÔNG có  [bureaucracy|e][TARGET_BUREAUCRACY_TYPE.GetName]"
+ THIRD_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: " có một  [bureaucracy|e][COUNTRY.GetName|U][TARGET_BUREAUCRACY_TYPE.GetName]"
+ NOT_THIRD_HAS_BUREAUCRACY_OF_TYPE_TRIGGER: " KHÔNG có  [bureaucracy|e][COUNTRY.GetName|U][TARGET_BUREAUCRACY_TYPE.GetName]"
+
  BUREAUCRACY_LIKED_BY_ESTATE_TYPE_TRIGGER: "Được yêu thích bởi [TARGET_ESTATE_TYPE.GetName] [estate|e]"
  NOT_BUREAUCRACY_LIKED_BY_ESTATE_TYPE_TRIGGER: "Không được [TARGET_ESTATE_TYPE.GetName] [estate|e] yêu thích"
  THIRD_BUREAUCRACY_LIKED_BY_ESTATE_TYPE_TRIGGER: "[BUREAUCRACY.GetName] [bureaucracy|e] được yêu thích bởi [TARGET_ESTATE_TYPE.GetName] [estate|e]"
@@ -7644,8 +7644,8 @@
  NOT_POLICY_POSSIBLE_FOR_COUNTRY_TRIGGER: "Điều này KHÔNG thể thực hiện được đối với [TARGET_COUNTRY.GetName]"
  THIRD_POLICY_POSSIBLE_FOR_COUNTRY_TRIGGER: "[POLICY.GetName] có thể xảy ra đối với [TARGET_COUNTRY.GetName]"
  NOT_THIRD_POLICY_POSSIBLE_FOR_COUNTRY_TRIGGER: "[POLICY.GetName] KHÔNG thể thực hiện được đối với [TARGET_COUNTRY.GetName]"
- 
- # 
+
+ #
  #
  # Custom
  is_adjacent_to_owned_or_subject_owns: "Nằm liền kề với một [owned|e] [location|e], hoặc thuộc sở hữu của một [subject|e]"
@@ -7653,27 +7653,27 @@
  start_exploration_within_naval_range: "Nó ở [actor.GetEffectiveDistanceFromCapital(THIS.GetArea.GetCapital)|0V] xa, và chúng ta có [naval_range|e] của [actor.GetNavalRange]"
  is_garrison_strong_enough_to_come_out: "[garrison|e] sẽ có cơ hội chống lại quân bao vây"
  is_historical_route_of_great_wall_tt: "Đây là tuyến đường lịch sử của Vạn Lý Trường Thành."
- 
+
  IS_NEIGHBOUR_OF_PROVINCE_DEFINITION_TRIGGER: "Là hàng xóm của [TARGET_PROVINCE_DEFINITION.GetName]"
  NOT_IS_NEIGHBOUR_OF_PROVINCE_DEFINITION_TRIGGER: "KHÔNG phải là hàng xóm của [TARGET_PROVINCE_DEFINITION.GetName]"
  THIRD_IS_NEIGHBOUR_OF_PROVINCE_DEFINITION_TRIGGER: "[PROVINCE_DEFINITION.GetName] là hàng xóm của [TARGET_PROVINCE_DEFINITION.GetName]"
  THIRD_NOT_IS_NEIGHBOUR_OF_PROVINCE_DEFINITION_TRIGGER: "[PROVINCE_DEFINITION.GetName] KHÔNG phải là hàng xóm của [TARGET_PROVINCE_DEFINITION.GetName]"
- 
+
  IS_INTERNATIONAL_ORGANIZATION_UNIQUE_TRIGGER: "Là độc nhất"
  NOT_IS_INTERNATIONAL_ORGANIZATION_UNIQUE_TRIGGER: "Điều này KHÔNG phải là duy nhất"
  THIRD_IS_INTERNATIONAL_ORGANIZATION_UNIQUE_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] là duy nhất"
  NOT_THIRD_IS_INTERNATIONAL_ORGANIZATION_UNIQUE_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] KHÔNG phải là duy nhất"
- 
+
  IS_INTERNATIONAL_ORGANIZATION_ANNULLABLE_TRIGGER: "Có thể bị hủy bỏ bởi [peace_treaty|e]"
  NOT_IS_INTERNATIONAL_ORGANIZATION_ANNULLABLE_TRIGGER: "Không thể bị hủy bỏ bởi [peace_treaty|e]"
  THIRD_IS_INTERNATIONAL_ORGANIZATION_ANNULLABLE_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] có thể bị hủy bỏ bởi [peace_treaty|e]"
  NOT_THIRD_IS_INTERNATIONAL_ORGANIZATION_ANNULLABLE_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] KHÔNG thể bị hủy bỏ bởi [peace_treaty|e]"
- 
+
  INTERNATIONAL_ORGANIZATION_CAN_OWN_LAND_TRIGGER: "Có thể sở hữu [locations|e]"
  NOT_INTERNATIONAL_ORGANIZATION_CAN_OWN_LAND_TRIGGER: "Không thể sở hữu [locations|e]"
  THIRD_INTERNATIONAL_ORGANIZATION_CAN_OWN_LAND_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] có thể sở hữu [locations|e]"
  NOT_THIRD_INTERNATIONAL_ORGANIZATION_CAN_OWN_LAND_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] KHÔNG thể sở hữu [locations|e]"
- 
+
  INTERNATIONAL_ORGANIZATION_HAS_MODIFIER_TRIGGER: "Có $MODIFIER|Y$"
  NOT_INTERNATIONAL_ORGANIZATION_HAS_MODIFIER_TRIGGER: "KHÔNG có $MODIFIER|Y$"
  FIRST_INTERNATIONAL_ORGANIZATION_HAS_MODIFIER_TRIGGER: "Chúng tôi có $MODIFIER|Y$"
@@ -7695,7 +7695,7 @@
  NOT_LOCATION_CAN_BE_ADDED_TO_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_LOCATION.GetName] KHÔNG thể được thêm vào [international_organization|e]"
  THIRD_LOCATION_CAN_BE_ADDED_TO_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_LOCATION.GetName] có thể được thêm vào [INTERNATIONAL_ORGANIZATION.GetName]"
  NOT_THIRD_LOCATION_CAN_BE_ADDED_TO_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_LOCATION.GetName] KHÔNG thể được thêm vào [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  LOCATION_CAN_BE_REMOVED_FROM_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_LOCATION.GetName] có thể được xóa khỏi [international_organization|e]"
  NOT_LOCATION_CAN_BE_REMOVED_FROM_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_LOCATION.GetName] KHÔNG thể bị xóa khỏi [international_organization|e]"
  THIRD_LOCATION_CAN_BE_REMOVED_FROM_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_LOCATION.GetName] có thể được xóa khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -7770,7 +7770,7 @@
  NOT_PARLIAMENT_TYPE_IS_LOCKED_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_PARLIAMENT_TYPE.GetName] có thể được xóa khỏi [international_organization|e]"
  THIRD_PARLIAMENT_TYPE_IS_LOCKED_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_PARLIAMENT_TYPE.GetName] KHÔNG thể bị xóa khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
  NOT_THIRD_PARLIAMENT_TYPE_IS_LOCKED_IN_INTERNATIONAL_ORGANIZATION_TRIGGER: "[TARGET_PARLIAMENT_TYPE.GetName] có thể được xóa khỏi [INTERNATIONAL_ORGANIZATION.GetName]"
- 
+
  TOTAL_LOCATIONS_OWNED_TRIGGER: "Tổng cộng có $COMPARATOR$ $NUM|V0$ [locations|e]"
  NOT_TOTAL_LOCATIONS_OWNED_TRIGGER: "KHÔNG có tổng số $COMPARATOR$ $NUM|V0$ [locations|e]"
  THIRD_TOTAL_LOCATIONS_OWNED_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] có tổng cộng $COMPARATOR$ $NUM|V0$ [locations|e]"
@@ -7848,15 +7848,15 @@
  NOT_WE_HAS_ACCEPTED_CULTURE_TRIGGER: "Chúng tôi KHÔNG có [TARGET_CULTURE.GetName] là [accepted_culture|e]"
  THIRD_HAS_ACCEPTED_CULTURE_TRIGGER: "[COUNTRY.GetName|U] có [TARGET_CULTURE.GetName] là một [accepted_culture|e]"
  NOT_THIRD_HAS_ACCEPTED_CULTURE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có [TARGET_CULTURE.GetName] là [accepted_culture|e]"
- 
- 
+
+
  HAS_TOLERATED_CULTURE_TRIGGER: "Có [TARGET_CULTURE.GetName] là [tolerated_culture|e]"
  NOT_HAS_TOLERATED_CULTURE_TRIGGER: "KHÔNG có [TARGET_CULTURE.GetName] là [tolerated_culture|e]"
  WE_HAS_TOLERATED_CULTURE_TRIGGER: "Chúng ta có [TARGET_CULTURE.GetName] là [tolerated_culture|e]"
  NOT_WE_HAS_TOLERATED_CULTURE_TRIGGER: "Chúng tôi KHÔNG có [TARGET_CULTURE.GetName] là [tolerated_culture|e]"
  THIRD_HAS_TOLERATED_CULTURE_TRIGGER: "[COUNTRY.GetName|U] có [TARGET_CULTURE.GetName] là [tolerated_culture|e]"
  NOT_THIRD_HAS_TOLERATED_CULTURE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có [TARGET_CULTURE.GetName] là [tolerated_culture|e]"
- 
+
  IS_DOMINANT_COUNTRY_OF_TRIGGER: "Là [dominant_country|e] của [TARGET_CULTURE.GetName] [culture|e]"
  NOT_IS_DOMINANT_COUNTRY_OF_TRIGGER: "KHÔNG phải là [dominant_country|e] của [TARGET_CULTURE.GetName] [culture|e]"
  WE_IS_DOMINANT_COUNTRY_OF_TRIGGER: "Chúng tôi là [dominant_country|e] của [TARGET_CULTURE.GetName] [culture|e]"
@@ -7878,7 +7878,7 @@
  THIRD_HAS_PRIMARY_OR_ACCEPTED_OR_TOLERATED_CULTURE_TRIGGER: "[COUNTRY.GetName|U] có [TARGET_CULTURE.GetName] là [primary_culture|e] hoặc [accepted_culture|e] hoặc [tolerated_culture|e]"
  NOT_THIRD_HAS_PRIMARY_OR_ACCEPTED_OR_TOLERATED_CULTURE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có [TARGET_CULTURE.GetName] là [primary_culture|e] hoặc [accepted_culture|e] hoặc [tolerated_culture|e]"
 
- 
+
  COUNTRY_HAS_SPECIAL_STATUS_TRIGGER: "[TARGET_COUNTRY.GetName|U] có trạng thái '$STATUS$'"
  NOT_COUNTRY_HAS_SPECIAL_STATUS_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG có trạng thái '$STATUS$'"
  THIRD_COUNTRY_HAS_SPECIAL_STATUS_TRIGGER: "[TARGET_COUNTRY.GetName|U] có trạng thái '$STATUS$' trong [INTERNATIONAL_ORGANIZATION.GetName]"
@@ -7930,12 +7930,12 @@
  NOT_GOODS_CATEGORY_TRIGGER: "KHÔNG PHẢI $ENUM$"
  THIRD_GOODS_CATEGORY_TRIGGER: "[GOODS.GetName] là $ENUM$"
  NOT_THIRD_GOODS_CATEGORY_TRIGGER: "[GOODS.GetName] KHÔNG phải là $ENUM$"
- 
+
  IS_FOOD_TRIGGER: "Là [food|e]"
  NOT_IS_FOOD_TRIGGER: "KHÔNG PHẢI là [food|e]"
  THIRD_IS_FOOD_TRIGGER: "[GOODS.GetName] là [food|e]"
  NOT_THIRD_IS_FOOD_TRIGGER: "[GOODS.GetName] KHÔNG phải là [food|e]"
- 
+
  HAS_ORIGIN_IN_NEW_WORLD_TRIGGER: "Có nguồn gốc từ Tân Thế giới"
  NOT_HAS_ORIGIN_IN_NEW_WORLD_TRIGGER: "Không có nguồn gốc từ Tân Thế giới"
  THIRD_HAS_ORIGIN_IN_NEW_WORLD_TRIGGER: "[GOODS.GetName] có nguồn gốc từ thế giới mới"
@@ -8007,7 +8007,7 @@
  THIRD_IS_EMBRACED_FOR_TRIGGER: "[INSTITUTION.GetName] đã được [TARGET_COUNTRY.GetName] đón nhận"
  NOT_THIRD_IS_EMBRACED_FOR_TRIGGER: "[INSTITUTION.GetName] CHƯA được [TARGET_COUNTRY.GetName] chấp nhận"
 
- # 
+ #
  # Gov types
  CARE_ABOUT_PRODUCING_HEIRS_TRIGGER: "Quan tâm đến việc sinh con nối dõi."
  NOT_CARE_ABOUT_PRODUCING_HEIRS_TRIGGER: "Không quan tâm đến việc sinh con nối dõi."
@@ -8025,8 +8025,8 @@
  NOT_IS_MAJOR_REFORM_TRIGGER: "KHÔNG phải là vấn đề chính [government_reform]"
  THIRD_IS_MAJOR_REFORM_TRIGGER: "[GOVERNMENT_REFORM.GetName] là một [government_reform] quan trọng"
  NOT_THIRD_IS_MAJOR_REFORM_TRIGGER: "[GOVERNMENT_REFORM.GetName] KHÔNG phải là chuyên ngành [government_reform]"
- 
- # 
+
+ #
  # Cabinet actions
  CABINET_ACTION_TYPE_TRIGGER: "Sử dụng $NAME$"
  NOT_CABINET_ACTION_TYPE_TRIGGER: "KHÔNG sử dụng $NAME$"
@@ -8089,7 +8089,7 @@
  NOT_IS_VISIBLE_FOR_INTERNATIONAL_ORGANIZATION_TRIGGER: "KHÔNG hiển thị với [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $WHY$"
  THIRD_IS_VISIBLE_FOR_INTERNATIONAL_ORGANIZATION_TRIGGER: "$WHAT$ có thể nhìn thấy bởi [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $WHY$"
  NOT_THIRD_IS_VISIBLE_FOR_INTERNATIONAL_ORGANIZATION_TRIGGER: "$WHAT$ KHÔNG hiển thị với [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $WHY$"
- 
+
  IS_LOCKED_FOR_INTERNATIONAL_ORGANIZATION_TRIGGER: "Đã bị khóa cho [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $WHY$"
  NOT_IS_LOCKED_FOR_INTERNATIONAL_ORGANIZATION_TRIGGER: "KHÔNG bị khóa đối với [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $WHY$"
  THIRD_IS_LOCKED_FOR_INTERNATIONAL_ORGANIZATION_TRIGGER: "$WHAT$ bị khóa đối với [TARGET_INTERNATIONAL_ORGANIZATION.GetName] $WHY$"
@@ -8124,17 +8124,17 @@
 
  NEEDS_OPINION_WITH_TRIGGER: "Cần $COMPARATOR$ $NUM|V0$ thêm ý kiến với [TARGET_COUNTRY.GetName]"
  NOT_NEEDS_OPINION_WITH_TRIGGER: "Không cần $COMPARATOR$ $NUM|V0$ thêm ý kiến với [TARGET_COUNTRY.GetName]"
- FIRST_NEEDS_OPINION_WITH_TRIGGER: "Chúng ta cần thêm ý kiến từ $COMPARATOR$ $NUM|V0$"
+ FIRST_NEEDS_OPINION_WITH_TRIGGER: "Chúng ta cần thêm ý kiến từ $COMPARATOR$ $NUM|V0$[TARGET_COUNTRY.GetName]"
  NOT_FIRST_NEEDS_OPINION_WITH_TRIGGER: "Chúng ta KHÔNG cần thêm ý kiến $COMPARATOR$ $NUM|V0$ với [TARGET_COUNTRY.GetName]"
  THIRD_NEEDS_OPINION_WITH_TRIGGER: "[COUNTRY.GetName|U] cần $COMPARATOR$ $NUM|V0$ thêm ý kiến với [TARGET_COUNTRY.GetName]"
  NOT_THIRD_NEEDS_OPINION_WITH_TRIGGER: "[COUNTRY.GetName|U] KHÔNG cần $COMPARATOR$ $NUM|V0$ thêm ý kiến với [TARGET_COUNTRY.GetName]"
 
- GREAT_POWER_SCORE_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ $great_power_score$ $current_value_0Y$"
- NOT_GREAT_POWER_SCORE_TRIGGER: "Không có $COMPARATOR$ $NUM|V0$ $great_power_score$ $current_value_0Y$"
- FIRST_GREAT_POWER_SCORE_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ $great_power_score$ $current_value_0Y$"
- NOT_FIRST_GREAT_POWER_SCORE_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ $great_power_score$ $current_value_0Y$"
- THIRD_GREAT_POWER_SCORE_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ $great_power_score$ $current_value_0Y$"
- NOT_THIRD_GREAT_POWER_SCORE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ $great_power_score$ $current_value_0Y$"
+ GREAT_POWER_SCORE_TRIGGER: "Có $COMPARATOR$ $NUM|V0$ $great_power_score$ "
+ NOT_GREAT_POWER_SCORE_TRIGGER: "Không có $COMPARATOR$ $NUM|V0$ $great_power_score$ "
+ FIRST_GREAT_POWER_SCORE_TRIGGER: "Chúng ta có $COMPARATOR$ $NUM|V0$ $great_power_score$ "
+ NOT_FIRST_GREAT_POWER_SCORE_TRIGGER: "Chúng tôi KHÔNG có $COMPARATOR$ $NUM|V0$ $great_power_score$ "
+ THIRD_GREAT_POWER_SCORE_TRIGGER: "[COUNTRY.GetName|U] có $COMPARATOR$ $NUM|V0$ $great_power_score$ "
+ NOT_THIRD_GREAT_POWER_SCORE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG có $COMPARATOR$ $NUM|V0$ $great_power_score$ "
 
  great_power_ranking_TRIGGER: "Liệu $COMPARATOR$ $NUM|V0O$ có nằm trong danh sách các cường quốc không?"
  NOT_great_power_ranking_TRIGGER: "KHÔNG $COMPARATOR$ $NUM|V0O$ trong danh sách các cường quốc"
@@ -8228,12 +8228,12 @@
  THIRD_ONLY_ALLOWED_OVERLORD_PRIMARY_CULTURE_TRIGGER: "[SUBJECT_TYPE.GetName] chỉ cho phép sử dụng [overlord|e] của [primary_culture|e]"
  NOT_THIRD_ONLY_ALLOWED_OVERLORD_PRIMARY_CULTURE_TRIGGER: "[SUBJECT_TYPE.GetName] KHÔNG chỉ cho phép sử dụng [overlord|e] của [primary_culture|e]"
 
- NONE_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[subject_type|e] chỉ cho phép sử dụng văn hóa [overlord|e] hoặc #Y Kindred#! của [overlord|e]"
- NOT_NONE_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[subject_type|e] KHÔNG chỉ cho phép sử dụng văn hóa [overlord|e] hoặc #Y Kindred#! của [overlord|e]"
+ NONE_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[subject_type|e] chỉ cho phép sử dụng văn hóa  hoặc #Y Kindred#! của [overlord|e][primary_culture|e]"
+ NOT_NONE_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[subject_type|e] KHÔNG chỉ cho phép sử dụng văn hóa  hoặc #Y Kindred#! của [overlord|e][primary_culture|e]"
  ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "Chỉ cho phép sử dụng [primary_culture|e] hoặc văn hóa #Y Kindred#! của [overlord|e]"
  NOT_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "KHÔNG chỉ cho phép sử dụng [primary_culture|e] hoặc văn hóa #Y Kindred#! của [overlord|e]"
- THIRD_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[SUBJECT_TYPE.GetName] chỉ cho phép sử dụng văn hóa [overlord|e] hoặc #Y Kindred#! của [overlord|e]"
- NOT_THIRD_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[SUBJECT_TYPE.GetName] KHÔNG chỉ cho phép sử dụng văn hóa [overlord|e] hoặc #Y Kindred#! của [overlord|e]"
+ THIRD_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[SUBJECT_TYPE.GetName] chỉ cho phép sử dụng văn hóa  hoặc #Y Kindred#! của [overlord|e][primary_culture|e]"
+ NOT_THIRD_ONLY_ALLOWED_OVERLORD_PRIMARY_OR_KINDRED_CULTURE_TRIGGER: "[SUBJECT_TYPE.GetName] KHÔNG chỉ cho phép sử dụng văn hóa  hoặc #Y Kindred#! của [overlord|e][primary_culture|e]"
 
  NONE_GIVES_FLEET_BASING_RIGHTS_TRIGGER: "[subject_type|e] cho [fleet_basing_rights|e]"
  NOT_NONE_GIVES_FLEET_BASING_RIGHTS_TRIGGER: "[subject_type|e] KHÔNG cung cấp [fleet_basing_rights|e]"
@@ -8302,8 +8302,8 @@
  NOT_OPINION_DIFFERENCE_BETWEEN_TRIGGER: "[opinion|e] sự khác biệt giữa $FIRST$ và $SECOND$ KHÔNG phải là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$"
  FIRST_OPINION_DIFFERENCE_BETWEEN_TRIGGER: "Chênh lệch [opinion|e] giữa $FIRST$ và $SECOND$ của chúng tôi là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$"
  NOT_FIRST_OPINION_DIFFERENCE_BETWEEN_TRIGGER: "Sự khác biệt [opinion|e] giữa $FIRST$ và $SECOND$ của chúng tôi KHÔNG phải là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$"
- THIRD_OPINION_DIFFERENCE_BETWEEN_TRIGGER: "[COUNTRY.GetName] sự khác biệt giữa $FIRST$ và $SECOND$ là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$"
- NOT_THIRD_OPINION_DIFFERENCE_BETWEEN_TRIGGER: "[COUNTRY.GetName] sự khác biệt giữa $FIRST$ và $SECOND$ KHÔNG phải là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$"
+ THIRD_OPINION_DIFFERENCE_BETWEEN_TRIGGER: " sự khác biệt giữa $FIRST$ và $SECOND$ là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$[COUNTRY.GetName|U][opinion|e]"
+ NOT_THIRD_OPINION_DIFFERENCE_BETWEEN_TRIGGER: " sự khác biệt giữa $FIRST$ và $SECOND$ KHÔNG phải là $COMPARATOR$ $NUM|Y0$ $current_value_Y0$[COUNTRY.GetName|U][opinion|e]"
 
  USED_FORT_LIMIT_PERCENTAGE_TRIGGER: "Sử dụng $COMPARATOR$ $NUM|V%2$ [fort_limit|e]"
  NOT_USED_FORT_LIMIT_PERCENTAGE_TRIGGER: "KHÔNG sử dụng $COMPARATOR$ $NUM|V%2$ [fort_limit|e]"
@@ -8376,7 +8376,7 @@
  NOT_THIRD_OVERLORD_CAN_DESTROY_MARKETS_TRIGGER: "[SUBJECT_TYPE.GetName] KHÔNG cho phép [overlord|e] phá hủy [markets|e]"
 
  # International Organization
- 
+
  INTERNATIONAL_ORGANIZATION_HAS_POLICY_TRIGGER: "Đã ban hành [TARGET_POLICY.GetName]"
  NOT_INTERNATIONAL_ORGANIZATION_HAS_POLICY_TRIGGER: "Chưa ban hành [TARGET_POLICY.GetName]"
  THIRD_INTERNATIONAL_ORGANIZATION_HAS_POLICY_TRIGGER: "[INTERNATIONAL_ORGANIZATION.GetName] đã ban hành [TARGET_POLICY.GetName]"
@@ -8659,7 +8659,7 @@
  NOT_FIRST_CAN_BECOME_SUBJECT_OF_TRIGGER: "Chúng ta KHÔNG thể trở thành một $SUBJECT_TYPE$ của [TARGET_COUNTRY.GetName]"
  THIRD_CAN_BECOME_SUBJECT_OF_TRIGGER: "[COUNTRY.GetName|U] có thể trở thành một $SUBJECT_TYPE$ của [TARGET_COUNTRY.GetName]"
  NOT_THIRD_CAN_BECOME_SUBJECT_OF_TRIGGER: "[COUNTRY.GetName|U] KHÔNG thể trở thành một $SUBJECT_TYPE$ của [TARGET_COUNTRY.GetName]"
- 
+
  NONE_WILL_RUN_OUT_OF_FOOD_TRIGGER: "[market|e] dự kiến sẽ hết thức ăn"
  NOT_NONE_WILL_RUN_OUT_OF_FOOD_TRIGGER: "[market|e] KHÔNG dự kiến sẽ hết thức ăn"
  WILL_RUN_OUT_OF_FOOD_TRIGGER: "Dự kiến sẽ cạn kiệt lương thực."
@@ -8680,7 +8680,7 @@
  NOT_FIRST_IS_CREATING_CB_OF_TYPE_TRIGGER: "Chúng tôi KHÔNG tạo ra một $CASUS_BELLI$ [casus_belli|e] chống lại [TARGET_COUNTRY.GetName]"
  THIRD_IS_CREATING_CB_OF_TYPE_TRIGGER: "[COUNTRY.GetName|U] đang tạo ra một $CASUS_BELLI$ [casus_belli|e] chống lại [TARGET_COUNTRY.GetName]"
  NOT_THIRD_IS_CREATING_CB_OF_TYPE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG tạo ra $CASUS_BELLI$ [casus_belli|e] chống lại [TARGET_COUNTRY.GetName]"
- 
+
  CB_CREATION_PROGRESS_AGAINST_TRIGGER: "[casus_belli|e] chống lại [TARGET_COUNTRY.GetName] đã tiến triển $COMPARATOR$ $NUM|V2%$ $current_value_Vpercent2$"
  NOT_CB_CREATION_PROGRESS_AGAINST_TRIGGER: "[casus_belli|e] chống lại [TARGET_COUNTRY.GetName] CHƯA có tiến triển $COMPARATOR$ $NUM|V2%$ $current_value_Vpercent2$"
  FIRST_CB_CREATION_PROGRESS_AGAINST_TRIGGER: "Cuộc đối đầu giữa [casus_belli|e] và [TARGET_COUNTRY.GetName] của chúng ta đã tiến triển $COMPARATOR$ $NUM|V2%$ $current_value_Vpercent2$"
@@ -8694,7 +8694,7 @@
  NOT_FIRST_COUNTRY_INTERACTION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đề nghị của chúng tôi về $COUNTRY_INTERACTION$ $current_value_2Y$"
  THIRD_COUNTRY_INTERACTION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] chấp nhận lời đề nghị của $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [COUNTRY.GetName] $COUNTRY_INTERACTION$ $current_value_2Y$"
  NOT_THIRD_COUNTRY_INTERACTION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [COUNTRY.GetName] về $COUNTRY_INTERACTION$ $current_value_2Y$"
- 
+
  REVERSE_COUNTRY_INTERACTION_ACCEPTANCE_TRIGGER: "Đã chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [TARGET_COUNTRY.GetName] $COUNTRY_INTERACTION$ $current_value_2Y$"
  NOT_REVERSE_COUNTRY_INTERACTION_ACCEPTANCE_TRIGGER: "KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [TARGET_COUNTRY.GetName] $COUNTRY_INTERACTION$ $current_value_2Y$"
  FIRST_REVERSE_COUNTRY_INTERACTION_ACCEPTANCE_TRIGGER: "Chúng tôi chấp nhận $COMPARATOR$ $NUM|V2$ đối với đề nghị của [TARGET_COUNTRY.GetName] $COUNTRY_INTERACTION$ $current_value_2Y$"
@@ -8708,21 +8708,21 @@
  NOT_FIRST_OFFER_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đề nghị của chúng tôi về $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  THIRD_OFFER_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] chấp nhận lời đề nghị của $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_THIRD_OFFER_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [COUNTRY.GetName] về $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
- 
+
  REVERSE_OFFER_RELATION_ACCEPTANCE_TRIGGER: "Đã chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_REVERSE_OFFER_RELATION_ACCEPTANCE_TRIGGER: "KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  FIRST_REVERSE_OFFER_RELATION_ACCEPTANCE_TRIGGER: "Chúng tôi chấp nhận $COMPARATOR$ $NUM|V2$ đối với đề nghị của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_FIRST_REVERSE_OFFER_RELATION_ACCEPTANCE_TRIGGER: "Chúng tôi KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với đề nghị của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  THIRD_REVERSE_OFFER_RELATION_ACCEPTANCE_TRIGGER: "[COUNTRY.GetName|U] chấp nhận lời đề nghị của $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_THIRD_REVERSE_OFFER_RELATION_ACCEPTANCE_TRIGGER: "[COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với lời đề nghị của [TARGET_COUNTRY.GetName] về $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
- 
+
  REQUEST_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] có sự chấp nhận của $COMPARATOR$ $NUM|V2$ cho $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ cho $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  FIRST_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] đã chấp thuận $COMPARATOR$ $NUM|V2$ yêu cầu của chúng tôi về $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_FIRST_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ yêu cầu của chúng tôi về $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  THIRD_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] chấp nhận yêu cầu của $COMPARATOR$ $NUM|V2$ đối với yêu cầu của [COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_THIRD_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "[TARGET_COUNTRY.GetName|U] KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với yêu cầu của [COUNTRY.GetName] về $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
- 
+
  REVERSE_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "Đã chấp nhận yêu cầu của $COMPARATOR$ $NUM|V2$ đối với yêu cầu của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  NOT_REVERSE_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "KHÔNG chấp nhận $COMPARATOR$ $NUM|V2$ đối với yêu cầu của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
  FIRST_REVERSE_REQUEST_RELATION_ACCEPTANCE_TRIGGER: "Chúng tôi chấp nhận yêu cầu của $COMPARATOR$ $NUM|V2$ đối với yêu cầu của [TARGET_COUNTRY.GetName] $SCRIPTED_RELATION_TYPE$ $current_value_2Y$"
@@ -8757,7 +8757,7 @@
  NOT_PROVINCE_REBEL_PROGRESS_TRIGGER: "KHÔNG có tiến độ $COMPARATOR$ $NUM|V2$ [rebel|e]"
  THIRD_PROVINCE_REBEL_PROGRESS_TRIGGER: "[PROVINCE.GetName] đã $COMPARATOR$ $NUM|V2$ [rebel|e] tiến triển"
  NOT_THIRD_PROVINCE_REBEL_PROGRESS_TRIGGER: "[PROVINCE.GetName] KHÔNG có $COMPARATOR$ $NUM|V2$ [rebel|e] tiến độ"
- 
+
  country_owner_equal: "Chủ sở hữu là [TARGET_COUNTRY.GetName]"
  NOT_country_owner_equal: "Chủ sở hữu KHÔNG phải là [TARGET_COUNTRY.GetName]"
 
@@ -8775,7 +8775,7 @@
  gfx_culture_applicable: "Kiểm tra xem văn hóa đồ họa có được áp dụng hay không."
  gfx_culture_applicable_desc: "Kiểm tra xem văn hóa đồ họa có áp dụng cho đối tượng phạm vi bằng cách sử dụng văn hóa và tôn giáo/or hay không."
  gfx_culture_applicable_tt: "Kiểm tra xem văn hóa đồ họa có áp dụng cho đối tượng phạm vi bằng cách sử dụng văn hóa và tôn giáo/or hay không."
- 
+
  current_age_at_least_1_tt: "Hiện tại [age|e] ít nhất là [ShowAgeName('age_1_traditions')] hoặc muộn hơn"
  current_age_at_least_2_tt: "Hiện tại [age|e] ít nhất là [ShowAgeName('age_2_renaissance')] hoặc muộn hơn"
  current_age_at_least_3_tt: "Hiện tại [age|e] ít nhất là [ShowAgeName('age_3_discovery')] hoặc muộn hơn"
@@ -8803,7 +8803,7 @@
  NOT_FIRST_NUM_OF_COMMON_RIVALS_AND_ENEMIES_TRIGGER: "Điểm chung của chúng ta [rivals|e] và [enemies|e] với [TARGET_COUNTRY.GetName] KHÔNG phải là $COMPARATOR$ $NUM|V0$"
  THIRD_NUM_OF_COMMON_RIVALS_AND_ENEMIES_TRIGGER: "[COUNTRY.GetName|U] phổ biến [rivals|e] và [enemies|e] với [TARGET_COUNTRY.GetName] là $COMPARATOR$ $NUM|V0$"
  NOT_THIRD_NUM_OF_COMMON_RIVALS_AND_ENEMIES_TRIGGER: "[COUNTRY.GetName|U] phổ biến [rivals|e] và [enemies|e] với [TARGET_COUNTRY.GetName] KHÔNG phải là $COMPARATOR$ $NUM|V0$"
- 
+
  THIS_TRUST_OF_PREV_TRIGGER: "[trust|E] của [TARGET_COUNTRY.GetName] là $COMPARATOR$ $NUM|V00$"
  NOT_THIS_TRUST_OF_PREV_TRIGGER: "[trust|E] của [TARGET_COUNTRY.GetName] KHÔNG phải là $COMPARATOR$ $NUM|V00$"
  FIRST_THIS_TRUST_OF_PREV_TRIGGER: "Của chúng tôi [trust|E] trong số [TARGET_COUNTRY.GetName] là $COMPARATOR$ $NUM|V00$"

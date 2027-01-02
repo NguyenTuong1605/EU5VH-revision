@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_pap.1.title: "Tái tổ chức Tòa án Dị giáo"
  flavor_pap.1.entry: "$flavor_pap.1.title$"
  flavor_pap.1.desc: "Theo sáng kiến của [future_paul_iv_scope.GetName] từ [ShowLocationName('naples')], [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã tổ chức lại Tòa án Dị giáo La Mã theo mô hình Tây Ban Nha. Cùng với Dòng Tên, một thời kỳ khủng bố được áp đặt lên người dân. Tuy nhiên, các phương pháp tàn bạo này lại hiệu quả và dẫn đến việc xóa sổ hoàn toàn phong trào [ShowReligionAdjective('lutheran')] ở Bán đảo Ý."
@@ -125,7 +125,7 @@
  flavor_pap.20.b: "Amen."
  STATIC_MODIFIER_NAME_kingdom_of_god_slot_modifier: "$kingdom_of_god_reform$"
  STATIC_MODIFIER_DESC_kingdom_of_god_slot_modifier: "Sức mạnh tôn giáo của $kingdom_of_god_reform$ có thể buộc ngay cả những bánh răng rỉ sét của bộ máy quan liêu cũng phải quỳ gối trước nó."
- 
+
  flavor_pap.21.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] Bị buộc tội làm cha của các con"
  flavor_pap.21.entry: "Giáo hoàng bị cáo buộc có con."
  flavor_pap.21.desc: "Tin đồn đang lan truyền khắp nơi rằng [GetCountry('PAP').GetGovernment.GetRulerTitle], dù đã thụ phong linh mục, vẫn bí mật có con. Một số người cho rằng những cáo buộc này là một âm mưu ác ý nhằm làm suy yếu quyền lực của [GetUniqueInternationalOrganization('catholic_church').GetName], trong khi những người khác lại khẳng định tin đồn có cơ sở, với những lời đồn thổi về tên cụ thể và bằng chứng. Các Hồng y và những người còn lại của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang phân vân không biết nên điều tra những cáo buộc này hay lặng lẽ bác bỏ để bảo vệ danh tiếng của chúng ta."
@@ -134,108 +134,108 @@
  STATIC_MODIFIER_NAME_sinner_pope: "Danh tiếng bị hoen ố"
  STATIC_MODIFIER_NAME_sinner_pope_severe: "Giáo hoàng tội lỗi"
  flavor_pap.21.historical_info: "Trong suốt nhiều thế kỷ, đã có một số lời đồn đại về việc một số giáo hoàng có con, ngay cả sau khi đã thụ phong linh mục. Giáo hoàng Julius II, Paul III, Alexander VI và Gregory XIII đều phải đối mặt với những cáo buộc như vậy, trong đó một số người, như Alexander VI, đã công khai thừa nhận con cái của mình. Những trường hợp này đã gây ra các vụ bê bối, thách thức uy tín đạo đức của chức vụ Giáo hoàng."
- 
+
  flavor_pap.22.title: "Vụ cháy cung điện Lateran"
  flavor_pap.22.entry: "$flavor_pap.22.title$"
  flavor_pap.22.desc: "Thảm họa đã ập đến Cung điện Lateran cổ kính ở [ShowLocationName('rome')]. Nơi từng là kinh đô của các Giáo hoàng này đã là trung tâm quyền lực [ROOT.GetCountry.GetAdjective] trong gần một nghìn năm, lưu giữ những hiện vật vô giá, thánh tích và những ghi chép không thể thay thế ghi lại lịch sử của [GetUniqueInternationalOrganization('catholic_church').GetName]. Khi ngọn lửa lan rộng, các cột trụ nứt nẻ, và những tấm thảm có tuổi đời hàng thế kỷ bị thiêu rụi thành tro bụi. [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], lính canh và người hầu vội vã dập lửa, nhưng nếu không hành động nhanh chóng, toàn bộ cung điện có thể bị thiêu rụi."
  flavor_pap.22.a: "Hãy huy động mọi nguồn lực để cứu vãn những gì chúng ta có thể!"
  flavor_pap.22.b: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
  flavor_pap.22.b.entry: "$common_string_nothing_we_can_do_about_it$"
- flavor_pap.22.historical_info: "Vào năm 1361, một trận hỏa hoạn kinh hoàng đã thiêu rụi Cung điện Lateran. Cung điện cổ kính này, từng là trung tâm quyền lực tối cao của Giáo hoàng, đã gần như bị phá hủy hoàn toàn, chỉ còn lại nhà nguyện Sancta Sanctorum — nơi lưu giữ một số thánh tích thiêng liêng nhất của Giáo hội — sống sót sau ngọn lửa."
- 
+ flavor_pap.22.historical_info: "Vào năm 1361, một trận hỏa hoạn kinh hoàng đã thiêu rụi Cung điện Lateran. Cung điện cổ kính này, từng là trung tâm quyền lực tối cao của Giáo hoàng, đã gần như bị phá hủy hoàn toàn, chỉ còn lại nhà nguyện Sancta Sanctorum — nơi lưu giữ một số thánh tích thiêng liêng nhất của Giáo hội — sống sót sau ngọn lửa.#italic#!"
+
  flavor_pap.23.title: "[pap_fontana.GetNameWithNoTooltip]"
  flavor_pap.23.entry: "Domenico Fontana"
  flavor_pap.23.desc: "[pap_fontana.GetName], một kiến trúc sư nổi tiếng và tài năng, đã được biết đến rộng rãi nhờ các công trình của ông cho các hồng y của chúng ta. Kỹ năng của ông trong thiết kế quy mô lớn và tái cấu trúc đô thị đã biến đổi một phần của [ShowLocationName('rome')]. Tài năng của [pap_fontana.GetLastNameWithNoTooltip] có thể vô cùng quý giá đối với chúng ta khi chúng ta theo đuổi tầm nhìn về một [ShowLocationNameWithNoTooltip('rome')] được tái cấu trúc và huy hoàng. Có lẽ sẽ là một quyết định sáng suốt nếu chính thức bổ nhiệm ông làm kiến trúc sư của Giáo hoàng, giao phó cho ông nhiệm vụ hiện thực hóa những tham vọng kiến trúc của chúng ta."
  flavor_pap.23.a: "Hãy thuê anh ấy!"
  flavor_pap.23.b: "Hãy để anh ấy làm việc với đội Cardinals của chúng ta."
  flavor_pap.23.historical_info: "Domenico Fontana là một kiến trúc sư người Ý có tầm ảnh hưởng lớn, các công trình của ông đã định hình diện mạo của Rome. Ông trở thành kiến trúc sư được Giáo hoàng Sixtus V ưa chuộng, dẫn dắt nhiều dự án quy hoạch đô thị lớn ở Rome. Những thành tựu của Fontana bao gồm việc di dời cột đá Obelisk của Vatican đến Quảng trường Thánh Peter và thiết kế việc cải tạo Cung điện Lateran."
- 
+
  flavor_pap.24.title: "Tái thiết Cung điện Lateran"
  flavor_pap.24.entry: "$flavor_pap.24.title$"
  flavor_pap.24.desc: "Cung điện Lateran, từng là nơi ở nguy nga của các giáo hoàng và là biểu tượng quyền lực của Giáo hội, hiện nay phần lớn chỉ còn là đống đổ nát sau những trận hỏa hoạn lớn vào thế kỷ 14. Nhiều người tin rằng đã đến lúc khôi phục lại cung điện cổ kính này về vẻ huy hoàng trước đây, vì tầm quan trọng lịch sử và tâm linh của nó là không thể phủ nhận. Với kiến trúc sư nổi tiếng của chúng tôi [fontana.GetName] tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], chúng tôi có chuyên môn để đảm nhận dự án đồ sộ này."
  flavor_pap.24.a: "Xây dựng lại cung điện."
  flavor_pap.24.b: "Thay vào đó, hãy cải thiện cơ sở hạ tầng rộng hơn của [ShowLocationNameWithNoTooltip('rome')]."
  flavor_pap.24.historical_info: "Vào cuối thế kỷ 16, Giáo hoàng Sixtus V đã ủy nhiệm kiến trúc sư nổi tiếng Domenico Fontana xây dựng lại Cung điện Lateran, vốn đã bị xuống cấp sau nhiều thế kỷ bị hỏa hoạn và bỏ hoang. Fontana đã biến đổi công trình cổ kính này, hiện đại hóa nó và bổ sung thêm các dãy nhà, sân trong và đại sảnh mới để khôi phục lại vị thế nổi bật của nó như một biểu tượng quyền lực của Giáo hoàng."
- 
+
  flavor_pap.25.title: "Tăng cường [ShowBuildingTypeNameWithNoTooltip('castel_sant_angelo')]"
  flavor_pap.25.entry: "Củng cố pháo đài Castel Sant'Angelo"
  flavor_pap.25.desc: "Lăng mộ Hadrian, ngày nay được biết đến nhiều hơn với tên gọi [ShowBuildingTypeName('castel_sant_angelo')], đã dần được những người tiền nhiệm của chúng ta biến đổi thành một pháo đài kiên cố, tạo thành một tuyến phòng thủ quan trọng cho [ShowLocationName('rome')]. Với bản chất hỗn loạn của thời đại chúng ta, nhiều cố vấn hiện đang thúc giục chúng ta hoàn tất việc biến đổi nó thành một lâu đài hùng mạnh, một lâu đài có khả năng bảo vệ [ShowLocationNameWithNoTooltip('rome')] trước bất kỳ mối đe dọa nào."
  flavor_pap.25.a: "Biến nó thành một pháo đài kiên cố."
  flavor_pap.25.b: "Hệ thống phòng thủ hiện tại của nó là đủ."
  flavor_pap.25.historical_info: "Đến thế kỷ 16, Castel Sant'Angelo đã trở thành một pháo đài hoàn chỉnh, với các đường hầm ngầm nối liền nó với Vatican. Castel Sant'Angelo nổi tiếng vì đã bảo vệ Giáo hoàng Clement VII trong cuộc cướp phá Rome năm 1527, khi ông và tùy tùng tìm nơi trú ẩn tại đây để tránh quân xâm lược của Charles V."
- 
+
  flavor_pap.26.title: "Nơi ở mùa hè của Giáo hoàng"
  flavor_pap.26.entry: "$flavor_pap.26.title$"
  flavor_pap.26.desc: "[GetCountry('PAP').GetGovernment.GetRulerTitle] đã bày tỏ sự quan tâm đến việc xây dựng một dinh thự mùa hè tránh xa những con phố nhộn nhịp, đông đúc của trung tâm [ShowLocationName('rome')]. Đồi Quirinal, một trong Bảy Ngọn Đồi nổi tiếng của [ShowLocationNameWithNoTooltip('rome')], được xem là một địa điểm lý tưởng, mang đến một nơi nghỉ dưỡng yên tĩnh với những làn gió mát và tầm nhìn toàn cảnh. Nếu chúng ta tiến hành, kiến trúc sư nổi tiếng [fontana.GetName] có thể giám sát việc thiết kế và xây dựng cung điện."
  flavor_pap.26.a: "Xây dựng khu nhà nghỉ mùa hè trên đồi Quirinal."
  flavor_pap.26.b: "Đây không phải là thời điểm thích hợp cho những dự án xa hoa."
  flavor_pap.26.historical_info: "Cung điện Quirinal được xây dựng vào năm 1583 theo lệnh của Giáo hoàng Gregory XIII để làm nơi nghỉ hè cho Giáo hoàng. Được thiết kế với sự đóng góp của các kiến trúc sư nổi tiếng, trong đó có Domenico Fontana, cung điện này là nơi trú ẩn lý tưởng khỏi cái nóng và sự đông đúc của trung tâm Rome. Khi Vương quốc Ý mới thành lập sáp nhập phần lớn lãnh thổ còn lại của Giáo hoàng, cung điện Quirinal trở thành nơi ở của các vị vua Ý."
- 
+
  flavor_pap.27.title: "[pap_danti.GetNameWithNoTooltip]"
  flavor_pap.27.entry: "Ignazio Danti"
  flavor_pap.27.desc: "Nhà học giả và nhà toán học uyên bác [pap_danti.GetName] đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng tôi với những công trình ấn tượng của ông trong lĩnh vực thiên văn học, bản đồ học và chế tạo dụng cụ. [pap_danti.GetLastNameWithNoTooltip] nổi tiếng với việc tạo ra các bản đồ chính xác, biểu đồ thiên văn và đồng hồ mặt trời, và chuyên môn của ông đã chứng tỏ giá trị đối với các dự án kiến trúc của Giáo hội. Là một học giả tận tâm với việc thúc đẩy tri thức, [pap_danti.GetLastNameWithNoTooltip] có thể hỗ trợ chúng tôi rất nhiều bằng cách đóng góp kỹ năng của mình cho những tham vọng của chúng tôi."
- flavor_pap.27.a: "Hãy bổ nhiệm anh ấy làm nhà lập bản đồ [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta!"
+ flavor_pap.27.a: "Hãy bổ nhiệm anh ấy làm nhà lập bản đồ [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta![pap_danti.GetHimHer]"
  flavor_pap.27.a.entry: "Hãy bổ nhiệm ông ấy làm người lập bản đồ cho tòa án của chúng ta!"
  flavor_pap.27.b: "Hãy bổ nhiệm ông ấy và tiếp tục cấp kinh phí cho nghiên cứu của ông."
  flavor_pap.27.c: "Tài năng của anh ấy rất đáng ngưỡng mộ, nhưng hiện tại chúng ta không đủ khả năng chi trả cho anh ấy."
  flavor_pap.27.historical_info: "Ignazio Danti là một nhà thiên văn học, toán học và bản đồ học tài ba, người đã tạo ra những bản đồ chính xác và các dụng cụ thiên văn cho triều đình Giáo hoàng. Danti đóng vai trò quan trọng trong việc đề xuất một loạt cải cách mà cuối cùng dẫn đến sự ra đời của Lịch Gregorian."
- 
+
  flavor_pap.28.title: "Những sai sót của Lịch Julian"
  flavor_pap.28.entry: "$flavor_pap.28.title$"
- flavor_pap.28.desc: "Trong nhiều thế kỷ, Lịch Julian đã là tiêu chuẩn trên toàn thế giới. Tuy nhiên, ngày càng rõ ràng rằng những sai sót của nó trong việc tính toán năm và dự đoán các ngày quan trọng, như Lễ Phục Sinh, đã gây ra mối lo ngại ngày càng tăng. Sự lệch lạc của lịch với năm mặt trời đã dẫn đến sự thay đổi đáng kể, thách thức cả truyền thống và các vấn đề thực tiễn của chúng ta. Nhiều cố vấn hiện đang kêu gọi một cuộc họp của các học giả, nhà toán học và nhà thiên văn học vĩ đại nhất của chúng ta để tìm ra giải pháp có thể sửa chữa những sai sót lâu dài này."
+ flavor_pap.28.desc: "Trong nhiều thế kỷ, Lịch Julian đã là tiêu chuẩn trên toàn thế giới. Tuy nhiên, ngày càng rõ ràng rằng những sai sót của nó trong việc tính toán năm và dự đoán các ngày quan trọng, như Lễ Phục Sinh, đã gây ra mối lo ngại ngày càng tăng. Sự lệch lạc của lịch với năm mặt trời đã dẫn đến sự thay đổi đáng kể, thách thức cả truyền thống và các vấn đề thực tiễn của chúng ta. Nhiều cố vấn hiện đang kêu gọi một cuộc họp của các học giả, nhà toán học và nhà thiên văn học vĩ đại nhất của chúng ta để tìm ra giải pháp có thể sửa chữa những sai sót lâu dài này.[ShowReligionGroupAdjective('christian')]"
  flavor_pap.28.a: "Hãy triệu tập những bộ óc xuất chúng nhất để cải cách lịch."
  flavor_pap.28.a.tt: "Những bộ óc xuất chúng nhất của chúng ta sẽ bắt đầu làm việc để tạo ra lịch mới."
  flavor_pap.28.b: "Công việc quy mô lớn này sẽ tốn quá nhiều chi phí."
  flavor_pap.28.historical_info: "Lịch Julian, do Julius Caesar giới thiệu, được thiết kế để điều chỉnh lịch La Mã phù hợp với năm mặt trời. Tuy nhiên, nó có một nhược điểm đáng kể: nó ước tính quá cao độ dài của năm. Qua nhiều thế kỷ, sai sót nhỏ này tích lũy dần, khiến lịch lệch khỏi năm mặt trời thực tế, và sự sai lệch này ảnh hưởng đến thời điểm diễn ra các sự kiện quan trọng, đặc biệt là lễ Phục Sinh, vốn theo truyền thống gắn liền với điểm xuân phân."
- 
+
  flavor_pap.29.title: "Inter Gravissimas — Lịch Mới"
  flavor_pap.29.entry: "$flavor_pap.29.title$"
  flavor_pap.29.desc: "Sau nhiều nỗ lực và sự hợp tác giữa những bộ óc vĩ đại nhất của [GetUniqueInternationalOrganization('catholic_church').GetName], chúng ta đã đạt được một bước đột phá trong cải cách lịch. [target_ruler.GetName] đã ban hành sắc lệnh giáo hoàng #italic Inter Gravissimas#!, công bố việc tạo ra một lịch mới để thay thế hệ thống Julian đầy khiếm khuyết. Lịch mới này điều chỉnh sự sai lệch theo mùa và dự đoán chính xác các ngày như Lễ Phục Sinh. Nó sẽ được áp dụng ngay lập tức, điều chỉnh lại các lễ kỷ niệm thiêng liêng và cuộc sống hàng ngày của chúng ta phù hợp với năm mặt trời tự nhiên."
  flavor_pap.29.a: "Một thành công vang dội!"
  flavor_pap.29.historical_info: "Năm 1582, Giáo hoàng Gregory XIII đã giới thiệu Lịch Gregorian, giải quyết được những vấn đề do Lịch Julian gây ra. Lịch này loại bỏ tất cả những ngày thừa tích lũy qua nhiều thế kỷ và áp dụng hệ thống năm nhuận chính xác hơn, ngăn ngừa lỗi này tái diễn."
- 
+
  flavor_pap.30.title: "Hiến chế Thánh thánh Matris Ecclesiæ"
  flavor_pap.30.entry: "$flavor_pap.30.title$"
  flavor_pap.30.desc: "Trong những năm gần đây, nhiều người trong [GetUniqueInternationalOrganization('catholic_church').GetName] đã bày tỏ lo ngại về các vấn đề kỷ luật, giáo dục và tính liêm chính của giáo sĩ. Ngày càng có nhiều lời kêu gọi soạn thảo một văn bản toàn diện để giải quyết những vấn đề lâu dài này. Sắc lệnh như vậy sẽ thực thi các tiêu chuẩn nghiêm ngặt hơn đối với hành vi của giáo sĩ, cải thiện việc giáo dục các linh mục và đảm bảo kỷ luật ở tất cả các cấp bậc trong Giáo hội."
  flavor_pap.30.a: "Hãy ủng hộ việc soạn thảo văn bản này."
  flavor_pap.30.b: "Giáo hội đang phát triển tốt như hiện tại; không cần thiết phải thay đổi gì cả."
  flavor_pap.30.historical_info: "#italic Hiến pháp Sanctæ Matris Ecclesiæ#!, còn được gọi là Hiến pháp Egidian, là một bộ luật được Hồng y Albornoz ban hành vào năm 1357. Những luật này tạo thành hiến pháp lịch sử đầu tiên của Quốc gia Giáo hoàng, và được thiết kế để tập trung hóa và cải cách việc quản lý của Quốc gia Giáo hoàng, vốn bị phân mảnh và bị hoành hành bởi tham nhũng."
- 
+
  flavor_pap.31.title: "[pap_raphael.GetNameWithNoTooltip]"
  flavor_pap.31.entry: "Raffaello Sanzio da Urbino"
  flavor_pap.31.desc: "[pap_raphael.GetName], một họa sĩ và kiến trúc sư [ShowInstitutionName('renaissance')] nổi tiếng, gần đây đã thu hút sự chú ý của [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng tôi. Được biết đến với những bố cục tinh tế và sự thành thạo về phối cảnh, các tác phẩm của [pap_raphael.GetLastNameWithNoTooltip] đã mang lại cho ông sự hoan nghênh trên khắp nước Ý và hơn thế nữa. Việc thuê ông chắc chắn sẽ nâng cao uy tín văn hóa của Giáo hội và cũng thu hút sự ngưỡng mộ từ các học giả và nghệ sĩ. Nhiều cố vấn đề nghị chúng tôi chính thức mời [pap_raphael.GetLastNameWithNoTooltip] làm cố vấn nghệ thuật để nâng tầm sự hoành tráng của các dự án của chúng tôi và củng cố di sản [ROOT.GetCountry.GetAdjective] trong nghệ thuật và kiến trúc."
- flavor_pap.31.a: "Mời Sanzio da Urbino tham gia [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi."
- flavor_pap.31.a.entry: "Mời Sanzio da Urbino đến sân của chúng tôi."
+ flavor_pap.31.a: "Mời Sanzio da Urbino tham gia [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi.[pap_raphael.GetLastNameWithNoTooltip]"
+ flavor_pap.31.a.entry: "Mời Sanzio da Urbino đến sân của chúng tôi.$Sanzio_da_Urbino$"
  flavor_pap.31.b: "Chúng ta không đủ khả năng để thuê một nghệ sĩ vào thời điểm này."
  flavor_pap.31.historical_info: "Raffaello Sanzio da Urbino là một họa sĩ và kiến trúc sư bậc thầy của thời kỳ Phục hưng Ý, nổi tiếng với sự rõ ràng về hình thức, bố cục dễ hiểu và thành tựu thị giác trong việc thể hiện lý tưởng Tân Platon về sự vĩ đại của con người. Năm 1508, Raffaello được Giáo hoàng Julius II mời đến làm việc tại Vatican, nơi ông đã tạo ra một số tác phẩm nổi tiếng nhất của mình, bao gồm Trường học Athens và Đức Mẹ Sistine."
- 
+
  flavor_pap.32.title: "Chủ nghĩa nhân văn và giáo huấn của Giáo hội"
  flavor_pap.32.entry: "$flavor_pap.32.title$"
  flavor_pap.32.desc: "Những diễn biến gần đây xung quanh cuộc Cải cách Tin Lành đang nhanh chóng làm thay đổi diện mạo của [GetUniqueInternationalOrganization('catholic_church').GetName]. Các khuynh hướng nhân văn từng được ca ngợi, phát triển mạnh dưới thời các giáo hoàng [ShowInstitutionName('renaissance')] và nhấn mạnh lý trí, học vấn cổ điển và giá trị của kinh nghiệm cá nhân, ngày càng bị nhìn nhận với sự nghi ngờ.\n\n Khi Giáo hội dần chuyển sang lập trường chính thống hơn, nhiều người coi chủ nghĩa nhân văn là không tương thích với các giáo lý và học thuyết truyền thống. Sự căng thẳng ngày càng tăng này đặt ra những câu hỏi về hướng đi tương lai của Giáo hội và mối quan hệ của Giáo hội với các phong trào trí thức rộng lớn hơn của [ShowContinentName('europe')]."
  flavor_pap.32.a: "Củng cố các giáo lý chính thống và tránh xa chủ nghĩa nhân văn."
  flavor_pap.32.b: "Chủ nghĩa nhân văn phải luôn là một phần trong những lời dạy của chúng ta!"
- 
+
  flavor_pap.101.title: "Kho lưu trữ [ROOT.GetCountry.GetAdjectiveWithNoTooltip] của [from_location.GetNameWithNoTooltip]"
- flavor_pap.101.entry: "$PAP_ADJ$ Lưu trữ vị trí"
+ flavor_pap.101.entry: "$PAP_ADJ$ Lưu trữ vị trí$assisi$"
  flavor_pap.101.desc: "Lịch sử của chính phủ [ROOT.GetCountry.GetAdjective] rất lâu đời và được ghi chép rất kỹ lưỡng. Nhiều sự kiện và quyết định liên quan đến công việc của [ROOT.GetCountry.GetFlavorRank] và của [ROOT.GetCountry.GetReligion.GetName] được lưu trữ và thu thập tại [ShowBuildingTypeName('papal_archives')] của [from_location.GetName].\n\nTuy nhiên, việc tiếp cận các kho lưu trữ này đã trở nên rất hạn chế do hoạt động kinh doanh của chúng tôi tại [ShowRegionName('france_region')], thủ đô của chúng tôi; trụ sở của [ROOT.GetCountry.GetReligion.GetNameWithNoTooltip] đã được chuyển đến [target_location.GetName]. Ảnh hưởng của chúng tôi đối với tài sản nắm giữ tại [ShowRegionName('italy_region')] ngày càng bị hạn chế.\n\nCác cố vấn của [ruler_scope.GetName] đề nghị chuyển kho lưu trữ đến [target_location.GetNameWithNoTooltip] để dỡ bỏ các hạn chế."
  flavor_pap.101.a: "Di chuyển kho lưu trữ."
  flavor_pap.101.b: "Nó không đáng với giá tiền bỏ ra."
- 
+
  flavor_pap.33.title: "Lễ kỷ niệm năm 1350"
  flavor_pap.33.entry: "$flavor_pap.33.title$"
  flavor_pap.33.desc: "Khi năm 1350 bắt đầu, những người hành hương từ khắp Christendom đổ về [ShowLocationName('rome')] để tham gia Đại lễ Jubilee, một lễ kỷ niệm thiêng liêng mang lại sự tha thứ tội lỗi và phước lành của Chúa cho những người tín hữu. Sự kiện thiêng liêng này, được [target_ruler.GetName] công bố, đã thu hút hàng ngàn người tìm kiếm sự đổi mới tâm linh, mang đến không chỉ lòng sùng đạo mà còn cả sự thịnh vượng cho Thành phố Vĩnh hằng."
  flavor_pap.33.a: "Nhấn mạnh ý nghĩa tâm linh của Năm Thánh."
  flavor_pap.33.b: "Hãy tận dụng những lợi ích kinh tế từ khách hành hương."
  flavor_pap.33.historical_info: "Năm Thánh 1350 là Năm Thánh thứ hai trong lịch sử Giáo hội Công giáo, tiếp nối tiền lệ do Giáo hoàng Boniface VIII thiết lập vào năm 1300. Được Giáo hoàng Clement VI tuyên bố, năm Thánh này đã thu hút một lượng lớn người hành hương đến Rome, bất chấp tác động tàn khốc của dịch hạch đang hoành hành khắp châu Âu. Ân xá toàn phần được ban cho những người viếng thăm các vương cung thánh đường Thánh Phêrô và Thánh Phaolô, điều này củng cố quyền lực tinh thần của Giáo hoàng. Tuy nhiên, Năm Thánh cũng có những hậu quả kinh tế đáng kể, khi các thương nhân và chính quyền địa phương thu lợi từ hoạt động gia tăng trong thành phố."
- 
+
  flavor_pap.34.title: "Xuất bản tập thơ Canzoniere"
  flavor_pap.34.entry: "$flavor_pap.34.title$"
  flavor_pap.34.desc: "Nhà thơ và học giả đáng kính [target_character.GetName] đã hoàn thành một tuyển tập sonnet và thơ tuyệt tác dành tặng nàng thơ của mình, Laura. Tác phẩm này, được gọi là #italic Canzoniere#!, là minh chứng cho cả thiên tài văn chương của ông và tinh thần nhân văn đang phát triển, hướng tới việc khôi phục các lý tưởng cổ điển. [target_character.GetLastNameWithNoTooltip] giờ đây hướng tới [ROOT.GetCountry.GetGovernment.GetCourtTitle], yêu cầu sự bảo trợ để đảm bảo việc xuất bản rộng rãi kiệt tác của mình."
  flavor_pap.34.a: "Hãy ủng hộ [target_character.GetLastNameWithNoTooltip] và các tác phẩm của anh ấy!"
  flavor_pap.34.a.entry: "Hãy ủng hộ ông ấy và các tác phẩm của ông ấy!"
  flavor_pap.34.b: "Những bài thơ này là sự xao nhãng khỏi đức tin!"
- flavor_pap.34.historical_info: "Francesco Petrarca, thường được biết đến với tên gọi Petrarch, là một nhà thơ, học giả người Ý và là một trong những nhà nhân văn học đầu tiên, thường được ghi nhận là người khởi xướng chủ nghĩa nhân văn thời Phục hưng Ý. Ông nổi tiếng nhất với thơ ca của mình, đặc biệt là tập thơ Canzoniere, cũng như những nỗ lực của ông trong việc khám phá lại và bảo tồn các văn bản Latin cổ điển. Sự say mê của Petrarch với thời cổ đại và niềm tin của ông vào sự ưu việt về đạo đức và trí tuệ của thời kỳ cổ điển đã đóng một vai trò quan trọng trong việc định hình tư tưởng Phục hưng ở Ý và trên toàn thế giới."
- 
+ flavor_pap.34.historical_info: "Francesco Petrarca, thường được biết đến với tên gọi Petrarch, là một nhà thơ, học giả người Ý và là một trong những nhà nhân văn học đầu tiên, thường được ghi nhận là người khởi xướng chủ nghĩa nhân văn thời Phục hưng Ý. Ông nổi tiếng nhất với thơ ca của mình, đặc biệt là tập thơ Canzoniere, cũng như những nỗ lực của ông trong việc khám phá lại và bảo tồn các văn bản Latin cổ điển. Sự say mê của Petrarch với thời cổ đại và niềm tin của ông vào sự ưu việt về đạo đức và trí tuệ của thời kỳ cổ điển đã đóng một vai trò quan trọng trong việc định hình tư tưởng Phục hưng ở Ý và trên toàn thế giới.#italic#!"
+
  flavor_pap.35.title: "Tháo khô đầm lầy Pontine"
  flavor_pap.35.entry: "$flavor_pap.35.title$"
  flavor_pap.35.desc: "Trong nhiều thế kỷ, vùng đầm lầy Pontine rộng lớn và đầy bệnh tật ở [ShowLocationName('velletri')] và [ShowLocationName('terracina')] đã gây trở ngại đáng kể cho nông nghiệp, thương mại và sinh sống. Một số Giáo hoàng đã tìm cách cải tạo vùng đất này, nhưng mọi nỗ lực đều bị cản trở bởi tranh chấp về quyền sở hữu, sự phản đối chính trị hoặc chính sự khó khăn của nhiệm vụ. Giờ đây, với quyết tâm mới, các kỹ sư của chúng tôi đã đề xuất một kế hoạch táo bạo để cuối cùng thoát nước cho vùng đầm lầy."
@@ -243,21 +243,21 @@
  flavor_pap.35.a.tt: "Bộ điều chỉnh được áp dụng sẽ làm giảm bớt một số tác động tiêu cực của vùng đất ngập nước địa phương [topography|e]"
  flavor_pap.35.b: "Chi phí và khó khăn lớn hơn nhiều so với lợi ích."
  flavor_pap.35.historical_info: "Vùng đầm lầy Pontine từ lâu đã là một thách thức đối với các Giáo hoàng, bởi nơi đây nổi tiếng vì sự khó vượt qua và sự phổ biến của bệnh sốt rét. Những nỗ lực đầu tiên được ghi nhận để thoát nước vùng đầm lầy này có từ thời Giáo hoàng Boniface VIII năm 1298, dự án kênh đào của ông đã vô tình dẫn đến tình trạng ngập lụt nghiêm trọng hơn. Trong suốt những thế kỷ tiếp theo, các Giáo hoàng bao gồm Eugene IV, Leo X, Martin V, Sixtus V và Pius VI đều đã cố gắng cải tạo vùng đất này, nhưng thường gặp phải sự phản đối từ giới quý tộc địa phương về quyền sở hữu và quyền đánh bắt cá."
- 
+
  flavor_pap.36.title: "Lòng tham của Hồng y [target_character.GetLastNameWithNoTooltip]"
  flavor_pap.36.entry: "Lòng tham của Hồng y Borghese"
  flavor_pap.36.desc: "Gần đây, Hồng y [target_character.GetName] đã bị chỉ trích nặng nề vì bị cáo buộc sử dụng ảnh hưởng của mình để tích lũy khối tài sản khổng lồ và giành quyền lực. Việc ông kiểm soát các chức vụ béo bở, thâu tóm đất đai một cách quyết liệt và bảo trợ các dự án kiến trúc xa hoa đã làm giàu cho gia đình ông bằng cách bòn rút ngân khố. Lối sống xa hoa và sự ưu ái của ông đã vấp phải sự chỉ trích từ cả [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], những người coi hành động của ông là biểu tượng của tham nhũng trong [GetUniqueInternationalOrganization('catholic_church').GetName]."
  flavor_pap.36.a: "Cố gắng che đậy hành vi của mình một cách kín đáo."
  flavor_pap.36.b: "Công khai lên án hành vi tham nhũng của hắn và sa thải hắn."
  flavor_pap.36.historical_info: "Hồng y Caffarelli-Borghese là một trong những hồng y quyền lực và có ảnh hưởng nhất thời bấy giờ, giữ chức thư ký và cánh tay phải của chú mình, Giáo hoàng Paul V. Nhờ mối quan hệ gia đình, ông đã có được vô số tước hiệu, đất đai và các vị trí béo bở, biến gia tộc Borghese trở thành một trong những gia tộc giàu có nhất ở Rome. Ông đầu tư mạnh vào nghệ thuật và cho xây dựng Villa Borghese, một điền trang xa hoa chứa đầy các tác phẩm nghệ thuật quý giá. Tuy nhiên, việc theo đuổi của cải và quyền lực một cách tàn nhẫn đã khiến ông trở thành một nhân vật gây tranh cãi."
- 
+
  flavor_pap.37.title: "Sự tận hiến vĩ đại năm 1399"
  flavor_pap.37.entry: "$flavor_pap.37.title$"
  flavor_pap.37.desc: "Một làn sóng nhiệt thành tôn giáo mạnh mẽ đã lan rộng khắp [ROOT.GetCountry.GetName] khi hàng ngàn người sám hối đi khắp vùng nông thôn trong những đám rước trang nghiêm. Được gọi là #italic Bianchi#! vì những chiếc áo choàng trắng họ mặc, họ đi bộ chân trần từ thành phố này sang thành phố khác với khuôn mặt che kín, tụng kinh cầu nguyện và kêu gọi sự sám hối và lòng thương xót của Chúa. Những đám đông tự tổ chức này, được truyền cảm hứng bởi nỗi sợ hãi về ngày tận thế và sự hỗn loạn của thời đại, đã thu hút được sự ủng hộ rộng rãi của quần chúng, nhưng bản chất không kiểm soát và tự phát của chúng làm dấy lên những lo ngại, đặc biệt là đối với các nhà chức trách Giáo hội."
  flavor_pap.37.a: "Khuyến khích phong trào."
  flavor_pap.37.b: "Cần có quy định chặt chẽ đối với các cuộc tụ tập này để tránh gây mất trật tự."
  flavor_pap.37.historical_info: "Phong trào Bianchi năm 1399 là một hiện tượng tôn giáo quy mô lớn lan rộng khắp miền trung và bắc nước Ý. Nó được thúc đẩy bởi nỗi lo lắng lan rộng về chiến tranh, dịch bệnh và khó khăn kinh tế. Phong trào nhanh chóng lan đến các thành phố như Rome, Florence và Bologna, nơi hàng ngàn tín đồ sám hối đi bộ thành từng đoàn dài, đọc kinh cầu nguyện và thánh ca. Mặc dù những người theo phong trào Bianchi nhìn chung ôn hòa và được thúc đẩy bởi mối quan tâm tâm linh, nhưng các cuộc rước kiệu đột ngột và không được kiểm soát của họ đã gây lo ngại cho chính quyền."
- 
+
  flavor_pap.38.title: "Thành lập Đội bảo vệ [ShowCultureNameWithNoTooltip('corsican')|U]"
  flavor_pap.38.entry: "Thành lập Lực lượng Vệ binh Corsica"
  flavor_pap.38.desc: "Nhận thấy nhu cầu về một lực lượng tận tâm và trung thành để bảo vệ [ROOT.GetCountry.GetGovernment.GetRulerTitle] và duy trì trật tự trong [ROOT.GetCountry.GetName], [target_ruler.GetHeSheFormal] đã cho phép tuyển mộ Đội Vệ binh [ShowCultureName('corsican')|U]. Bao gồm những chiến binh dày dạn kinh nghiệm từ [ShowAreaName('liguria_area')], nổi tiếng về kỹ năng chiến đấu và lòng trung thành kiên định, việc bổ nhiệm họ tại [ROOT.GetCountry.GetCapital.GetName] sẽ đảm bảo sự bảo vệ cho [ROOT.GetCountry.GetGovernment.GetRulerTitle] và các quan chức chủ chốt của Giáo hội."
@@ -265,7 +265,7 @@
  flavor_pap.38.a.entry: "Hãy bổ nhiệm họ làm vệ sĩ của ông ta."
  flavor_pap.38.b: "Chúng ta sẽ dựa vào những người lính chính quy của mình."
  flavor_pap.38.historical_info: "Sự hiện diện của người Corsica tại Lãnh thổ Giáo hoàng đã được ghi nhận từ thế kỷ thứ 9. Số lượng của họ tăng lên sau khi triều đại Giáo hoàng Avignon kết thúc, vì Rome trở thành trung tâm mới của đất nước với nhiều cơ hội việc làm mới thu hút người nhập cư. Từ những người nhập cư này, Đội cận vệ Corsica được thành lập vào năm 1603 bởi Giáo hoàng Clement VIII với mục đích chính là phục vụ như đội cận vệ của Giáo hoàng và lực lượng giữ gìn trật tự ở Rome."
- 
+
  flavor_pap.39.title: "Hành vi không thể kiểm soát của người bảo vệ [ShowCultureNameWithNoTooltip('corsican')|U]"
  flavor_pap.39.entry: "Hành vi không thể kiểm soát của lính canh Corsica"
  flavor_pap.39.desc: "Lực lượng bảo vệ tinh nhuệ của chúng ta đã trở thành nguồn gốc của sự bất ổn liên tục trong [ROOT.GetCountry.GetCapital.GetName]. Các thành viên của Đội Vệ binh [ShowCultureName('corsican')|U] ngày càng tham gia vào các cuộc ẩu đả bạo lực — không chỉ giữa họ với nhau mà còn với các đơn vị quân đội khác và thậm chí cả dân thường. Các báo cáo về các cuộc đấu tay đôi trên đường phố, các mối thù chết người và sự hung hăng không kiểm soát đã trở nên phổ biến, biến một phần của [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] thành chiến trường. Người dân sống trong sợ hãi, và ngay cả các chức sắc Giáo hội cũng ngần ngại đi bộ trên đường phố vào ban đêm. Nhiều người hiện cho rằng những người này đã hết giá trị sử dụng."
@@ -274,7 +274,7 @@
  flavor_pap.39.b: "Hãy phớt lờ vấn đề và hy vọng nó sẽ tự giải quyết."
  flavor_pap.39.b.tt: "Tất cả [pops|e] trong [ROOT.GetCountry.GetCapital.GetName] đều thua [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
  flavor_pap.39.historical_info: "Đến giữa thế kỷ 17, Đội Cận vệ Corsica nổi tiếng vì hành vi khó kiểm soát. Lòng tự hào và sự trung thành mạnh mẽ của họ dẫn đến những tranh chấp thường xuyên, thường leo thang thành những cuộc ẩu đả bạo lực với các phe phái khác ở Rome. Một trong những sự kiện tai tiếng nhất xảy ra vào năm 1662, khi một cuộc đụng độ giữa Đội Cận vệ Corsica và đội hộ tống của đại sứ Pháp dẫn đến một vụ bê bối quốc tế. Sự phẫn nộ ngoại giao sau đó, cùng với hành vi liều lĩnh liên tục của họ, đã buộc Giáo hoàng Alexander VII phải giải tán Đội Cận vệ Corsica vào năm 1662."
- 
+
  flavor_pap.40.title: "Tăng cường [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Hải quân"
  flavor_pap.40.entry: "$flavor_pap.40.title$"
  flavor_pap.40.desc: "Sự thống trị hải quân ngày càng tăng của các đối thủ đe dọa an ninh bờ biển và sự an toàn của [ROOT.GetCountry.GetAdjective] vùng đất của chúng ta. Với việc hạm đội địch mở rộng phạm vi hoạt động, rõ ràng là chúng ta phải tăng cường lực lượng hải quân để bảo vệ chủ quyền và đảm bảo ảnh hưởng của chúng ta đối với Địa Trung Hải. Nhiều nhân vật quan trọng hiện đang thúc đẩy một sáng kiến hải quân mới nhằm tăng quy mô hạm đội và đóng góp vào [ShowReligionGroupAdjective('christian')|U] nỗ lực giữ an toàn cho Địa Trung Hải."
@@ -282,7 +282,7 @@
  flavor_pap.40.a.tt: "#G [ROOT.GetVariable('total_gained_ships_variable').GetValue]#! nhà bếp [ships|e] sẽ được tập hợp tại [target_location.GetName]"
  flavor_pap.40.b: "Biển không phải là chiến trường của chúng ta."
  flavor_pap.40.historical_info: "Trong thế kỷ 16 và 17, Hải quân Giáo hoàng đã trải qua sự mở rộng đáng kể do mối đe dọa ngày càng tăng từ ưu thế hải quân của Đế quốc Ottoman ở Địa Trung Hải. Nhận thấy sự cần thiết của một hạm đội mạnh, Giáo hoàng Sixtus V đã ra sắc lệnh thành lập mười tàu chiến thường trực để tạo thành nòng cốt của Hải quân Giáo hoàng. Mặc dù tương đối nhỏ so với hạm đội của Venice hay Tây Ban Nha, hải quân Giáo hoàng đã đóng góp vào nỗ lực của Cơ đốc giáo và giành chiến thắng trong nhiều trận hải chiến."
- 
+
  flavor_pap.41.title: "Sự bảo trợ của [target_character.GetLastNameWithNoTooltip]"
  flavor_pap.41.entry: "Sự bảo trợ của Bernini"
  flavor_pap.41.desc: "[target_character.GetName] là một [ShowArtistTypeNameWithNoTooltip('sculptor')] và [ShowArtistTypeNameWithNoTooltip('architect')] có tài năng phi thường. Sự thành thạo của ông trong nghệ thuật Baroque đã để lại dấu ấn lâu dài tại [ShowLocationName('rome')], và những thiết kế của ông cho các nhà thờ, đài phun nước và cung điện tráng lệ đã biến Thành phố Vĩnh hằng thành một kiệt tác thực sự. Với kỹ năng của ông, chúng ta có thể củng cố hơn nữa vị thế thống trị về văn hóa và nghệ thuật bằng cách thuê ông làm kiến trúc sư chính thức [ROOT.GetCountry.GetAdjective]."
@@ -290,7 +290,7 @@
  flavor_pap.41.a.entry: "Hãy hỗ trợ anh ấy hết mình!"
  flavor_pap.41.b: "Nguồn kinh phí của chúng ta cần được sử dụng cho những mục đích khác."
  flavor_pap.41.historical_info: "Gian Lorenzo Bernini là một trong những nghệ sĩ Baroque có ảnh hưởng nhất ở Ý. Ông phục vụ nhiều Giáo hoàng, bao gồm cả Giáo hoàng Urban VIII và Alexander VII, và sự bảo trợ của Giáo hoàng cho phép ông thiết kế nhiều công trình nổi tiếng nhất của Rome, bao gồm các hàng cột ở Quảng trường Thánh Peter, Đài phun nước Bốn Sông và nhiều tác phẩm điêu khắc bên trong Vương cung thánh đường Thánh Peter."
- 
+
  flavor_pap.42.title: "Đưa vào vận hành chiếc đầu tiên [ShowBuildingTypeNameWithNoTooltip('theater')]"
  flavor_pap.42.entry: "Khởi công xây dựng Nhà hát đầu tiên"
  flavor_pap.42.desc: "Niềm vui khi tham dự một [ShowBuildingTypeName('theater')] đang lan rộng nhanh chóng trong người dân [ShowRegionName('italy_region')], với những buổi biểu diễn hoành tráng thu hút khán giả ở những nơi như [ShowLocationName('florence')], [ShowLocationName('venice')] và [ShowLocationName('naples')]. Để đảm bảo rằng [ShowLocationName('rome')] vẫn luôn đi đầu trong sự phát triển văn hóa và nghệ thuật, người ta đã đề xuất xây dựng một [ShowBuildingTypeNameWithNoTooltip('theater')] mới ở [target_location.GetRank.GetName]. May mắn thay, chúng ta đã có [bernini.GetName] trong tay, và sự xuất sắc về kiến trúc của [bernini.GetHisHer] có thể biến dự án này thành một kiệt tác thiết kế Baroque. Tuy nhiên, một số thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] lo ngại rằng một [ShowBuildingTypeNameWithNoTooltip('theater')] như vậy có thể khuyến khích nghệ thuật không trung thành và suy đồi, làm chệch hướng những người trung thành khỏi những hoạt động mộ đạo hơn."
@@ -318,13 +318,13 @@
  flavor_pap.1200.a: "Hãy cử các tu sĩ Dòng Tên đến!"
 
  flavor_pap.1201.title: "Sự xuất hiện của dòng Tên"
- flavor_pap.1201.desc: "Những nhà truyền giáo từ phương xa đã dong buồm đến vùng đất của chúng ta, mang theo quà tặng và trưng bày nhiều phát minh cơ khí từ châu Âu. Họ cũng thể hiện kiến thức uyên bác bằng cách tạo ra một tấm bản đồ thế giới khổng lồ và đề xuất những ý tưởng hay cho việc cải cách lịch. Nhưng họ cũng mang theo những ý tưởng tôn giáo và triết học kỳ lạ, có thể làm xáo trộn trật tự truyền thống của Trung Quốc. Liệu những nhà truyền giáo này có nên được phép ở lại?"
+ flavor_pap.1201.desc: "Những nhà truyền giáo từ phương xa đã dong buồm đến vùng đất của chúng ta, mang theo quà tặng và trưng bày nhiều phát minh cơ khí từ châu Âu. Họ cũng thể hiện kiến thức uyên bác bằng cách tạo ra một tấm bản đồ thế giới khổng lồ và đề xuất những ý tưởng hay cho việc cải cách lịch. Nhưng họ cũng mang theo những ý tưởng tôn giáo và triết học kỳ lạ, có thể làm xáo trộn trật tự truyền thống của Trung Quốc. Liệu những nhà truyền giáo này có nên được phép ở lại?[ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  flavor_pap.1201.a: "Đúng vậy, chúng ta có thể hưởng lợi từ những kiến thức họ học được."
  flavor_pap.1201.b: "Không, những tư tưởng ngoại lai đó không được chấp nhận trong xã hội chúng ta."
  all_catholic_will_love_tt: "Tất cả [ShowReligionAdjective('catholic')] [countries|e] những ai đã tìm thấy chúng tôi đều nhận được [ShowBiasValue('opinion_accepted_jesuits')|+=0] [opinion|e] của [ROOT.GetCountry.GetName]"
 
  flavor_pap.1300.title: "Nhiệm vụ tới [ShowRegionNameWithNoTooltip('japan_region')]"
- flavor_pap.1300.entry: "Phái đoàn đến khu vực Nhật Bản"
+ flavor_pap.1300.entry: "Phái đoàn đến khu vực Nhật Bản$flavor_pap.1300.title$"
  flavor_pap.1300.desc: "Những vùng đất huyền thoại của [ShowRegionName('japan_region')] đang vẫy gọi chúng ta, kêu gọi sự cứu rỗi. Chúng ta nên tìm đến những hòn đảo ở Viễn Đông này và truyền bá Tin Mừng cho người dân nơi đây."
  flavor_pap.1300.a: "Hãy cử các tu sĩ Dòng Tên đến!"
  flavor_pap.1301.title: "người Kirishitan"
@@ -409,11 +409,11 @@
  flavor_pap.1801.a: "[GetCountry('PAP').GetGovernment.GetRulerTitle] là một thằng ngu chết tiệt."
  flavor_pap.1801.a.entry: "Tên cầm quyền này đúng là một kẻ ngu xuẩn."
  flavor_pap.1801.b: "Rượu rum Kayser-i muôn năm!"
- 
+
  flavor_pap.1802.title: "[GetCountry('TUR').GetNameWithNoTooltip] Từ chối lời đề nghị"
  flavor_pap.1802.desc: "Thật bất ngờ, [GetCountry('TUR').GetName] đã bác bỏ đề xuất thống nhất của chúng tôi dưới [GetUniqueInternationalOrganization('catholic_church').GetName], chọn cách kiên định với đức tin của họ và tách biệt khỏi sự nghiệp của chúng tôi. Sự bác bỏ này là một lời nhắc nhở nghiêm túc về sự chia rẽ ngày càng lớn giữa các vương quốc của chúng ta, một vấn đề cần được giải quyết bằng những phương tiện khác nếu chúng ta muốn bảo vệ thế giới của mình khỏi những xung đột tiếp theo."
  flavor_pap.1802.a: "Một nỗ lực vô ích..."
- 
+
  flavor_pap.1803.title: "[GetCountry('TUR').GetNameWithNoTooltip] Chấp nhận lời đề nghị"
  flavor_pap.1803.desc: "Trong một quyết định mang tính lịch sử, [GetCountry('TUR').GetName] đã đồng ý xem xét việc cải đạo và chấp nhận danh hiệu Hoàng đế La Mã dưới sự hướng dẫn của [GetUniqueInternationalOrganization('catholic_church').GetName]. Sự thay đổi trọng đại này có thể mang lại hòa bình giữa các vương quốc của chúng ta và củng cố Kitô giáo theo những cách không ngờ tới. Tuy nhiên, nhiều người trong Giáo hội nhìn nhận sự phát triển này với nhiều cảm xúc lẫn lộn, đặt câu hỏi về sự khôn ngoan khi ban tặng danh hiệu như vậy cho kẻ thù cũ của [ShowReligionGroupAdjective('christian')] [ShowContinentName('europe')]."
  flavor_pap.1803.a: "Một thắng lợi ngoại giao tuyệt vời!"
@@ -428,7 +428,7 @@
  flavor_pap.9001.desc: "Chúng tôi thực sự đau lòng khi thấy rằng lãnh thổ của Giáo hoàng hầu như đã biến mất. Lòng sùng kính sâu sắc của chúng tôi khiến chúng tôi trở thành ứng cử viên lý tưởng để thiết lập một Nhà nước Giáo hoàng mới. Có lẽ chúng tôi nên nhượng lại một tỉnh của mình chăng?"
  flavor_pap.9001.a: "Vì vinh quang của Chúa!"
  flavor_pap.9001.b: "Có lẽ là không."
- 
+
  flavor_pap.9002.title: "Việc sáp nhập [ShowLocationNameWithNoTooltip('rome')]"
  flavor_pap.9002.desc: "Bất chấp những nỗ lực tốt nhất của chúng ta nhằm che giấu chủ nghĩa bành trướng ở [ShowRegionName('italy_region')] bằng ngoại giao, dường như [ShowReligionAdjective('catholic')] đã nhất trí lên án việc chúng ta sáp nhập [target_location.GetName]. Đại diện từ mọi ngóc ngách của lục địa đã đưa ra yêu cầu trả lại [target_location.GetRank.GetNameWithNoTooltip] cho [GetCountry('PAP').GetGovernment.GetRulerTitle]!"
  flavor_pap.9002.a: "Đây là một đề xuất hợp lý."
@@ -441,4 +441,4 @@
  flavor_pap.9003.title: "Rome sụp đổ trước kẻ ngoại đạo"
  flavor_pap.9003.desc: "Thành phố vĩnh hằng đã rơi vào tay những kẻ ngoại đạo. Tin tức về cuộc chinh phạt của [ShowLocationNameWithNoTooltip('rome')] đã gây chấn động khắp Cơ Đốc giáo. [GetInternationalOrganization('catholic_church').GetName] thương tiếc sự mất mát thành phố thiêng liêng nhất của mình, và những người tín hữu yêu cầu hành động. Thế giới [ShowReligionAdjective('catholic')] sẽ không quên tội ác này."
  flavor_pap.9003.a: "Bọn ngoại đạo sẽ phải nếm trải cơn thịnh nộ của Cơ Đốc giáo."
- catholics_outraged_over_infidel_rome_tt: "Mỗi [ShowReligionAdjective('catholic')] [country|e] đạt được [antagonism|e] hướng tới [ROOT.GetCountry.GetLongName] để chiếm [ShowLocationNameWithNoTooltip('rome')]"
+ catholics_outraged_over_infidel_rome_tt: "Mỗi [ShowReligionAdjective('catholic')] [country|e] đạt được [antagonism|e] hướng tới [ROOT.GetCountry.GetLongName] để chiếm [ShowLocationNameWithNoTooltip('rome')][antagonism|e][ShowLocationNameWithNoTooltip('rome')][ShowBiasValue('antagonism_infidel_holds_rome')|+=0]"

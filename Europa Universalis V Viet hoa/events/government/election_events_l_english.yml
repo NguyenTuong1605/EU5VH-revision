@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  election.1.title: "Bầu cử tại [ROOT.GetCountry.GetNameWithNoTooltip]"
  election.1.desc: "Nhiệm kỳ của người đứng đầu nhà nước trước đây của chúng ta đã kết thúc. Do đó, đã đến lúc tiến hành một quá trình bầu cử mới trên toàn lãnh thổ. Cuộc bỏ phiếu chỉ là viên ngọc quý trên đầu vị lãnh đạo cao quý của chúng ta [ROOT.GetCountry.GetFlavorRank] khi chúng ta rất tự hào về các thủ tục được thực hiện trong lĩnh vực hành chính của mình, một trong số đó là việc bổ nhiệm một nhà lãnh đạo dựa trên năng lực và tính minh bạch về thủ tục."
  election.1.desc.junior: "Nhiệm kỳ của người đứng đầu nhà nước trước đây của chúng ta đã kết thúc. Là một quốc gia nhỏ [ShowSpecialStatusName('junior_partner')] thuộc [ROOT.GetCountry.GetDiplomacy.GetUnion.GetName], việc lựa chọn người cai trị mới nằm ngoài tầm tay của chúng ta..."

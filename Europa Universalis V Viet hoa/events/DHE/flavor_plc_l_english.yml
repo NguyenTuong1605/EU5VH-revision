@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_plc.1.title: "Trật tự của Chúa Thánh Thần"
  flavor_plc.1.entry: "$flavor_plc.1.title$"
@@ -35,7 +35,7 @@
  flavor_plc.5.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_plc.5.a.entry: "$common_string_brilliant$"
 
- flavor_plc.6.title: "[ShowPolicyNameWithNoTooltip('order_of_the_white_eagle_policy')]"
+ flavor_plc.6.title: "[ShowChivalricOrderNameWithNoTooltip('order_of_the_white_eagle')]"
  flavor_plc.6.entry: "Chính sách Huân chương Đại bàng Trắng"
  flavor_plc.6.desc: "Lấy cảm hứng từ các cường quốc láng giềng, [target_character.GetName] đã đưa ra đề xuất thành lập một quân đoàn riêng của [target_character.GetHerHis], để ngang hàng với các cường quốc khác của [ShowContinentName('europe')] và để các cận thần của [target_character.GetHerHis] được tưởng thưởng xứng đáng. Tuy nhiên, một thể chế như vậy sẽ không tránh khỏi những tổn thất, cả về tiền bạc lẫn chính trị. Quân đoàn mới sẽ gây bất bình cho [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], những người coi thể chế này là sự vi phạm lý tưởng của họ, vốn cho rằng mọi quý tộc đều bình đẳng."
  flavor_plc.6.historical_info: "Huân chương Đại Bàng Trắng được thành lập vào ngày 1 tháng 11 năm 1705 bởi Vua Augustus II Mạnh mẽ của Liên bang Ba Lan-Litva. Việc thành lập huân chương này được lấy cảm hứng từ Huân chương Chúa Thánh Thần của Pháp và Huân chương Thánh Anđrê của Nga. Mặc dù ban đầu chỉ được trao cho một số ít người được chọn, nhưng người kế vị của Augustus, Augustus III, đã trao tặng huân chương này hơn ba trăm lần."
@@ -70,16 +70,16 @@
  flavor_plc.10.desc: "Một thành viên nào đó của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] gần đây đã trở nên rất nổi tiếng trong [ROOT.GetCountry.GetFlavorRank]. Tên anh ta là [target_character.GetName] và anh ta đã trở thành một nhân vật nổi bật trong chính trị và trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Quan trọng hơn, [target_character.GetShortNameWithNoTooltip] được biết đến với những bài thuyết giảng hùng hồn mà anh ta trình bày trong các cuộc họp [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
  flavor_plc.10.a: "Chúng ta phải hết sức chú ý đến những lời thuyết giảng đó."
  flavor_plc.10.b: "Hãy phớt lờ hắn đi."
- 
+
  every_non_catholic_pop_loses_satisfaction: "Mỗi [pop|e] không phải [skarga_religion.GetAdjective] [religion|e] đều mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]."
- 
+
  flavor_plc.11.title: "[target_character.GetNameWithNoTooltip]"
  flavor_plc.11.entry: "Jan Sobieski, Tư lệnh Ba Lan"
  flavor_plc.11.desc: "[ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] rất ngưỡng mộ những thành tựu gần đây của [target_character.GetName], một ngôi sao đang lên trong quân đội của chúng ta. Mặc dù một số người từng nghi ngờ về tài năng quân sự của [target_character.GetShortNameWithNoTooltip], nhưng ký ức về cuộc giao tranh gần đây nhất của anh ấy dường như đã thay đổi quan điểm của họ một cách dứt khoát. Hiện nay, mọi người đều nhất trí rằng [target_character.GetNameWithNoTooltip] nên được thăng cấp lên chức #italic hetman#!."
  flavor_plc.11.a: "#italic O, quam dulce et Decorum est pro patria mori.#!"
  flavor_plc.11.b: "Anh ta quá tham vọng và có thể làm suy yếu [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  flavor_plc.11.b.entry: "Anh ta quá tham vọng và có thể làm suy yếu quyền lực của người cai trị."
- 
+
  flavor_plc.12.title: "Thư viện Załuski"
  flavor_plc.12.entry: "$flavor_plc.12.title$"
  flavor_plc.12.desc: "Các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã quyết định thành lập một [ShowBuildingTypeName('library')] ấn tượng tại thủ đô [target_location.GetName] của chúng ta. Tuy nhiên, đây không phải là một tổ chức bình thường, vì nó lưu giữ một lượng lớn tác phẩm văn học của các nghệ sĩ trong nước cũng như các nhà văn nước ngoài. Có lẽ sẽ có lợi nếu cấp thêm kinh phí cho [ShowBuildingTypeNameWithNoTooltip('library')]."
@@ -118,7 +118,7 @@
  flavor_plc.16.title: "Rokosz của [target_character.GetNameWithNoTooltip]"
  flavor_plc.16.entry: "Cuộc nổi dậy Rokosz cao quý"
  flavor_plc.16.desc: "Băng nhóm phản bội [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] dưới sự lãnh đạo của [target_character.GetName] đã nổi dậy công khai bằng vũ khí vì chúng ta đã từ chối yêu cầu của chúng. Lực lượng [target_rebel.GetName] nhỏ bé của chúng sẽ không thể chống lại sức mạnh quân sự của quân đội [ROOT.GetCountry.GetGovernment.GetAdjective]."
- flavor_plc.16.historical_info: "[1#] rokosz#! Ba Lan-Lithuania là cuộc nổi dậy của giới quý tộc Szlachta nhằm bảo vệ đặc quyền của họ và hạn chế sự lạm quyền chuyên chế của nhà vua."
+ flavor_plc.16.historical_info: " rokosz#! Ba Lan-Lithuania là cuộc nổi dậy của giới quý tộc Szlachta nhằm bảo vệ đặc quyền của họ và hạn chế sự lạm quyền chuyên chế của nhà vua.#italic"
  flavor_plc.16.a: "Bọn phản bội khốn kiếp!"
  PLC_our_neighbors_rivals_enemies_have_been_notified: "Tất cả hàng xóm của chúng tôi, [rivals|e] và [enemies|e] đều đã được thông báo về những rắc rối của chúng tôi."
 
@@ -192,7 +192,7 @@
  flavor_plc.2000.title: "Bị kẹp giữa các quyền lực"
  flavor_plc.2000.entry: "$flavor_plc.2000.title$"
  flavor_plc.2000.desc: "Quốc gia của chúng ta bị bao quanh bởi các quốc gia hùng mạnh hơn. Bị chia rẽ nội bộ và khủng hoảng lan rộng, nhiều người trong [ROOT.GetCountry.GetName] đã bắt đầu kêu gọi tập trung hóa quyền lực, trong khi những người khác, chủ yếu là đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], tập trung vào việc bảo vệ các đặc quyền cổ xưa của họ đồng thời liên minh với [other_country.GetName]."
- flavor_plc.2000.historical_info: "Chiến tranh Livonia là cuộc xung đột giữa Sa hoàng Nga và liên minh Ba Lan-Lithuania, Thụy Điển và Đan Mạch kéo dài từ năm 1558 đến năm 1583. Nguyên nhân châm ngòi cho cuộc xung đột này là sự can thiệp của Nga vào Livonia, và chính họ đã cố gắng chiếm đoạt Livonia trong suốt 25 năm. Tuy nhiên, cuối cùng, liên minh đã giành chiến thắng và vùng #italicTerra Mariana#! bị chia cắt giữa Ösel của Đan Mạch, Estonia của Thụy Điển và Công quốc Courland-Semigalia của Ba Lan-Lithuania với phần lãnh thổ tương ứng ở Livonia."
+ flavor_plc.2000.historical_info: "Chiến tranh Livonia là cuộc xung đột giữa Sa hoàng Nga và liên minh Ba Lan-Lithuania, Thụy Điển và Đan Mạch kéo dài từ năm 1558 đến năm 1583. Nguyên nhân châm ngòi cho cuộc xung đột này là sự can thiệp của Nga vào Livonia, và chính họ đã cố gắng chiếm đoạt Livonia trong suốt 25 năm. Tuy nhiên, cuối cùng, liên minh đã giành chiến thắng và vùng #italic Terra Mariana#! bị chia cắt giữa Ösel của Đan Mạch, Estonia của Thụy Điển và Công quốc Courland-Semigalia của Ba Lan-Lithuania với phần lãnh thổ tương ứng ở Livonia."
  flavor_plc.2000.a: "Hãy hướng tới sự tập trung hóa."
  flavor_plc.2000.b: "Kêu gọi [other_country.GetNameWithNoTooltip]."
  flavor_plc.2000.b.entry: "Hãy kêu gọi họ."
@@ -218,7 +218,7 @@
  flavor_plc.2004.title: "Hiệp ước [ShowLocationNameWithNoTooltip('vilnius')]"
  flavor_plc.2004.entry: "Hiệp ước Vilnius"
  flavor_plc.2004.desc: "Tương lai của [ShowAreaName('baltic_area')] vẫn còn bất định. Mặc dù đã có một số cuộc chiến tranh diễn ra ở khu vực này, nhưng vấn đề ai sẽ nắm quyền kiểm soát các vùng lãnh thổ đó vẫn còn đang được tranh luận và chắc chắn sẽ còn nhiều cuộc chiến tranh nữa xảy ra ở đây. Mặc dù các cuộc chiến tranh chắc chắn đã gây áp lực lên vị thế của chúng ta, nhưng chúng ta đã xoay sở để vượt qua và củng cố quyền kiểm soát các khu vực phía tây nam của [ShowProvinceDefinitionName('courland_province')] và [ShowProvinceDefinitionName('semigalia_province')]. Có lẽ chúng ta nên tạo ra một chư hầu mới ở đó."
- flavor_plc.2004.historical_info: "Hiệp ước Vilnius #italic đã xác nhận việc các lãnh địa Livonia phải phục tùng Liên bang Ba Lan-Litva. Đổi lại, người Livonia được xác nhận quyền tự do tôn giáo, đảm bảo các đặc quyền và #italic Indigenat #!, việc ban tước hiệu quý tộc cho các quý tộc nước ngoài. Hơn nữa, như một phần của hiệp ước, các lãnh thổ Livonia phía nam sông Daugava được hợp nhất dưới Công quốc Courland-Semigalia mới thành lập, được cai trị tự trị bởi vị Lãnh chúa Livonia cuối cùng, Gotthard Ketler. Phần còn lại của các lãnh thổ Livonia phía bắc sông được chuyển thành Công quốc Livonia trực thuộc quyền tài phán của Litva."
+ flavor_plc.2004.historical_info: "Hiệp ước Vilnius #italic đã xác nhận việc các lãnh địa Livonia phải phục tùng Liên bang Ba Lan-Litva. Đổi lại, người Livonia được xác nhận quyền tự do tôn giáo, đảm bảo các đặc quyền và #italic Indigenat #!, việc ban tước hiệu quý tộc cho các quý tộc nước ngoài. Hơn nữa, như một phần của hiệp ước, các lãnh thổ Livonia phía nam sông Daugava được hợp nhất dưới Công quốc Courland-Semigalia mới thành lập, được cai trị tự trị bởi vị Lãnh chúa Livonia cuối cùng, Gotthard Ketler. Phần còn lại của các lãnh thổ Livonia phía bắc sông được chuyển thành Công quốc Livonia trực thuộc quyền tài phán của Litva.#!"
  flavor_plc.2004.a: "Chúng ta sẽ giao phó nó cho [target_country.GetNameWithNoTooltip]."
  flavor_plc.2004.a.entry: "Chúng ta sẽ giao phó việc đó cho họ."
  flavor_plc.2004.b: "Thỏa thuận này vô hiệu đối với chúng tôi."

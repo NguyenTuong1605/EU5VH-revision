@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  crisis_of_the_sayfawa_dynasty.1.title: "$crisis_of_the_sayfawa_dynasty$"
  crisis_of_the_sayfawa_dynasty.1.desc: "Thời khắc nghiệt đang ập đến! Bầu trời bị xé toạc bởi những đám mây đỏ, hạn hán và nạn đói hoành hành khắp nơi khi chúng ta chuẩn bị cho điều không thể tránh khỏi. Kẻ thù của chúng ta rất nhiều, nhưng quyết tâm sinh tồn của chúng ta sẽ không hề suy giảm. Chúng ta phải trang bị cho mình lòng can đảm để bảo vệ gia đình và người dân khỏi thảm họa mới này.\n\nTuy nhiên, nhiều cố vấn trong triều đình lại phản đối lời kêu gọi hành động tha thiết của chúng ta và thay vào đó ủng hộ ý tưởng từ bỏ một phần đất đai vô giá trị mà chúng ta đang có, nhân danh hòa bình..."
  crisis_of_the_sayfawa_dynasty.1.a: "Chúng ta là những chiến binh, chúng ta sẽ chiến đấu!"
@@ -27,7 +27,7 @@
  crisis_of_the_sayfawa_dynasty.5.a: "...dẫn dắt quân đội ta đến chiến thắng vẻ vang và đẫm máu!"
  crisis_of_the_sayfawa_dynasty.5.b: "...xé toạc và chiến đấu như một người lính dưới ngọn cờ của chúng ta."
 
- crisis_of_the_sayfawa_dynasty.6.title: "Kết thúc cuộc khủng hoảng [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName]"
+ crisis_of_the_sayfawa_dynasty.6.title: "Kết thúc cuộc khủng hoảng [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetNameWithNoTooltip]"
  crisis_of_the_sayfawa_dynasty.6.a.desc: "Bất chấp những nỗ lực tàn bạo của kẻ thù, chúng ta đã không khuất phục trước những âm mưu chiếm đoạt đất đai của chúng. Nhân dân ta đã vượt qua thử thách của thời gian và giành chiến thắng. Khắp lãnh thổ của chúng ta đang diễn ra những lễ hội ăn mừng vì cuối cùng đã loại bỏ được những kẻ muốn làm hại nhân dân ta. Hãy để ánh mặt trời chiếu rọi chúng ta khi bước vào một kỷ nguyên mới thịnh vượng và yên bình. Hãy để những kẻ đã lợi dụng quốc gia chúng ta trong thời kỳ suy yếu phải run sợ khi chúng ta giành lại vị thế của mình."
  crisis_of_the_sayfawa_dynasty.6.b.desc: "Những tranh giành chính trị và sự quấy rối liên tục của các cuộc đột kích [ShowCultureName('bilala_culture')] đã vượt quá khả năng chịu đựng của chúng tôi. Người dân $bilala_culture$ đã tiến sâu vào lãnh thổ của chúng tôi, thậm chí đến tận thủ đô [ShowLocationName('njimi')]. Chúng tôi không còn có thể tuyên bố chủ quyền đối với khu vực đó và buộc phải di dời. Nhiều người có thể gọi chúng tôi là yếu đuối vì đã hy sinh đất đai của mình để đảm bảo sự tồn tại của người dân. Tuy nhiên, họ không hề biết rằng chúng tôi sẽ chờ đợi thời cơ và lên kế hoạch trở lại nắm quyền. Đây không phải là một bước thụt lùi, mà chỉ là một chiến thuật khi chúng tôi tập hợp quân đội và chuẩn bị giành lại lãnh thổ đã mất."
  crisis_of_the_sayfawa_dynasty.6.a: "Chúng ta đã chiến thắng!"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  church_aspects.1.title: "Những người theo chủ nghĩa hòa bình phản đối chiến tranh."
  church_aspects.1.desc: "Một phong trào hòa bình ngày càng lớn mạnh đang lan rộng trong nhân dân [ROOT.GetCountry.GetAdjective] và thậm chí đã được nhà nước ủng hộ ở một mức độ nào đó. Mặc dù vậy, chúng ta lại đang ở trong một cuộc chiến tranh xâm lược. Mặc dù chắc chắn chúng ta có những lý do chính đáng để tấn công, nhưng những người theo chủ nghĩa hòa bình lại phản đối chiến tranh và từ chối tham chiến."
  church_aspects.1.a: "Chúng tôi sẽ tôn trọng niềm tin của họ."
@@ -7,12 +7,12 @@
  church_aspects.2.title: "Phúc thay cho những người kiến tạo hòa bình"
  church_aspects.2.desc: "Nhiều năm hòa bình đã thúc đẩy sự phát triển của phong trào hòa bình trong đức tin [ROOT.GetCountry.GetReligion.GetAdjective] ở [ROOT.GetCountry.GetName]. Một nhà thần học hòa bình đáng kính đã lên tiếng ủng hộ chế độ nhân từ của chúng ta và kêu gọi tất cả các Kitô hữu chân chính noi theo tấm gương chính trực của [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  church_aspects.2.a: "Chúng ta đều là con cái của Chúa."
- 
+
  church_aspects.3.title: "Lời thề sống nghèo khó"
  church_aspects.3.desc: "Nhiều giáo phái [ROOT.GetCountry.GetReligion.GetAdjective] bác bỏ việc tích trữ của cải của giới giáo sĩ, cho rằng điều đó gắn liền với sự suy đồi tội lỗi của Giáo hội Công giáo. Lời thề sống nghèo khó trong giới linh mục đang trở nên phổ biến và Giáo hội [ROOT.GetCountry.GetAdjective] ngày càng tập trung vào các vấn đề tâm linh và tránh can thiệp vào các vấn đề thế tục của nhà nước hoặc đất đai."
  church_aspects.3.a: "Khuyến khích việc khấn nguyện tu sĩ."
  church_aspects.3.b: "Một Giáo hội hùng mạnh có những ưu điểm riêng."
- 
+
  church_aspects.4.title: "Quý tộc tội lỗi"
  church_aspects.4.desc: "[ROOT.GetCountry.GetAdjective] Giáo hội tin rằng không ai, bất kể giàu nghèo hay địa vị, nằm ngoài luật pháp của Chúa. Tất cả những ai phạm tội đều phải bị trừng phạt tương ứng.\n\n[sinful_noble.GetName] đã công khai và trơ trẽn phạm tội tham lam, xúc phạm nghiêm trọng giới giáo sĩ và gây ra những lời kêu gọi trừng phạt."
  church_aspects.4.a: "Không ai đứng trên luật pháp của Chúa."
@@ -22,12 +22,12 @@
  church_aspects.5.desc: "Một số thành viên của Giáo hội Nhà nước chúng ta đã phải chịu đựng rất nhiều do lãi suất quá cao, nhiều tiếng nói đang được cất lên và các tờ rơi đang được lưu hành lên án 'Cho vay nặng lãi và gian lận' và tuyên bố rằng những kẻ môi giới nhỏ có thể được nhìn thấy ở mọi con phố. \n\n Quan điểm của Nhà nước và Giáo hội của chúng ta là việc tính lãi suất phù hợp với việc trở thành một người Kitô hữu tốt, tuy nhiên trong một số trường hợp, dường như nó có thể dẫn đến những hành vi thái quá. Có lẽ tốt nhất là nên giảm thêm mức lãi suất cho phép để hạn chế những trường hợp tồi tệ nhất."
  church_aspects.5.a: "Hãy phớt lờ những lời chỉ trích."
  church_aspects.5.b: "Chúng ta hãy tạm thời giảm mức lãi suất tối đa."
-  
+
  church_aspects.6.title: "Phê bình Kinh Thánh chính thức"
- church_aspects.6.desc: "Việc có một bản dịch Kinh Thánh được nhà nước phê chuẩn đã góp phần rất lớn vào việc thống nhất đức tin ở đất nước chúng ta và cả công chúng nói chung lẫn hầu hết các nhà thần học đều cho rằng bản dịch của chúng ta đã tạo ra một cuốn sách trung thực hơn nhiều so với nguồn gốc của tôn giáo chúng ta.\n\nTuy nhiên, cũng có một số người cho rằng bản dịch Kinh Thánh chính thức còn nhiều thiếu sót. Trong khi một nhóm cho rằng nó đơn giản là lỗi thời và cần được hiện đại hóa, những người khác lại nghĩ rằng nó quá thiên vị nhà nước cầm quyền và chúng ta đã cố gắng sử dụng nó để xoa dịu thần dân. Những người khác lại đơn giản cho rằng nó chưa đủ và vẫn còn giữ lại nhiều lỗi đã tích lũy qua nhiều năm trong các phiên bản Kinh Thánh trước đó."
+ church_aspects.6.desc: "Việc có một bản dịch Kinh Thánh được nhà nước phê chuẩn đã góp phần rất lớn vào việc thống nhất đức tin ở đất nước chúng ta và cả công chúng nói chung lẫn hầu hết các nhà thần học đều cho rằng bản dịch của chúng ta đã tạo ra một cuốn sách trung thực hơn nhiều so với nguồn gốc của tôn giáo chúng ta.\n\nTuy nhiên, cũng có một số người cho rằng bản dịch Kinh Thánh chính thức còn nhiều thiếu sót. Trong khi một nhóm cho rằng nó đơn giản là lỗi thời và cần được hiện đại hóa, những người khác lại nghĩ rằng nó quá thiên vị nhà nước cầm quyền và chúng ta đã cố gắng sử dụng nó để xoa dịu thần dân. Những người khác lại đơn giản cho rằng nó chưa đủ và vẫn còn giữ lại nhiều lỗi đã tích lũy qua nhiều năm trong các phiên bản Kinh Thánh trước đó.[ROOT.GetCountry.GetReligion.GetAdjective]"
  church_aspects.6.a: "Hãy giữ nguyên phiên bản hiện có."
  church_aspects.6.b: "Đặt hàng bản dịch mới."
- 
+
  church_aspects.7.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] Đầu tư thu nhập của họ"
  church_aspects.7.desc: "Việc chúng ta mạnh dạn đi chệch khỏi học thuyết chung [ShowReligionGroupAdjective('christian')] để cho phép cho vay nặng lãi đã mang lại kết quả rất tốt. [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng ta giàu có hơn bao giờ hết và họ đang thịnh vượng nhờ vào lãi suất mà họ được phép tính. Để bày tỏ lòng biết ơn đối với [target_ruler.GetName], họ đã quyết định tài trợ cho một dự án ở [target_location.GetName]."
  church_aspects.7.a: "Một [ShowBuildingTypeNameWithNoTooltip('university')] mới sẽ là một sự bổ sung đáng hoan nghênh."

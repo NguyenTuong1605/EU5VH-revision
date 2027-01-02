@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #
  CHARACTER_SHORT_NAME_ORDER_DEFAULT: "$PREFIX$ $NAME$ $NUMBER$ $SUFFIX$"
  CHARACTER_SHORT_NAME_PREFIX_NAME_SUFFIX_NUMBER: "$PREFIX$ $NAME$ $SUFFIX$ $NUMBER$"
@@ -9,9 +9,9 @@
  CHARACTER_NAME_ORDER_PREFIX_LASTNAME_NAME_SUFFIX_NICKNAME_NUMBER: "$PREFIX$ $LASTNAME$ $NAME$ $SUFFIX$ $NICKNAME$ $NUMBER$"
  CHARACTER_NAME_ORDER_PREFIX_NUMBER_NICKNAME_LASTNAME_NAME_SUFFIX: "$PREFIX$ $NUMBER$ $NICKNAME$ $LASTNAME$ $NAME$ $SUFFIX$"
  CHARACTER_NAME_ORDER_TURKISH: "$PREFIX$ $LASTNAME$ $NICKNAME$ $NUMBER$ $NAME$ $SUFFIX$"
- 
+
  # Character.GetCharacterPrefixWithNoTooltip]#! #character_name [Character.GetFirstNameWithNoTooltip]#! #regnal_name [Character.GetCharacterRegnalNumWithNoTooltip]#! #nickname [Character.GetAdultNicknameWithNoTooltip]#! #lastname [Character.GetLastNameWithNoTooltip]#!#suffix_name , [Character.GetAge]#!"
- 
+
  CHARACTER_NAME_DEFAULT_CONJOINER: ""
  CHARACTER_NAME_FORMAT_FIRST_NAME: "#character_name $NAME$#!"
  CHARACTER_NAME_FORMAT_LAST_NAME: "#lastname $NAME$#!"
@@ -80,7 +80,7 @@
  patronym_suffix_belarusian_son: "avich"
  patronym_suffix_belarusian_daughter: "aŭna"
  patronym_suffix_komi: "lön"
- # 
+ #
  descendant_prefix_english: "Ô"
  descendant_prefix_gaelic: "Ó"
  descendant_prefix_gaelic_male: "Ó"
@@ -149,8 +149,8 @@
  character_title_minister_of_parliament_female: "Nghị sĩ"
  character_title_burgher_esquire: "Luật sư"
  character_title_burgher_esquire_female: "Luật sư"
- character_title_doctor: "Tiến sĩ"
- character_title_doctor_female: "Tiến sĩ"
+ character_title_doctor: "Tiến sĩ[ROOT.GetCharacter.GetCulture.Custom('character_title_prefix_doctor')]"
+ character_title_doctor_female: "Tiến sĩ[ROOT.GetCharacter.GetCulture.Custom('character_title_prefix_doctor_female')]"
  character_title_shinno: "Shinnō"
  character_title_shinno_female: "Naishinnō"
  character_title_nobility_malay: "Awang"
@@ -161,155 +161,155 @@
  colonel_default: "Đại tá"
  colonel_default_female: "Đại tá"
  colonel_default_plural: "Đại tá"
- 
+
  colonel_english: "Đại tá"
  colonel_english_female: "Đại tá"
  colonel_english_plural: "Đại tá"
- 
+
  colonel_scots: "Cornel"
  colonel_scots_female: "Cornel"
  colonel_scots_plural: "Cornels"
- 
+
  colonel_french: "Đại tá"
  colonel_french_female: "Đại tá"
  colonel_french_plural: "Đại tá"
- 
+
  colonel_spanish: "Đại tá"
  colonel_spanish_female: "Đại tá"
  colonel_spanish_plural: "Đại tá"
- 
+
  colonel_catalan: "Đại tá"
  colonel_catalan_female: "Đại tá"
  colonel_catalan_plural: "Đại tá"
- 
+
  colonel_occitan: "Đại tá"
  colonel_occitan_female: "Coronèla"
  colonel_occitan_plural: "Đại tá"
- 
+
  colonel_portuguese: "Đại tá"
  colonel_portuguese_female: "Đại tá"
  colonel_portuguese_plural: "Coronéis"
- 
+
  colonel_north_italian: "Đại tá"
  colonel_north_italian_female: "Đại tá"
  colonel_north_italian_plural: "Colonèi"
- 
+
  colonel_italian: "Đại tá"
  colonel_italian_female: "Đại tá"
  colonel_italian_plural: "Colonnelli"
- 
+
  colonel_german: "Đại tá"
  colonel_german_female: "Oberstin"
  colonel_german_plural: "Oberste"
- 
+
  colonel_frisian: "Đại tá"
  colonel_frisian_female: "Đại tá"
  colonel_frisian_plural: "Kolonellen"
- 
+
  colonel_dutch: "Đại tá"
  colonel_dutch_female: "Đại tá"
  colonel_dutch_plural: "Đại tá"
- 
+
  colonel_danish: "Đại tá"
  colonel_danish_female: "Đại tá"
  colonel_danish_plural: "Oberster"
- 
+
  colonel_norwegian: "Đại tá"
  colonel_norwegian_female: "Đại tá"
  colonel_norwegian_plural: "Oberster"
- 
+
  colonel_swedish: "Överste"
  colonel_swedish_female: "Överstinna"
  colonel_swedish_plural: "Överstar"
- 
+
  colonel_icelandic: "Ofursti"
  colonel_icelandic_female: "Ofurstynja"
  colonel_icelandic_plural: "Ofourstar"
- 
+
  colonel_finnish: "Eversti"
  colonel_finnish_female: "Everstitar"
  colonel_finnish_plural: "Everstit"
- 
+
  colonel_estonian: "Đại tá"
  colonel_estonian_female: "Đại tá"
  colonel_estonian_plural: "Kolonelid"
- 
+
  colonel_lithuanian: "Pulkininkas"
  colonel_lithuanian_female: "Pulkininkė"
  colonel_lithuanian_plural: "Pulkininkai"
- 
+
  colonel_latvian: "Pulkvedis"
  colonel_latvian_female: "Pulkvede"
  colonel_latvian_plural: "Pulkveži"
- 
+
  colonel_polish: "Pułkownik"
  colonel_polish_female: "Pułkowniczka"
  colonel_polish_plural: "Pułkownicy"
- 
+
  colonel_czech: "Plukovník"
  colonel_czech_female: "Plukovnice"
  colonel_czech_plural: "Plukovníci"
- 
+
  colonel_slovak: "Plukovník"
  colonel_slovak_female: "Plukovníčka"
  colonel_slovak_plural: "Plukovníci"
- 
+
  colonel_hungarian: "Ezredes"
  colonel_hungarian_female: "Ezredesnő"
  colonel_hungarian_plural: "Ezredesek"
- 
+
  colonel_south_slavic: "Pukovnik"
  colonel_south_slavic_female: "Pukovnica"
  colonel_south_slavic_plural: "Pukovnici"
- 
+
  colonel_bulgarian: "Polkovnik"
  colonel_bulgarian_female: "Polkovnitsa"
  colonel_bulgarian_plural: "Polkovnitsi"
- 
+
  colonel_romanian: "Đại tá"
  colonel_romanian_female: "Đại tá"
  colonel_romanian_plural: "Colonei"
- 
+
  colonel_greek: "Syntagmatárchis"
  colonel_greek_female: "Syntagmatárchissa"
  colonel_greek_plural: "Syntagmatárches"
- 
+
  colonel_russian: "Polkovnik"
  colonel_russian_female: "Polkovnitsa"
  colonel_russian_plural: "Polkovniki"
- 
+
  colonel_ruthenian: "Polkovnyk"
  colonel_ruthenian_female: "Polkovnytsia"
  colonel_ruthenian_plural: "Polkovnyky"
- 
+
  colonel_basque: "Koronel"
  colonel_basque_female: "Koronela"
  colonel_basque_plural: "Koronelak"
- 
+
  colonel_welsh: "Cyrnol"
  colonel_welsh_female: "Cyrnoles"
  colonel_welsh_plural: "Cyrnolion"
- 
+
  colonel_irish: "Coilíneál"
  colonel_irish_female: "Coilíneálaí"
  colonel_irish_plural: "Coilíneálta"
- 
+
  colonel_scottish_gaelic: "Đồng tiền"
  colonel_scottish_gaelic_female: "Ban-choirneal"
  colonel_scottish_gaelic_plural: "Coirnealan"
- 
+
  colonel_arabic: "Muqaddam"
  colonel_arabic_female: "Muqaddamah"
  colonel_arabic_plural: "Muqaddamīn"
- 
+
  colonel_breton: "Đại tá"
  colonel_breton_female: "Kolonelez"
  colonel_breton_plural: "Kolonelien"
- 
+
  colonel_low_german: "Đại tá"
  colonel_low_german_female: "Oberstin"
  colonel_low_german_plural: "Đại tá"
- 
+
  colonel_norman: "Đại tá"
  colonel_norman_female: "Đại tá"
  colonel_norman_plural: "Đại tá"
@@ -317,23 +317,23 @@
  captain_default: "Đội trưởng"
  captain_default_female: "Đội trưởng"
  captain_default_plural: "Thuyền trưởng"
- 
+
  captain_english: "Đội trưởng"
  captain_english_female: "Đội trưởng"
  captain_english_plural: "Thuyền trưởng"
- 
+
  captain_scots: "Caiptain"
  captain_scots_female: "Caiptain"
  captain_scots_plural: "Caiptains"
- 
+
  captain_french: "Đại úy"
  captain_french_female: "Đại úy"
  captain_french_plural: "Đại úy"
- 
+
  captain_spanish: "Đại úy"
  captain_spanish_female: "Đại úy"
  captain_spanish_plural: "Đại úy"
- 
+
  captain_catalan: "Capità"
  captain_catalan_female: "Đại úy"
  captain_catalan_plural: "Đại úy"
@@ -341,19 +341,19 @@
  captain_occitan: "Đại úy"
  captain_occitan_female: "Đại úy"
  captain_occitan_plural: "Đại úy"
- 
+
  captain_portuguese: "Đại úy"
  captain_portuguese_female: "Đại úy"
  captain_portuguese_plural: "Capitães"
- 
+
  captain_north_italian: "Đại úy"
  captain_north_italian_female: "Đại úy"
  captain_north_italian_plural: "Đại úy"
- 
+
  captain_italian: "Đại úy"
  captain_italian_female: "Đại úy"
  captain_italian_plural: "Đại úy"
- 
+
  captain_german: "Đại úy"
  captain_german_female: "Đại úy"
  captain_german_plural: "Đại úy"
@@ -361,31 +361,31 @@
  captain_frisian: "Đại úy"
  captain_frisian_female: "Đại úy"
  captain_frisian_plural: "Đại úy"
- 
+
  captain_dutch: "Đại úy"
  captain_dutch_female: "Đại úy"
  captain_dutch_plural: "Đại úy"
- 
+
  captain_danish: "Đại úy"
  captain_danish_female: "Đại úy"
  captain_danish_plural: "Kaptajner"
- 
+
  captain_norwegian: "Đại úy"
  captain_norwegian_female: "Đại úy"
  captain_norwegian_plural: "Đại úy"
- 
+
  captain_swedish: "Kapten"
  captain_swedish_female: "Kapten"
  captain_swedish_plural: "Kaptener"
- 
+
  captain_icelandic: "Đại úy"
  captain_icelandic_female: "Đại úy"
  captain_icelandic_plural: "Đại úy"
- 
+
  captain_finnish: "Kapteeni"
  captain_finnish_female: "Kapteenitar"
  captain_finnish_plural: "Kapteenit"
- 
+
  captain_estonian: "Kapten"
  captain_estonian_female: "Kapten"
  captain_estonian_plural: "Kaptenid"
@@ -397,51 +397,51 @@
  captain_latvian: "Kapteinis"
  captain_latvian_female: "Đại úy"
  captain_latvian_plural: "Kapteiņi"
- 
+
  captain_polish: "Đại úy"
  captain_polish_female: "Đại úy"
  captain_polish_plural: "Kapitanowie"
- 
+
  captain_czech: "Kapitán"
  captain_czech_female: "Kapitánka"
  captain_czech_plural: "Kapitáni"
- 
+
  captain_slovak: "Kapitán"
  captain_slovak_female: "Kapitánka"
  captain_slovak_plural: "Kapitáni"
- 
+
  captain_hungarian: "Kapitány"
  captain_hungarian_female: "Kapitánynő"
  captain_hungarian_plural: "Kapitányok"
- 
+
  captain_south_slavic: "Kapetan"
  captain_south_slavic_female: "Kapetanica"
  captain_south_slavic_plural: "Kapetani"
- 
+
  captain_bulgarian: "Đại úy"
  captain_bulgarian_female: "Kapitanka"
  captain_bulgarian_plural: "Kapitani"
- 
+
  captain_romanian: "Căpitan"
  captain_romanian_female: "Căpitană"
  captain_romanian_plural: "Căpitani"
- 
+
  captain_greek: "Kapetanios"
  captain_greek_female: "Kapetanissa"
  captain_greek_plural: "Kapetanioi"
- 
+
  captain_russian: "Đại úy"
  captain_russian_female: "Kapitansha"
  captain_russian_plural: "Kapitany"
- 
+
  captain_ruthenian: "Đại úy"
  captain_ruthenian_female: "Kapitanka"
  captain_ruthenian_plural: "Kapitany"
- 
+
  captain_basque: "Đại úy"
  captain_basque_female: "Kapitaina"
  captain_basque_plural: "Kapitainak"
- 
+
  captain_welsh: "Đại úy"
  captain_welsh_female: "Captenes"
  captain_welsh_plural: "Đại úy"
@@ -465,11 +465,11 @@
  captain_low_german: "Đại úy"
  captain_low_german_female: "Đại úy"
  captain_low_german_plural: "Kapteins"
- 
+
  captain_norman: "Thuyền trưởng"
  captain_norman_female: "Thuyền trưởng"
  captain_norman_plural: "Thuyền trưởng"
- 
+
  captain_roman: "Đại úy"
  captain_roman_female: "Đại úy"
  captain_roman_plural: "Đại úy"
@@ -494,7 +494,7 @@
  #
  character_address_second_person_fallback_male: "Thưa ngài"
  character_address_second_person_fallback_female: "Đức Mẹ"
- # 
+ #
  character_address_holiness: "Sự thánh thiện"
  character_address_imperial_majesty: "Hoàng thượng"
  character_address_catholic_majesty: "Đức Vua Công giáo"
@@ -8499,7 +8499,7 @@
  Elinor: "Elinor"
  Lowri: "Lowri"
  Nesta: "Nesta"
- #West Africa 
+ #West Africa
  Aaminata: "Aaminata"
  Abashe: "Abashe"
  Abdou: "Abdou"

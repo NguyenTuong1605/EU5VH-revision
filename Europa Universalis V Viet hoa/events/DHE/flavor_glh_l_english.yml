@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_glh.1.title: "Ách Tatar"
  flavor_glh.1.entry: "$flavor_glh.1.title$"
  flavor_glh.1.desc: "Sau cuộc xâm lược thành công vùng đất Rus, chúng ta đã khuất phục những kẻ tự nguyện mở cổng cho [ROOT.GetCountry.GetName]. Để duy trì quyền kiểm soát đối với các tiểu quốc [ShowCultureGroupName('russian_group')], chúng ta đã thiết lập một hệ thống cống nạp phức tạp, yêu cầu cống nạp hàng năm bằng tiền xu và binh lính có khả năng chiến đấu, nhằm ngăn chặn bất kỳ sự trỗi dậy nào và đàn áp những thách thức trong tương lai đối với quyền lực của chúng ta.\n\n Để khuyến khích sự tranh giành quyền lực giữa các hoàng tử, chúng ta đang ban tặng danh hiệu hào phóng [GetUniqueInternationalOrganization('tatar_yoke').GetLeaderTitle] cho bất cứ ai chúng ta thấy phù hợp, người đó đổi lại sẽ thu thuế thay mặt chúng ta từ các nước cống nạp còn lại."

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  #Loc macros
  bra_hre_hyperlink: "[GetUniqueInternationalOrganization('hre').GetName]"
  bra_hre_hyperlink_no_tt: "[GetUniqueInternationalOrganization('hre').GetNameWithNoTooltip]"
@@ -74,7 +74,7 @@
  turmoil_in_brandenburg.9.desc: "Khắp vùng nông thôn của [target_province.GetName], một số gia tộc lớn đã liên kết với nhau thành một liên minh chính thức. Họ thề sẽ bảo vệ lẫn nhau, tổ chức các phiên tòa chung và đồng ý chống lại bất kỳ sự can thiệp nào nữa của các quan chức hoàng gia vào công việc của họ.\n\nĐối với nhiều người dân địa phương, rõ ràng là quyền lực thực sự ở [target_province.GetNameWithNoTooltip] hiện nằm trong tay nhóm [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] này chứ không phải ở [ROOT.GetCountry.GetGovernment.GetRulerTitle] tại [ROOT.GetCountry.GetCapital.GetName]. Một số người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] thì thầm rằng việc dung túng cho những liên minh như vậy sẽ chỉ đẩy nhanh sự suy tàn của quyền lực trung ương."
  turmoil_in_brandenburg.9.a: "Hãy nhận diện giải đấu và giành được thiện cảm của họ."
  turmoil_in_brandenburg.9.b: "Phá vỡ liên minh này và khôi phục quyền lực của chúng ta."
- 
+
  nobles_in_target_province_gain_pop_satisfaction_extreme_bonus_tt: "[pops|e] thuộc về [ShowEstateTypeName('nobles_estate')] dưới sự cai trị của chúng tôi ở [target_province.GetName] sẽ rất vui mừng khi chúng tôi công nhận liên minh của họ, đạt được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
  lower_class_pop_satisfaction_weak_penalty_tt: "[lower_class|e] của [target_province.GetName] sẽ bất bình trước quyền lực vô hạn của lãnh chúa của họ, do đó phải chịu [ShowNamedValue('pop_satisfaction_weak_penalty')|+=2%] [pop_satisfaction|e]"
  nobles_in_target_province_may_agitate_locals_to_rebel_tt: "Những người bị hạ bệ [ShowEstateTypeName('nobles_estate')] của [target_province.GetName] có thể tìm cách gây bất ổn trong số những người phụ thuộc của họ để đáp trả đường lối cứng rắn của chúng ta"
@@ -101,7 +101,7 @@
  turmoil_in_brandenburg.13.a: "Phân bổ đầu tư trên toàn bộ [target_province.GetNameWithNoTooltip]."
  turmoil_in_brandenburg.13.b: "Hãy tập trung nỗ lực vào [target_location.GetNameWithNoTooltip]."
  turmoil_in_brandenburg.13.c: "Chúng ta không đủ khả năng để hào phóng như vậy."
- 
+
  every_location_in_target_province_gains_center_of_urbanization_modifier_tt: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được [GetModifier('center_of_urbanization_modifier').GetNameWithTooltip] [modifier|e] trong [ShowNamedValue('modifier_duration_years_very_short')] năm"
  every_location_in_target_province_gains_flourishing_capital_modifier: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được [GetModifier('flourishing_capital_modifier').GetNameWithTooltip] [modifier|e] trong [ShowNamedValue('modifier_duration_years_very_short')] năm"
  every_location_in_target_province_gains_development_mild_bonus: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được [ShowNamedValue('development_weak_bonus')|+=] [development|e]"
@@ -114,7 +114,7 @@
  turmoil_in_brandenburg.100.a: "[ROOT.GetCountry.GetNameWithNoTooltip] sẽ trở thành niềm tự hào của $bra_wittelsbach_hyperlink_no_tt$."
 
  turmoil_in_brandenburg.200.title: "Bí ẩn của [target_character.GetNameWithNoTooltip]"
- turmoil_in_brandenburg.200.desc: "[target_character.GetHisHer|U] Cái chết đến nhanh chóng và bất ngờ, nhưng [target_character.GetHisHer] di sản của [ROOT.GetCountry.GetName] vẫn còn ám ảnh [target_character.GetName]. $bra_askanier_hyperlink$, người được cho là $bra_askanier_hyperlink$ đã cai trị [ROOT.GetCountry.GetFlavorRank] đất nước chúng ta cho đến năm 1320, hóa ra lại là kẻ mạo danh và mưu mô xảo quyệt nhất trong [ROOT.GetCountry.GetAdjectiveWithNoTooltip] lịch sử! \n\n Tại [target_character.GetHisHer] đám tang, [target_character.GetHisHer] ngôi mộ cũ đã được đào lên để [target_character.GetHeShe] có thể yên nghỉ vĩnh viễn. Tuy nhiên, buổi lễ đã kết thúc sớm khi bộ xương của [GetCharacter('bra_waldemar_askanier').GetName] - #italic $name_waldemar$#! - được phát hiện bên trong! \n\n Điều này đương nhiên mang lại rất nhiều nỗi xấu hổ cho [ROOT.GetCountry.GetNameWithNoTooltip], vì chỉ một cá nhân đã lừa dối cả đất nước..."
+ turmoil_in_brandenburg.200.desc: "[target_character.GetHisHer|U] Cái chết đến nhanh chóng và bất ngờ, nhưng [target_character.GetHisHer] di sản của [ROOT.GetCountry.GetName] vẫn còn ám ảnh [target_character.GetName]. , người được cho là $bra_askanier_hyperlink$ đã cai trị [ROOT.GetCountry.GetFlavorRank] đất nước chúng ta cho đến năm 1320, hóa ra lại là kẻ mạo danh và mưu mô xảo quyệt nhất trong [ROOT.GetCountry.GetAdjectiveWithNoTooltip] lịch sử! \n\n Tại [target_character.GetHisHer] đám tang, [target_character.GetHisHer] ngôi mộ cũ đã được đào lên để [target_character.GetHeShe] có thể yên nghỉ vĩnh viễn. Tuy nhiên, buổi lễ đã kết thúc sớm khi bộ xương của [GetCharacter('bra_waldemar_askanier').GetName] - #italic $name_waldemar$#! - được phát hiện bên trong! \n\n Điều này đương nhiên mang lại rất nhiều nỗi xấu hổ cho [ROOT.GetCountry.GetNameWithNoTooltip], vì chỉ một cá nhân đã lừa dối cả đất nước..."
  turmoil_in_brandenburg.200.a: "Sao chuyện này lại có thể xảy ra? Chúng ta thông minh hơn thế mà..."
 
  turmoil_in_brandenburg.300.title: "Một trận chiến trường kỳ đã kết thúc."
@@ -255,7 +255,7 @@
  turmoil_in_brandenburg.1200.desc: "Sau nhiều năm quản lý yếu kém $bra_wittelsbach_hyperlink$, gia tộc [emperor_dynasty.GetName] đã tiếp quản việc quản lý [bra_country.GetName]. Mặc dù ý định của chúng tôi đối với [bra_country.GetFlavorRank] là chân thành và vì lợi ích tốt nhất của họ, nhưng rõ ràng là những nỗ lực của chúng tôi không đủ để khắc phục thiệt hại do sự bỏ bê $bra_wittelsbach_hyperlink_no_tt$ gây ra. \n\n Một trong những cố vấn của triều đình chúng tôi, [hohenzollern_character.GetName], đã thể hiện năng lực tuyệt vời trong các vấn đề hành chính và ngoại giao. Việc giao cho [hohenzollern_character.GetHimHer] phụ trách [bra_country.GetNameWithNoTooltip] và trao cho [hohenzollern_character.GetHimHer] quyền tự chủ cần thiết có thể giúp [bra_country.GetNameWithNoTooltip] phục hồi."
  turmoil_in_brandenburg.1200.a: "Chúng ta sẽ giao phó [hohenzollern_character.GetShortNameWithNoTooltip] với [bra_country.GetFlavorRank]."
  turmoil_in_brandenburg.1200.a.tt: "[ruler|e] của [bra_country.GetName] sẽ được thay thế bằng [hohenzollern_character.GetName]"
- turmoil_in_brandenburg.1200.b: "Vớ vẩn. Chúng ta vẫn có thể tự lãnh đạo bản thân mình."
+ turmoil_in_brandenburg.1200.b: "Vớ vẩn. Chúng ta vẫn có thể tự lãnh đạo bản thân mình.[bra_country.GetNameWithNoTooltip]"
 
  turmoil_in_brandenburg.1201.title: "[hohenzollern_character.GetNameWithNoTooltip] - Vị vua mới của [bra_country.GetNameWithNoTooltip]"
  turmoil_in_brandenburg.1201.desc: "Sau nhiều năm $bra_wittelsbach_hyperlink$ quản lý yếu kém, các lãnh chúa của [emperor_country.GetName] đã tiếp quản [bra_country.GetName]. Mặc dù ý định của họ là vì lợi ích tốt nhất của chúng ta, nhưng nghĩa vụ của họ đối với $bra_hre_hyperlink$ đã khiến họ không thể cai trị vùng đất của chúng ta một cách tận tâm hơn bất kỳ thành viên nhiệt tình nào của triều đại $bra_wittelsbach_hyperlink_no_tt$.\n\nMay mắn thay cho chúng ta, [emperor_ruler.GetName] đã biết về tình hình và đã cử cố vấn tài năng nhất của [emperor_ruler.GetHisHer], [hohenzollern_character.GetName], đến quản lý [bra_country.GetNameWithNoTooltip] một cách tự chủ."
@@ -302,7 +302,7 @@
  turmoil_in_brandenburg.1303.desc: "Mặc dù phải mất nhiều năm và nhiều chiến dịch, cuối cùng chúng ta cũng đã kiềm chế được bọn [ShowEstateTypeName('nobles_estate')] ngạo mạn. Hiện tại, tất cả các tuyến đường thương mại trong nước đều an toàn khỏi bọn cướp xuất thân quý tộc, và không người dân thường nào phải sợ hãi. Hơn nữa, hầu hết nông dân sẽ không còn phải trả tiền bảo kê cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  turmoil_in_brandenburg.1303.a: "[ROOT.GetCountry.GetFlavorRank] đã hoàn chỉnh trở lại."
  STATIC_MODIFIER_NAME_PRU_end_of_robber_barons: "Kết thúc kỷ nguyên của các ông trùm công nghiệp"
- 
+
  turmoil_in_brandenburg.1304.title: "Trừng phạt các ông trùm tư bản"
  turmoil_in_brandenburg.1304.entry: "$turmoil_in_brandenburg.1304.title$"
  turmoil_in_brandenburg.1304.desc: "Mặc dù chúng ta đã giành chiến thắng trong cuộc đấu tranh chống lại những kẻ nổi loạn [ShowEstateTypeName('nobles_estate')], nhiều người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] tin rằng chỉ đánh bại chúng thôi thì chẳng đạt được gì, và [ROOT.GetCountry.GetGovernment.GetRulerTitle] nên bắt chúng phải trả giá cho sự phản bội của mình. Trong khi nhiều người ủng hộ biện pháp này, những người khác lại cho rằng việc gây thêm sự xa lánh là không cần thiết, đặc biệt là khi chúng ta đã tái khẳng định quyền kiểm soát của mình."

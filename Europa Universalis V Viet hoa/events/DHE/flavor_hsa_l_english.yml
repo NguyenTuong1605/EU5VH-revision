@@ -1,11 +1,11 @@
-﻿l_english: 
- 
+﻿l_english:
+
  flavor_hsa.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hsa.1.entry: "Georg Giese, thương gia Hanseatic"
  flavor_hsa.1.desc: "Thương nhân [target_character.GetName], người trước đây từng làm việc ở [ShowLocationName('london')] với tư cách là thành viên của Liên minh Hanseatic, đã trở về [ShowLocationName('gdansk')]. Ông sắp kết hôn với Christine Krüger, con gái của một công dân danh giá ở Danzig, và hiện đang tìm kiếm một cơ hội mới."
  flavor_hsa.1.a: "Hãy thuê anh ta."
  flavor_hsa.1.b: "Hãy phớt lờ hắn đi."
- 
+
  flavor_hsa.2.title: "Công nghệ đóng tàu"
  flavor_hsa.2.entry: "$flavor_hsa.2.title$"
  flavor_hsa.2.desc: "Chúng tôi, Hansa, bán tàu thuyền khắp châu Âu, từ [ShowAreaName('baltic_area')] đến [ShowRegionName('italy_region')]. Thật vậy, các xưởng đóng tàu của chúng tôi ở [ShowLocationName('lubeck')] và [ShowProvinceDefinitionName('danzig_province')] thống trị thị trường với tư cách là nguồn cung cấp chính các tàu thuyền chất lượng cao tuyệt vời và các thợ đóng tàu lành nghề. Tuy nhiên, [GetCountry('HOL').GetName] hiện đang tìm cách nâng tầm [GetCountry('HOL').GetCapital.GetName] thành một điểm tựa quan trọng ở cuối các tuyến đường thương mại, và các thợ đóng tàu của họ ngày càng táo bạo hơn. Nếu kỹ thuật của chúng tôi tiếp tục lan rộng từ các thị trấn [ROOT.GetCountry.GetAdjective] đến tay [GetCountry('HOL').GetAdjectiveWithNoTooltip], chúng tôi có thể sớm thấy mình đang tài trợ cho sự trỗi dậy của một đối thủ."
@@ -14,7 +14,7 @@
  STATIC_MODIFIER_NAME_hsa_spread_shipbuilding_technology: "Truyền bá công nghệ đóng tàu"
  STATIC_MODIFIER_DESC_hsa_spread_shipbuilding_technology: "Hansa đã đồng ý phổ biến công nghệ đóng tàu của mình ngay cả khi Hà Lan trở thành đối thủ cạnh tranh."
  holland_continue_benefiting_tt: "[GetCountry('HOL').GetName] sẽ tiếp tục nghiên cứu mà không bị cản trở"
- 
+
  flavor_hsa.3.title: "Tagfahrt"
  flavor_hsa.3.desc: "Khi một người cai trị mới được tuyên bố, theo thông lệ, người ta sẽ tổ chức một [ROOT.GetCountry.GetGovernment.GetParliament.GetName] nơi các thành viên của liên minh được mời tham gia cuộc họp trung ương. Các cộng đồng thành viên đã chọn #italic Ratssendeboten#! hoặc các sứ giả để đại diện cho sự đồng thuận địa phương của họ về vấn đề này tại [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Vòng thảo luận này đã nêu ra một số vấn đề liên quan đến thương mại, hành chính và nỗ lực quân sự của chúng ta trong và ngoài nước. Vì các sứ giả chưa thể đi đến kết luận về việc chúng ta nên giải quyết vấn đề nào trong số này, và mặc dù việc xây dựng sự đồng thuận tại [ROOT.GetCountry.GetGovernment.GetParliament.GetName] được cho là tuân theo truyền thống Einung của người Hạ Saxon, nên nhiệm vụ của chúng ta là phải quyết định vấn đề nào cần giải quyết."
  flavor_hsa.3.a: "Tập trung vào các vấn đề của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
@@ -24,7 +24,7 @@
  flavor_hsa.3.c: "Chúng ta sẽ nghe về [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]."
  flavor_hsa.3.c.entry: "Chúng ta sẽ nghe về $peasants_estate$."
  flavor_hsa.3.d: "Chúng ta sẽ không thiên vị ai cả!"
- 
+
  flavor_hsa.4.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hsa.4.entry: "Heinrich Sudermann, Syndic"
  flavor_hsa.4.desc: "Một quan chức của Liên minh Hanseatic từ [ShowLocationName('cologne')], [target_character.GetName], đã được bầu vào chức vụ Syndic năm 1556. Ông trở thành một quan chức thường trực được đào tạo về luật, người đã làm việc để bảo vệ và mở rộng các thỏa thuận ngoại giao của các thành phố thành viên Hansa."
@@ -69,4 +69,3 @@
  flavor_hsa.9.desc: "Ai cũng biết rằng các nghệ sĩ thường khá lập dị. [GetCharacter('bernt_notke_script').GetName] là một ví dụ điển hình, thể hiện kỹ năng nghệ thuật tuyệt vời trong việc miêu tả chủ đề u ám nhất: cái chết. Thật vậy, [GetCharacter('bernt_notke_script').GetHerHis] kỹ năng đã khắc họa điệu nhảy rùng rợn của Thần Chết khi ông ta thực hiện nhiệm vụ của mình, cướp đi sinh mạng của tất cả mọi người một cách bừa bãi, từ Hoàng đế và Giáo hoàng cao quý nhất đến người nông dân thấp kém nhất. \n\n Tác phẩm được đặt tên là [ShowWorkOfArtName('danse_macabre_art')] và trải rộng hàng chục mét, minh chứng cho tâm hồn và tài năng của nghệ sĩ được khắc họa bằng mực…"
  flavor_hsa.9.a: "Chúng ta nhất định phải có nó!"
  flavor_hsa.9.b: "Hơi rùng rợn quá so với sở thích của chúng tôi."
- 

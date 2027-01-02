@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  slave_trade.1.title: "Những kẻ buôn nô lệ"
  slave_trade.1.desc: "Số lượng thương nhân [slaver_country.GetAdjectiveWithNoTooltip] tìm đến thị trường của chúng ta đã tăng từ nhỏ giọt lên thành dòng chảy ổn định. Mối quan tâm chính của họ dường như là mua nô lệ trực tiếp hoặc thông qua việc mua hàng hóa thương mại mà chúng ta có thể dùng để đổi lấy nô lệ. Cho đến nay, điều này đã làm cho một số thủ lĩnh địa phương trở nên rất giàu có, đây là một sự phát triển nguy hiểm vì nó vừa trao quyền cho những người có thế lực địa phương này vừa làm nghèo các khu định cư xung quanh.\n\n Những người buôn nô lệ của [ROOT.GetCountry.GetCapital.GetName] đang yêu cầu chúng ta tạo ra một khuôn khổ nhất quán hơn và điều chỉnh hoạt động buôn bán thông qua độc quyền hoàng gia. Bản thân các thương nhân từ [slaver_country.GetLongName] cũng dường như quan tâm đến các thỏa thuận chính thức và lâu dài hơn."
  slave_trade.1.a: "Hãy thỏa thuận với các thương nhân."

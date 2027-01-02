@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ACTION_COST: "Sử dụng $PRICE$ để nhận được các hiệu ứng sau:"
  #
  call_jihad: "Gọi $jihad$"
@@ -78,7 +78,7 @@
  indulge_in_bloodbath_desc: "Hãy thỏa sức giết hại kẻ thù của chúng ta."
  favor_god: "Hãy ưu ái một vị thần"
  favor_god_desc: "Ưu ái một trong số [gods|e], nhưng có thể làm phật lòng những người khác."
- favor_god_why: "Không ưu ái tất cả mọi người một cách bình đẳng."
+ favor_god_why: "Không ưu ái tất cả mọi người một cách bình đẳng.[gods|e]"
  favor_god_choose_god: "Chọn một [god|e] để ưu tiên"
  stop_favoring_god: "Hãy ngừng ưu ái một vị thần nào cả."
  stop_favoring_god_desc: "Chúng ta sẽ ngừng ưu ái một [god|e] duy nhất và thay vào đó tôn thờ tất cả chúng một cách bình đẳng."
@@ -146,7 +146,7 @@
 
  #
  improve_our_cultural_view: "Cải thiện quan điểm văn hóa của chúng ta"
- improve_our_cultural_view_desc: "Hãy nỗ lực để cải thiện quan điểm của chúng ta về người khác."
+ improve_our_cultural_view_desc: "Hãy nỗ lực để cải thiện quan điểm của chúng ta về người khác.[culture|e]"
  improve_our_cultural_view_effect: "[SCOPE.sCountry('actor').GetName] đã cải thiện ý kiến của họ về [culture|e] [SCOPE.sCulture('target').GetName]."
  improve_our_cultural_view_choose_culture: "Chọn một [culture|e] để cải thiện ý kiến của chúng tôi về:"
 
@@ -156,7 +156,7 @@
  reduce_our_cultural_view_desc: "Cố gắng làm cho [culture|e] có ấn tượng xấu hơn về người khác."
  reduce_our_cultural_view_effect: "[SCOPE.sCountry('actor').GetName] đã làm cho [culture|e] ý kiến của họ về [SCOPE.sCulture('target').GetName] trở nên tồi tệ hơn."
  reduce_our_cultural_view_choose_culture: "Chọn một [culture|e] để làm cho ý kiến của chúng ta về: trở nên tồi tệ hơn"
- 
+
  train_general: "Tướng quân"
  train_general_desc: "Hãy chi [army_tradition|e] [army_tradition_i|e] để đào tạo một [general|e] mới. Họ sẽ không được phép trở thành thành viên của [cabinet|e] chúng tôi."
  train_general_effect: "Một [general|e] mới được đào tạo và nhập cảnh vào nước ta."
@@ -248,26 +248,26 @@
  ESTATE_PRIVILEGE_LOYALTY_IMPACT_T: "[estate_satisfaction|e] thay đổi khi cấp quyền này [privilege]:"
 
  BRIBE_ESTATE_T: "Hối lộ điền trang"
- 
+
  bribe_estate: "Hối lộ điền trang"
  bribe_estate_desc: "Đưa [gold|e] để tạm thời cải thiện [estate_satisfaction|e]."
- 
+
  PERFORM_REDUCTION_T: "Thực hiện giảm thiểu"
  perform_reduction: "Thực hiện giảm thiểu"
  perform_reduction_desc: "Giảm sức mạnh của [estate|e] bằng cách phá hủy [buildings|e] của chúng, điều này sẽ có tác động đến [estate_satisfaction|e] của chúng."
- 
+
 
  migrate_pop_based_country_select_source_area: "Chọn [area|e] để di chuyển [pops|e] từ:"
  migrate_pop_based_country_select_source_province: "Chọn [province|e] để di chuyển [pops|e] từ:"
  migrate_pop_based_country_select_destination_province: "Chọn [province|e] để di chuyển [pops|e] đến:"
 
  choose_country_for_diplo_action: "Chọn quốc gia:"
- 
+
  treasure_voyage_select_destination_area: "Chọn [area|e] làm điểm đến:"
  treasure_voyage_select_location: "Chọn bắt đầu [location|e]:"
  treasure_voyage_select_character: "Chọn trưởng đoàn [character|e]:"
  treasure_voyage_select_value_of_gifts: "Chọn số lượng [gold|e] để bỏ vào quà tặng:"
- 
+
  ADD_TO_IO_TOOLTIP_T: "Thêm [LocationView.GetLocation.GetNameWithNoTooltip] vào [InternationalOrganization.GetNameWithNoTooltip]"
  REMOVE_FROM_IO_TOOLTIP_T: "Xóa [LocationView.GetLocation.GetNameWithNoTooltip] khỏi [InternationalOrganization.GetNameWithNoTooltip]"
  add_location_to_international_organization: "Thêm địa điểm vào Tổ chức quốc tế"
@@ -352,7 +352,7 @@
  hre_emperor_cannot_vote_for_themselves_tt: "\n\n#R [hre_emperor|e] Họ không thể tự bỏ phiếu cho chính mình cho đến khi [ShowPolicyName('free_electorate_policy')] được thực hiện trước!#!"
  election_specific: "Bầu cử cho [SCOPE.sInternationalOrganization('recipient').GetLeaderTitle] của [SCOPE.sInternationalOrganization('recipient').GetName]"
  election_specific_desc: "Quyết định về [SCOPE.sInternationalOrganization('recipient').GetLeaderTitle] mới của [SCOPE.sInternationalOrganization('recipient').GetName]"
- 
+
  add_accepted_culture: "Thêm văn hóa được chấp nhận"
  add_accepted_culture_desc: "Thêm một [culture|e] mới làm [accepted_culture|e] trong [country|e] của chúng ta. Nếu đó là một nền văn hóa tương đồng, việc duy trì sẽ không tốn kém."
  add_accepted_culture_select_culture: "Chọn nền văn hóa bạn muốn thêm:"
@@ -360,7 +360,7 @@
  remove_accepted_culture: "Loại bỏ văn hóa được chấp nhận"
  remove_accepted_culture_desc: "Hạ cấp một trong số [accepted_cultures|e] của [country|e] chúng ta xuống [non_accepted_culture|e]."
  remove_accepted_culture_select_culture: "Chọn loại vi sinh vật cần loại bỏ:"
- 
+
  add_tolerated_culture: "Thêm văn hóa được dung thứ"
  add_tolerated_culture_desc: "Thêm một [culture|e] mới làm [tolerated_culture|e] trong [country|e] của chúng ta. Nếu đó là một nền văn hóa tương đồng, việc duy trì sẽ không tốn kém."
  add_tolerated_culture_select_culture: "Chọn nền văn hóa bạn muốn thêm:"
@@ -386,11 +386,11 @@
 
  migrate_pop_based_country: "Di cư dân số"
  migrate_pop_based_country_desc: "#T Di chuyển Pops#!\nChuyển [pops|e] từ [location|e] cái này sang cái khác."
- 
+
  steppe_horde_to_monarchy: "Cải cách thành một $monarchy$"
  steppe_horde_to_monarchy_desc: "Các vấn đề hiện đại ngày nay không thể được giải quyết chừng nào sự kế vị của nhà nước còn gặp nhiều nguy hiểm. Nội chiến và tranh giành ngai vàng diễn ra quá thường xuyên. Các chiến binh chia rẽ và đánh nhau thay vì tuân theo một người có quyền lực mạnh mẽ.\n\nThời đại du mục đã qua rồi. Kỷ nguyên của một [ShowGovernmentTypeNameWithNoTooltip('monarchy')] mới đang đến!"
- steppe_horde_to_monarchy_tt: "Chúng ta sẽ cải cách thành một [ShowGovernmentTypeName('monarchy')] và trở thành một quốc gia [settled|e]\n#Y Quá trình này mất 15 năm để hoàn thành#!"
- 
+ steppe_horde_to_monarchy_tt: "Chúng ta sẽ cải cách thành một [ShowGovernmentTypeName('monarchy')] và trở thành một quốc gia \n#Y Quá trình này mất 15 năm để hoàn thành#![settled_country|e]"
+
  relocate_market: "Di dời chợ"
  relocate_market_desc: "Di chuyển một [market|e] đến một [location|e] khác"
  relocate_market_select_market: "Chọn [market|e] để di chuyển:"
@@ -422,7 +422,7 @@
  dismiss_privateer: "Sa thải lính đánh thuê"
  dismiss_privateer_desc: "Loại bỏ [privateer|e] đang hoạt động trong [area|e] đã chọn."
  dismiss_privateer_select_area: "Chọn [area|e] để loại bỏ [privateer|e] khỏi:"
- 
+
  make_unit_available_for_hire: "Cho thuê"
  make_unit_available_for_hire_desc: "Hãy để một trong số [units|e] của chúng tôi có thể được một [country|e] nước ngoài tuyển dụng."
  make_unit_available_for_hire_select_unit: "Chọn [unit|e] để hiển thị:"
@@ -437,7 +437,7 @@
 #Reformation
  spread_reformation_through_trade: "Truyền bá Cải cách thông qua thương mại"
  spread_reformation_through_trade_desc: "Các thương nhân của chúng ta đi lại trên các tuyến đường thương mại ở Bắc Âu và ngày càng tiếp xúc nhiều hơn với những tư tưởng Tin Lành mới. Chúng ta có thể khuyến khích các trạm giao dịch của mình chấp nhận đức tin cải cách."
- spread_reformation_through_trade_tt: "[pops|e] được liên kết với [Hanseatic Kontors|e] của chúng tôi vẫn còn [Catholic|e] sẽ chuyển đổi thành [religion|e] đã chọn."
+ spread_reformation_through_trade_tt: "[pops|e] được liên kết với  của chúng tôi vẫn còn  sẽ chuyển đổi thành [religion|e] đã chọn.[ShowBuildingTypeName('hanseatic_kontor')][ShowReligionAdjective('catholic')]"
  embrace_the_reformation: "Hãy đón nhận cuộc Cải cách"
  embrace_the_reformation_desc: "$reformation$ đã bén rễ ở đất nước chúng ta! Có lẽ nên đón nhận thời cuộc thay đổi và được xem như một thành trì của đức tin mới."
  embrace_the_reformation_tt: "[country|e] của chúng tôi sẽ chuyển đổi thành [religion|e] đã chọn, bao gồm [ruler|e], [consort|e], [heir|e] và [children|e] của [ruler|e]."
@@ -462,7 +462,7 @@
  divorce_ruler: "Grant Ruler ly hôn"
  divorce_ruler_desc: "Sức mạnh của các cơ quan hành chính của chúng ta được quyết định bởi những hành động như trao quyền đệ đơn ly hôn hợp pháp. Điều này chắc chắn sẽ cho phép chúng ta có nhiều khả năng ngoại giao và điều hành triều đại hơn."
  choose_consort_to_divorce_from: "Chọn [consort|e] để ly hôn với"
- 
+
  summon_mystic: "Triệu hồi Thần bí"
  summon_mystic_desc: "Trong các cộng đồng tu viện của chúng ta, có những người đặc biệt tận tâm hướng đến sự gần gũi với Chúa. Những người đó, được gọi là các nhà thần bí, là những người nam và nữ có trí tuệ uyên bác, có thể giúp chúng ta dẫn dắt cõi giới tốt hơn. Chúng ta không nên ngần ngại tìm đến họ làm cố vấn khi cần thiết."
  bosnian_church_diplomacy: "Cử sứ giả đến Rome"
@@ -610,7 +610,7 @@
  POLICY_BIAS_OPINION_OF_IO_LEADER: "Ý kiến của người lãnh đạo"
  POLICY_BIAS_IMPERIAL_AUTHORITY: "$imperial_authority$"
  POLICY_VOTE_BIAS: "Từ việc muốn bỏ phiếu cho [SCOPE.sPolicy('vote').GetNameWithNoTooltip]"
- POLICY_WANTS_TO_KEEP_CURRENT_POLICY: "Từ việc muốn giữ [SCOPE.sInternationalOrganization('recipient').GetImplementedPolicyForLaw(SCOPE.sLaw('target').Self).GetName]"
+ POLICY_WANTS_TO_KEEP_CURRENT_POLICY: "Từ việc muốn giữ [SCOPE.sInternationalOrganization('recipient').GetImplementedPolicyForLaw(SCOPE.sLaw('target').Self).GetName][SCOPE.sPolicy('vote').GetNameWithNoTooltip]"
  POLICY_WANTS_TO_REMOVE_CURRENT_POLICY: "Từ mong muốn xóa [SCOPE.sInternationalOrganization('recipient').GetImplementedPolicyForLaw(SCOPE.sLaw('target').Self).GetName]"
  POLICY_REASON_TO_VOTE_FOR_PROPOSED_POLICY: "Ưu tiên [SCOPE.sPolicy('vote').GetNameWithNoTooltip] hơn [SCOPE.sInternationalOrganization('recipient').MakeScope.GetVariable('ai_io_law_target').GetPolicy.GetName]"
  POLICY_REASON_TO_VOTE_FOR_TARGET: "Ưu tiên [SCOPE.sPolicy('evaluation_policy').GetName] hơn [SCOPE.sPolicy('vote').GetNameWithNoTooltip]"
@@ -854,7 +854,7 @@
  join_the_league_war: "Tham gia [ShowSituationNameWithNoTooltip('war_of_religions')]"
  join_the_league_war_desc: "[ShowSituationName('war_of_religions')] đang diễn ra mạnh mẽ và lợi ích của chúng ta ở [GetInternationalOrganization('hre').GetName] đang bị đe dọa! Nếu chúng ta muốn ngăn chặn kẻ thù giành được lợi thế đáng kể từ cuộc chiến này, chúng ta phải hành động ngay bây giờ và tham gia vào cuộc chiến."
  join_religious_war_choose_war: "Chọn [war|e] để tham gia"
- no_valid_religious_war: "@trigger_no!Có hòa bình giữa các #YLiên minh tôn giáo#!"
+ no_valid_religious_war: "@trigger_no!Có hòa bình giữa các ên minh tôn giáo#!#Y"
  join_the_league_war_effect_tt: "Chúng ta sẽ tham gia cùng [ShowSituationNameWithNoTooltip('war_of_religions')] ở phía đã chọn."
 
  # Generalized error messages if the selector_trigger is wrong. Move and rewrite if you need a more specific localization for an error
@@ -912,7 +912,7 @@
  swe_slash_and_burn_new_farms_no_provinces: "@trigger_no! Không tìm thấy [provinces|e] phù hợp. Tỉnh mục tiêu phải:\nNằm trong khu vực Norrland hoặc Phần Lan (không bao gồm các tỉnh Phần Lan và Nyland);\nCó [population|e] dưới 10;\nCó mức phát triển dưới 20;\nChưa được hỗ trợ bởi hành động này hoặc Hành động Trục xuất Người dân."
  send_secret_royal_inspectors_no_provinces: "$no_valid_provinces$"
  aclla_distribution_no_provinces: "$no_valid_provinces$"
- 
+
  assume_fort_command_no_areas: "$no_valid_areas$"
  ennoble_no_locations: "$no_valid_locations$"
  marry_noble_no_characters: "$no_valid_characters$"
@@ -921,7 +921,7 @@
  call_appanage_to_war_no_countries: "$no_valid_countries$"
  ask_reject_curia_proposal_no_resolutions: "$no_valid_resolutions$"
  ask_curia_proposal_no_resolutions: "$no_valid_resolutions$"
- break_others_alliance_no_countries: "$no_valid_countries$"
+ break_others_alliance_no_countries: "@trigger_no!"
  give_location_to_subject_no_locations: "$no_valid_locations$"
  give_province_to_subject_no_provinces: "$no_valid_provinces$"
  enforce_landfriede_no_wars: "$no_valid_wars$"
@@ -1081,7 +1081,7 @@
  control_the_food_market_desc: "Trong thời điểm khó khăn này, ưu tiên hàng đầu của chúng ta là đảm bảo nguồn cung ngũ cốc và các loại lương thực khác, bằng cách cấm xuất khẩu. Ngay cả khi điều đó làm phật lòng các thương nhân trong nước."
  stop_control_the_food_market: "Bãi bỏ $control_the_food_market$'"
  stop_control_the_food_market_desc: "Chúng ta không còn cần những biện pháp bảo hộ này nữa, các thương nhân có thể tự do buôn bán trở lại."
- 
+
  close_the_borders: "Cô lập quốc gia"
  close_the_borders_desc: "Các thương nhân và du khách khác đang mang mầm bệnh từ các vùng lãnh thổ khác đến. Để bảo vệ người dân, chúng tôi buộc phải đóng cửa biên giới hoàn toàn đối với mọi hoạt động thương mại, bất kể thiệt hại đối với nền kinh tế là bao nhiêu."
  stop_close_the_borders: "Bãi bỏ $close_the_borders$'"
@@ -1174,8 +1174,8 @@
 
 #Columbian Exchange
  move_nw_good_to_new_location: "Lan tỏa điều tốt đẹp cho thế giới mới"
- move_nw_good_to_new_location_desc: "Chúng ta có thể phân phối một trong những mặt hàng tìm thấy ở [ShowContinentName('america')] đến bất kỳ [locations|e] nào của chúng ta, nhưng người dân địa phương sẽ không thích điều đó, và chúng ta sẽ cần phải bắt đầu lại quá trình phát triển [rgo|e] của địa điểm đó."
- move_nw_good_to_new_location_no_available_good: "@trigger_no! Bạn không [location|e] thuộc về một thị trường giao dịch hoặc sản xuất mặt hàng này [good]"
+ move_nw_good_to_new_location_desc: "Chúng ta có thể phân phối một trong những mặt hàng tìm thấy ở [ShowContinentName('america')] đến bất kỳ [locations|e] nào của chúng ta, nhưng người dân địa phương sẽ không thích điều đó, và chúng ta sẽ cần phải bắt đầu lại quá trình phát triển [rgo|e] của địa điểm đó.[markets|e]"
+ move_nw_good_to_new_location_no_available_good: "@trigger_no! Bạn không  thuộc về một thị trường giao dịch hoặc sản xuất mặt hàng này [good][markets|e][import|e][market|e]#Y#!"
  move_nw_good_to_new_location_no_available_location: "@trigger_no! Bạn không có [location|e] hợp lệ nào có thể thay thế [rgo|e] hiện tại của nó bằng một Thế giới Mới [good]"
  move_ow_good_to_new_location_no_available_location: "@trigger_no! Bạn không có [location|e] hợp lệ nào có thể thay thế [rgo|e] hiện tại của nó bằng [good] Thế giới cũ"
  move_ow_good_to_new_location_no_available_good: "@trigger_no! Không có [good] từ Cựu Thế giới nào để phát tán."
@@ -1286,7 +1286,7 @@
 
  subjugate_high_kingship_member: "$cb_high_kingship_subjugate$"
  subjugate_high_kingship_member_desc: "$cb_high_kingship_subjugate_desc$"
- 
+
 #Government Transitions
  #Generic Keys
  transition_to_monarchy: "Cải cách thành một $monarchy$"

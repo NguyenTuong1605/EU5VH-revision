@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  republic_factions.1.title: "Hạn chế của Bang hội đối với [target_goods.GetNameWithNoTooltip]"
  republic_factions.1.desc: "Việc buôn bán [target_goods.GetName] ở [target_location.GetName] đã gây ra xung đột ở [ROOT.GetCountry.GetName]. Các thương nhân muốn tự do mua bán những mặt hàng này tin rằng các phường hội kiểm soát việc sản xuất đã trở nên quá mạnh. Theo họ, giờ đây nó không khác gì một tập đoàn độc quyền gây hại cho nền kinh tế. \n\n Mặt khác, các lãnh đạo phường hội lập luận rằng tổ chức của họ đang làm cho việc sản xuất [target_goods.GetNameWithNoTooltip] hiệu quả hơn. Cho dù chúng ta đứng về phía nào, những người phản đối chính sách của chúng ta có thể sẽ phải chịu thiệt hại, hoặc thậm chí tự phá hoại hoạt động của chính họ để chứng tỏ quan điểm."
  republic_factions.1.a: "Chúng ta phải nỗ lực ban hành luật để làm suy yếu tập đoàn độc quyền này."
@@ -58,7 +58,7 @@
  republic_factions.11.title: "[target_country.GetNameWithNoTooltip] Mở cửa giao dịch"
  republic_factions.11.desc: "Bất chấp sự thù hận công khai của họ đối với chúng ta và mọi thứ chúng ta đại diện, [target_country.GetLongName] đã cho phép các thương nhân của họ có cơ hội giao dịch với chúng ta. Điều này đã mang lại cho các thương nhân của họ ảnh hưởng trong thị trường của chúng ta, nhưng thương mại là hai chiều."
  republic_factions.11.a: "Họ nên tin tưởng chúng ta hơn trong việc này."
- 
+
  republic_factions.12.title: "Ưu đãi từ [target_character.GetNameWithNoTooltip]"
  republic_factions.12.desc: "[target_estate.GetName] của [ROOT.GetCountry.GetName] đã vượt mặt các đối thủ của họ trên đấu trường chính trị, giành quyền kiểm soát chính phủ [ROOT.GetCountry.GetAdjectiveWithNoTooltip], nhưng quyền lực của họ không phải là không bị tranh chấp. \n\n[target_character.GetName], được [ROOT.GetCountry.GetFlavorRank] coi trọng vì [target_character.GetHerHis] lòng trung thành và những đóng góp cho đất nước, đã tiếp cận [ROOT.GetCountry.GetGovernment.GetCourtTitle] với một giải pháp cho vấn đề này. Theo [target_character.GetHerHim], một sự thay đổi quyền lực hiện tại có thể phá hỏng mọi thứ mà [target_estate.GetNameWithNoTooltip] đã khôn ngoan nỗ lực xây dựng. Họ tin tưởng vào sự khôn ngoan của [ROOT.GetCountry.GetGovernment.GetCourtTitle] và chính phủ [ROOT.GetCountry.GetGovernment.GetAdjective], nhưng nếu cần thêm động lực, họ có quỹ để quyên góp chính trị..."
  republic_factions.12.a: "[target_character.GetSheHe] có phải đang ám chỉ một khoản hối lộ không?"
@@ -97,7 +97,7 @@
  republic_factions.19.b: "Hãy nhượng bộ họ một chút."
 
  republic_factions.20.title: "Các thương nhân từ chối phục vụ"
- republic_factions.20.desc: "Mặc dù [ROOT.GetCountry.GetName] hết lòng vì thương mại, nhưng nhiều thương nhân nổi bật nhất của [ROOT.GetCountry.GetGovernment.GetCourtTitle] hiện đang cho rằng [ROOT.GetCountry.GetGovernment.GetCourtTitle] từ chối lắng nghe họ và đặt những lợi ích khác lên trên những lợi ích đã làm cho đất nước chúng ta giàu có. Một số thương nhân mà chúng ta dựa vào cho thương mại quốc tế đã đe dọa sẽ ngừng hợp tác hoàn toàn với [ROOT.GetCountry.GetFlavorRank]. Mặc dù chắc chắn cuối cùng chúng ta sẽ đạt được thỏa thuận, nhưng điều này sẽ cản trở sự hợp tác của chúng ta trước khi nó lắng xuống."
+ republic_factions.20.desc: "Mặc dù [ROOT.GetCountry.GetName] hết lòng vì thương mại, nhưng nhiều thương nhân nổi bật nhất của  hiện đang cho rằng [ROOT.GetCountry.GetGovernment.GetCourtTitle] từ chối lắng nghe họ và đặt những lợi ích khác lên trên những lợi ích đã làm cho đất nước chúng ta giàu có. Một số thương nhân mà chúng ta dựa vào cho thương mại quốc tế đã đe dọa sẽ ngừng hợp tác hoàn toàn với [ROOT.GetCountry.GetFlavorRank]. Mặc dù chắc chắn cuối cùng chúng ta sẽ đạt được thỏa thuận, nhưng điều này sẽ cản trở sự hợp tác của chúng ta trước khi nó lắng xuống."
  republic_factions.20.a: "Họ định đạt được điều gì với việc này?"
  uncooperative_trader: "Thương nhân không hợp tác"
 

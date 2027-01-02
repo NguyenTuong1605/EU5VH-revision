@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_liv.1.title: "[target_government_reform.GetNameWithNoTooltip]"
  flavor_liv.1.entry: "$livonian_confederation$"
  flavor_liv.1.desc: "Quyền lực của [ROOT.GetCountry.GetGovernment.GetRulerTitle] đang liên tục suy yếu và ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] lệ thuộc mạnh hơn bao giờ hết. Trong trường hợp như vậy, một đề xuất trước đây không được chấp nhận nay đã trở thành một giải pháp khả thi cho cuộc khủng hoảng này. [target_government_reform.GetName], như tên gọi của nó, sẽ thống nhất [ROOT.GetCountry.GetName] và thần dân của nó thành một liên minh, trao nhiều quyền lực cho các giám mục có đất đai và các nhân vật chư hầu khác, những người sẽ có nhiều quyền lực hơn trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của [ROOT.GetCountry.GetNameWithNoTooltip]."

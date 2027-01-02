@@ -1,5 +1,5 @@
-﻿l_english: 
- 
+﻿l_english:
+
 #Fate of the Phoenix Actions
  PERFORM_request_papal_donation_ACTION_SETUP: "Khi [country|e] yêu cầu quyên góp từ [GetCountry('PAP').GetLongNameWithNoTooltip]"
  PERFORM_request_papal_donation_ACTION_HEADER: "$MESSENGER$"
@@ -20,7 +20,7 @@
  PERFORM_grant_latin_merchants_privileges_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_grant_latin_merchants_privileges_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_grant_latin_merchants_privileges_ACTION_MAP: ""
- 
+
  PERFORM_accept_catholic_delegation_ACTION_SETUP: "Khi một [country|e] nhận được ủy quyền $catholic$ trong quá trình [ShowDisasterName('fate_of_the_phoenix')]"
  PERFORM_accept_catholic_delegation_ACTION_HEADER: "$MESSENGER$"
  PERFORM_accept_catholic_delegation_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã nhận được ủy quyền $catholic$"
@@ -30,7 +30,7 @@
  PERFORM_accept_catholic_delegation_ACTION_BTN2: "ĐƯỢC RỒI"
  PERFORM_accept_catholic_delegation_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_accept_catholic_delegation_ACTION_MAP: ""
- 
+
  PERFORM_attract_italian_engineer_ACTION_SETUP: "Khi một [country|e] thu hút một kỹ sư quân sự $italian_group$ trong [ShowDisasterName('fate_of_the_phoenix')]"
  PERFORM_attract_italian_engineer_ACTION_HEADER: "$MESSENGER$"
  PERFORM_attract_italian_engineer_ACTION_TITLE: "[SCOPE.sCountry('actor').GetName] đã thu hút một kỹ sư $italian_group$ vào dịch vụ của họ"

@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  ciompi_revolt.1.title: "Cuộc nổi dậy Ciompi"
  ciompi_revolt.1.desc: "Tiếng chuông nhà thờ vang lên báo động khi hàng ngàn nông dân và thương nhân bất mãn tràn ra đường phố [target_location.GetName], ở [target_location.GetArea.GetName]. Một cuộc nổi dậy đáng kể của tầng lớp thấp chống lại tầng lớp quý tộc cầm quyền, cuộc nổi dậy này được thúc đẩy bởi những bất bình về xã hội và kinh tế, bao gồm thuế cao và điều kiện làm việc tồi tệ. Những người Ciompi, chủ yếu gồm những người làm việc trong ngành len và các thợ thủ công khác, yêu cầu được đại diện chính trị và có quyền lợi tốt hơn. Cuộc nổi dậy này có nguy cơ dẫn đến một cuộc cải cách tạm thời trong chính quyền Florence nếu không bị tầng lớp cầm quyền đàn áp."
  ciompi_revolt.1.a: "Thời kỳ khó khăn đang ở phía trước..."
@@ -10,7 +10,7 @@
  ciompi_revolt.2.c: "[target_character.GetNameWithNoTooltip] sẽ đàm phán các điều khoản tốt hơn."
 
  ciompi_revolt.3.title: "#italic Popolo Minuto#!"
- ciompi_revolt.3.desc: "Trong cuộc nổi dậy Ciompi [GetCurrentYear], một phe phái mới gồm những công dân bất mãn, Popolo Minuto #!, đã hình thành. Bao gồm những công nhân và thợ thủ công thuộc tầng lớp thấp, họ tham gia cuộc nổi dậy để phản đối tầng lớp quý tộc cầm quyền, đóng vai trò nổi bật trong thời kỳ bất ổn này. Popolo Minuto #! tìm kiếm điều kiện làm việc tốt hơn, mức lương cao hơn và sự đại diện chính trị lớn hơn. Họ nổi tiếng với việc tham gia các cuộc giao tranh và biểu tình trên đường phố, đấu tranh cho quyền lợi của mình và đòi hỏi một xã hội công bằng hơn. Sự tham gia của họ vào cuộc nổi dậy làm nổi bật sự bất bình đẳng về kinh tế và xã hội mà tầng lớp thấp phải đối mặt trong giai đoạn này."
+ ciompi_revolt.3.desc: "Trong cuộc nổi dậy Ciompi [GetCurrentYear], một phe phái mới gồm những công dân bất mãn, Popolo Minuto #!, đã hình thành. Bao gồm những công nhân và thợ thủ công thuộc tầng lớp thấp, họ tham gia cuộc nổi dậy để phản đối tầng lớp quý tộc cầm quyền, đóng vai trò nổi bật trong thời kỳ bất ổn này. Popolo Minuto #! tìm kiếm điều kiện làm việc tốt hơn, mức lương cao hơn và sự đại diện chính trị lớn hơn. Họ nổi tiếng với việc tham gia các cuộc giao tranh và biểu tình trên đường phố, đấu tranh cho quyền lợi của mình và đòi hỏi một xã hội công bằng hơn. Sự tham gia của họ vào cuộc nổi dậy làm nổi bật sự bất bình đẳng về kinh tế và xã hội mà tầng lớp thấp phải đối mặt trong giai đoạn này.#italic#italic"
  ciompi_revolt.3.a: "Cần có một số khoản tiền để đảm bảo lòng trung thành của họ."
  ciompi_revolt.3.b: "Họ cũng phải thắt chặt chi tiêu..."
  ciompi_revolt.3.c: "Người dân tin tưởng [target_character.GetNameWithNoTooltip]!"

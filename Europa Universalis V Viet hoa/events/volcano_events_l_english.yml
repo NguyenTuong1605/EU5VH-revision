@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  STATIC_MODIFIER_NAME_volcanic_soil: "Đất núi lửa"
 
  volcano_events_weak.title: "Khói trên núi"
@@ -12,7 +12,7 @@
  volcano_events_minor.b: "Chúng ta sẽ không bị đánh bại."
 
  volcano_events_major.title: "Lửa và Cơn Thịnh Nộ"
- volcano_events_major.desc: "Trong màn đêm đen kịt bao trùm, những dòng lửa tuôn trào ào ạt xuống sườn núi hùng vĩ như một vết thương hở, màu đỏ chói lọi không thể nào phớt lờ. Một trận lở tro núi lửa rực sáng theo sau như một kẻ săn mồi thiếu kiên nhẫn, miệng há rộng háo hức nuốt chửng mọi thứ trên đường đi cho đến khi cơn đói được thỏa mãn. Không còn hy vọng gì cho những người dân bất hạnh của [ROOT.GetLocation.GetName] vì hầu hết vùng nông thôn và nhiều ngôi làng đã biến mất dưới dung nham. Cơn thịnh nộ của ngọn núi không thể kiềm chế và chỉ có tòa án này mới có thể ngăn chặn sự tàn phá."
+ volcano_events_major.desc: "Trong màn đêm đen kịt bao trùm, những dòng lửa tuôn trào ào ạt xuống sườn núi hùng vĩ như một vết thương hở, màu đỏ chói lọi không thể nào phớt lờ. Một trận lở tro núi lửa rực sáng theo sau như một kẻ săn mồi thiếu kiên nhẫn, miệng há rộng háo hức nuốt chửng mọi thứ trên đường đi cho đến khi cơn đói được thỏa mãn. Không còn hy vọng gì cho những người dân bất hạnh của [ROOT.GetLocation.GetName] vì hầu hết vùng nông thôn và nhiều ngôi làng đã biến mất dưới dung nham. Cơn thịnh nộ của ngọn núi không thể kiềm chế và chỉ có tòa án này mới có thể ngăn chặn sự tàn phá.\n\n"
  volcano_events_major.a: "Ngay cả mặt đất cũng chống lại chúng ta."
  volcano_events_major.b: "Chúng ta sẽ xây dựng lại."
 

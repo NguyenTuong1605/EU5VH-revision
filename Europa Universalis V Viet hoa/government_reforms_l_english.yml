@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  # Monarchies
  autocracy: "Chế độ chuyên chế"
  autocracy_desc: "Chế độ quân chủ chuyên chế tập trung quyền lực vào tay người cai trị. Nhà nước thường được coi là tài sản cá nhân của họ. Việc người cai trị có các bộ trưởng và người ủng hộ không phải là điều hiếm gặp, nhưng những người này sau đó được gọi là thành viên của hoàng gia."
@@ -10,7 +10,7 @@
  landgraviate_desc: "Một [ShowGovernmentReformName('landgraviate')], được đặt tên theo một #italic Landgrave#!, đóng vai trò là cơ quan tài phán trực tiếp của [GetInternationalOrganization('hre').GetName] trong các quận bị chia cắt. Landgrave là người đại diện trực tiếp cho luật pháp của [GetInternationalOrganization('hre').GetLeaderTitle] trên vùng đất của [ShowGovernmentReformNameWithNoTooltip('landgraviate')], và tước hiệu này có quyền lực và trách nhiệm tương đương với một Công tước."
  french_feudal_nobility: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Quý tộc phong kiến"
  french_feudal_nobility_desc: "Chế độ phong kiến nắm chặt [GetCountry('FRA').GetAdjective] các vấn đề triều đình. Các quý tộc quyền lực và thần dân tự trị, phi tập trung có quyền tự do và tiếng nói chưa từng có trong việc quản lý nội bộ của chúng ta."
- fra_removed_when_no_appanages_tt: "[government_reform|e] này chỉ có thể được loại bỏ thông qua $flavor_fra.1103.title$ [dynamic_historical_event|e], điều này có thể xảy ra khi không còn [ShowSubjectTypeName('appanage')] [subjects|e] nào nữa."
+ fra_removed_when_no_appanages_tt: "[government_reform|e] này chỉ có thể được loại bỏ thông qua  , điều này có thể xảy ra khi không còn [ShowSubjectTypeName('appanage')] [subjects|e] nào nữa.[decision|e]$fra_centralize_monarchy_decision.title$"
  french_appanage_reform: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Phụ lục"
  french_appanage_reform_desc: "Với tư cách là Hoàng tử dòng máu hoàng tộc, những người nắm giữ thái ấp được hưởng địa vị cao hơn trong số thần dân của [GetCountry('FRA').GetName], cũng như nhiều đặc quyền hơn. Hơn nữa, quốc vương [GetCountry('FRA').GetAdjective] được kỳ vọng sẽ dành cho họ sự tôn trọng thích đáng để đổi lấy sự hỗ trợ của họ trong các vấn đề ngoại giao."
  french_ducal_vassal_reform: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Công tước"
@@ -23,7 +23,7 @@
  of_noble_bearing_desc: "Dòng dõi cao quý đầy tự hào của chúng ta, với dáng vẻ oai phong hơn hẳn những người cai trị của bất kỳ quốc gia nào khác trên Trái đất, hẳn là điều hiển nhiên đối với tất cả mọi người!"
  national_assemblies: "Quốc hội"
  national_assemblies_desc: "Một hội đồng gồm các đại diện của toàn thể quốc gia. Tùy thuộc vào loại hình chính phủ, nó có thể có tất cả các quyền lực của chính phủ, hoặc chỉ có quyền lập pháp."
- prussian_monarchy: "[GetCountry('PRU').GetAdjectiveWithNoTooltip] Chế độ quân chủ"
+ prussian_monarchy: " Chế độ quân chủ$prussian$"
  prussian_monarchy_desc: "Một hình thức chính phủ dưới chế độ quân chủ, tập trung cao độ vào hiệu quả hành chính — đặc biệt là trong các vấn đề quân sự, nếu tình hình đòi hỏi."
  the_court_of_wards_and_liveries: "Tòa án Giám hộ và Người được ủy quyền"
  the_court_of_wards_and_liveries_desc: "Với một hệ thống tòa án giám hộ và quản lý tài sản, việc thu thuế và các khoản phí phong kiến trở nên hiệu quả hơn nhiều, nhờ vào trình độ chuyên môn được nâng cao của các quan thu thuế và một hệ thống thu ngân sách được hệ thống hóa. Tuy nhiên, giới quý tộc thường coi những tòa án như vậy là sự bóc lột sâu sắc tài sản của chính họ."
@@ -36,7 +36,7 @@
  #Milan
  mlo_council_of_justice: "Hội đồng Tư pháp"
  mlo_council_of_justice_desc: "Ban đầu là một công cụ để giải quyết các tranh chấp địa phương giữa nông dân, Hội đồng Tư pháp đã phát triển thành tòa án nổi bật nhất cả nước, xử lý các vụ án và đóng vai trò như một lá chắn bảo vệ người dân."
- 
+
  mlo_secret_council: "Hội đồng bí mật"
  mlo_secret_council_desc: "Hội đồng Bí mật là một cơ quan gồm những cá nhân xuất thân quý tộc. Quyền hạn của nó bao trùm toàn bộ lãnh địa của chúng ta, và thường xuyên xung đột với chương trình nghị sự của người cai trị. Phần lớn các quyết định quan trọng do người cai trị đưa ra hoặc thay mặt người cai trị đưa ra thường thuộc thẩm quyền xem xét của Hội đồng Bí mật."
  # Scotland
@@ -63,7 +63,7 @@
  banking_country_desc: "Chúng tôi không phải là một quốc gia; chúng tôi giống như một gia đình hơn! Hay đúng hơn, một gia đình lớn, tất cả đều hướng đến việc cung cấp dịch vụ ngân hàng cho những người có nhu cầu."
  hanseatic_merchant_federation: "Liên đoàn thương gia Hanseatic"
  hanseatic_merchant_federation_desc: "Đây là một liên đoàn thương nhân phi tập trung thống nhất dưới một liên minh. Các thành viên của liên đoàn chiếm giữ các tòa nhà đặc biệt trên toàn bộ [ShowContinentName('europe')] và nổi tiếng với tài năng buôn bán của họ."
- 
+
  diplomatic_traditions: "Truyền thống ngoại giao"
  diplomatic_traditions_desc: "Từ thời xa xưa, người dân chúng ta luôn coi trọng lời nói hơn là gươm đao, điều này cho phép chúng ta xây dựng những mối quan hệ bền vững với các đồng minh và tạo dựng danh tiếng là người trung thực và trung thành."
  colonial_subject: "Thần dân thuộc địa"
@@ -71,22 +71,22 @@
  # Steppe Horde
  legacy_of_genghis: "Di sản của $genghis_khan_name_no_tooltip$"
  legacy_of_genghis_desc: "Chúng ta là hậu duệ của vị chinh phục vĩ đại của thế giới, $genghis_khan_name_no_tooltip$. Dòng máu của ông chảy trong huyết quản chúng ta, khiến chúng ta trở thành một dân tộc kiêu hãnh và hùng mạnh, và hứa hẹn rằng bất cứ nơi nào ngựa của chúng ta có thể đưa chúng ta đến đều sẽ thuộc về chúng ta để chinh phục!"
- 
+
  #
  # Theocracies
  military_order_reform: "Lệnh quân sự"
- military_order_reform_desc: "Các Dòng Hiệp sĩ được thành lập vào thời Trung Cổ như một tổ chức chiến đấu của Giáo hội. Họ bao gồm các chiến binh, được gọi là #italic miles#!, cũng như các tu sĩ được gọi là #italic fratres#!, những người đã thề nguyện long trọng để bảo vệ và truyền bá đức tin."
+ military_order_reform_desc: "Các Dòng Hiệp sĩ được thành lập vào thời Trung Cổ như một tổ chức chiến đấu của Giáo hội. Họ bao gồm các chiến binh, được gọi là #italic miles#!, cũng như các tu sĩ được gọi là #italic fratres#!, những người đã thề nguyện long trọng để bảo vệ và truyền bá đức tin.[ShowReligionAdjective('catholic')][ShowReligionGroupAdjective('christian')]"
  abbey_reform: "Tu viện"
- abbey_reform_desc: "Các tu viện đã là trung tâm của đời sống tu viện từ thời kỳ sơ khai nhất. Trải qua nhiều thế kỷ, chúng đã trở thành những trung tâm chính của đời sống tôn giáo, tri thức và giáo dục, cũng như các trung tâm phát triển kinh tế và xã hội."
+ abbey_reform_desc: "Các tu viện đã là trung tâm của đời sống tu viện từ thời kỳ sơ khai nhất. Trải qua nhiều thế kỷ, chúng đã trở thành những trung tâm chính của đời sống tôn giáo, tri thức và giáo dục, cũng như các trung tâm phát triển kinh tế và xã hội.[ShowReligionGroupAdjective('christian')]"
  prince_bishopric_reform: "Giám mục Hoàng tử"
  prince_bishopric_reform_desc: "Một Giám mục-Vương tử là một thành viên được phong chức của một tôn giáo, đồng thời cũng là người cai trị dân sự của một lãnh thổ. Lãnh thổ tôn giáo mà Giám mục-Vương tử cai trị không nhất thiết phải trùng khớp với lãnh thổ thế tục mà họ sở hữu."
  guru_leadership_reform: "$guru$ Lãnh đạo"
  guru_leadership_reform_desc: "Đất nước được lãnh đạo bởi một người khôn ngoan $guru$, quan tâm đến nhu cầu tâm linh của người dân cũng như những vấn đề trần tục hơn và hướng dẫn những người tín ngưỡng đến sự giác ngộ."
- 
+
  primas_germaniae: "Primas Germaniae"
  primas_germaniae_plural: "Primas Germaniae"
  primas_germaniae_desc: "Chúng tôi nắm giữ danh hiệu cao quý Primas Germaniae, điều này phân biệt chúng tôi với tư cách là một trong những chức vụ giáo hội quan trọng nhất trong [GetUniqueInternationalOrganization('hre').GetName]."
- 
+
  #
  # Common
  town_specialization: "Được thiết kế riêng $game_concept_town_rights$"
@@ -218,8 +218,8 @@
  every_coastal_location_gains_tt: "Mỗi [coastal|e] [location|e] được sở hữu sẽ nhận được:"
  plutocratic_monarchy: "Chế độ quân chủ tài phiệt"
  plutocratic_monarchy_desc: "Một chế độ quân chủ quản lý tài chính bằng cách dựa vào tầng lớp thương gia và đảm bảo dòng chảy thương mại."
- 
- 
+
+
  #
  # Specific ones
  #
@@ -277,7 +277,7 @@
 
  #Iberia
  casa_de_contratacion: "Casa de Contratación"
- casa_de_contratacion_desc: "Casa de Contratación là một cơ quan quản lý các hoạt động thuộc địa. Tất cả các chuyến thám hiểm và buôn bán đều phải được cơ quan này phê duyệt, và nó thu tất cả các loại thuế thuộc địa. Casa cũng chịu trách nhiệm bảo vệ thông tin mật về các tuyến đường thương mại mới và những khám phá có giá trị."
+ casa_de_contratacion_desc: "Casa de Contratación là một cơ quan quản lý các hoạt động thuộc địa. Tất cả các chuyến thám hiểm và buôn bán đều phải được cơ quan này phê duyệt, và nó thu tất cả các loại thuế thuộc địa. Casa cũng chịu trách nhiệm bảo vệ thông tin mật về các tuyến đường thương mại mới và những khám phá có giá trị.$SPA_ADJ$"
 
  #Iberia
  intendancy_system: "Hệ thống quản lý"
@@ -326,7 +326,7 @@
  judicate_reform: "xét xử"
  judicate_reform_desc: "Hệ thống tư pháp là một loại hình chính phủ độc đáo, được định nghĩa bởi các thể chế mang tính chất cộng hòa và việc bầu ra người đứng đầu từ Tòa án Tối cao."
  diarchy_republic: "Cộng hòa lưỡng quyền"
- diarchy_republic_desc: "Không ai nên cai trị một đất nước một mình, nếu không chúng ta sẽ chẳng khác gì những bạo chúa độc đoán đang cố gắng khuất phục nhân dân ta.\nChức vụ #italicCapitano del Popolo#! sẽ là một chức vụ kép, trong đó các thành viên của gia đình [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] sẽ cùng nắm giữ chức vụ này. Sự sắp xếp này sẽ đảm bảo sự cân bằng quyền lực hành pháp."
+ diarchy_republic_desc: "Không ai nên cai trị một đất nước một mình, nếu không chúng ta sẽ chẳng khác gì những bạo chúa độc đoán đang cố gắng khuất phục nhân dân ta.\nChức vụ #italic Capitano del Popolo#! sẽ là một chức vụ kép, trong đó các thành viên của gia đình [ShowDynastyName('spinola_dynasty')] và [ShowDynastyName('doria_dynasty')] sẽ cùng nắm giữ chức vụ này. Sự sắp xếp này sẽ đảm bảo sự cân bằng quyền lực hành pháp.$republic$#italic#!"
  great_and_minor_councils_of_genoa: "Đại hội đồng và Tiểu hội đồng của [GetCountry('GEN').GetNameWithNoTooltip]"
  great_and_minor_councils_of_genoa_desc: "Được Đô đốc Andrea Doria thành lập sau khi cải cách chính phủ [GetCountry('GEN').GetAdjective], $great_and_minor_councils_of_genoa$ là hai cơ quan lập pháp của nhà nước. Đại Hội đồng đại diện cho các thành viên của [ShowEstateTypeName('burghers_estate')] trong khi Hội đồng nhỏ bao gồm [ShowEstateTypeName('nobles_estate')]."
  joint_ruling_monarchy: "Phán quyết chung"
@@ -339,13 +339,13 @@
 
  the_mestnichestvo: "Mestnichestvo"
  the_mestnichestvo_desc: "Hệ thống Mestnichestvo là một hệ thống cổ xưa phân bổ các chức vụ nhà nước cho người dân dựa trên niên đại của dòng dõi và thâm niên mà họ nắm giữ trong gia đình. Biểu hiện rõ ràng nhất của hệ thống này là thứ tự chỗ ngồi của các Boyar tại bàn ăn của Sa hoàng, phản ánh thứ bậc và vị trí ưu tiên cá nhân của họ."
- 
+
  state_controlled_church: "Nhà thờ do Nhà nước kiểm soát"
  state_controlled_church_desc: "Giáo hội đã hoàn toàn bị lệ thuộc vào nhà nước."
- 
+
  swe_age_of_freedom: "Frihetstiden"
  swe_age_of_freedom_desc: "Chúng ta đã bước vào Kỷ nguyên Tự do, trong đó [ShowEstateTypeName('crown_estate')] sẽ không còn nắm giữ quyền lực tuyệt đối nữa! Chính quyền của [GetCountry('SWE').GetName] giờ đây nằm trong tay các tầng lớp, và nhà vua không thể làm gì nếu không được sự chấp thuận của chúng ta trước."
- 
+
  ned_shipbuilding_industry: "Ngành công nghiệp đóng tàu Hà Lan"
  ned_shipbuilding_industry_desc: "Với phát minh ra #italic fluyte#!, ngành công nghiệp đóng tàu của Hà Lan đã bùng nổ. Các đơn đặt hàng trong nước và nước ngoài liên tục đổ về, và việc kinh doanh đang phát đạt! Chưa bao giờ có nhiều tàu Hà Lan ra khơi như vậy, và chưa bao giờ có nhiều người dân của chúng ta được tuyển dụng để đóng tàu như vậy."
 
@@ -360,13 +360,13 @@
 
  frisian_freedom_reform: "[ShowCultureNameWithNoTooltip('frisian')] Tự do"
  frisian_freedom_reform_desc: "[ShowCultureName('frisian')] Tự do tượng trưng cho sự bất khuất của nhân dân ta và sự phản đối chế độ phong kiến và chế độ nông nô. Họ chọn đại diện của mình trong số các địa chủ và tự quản lý đất đai. Nếu một nhà lãnh đạo nổi lên trong số họ, người đó phải tôn trọng quyền tự do của nhân dân mình, nếu không sẽ phải đối mặt với số phận tương tự như bất kỳ kẻ thù nào khác, dù đến từ bên trong hay bên ngoài."
- 
+
  dutch_republic_reform: "Cộng hòa Hà Lan"
  dutch_republic_reform_desc: "Đây là một loại hình cộng hòa mà người lãnh đạo, được gọi là #italic Thống đốc#!, cai trị suốt đời. Theo truyền thống, các phe phái ủng hộ chính phủ này đã tranh cãi về cách thức phân bổ quyền lực của Thống đốc. Những người được gọi là phe Thống đốc muốn biến Thống đốc trở nên giống #italic Người đứng đầu trong số những người ngang hàng#!, trong khi phe Cam muốn coi người lãnh đạo được bầu như một vị vua."
 
  ancient_french_taxation: "Thuế cổ đại [GetCountry('FRA').GetAdjectiveWithNoTooltip]"
  ancient_french_taxation_desc: "Trong lịch sử, thuế chỉ được áp đặt và thu khi cần thiết, chứ không phải theo một hệ thống định kỳ."
- fra_ancient_french_taxation_removal_conditions: "Có thể xóa thủ công bằng cách liên hệ #G +50.00#! [ShowSocietyDirectionName('centralization')|l] hoặc thông qua $flavor_fra.1.title$ [dynamic_historical_event|e]."
+ fra_ancient_french_taxation_removal_conditions: "Có thể xóa thủ công bằng cách liên hệ #G +50.00#! [ShowSocietyDirectionName('centralization')|l] hoặc thông qua  .[decision|e]$fra_taille_tax_decision.title$"
 
  basic_timariot_system: "Hệ thống Timar"
  basic_timariot_system_desc: "Một hệ thống sở hữu đất đai phong kiến tập trung vào việc xây dựng một lực lượng kỵ binh hùng mạnh. Các kỵ binh Sipâhi của chúng ta sẽ được cấp đất và có nghĩa vụ cung cấp lực lượng kỵ binh tương xứng với quy mô đất đai mà họ sở hữu."
@@ -413,7 +413,7 @@
  tawantinsuyu_monarchy: "Chế độ quân chủ Tawantinsuyu"
  tawantinsuyu_monarchy_desc: "Một cuộc cải cách chính phủ của Đế chế $INC_ADJ$, được điều chỉnh và phát triển từ nguồn gốc quân chủ của nó. Niềm tin tôn giáo gắn bó chặt chẽ với luật kế vị, dẫn đến việc các vị vua mới bắt đầu trị vì mà không sở hữu gì cả."
  reformed_tawantinsuyu_government: "Chính phủ Tawantinsuyu cải cách"
- reformed_tawantinsuyu_government_desc: "Chính phủ cải cách này về cơ bản tái cấu trúc [1#] nền quản trị bằng cách loại bỏ hệ thống [2#] panaca[3#] truyền thống, vốn bảo vệ tài sản và của cải của người cai trị đã khuất và do đó buộc Sapa Inca mới phải thúc đẩy mở rộng. Thay vào đó, nó tập trung toàn bộ quyền lực vào tay người lãnh đạo mới."
+ reformed_tawantinsuyu_government_desc: "Chính phủ cải cách này về cơ bản tái cấu trúc  nền quản trị bằng cách loại bỏ hệ thống  panaca truyền thống, vốn bảo vệ tài sản và của cải của người cai trị đã khuất và do đó buộc Sapa Inca mới phải thúc đẩy mở rộng. Thay vào đó, nó tập trung toàn bộ quyền lực vào tay người lãnh đạo mới.$INC_ADJ$#italic#!"
  court_of_the_star_chamber_reform: "Tòa án Ngôi sao"
  court_of_the_star_chamber_reform_desc: "Tòa án $court_of_the_star_chamber_reform$ xử lý các vụ án được coi là quá nhạy cảm hoặc phức tạp đối với các tòa án thông thường, từ tội khai man đến tội âm mưu. Mặc dù nổi tiếng về hiệu quả, tòa án này vẫn phải đối mặt với những lời chỉ trích về khả năng lạm dụng quyền lực, thiếu thủ tục tố tụng công bằng và bị sử dụng như một công cụ chính trị."
 
@@ -461,7 +461,7 @@
  legacy_of_kublai_khan_desc: "[GetCharacter('kublai_khan').GetName] là người đã củng cố quyền cai trị của chúng ta đối với $china$. Ông ta đã lấy danh xưng của [ShowCultureGroupName('chinese_group')] và tự xưng là $EMPEROR_CHINA_MALE$ của [GetUniqueInternationalOrganization('middle_kingdom').GetName]. Chừng nào chúng ta còn đi theo bước chân của ông ta, quyền lực của chúng ta đối với Ngai vàng Rồng sẽ được công nhận."
 
  three_departments_system: "Ba bộ phận"
- three_departments_system_desc: "Hệ thống Lục Bộ bắt nguồn từ các đế chế Trung Hoa cổ đại, và là cấu trúc hành chính chính của nhà nước chúng ta. Mỗi bộ chịu trách nhiệm về một số khía cạnh trong việc soạn thảo, thiết lập và xem xét lại các chính sách của nhà nước. Lục Bộ là sáu cơ quan hành pháp chính của nhà nước, được phân chia theo các lĩnh vực công việc nhà nước tương ứng: việc làm, thuế, lễ, quân sự, pháp luật và công trình công cộng."
+ three_departments_system_desc: "Hệ thống Lục Bộ bắt nguồn từ các đế chế Trung Hoa cổ đại, và là cấu trúc hành chính chính của nhà nước chúng ta. Mỗi bộ chịu trách nhiệm về một số khía cạnh trong việc soạn thảo, thiết lập và xem xét lại các chính sách của nhà nước. Lục Bộ là sáu cơ quan hành pháp chính của nhà nước, được phân chia theo các lĩnh vực công việc nhà nước tương ứng: việc làm, thuế, lễ, quân sự, pháp luật và công trình công cộng.[ShowBureaucracyTypeName('six_boards_bureaucracy')]$three_departments_system$"
  unlocked_mandarin_language_reforms_tt: "Đã mở khóa nó thông qua một [event|e]"
 
  empower_the_eunuchs: "Trao quyền cho thái giám"
@@ -480,21 +480,21 @@
  son_in_law_rule: "Luật con rể"
  son_in_law_rule_desc: "Nhà nước chúng ta có mối liên hệ mật thiết với các vấn đề triều đại của các vùng đất do [ShowCultureGroupName('mongolian_group')] cai trị ở $china$. Cốt lõi của chính phủ hiện tại của chúng ta là sự mở rộng ý chí của Yuán, 'Cha chồng' của chúng ta, và các vị vua của chúng ta có nghĩa vụ phải kết hôn với các công chúa [ShowCultureGroupNameWithNoTooltip('mongolian_group')]."
  kor_sadae_reform: "Chính sách Sadae"
- kor_sadae_reform_desc: "$kor_sadae_reform$ duy trì mối quan hệ mật thiết giữa [ShowRegionName('korea_region')] và $china$, trong đó [ShowRegionName('korea_region')] được coi là đối tác cấp dưới của $china$. Vì vậy, chúng ta vẫn phải phục tùng [GetInternationalOrganization('middle_kingdom').GetName] và phải cố gắng duy trì mối quan hệ tốt với [ShowCultureGroupName('chinese_group')]."
+ kor_sadae_reform_desc: "$kor_sadae_reform$ duy trì mối quan hệ mật thiết giữa  và , trong đó [ShowRegionName('korea_region')] được coi là đối tác cấp dưới của $china$. Vì vậy, chúng ta vẫn phải phục tùng [GetInternationalOrganization('middle_kingdom').GetName] và phải cố gắng duy trì mối quan hệ tốt với [ShowCultureGroupName('chinese_group')]."
 
  holy_imperial_monarchy_reform: "Đế chế Thần thánh"
  holy_imperial_monarchy_reform_desc: "Đế chế đã đạt đến đỉnh cao huy hoàng. Là người kế thừa hợp pháp duy nhất của Đế chế La Mã, không ai có thể phủ nhận quyền cai trị được thần thánh ưu ái của chúng ta!"
- 
+
  # Prussian
  pru_unified_legal_system: "Hệ thống pháp luật thống nhất"
  pru_unified_legal_system_desc: "Chúng tôi đã nỗ lực hết sức để thống nhất các hệ thống pháp luật nội bộ, loại bỏ các hành vi lạm dụng và sai phạm, đồng thời xây dựng một hệ thống tư pháp chuyên nghiệp."
  peuplierung_system: "Hệ thống dân cư"
  peuplierung_system_desc: "$peuplierung_system$ là một sáng kiến nhằm thu hút người nhập cư đến định cư tại các vùng dân cư thưa thớt của quốc gia."
- 
+
  # Livonian
  livonian_confederation: "Liên minh Livonia"
  livonian_confederation_desc: "Vùng đất [ShowAreaName('baltic_area')] từ lâu đã bị chia cắt, phân thành nhiều giáo phận và chư hầu phụ thuộc khác nhau. Thay vì cố gắng thống nhất Terra Mariana thành một nhà nước tập trung, chúng ta sẽ chấp nhận sự phân quyền này."
- 
+
 #Jurchen
  haixi_jurchen_reform: "Haixi [ShowCultureGroupNameWithNoTooltip('jurchen_group')]"
  haixi_jurchen_reform_desc: "$haixi_jurchen_reform$ là một nhóm người [ShowCultureGroupName('jurchen_group')] chủ yếu tập trung vào chăn nuôi hơn là nông nghiệp, điều này phân biệt họ với $jianzhou_jurchen_reform$. Họ cũng được biết đến với việc tiếp thu nhiều truyền thống [ShowCultureName('mongolian_culture')]."
@@ -532,11 +532,11 @@
  promissione_ducale_reform_desc: "Promissione Ducale đóng vai trò như lời tuyên thệ nhậm chức chính thức và thỏa thuận hợp đồng mà mỗi Doge mới đắc cử của [GetCountry('VEN').GetName] phải tuyên thệ tuân thủ."
  standardized_relazioni_reform: "Quan hệ tiêu chuẩn"
  standardized_relazioni_reform_desc: "Relazioni' là những báo cáo mà các đại sứ của chúng ta gửi cho chính phủ, nêu chi tiết tình hình chính trị, tài chính và xã hội của các quốc gia mà họ công tác."
- 
- 
+
+
  indian_sultanate_reform: "Vương quốc Hồi giáo Ấn Độ"
  indian_sultanate_reform_desc: "Được cai trị bởi một thiểu số [ShowReligionGroupName('muslim')], các Vương quốc Hồi giáo của $india$ đã phải phát triển và mở rộng các ý tưởng truyền thống [ShowReligionGroupNameWithNoTooltip('muslim')] về vương quyền. Mặc dù vẫn là các quốc gia Hồi giáo, vai trò của Dhimmi, theo truyền thống bao gồm người Do Thái và Kitô giáo, đã được mở rộng sang các tôn giáo Dharmic."
- 
+
  vij_astadiggajas: "Astadiggajas"
  vij_astadiggajas_desc: "Astadiggajas - #italic Voi Tám Phương#! - là danh hiệu tập thể được trao cho [ShowCultureName('telugu')] các học giả và nhà thơ của triều đình chúng ta. Những sáng tạo của họ ảnh hưởng đến hướng đi nghệ thuật của nền văn hóa chúng ta, và sẽ dẫn chúng ta đến một kỷ nguyên vàng mới của những thành tựu sáng tạo và trí tuệ."
  nayankara_system: "Hệ thống Nayankara"
@@ -567,7 +567,7 @@
  reichshofrat_reform_desc: "Reichshostrat đóng vai trò là cơ quan pháp lý cao nhất cho cả [GetCountry('HAB').GetName] và [GetUniqueInternationalOrganization('hre').GetName], cho phép chúng ta kiểm soát chặt chẽ hơn các quy trình pháp lý của cả thần dân trực tiếp và thần dân đế quốc."
  hab_geheimer_rat: "Chuột bí mật"
  hab_geheimer_rat_desc: "Hội đồng Geheimer Rat đóng vai trò là cơ quan cố vấn trung ương cho nhà vua. Bao gồm các quý tộc, bộ trưởng và cận thần cấp cao, hội đồng này đóng vai trò quan trọng trong việc định hình các chính sách của Đế chế."
- 
+
  #Bohemia
  bohemian_commonwealth_reform: "[GetCountry('BOH').GetAdjectiveWithNoTooltip] Khối thịnh vượng chung"
  bohemian_commonwealth_reform_desc: "Khối Thịnh vượng chung đại diện cho một hiến pháp cải cách của [GetCountry('BOH').GetFlavorRank], mang lại nhiều đặc quyền và tự do hơn cho các quốc gia khác nhau sống trong biên giới của chúng ta."
@@ -575,17 +575,17 @@
  kritai_katholikoi_reformed: "Kritai Katholikoi cải cách"
  kritai_katholikoi_reformed_desc: "Mặc dù hệ thống tư pháp do [GetCharacter('byz_andronikos_ii_palaiologos').GetName] tạo ra đã đạt được thành công ban đầu, nhưng vẫn còn những vấn đề nội bộ mà các thẩm phán đã lợi dụng để theo đuổi lợi ích của mình. Với những cải cách của Tòa án Tối cao này, các quy trình pháp lý hiện hành đã được sắp xếp hợp lý đồng thời đảm bảo không có tham nhũng giữa các thẩm phán."
  is_currently_in_disaster_for_byz_tt: "[ShowDisasterName('fate_of_the_phoenix')] hiện đang hoạt động hoặc chúng tôi đã hoàn thành nó một cách thắng lợi"
-  
+
  modern_imperial_army: "Quân đội Đế quốc hiện đại"
  modern_imperial_army_desc: "Hệ thống cũ $theme_system$ của [GetCountry('BYZ').GetName] đã chứng tỏ là sai lầm, củng cố quyền lực của các thống đốc và tướng lĩnh hơn là của người cai trị. Kết quả là, một Quân đội Hoàng gia mới đã được hình thành, nơi mà việc làm lính là một nghề nghiệp chứ không phải là một nghĩa vụ."
- 
+
  #Oman
  omani_overseas_ambitions_reform: "Tham vọng quốc tế"
  omani_overseas_ambitions_reform_desc: "Mặc dù các khái niệm về bành trướng ra nước ngoài và chủ nghĩa thực dân đã tồn tại từ thời cổ đại, chúng ta đã quan sát và áp dụng những phương thức thực dân hiện đại. Điều này sẽ cho phép chúng ta tiếp thu các phương pháp quản lý ở nước ngoài của họ và tạo ra đế chế thuộc địa của riêng mình."
 
  seven_provinces: "Bảy tỉnh"
  seven_provinces_desc: "Thay vì thống nhất tất cả các vùng đất của chúng ta dưới sự cai trị của một người, chúng ta đã chọn chia quốc gia của mình thành $seven_provinces$, mỗi vùng đều có tham vọng riêng, nhưng vẫn phục vụ chúng ta."
- 
+
  unified_admiralty_reform: "Bộ Hải quân Thống nhất"
  unified_admiralty_reform_desc: "Bộ Tư lệnh Hải quân không bao giờ nên bị chia rẽ. Nó chỉ nên phục vụ đất nước. Vì lý do đó, chúng ta đã hợp nhất nhiều bộ tư lệnh hải quân nhỏ hơn trong quốc gia."
 
@@ -601,16 +601,16 @@
 
  zur_guild_constitution: "Hiến pháp của Hội"
  zur_guild_constitution_desc: "Được chia thành Hội đồng Chính và Hội đồng Phụ, hai mươi sáu ủy viên hội đồng sẽ cai trị lãnh địa của chúng ta. Họ sẽ được tuyển chọn với số lượng ngang nhau từ các thương gia giàu có, các thợ thủ công trong phường hội và giới quý tộc. Điều này sẽ đảm bảo không phe phái nào có thể giành được đa số và cai trị mà không có sự đồng thuận của các phe phái khác."
- 
+
  dan_the_kings_law: "Luật của Nhà vua"
  dan_the_kings_law_desc: "Luật của Nhà vua là một hiến pháp chuyên chế của [GetCountry('DAN').GetName], chính thức hóa quyền lực tuyệt đối của nhà vua. Nó biến nhà vua thành người cai trị tối cao với tất cả các quyền lập pháp, hành pháp và tư pháp tập trung trong tay ông ta."
- 
+
  dan_college_of_missions: "Trường Cao đẳng Truyền giáo"
- dan_college_of_missions_desc: "Trường Cao đẳng Truyền giáo là hiệp hội do nhà nước tài trợ được thành lập để hỗ trợ các nỗ lực truyền giáo và cải đạo dân chúng sang đức tin chân chính."
+ dan_college_of_missions_desc: "Trường Cao đẳng Truyền giáo là hiệp hội do nhà nước tài trợ được thành lập để hỗ trợ các nỗ lực truyền giáo và cải đạo dân chúng sang đức tin chân chính.[GetCountry('DAN').GetAdjective]"
 
  kilwan_trade_communities: "$ZAN_ADJ$ Cộng đồng thương mại"
  kilwan_trade_communities_desc: "Một loạt các liên minh lỏng lẻo, thường do một thống đốc lãnh đạo nhằm củng cố quyền lực của các thương nhân địa phương, các cộng đồng này thúc đẩy quyền tự trị địa phương và đô thị hóa. Kỹ năng buôn bán của họ mang lại nguồn thu ổn định cho ngân khố quốc gia."
- 
+
  control_of_the_mahdali_coinage_reform: "Kiểm soát việc đúc tiền $mahdali_dynasty$"
  control_of_the_mahdali_coinage_reform_desc: "Sức mạnh của triều đại chúng ta được in dấu trên những đồng tiền lưu thông trên thị trường từ bờ biển [ShowRegionName('italy_region')] đến $india$ và xa hơn nữa. Đồng tiền ba kim loại này chủ yếu được làm từ [ShowGoodsName('copper')], [ShowGoodsName('silver')] và [ShowGoodsName('goods_gold')], và là loại tiền đầu tiên có tầm ảnh hưởng trên phạm vi đa vùng. Kiểm soát việc lưu thông của nó đồng nghĩa với sự thịnh vượng bền vững!"
 
@@ -677,7 +677,7 @@
  timurid_diwan_reform_desc: "Chúng ta nên từ bỏ các hình thức cai trị khác và hợp pháp hóa $sharia$ như luật chính thức. Điều này $timurid_diwan_reform$ sẽ cho phép chúng ta thiết lập sự cai trị Hồi giáo đúng đắn đối với bất kỳ người không theo đạo nào, cũng như giúp việc trao quyền cai trị cho người thân của chúng ta dễ dàng hơn."
 
  soyurghal_governor_reform_desc_common: "Các thống đốc của [GetCountry('TIM').GetLongName] được bổ nhiệm vào vị trí này vì họ cần thêm kinh nghiệm trước khi trở thành người cai trị tiếp theo, vì khu vực đó rất cần một thống đốc có năng lực, hoặc đơn giản là để loại trừ họ khỏi chính trường của vương quốc."
- 
+
  soyurghal_governor_reform: "Chương trình hướng dẫn Soyurghal Thống đốc"
  soyurghal_governor_reform_desc: "$soyurghal_governor_reform_desc_common$"
 
@@ -701,7 +701,7 @@
 
  lit_grand_duchy_of_lithuania_reform: "Công quốc tối cao"
  lit_grand_duchy_of_lithuania_reform_desc: "Thay vì tự cho mình ngang hàng với các công tước khác, chúng tôi chọn cách được nâng lên một vị thế thể hiện tốt hơn sức mạnh của mình."
- 
+
  cossacks_reform: "Sich Rada"
  cossacks_reform_desc: "Muốn tổ chức [ShowEstateTypeName('cossacks_estate')] dưới sự cai trị của một người, $cossacks_reform$ đặt một Hetman phụ trách lãnh đạo tất cả, phục vụ lợi ích của riêng họ hoặc lợi ích của lãnh chúa."
 
@@ -715,7 +715,7 @@
  guru_granth_sahib_reform: "$guru_granth_sahib$"
  guru_granth_sahib_reform_desc: "$guru_granth_sahib_desc$"
 
-#Malacca Formable 
+#Malacca Formable
  shahbandariyya_reform: "Shāhbandariyya"
  shahbandariyya_reform_desc: "$shahbandar_desc$"
 

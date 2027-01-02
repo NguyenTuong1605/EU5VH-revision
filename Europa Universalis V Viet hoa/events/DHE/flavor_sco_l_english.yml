@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_sco.1.title: "Sự phá vỡ của [target_character.GetDynasty.GetNameWithNoTooltip]"
  flavor_sco.1.entry: "Sự tan vỡ của dòng họ Douglas"
  flavor_sco.1.desc: "Gia đình [target_character.GetDynasty.GetName] từ lâu đã phản đối gia đình [ROOT.GetCountry.GetFlavorRank]. Những cuộc đối đầu giữa [target_character.GetName] và [target_ruler.GetName] đã lên đến mức không thể chịu đựng được, và nhiều nỗ lực gần đây của [ROOT.GetCountry.GetGovernment.GetRulerTitle] nhằm xoa dịu gia đình [target_character.GetDynasty.GetNameWithNoTooltip] đều không thành công. \n\n[target_ruler.GetNameWithNoTooltip] đã giành lại quyền kiểm soát nhiều gia đình khác trong số [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], nhưng cho đến nay [target_character.GetSheHe] vẫn chưa thể có bất kỳ động thái nào chống lại [target_character.GetDynasty.GetNameWithNoTooltip]. Nhiều ý kiến xung quanh tòa án cho rằng cần phải có một biện pháp quyết liệt hơn."
@@ -36,7 +36,7 @@
 
  flavor_sco.5.title: "Giao ước đầu tiên"
  flavor_sco.5.entry: "$flavor_sco.5.title$"
- flavor_sco.5.desc: "Một nhóm quyền lực gồm [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] người được gọi là Chúa tể của Hội thánh đã đưa ra một [ShowReligionName('calvinist')] tuyên bố mà họ gọi là #italic Giao ước đầu tiên#!, kêu gọi trục xuất Giáo hội khỏi [ShowReligionAdjective('catholic')] và chính thức chấp nhận đức tin [ShowReligionAdjective('calvinist')]. Tuy nhiên, động cơ có lẽ là để có thể tịch thu khối tài sản khổng lồ của Giáo hội ở nước ta hơn là đức tin thuần túy."
+ flavor_sco.5.desc: "Một nhóm quyền lực gồm [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] người được gọi là Chúa tể của Hội thánh đã đưa ra một [ShowReligionName('calvinist')] tuyên bố mà họ gọi là #italic Giao ước đầu tiên#!, kêu gọi trục xuất Giáo hội khỏi [ShowReligionAdjective('catholic')] và chính thức chấp nhận đức tin [ShowReligionAdjective('calvinist')]. Tuy nhiên, động cơ có lẽ là để có thể tịch thu khối tài sản khổng lồ của Giáo hội ở nước ta hơn là đức tin thuần túy.[ROOT.GetCountry.GetName][ShowReligionAdjectiveWithNoTooltip('catholic')]"
  flavor_sco.5.a: "Hãy ủng hộ các vị lãnh chúa của Hội chúng."
  flavor_sco.5.b: "Hãy chống lại các Lãnh chúa của Hội đồng."
  sco_prevent_catholic_conversion: "[ShowModifier('sco_the_first_congregation')] vô hiệu hóa [ShowCabinetActionName('promote_religion')] [cabinet_action|e] nếu [ROOT.GetCountry.GetName] [religion|e] là [ShowReligionAdjective('catholic')]."
@@ -59,7 +59,7 @@
 
  flavor_sco.8.title: "Phòng Thương mại [target_location.GetNameWithNoTooltip]"
  flavor_sco.8.entry: "Phòng Thương mại Glasgow"
- flavor_sco.8.desc: "Việc thành lập một Phòng Thương mại [ROOT.GetCountry.GetAdjective] đúng nghĩa có thể giúp ích rất nhiều cho thương mại của chúng ta và sẽ là yếu tố then chốt trong việc duy trì sự ổn định của nền kinh tế quốc gia. Một số nhân vật của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cùng với chính quyền địa phương của [target_location.GetName] đã đưa ra đề xuất, đề nghị [target_location.GetName] ứng cử để đăng cai Phòng Thương mại này."
+ flavor_sco.8.desc: "Việc thành lập một Phòng Thương mại [ROOT.GetCountry.GetAdjective] đúng nghĩa có thể giúp ích rất nhiều cho thương mại của chúng ta và sẽ là yếu tố then chốt trong việc duy trì sự ổn định của nền kinh tế quốc gia. Một số nhân vật của [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cùng với chính quyền địa phương của  đã đưa ra đề xuất, đề nghị [target_location.GetName] ứng cử để đăng cai Phòng Thương mại này."
  flavor_sco.8.a: "Ý kiến hay đấy, chúng ta hãy thực hiện cải cách thương mại."
  flavor_sco.8.b: "Nên ưu tiên thương mại tự do."
 
@@ -68,7 +68,7 @@
  flavor_sco.9.desc: "Thời thế đang thay đổi, và thời thế thay đổi tạo ra những con người thú vị. Một trong số đó là [target_character.GetName], một trong những nhân vật nổi bật nhất gần đây trong số [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')]. Ông ấy đã đưa ra những phát minh mới trong kỹ thuật khai thác mỏ, bao gồm cả các hình thức thoát nước mới cho phép chúng ta khai thác mỏ dưới biển tốt hơn. Chúng ta có thể tận dụng tối đa khả năng của ông ấy tại tòa án."
  flavor_sco.9.historical_info: "George Bruce xứ Carnock là một thương gia và kỹ sư khai thác mỏ người Scotland sống vào cuối thế kỷ 16. Ông đã giới thiệu nhiều cải tiến mới trong khai thác mỏ dưới biển, thậm chí còn được Vua James VI viếng thăm. Ông bắt đầu khai thác và buôn bán không chỉ than đá và bạc mà còn cả muối và nhiều sản phẩm khác."
  flavor_sco.9.a: "Hãy tuyển dụng anh ta."
- 
+
  flavor_sco.10.title: "Đạo luật phù thủy [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_sco.10.entry: "$flavor_sco.10.title$"
  flavor_sco.10.desc: "Sự ác cảm ngày càng tăng của công chúng đối với phù thủy và thuật phù thủy ngày càng được đưa ra trước tòa án. Các báo cáo về hoạt động của phù thủy chất đống trước [target_ruler.GetName], đòi hỏi phải giải quyết nhanh chóng. Các báo cáo rất đa dạng, từ thầy lang địa phương có vẻ vô hại bị buộc tội pha chế thuốc cho đến những cáo buộc bị quỷ ám. Thậm chí còn có một nông dân thề rằng anh ta từng bị biến thành con kỳ nhông nhưng đã khỏi bệnh.\n\nCác đề xuất về một đạo luật mới để truy tố phù thủy đang ngày càng tăng, và [ROOT.GetCountry.GetGovernment.GetRulerTitle] cũng bắt đầu bày tỏ [target_ruler.GetHerHis] ý kiến riêng của mình về vấn đề này."
@@ -232,7 +232,7 @@
  flavor_sco.1202.b: "Ý tưởng tồi tệ."
  flavor_sco.1202.tt3: "[ROOT.GetCountry.GetName] vi phạm Hiệp ước Hòa bình vĩnh cửu"
  flavor_sco.1202.historical_info: "Lễ đính hôn của Margaret Tudor, em gái của Vua Henry VIII của Anh, là một nỗ lực nhằm lập lại hòa bình và đảm bảo liên minh ngoại giao giữa Anh và Scotland. Đó là một phần của Hiệp ước Hòa bình Vĩnh cửu mà cả hai vị vua đã ký kết vào năm trước đó. Cuộc hôn nhân diễn ra vào năm 1503 khi Margaret vẫn còn là một đứa trẻ, và vua Scotland mới ngoài 30 tuổi."
- 
+
  flavor_sco.1203.title: "Vấn đề hôn nhân"
  flavor_sco.1203.desc_common: "Đã đến lúc [GetCountry('SCO').GetGovernment.GetRulerTitle] của [GetCountry('SCO').GetName] phải tìm một người phối ngẫu để duy trì quan hệ ngoại giao và đảm bảo hòa bình.\n\nNhư đã thỏa thuận trong Hiệp ước Hòa bình Vĩnh cửu, tay của bất kỳ người chị em gái chưa kết hôn nào của [GetCountry('ENG').GetGovernment.GetRuler.GetName] đều được hứa gả cho"
  flavor_sco.1203.desc: "$flavor_sco.1203.desc_common$ [GetCountry('SCO').GetNameWithNoTooltip]. Do đó, người ta đề nghị [suitable_sister.GetName] và [ROOT.GetCountry.GetGovernment.GetRuler.GetName] kết hôn, chờ sự chấp thuận của chúng tôi."
@@ -272,11 +272,11 @@
  flavor_sco.1400.entry: "Lâu đài Dunbar"
  flavor_sco.1400.desc: "Các công sự tại [target_location.GetName] đã cản trở nỗ lực chiếm giữ nó của chúng ta, và nó vẫn nằm dưới sự kiểm soát chặt chẽ của [GetCountry('SCO').GetLongName]. Mặc dù có vẻ là một công sự tương đối không quan trọng, nhưng nó nằm trên tuyến đường tiếp tế trực tiếp của chúng ta, và khả năng tiếp tế cho quân đội của chúng ta sẽ bị ảnh hưởng chừng nào [target_location.GetNameWithNoTooltip] chưa nằm dưới sự kiểm soát của chúng ta."
  flavor_sco.1400.a: "Chúng ta sẽ phải giải quyết vấn đề này."
- 
+
  flavor_sco.1401.title: "$flavor_sco.1400.title$"
  flavor_sco.1401.desc: "Lâu đài tại [target_location.GetName] vẫn đang chống cự quyết liệt trước quân xâm lược của [GetCountry('SBL').GetName], tạo ra một vết cắt giữa tuyến đường tiếp tế của chúng. Do đó, nó đã trở thành một vị trí then chốt, và chừng nào lá cờ [ROOT.GetCountry.GetAdjective] còn tung bay trên đó, khả năng tiếp tế cho quân địch sẽ bị suy yếu. Quân phòng thủ đã dựng rào chắn bên trong, và vị trí gần biển sẽ cho phép nó sống sót qua một cuộc bao vây kéo dài nếu cần thiết. Chúng ta phải đảm bảo nó vẫn nằm trong tay chúng ta."
  flavor_sco.1401.a: "Chúng tôi sẽ bảo vệ nó."
- 
+
  flavor_sco.1402.title: "Kẻ thù tại Lâu đài [target_location.GetNameWithNoTooltip]"
  flavor_sco.1402.entry: "Lâu đài Dunbar vẫn chưa thất thủ."
  flavor_sco.1402.desc.SBL: "Lâu đài tại [target_location.GetName] tiếp tục gây ra mối đe dọa cho đường tiếp tế của chúng ta. Việc chúng ta không thể xử lý và kiểm soát nó một cách hiệu quả đã dẫn đến việc quân đội không nhận được đủ tiếp tế cần thiết, và ảnh hưởng của nó đã thể hiện rõ qua tinh thần chung của binh lính. Chúng ta cần phải nhanh chóng xử lý pháo đài phiền phức đó, nếu không hậu quả sẽ càng trở nên tồi tệ hơn."
@@ -342,7 +342,7 @@
 
  flavor_sco.105.title: "Sự trỗi dậy của triều đại [target_character.GetDynasty.GetNameWithNoTooltip]"
  flavor_sco.105.entry: "Sự trỗi dậy của dòng họ Stewart (Stuart)"
- flavor_sco.105.desc: "Mặc dù [sco_ruler.GetName] đã chứng tỏ là một [ROOT.GetCountry.GetGovernment.GetRulerTitle] có năng lực, [sco_ruler.GetHisHer] nhưng các lựa chọn người kế vị của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã vấp phải sự phản đối từ nhiều người trong [sco_ruler.GetNameWithNoTooltip]. Lo sợ điều gì có thể xảy ra nếu [sco_ruler.GetNameWithNoTooltip] cai trị kết thúc, một số cố vấn trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cảm thấy [ROOT.GetCountry.GetName] có thể một lần nữa rơi vào khủng hoảng nếu người kế vị của [sco_ruler.GetHisHer] yếu kém. \n\n Để ngăn chặn một thảm họa khác có thể làm đảo lộn nền độc lập của [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một số thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất [target_character.GetName] được chỉ định làm người thừa kế mới của [sco_ruler.GetNameWithNoTooltip]. Mối liên hệ của [target_character.GetNameWithNoTooltip] với dòng máu [GetCharacter('sco_robert_the_bruce').GetDynasty.GetNameWithNoTooltip] thông qua mẹ của anh ta, [GetCharacter('sco_marjorie_bruce').GetName] cũng sẽ củng cố khả năng cai trị của anh ta đối với [ROOT.GetCountry.GetNameWithNoTooltip]."
+ flavor_sco.105.desc: "Mặc dù [sco_ruler.GetName] đã chứng tỏ là một [ROOT.GetCountry.GetGovernment.GetRulerTitle] có năng lực, [sco_ruler.GetHisHer] nhưng các lựa chọn người kế vị của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã vấp phải sự phản đối từ nhiều người trong . Lo sợ điều gì có thể xảy ra nếu [sco_ruler.GetNameWithNoTooltip] cai trị kết thúc, một số cố vấn trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cảm thấy [ROOT.GetCountry.GetName] có thể một lần nữa rơi vào khủng hoảng nếu người kế vị của [sco_ruler.GetHisHer] yếu kém. \n\n Để ngăn chặn một thảm họa khác có thể làm đảo lộn nền độc lập của [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một số thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất [target_character.GetName] được chỉ định làm người thừa kế mới của [sco_ruler.GetNameWithNoTooltip]. Mối liên hệ của [target_character.GetNameWithNoTooltip] với dòng máu [GetCharacter('sco_robert_the_bruce').GetDynasty.GetNameWithNoTooltip] thông qua mẹ của anh ta, [GetCharacter('sco_marjorie_bruce').GetName] cũng sẽ củng cố khả năng cai trị của anh ta đối với [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_sco.105.a: "Đặt tên [target_character.GetNameWithNoTooltip] là người kế nhiệm."
  flavor_sco.105.a.entry: "Hãy chỉ định ông ấy làm người kế nhiệm."
  flavor_sco.105.b: "Những người thừa kế của [sco_ruler.GetNameWithNoTooltip] sẽ chứng tỏ bản thân theo thời gian."
@@ -464,7 +464,7 @@
 
  flavor_sco.210.title: "Cuộc tán tỉnh thô bạo"
  flavor_sco.210.entry: "$flavor_sco.210.title$"
- flavor_sco.210.desc: "Nhằm phá vỡ liên minh lâu đời giữa [ROOT.GetCountry.GetName] và [GetCountry('FRA').GetName], một sứ giả từ [GetCountry('ENG').GetName] đã đến và đưa ra yêu cầu [ROOT.GetCountry.GetNameWithNoTooltip] chấm dứt mối quan hệ lâu dài với [GetCountry('FRA').GetNameWithNoTooltip]. Mặc dù Liên minh Cổ xưa ban đầu được hình thành như một hiệp ước phòng thủ chống lại [GetCountry('ENG').GetNameWithNoTooltip], nhưng các yêu cầu do [eng_ruler.GetName] gửi đến cho rằng mục đích ban đầu đã tan biến, và liên minh chỉ còn tồn tại để cho phép [GetCountry('FRA').GetNameWithNoTooltip] phát động cuộc xâm lược [GetCountry('ENG').GetNameWithNoTooltip] từ [ROOT.GetCountry.GetNameWithNoTooltip].\n\nTheo các yêu cầu, [eng_ruler.GetNameWithNoTooltip] đã hứa sẽ duy trì mối quan hệ thân thiện và hòa bình với [ROOT.GetCountry.GetNameWithNoTooltip] nếu [ROOT.GetCountry.GetNameWithNoTooltip] đồng ý với các điều khoản của họ. Tuy nhiên, nếu [ROOT.GetCountry.GetNameWithNoTooltip] từ chối, [GetCountry('ENG').GetNameWithNoTooltip] sẽ cảm thấy mình phải hành động để bảo vệ chủ quyền của mình."
+ flavor_sco.210.desc: "Nhằm phá vỡ liên minh lâu đời giữa [ROOT.GetCountry.GetName] và [GetCountry('FRA').GetName], một sứ giả từ [GetCountry('ENG').GetName] đã đến và đưa ra yêu cầu  chấm dứt mối quan hệ lâu dài với [GetCountry('FRA').GetNameWithNoTooltip]. Mặc dù Liên minh Cổ xưa ban đầu được hình thành như một hiệp ước phòng thủ chống lại [GetCountry('ENG').GetNameWithNoTooltip], nhưng các yêu cầu do [eng_ruler.GetName] gửi đến cho rằng mục đích ban đầu đã tan biến, và liên minh chỉ còn tồn tại để cho phép [GetCountry('FRA').GetNameWithNoTooltip] phát động cuộc xâm lược [GetCountry('ENG').GetNameWithNoTooltip] từ [ROOT.GetCountry.GetNameWithNoTooltip].\n\nTheo các yêu cầu, [eng_ruler.GetNameWithNoTooltip] đã hứa sẽ duy trì mối quan hệ thân thiện và hòa bình với [ROOT.GetCountry.GetNameWithNoTooltip] nếu [ROOT.GetCountry.GetNameWithNoTooltip] đồng ý với các điều khoản của họ. Tuy nhiên, nếu [ROOT.GetCountry.GetNameWithNoTooltip] từ chối, [GetCountry('ENG').GetNameWithNoTooltip] sẽ cảm thấy mình phải hành động để bảo vệ chủ quyền của mình."
  flavor_sco.210.a: "Hãy từ chối những yêu cầu [GetCountry('ENG').GetAdjectiveWithNoTooltip]!"
  flavor_sco.210.a.entry: "Hãy từ chối những yêu cầu $ENG_ADJ$!"
  flavor_sco.210.b: "Làm hài lòng [GetCountry('ENG').GetAdjectiveWithNoTooltip] [GetCountry('ENG').GetGovernment.GetRulerTitle] và cắt đứt quan hệ với [GetCountry('FRA').GetNameWithNoTooltip]."
@@ -511,5 +511,5 @@
  flavor_sco.401.a: "Hãy cùng đóng góp vào việc xuất bản [ShowWorkOfArtNameWithNoTooltip('treatise_of_human_nature')]!"
  flavor_sco.401.b: "Nhà nước không được can thiệp vào công việc [target_character.GetLastNameWithNoTooltip]."
  flavor_sco.401.b.entry: "Nhà nước không được can thiệp vào công việc của anh ta."
- 
+
 

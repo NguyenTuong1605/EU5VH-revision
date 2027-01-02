@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  megalopolis: "Siêu đô thị"
  city: "Thành phố"
  town: "Thị trấn"
@@ -83,7 +83,7 @@
  FOREIGN_BUILDING_ENTRY: "[BUILDING.GetName] trong [BUILDING.GetLocation.GetNameWithNoTooltip]: $VAL|2+=$@gold!"
  FOREIGN_BUILDING_ENTRY_EXTRA: "Và $VAL|0$ nhiều tòa nhà hơn nữa."
  FOREIGN_GOLD_BUILDINGS_T: "Từ các tòa nhà ở nước ngoài"
- FOREIGN_GOLD_BUILDINGS: "[buildings|e] nước ngoài"
+ FOREIGN_GOLD_BUILDINGS: " nước ngoài$game_concept_buildings$"
  HISTORICAL_MAX_BALANCE: "#T Số dư tối đa #! Số dư tối đa trong $AMOUNT$ tháng gần đây."
  HISTORICAL_MIN_BALANCE: "#T Số dư tối thiểu #! Số dư tối thiểu trong $AMOUNT$ tháng gần đây."
  GET_LOAN: "#color_very_light_blue $game_concept_loan$#!"
@@ -128,7 +128,7 @@
  INCOME_FROM_INFLATION: "[minting|e]: $VAL|<+=2$[gold_i]"
  EXPENSE_FROM_EXPLORATION: "Nhiệm vụ thám hiểm: $VAL|<+=2$[gold_i]"
  EXPENSE_FROM_SUBSIDIES: "Tòa nhà được trợ cấp: $VAL|<+=2$[gold_i]"
- TRADE_OVERVIEW_NON_ZERO_MERCHANTS: "Thị trường với [Player.GetAdjective] [merchant_capacity|]:"
+ TRADE_OVERVIEW_NON_ZERO_MERCHANTS: "Thị trường với [Player.GetAdjective] :[merchant_capacity|e]"
  MARKET_WITH_TOTAL_MERCHANT_CAPACITY: "[MARKET.GetShortName]: [MARKET.GetMerchantTotalCapacity(Player.Self)|2+]"
  RESOURCES_FROM_LOCATIONS: "Từ [locations|e]: $VAL|<+=2$"
  RESOURCES_FROM_BUILDINGS: "Từ [buildings|e]: $VAL|<+=2$"
@@ -619,7 +619,7 @@
  a_clan_retainer_cavalry_maintenance: "$a_clan_retainer_cavalry$ Chi phí bảo trì"
 
  TRADE_TEXT: "Buôn bán"
- 
+
   # New economy window
  NAME_SORT: "Nguồn"
  VOLUME_SORT: "Âm lượng"
@@ -722,7 +722,7 @@
  western_schism_gold_actions_price: "Thời tiết $western_schism$"
 
  lia_actions_price: "$little_ice_age$ Tình huống Hành động Chi phí"
- 
+
  #Tatar Yoke
  tatar_yoke_contribution_price: "Cống phẩm ách"
  tatar_yoke_leader_payments_price: "Thanh toán Yoke"

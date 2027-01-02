@@ -1,8 +1,8 @@
-﻿l_english: 
- 
+﻿l_english:
+
  ap_falls_desc_key: "Sau một cuộc vây hãm hỗn loạn và sự phòng thủ quả cảm của quân đồn trú, [target_location.GetName] đã thất thủ trước sức mạnh của các đạo quân hùng mạnh của chúng ta."
- ap_diplomatic_desc_key: "Với việc kết hợp [target_location.GetName] vào [scope:winner.GetFlavorRank] của [scope:winner.GetName],"
- ap_falls_desc_key_2: "Bên trong những bức tường của nó ẩn chứa một quyền lực tôn giáo mạnh mẽ, vì [target_location.GetRank.GetNameWithNoTooltip] từng là nơi đón tiếp các chức sắc của tín ngưỡng [ShowReligionAdjective('orthodox')]. Câu hỏi đặt ra là, liệu chúng ta nên bãi bỏ thể chế tương tự này hay nhận nó dưới sự bảo hộ của mình?"
+ ap_diplomatic_desc_key: "Với việc kết hợp [target_location.GetName] vào  của ,[winner.GetFlavorRank][winner.GetName]"
+ ap_falls_desc_key_2: "Bên trong những bức tường của nó ẩn chứa một quyền lực tôn giáo mạnh mẽ, vì [target_location.GetRank.GetNameWithNoTooltip] từng là nơi đón tiếp các chức sắc của tín ngưỡng . Câu hỏi đặt ra là, liệu chúng ta nên bãi bỏ thể chế tương tự này hay nhận nó dưới sự bảo hộ của mình?[target_religion.GetAdjective]"
  autocephalous_patriarchates.1.title: "Tòa Thượng phụ tự trị sụp đổ!"
  autocephalous_patriarchates.1.desc: "$ap_falls_desc_key$ Đó là nơi đặt [target_ap.GetName], và giờ đây chúng ta phải quyết định xem nên làm gì với quyền lực gia trưởng này."
  autocephalous_patriarchates.1.desc_diplomatic: "$ap_diplomatic_desc_key$ Tòa [target_ap.GetName] giờ đây thuộc quyền quản lý của chúng ta. Chúng ta có trách nhiệm quyết định phải làm gì với thể chế gia trưởng này."

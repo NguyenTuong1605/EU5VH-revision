@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  # AI Personality names (used as PdxDataLocalize(GetKey()) in CAiPersonality: :GetName)
  ai_aggressive: "Hung dữ"
  ai_expansionist: "Chủ nghĩa bành trướng"
@@ -36,7 +36,7 @@
  AI_DISPOSITION_WARY_DESC: "Điều này [country_disposition|e] có nghĩa là họ thận trọng khi ở gần bạn và sẽ miễn cưỡng nhượng bộ hoặc hạ thấp cảnh giác."
  AI_DISPOSITION_PLANNING_WAR_DESC: "Điều này [country_disposition|e] có nghĩa là họ có một khiếu nại hoặc bất bình đang được xử lý và đang chuẩn bị dùng vũ lực để giải quyết."
  AI_DISPOSITION_COVETS_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi vùng đất của bạn là một mục tiêu hấp dẫn và có thể tìm cách chinh phục hoặc khuất phục bạn khi có cơ hội."
- AI_DISPOSITION_RIVALS_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi bạn là đối thủ và sẽ chống lại lợi ích của bạn ở bất cứ đâu có thể, bao gồm cả việc hỗ trợ kẻ thù của bạn."
+ AI_DISPOSITION_RIVALS_DESC: "Điều này [country_disposition|e] có nghĩa là họ coi bạn là đối thủ và sẽ chống lại lợi ích của bạn ở bất cứ đâu có thể, bao gồm cả việc hỗ trợ kẻ thù của bạn.[antagonism|e]"
  AI_DISPOSITION_INDIFFERENT_DESC: "[country_disposition|e] Điều này cho thấy họ không có tình cảm mạnh mẽ nào đối với bạn vào thời điểm này."
 
  # Country tooltip row labels
@@ -84,7 +84,7 @@
  AI_CONQUER_DESIRE_NO_SELECTION: "Chọn một quốc gia để xem các mục tiêu chiến lược của họ."
  AI_CONQUER_DESIRE_LOCATION_OWNED: "[COUNTRY.GetLongName] đã sở hữu địa điểm này."
  AI_CONQUER_DESIRE_LOCATION_NONE: "[COUNTRY.GetLongName] không có hứng thú chinh phục địa điểm này."
- AI_CONQUER_DESIRE_LOCATION_SCORE: "[COUNTRY.GetLongName] có $ ĐIỂM|2/%G$ mong muốn đối với địa điểm này!"
+ AI_CONQUER_DESIRE_LOCATION_SCORE: "[COUNTRY.GetLongName] có  mong muốn đối với địa điểm này!$SCORE|2/%G$"
 
  # Map mode names and descriptions
  ai_personality_mapmode: "Nhân vật nổi bật của các quốc gia"

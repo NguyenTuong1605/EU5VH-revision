@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_sie.1.title: "Banca Monte dei Paschi"
  flavor_sie.1.entry: "$flavor_sie.1.title$"
  flavor_sie.1.desc: "Các Núi của Lòng Thương Xót, hay #italic Monte di Pietà#! đang ngày càng trở nên phổ biến ở đất nước chúng ta và xung quanh chúng ta. Chúng là các tổ chức từ thiện, sử dụng quỹ từ các nhà hảo tâm để cho phép những người kém may mắn tiếp cận các khoản vay lãi suất thấp. Tài trợ cho một trong những tổ chức như vậy ở [monte_paschi_bank_hq.GetName] sẽ góp phần làm tăng sự giàu có và thịnh vượng chung của [ROOT.GetCountry.GetFlavorRank] chúng ta, và đóng vai trò như ngân hàng quốc gia của chúng ta."

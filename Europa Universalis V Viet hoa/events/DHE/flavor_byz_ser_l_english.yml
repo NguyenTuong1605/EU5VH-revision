@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  flavor_byz_ser.1.title: "Một bạo chúa quyền lực"
  flavor_byz_ser.1.entry: "$flavor_byz_ser.1.title$"
  flavor_byz_ser.1.desc: "Phần lớn [ROOT.GetCountry.GetAdjective] [ShowProvinceDefinitionName('vardar_province')] được cai trị bởi [target_character.GetName], một lãnh chúa quyền lực nổi tiếng, nắm giữ ảnh hưởng to lớn và gần như độc lập. Mặc dù [target_character.GetSheHe] hiện đang trung thành với [ROOT.GetCountry.GetFlavorRank], nhưng những người cai trị giàu có và có quyền lực như vậy hiếm khi tôn trọng sự cai trị của những kẻ thống trị họ trong thời gian dài. \n\n Có tin đồn rằng [target_character.GetNameWithNoTooltip] đang cân nhắc từ bỏ [target_character.GetHerHis] thân phận chư hầu để đổi lấy các tước hiệu ở [target_country2.GetLongName], hoặc thậm chí có thể ở [target_country3.GetLongName]."

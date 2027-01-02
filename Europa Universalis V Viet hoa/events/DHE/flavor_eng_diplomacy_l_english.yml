@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
 
  flavor_eng_diplomacy_success: "Những nỗ lực ngoại giao của chúng ta dường như đã thành công."
  flavor_eng_diplomacy_failure: "Những nỗ lực ngoại giao của chúng ta dường như đã vô ích."
@@ -56,7 +56,7 @@
  flavor_eng_diplomacy.1001.desc_common: "Đã đến lúc chúng ta phải thực hiện những cam kết của mình. Như đã thỏa thuận trong hiệp ước Medina del Campo, con gái tương lai của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] được hứa gả cho [target_root_country.GetName]."
  flavor_eng_diplomacy.1001.desc: "$flavor_eng_diplomacy.1001.desc_common$ Do đó, người ta đề xuất rằng [suitable_daughter.GetName] và [target_root_country.GetGovernment.GetHeir.GetName] sẽ kết hôn thánh thiện.\n\nTuy nhiên, vẫn còn vấn đề về của hồi môn mà chúng ta vẫn chưa trả theo hiệp ước."
  flavor_eng_diplomacy.1001.desc_dowry_foregone: "$flavor_eng_diplomacy.1001.desc_common$ Do đó, người ta đề nghị rằng [suitable_daughter.GetName] và [target_root_country.GetGovernment.GetHeir.GetName] sẽ kết hôn thánh thiện.\n\nTuy nhiên, vẫn còn vấn đề về của hồi môn, mà [target_root_country.GetName] đã hào phóng quyết định từ bỏ."
- flavor_eng_diplomacy.1001.desc_marriage_refused: "Tuy nhiên, họ đã đơn phương quyết định từ chối trận đấu và vi phạm thỏa thuận."
+ flavor_eng_diplomacy.1001.desc_marriage_refused: "Tuy nhiên, họ đã đơn phương quyết định từ chối trận đấu và vi phạm thỏa thuận.$flavor_eng_diplomacy.1001.desc_common$"
  flavor_eng_diplomacy.1001.desc_dowry_refused: "Vị đại sứ [GetCountry('ARA').GetAdjectiveWithNoTooltip] vội vã đi ngang qua cổng White Hall, mang theo tin dữ. Ông thông báo với [ROOT.GetCountry.GetGovernment.GetRulerTitle] rằng [GetCountry('ARA').GetGovernment.GetRuler.GetName] rất tiếc đã quyết định không trả khoản hồi môn còn thiếu cho [suitable_daughter.GetName] sau khi kết hôn với [heir.GetName]. \n\n Vị đại sứ rời đi, chắc chắn nhận thức được thiệt hại do những lời nói vừa thốt ra gây ra."
  flavor_eng_diplomacy.1001.a: "Từ chối trả tiền."
  flavor_eng_diplomacy.1001.b: "Hãy chuyển lời chúc ấm áp của chúng tôi."
@@ -95,7 +95,7 @@
  flavor_eng_diplomacy.1200.b: "Chúng ta không cần xác nhận gì cả."
 
  flavor_eng_diplomacy.1201.title: "Hiệp ước Windsor"
- flavor_eng_diplomacy.1201.desc_common: "Đại sứ [GetCountry('POR').GetAdjectiveWithNoTooltip] đã chuyển một thông điệp đề xuất tăng cường quan hệ ngoại giao bằng cách thiết lập một hiệp ước hỗ trợ lẫn nhau giữa các nước.\n\n Hiệp ước cũng công nhận triều đại [ROOT.GetCountry.GetName] là những người cai trị không thể tranh cãi của [GetCountry('POR').GetNameWithNoTooltip]."
+ flavor_eng_diplomacy.1201.desc_common: "Đại sứ [GetCountry('POR').GetAdjectiveWithNoTooltip] đã chuyển một thông điệp đề xuất tăng cường quan hệ ngoại giao bằng cách thiết lập một hiệp ước hỗ trợ lẫn nhau giữa các nước.\n\n Hiệp ước cũng công nhận triều đại [ROOT.GetCountry.GetName] là những người cai trị không thể tranh cãi của [GetCountry('POR').GetNameWithNoTooltip].[GetCountry('POR').GetGovernment.GetRuler.GetDynasty.GetNameWithNoTooltip]"
  flavor_eng_diplomacy.1201.desc_no_male_heir: "Một tranh chấp liên quan đến vấn đề kế vị đã nảy sinh ở [GetCountry('POR').GetName]. Việc thiếu người thừa kế nam có thể khiến [GetCountry('CAS').GetName] lân cận mạnh dạn hơn trong việc cố gắng chiếm đoạt ngai vàng. $flavor_eng_diplomacy.1201.desc_common$"
  flavor_eng_diplomacy.1201.desc_low_legitimacy: "Một tranh chấp liên quan đến tính hợp pháp của triều đại [GetCountry('POR').GetGovernment.GetRuler.GetDynasty.GetName] đã nảy sinh ở [GetCountry('POR').GetName]. Việc thiếu sự ủng hộ có thể khuyến khích [GetCountry('CAS').GetName] láng giềng cố gắng chiếm đoạt ngai vàng. $flavor_eng_diplomacy.1201.desc_common$"
  flavor_eng_diplomacy.1201.a: "Chúng ta cùng chung một quan điểm."
@@ -156,18 +156,18 @@
  flavor_eng_diplomacy.1600.entry: "Những cuộc phiêu lưu của Robert Shirley"
  flavor_eng_diplomacy.1600.desc: "[robert_shirley.GetName], một người du lịch khắp thế giới và bậc thầy về nghệ thuật quyến rũ, đã đưa ra ý tưởng rằng ông nên dẫn đầu một phái đoàn ngoại giao đến Viễn Đông. Mục tiêu chính của nỗ lực này là nhằm hiện đại hóa và tăng cường lực lượng quân sự của quân đội [GetCountry('IRA').GetAdjective]. Đế chế non trẻ đang phải đối mặt với một người hàng xóm đáng gờm dưới hình thức [GetCountry('TUR').GetName], một đế chế cũng gây ra mối đe dọa đáng kể cho các nước láng giềng châu Âu của chúng ta.\n\n Đổi lại, chúng ta có thể thúc đẩy các đặc quyền thương mại thuận lợi và nỗ lực thiết lập sự hiện diện khu vực cho các thương nhân của chúng ta."
  flavor_eng_diplomacy.1600.a: "Hãy tiễn anh ta đi."
- flavor_eng_diplomacy.1600.tt1: "Robert Shirley được thêm vào với tư cách là [character|e]"
- flavor_eng_diplomacy.1600.tt2: "Ông ta cố gắng lấy lòng [GetCountry('IRA').GetGovernment.GetRulerOrRegent.GetName] để đổi lấy những nhượng bộ trong thương mại"
+ flavor_eng_diplomacy.1600.tt1: "Robert Shirley được thêm vào với tư cách là [character|e][robert_shirley.GetNameWithNoTooltip]"
+ flavor_eng_diplomacy.1600.tt2: "Ông ta cố gắng lấy lòng [GetCountry('IRA').GetGovernment.GetRulerOrRegent.GetName] để đổi lấy những nhượng bộ trong thương mại[robert_shirley.GetSheHe|U]"
  flavor_eng_diplomacy.1600.b: "Điều đó là không thể."
- flavor_eng_diplomacy.1600.tt3: "Robert Shirley được thêm vào với tư cách là [character|e] và vẫn ở trong [target_root_country.GetName]"
+ flavor_eng_diplomacy.1600.tt3: "Robert Shirley được thêm vào với tư cách là [character|e] và vẫn ở trong [target_root_country.GetName][robert_shirley.GetNameWithNoTooltip]"
  flavor_eng_diplomacy.1600.historical_info: "Robert Shirley là một nhà ngoại giao và nhà thám hiểm người Anh, nổi tiếng với những chuyến đi đến Trung Đông. Ông đóng vai trò quan trọng trong việc thiết lập quan hệ giữa Anh và Đế quốc Safavid của Ba Tư. Ông trở thành cố vấn và nhà ngoại giao đáng tin cậy của Shah và giúp hiện đại hóa quân đội Ba Tư, dẫn đến việc Safavid trở thành một thế lực ngang tầm với kẻ thù truyền kiếp của họ, Đế quốc Ottoman."
 
  flavor_eng_diplomacy.1601.title: "Những cải cách của Rouzbeh-e Shirazi"
  flavor_eng_diplomacy.1601.desc: "Chúng tôi đang được nhà chiến lược quân sự và nhà ngoại giao [robert_shirley.GetName] đến thăm, người đã đưa ra một đề xuất thực sự hấp dẫn. [robert_shirley.GetSheHe] đề xuất việc chia sẻ những tiến bộ quân sự và [robert_shirley.GetHisHer] đồng bào của chúng ta đảm nhận trách nhiệm quan trọng là huấn luyện lại đội quân hùng mạnh của chúng ta để chống lại tham vọng bành trướng của [GetCountry('TUR').GetName]. \n\n Đổi lại, chúng ta phải cung cấp một nơi trú ẩn an toàn cho những kẻ dị giáo tiến hành công việc của chúng, chắc chắn là một nỗ lực nhằm xâm phạm quan hệ thương mại của chúng ta với phương Đông."
  flavor_eng_diplomacy.1601.a: "Một điều ác cần thiết."
- flavor_eng_diplomacy.1601.tt1: "Robert Shirley được thêm vào với tư cách là [character|e]"
+ flavor_eng_diplomacy.1601.tt1: "Robert Shirley được thêm vào với tư cách là [character|e][robert_shirley.GetNameWithNoTooltip]"
  STATIC_MODIFIER_NAME_modernizer: "Người hiện đại hóa"
- flavor_eng_diplomacy.1601.tt2: "Ông ấy sẽ cung cấp thêm các quyền lợi nếu được bổ nhiệm vào vị trí [cabinet|e]"
+ flavor_eng_diplomacy.1601.tt2: "Ông ấy sẽ cung cấp thêm các quyền lợi nếu được bổ nhiệm vào vị trí [cabinet|e][robert_shirley.GetSheHe|U]"
  flavor_eng_diplomacy.1601.tt3: "[ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] sẽ không hài lòng khi thấy một kẻ dị giáo phục vụ tại triều đình"
  flavor_eng_diplomacy.1601.b: "Không cần những lời khuyên không được yêu cầu."
  enable_european_militia_reform: "Cấp quyền truy cập vào [ShowGovernmentReformName('european_militia_reform')] [government_reform|e]"

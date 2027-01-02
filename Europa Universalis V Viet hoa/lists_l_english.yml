@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
  text_filters_category_name: "Hành vi của thanh tìm kiếm"
  text_filters_category_tooltip: "Nhấp chuột phải để lọc chỉ theo các tiêu chí này.\nNhấp chuột trái để thêm các tiêu chí tìm kiếm này vào kết quả."
 
@@ -22,7 +22,7 @@
  WORKS_OF_ART_SORT_BY_CATEGORY: "Sắp xếp theo danh mục của [work_of_art|e]"
  WORKS_OF_ART_SORT_BY_LOCATION: "Sắp xếp theo [location|e] của [work_of_art|e]"
  WORKS_OF_ART_SORT_BY_ARTIST: "Sắp xếp theo [artist|e] của [work_of_art|e]"
- 
+
  sort_location_name: "Nhấp chuột để sắp xếp theo tên của [locations|e]"
  GOODS_SOURCE_ENTRY_SORT_BY_LOCATION_NAME: "$sort_location_name$"
  GOODS_SOURCE_ENTRY_SORT_BY_OWNER_NAME: "Sắp xếp theo tên của [owner|e] của [locations|e]"
@@ -33,11 +33,11 @@
  REBEL_ENTRY_SORT_BY_LOCATION_NAME: "$sort_location_name$"
  REBEL_ENTRY_SORT_BY_POPULATION: "Sắp xếp theo [population|e] của [locations|e]"
  REBEL_ENTRY_SORT_BY_CONTROL: "Sắp xếp theo [control|e] của [locations|e]"
- 
+
  REBEL_POP_ENTRY_SORT_BY_POPTYPE_NAME: "Sắp xếp theo [pop_type|e] của [pops|e]"
  REBEL_POP_ENTRY_SORT_BY_SIZE: "Sắp xếp theo kích thước của [pops|e]"
  REBEL_POP_ENTRY_SORT_BY_SATISFACTION: "Sắp xếp theo [pop_satisfaction|e] của [pops|e]"
-  
+
  BUILDING_CATEGORY_SORT_BY_NAME: "Sắp xếp theo tên của [building_category|e]"
  BUILDING_CATEGORY_SORT_BY_PROFIT: "Sắp xếp theo tổng lợi nhuận ròng của [building_category|e]"
 
@@ -62,8 +62,8 @@
 
  COUNTRY_SORT_BY_NAME: "Sắp xếp theo tên [country|E]"
  COUNTRY_SORT_BY_OPINION: "Sắp xếp theo [opinion|E] của chúng tôi"
- COUNTRY_SORT_BY_GP_SCORE: "Sắp xếp theo điểm [great_power|E] của họ"
- COUNTRY_SORT_BY_GP_RANK: "Sắp xếp theo thứ hạng [great_power|E] của họ"
+ COUNTRY_SORT_BY_GP_SCORE: "Sắp xếp theo điểm  của họ[great_power_score|E]"
+ COUNTRY_SORT_BY_GP_RANK: "Sắp xếp theo thứ hạng  của họ[great_power_rank|E]"
  COUNTRY_SORT_BY_OUR_OPINION: "Nhấp chuột để sắp xếp theo [opinion|E] trong số đó."
  COUNTRY_SORT_BY_ENEMIES: "Nhấp chuột để sắp xếp theo [enemies|e]"
  COUNTRY_SORT_BY_RIVALS: "Nhấp chuột để sắp xếp theo [rivals|e]"
@@ -76,7 +76,7 @@
  COUNTRY_SORT_BY_RELATIONS: "Sắp xếp theo [diplomatic_capacity_used|e] của họ với chúng tôi"
  COUNTRY_SORT_BY_REGION: "Nhấp chuột để sắp xếp theo tên [region|e]"
  COUNTRY_SORT_BY_POPS: "Nhấp chuột để sắp xếp theo [pops|e]"
- COUNTRY_SORT_BY_TYPE: "Nhấp chuột để sắp xếp theo loại [country|E]"
+ COUNTRY_SORT_BY_TYPE: "Nhấp chuột để sắp xếp theo loại [country_type|E]"
  COUNTRY_SORT_BY_POPULATION: "Nhấp chuột để sắp xếp theo [population|e]"
  COUNTRY_SORT_BY_GREAT_POWER_SCORE: "Nhấp chuột để sắp xếp theo [great_power_score|e]"
  COUNTRY_SORT_BY_WILL: "Sắp xếp theo mức độ sẵn lòng"
@@ -221,7 +221,7 @@
  FORM_CONTRY_SORT_BY_NAME: "Sắp xếp theo tên của đối tượng có thể tạo thành [country|e]"
 
  DISEASE_SORT_BY_NAME: "Sắp xếp theo tên của [disease|e]"
- DISEASE_SORT_BY_OUTBREAKS_AMOUNT: "Sắp xếp theo số lượng [disease|e] vụ bùng phát"
+ DISEASE_SORT_BY_OUTBREAKS_AMOUNT: "Sắp xếp theo số lượng  vụ bùng phát[disease_outbreaks|e]"
  MOVEMENT_SORT_BY_NAME: "Sắp xếp theo tên của [movement|e]"
  MOVEMENT_SORT_BY_COUNTRY_AFFECTED: "Sắp xếp theo [country|e] bị ảnh hưởng"
  MOVEMENT_SORT_BY_AMOUNT: "Sắp xếp theo số lượng [movement|e]"
@@ -274,7 +274,7 @@
  POP_SORT_BY_SATISFACTION: "Sắp xếp theo [pop_satisfaction|e]"
  POP_SORT_BY_LITERACY: "Sắp xếp theo [literacy|e]"
  POP_SORT_BY_EMPLOYMENT: "Sắp xếp theo việc làm"
- 
+
  RELIGIOUS_ASPECT_SORT_BY_NAME: "Nhấp chuột để sắp xếp theo tên [religious_aspect|e]"
  RELIGIOUS_ASPECT_SORT_BY_EFFECT: "Nhấp chuột để sắp xếp theo hiệu ứng [religious_aspect|e]"
 
@@ -282,7 +282,7 @@
  ESTATE_PRIVILEGE_SORT_BY_EFFECT: "Nhấp chuột để sắp xếp theo hiệu ứng [estate_privilege|e]"
  ESTATE_PRIVILEGE_SORT_BY_SATISFACTION: "Nhấp chuột để sắp xếp theo [estate_satisfaction|e]"
  ESTATE_PRIVILEGE_SORT_BY_POWER: "Nhấp chuột để sắp xếp theo [estate_power|e]"
- 
+
  CABINET_ACTION_SORT_BY_POWER: "Nhấp chuột để sắp xếp theo [ability|e] yêu cầu bởi [cabinet_action|e]"
  CABINET_ACTION_SORT_BY_NAME: "Nhấp chuột để sắp xếp theo tên [cabinet_action|e]"
  GOVERNMENT_REFORM_SORT_BY_NAME: "Nhấp chuột để sắp xếp theo tên [government_reform|e]"
@@ -367,7 +367,7 @@
  SORT_TEXT_MERCENARY_NAME: "[ROOT.GetMercenary.GetNameWithNoTooltip]"
  SORT_TEXT_WORK_OF_ART_NAME: "[ROOT.GetWorkOfArt.GetNameWithNoTooltip]"
  SORT_TEXT_WORK_OF_ART_LOCATION_NAME: "[ROOT.GetWorkOfArt.GetLocation.GetNameWithNoTooltip]"
- SORT_TEXT_GOVERNMENT_TYPE_NAME: "[ROOT.GetCountry.GetGovernmentType.GetNameWithNoTooltip]"
+ SORT_TEXT_GOVERNMENT_TYPE_NAME: "[ROOT.GetCountry.GetGovernment.GetGovernmentType.GetNameWithNoTooltip]"
  SORT_TEXT_INTERNATIONAL_ORGANIZATION_NAME: "[ROOT.GetInternationalOrganization.GetNameWithNoTooltip]"
  SORT_TEXT_HOLY_SITE_NAME: "[ROOT.GetHolySite.GetNameWithNoTooltip]"
  SORT_TEXT_INSTITUTION_NAME: "[ROOT.GetInstitution.GetNameWithNoTooltip]"
@@ -400,7 +400,7 @@
  SORT_TEXT_ESTATE_PRIVILEGE_POWER: "[ROOT.GetEstatePrivilege.GetPower]"
  SORT_TEXT_CABINET_ACTION_NAME: "[ROOT.GetCabinetAction.GetName]"
  SORT_TEXT_CABINET_ACTION_POWER: "[ROOT.GetCabinetAction.GetAbilityName]"
- SORT_TEXT_GOVERNMENT_REFORM_NAME: "[ROOT.GetCountry.GetGovernmentReform.GetName]"
+ SORT_TEXT_GOVERNMENT_REFORM_NAME: "[ROOT.GetGovernmentReform.GetName]"
  SORT_TEXT_CABINET_NAME: "[ROOT.GetCabinet.GetName]"
  SORT_TEXT_PRODUCTION_METHOD: "[ROOT.GetProductionMethod.GetNameWithNoTooltip]"
  SORT_TEXT_PARLIAMENT_ISSUE: "[ROOT.GetParliamentIssue.GetNameWithNoTooltip]"
@@ -409,7 +409,7 @@
  SORT_TEXT_PARLIAMENT_TYPE: "[ROOT.GetParliamentType.GetNameWithNoTooltip]"
  SORT_TEXT_PARLIAMENT_AGENDA: "[ROOT.GetParliamentAgenda.GetNameWithNoTooltip]"
  SORT_TEXT_SHUGO_PROVINCE_NAME: "[ROOT.GetLocation.Custom('GetShugoProvinceName')]"
- 
+
  SORT_TEXT_NAME_TT: "Nhấp chuột để sắp xếp theo tên"
  SORT_TEXT_LOCATION_TT: "Nhấp chuột để sắp xếp theo [location|e]"
  LOCATION_SORT_BY_LANGUAGE_POWER: "Nhấp chuột để sắp xếp theo [language_power|e]"
@@ -429,7 +429,7 @@
 
  country_name_text_filter_name: "Tìm kiếm tên của [country|E]"
  country_name_text_filter_desc: "Sử dụng tên của [country|E] làm tiêu chí kết quả tìm kiếm."
- 
+
  culture_name_text_filter_name: "Tìm kiếm tên của [culture|e]"
  culture_name_text_filter_desc: "Sử dụng tên của [culture|e] làm tiêu chí kết quả tìm kiếm."
 
@@ -512,7 +512,7 @@
  army_builder_name_text_filter_desc: "Sử dụng tên của [location|e] làm tiêu chí kết quả tìm kiếm."
  army_builder_category_name_text_filter_name: "Tìm kiếm theo tên danh mục"
  army_builder_category_name_text_filter_desc: "Hãy sử dụng tên danh mục làm tiêu chí hiển thị kết quả tìm kiếm."
- 
+
  advance_name_text_filter_name: "Tìm kiếm tên của [advance|e]"
  advance_name_text_filter_desc: "Sử dụng tên của [advance|e] làm tiêu chí kết quả tìm kiếm."
  advance_modifiers_text_filter_name: "Tìm kiếm tác động của [advance|e]"
@@ -665,9 +665,9 @@
  search_filter_food_production_market_desc: "Trưng bày các loại thực phẩm được sản xuất tại các tỉnh thành từ thị trường này."
  search_filter_exploration_area_desc: "Chỉ hiển thị các cuộc thám hiểm từ khu vực này."
  search_filter_exploration_region_desc: "Chỉ hiển thị các cuộc thám hiểm từ khu vực này."
- 
+
  search_filter_objective_unit_desc: "Chỉ hiển thị các mục tiêu mà đơn vị này có thể thực hiện. Chọn bất kỳ đơn vị nào khác trên bản đồ để thay đổi."
- 
+
  search_filter_religion_category_name: "@religion! Bộ lọc tôn giáo"
  search_filter_religion_religious_present_in_country_name: "Hiện đang ở trong nước"
  search_filter_religion_religious_present_in_country_desc: "Hiển thị các tôn giáo mà bố mẹ chúng ta theo."
@@ -766,9 +766,9 @@
 
  search_filter_goods_category_name: "@good! Các loại hàng hóa"
  search_filter_goods_category_raw_material_name: "[raw_material_icon] Nguyên liệu thô"
- search_filter_goods_category_raw_material_desc: "Chỉ trưng bày các mặt hàng là nguyên liệu thô."
+ search_filter_goods_category_raw_material_desc: "Chỉ trưng bày các mặt hàng là nguyên liệu thô.[goods][raw_materials|e]"
  search_filter_goods_category_produced_name: "[produced_goods_icon] Sản xuất"
- search_filter_goods_category_produced_desc: "Chỉ trưng bày những sản phẩm được sản xuất."
+ search_filter_goods_category_produced_desc: "Chỉ trưng bày những sản phẩm được sản xuất.[goods][produced_goods|e]"
  search_filter_goods_market_produced_desc: "Trưng bày các sản phẩm được sản xuất tại các địa điểm thuộc thị trường này."
 
  search_filter_trade_category_name: "@trade! Bộ lọc giao dịch"
@@ -995,7 +995,7 @@
  custom_search_filter_building_pop_type_group_name: "@social_class! Giai cấp xã hội"
  CUSTOM_SEARCH_FILTER_BUILDING_ONLY_POPTYPE_NAME: "[POP_TYPE.GetIcon] [POP_TYPE.GetNameWithNoTooltip]"
  CUSTOM_SEARCH_FILTER_BUILDING_ONLY_POPTYPE_DESC: "Hiển thị [buildings|e] rằng có thể [employ|e] [POP_TYPE.GetName]."
- 
+
  custom_search_filter_building_category_group_name: "@building_levels! Danh mục"
  CUSTOM_SEARCH_FILTER_BUILDING_ONLY_BUILDINGCATEGORY_NAME: "[BUILDING_CATEGORY.GetNameWithNoTooltip]"
  CUSTOM_SEARCH_FILTER_BUILDING_ONLY_BUILDINGCATEGORY_DESC: "Hiển thị [buildings|e] của [BUILDING_CATEGORY.GetName] [building_category|e]."
@@ -1140,7 +1140,7 @@
  CUSTOM_SEARCH_FILTER_UNIQUE_LAWS_GOVTYPE_DESC: "Hiển thị [laws|e] duy nhất cho $GOVTYPE$."
  CUSTOM_SEARCH_FILTER_UNIQUE_COUNTRY_LAW_NAME: "Đất nước chúng ta"
  CUSTOM_SEARCH_FILTER_UNIQUE_COUNTRY_LAW_DESC: "Hiển thị [laws|e] duy nhất cho [country|e] của chúng tôi."
- 
+
  custom_search_filter_unique_content_type_name: "Loại nội dung độc đáo"
  custom_search_filter_unique_content_type_group_name: "Bộ lọc loại nội dung độc đáo"
  CUSTOM_SEARCH_FILTER_UNIQUE_CONTENT_TYPE_DESC: "Hiển thị các mục thuộc loại $TYPE$."
@@ -1160,7 +1160,7 @@
  custom_search_filter_trade_category_name: "@trade! Giao dịch"
  CUSTOM_SEARCH_FILTER_TRADE_IS_EXPORT_NAME: "[exports_icon] Xuất khẩu"
  CUSTOM_SEARCH_FILTER_TRADE_IS_EXPORT_DESC: "Chỉ hiển thị hàng xuất khẩu."
- CUSTOM_SEARCH_FILTER_TRADE_IS_IMPORT_NAME: "[exports_icon] Nhập khẩu"
+ CUSTOM_SEARCH_FILTER_TRADE_IS_IMPORT_NAME: " Nhập khẩu[imports_icon]"
  CUSTOM_SEARCH_FILTER_TRADE_IS_IMPORT_DESC: "Chỉ hiển thị hàng nhập khẩu."
 
  custom_search_filter_market_category_name: "@market! Thị trường"
@@ -1307,7 +1307,7 @@
 
  custom_search_filter_law_modifiers_category_name: "[law_icon] Tác động của Luật"
  custom_search_filter_building_modifiers_category_name: "@building_levels! Hiệu ứng tòa nhà"
- CUSTOM_SEARCH_FILTER_MODIFIER_NAME: "[ModifierType.GetNameWithNoTooltip]"
+ CUSTOM_SEARCH_FILTER_MODIFIER_NAME: "[ModifierType.GetNameWithNoTooltip][ModifierType.GetIconString]"
  CUSTOM_SEARCH_FILTER_MODIFIER_DESC: "Hiển thị các mục có bổ ngữ [ModifierType.GetName]."
 
  custom_search_filter_unit_type_category_name: "@army_strength! Bộ lọc loại đơn vị"
