@@ -73,7 +73,7 @@
  WAR_ENTHUSIASM_WAR_DIRECTION: "[COUNTRY.GetName] đang đạt được tiến bộ: $VAL|+=2%$"
  WAR_ENTHUSIASM_MILITARY_STRENGTH: "[COUNTRY.GetAdjective] Sức mạnh quân sự: $VAL|+=2%$"
  WAR_ENTHUSIASM_ALLY_IN_WAR: "[ally|e] trong chiến tranh: $VAL|+=2%$"
- WAR_ENTHUSIASM_COALITION_WAR: "Chiến tranh Liên minh: $VAL|+=2%$"
+ WAR_ENTHUSIASM_COALITION_WAR: "Chiến tranh Liên quân: $VAL|+=2%$"
  WAR_ENTHUSIASM_ALLIANCE_WINNING_WAR: "Liên minh [war_score|e]: $VAL|+=2%$"
  WAR_ENTHUSIASM_DESPERATION: "[occupied|e] và [besieged|e] [locations|e]: $VAL|+=2%$"
  WAR_ENTHUSIASM_OCCUPIED_LOCATIONS: "[occupied|e] và [besieged|e] [locations|e]: $VAL|+=2%$"

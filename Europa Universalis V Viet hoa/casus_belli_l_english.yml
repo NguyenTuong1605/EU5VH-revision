@@ -60,7 +60,7 @@
  cb_tribal_feud: "Mâu thuẫn bộ lạc"
  cb_tribal_feud_PROV: "$cb_tribal_feud$ targeting [PROVINCE.GetName]"
  cb_sound_toll_exemptions_broken: "Các trường hợp miễn phí phí đường âm thanh đã bị vi phạm."
- cb_coalition: "Liên minh"
+ cb_coalition: "Liên quân"
  cb_slave_raiding: "Cướp bóc nô lệ"
  cb_maritime_dominance: "Sự thống trị trên biển"
  cb_destabilized_our_state: "Làm suy yếu trạng thái của chúng ta"

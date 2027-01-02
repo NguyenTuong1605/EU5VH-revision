@@ -32,5 +32,6 @@
 | Sửa gấp | Great Power | Cường quốc | Approved | 2027-01-01 |
 | Sửa gấp | Regional Power | Cường quốc khu vực | Approved | 2027-01-01 |
 | Sửa gấp | Overseas | Hải ngoại | Approved | 2027-01-01 |
+| 2 | Coalition | Liên quân | Approved | 2027-01-02 |
 
 Phạm vi: tên khái niệm game. Lời văn kể chuyện được dùng "đất nước", "nước", "khu vực" theo nghĩa thông thường (Project Owner xác nhận ngày 2027-01-01, gồm cả "khu vực").
