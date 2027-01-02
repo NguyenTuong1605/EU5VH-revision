@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:eu5vh:schemas:key-drift-report:0.1",
+  "title": "EU5VH Key Drift Report v0.1",
+  "type": "object",
+  "required": [
+    "schema",
+    "tool_version",
+    "snapshots",
+    "path_map",
+    "path_map_provenance",
+    "source_file_added",
+    "source_file_removed",
+    "source_file_changed",
+    "source_key_added",
+    "source_key_removed",
+    "source_version_marker_changed",
+    "source_value_changed_lexical_only",
+    "target_key_missing",
+    "target_key_extra",
+    "target_version_marker_mismatch",
+    "counts",
+    "limitations",
+    "target_file_missing",
+    "target_file_extra"
+  ],
+  "properties": {
+    "schema": {
+      "const": "urn:eu5vh:schemas:key-drift-report:0.1"
+    },
+    "tool_version": {
+      "type": "string"
+    },
+    "snapshots": {
+      "type": "object",
+      "required": [
+        "old_source",
+        "new_source",
+        "target"
+      ],
+      "properties": {
+        "old_source": {
+          "$ref": "#/$defs/snapshot"
+        },
+        "new_source": {
+          "$ref": "#/$defs/snapshot"
+        },
+        "target": {
+          "$ref": "#/$defs/snapshot"
+        }
+      },
+      "additionalProperties": false
+    },
+    "path_map": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "path_map_provenance": {
+      "type": "object",
+      "required": [
+        "source",
+        "requirement",
+        "entry_count"
+      ],
+      "properties": {
+        "source": {
+          "const": "operator_supplied"
+        },
+        "requirement": {
+          "const": "explicit_one_to_one"
+        },
+        "entry_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_file_added": {
+      "type": "array"
+    },
+    "source_file_removed": {
+      "type": "array"
+    },
+    "source_file_changed": {
+      "type": "array"
+    },
+    "source_key_added": {
+      "type": "array"
+    },
+    "source_key_removed": {
+      "type": "array"
+    },
+    "source_version_marker_changed": {
+      "type": "array"
+    },
+    "source_value_changed_lexical_only": {
+      "type": "array"
+    },
+    "target_key_missing": {
+      "type": "array"
+    },
+    "target_key_extra": {
+      "type": "array"
+    },
+    "target_version_marker_mismatch": {
+      "type": "array"
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "old_source_files",
+        "new_source_files",
+        "target_files",
+        "old_source_occurrences",
+        "new_source_occurrences",
+        "target_occurrences"
+      ],
+      "properties": {
+        "old_source_files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "new_source_files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "target_files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "old_source_occurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "new_source_occurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "target_occurrences": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_file_missing": {
+      "type": "array"
+    },
+    "target_file_extra": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "commit_sha",
+        "tree_sha",
+        "file_count",
+        "record_count",
+        "file_paths"
+      ],
+      "properties": {
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "tree_sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "file_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "record_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "file_paths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

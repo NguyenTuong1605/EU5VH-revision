@@ -1,8 +1,8 @@
 # EU5VH-WA — Workstream A Execution Summary
 
 - **Document ID:** EU5VH-WA-EXECUTION-SUMMARY
-- **Version:** 0.6
-- **Status:** DRAFT — CI-02 CLOSURE SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
+- **Version:** 0.9
+- **Status:** DRAFT — CI-02 AND A2 SYNCHRONIZED; FINAL WORKSTREAM ACCEPTANCE PENDING
 - **Commission:** EU5VH-COMMISSION-ORA-CORRECTION-001 v0.1
 - **Workstream:** A — Technical Readiness
 - **Initial repository baseline:** `edc8de61c1ee2120871a1442aed48a4c84aa814e`
@@ -167,3 +167,39 @@ This section records the bounded CI-02 workflow-dispatch workstream only. It doe
 - No localization `.yml`, source manifest, A2 implementation, test semantics, historical run or artifact was modified by this closure pass.
 
 **Workstream A remains OPEN for final acceptance.** CI-02 closure is a bounded workflow/evidence governance outcome and does not change the outstanding TEC-02, runtime/UI, A1 or ORA dispositions.
+
+
+## 10. A2 Commission and implementation candidate — synchronized status
+
+This section preserves the historical A2 synchronization record and reconciles it with the integration pass. It does not rewrite or erase the historical Workstream A or CI-02 evidence or its original SHA attribution.
+
+- **A2 Commission:** `EU5VH-COMMISSION-WA-A2-001 v0.1` — APPROVED — COMMISSIONED.
+- **Implementation candidate:** APPROVED — ACCEPTED WITH RECORDED CLI COVERAGE LIMITATION, under the Project Owner candidate decision and PR comment `8276470728`.
+- **Independent Review:** Round 3 completed; documentation synchronization verified PASS with the CLI coverage limitation recorded (PR comment `8276395864`).
+- **PR #22:** OPEN / DRAFT / NOT MERGED at preparation and integration time.
+- **No merge authorization:** the A2 candidate approval and Commission status do not authorize PR merge or Draft-to-Ready transition.
+- **Historical A2 workflow execution SHA:** `6576bfc89a1dec67f42bf0d97797bc43d3a895fa`; workflow run `53108800423`.
+- **Accepted limitation:** the standalone `validate-report` CLI subcommand was not independently invoked as a standalone workflow smoke test in the earlier workflow evidence. Report-validation unit coverage is not a substitute for that standalone CLI smoke test.
+- **Later technical follow-up SHAs:** report-contract correction `8bb38d6504379c13c9c4f865b8636606fdefcd59`; strict inventory-contract correction `0d9f7c7797134cb119f183b5cd3d5f089f15b0a8`; record-only follow-up `7c9a1e5e397d79594ade8348b25fd35f2c17fa40`.
+- **PR branch HEAD before integration:** `9f8cac5f5312be0e10f6b57012c178cc623e3d92`.
+- **Verified `main` HEAD for integration:** `d5fd10b525fc3c7fa110ebb1fc42244abc6c2422`.
+- **Common merge base:** `f63d01396509b0e0a678cbb28c4c616cefa80549`.
+- **Integration provenance:** completed by non-fast-forward merge commit `4c9503bae1d4d1408aeefadeb543fc61ffddeb92` in accordance with `EU5VH-COMMISSION-WA-A2-INTEGRATION-001 v0.1`. Its first parent is the original PR #22 branch HEAD `9f8cac5f5312be0e10f6b57012c178cc623e3d92`; its second parent is the verified `main` HEAD `d5fd10b525fc3c7fa110ebb1fc42244abc6c2422`. The reconciled Execution Summary in this merge commit is version `0.8`.
+- **TEC-02 disposition:** Final criterion acceptance remains NOT GRANTED. The bounded lexer profile, lack of representative full-corpus execution and recorded CLI limitations remain applicable.
+- **A1/A3:** no scope or approval change is made. A1 production inventory and A3 parser/runtime/UI expansion remain outside this integration.
+
+The A2 Commission status is approved and commissioned only for the corresponding A2 Commission scope. It does not grant final TEC-02 acceptance, Workstream A or ORA acceptance, localization changes, production inventory authorization, PR merge authorization, release authorization or Draft-to-Ready transition.
+
+
+## 11. Integration Review and Documentation Closure — 2027-01-01
+
+- **Integration Commission:** `EU5VH-COMMISSION-WA-A2-INTEGRATION-001 v0.1` — APPROVED — COMMISSIONED; bounded execution documentation closed with recorded limitations.
+- **Independent Review Round 2:** PASS WITH RECORDED LIMITATIONS; comment-only review `6582851103`, anchored to PR #22 HEAD `d0b717f7da1bcfb8240bcf990ea1c6cfe1b0b429`.
+- **Project Owner disposition:** ACCEPTED Independent Review Round 2 and authorized the bounded Documentation Closure Pass on 2027-01-01. Decision Record: `EU5VH-DEC-WA-A2-INTEGRATION-001`.
+- **Documentation Closure Pass:** synchronized the Integration Commission authorization/execution record, created the separate Project Owner Decision Record, and advanced this Execution Summary from v0.8 to v0.9. Historical evidence and original SHA attribution are preserved.
+- **AC-08 — exact-SHA CI:** NOT RUN / BLOCKED. GitHub returned HTTP 403 for dispatch against merge SHA `4c9503bae1d4d1408aeefadeb543fc61ffddeb92`. No workflow run, actual tested SHA or artifact is claimed.
+- **A2 tests:** NOT RERUN during Independent Review Round 2 or this documentation-only closure pass.
+- **PR #22:** OPEN / DRAFT / NOT MERGED. No Ready transition or merge authorization is granted.
+- **TEC-02 final acceptance:** NOT GRANTED. Workstream A / ORA final acceptance, A1 production inventory and release authorization remain outside this decision.
+
+This documentation closure records governance disposition and verified provenance only. It does not convert AC-08 to PASS, establish missing test evidence, or grant final technical acceptance.
