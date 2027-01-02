@@ -300,7 +300,7 @@
 
  flavor_jap.144.title: "Sự xuất hiện của [jesuit_francis_xavier.GetNameWithNoTooltip]"
  flavor_jap.144.entry: "Francis Xavier"
- flavor_jap.144.desc: "Trong những năm gần đây, sự xuất hiện ngày càng nhiều của các thương nhân Nanban#! trên bờ biển của chúng ta đã gây ra tranh cãi giữa một số người dân địa phương [ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')] cũng như các nhân vật trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Tuy nhiên, một nhân vật gần đây đã thu hút sự chú ý đặc biệt của [our_ruler.GetName]. Được các thương nhân Nanban gọi là [jesuit_francis_xavier.GetName], ông đã đến [arrival_location.GetName] và với tư cách là một người có đức tin, ông hy vọng sẽ truyền bá giáo lý của mình [ShowReligionName('catholic')] khắp [ShowRegionName('japan_region')]."
+ flavor_jap.144.desc: "Những năm gần đây, việc thương nhân #italic Nanban#! cập bến nước ta ngày một nhiều đã gây xôn xao trong một số [ShowSpecialStatusNameWithNoTooltip('shugo_daimyo')] địa phương cũng như các nhân vật tại [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Tuy nhiên, có một người vừa thu hút sự chú ý riêng của [our_ruler.GetName]. Được thương nhân Nanban gọi là [jesuit_francis_xavier.GetName], ông đã đến [arrival_location.GetName] và, là người của đức tin, ông mong truyền giảng giáo lý [ShowReligionName('catholic')] khắp [ShowRegionName('japan_region')]."
  flavor_jap.144.a: "Hãy cho phép anh ấy ở lại."
  flavor_jap.144.b: "Ngăn chặn mọi nỗ lực cải đạo dân chúng."
  variable_nanban_trade_tt: "The Nanban Trade has Begun"

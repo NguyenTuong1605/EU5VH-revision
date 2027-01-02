@@ -10,7 +10,7 @@
  kirishitan.2.a: "[target_heir.GetNameWithNoTooltip] sẽ vui mừng khi biết về vị thần của họ."
  kirishitan.2.b: "Chúng ta có thể cho phép họ truyền bá đức tin của mình ở đây."
  kirishitan.2.c: "Chúng ta phải bảo vệ đức tin của tổ tiên!"
- catholic_pop_conversion.tt: "Họ sẽ chuyển đổi một số [pops|e] của [target_location.GetName] thành [ShowReligionName('catholic')]"
+ catholic_pop_conversion.tt: "Họ sẽ cải đạo một số [pops|e] của [THIS.GetLocation.GetName] sang [ShowReligionName('catholic')]"
 
  kirishitan.3.title: "Đặc quyền thương mại"
  kirishitan.3.desc: "Một nhóm nhà truyền giáo Kirishitan đã tiếp cận [target_ruler.GetName] với lời đề nghị chuyển hướng các tàu buôn lớn của quê hương họ đến các cảng của chúng ta, nếu chúng ta cho phép họ tạo ra một cộng đồng ven biển cho những người Kirishitan cải đạo. Đây là một lời đề nghị có giá trị đáng kể đối với các thương nhân của chúng ta."

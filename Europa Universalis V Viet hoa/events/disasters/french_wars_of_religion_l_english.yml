@@ -1,5 +1,5 @@
 ﻿l_english:
-  french_wars_religion.1.title: "Các cuộc chiến tranh tôn giáo ở [ROOT.GetCountry.GetName]"
+  french_wars_religion.1.title: "Chiến tranh Tôn giáo tại [ROOT.GetCountry.GetNameWithNoTooltip]"
   french_wars_religion.1.desc: "Với các tín ngưỡng mới lan rộng nhanh chóng trong dân chúng và các nhà lãnh đạo của chúng ngày càng trở nên táo bạo, nhiều tín đồ truyền thống đang cảm thấy bất an về tình hình ở [ROOT.GetCountry.GetFlavorRank]. Căng thẳng leo thang giữa các nhóm khác nhau đã lên đến đỉnh điểm với sự hình thành các cuộc nổi dậy tôn giáo và các tổ chức bán quân sự tìm cách thống trị đất nước chúng ta.\n\n Nếu không thành công, họ sẽ đòi hỏi những quyền và tự do đáng kể để đảm bảo tương lai của mình. Trong khi đó, các nhà lãnh đạo của tín ngưỡng [ROOT.GetCountry.GetReligion.GetAdjective] ngày càng tức giận và cảnh báo chống lại sự nhượng bộ, ám chỉ rằng bạo lực có thể bùng phát nếu [target_character.GetName] bị coi là quay lưng lại với những giáo lý cũ."
   french_wars_religion.1.a: "Sự hỗn loạn đang chờ đợi chúng ta."
   fra_lutheran_rebels_explanation_tt: "[ShowReligionAdjective('lutheran')] [rebels|e] sẽ nổi dậy chống lại chúng ta"

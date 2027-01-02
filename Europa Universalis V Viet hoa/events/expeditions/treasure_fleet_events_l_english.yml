@@ -16,7 +16,7 @@
  treasure_fleet_events.3.desc: "After weeks of preparation, our grand navy is finally ready to set sail for the [target_area.GetName]. It is unknown what kind of adventures or misadventures $expedition_leader_name$ and $expedition_leader_name_herhis$ crew will encounter on the way, but, considering that [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] has entrusted them with such a responsibility, we are sure that they will not disappoint.\n\nAs per the plan, the fleet will set sail at daybreak from the port of [start_location.GetName] and it might take years until they return to our shores. We bid them farewell!"
  treasure_fleet_events.3.a: "Good luck!"
 
- chinese_treasure_expeditions_send_tooltip: "$expedition_name_treasure_voyage$ được gửi tới [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] dưới sự lãnh đạo của [target_character.GetName].\n Hạm đội chở #g [ROOT.GetVariable('chinese_treasure_voyage_cargo').GetValue|2]#! [gold|e] hàng hóa trị giá dự định làm quà tặng cho [countries|e] mà họ sẽ đến thăm."
+ chinese_treasure_expeditions_send_tooltip: "$expedition_name_treasure_voyage$ được phái đến [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] dưới sự chỉ huy của [character_expedition_leader_target.GetName].\nHạm đội mang theo hàng hóa trị giá #g [ROOT.GetVariable('chinese_treasure_voyage_cargo').GetValue|2]#! [gold|e] dùng làm tặng phẩm cho các [countries|e] sẽ ghé thăm"
 
  treasure_fleet_events.4.title: "Word from the $expedition_name_treasure_voyage$"
  treasure_fleet_events.4.desc: "A junk has put in at one of the southern ports with news from the $expedition_name_treasure_voyage$. The fleet under $expedition_leader_name$ has reached the harbor of [port_location.GetName] in the country of [port_country.GetName], and the [port_country.GetGovernment.GetCourtTitle] has received them in due form. Our envoys have exchanged trade goods and presented the customary gifts to the [port_country.Custom('GetRulerOrRegentTitle')]. The fleet's chronicler reports the wind and the season are favorable for the next leg of the journey. There is, the captain notes, no immediate reason for the [ROOT.GetCountry.GetGovernment.GetCourtTitle] to expect ill news."
@@ -126,7 +126,7 @@
  treasure_fleet_events.22.title: "Low on Funds"
  treasure_fleet_events.22.desc: "We have received information that the $expedition_name_treasure_voyage$ has run short of gifts to conduct diplomacy with. Without appropriate gifts to offer, the fleet will forgo further courtesy calls at foreign ports for the remainder of the voyage. Perhaps next time we should grant more appropriate funds to our expeditions."
  treasure_fleet_events.22.a: "This is embarrassing."
- chi_expedition_is_returning_to_china: "$expedition_name_treasure_voyage$ hiện đang trên đường trở về [ROOT.GetCountry.GetName]."
+ chi_expedition_is_returning_to_china: "$expedition_name_treasure_voyage$ đã cạn tặng phẩm và sẽ không ghé các cảng ngoại quốc nữa trong phần còn lại của chuyến đi"
 
  show_current_chinese_expedition_amount: "[COUNTRY.MakeScope.GetVariable('chinese_expedition_opinion').GetValue]"
  change_amount_of_treasure_voyage_tt: "Lượng hàng hóa được vận chuyển bởi $expedition_name_treasure_voyage$ tăng thêm $VALUE|+$."

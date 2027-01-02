@@ -8,5 +8,5 @@
  banking.3.desc: "Welser là một gia đình thương gia và ngân hàng người Đức đến từ Nuremberg và Augsburg, tự nhận mình là hậu duệ của tướng Belisarius của Đế chế Byzantine. Họ đã cung cấp rất nhiều dịch vụ ngân hàng cho sự phát triển của Đế chế Habsburg, giúp họ trở nên vô cùng giàu có. Vào thời kỳ Khám phá, họ đã có các trạm giao dịch ở Antwerp, Madrid, Lisbon, Rome, Lyon và nhiều thành phố khác."
  banking.3.a: "Điều này sẽ đưa Nuremberg lên bản đồ thế giới!"
  banking.4.a: "Điều này có thể mang lại lợi ích cho... chúng ta?"
- the_welsers_appear_in_augsburg_tt: "[the_welsers.GetName] hiện đã mở cửa kinh doanh tại [ShowLocationName('nuremberg')]"
+ the_welsers_appear_in_augsburg_tt: "[the_welsers.GetName] nay đã mở cửa làm ăn tại [ShowLocationName('augsburg')]"
 

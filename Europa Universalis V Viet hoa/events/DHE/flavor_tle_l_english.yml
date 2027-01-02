@@ -2,9 +2,9 @@
  banu_al_wad: "Bānu 'Abd āl-Wād"
  FATE_OF_TLEMCEN: "Fate of [ShowLocationNameWithNoTooltip('tlemcen')]"
 
- flavor_tle.1.title: "Sự sụp đổ của [capital_scope.GetNameWithNoTooltip]"
- flavor_tle.1.desc: "Thủ đô của [ROOT.GetCountry.GetFlavorRank] thân yêu của chúng ta, [capital_scope.GetName], thật đáng buồn đã rơi vào tay kẻ thù tàn ác của chúng ta, và thêm vào bi kịch đó, vị vua yêu quý của chúng ta [ruler_scope.GetName] và các con trai của ông đã bị giết trong cuộc tấn công.\n\nBi kịch này đã gây ra một làn sóng tuyệt vọng khắp [ROOT.GetCountry.GetFlavorRank] và khiến việc tiếp tục chiến đấu chống lại những kẻ tấn công trở nên khó khăn hơn."
- flavor_tle.1.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
+ flavor_tle.1.title: "[target_war.GetNameWithNoTooltip]"
+ flavor_tle.1.desc: "[ShowRegionName('maghreb_region')] đang đứng bên bờ vực — khi [target_siege.GetName] đang diễn ra ác liệt và viện binh [tle_scope.GetAdjective] sắp đến, rất có thể tương lai của [ShowSubContinentName('north_africa')] sẽ được định đoạt chỉ trong vài ngày. Liệu [target_location.GetRank.GetName] có trụ vững trước [mor_ruler.GetName] và quân [mor_scope.GetAdjective] của [mor_ruler.GetHerHis], hay [target_location.GetName] sẽ thất thủ, khép lại số phận của [tle_ruler.GetName] và [tle_scope.GetFlavorRank] của [tle_ruler.GetHerHis]?"
+ flavor_tle.1.a: "Cầm vũ khí!"
 
  tle_morrocan_tlemcen_war: "If [target_location.GetName] becomes occupied by the [mor_scope.GetLongName] in the [target_war.GetName], [mor_scope.GetName] will be able to forcefully make [tle_scope.GetName] into a [ShowSubjectTypeName('fiefdom')]"
  tle_additional_warning: "The [target_siege.GetName] must be lifted as soon as possible!"

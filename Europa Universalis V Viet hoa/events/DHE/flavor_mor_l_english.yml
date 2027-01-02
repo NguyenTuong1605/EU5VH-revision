@@ -142,7 +142,7 @@
 
  flavor_mor.27.title: "Sự bảo vệ chính đáng của [GetCountry('TUN').GetLongNameWithNoTooltip]"
  flavor_mor.27.entry: "Sự bảo vệ chính đáng của cá ngừ"
- flavor_mor.27.desc: "Kể từ khi vị vua kính yêu của chúng ta [ruler_scope.GetName] kết hôn với công chúa [ShowDynastyName('hafsid_dynasty')] [GetCharacter('tun_fatimah').GetName], một liên minh đã được hình thành giữa hai triều đại.\n\n Bất chấp liên minh đó, vào năm 1335, kẻ [GetCountry('TLE').GetLongName] đáng khinh đã dám quấy rối các đồng minh [GetCountry('TUN').GetAdjective] của chúng ta. Để đáp trả, những người lính dũng cảm của chúng ta đã đáp lại lời kêu gọi chiến tranh và tấn công [GetCountry('TLE').GetNameWithNoTooltip] từ phía Tây, buộc chúng phải rút lui và bảo vệ kinh đô [tle_capital_scope.GetName] khi quân đội của chúng ta bao vây nó.\n\n Giờ đây, hai năm sau, cuộc bao vây bị tạm dừng trong khi [ruler_scope.GetNameWithNoTooltip] dập tắt cuộc nổi loạn do người em trai nổi loạn của mình xúi giục.\n\n Đã đến lúc quay trở lại mặt trận và kết thúc mối đe dọa của [GetCountry('TLE').GetNameWithNoTooltip]."
+ flavor_mor.27.desc: "Kể từ khi người cai trị kính yêu [ruler_scope.GetName] thành hôn với công chúa [GetCharacter('tun_fatimah').GetName] của nhà [ShowDynastyName('hafsid_dynasty')], hai triều đại đã kết thành liên minh.\n\nBất chấp liên minh ấy, năm 1335 [tlemcen_country_scope.GetLongName] đê hèn dám quấy nhiễu đồng minh [GetCountry('TUN').GetAdjective] của ta. Đáp lại, binh sĩ quả cảm của ta hưởng ứng lời kêu gọi xuất chiến, đánh [tlemcen_country_scope.GetNameWithNoTooltip] từ phía Tây, buộc chúng phải rút về giữ kinh đô [tle_capital_scope.GetName] khi quân ta vây hãm nơi này.\n\nNay, hai năm sau, cuộc vây hãm đã tạm ngưng để [ruler_scope.GetNameWithNoTooltip] đập tan cuộc nổi loạn do người em phản nghịch của ông xúi giục.\n\nĐã đến lúc trở lại tiền tuyến và dứt điểm mối họa [tlemcen_country_scope.GetNameWithNoTooltip]."
  flavor_mor.27.a: "Cầm vũ khí lên!"
  flavor_mor.27.b: "Our oath to [GetCountry('TUN').GetNameWithNoTooltip] must be kept, whatever the cost."
  flavor_mor.27.b.entry: "Our oath to Tunis must be kept, whatever the cost."
@@ -189,7 +189,7 @@
 
  flavor_mor.34.title: "Sự trỗi dậy của triều đại [ShowDynastyNameWithNoTooltip('saadi_dynasty')]"
  flavor_mor.34.entry: "Sự trỗi dậy của triều đại Saadi"
- flavor_mor.34.desc: "Do sự bất ổn bên trong [ROOT.GetCountry.GetName], nhiều người bắt đầu coi [target_character2.GetName] là một [#3# yếu kém. Giờ đây, họ tập hợp lại phía sau một thành viên nhỏ của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] được biết đến với tên [target_character.GetName]. Mong muốn lật đổ chế độ dưới quyền [target_character2.GetNameWithNoTooltip], anh ta hứa hẹn hòa bình, tự do, công lý và an ninh cho [ROOT.GetCountry.GetFlavorRank] mới của mình."
+ flavor_mor.34.desc: "Do tình hình bất ổn trong [ROOT.GetCountry.GetName], nhiều người bắt đầu xem [target_character2.GetName] là một [ROOT.GetCountry.GetGovernment.GetRulerTitle] yếu kém. Giờ họ tụ họp quanh một thành viên thứ yếu của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] tên là [target_character.GetName]. Muốn lật đổ chế độ của [target_character2.GetNameWithNoTooltip], ông ta hứa hẹn hòa bình, tự do, công lý và an ninh cho [ROOT.GetCountry.GetFlavorRank] mới của mình."
  flavor_mor.34.a: "Hãy thay thế [target_character2.GetNameWithNoTooltip]."
  flavor_mor.34.a.entry: "Chúng ta hãy thay thế anh ta."
  flavor_mor.34.b: "[ROOT.GetCountry.GetFlavorRank] mới của anh ấy?"
