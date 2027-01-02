@@ -16,7 +16,7 @@ Các thuật ngữ mới trong Patch 7 là **Draft/Pending**:
 - Decision(s) = Quyết định/Các quyết định
 - Subsidies = Các khoản trợ cấp
 - Chivalric Order = Dòng Hiệp sĩ
-- Imperial Circle = Vòng đế quốc
+- Imperial Circle = Đế khu
 - Circle Leader = Lãnh đạo vòng
 - Circle Satisfaction = Sự hài lòng của vòng
 - Inheritance Contract = Khế ước thừa kế
