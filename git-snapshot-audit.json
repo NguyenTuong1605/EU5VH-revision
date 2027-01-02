@@ -1,11 +1,10 @@
 {
   "report_schema": "EU5VH-GIT-SNAPSHOT-AUDIT-001",
-  "report_commit_sha": "1ffc6ef0205e0f01d612e5d6475c90e2c726c7c5",
-  "target_commit_sha": "1ffc6ef0205e0f01d612e5d6475c90e2c726c7c5",
+  "report_commit_sha": "a852bf0423da262e693a4d2adfece452557ae3b9",
+  "target_commit_sha": "a852bf0423da262e693a4d2adfece452557ae3b9",
   "target_worktree_dirty": true,
   "target_worktree_status": [
-    "M \"Europa Universalis V Viet hoa/_debug_l_english.yml\"",
-    " M \"Europa Universalis V Viet hoa/hints_l_english.yml\"",
+    "M \"Europa Universalis V Viet hoa/_achievements_l_english.yml\"",
     " M documentation/localization/MISSING_TRANSLATION_QUEUE_2027-01-02.csv",
     "?? scripts/",
     "?? tests/__pycache__/"
