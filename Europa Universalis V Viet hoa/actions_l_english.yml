@@ -3,11 +3,11 @@
  choose_holy_war_for_recruitment: "Choose Holy War"
  offer_cardinal_seat_for_crusade: "Offer a Cardinal Seat"
  offer_cardinal_seat_for_crusade_desc: "Extend papal patronage to a Catholic realm outside the [crusade|e], promising to raise one of its prelates to a cardinal's seat should it take up the cross and join the holy war."
- offer_cardinal_seat_for_crusade_invite_tt: "An offer to join the [crusade|e], with the promise of a cardinal seat built in their capital, will be sent to the selected country"
+ offer_cardinal_seat_for_crusade_invite_tt: "Lời mời tham gia [crusade|e], kèm lời hứa dành một ghế Hồng y tại kinh đô của quốc gia ấy, sẽ được gửi đến quốc gia được chọn."
  preach_the_crusade: "Preach the Crusade"
  preach_the_crusade_desc: "Send preachers to proclaim the [crusade|e] far and wide, kindling its religious zeal and calling a Catholic realm that has not yet taken the cross to join the holy war."
  preach_the_crusade_zeal_tt: "Raises the [crusade|e]'s religious zeal by #G 5#! (maximum 100)"
- preach_the_crusade_invite_tt: "A join-invitation will be sent to the selected country"
+ preach_the_crusade_invite_tt: "Lời mời tham gia sẽ được gửi đến quốc gia được chọn."
  hasten_holy_war_preparations_tt: "Accelerates the holy war's preparations by #G 10#! and spends #R 5#! of its religious zeal"
  grant_indulgence: "Grant Indulgence"
  grant_indulgence_desc: "Grant a member of the [crusade|e] a papal indulgence, promising the remission of sins to all who take up the cross in its cause. Volunteers flock to its banners, quickening its [manpower|e] recovery for a time."
@@ -16,7 +16,7 @@
  levy_the_saladin_tithe_tt: "A levy event is sent to every Catholic realm within diplomatic range outside the [crusade|e], asking each to pay into the war-chest, join the [crusade], or refuse"
  offer_recognition_for_jihad: "Offer Recognition"
  offer_recognition_for_jihad_desc: "Recognize the standing of a Muslim realm outside the [jihad|e], conferring the [religious_influence|e] and [legitimacy|e] of caliphal favor to draw it into the holy war."
- offer_recognition_for_jihad_invite_tt: "An offer of caliphal recognition, a grant of [religious_influence|e] and [legitimacy|e], will be sent to the selected country, inviting it to join the [jihad|e]"
+ offer_recognition_for_jihad_invite_tt: "Một lời đề nghị công nhận của khalip, kèm việc ban cấp [religious_influence|e] và [legitimacy|e], sẽ được gửi đến quốc gia được chọn, mời nước ấy tham gia [jihad|e]."
  issue_a_fatwa: "Issue a Fatwa"
  issue_a_fatwa_desc: "Have the ulema proclaim a fatwa sanctioning the [jihad|e], sharply kindling its religious zeal and calling a Muslim realm outside it to join the holy war."
  issue_a_fatwa_zeal_tt: "Raises the [jihad|e]'s religious zeal by #G 8#! (maximum 100)"
@@ -28,10 +28,10 @@
  levy_the_war_zakat_tt: "A levy event is sent to every Muslim realm within diplomatic range outside the [jihad|e], asking each to pay into the war-chest, join the [jihad], or refuse"
  recover_holy_relics: "Recover Holy Relics"
  recover_holy_relics_desc: "Recover a sacred relic from a conquered holy site, whose homecoming brings our realm [prestige|e], renown among the faithful, and a surge of holy fervor."
- recover_holy_relics_enabled_tt: "We must occupy a conquered Catholic holy site, one we control but do not own"
+ recover_holy_relics_enabled_tt: "Chúng ta phải chiếm đóng một thánh địa Công giáo đã bị chinh phục, nơi ta đang kiểm soát nhưng không sở hữu."
  plunder_the_conquered: "Plunder the Conquered"
  plunder_the_conquered_desc: "Strip the occupied enemy lands of their wealth in one stroke, funneling the plunder into the holy war's war-chest for the fighters to share."
- plunder_the_conquered_tt: "Loots every occupied enemy location, adding [actor.MakeScope.ScriptValue('jihad_plunder_estimated_total')|0+=][gold_i] to the [jihad|e]'s war-chest and raising its religious zeal by #G 5#! (maximum 100)"
+ plunder_the_conquered_tt: "Cướp phá mọi địa điểm của địch đang bị chiếm đóng, bổ sung [actor.MakeScope.ScriptValue('jihad_plunder_estimated_total')|0+=][gold_i] vào chiến quỹ của [jihad|e] và tăng nhiệt thành tôn giáo thêm #G 5#! (tối đa 100)."
  convert_occupied_territory: "Convert the Conquered"
  convert_occupied_territory_desc: "Send missionaries into the enemy lands we occupy, turning their people to the one true faith."
  convert_occupied_territory_crusade_tt: "In the enemy [locations|e] we occupy where few follow [ShowReligionName('catholic')], 10% of the non-Christian [pops|e] will convert to [ShowReligionName('catholic')]"
@@ -334,7 +334,7 @@
  start_exploration_select_launch_point: "Chọn một [location|e] để bắt đầu xây dựng quá trình khám phá"
  start_exploration_no_launch_point: "@trigger_no! Không có [locations|e] khả dụng để bắt đầu xây dựng quá trình khám phá."
  start_expedition: "Start Expedition"
- start_expedition_desc: "Undertake an [expedition|e] — a voyage of exploration, trade, diplomacy, or pilgrimage that takes your people beyond the borders of the realm."
+ start_expedition_desc: "Tiến hành một [expedition|e] — chuyến hành trình thám hiểm, mậu dịch, ngoại giao hoặc hành hương, đưa thần dân của chúng ta vượt ra ngoài biên giới lãnh thổ."
  start_expedition_select_type_title: "Select an [expedition|e] to undertake:"
  start_expedition_no_types: "@trigger_no! No [expeditions|e] are available."
  start_expedition_select_leader_title: "Select a [character|e] to lead the [expedition|e]:"
@@ -378,8 +378,8 @@
  estate_emergency_favor_cooldown: "Call on the Estates"
 
  ask_clergy_for_legitimacy: "Request Clerical Endorsement"
- ask_clergy_for_legitimacy_desc: "Ask the $clergy_estate$ to perform ceremonies and offer public endorsements bolstering your ruler's divine mandate. Grants [legitimacy|e] at the cost of clerical [estate_satisfaction|e]."
- ask_clergy_for_legitimacy_ruler_tt: "Ruler has not already been endorsed"
+ ask_clergy_for_legitimacy_desc: "Yêu cầu $clergy_estate$ tổ chức các nghi lễ và công khai bày tỏ sự ủng hộ nhằm củng cố thiên mệnh của quân chủ. Nhận [legitimacy|e] nhưng phải đánh đổi bằng [estate_satisfaction|e] của đẳng cấp tăng lữ."
+ ask_clergy_for_legitimacy_ruler_tt: "Quân chủ chưa từng được tăng lữ công khai ủng hộ."
 
  ask_nobility_for_diplomats: "Request Noble Envoys"
  ask_nobility_for_diplomats_desc: "Ask the $nobles_estate$ to dispatch additional envoys and provide their contacts across foreign courts. Grants [diplomats|e] at the cost of noble [estate_satisfaction|e]."
@@ -538,7 +538,7 @@
  change_military_stance_choose_stance: "Chọn [subject_military_stance|e] để sử dụng:"
 
  migrate_pop_based_country: "Di cư dân số"
- migrate_pop_based_country_desc: "#T Di chuyển Pops#!\nChuyển [pops|e] từ [location|e] cái này sang cái khác."
+ migrate_pop_based_country_desc: "#T Di cư dân cư#!\nChuyển [pops|e] từ [location|e] này sang một địa điểm khác."
  
  steppe_horde_to_monarchy: "Cải cách thành một $monarchy$"
  steppe_horde_to_monarchy_desc: "Các vấn đề hiện đại ngày nay không thể được giải quyết chừng nào sự kế vị của nhà nước còn gặp nhiều nguy hiểm. Nội chiến và tranh giành ngai vàng diễn ra quá thường xuyên. Các chiến binh chia rẽ và đánh nhau thay vì tuân theo một người có quyền lực mạnh mẽ.\n\nThời đại du mục đã qua rồi. Kỷ nguyên của một [ShowGovernmentTypeNameWithNoTooltip('monarchy')] mới đang đến!"
@@ -605,7 +605,7 @@
  embrace_the_reformation_tt: "[country|e] của chúng tôi sẽ chuyển đổi thành [religion|e] đã chọn, bao gồm [ruler|e], [consort|e], [heir|e] và [children|e] của [ruler|e]."
 
  sponsor_the_reformation: "Sponsor the Reformation"
- sponsor_the_reformation_desc: "The ideas of $reformation$ are enticing and could be a benefit to our country! If we establish connections to those who preach these new ideas, we could hurry the spread within our country."
+ sponsor_the_reformation_desc: "Những tư tưởng của $reformation$ đầy sức hấp dẫn và có thể đem lại lợi ích cho quốc gia chúng ta! Nếu thiết lập quan hệ với những người truyền bá các tư tưởng mới này, chúng ta có thể thúc đẩy chúng lan rộng trong nước."
  sponsor_the_reformation_tt: "Our [country|e] will invite the selected [movement|e], and one of our cabinet members will become a spreader of the chosen [movement]."
  sponsor_the_reformation_no_movements: "@trigger_no! No [movement|e] available"
 
@@ -626,7 +626,7 @@
 
  NO_POLICY: "Không có chính sách nào"
 
- divorce_ruler: "Grant Ruler ly hôn"
+ divorce_ruler: "Cho phép quân chủ ly hôn"
  divorce_ruler_desc: "Sức mạnh của các cơ quan hành chính của chúng ta được quyết định bởi những hành động như trao quyền đệ đơn ly hôn hợp pháp. Điều này chắc chắn sẽ cho phép chúng ta có nhiều khả năng ngoại giao và điều hành triều đại hơn."
  choose_consort_to_divorce_from: "Chọn [consort|e] để ly hôn với"
  
@@ -700,7 +700,7 @@
  VOTE_LOCK_REASON_FAVOURS: "Họ dường như không muốn thay đổi phiếu bầu của mình. Có lẽ họ đã nhờ vả ai đó."
  VOTE_LOCK_REASON_SUPPORT: "Họ sẽ không thay đổi phiếu bầu của mình vì [emperor.GetName] đã ủng hộ họ chống lại phe Nổi dậy Giả mạo."
  VOTE_LOCK_REASON_CIRCLE_LEADER: "Their [imperial_circle|e] leader has whipped them onto this position and they will not break ranks."
- VOTE_LOCK_REASON_OVERLORD: "Their overlord commands their voice in the Church, and they will not break ranks."
+ VOTE_LOCK_REASON_OVERLORD: "Tông chủ chỉ thị họ bỏ phiếu theo ý mình, và họ sẽ không làm trái mệnh lệnh."
 
  USEFULNESS_OF_GOVERNMENT_REFORM: "Tính hữu ích của [government_reform|e]"
  USEFULNESS_OF_PARLIAMENT_TYPE: "Tính hữu ích của [parliament_type|e]"
@@ -987,7 +987,7 @@
  claim_shugo_office_desc: "Chức vụ Shugo là một chức vụ quyền lực và uy tín. Bất kỳ gia tộc nào có đủ ảnh hưởng trong một tỉnh đều có thể quyết định rằng họ xứng đáng với vị trí đó, ngay cả khi điều đó trái với ý muốn của $JAPANESE_SHOGUNATE_LEADER_MALE$."
  claim_shugo_office_effect_tt: "Chúng tôi sẽ giành lấy chức thống đốc tỉnh bằng cách thành lập một [ShowBuildingTypeName('kokufu')] ở đó"
 
- seek_alliance_with_overlord_rival: "Tìm kiếm sự ủng hộ từ đối thủ của Overlord"
+ seek_alliance_with_overlord_rival: "Tìm kiếm sự hậu thuẫn từ đối thủ của Tông chủ."
  seek_alliance_with_overlord_rival_desc: "Để chống lại những kẻ thống trị độc đoán, chúng ta cần tất cả sự hỗ trợ cần thiết. May mắn thay, có những người đang âm mưu lật đổ vị vua tàn bạo của chúng ta từng phút giây. Chúng ta nên tìm cách thiết lập quan hệ tốt với họ để xây dựng một nền ngoại giao chung."
  overlord_rival_is_available.tt: "Các đối thủ của Chúa tể chúng ta không ủng hộ một thuộc địa [subject|e] rồi"
  declare_independence_war: "Tuyên bố độc lập Chiến tranh"
@@ -1140,7 +1140,7 @@
  set_colonial_charter_goal_select_charter: "Select [colonial_charter|e] to set goal for:"
  set_colonial_charter_goal_select_goal: "Select goal for the [colonial_charter|e]:"
  set_colonial_charter_goal_no_goals: "@trigger_no! No [colonial_charter_goal|e] available."
- set_colonial_charter_goal_select_subject: "Select subject to receive the [province|e]:"
+ set_colonial_charter_goal_select_subject: "Chọn thuộc quốc sẽ nhận [province|e]:"
  set_colonial_charter_goal_no_subjects: "@trigger_no! No valid [subject|e] available for this goal."
  create_conquistador_no_characters: "$no_valid_characters$"
  create_conquistador_no_areas: "$no_valid_areas$"
