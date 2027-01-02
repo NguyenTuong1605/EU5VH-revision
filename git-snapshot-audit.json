@@ -1,11 +1,16 @@
 {
   "report_schema": "EU5VH-GIT-SNAPSHOT-AUDIT-001",
-  "report_commit_sha": "4902648fd4a31a7a3145ccc9a681570a48870e3b",
-  "target_commit_sha": "4902648fd4a31a7a3145ccc9a681570a48870e3b",
-  "target_worktree_dirty": false,
-  "target_worktree_status": [],
-  "manifest_path": "documentation/technical-integrity/EU5_V1.4.10_SOURCE_MANIFEST.json",
-  "manifest_sha256": "e1c9061ea07c4229eb64510a550c56f237896b23066933c9ad9312e033710603",
+  "report_commit_sha": "6d76ad612836a459ecc5477f29e67b2246f4a5ca",
+  "target_commit_sha": "6d76ad612836a459ecc5477f29e67b2246f4a5ca",
+  "target_worktree_dirty": true,
+  "target_worktree_status": [
+    "M \"Europa Universalis V Viet hoa/interfaces_l_english.yml\"",
+    " M documentation/localization/MISSING_TRANSLATION_QUEUE_2027-01-02.csv",
+    "?? scripts/",
+    "?? tests/__pycache__/"
+  ],
+  "manifest_path": "documentation\\technical-integrity\\EU5_V1.4.10_SOURCE_MANIFEST.json",
+  "manifest_sha256": "49cbbbb8b3fd8d8f38530d5b7bd9f0c83920876f5a8437bda88637e89ee18fcf",
   "source_commit_sha": "f00d85d3c54c3f138d0034020319c7b53dc58815",
   "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
   "source_commit_tree_matches_manifest": true,
@@ -16,8 +21,8 @@
     "file_extra": 1,
     "key_missing": 0,
     "key_extra": 0,
-    "target_empty_values": 1362,
-    "protected_token_mismatches": 3424
+    "target_empty_values": 1368,
+    "protected_token_mismatches": 3425
   },
   "file_missing": [],
   "file_extra": [
@@ -541,6 +546,42 @@
       "key": "rank_kingdom_vietnamese_heir",
       "target_line": 546,
       "source_value": ""
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_societal_values_administrative",
+      "target_line": 1076,
+      "source_value": "\\\"A rich nation can outlast any enemy. Values that favor commerce deserve the first consideration.\\\""
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_societal_values_diplomatic",
+      "target_line": 1075,
+      "source_value": "\\\"Our neighbors' goodwill is worth more than any treaty. Values they share with us will earn it freely.\\\""
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_societal_values_military",
+      "target_line": 1077,
+      "source_value": "\\\"Our rivals grow bolder with every passing year. Martial values will keep wolves from our door.\\\""
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_trade_orders_administrative",
+      "target_line": 261,
+      "source_value": "\\\"Point the orders at the fattest margins and let them run day and night. I would automate my own grandmother if she turned a profit.\\\""
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_trade_orders_diplomatic",
+      "target_line": 262,
+      "source_value": "\\\"Decide our strategy once, then leave the shipping to trusted hands. A ruler who frets over every cargo has no time left to rule.\\\""
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_trade_orders_military",
+      "target_line": 260,
+      "source_value": "\\\"Merchants and their ledgers bore me. Still, Trade is sometimes needed to ensure our men are well supplied with the best equipment.\\\""
     },
     {
       "file": "interfaces_l_english.yml",
@@ -24622,6 +24663,18 @@
       "target_line": 249,
       "categories": [
         "scope",
+        "icon",
+        "newline"
+      ]
+    },
+    {
+      "file": "hints_l_english.yml",
+      "key": "hint_trade_orders_hint_text_3",
+      "source_line": 259,
+      "target_line": 259,
+      "categories": [
+        "scope",
+        "format",
         "icon",
         "newline"
       ]
