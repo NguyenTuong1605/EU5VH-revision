@@ -34,5 +34,6 @@
 | Sửa gấp | Overseas | Hải ngoại | Approved | 2027-01-01 |
 | 2 | Coalition | Liên quân | Approved | 2027-01-02 |
 | Patch 7 | Imperial Circle | Đế khu | Approved | 2027-01-02 |
+| Patch 7 | Circle Leader | Lãnh đạo Đế khu | Approved | 2027-01-02 |
 
 Phạm vi: tên khái niệm game. Lời văn kể chuyện được dùng "đất nước", "nước", "khu vực" theo nghĩa thông thường (Project Owner xác nhận ngày 2027-01-01, gồm cả "khu vực").
