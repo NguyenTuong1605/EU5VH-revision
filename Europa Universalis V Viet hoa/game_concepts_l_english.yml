@@ -2405,7 +2405,7 @@
  game_concept_subsidy_expense_desc: "Một số [buildings|e] có thể không sinh lời, nhưng chúng ta cần [goods|e] mà chúng tạo ra vì những lý do khác. Những tòa nhà đó có thể được cấp [subsidy|e]."
 
  game_concept_subsidy: "Trợ cấp"
- game_concept_subsidies: "Subsidies"
+ game_concept_subsidies: "Các khoản trợ cấp"
  game_concept_subsidy_desc: "Khi một [building|e] không có lợi nhuận, nó sẽ không mua [goods|e] cần thiết và sẽ không hoạt động. Một [country|e] có thể chọn trợ cấp cho một [building], trả cho nó đủ [gold|e] mỗi tháng để tồn tại."
 
  game_concept_exploration_expense: "Chi phí thăm dò"
@@ -2452,9 +2452,9 @@
 
  game_concept_event_option: "Tùy chọn sự kiện"
  game_concept_event_option_desc: "Mỗi [event|e] đều có ít nhất một lựa chọn mà người chơi có thể chọn. Nếu sự kiện là [dynamic_historical_event|e], nó có thể có [historical_option|e]."
- game_concept_decision: "Decision"
- game_concept_decision_desc: "A choice the player can make for their country at any time, presented in the Decisions panel. Unlike a [dynamic_historical_event|e], a decision is not bound to a specific time of firing, but instead the player picks when (and whether) to act on it. Decisions can be country-specific or generic, and may be able to be triggered multiple times per campaign or just once."
- game_concept_decisions: "Decisions"
+ game_concept_decision: "Quyết định"
+ game_concept_decision_desc: "Một lựa chọn người chơi có thể thực hiện cho quốc gia bất cứ lúc nào, hiển thị trong bảng Quyết định. Khác với [dynamic_historical_event|e], quyết định không gắn với thời điểm kích hoạt cố định mà người chơi tự chọn thời điểm thực hiện. Một số quyết định có điều kiện kích hoạt nhưng luôn hiện trong bảng."
+ game_concept_decisions: "Các quyết định"
  game_concept_decisions_desc: "$game_concept_decision_desc$"
 
 
@@ -2717,9 +2717,9 @@
  game_concept_ai_personality_desc: "$game_concept_ai_personality_upper_desc$\n[ShowDatabase('ai_personality')]"
 
 
- game_concept_chivalric_order: "Chivalric Order"
- game_concept_chivalric_orders: "Chivalric Orders"
- game_concept_chivalric_order_desc: "A #Y Chivalric Order#! is an exclusive brotherhood of noble warriors dedicated to a country's martial ideals. Eligible characters may be invited to join, receiving the order's character modifiers and bonuses. The country itself gains the order's country modifiers as long as it has an active order and a ruler who is a member."
+ game_concept_chivalric_order: "Dòng Hiệp sĩ"
+ game_concept_chivalric_orders: "Các dòng Hiệp sĩ"
+ game_concept_chivalric_order_desc: "Một #Y Dòng Hiệp sĩ#! là huynh đoàn chiến binh quý tộc độc quyền, gắn bó với lý tưởng quân sự của một quốc gia. Các nhân vật đủ điều kiện có thể được mời gia nhập, nhận những bổ trợ nhân vật và thưởng của dòng. Quốc gia có thể cử nhân vật theo đuổi các nhiệm vụ dòng tu hoặc gọi họ làm chỉ huy trong chiến tranh."
 
  game_concept_ai_disposition: "Đặc điểm quốc gia"
  game_concept_ai_dispositions: "Đặc điểm của các quốc gia"
@@ -2732,17 +2732,17 @@
  game_concept_country_dispositions: "Thiên hướng quốc gia"
  game_concept_pentarchy: "Ngũ giáo"
  game_concept_pentarchy_desc: "Ngũ lãnh địa đại diện cho các vị trí quyền lực truyền thống của [ShowReligionName('orthodox')]. Mỗi [locations|e] đóng vai trò là một vị trí của Ngũ lãnh địa sẽ trao một [modifier|e] khác nhau cho [country|e] sở hữu nó, và một khi [country] sở hữu cả năm vị trí thì những [modifiers] đó sẽ được nhân đôi."
- game_concept_imperial_circle: "Imperial Circle"
- game_concept_imperial_circles: "Imperial Circles"
- game_concept_imperial_circle_desc: "A regional grouping of [holy_roman_empire|e] members. The [hre_emperor|e] can target certain actions directly at an entire [imperial_circle|e] through the [circle_leader|e]."
- game_concept_circle_leader: "Circle Leader"
- game_concept_circle_leaders: "Circle Leaders"
- game_concept_circle_leader_desc: "The country which has been designated as as the leader of a [imperial_circle|e]. The [circle_leader] acts as an intermediary between the members of their [imperial_circle] and the [hre_emperor|e]."
- game_concept_circle_satisfaction: "Circle Satisfaction"
- game_concept_circle_satisfaction_desc: "A measure of how content the members of an [imperial_circle|e] are with their [circle_leader|e]. Higher satisfaction rewards the [circle_leader] with [prestige|e] and [diplomatic_reputation|e]."
- game_concept_inheritance_contract: "Inheritance Contract"
- game_concept_inheritance_contracts: "Inheritance Contracts"
- game_concept_inheritance_contract_desc: "In Europe, especially inside the [holy_roman_empire|e], it was quite common to form legal Inheritance Contracts if a ruler had not sired an heir. If a ruling character has no heir, this ruler would make a contract with another that he will inherit the country upon his death until a suitable heir was sired. Usually in exchange for (vast amounts of) money."
+ game_concept_imperial_circle: "Vòng đế quốc"
+ game_concept_imperial_circles: "Các vòng đế quốc"
+ game_concept_imperial_circle_desc: "Một cụm khu vực của các thành viên [holy_roman_empire|e]. [hre_emperor|e] có thể trực tiếp nhắm một số hành động vào toàn bộ [imperial_circle|e] thông qua [circle_leader|e]."
+ game_concept_circle_leader: "Lãnh đạo vòng"
+ game_concept_circle_leaders: "Các lãnh đạo vòng"
+ game_concept_circle_leader_desc: "Quốc gia được chỉ định làm lãnh đạo của một [imperial_circle|e]. [circle_leader] đóng vai trò trung gian giữa các thành viên của [imperial_circle] và [hre_emperor|e]."
+ game_concept_circle_satisfaction: "Sự hài lòng của vòng"
+ game_concept_circle_satisfaction_desc: "Thước đo mức hài lòng của các thành viên một [imperial_circle|e] với [circle_leader|e]. Độ hài lòng cao thưởng cho [circle_leader] bằng [prestige|e] và [diplomatic_reputation|e]."
+ game_concept_inheritance_contract: "Khế ước thừa kế"
+ game_concept_inheritance_contracts: "Các khế ước thừa kế"
+ game_concept_inheritance_contract_desc: "Ở châu Âu, đặc biệt trong [holy_roman_empire|e], rất phổ biến việc lập Khế ước thừa kế nếu người cai trị chưa có người thừa kế. Khi nhân vật cai trị không có người thừa kế, người cai trị này sẽ ký khế ước với một dòng tộc khác để dòng tộc đó kế thừa ngai vàng."
 
  # Battle for the Strait — concept linked from the Granadan Sovereignty tooltip
 
