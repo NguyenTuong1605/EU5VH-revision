@@ -1,5 +1,5 @@
 ﻿l_english:
-
+ 
  artist_events.1.title: "Các tác phẩm thần học của [target_character.GetNameWithNoTooltip]"
  artist_events.1.desc: "Nổi tiếng với kỹ năng kể chuyện [target_character.GetHerHis], [target_character.GetName] gần đây đã lấn sân sang các tác phẩm phụng vụ và thần học, đan xen giữa thần thánh với hài kịch và châm biếm. Những tác phẩm này, dù gay gắt với vị thế của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] trong xã hội chúng ta, đã tạo ra một làn sóng [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] quan tâm đến văn hóa và nghệ thuật viết. Áp lực ngày càng gia tăng, được thúc đẩy bởi những người [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] bị ảnh hưởng, nhằm loại bỏ [ROOT.GetCountry.GetGovernment.GetCourtTitle] khỏi [target_character.GetNameWithNoTooltip] nếu không chúng ta sẽ phải hứng chịu sự giận dữ của [ROOT.GetCountry.GetReligion.GetGodName]."
  artist_events.1.a: "Trong nghệ thuật và sáng tạo, mọi thứ đều được phép."
@@ -64,7 +64,7 @@
  artist_events.11.b: "Nghệ thuật là sự hy sinh."
 
  artist_events.12.title: "Một màn trình diễn văn hóa"
- artist_events.12.desc: "Đá thường mang những hình dạng kỳ diệu, vẻ ngoài trắng muốt của nó tô điểm cho các sảnh đường của chúng ta. Như một lời ca ngợi sức mạnh và sự tráng lệ, ít dòng sản phẩm nào khác lại say mê vẻ đẹp tinh tế của một bức tượng hoặc tượng bán thân được điêu khắc tỉ mỉ như vậy. Kinh nghiệm và việc tuyển dụng những cá nhân có năng lực đã tạo ra nhiều người đảm nhận các công việc nhằm nâng cao vị thế của chúng ta và thể hiện tình yêu của chúng ta đối với nghệ thuật tinh túy nhất.[ROOT.GetCountry.GetGovernment.GetAdjective]"
+ artist_events.12.desc: "Đá thường mang những hình dạng kỳ diệu, vẻ ngoài trắng muốt của nó tô điểm cho các sảnh đường của chúng ta. Như một lời ca ngợi sức mạnh và sự tráng lệ, ít dòng sản phẩm nào khác lại say mê vẻ đẹp tinh tế của một bức tượng hoặc tượng bán thân được điêu khắc tỉ mỉ như vậy. Kinh nghiệm và việc tuyển dụng những cá nhân có năng lực đã tạo ra nhiều người đảm nhận các công việc nhằm nâng cao vị thế của chúng ta và thể hiện tình yêu của chúng ta đối với nghệ thuật tinh túy nhất."
  artist_events.12.a: "Hãy tài trợ cho dự án này!"
  artist_events.12.b: "Số tiền này nên được dùng vào việc khác thì hơn."
  artist_events.12.c: "Chúng ta không thể mong đợi gì khác ngoài một kiệt tác."
@@ -139,7 +139,7 @@
  artist_events.27.title: "[target_character.GetNameWithNoTooltip] Xuất bản tác phẩm"
  artist_events.27.desc: "Một loạt các tác phẩm xoay quanh thế giới bên kia và thời gian của chúng ta trên cõi đời này đã được xuất bản, được viết dưới tên [target_character.GetName]. Ấn tượng như mọi khi, các tác phẩm [target_character.GetHerHis] nhằm mục đích giải thích những câu hỏi sâu sắc nhất của cuộc sống thông qua lăng kính thần học. Chắc chắn các tác phẩm này sẽ được tiếp nối bằng những phiên bản tốt hơn nữa theo thời gian."
  artist_events.27.a: "Một bài đọc thú vị."
-
+ 
  artist_events.28.title: "Gây ra cơn thịnh nộ của thần thánh"
  artist_events.28.desc: "Công việc của các triết gia như [target_character.GetName] thường đi trên ranh giới mong manh giữa kiêu ngạo và dị giáo. Suy ngẫm về những câu hỏi sâu sắc nhất của cuộc sống và xem xét kỹ lưỡng bản chất thần thánh là một nhiệm vụ mà hầu hết mọi người đều e ngại. Do đó, những câu hỏi và nghiên cứu gần đây của [target_character.GetNameWithNoTooltip] dường như đã gây ra phản ứng khá mạnh mẽ từ các nhà chức trách của chúng ta trong [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')]."
  artist_events.28.a: "Ôi không."
@@ -173,7 +173,7 @@
  artist_events.34.b: "Chúng tôi không quan tâm đến những chuyện phù phiếm như vậy."
 
  artist_events.35.title: "Tất cả những gì tỏa sáng"
- artist_events.35.desc: "Trong những nỗ lực nghiệp dư nhằm nắm bắt bản chất thiêng liêng của tập hợp các vị thánh của chúng ta, [target_character.GetName] đã tạo ra một loạt các biểu tượng được làm rất kém với tỷ lệ và khuôn mặt không tự nhiên, được khoác lên mình những màu vàng sáng chói và khó chịu nhất. Chúng xấu xí đến mức nhiều người [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đã ném nhiều loại trái cây về phía cả nghệ sĩ và các tác phẩm nghệ thuật nói trên, một cảnh tượng thực sự đáng xấu hổ.[target_character.GetHerHis]"
+ artist_events.35.desc: "Trong những nỗ lực nghiệp dư nhằm nắm bắt bản chất thiêng liêng của tập hợp các vị thánh của chúng ta, [target_character.GetName] đã tạo ra một loạt các biểu tượng được làm rất kém với tỷ lệ và khuôn mặt không tự nhiên, được khoác lên mình những màu vàng sáng chói và khó chịu nhất. Chúng xấu xí đến mức nhiều người [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đã ném nhiều loại trái cây về phía cả nghệ sĩ và các tác phẩm nghệ thuật nói trên, một cảnh tượng thực sự đáng xấu hổ."
  artist_events.35.a: "Thật xấu hổ!"
 
  artist_events.36.title: "Trau dồi kỹ năng"
@@ -230,7 +230,9 @@
  artist_events.44.desc: "Luật pháp của chúng ta cai trị một cách công bằng trên khắp [ROOT.GetCountry.GetFlavorRank]. Ngay cả đối với những kẻ tìm cách phá hoại sự tiến bộ và lật đổ chúng ta, luật pháp vẫn dang rộng vòng tay nhân từ mà không hề thiên vị. \n\n Đó là trường hợp của [target_rebel.GetName] và những người ủng hộ họ. Cách tiếp cận chu đáo đối với việc bảo vệ pháp lý cho [target_character.GetName] đã giúp thuyết phục nhiều người từ bỏ khuynh hướng nổi loạn, cho chúng ta cơ hội tác động đến họ theo cách chúng ta thấy phù hợp."
  artist_events.44.a: "Người chăn chiên tốt luôn chào đón những con chiên lạc trở về."
  artist_events.44.b: "Hãy nắm bắt cơ hội và áp đặt văn hóa của chúng ta lên họ!"
- every_supporter_pop_gains_20_satisfaction_tt: "Mỗi [pop|e] ủng hộ  [rebellion|e] sẽ nhận được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e][ROOT.GetRebel.GetName]"
+ artist_events.44.a.tt: "Every [pop|e] supporting the [target_rebel.GetName] will gain [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
+ pacify_rebel_pops_surrender_tt: "The [rebellion|e] is brought to an end and its supporters lay down their arms"
+ every_supporter_pop_gains_20_satisfaction_tt: "Mọi [pop|e] ủng hộ [rebellion|e] của [ROOT.GetRebel.GetName] sẽ nhận [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
 
  artist_events.45.title: "Một sự trùng hợp pháp lý dễ chịu"
  artist_events.45.desc: "Có vẻ như [target_character.GetName] gần đây đã đại diện cho các thành viên nổi bật của [target_estate.GetName] tại tòa án, mang lại cho họ kết quả thuận lợi. Để tưởng thưởng, họ đã quyên góp một khoản tiền lớn cho quỹ của chúng ta. Mặc dù lợi ích tài chính này chắc chắn sẽ làm tăng thêm tài sản của chúng ta, nhưng các cố vấn của chúng ta rất muốn đề xuất vô số cách để đầu tư số tiền mới kiếm được một cách hợp lý."
@@ -245,7 +247,7 @@
 
  artist_events.47.title: "Một chú mèo tinh nghịch"
  artist_events.47.desc: "[target_artist.GetName] luôn được coi là một tác phẩm [target_artist.GetArtistType.GetName] và [target_artist.GetHerHis] được công chúng đánh giá cao. Tuy nhiên, một trong những tác phẩm [target_artist.GetHerHis], [target_art.GetName], đã trở thành chủ đề thảo luận chính tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], khi một số sinh viên tinh ý phát hiện ra một số vết mực đặc biệt trên đó. Rõ ràng, một con mèo đã đi lên đó sau khi giẫm phải mực, để lại dấu chân của nó in vĩnh viễn trên tác phẩm.\n\n Điều này đã gây ra một cuộc tranh luận rất kỳ lạ tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], với [cat_lovers.GetName] ngưỡng mộ sự gan dạ của con mèo, trong khi [cat_haters.GetName] than thở rằng giờ đây tác phẩm đã bị phá hỏng hoàn toàn."
- artist_events.47.a: "Như người ta vẫn nói, con mèo đã phá hỏng mọi thứ.[cat_haters.GetNameWithNoTooltip]"
+ artist_events.47.a: "Như người ta vẫn nói, con mèo đã phá hỏng mọi thứ."
  artist_events.47.b: "Điều này không làm giảm giá trị của tác phẩm, thậm chí còn làm tăng thêm giá trị lịch sử cho nó."
  artist_events.47.c: "Rõ ràng là [target_art.GetNameWithNoTooltip] sẽ phải được thay thế."
 
@@ -276,7 +278,8 @@
  artist_events.52.a: "Đây quả thực là một hoạt động mang tính tâm linh rất cao."
  artist_events.52.b: "Đó chỉ là một cách để tạo ra những tác phẩm nghệ thuật đẹp, không hơn không kém."
 
+ 
  artist_events.53.title: "Người thầy và người học việc"
- artist_events.53.desc: "Trong bất kỳ nỗ lực nghệ thuật nào, luôn có hai người, một bậc thầy và một người học việc, và mục tiêu của người học việc là cuối cùng sẽ vượt qua bậc thầy. Vì mục đích đó, [target_apprentice.GetName] đã xuất hiện trước [ROOT.GetCountry.GetGovernment.GetCourtTitle], không hài lòng với khả năng của chính mình. [target_apprentice.GetSheHe|U] yêu cầu chúng ta cho phép [target_apprentice.GetHerHim] trở thành học trò của [target_artist.GetName], người [target_artist.GetArtistType.GetName] nổi tiếng và tài giỏi hơn nhiều. Điều đó rõ ràng sẽ giúp [target_apprentice.GetHerHim] cải thiện khả năng của mình, nhưng chắc chắn sẽ khiến [target_artist.GetNameWithNoTooltip] không thể thực hiện [target_artist.GetHerHis] các trách nhiệm khác.[target_apprentice.GetHerHis][target_artist.GetHerHis]"
+ artist_events.53.desc: "Trong bất kỳ nỗ lực nghệ thuật nào, luôn có hai người, một bậc thầy và một người học việc, và mục tiêu của người học việc là cuối cùng sẽ vượt qua bậc thầy. Vì mục đích đó, [target_apprentice.GetName] đã xuất hiện trước [ROOT.GetCountry.GetGovernment.GetCourtTitle], không hài lòng với khả năng của chính mình. [target_apprentice.GetSheHe|U] yêu cầu chúng ta cho phép [target_apprentice.GetHerHim] trở thành học trò của [target_artist.GetName], người [target_artist.GetArtistType.GetName] nổi tiếng và tài giỏi hơn nhiều. Điều đó rõ ràng sẽ giúp [target_apprentice.GetHerHim] cải thiện khả năng của mình, nhưng chắc chắn sẽ khiến [target_artist.GetNameWithNoTooltip] không thể thực hiện [target_artist.GetHerHis] các trách nhiệm khác."
  artist_events.53.a: "Cho phép [target_apprentice.GetHerHim] tham gia học việc."
  artist_events.53.b: "Kỹ năng của [target_artist.GetNameWithNoTooltip] quá quý giá để chỉ học việc như vậy."

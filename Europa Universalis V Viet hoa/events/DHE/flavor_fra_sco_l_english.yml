@@ -24,6 +24,8 @@
  flavor_fra_sco.102.d: "Chúng tôi sẽ cử một đội quân để hỗ trợ ông ấy."
  flavor_fra_sco.102.e: "Chúng tôi đã cung cấp tất cả những gì có thể, [GetCharacter('sco_david_ii').GetShortNameWithNoTooltip] phải tự xoay xở từ đây."
  flavor_fra_sco.102.e.entry: "Chúng tôi đã cung cấp tất cả những gì có thể, $name_david$ phải tự xoay xở từ đây."
+ variable_scotland_did_not_extend_regency_tt: "Scotland did not Extend the Regency"
+ variable_fra_asylum_for_david_II_tt: "France Granted Asylum to David II"
 
  flavor_fra_sco.103.title: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Đề nghị ủy quyền [GetCharacter('sco_david_ii').GetNameWithNoTooltip] để hỗ trợ"
  flavor_fra_sco.103.desc: "Triều đình của [GetCountry('SBL').GetName] đã bị bất ngờ khi một phái đoàn [GetCountry('FRA').GetAdjectiveWithNoTooltip] cùng với vị vua đang tranh chấp của [GetCountry('SCO').GetAdjective], [GetCharacter('sco_david_ii').GetName] đến triều đình hôm nay. Kể từ Trận chiến Halidon Hill, [GetCharacter('sco_david_ii').GetNameWithNoTooltip] đã phải sống lưu vong ở [GetCountry('FRA').GetName], và mặc dù các sứ giả [GetCountry('FRA').GetAdjectiveWithNoTooltip] trước đây đã cố gắng dàn xếp một thỏa thuận trong thời gian gần đây, nhưng những cuộc đàm phán đó cuối cùng đều không đi đến đâu. Phái đoàn [GetCountry('FRA').GetAdjectiveWithNoTooltip] lần này đề nghị công nhận [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip] là người cai trị trên thực tế của [GetCountry('SCO').GetName], nếu [ROOT.GetCountry.GetGovernment.GetRuler.GetShortNameWithNoTooltip] từ bỏ sự ủng hộ của mình dành cho [GetCountry('ENG').GetName] và thay vào đó chấp nhận sự ủng hộ của [GetCountry('FRA').GetAdjectiveWithNoTooltip]. Đổi lại, họ đề nghị giao quyền giám hộ [GetCharacter('sco_david_ii').GetNameWithNoTooltip], điều này sẽ gần như làm suy sụp tinh thần của những người ủng hộ ông ta."
@@ -70,6 +72,7 @@
  flavor_fra_sco.110.a: "Chúng ta nên tìm kiếm liên minh với [GetCountry('SBL').GetGovernment.GetRuler.GetNameWithNoTooltip]."
  flavor_fra_sco.110.a.entry: "Chúng ta nên tìm kiếm liên minh với ông ta."
  flavor_fra_sco.110.desc: "Việc chúng tôi ủng hộ cuộc nổi dậy của [GetCountry('SBL').GetGovernment.GetRuler.GetName] ở [GetCountry('SCO').GetName] đã giúp họ giành chiến thắng. Trước đây, chúng tôi đã cam kết sẽ hỗ trợ họ và thành lập liên minh nếu họ thành công trong cuộc đấu tranh."
+ variable_balliol_accepts_fra_backing_tt: "Edward Balliol has Accepted French Backing"
 
  flavor_fra_sco.111.title: "[GetCountry('SBL').GetGovernment.GetRuler.GetShortNameWithNoTooltip] Thắng thế!"
  flavor_fra_sco.111.a: "[GetCountry('FRA').GetNameWithNoTooltip] sẽ là một đồng minh quý giá trong thời gian tới."

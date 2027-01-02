@@ -41,6 +41,7 @@
  societal_values.111.title: "Hiệp ước quân sự"
  societal_values.111.desc: "Việc chúng ta nhấn mạnh vào một tầng lớp quý tộc mạnh mẽ đã mang lại cho [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] phương tiện để phục vụ trong quân đội, và họ đang dành nhiều sự chú ý hơn cho quân sự. Một trong số họ đã xuất bản một luận thuyết về tư tưởng quân sự."
  societal_values.111.a: "Bài viết hay đấy!"
+ societal_values.111.b: "Let our commanders apply its lessons."
  societal_values.112.title: "Tăng cường tuyển dụng"
  societal_values.112.desc: "Khi tin tức đến tai [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] rằng sức mạnh quốc gia của chúng ta không ở trạng thái tối ưu, họ đã đề nghị đưa nông nô của mình vào phục vụ trong quân đội."
  societal_values.112.a: "Điều đó thật tuyệt!"
@@ -1016,7 +1017,7 @@
  societal_values.2030.a: "Mong [ROOT.GetCountry.GetReligion.GetGodName] khám phá ra tiên đề thứ năm!"
  societal_values.2030.b: "Đặt câu hỏi về tự nhiên tức là đặt câu hỏi về thần thánh! Hãy dừng lại!"
  STATIC_MODIFIER_NAME_research_is_unholy: "Nghiên cứu bị coi là bất chính"
- STATIC_MODIFIER_DESC_research_is_unholy: "Việc xem xét và đặt câu hỏi về thế giới xung quanh chúng ta cũng chính là đặt câu hỏi về thần thánh; chúng ta không nên nghi ngờ thần thánh hay tìm kiếm câu trả lời trong tạo vật."
+ STATIC_MODIFIER_DESC_research_is_unholy: "Việc xem xét và đặt câu hỏi về thế giới xung quanh chúng ta cũng chính là đặt câu hỏi về thần thánh; chúng ta không nên nghi ngờ thần thánh hay tìm kiếm câu trả lời trong tạo vật." 
 
  societal_values.2031.t: "Những Khải Huyền Thiêng Liêng"
  societal_values.2031.desc: "Phản ánh những giá trị tinh thần của xã hội chúng ta, [loc_leader_char.GetName] đã tạm thời đạt được một cấp độ ý thức cao hơn và có được một tầm nhìn thiêng liêng cho thấy [loc_leader_char.GetHerHim] rằng [loc_leader_char.GetSheHe] phải cải thiện trước khi đất nước cải thiện. \n\n[loc_leader_char.GetSheHe|U] không còn là [loc_leader_char.GetSheHe] như trước đây nữa, trải nghiệm tâm linh này đã thúc đẩy [loc_leader_char.GetHerHim] trở nên tốt hơn, vì [loc_leader_char.GetSheHe] phải hoàn thành tầm nhìn của [loc_leader_char.GetHerHis] để thấy [ROOT.GetCountry.GetLongName] vươn lên."
@@ -1311,8 +1312,8 @@
  societal_values.2320.b: "Chúng ta không cần sự can thiệp của nước ngoài."
  gain_in_institutions_depends_on_monthly_towards_sinicized_tt: "Tiến độ [institution|e] đạt được cũng như số lượng [locations|e] người bị ảnh hưởng sẽ phụ thuộc vào [ShowModifierTypeName('monthly_towards_sinicized')] của chúng ta"
 
- societal_values.2321.title: "Kiến trúc của [target_country.GetNameWithNoTooltip]"
- societal_values.2321.desc: "Từ những cung điện nguy nga của [target_country.GetLongName] đến những ngôi đền và khu vườn của nó, [target_country.GetAdjectiveWithNoTooltip] các kiến trúc sư đã hoàn thiện một phong cách kết hợp giữa sự uy nghi và hài hòa. Các đại biểu và thợ xây từ phương xa giờ đây mang kiến thức về những thiết kế này đến [ROOT.GetCountry.GetFlavorRank] của chúng ta. Chúng ta phải quyết định xem nên tiếp thu những bài học của họ hay đề cao truyền thống bản địa của mình."
+ societal_values.2321.title: "Kiến trúc của [target_country.GetNameWithNoTooltip]"  
+ societal_values.2321.desc: "Từ những cung điện nguy nga của [target_country.GetLongName] đến những ngôi đền và khu vườn của nó, [target_country.GetAdjectiveWithNoTooltip] các kiến trúc sư đã hoàn thiện một phong cách kết hợp giữa sự uy nghi và hài hòa. Các đại biểu và thợ xây từ phương xa giờ đây mang kiến thức về những thiết kế này đến [ROOT.GetCountry.GetFlavorRank] của chúng ta. Chúng ta phải quyết định xem nên tiếp thu những bài học của họ hay đề cao truyền thống bản địa của mình."  
  societal_values.2321.a: "Hãy học hỏi từ các kỹ sư của họ."
  societal_values.2321.b: "Chúng ta sẽ nâng tầm phong cách của chính mình."
 

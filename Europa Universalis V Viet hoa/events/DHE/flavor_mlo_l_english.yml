@@ -278,30 +278,10 @@
  flavor_mlo.47.b: "Hãy tập trung vào các vấn đề nội bộ."
  STATIC_MODIFIER_NAME_MLO_recent_diplomatic_play: "Diễn biến ngoại giao gần đây"
 
- flavor_mlo.48.title: "Liên minh chống lại [target_dynasty.GetNameWithNoTooltip]"
- flavor_mlo.48.entry: "Liên minh chống lại Scaligeri"
- flavor_mlo.48.desc: "Những nước đi kiêu ngạo của triều đại [target_dynasty.GetName] trên bàn cờ [ShowRegionName('italy_region')] đã khiến mọi người chơi khác xa lánh, thúc đẩy các đối thủ bắt đầu âm mưu. Những hành động gần đây của họ chỉ làm cho tình hình thêm tồi tệ, dẫn đến việc hình thành một liên minh chống lại họ, bao gồm nhiều triều đại và quốc gia nổi bật ở phía bắc khu vực. [ROOT.GetCountry.GetLongName] chỉ là một trong những quốc gia đang nhắm đến việc đánh bại thế lực bá chủ đang trỗi dậy này. Cùng với một số cường quốc khác, chúng ta đã cố gắng kiềm chế sự bành trướng của triều đại này, nhưng cho đến nay vẫn chưa đạt được nhiều kết quả. Mặc dù các cuộc xung đột có thể đã tạm thời chấm dứt, chúng ta không thể lơ là mà phải tiếp tục cuộc chiến."
- flavor_mlo.48.historical_info: "Sự bành trướng của gia tộc Della Scala vào đầu thế kỷ 14 đã thúc đẩy một liên minh hình thành chống lại họ. Cuộc xung đột chống lại liên minh "chống Scaligeri" này bắt nguồn từ các hành động của người Verona chống lại Cộng hòa Venice năm 1336. Không lâu sau khi thành lập, nhiều triều đại hùng mạnh khác ở miền Bắc Ý đã tham gia và sau 3 năm xung đột, lãnh địa của gia tộc Della Scala bị thu hẹp chỉ còn lại các thành phố Verona và Vicenza."
- flavor_mlo.48.a: "Thật vậy, chúng ta phải kiềm chế chúng."
- should_at_least_2_accept_we_will_declare_war_within_a_year_tt: "Nếu ít nhất #Y 2#! trong số những người sau đây [countries|e] chấp nhận tham gia mặt trận chống lại [target_dynasty.GetName], một cuộc chiến sẽ nổ ra #R trong vòng một năm#!"
-
- flavor_mlo.49.title: "$flavor_mlo.48.title$"
- flavor_mlo.49.desc: "$flavor_mlo.48.desc$"
- flavor_mlo.49.a: "Chúng ta sẽ bắt giữ chúng!"
- flavor_mlo.49.b: "Chúng ta không thể để xảy ra những kẻ thù mạnh."
- flavor_mlo.49.historical_info: "$flavor_mlo.48.historical_info$"
- should_we_accept_we_will_automatically_join_the_upcoming_war_within_next_year_tt: "Nếu chúng ta chấp nhận, chúng ta sẽ tham gia cuộc chiến sắp tới trong #R năm tới#!"
-
- flavor_mlo.50.title: "$flavor_mlo.48.title$"
- flavor_mlo.50.entry: "$flavor_mlo.50.title$"
- flavor_mlo.50.desc: "Những vùng đất rộng lớn của chúng ta ở phía bắc [ShowRegionName('italy_region')] đã dẫn đến việc hình thành một liên minh chống lại chúng ta. Những kẻ ngu ngốc! Cho đến nay, các chiến dịch hạn chế của chúng đã mang lại cho chúng rất ít kết quả. Chúng ta hãy hy vọng rằng chúng đã rút ra bài học và sẽ không quay lại. Tuy nhiên, nếu chúng quay lại, chúng ta sẽ không tiếc chi phí để cho chúng thấy sức mạnh của [target_dynasty.GetName]."
- flavor_mlo.50.historical_info: "$flavor_mlo.48.historical_info$"
- flavor_mlo.50.a: "Hãy để họ đến!"
-
  flavor_mlo.51.title: "[ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetNameWithNoTooltip] Cung điện"
  flavor_mlo.51.entry: "$flavor_mlo.51.title$"
  flavor_mlo.51.desc: "Việc chúng ta chuyển hướng sang một thủ đô trung tâm hơn và hình thành một nhà nước thống nhất ở [ShowAreaName('lombardy_area')] đã cắt đứt mối liên hệ mật thiết của chúng ta với [milan_location.GetName]. Với trọng tâm của chúng ta vào [target_location.GetRank.GetName] của [target_location.GetName], chắc chắn rằng chúng ta cần một dinh thự tráng lệ để tiếp tục điều đó. Do đó, các thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng ta đã đề xuất việc xây dựng một cung điện mới để đánh dấu sự khởi đầu của một kỷ nguyên mới."
- flavor_mlo.51.historical_info: "Sau khi chinh phục Pavia năm 1359, nhà Visconti quyết định xây dựng một cung điện ở đó. Địa điểm này được chọn vì vị trí trung tâm và vai trò là kinh đô của Vương quốc Lombard - dinh thự này được kỳ vọng sẽ là biểu tượng cho quyền bá chủ của Milan và sự kế thừa tinh thần của Vương quốc."
+ flavor_mlo.51.historical_info: "Sau khi chinh phục Pavia năm 1359, nhà Visconti quyết định xây dựng một cung điện ở đó. Địa điểm này được chọn vì vị trí trung tâm và vai trò là kinh đô của Vương quốc Lombard - dinh thự này được kỳ vọng sẽ là biểu tượng cho quyền bá chủ của Milan và sự kế thừa tinh thần của Vương quốc." 
  flavor_mlo.51.a: "Hãy đầu tư kinh phí cho dự án phát triển này."
  flavor_mlo.51.b: "Đó chỉ là sự phù phiếm."
 
@@ -324,12 +304,6 @@
  flavor_mlo.54.desc: "Những tên khốn nạn ở [library_ruiner.GetName] đã xâm phạm sự thiêng liêng của kho báu của chúng ta. Mặc dù những hành động như vậy là điều có thể dự đoán được từ một đội quân thù địch, nhưng chúng ta sẽ không tìm bất kỳ lời bào chữa nào để biện minh cho sự xúc phạm của chúng đối với truyền thống học thuật."
  flavor_mlo.54.a: "Họ sẽ phải trả tiền!"
 
- flavor_mlo.55.title: "Kết thúc của [target_dynasty.GetNameWithNoTooltip]"
- flavor_mlo.55.entry: "Sự kết thúc của triều đại Scaligeri"
- flavor_mlo.55.desc: "Mọi thứ đã sẵn sàng, và những người anh em đồng đội của chúng ta từ [target_country_1.GetName] đến [target_country_2.GetLongName] đã sẵn sàng tấn công ngay lập tức. [target_location.GetName] sẽ nhuốm đỏ máu của [target_character2.GetName]!"
- flavor_mlo.55.a: "$delhi_situation.12.a$"
- those_who_pledged_will_join_tt: "Những người đã cam kết tham gia nỗ lực chiến tranh của chúng ta sẽ sát cánh cùng chúng ta chống lại [target_enemy_country.GetName]"
-
  #Tooltips
  mlo_lodrisio_visconti_appeased_tt: "[target_character.GetName] sẽ được xoa dịu bằng cái giá phải trả của các thành viên khác trong gia đình cầm quyền của chúng ta"
  mlo_lodrisio_visconti_scorned_tt: "[target_character.GetName] sẽ bỏ trốn khỏi tòa án của chúng ta"
@@ -339,7 +313,7 @@
  mlo_every_location_italy_5_control_tt: "Các địa điểm của chúng tôi ở Ý [region|e] sẽ đạt được [ShowNamedValue('control_weak_bonus')|+=2%] [control|e]"
  mlo_every_province_scope_province_tt: "Mọi tài sản thuộc sở hữu [location|e] trong [province|e] bị ảnh hưởng sẽ phải chịu những điều sau:"
  mlo_sforza_given_influence_tt: "[target_character.GetName] được trao quyền kiểm soát lực lượng vũ trang của chúng ta"
- mlo_sforza_joins_tt: "[target_character.GetName] sẽ tham gia tòa án của chúng tôi"
+ mlo_sforza_joins_tt: "[target_character.GetName] sẽ tham gia tòa án của chúng tôi" 
  produce_any_fine_cloth_or_silk_tt: "Chúng tôi sản xuất bất kỳ [ShowGoodsName('fine_cloth')] hoặc [ShowGoodsName('silk')] nào"
 
  #Demands

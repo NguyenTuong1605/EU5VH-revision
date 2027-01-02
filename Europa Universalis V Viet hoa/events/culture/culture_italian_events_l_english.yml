@@ -88,7 +88,7 @@
  italian_renaissance_culture.17.b: "We dare not hire any artists with ties to [target_rival.GetNameWithNoTooltip]."
 
  italian_renaissance_culture.18.title: "[target_artist.GetNameWithNoTooltip] and the Art of Oil Painting"
- italian_renaissance_culture.18.desc: "Though the $FLA_ADJ$ artists have produced unique oil paintings, knowledge of this technique has long been confined to the Low Countries. However, [target_artist.GetName] has recently returned from the Low Countries to [ROOT.GetCountry.GetCapital.GetName] hoping to cultivate a distinct [ShowCultureGroupName('italian_group')] tradition of oil painting.\n\nInterested in helping [target_artist.GetHimHer] develop this tradition in [ShowRegionName('italy_region')], many within the [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] have urged [target_character.GetName] to grant [target_artist.GetHimHer] patronage."
+ italian_renaissance_culture.18.desc: "Dù các nghệ sĩ $FLA_ADJ$ đã tạo ra những bức sơn dầu độc đáo, hiểu biết về kỹ thuật này từ lâu chỉ bó hẹp trong các xứ Đất Thấp. Thế nhưng [target_artist.GetName] vừa từ các xứ Đất Thấp trở về [ROOT.GetCountry.GetCapital.GetName] với mong muốn gây dựng một truyền thống tranh sơn dầu [ShowCultureGroupName('italian_group')] riêng.\n\nMuốn giúp [target_artist.GetHimHer] phát triển truyền thống này tại [ShowRegionName('italy_region')], nhiều người trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã thúc giục [target_character.GetName] bảo trợ cho [target_artist.GetHimHer]."
  italian_renaissance_culture.18.a: "[target_artist.GetHisHer|U] distinct form of art is worth patronage!"
  italian_renaissance_culture.18.b: "We are not interested in [target_artist.GetHisHer] form of painting."
 

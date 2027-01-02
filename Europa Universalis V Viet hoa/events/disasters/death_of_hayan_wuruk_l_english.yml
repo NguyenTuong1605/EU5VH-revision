@@ -2,6 +2,7 @@
  death_of_hayan_wuruk.1.title: "Cái chết của [target_hayan.GetNameWithNoTooltip]"
  death_of_hayan_wuruk.1.desc: "Một trong những nhà cai trị vĩ đại nhất trong lịch sử của [target_country.GetLongName], [target_hayan.GetName] đã qua đời. Những lời bàn tán trong bóng tối và giữa thần dân của chúng ta đã nhường chỗ cho những yêu cầu tự trị trước sự suy yếu quyền lực của chúng ta. Vào thời điểm then chốt như vậy, chúng ta phải thể hiện sức mạnh và giữ cho các nước láng giềng cũng như người dân của chúng ta tuân phục!"
  death_of_hayan_wuruk.1.a: "Chúng ta đã mất đi một nhà lãnh đạo vĩ đại..."
+ death_of_hayan_wuruk_deadline_tt: "We must end the [disaster|e] within #Y 20#! years, or all of our [subjects|e] will break free"
  death_of_hayan_wuruk.1.historical_info: "Hayam Wuruk, người cai trị Đế quốc Majapahit từ năm 1350 đến năm 1389, đã đưa đế quốc lên đỉnh cao quyền lực, mở rộng ảnh hưởng khắp Đông Nam Á với sự giúp đỡ của tể tướng Gajah Mada. Cái chết của ông vào năm 1389 đã dẫn đến cuộc tranh giành quyền lực kế vị. Cuộc xung đột này lên đến đỉnh điểm trong Chiến tranh Paregreg, làm suy yếu đế quốc từ bên trong. Xung đột nội bộ, cùng với sự trỗi dậy của các vương quốc Hồi giáo, dần dần dẫn đến sự suy tàn của Majapahit trong những thế kỷ tiếp theo."
 
  death_of_hayan_wuruk.2.title: "Yêu cầu tự chủ"

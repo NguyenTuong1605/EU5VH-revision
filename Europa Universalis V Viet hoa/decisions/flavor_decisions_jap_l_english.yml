@@ -1,7 +1,7 @@
 ﻿l_english:
- jap_adopt_japan_identity_decision.title: "Lấy tên $JAP$"
- jap_adopt_japan_identity_decision.desc: "Các gia tộc đã đánh nhau tới bết bát, và một dòng họ đã nổi lên trên tất cả. Thế nhưng thế giới vẫn biết chúng ta bằng tên dòng họ đó thay vì vùng đất chúng ta đang cai trị.\n\nHãy lấy tên $JAP$, để mọi triều đình và tỉnh thành đều biết vương quốc là một thể thống nhất và thuộc về chúng ta."
- jap_adopt_japan_identity_decision.a: "Chúng ta là $JAP$."
- jap_adopt_japan_identity_decision.not_yamato_tt: "Quốc gia của chúng ta không được hình thành từ [GetCountry('YMT').GetName]"
- jap_adopt_japan_identity_decision.color_tt: "Chúng ta dùng #Y Đỏ#! làm màu quốc gia"
- jap_adopt_japan_identity_decision.historical_info: "Đến năm 1603, Tokugawa Ieyasu đã kết thúc hơn một thế kỷ nội chiến và nhận danh hiệu shōgun, cai trị một Nhật Bản thống nhất từ Edo. Trước đó, Oda Nobunaga và Toyotomi Hideyoshi đã phá vỡ quyền lực của các quân phiệt đối địch. Các thương nhân và phái viên châu Âu thời bấy giờ thường coi shōgun là người cai trị toàn bộ Nhật Bản."
+ jap_adopt_japan_identity_decision.title: "Take the Name of $JAP$"
+ jap_adopt_japan_identity_decision.desc: "The clans have fought themselves to a standstill, and one house has risen above the rest. Yet the world still knows us by the name of that house rather than by the land we now rule.\n\nLet us take the name of $JAP$, so that every court and every province knows the realm is one, and that it is ours."
+ jap_adopt_japan_identity_decision.a: "We are $JAP$."
+ jap_adopt_japan_identity_decision.not_yamato_tt: "Our country was not formed through [GetCountry('YMT').GetName]"
+ jap_adopt_japan_identity_decision.color_tt: "We adopt #Y Red#! as our country color"
+ jap_adopt_japan_identity_decision.historical_info: "By 1603 Tokugawa Ieyasu had ended more than a century of civil war and taken the title of shōgun, ruling a unified Japan from Edo. Before him, Oda Nobunaga and Toyotomi Hideyoshi had broken the power of the rival warlords. European traders and envoys of the period generally regarded the shōgun as the ruler of all Japan."

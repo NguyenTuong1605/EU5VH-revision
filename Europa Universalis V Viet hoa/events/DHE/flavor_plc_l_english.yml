@@ -70,16 +70,16 @@
  flavor_plc.10.desc: "Một thành viên nào đó của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] gần đây đã trở nên rất nổi tiếng trong [ROOT.GetCountry.GetFlavorRank]. Tên anh ta là [target_character.GetName] và anh ta đã trở thành một nhân vật nổi bật trong chính trị và trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Quan trọng hơn, [target_character.GetShortNameWithNoTooltip] được biết đến với những bài thuyết giảng hùng hồn mà anh ta trình bày trong các cuộc họp [ROOT.GetCountry.GetGovernment.GetParliament.GetName]."
  flavor_plc.10.a: "Chúng ta phải hết sức chú ý đến những lời thuyết giảng đó."
  flavor_plc.10.b: "Hãy phớt lờ hắn đi."
-
+ 
  every_non_catholic_pop_loses_satisfaction: "Mỗi [pop|e] không phải [skarga_religion.GetAdjective] [religion|e] đều mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]."
-
+ 
  flavor_plc.11.title: "[target_character.GetNameWithNoTooltip]"
  flavor_plc.11.entry: "Jan Sobieski, Tư lệnh Ba Lan"
  flavor_plc.11.desc: "[ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] rất ngưỡng mộ những thành tựu gần đây của [target_character.GetName], một ngôi sao đang lên trong quân đội của chúng ta. Mặc dù một số người từng nghi ngờ về tài năng quân sự của [target_character.GetShortNameWithNoTooltip], nhưng ký ức về cuộc giao tranh gần đây nhất của anh ấy dường như đã thay đổi quan điểm của họ một cách dứt khoát. Hiện nay, mọi người đều nhất trí rằng [target_character.GetNameWithNoTooltip] nên được thăng cấp lên chức #italic hetman#!."
  flavor_plc.11.a: "#italic O, quam dulce et Decorum est pro patria mori.#!"
  flavor_plc.11.b: "Anh ta quá tham vọng và có thể làm suy yếu [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  flavor_plc.11.b.entry: "Anh ta quá tham vọng và có thể làm suy yếu quyền lực của người cai trị."
-
+ 
  flavor_plc.12.title: "Thư viện Załuski"
  flavor_plc.12.entry: "$flavor_plc.12.title$"
  flavor_plc.12.desc: "Các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã quyết định thành lập một [ShowBuildingTypeName('library')] ấn tượng tại thủ đô [target_location.GetName] của chúng ta. Tuy nhiên, đây không phải là một tổ chức bình thường, vì nó lưu giữ một lượng lớn tác phẩm văn học của các nghệ sĩ trong nước cũng như các nhà văn nước ngoài. Có lẽ sẽ có lợi nếu cấp thêm kinh phí cho [ShowBuildingTypeNameWithNoTooltip('library')]."
@@ -118,7 +118,7 @@
  flavor_plc.16.title: "Rokosz của [target_character.GetNameWithNoTooltip]"
  flavor_plc.16.entry: "Cuộc nổi dậy Rokosz cao quý"
  flavor_plc.16.desc: "Băng nhóm phản bội [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] dưới sự lãnh đạo của [target_character.GetName] đã nổi dậy công khai bằng vũ khí vì chúng ta đã từ chối yêu cầu của chúng. Lực lượng [target_rebel.GetName] nhỏ bé của chúng sẽ không thể chống lại sức mạnh quân sự của quân đội [ROOT.GetCountry.GetGovernment.GetAdjective]."
- flavor_plc.16.historical_info: " rokosz#! Ba Lan-Lithuania là cuộc nổi dậy của giới quý tộc Szlachta nhằm bảo vệ đặc quyền của họ và hạn chế sự lạm quyền chuyên chế của nhà vua.#italic"
+ flavor_plc.16.historical_info: "#italic Rokosz#! ở Ba Lan-Litva là cuộc nổi dậy của giới Szlachta nhân danh bảo vệ đặc quyền của mình và hạn chế sự chuyên quyền thái quá của Nhà vua."
  flavor_plc.16.a: "Bọn phản bội khốn kiếp!"
  PLC_our_neighbors_rivals_enemies_have_been_notified: "Tất cả hàng xóm của chúng tôi, [rivals|e] và [enemies|e] đều đã được thông báo về những rắc rối của chúng tôi."
 
@@ -132,7 +132,7 @@
  flavor_plc.18.title: "Một thủ đô mới ở [target_location.GetNameWithNoTooltip]?"
  flavor_plc.18.entry: "Warsaw sẽ trở thành thủ đô mới?"
  flavor_plc.18.desc: "Sự hình thành của [ROOT.GetCountry.GetLongName] đã làm dịch chuyển trung tâm quyền lực một chút. Với sự hợp nhất của các vương quốc, [target_location.GetName] giờ đây đã trở thành một trong những địa điểm chính trong [ROOT.GetCountry.GetFlavorRank] của chúng ta. Có lẽ sẽ khôn ngoan nếu chuyển trụ sở của [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] đến đó? \n\n Nhiều cố vấn của chúng ta ủng hộ ý kiến này vì [target_location.GetNameWithNoTooltip] nằm ở vị trí địa lý thuận lợi giữa các lãnh thổ mới được hợp nhất của chúng ta và trung tâm xung quanh thủ đô hiện tại của chúng ta ở [current_capital.GetName]."
- flavor_plc.18.historical_info: "Trong phần lớn thời gian tồn tại của Vương quốc Ba Lan, thành phố Kraków là thủ đô chính, nơi nhà vua trị vì và là nơi đặt triều đình. Tuy nhiên, với sự hợp nhất cá nhân với Lithuania, tình hình bắt đầu thay đổi khi thành phố Warsaw bắt đầu nổi lên. Năm 1569, người ta quyết định Warsaw sẽ là địa điểm tổ chức các cuộc họp của Quốc hội (Sejm) và 4 năm sau đó, người ta quyết định rằng cuộc bầu cử hoàng gia sẽ được tổ chức tại đây. Kể từ đó, thành phố này tiếp tục chiếm ưu thế so với thành phố Kraków, nơi vẫn diễn ra các lễ đăng quang."
+ flavor_plc.18.historical_info: "Trong phần lớn thời gian tồn tại của Vương quốc Ba Lan, thành phố Kraków là thủ đô chính, nơi nhà vua trị vì và là nơi đặt triều đình. Tuy nhiên, với Liên hiệp cá nhân đối với Lithuania, tình hình bắt đầu thay đổi khi thành phố Warsaw bắt đầu nổi lên. Năm 1569, người ta quyết định Warsaw sẽ là địa điểm tổ chức các cuộc họp của Quốc hội (Sejm) và 4 năm sau đó, người ta quyết định rằng cuộc bầu cử hoàng gia sẽ được tổ chức tại đây. Kể từ đó, thành phố này tiếp tục chiếm ưu thế so với thành phố Kraków, nơi vẫn diễn ra các lễ đăng quang."
  flavor_plc.18.a: "Điều này hoàn toàn phù hợp với vị thế cao quý của chúng ta!"
  flavor_plc.18.b: "Tại sao lại phá vỡ sự giàu có của [current_capital.GetNameWithNoTooltip]?"
  flavor_plc.18.b.entry: "Tại sao lại phá vỡ sự giàu có của tư bản?"
@@ -192,7 +192,7 @@
  flavor_plc.2000.title: "Bị kẹp giữa các quyền lực"
  flavor_plc.2000.entry: "$flavor_plc.2000.title$"
  flavor_plc.2000.desc: "Quốc gia của chúng ta bị bao quanh bởi các quốc gia hùng mạnh hơn. Bị chia rẽ nội bộ và khủng hoảng lan rộng, nhiều người trong [ROOT.GetCountry.GetName] đã bắt đầu kêu gọi tập trung hóa quyền lực, trong khi những người khác, chủ yếu là đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], tập trung vào việc bảo vệ các đặc quyền cổ xưa của họ đồng thời liên minh với [other_country.GetName]."
- flavor_plc.2000.historical_info: "Chiến tranh Livonia là cuộc xung đột giữa Sa hoàng Nga và liên minh Ba Lan-Lithuania, Thụy Điển và Đan Mạch kéo dài từ năm 1558 đến năm 1583. Nguyên nhân châm ngòi cho cuộc xung đột này là sự can thiệp của Nga vào Livonia, và chính họ đã cố gắng chiếm đoạt Livonia trong suốt 25 năm. Tuy nhiên, cuối cùng, liên minh đã giành chiến thắng và vùng #italic Terra Mariana#! bị chia cắt giữa Ösel của Đan Mạch, Estonia của Thụy Điển và Công quốc Courland-Semigalia của Ba Lan-Lithuania với phần lãnh thổ tương ứng ở Livonia."
+ flavor_plc.2000.historical_info: "Chiến tranh Livonia là cuộc xung đột giữa Sa hoàng Nga và liên minh Ba Lan-Lithuania, Thụy Điển và Đan Mạch kéo dài từ năm 1558 đến năm 1583. Nguyên nhân châm ngòi cho cuộc xung đột này là sự can thiệp của Nga vào Livonia, và chính họ đã cố gắng chiếm đoạt Livonia trong suốt 25 năm. Tuy nhiên, cuối cùng, liên minh đã giành chiến thắng và vùng #italicTerra Mariana#! bị chia cắt giữa Ösel của Đan Mạch, Estonia của Thụy Điển và Công quốc Courland-Semigalia của Ba Lan-Lithuania với phần lãnh thổ tương ứng ở Livonia."
  flavor_plc.2000.a: "Hãy hướng tới sự tập trung hóa."
  flavor_plc.2000.b: "Kêu gọi [other_country.GetNameWithNoTooltip]."
  flavor_plc.2000.b.entry: "Hãy kêu gọi họ."
@@ -218,7 +218,7 @@
  flavor_plc.2004.title: "Hiệp ước [ShowLocationNameWithNoTooltip('vilnius')]"
  flavor_plc.2004.entry: "Hiệp ước Vilnius"
  flavor_plc.2004.desc: "Tương lai của [ShowAreaName('baltic_area')] vẫn còn bất định. Mặc dù đã có một số cuộc chiến tranh diễn ra ở khu vực này, nhưng vấn đề ai sẽ nắm quyền kiểm soát các vùng lãnh thổ đó vẫn còn đang được tranh luận và chắc chắn sẽ còn nhiều cuộc chiến tranh nữa xảy ra ở đây. Mặc dù các cuộc chiến tranh chắc chắn đã gây áp lực lên vị thế của chúng ta, nhưng chúng ta đã xoay sở để vượt qua và củng cố quyền kiểm soát các khu vực phía tây nam của [ShowProvinceDefinitionName('courland_province')] và [ShowProvinceDefinitionName('semigalia_province')]. Có lẽ chúng ta nên tạo ra một chư hầu mới ở đó."
- flavor_plc.2004.historical_info: "Hiệp ước Vilnius #italic đã xác nhận việc các lãnh địa Livonia phải phục tùng Liên bang Ba Lan-Litva. Đổi lại, người Livonia được xác nhận quyền tự do tôn giáo, đảm bảo các đặc quyền và #italic Indigenat #!, việc ban tước hiệu quý tộc cho các quý tộc nước ngoài. Hơn nữa, như một phần của hiệp ước, các lãnh thổ Livonia phía nam sông Daugava được hợp nhất dưới Công quốc Courland-Semigalia mới thành lập, được cai trị tự trị bởi vị Lãnh chúa Livonia cuối cùng, Gotthard Ketler. Phần còn lại của các lãnh thổ Livonia phía bắc sông được chuyển thành Công quốc Livonia trực thuộc quyền tài phán của Litva.#!"
+ flavor_plc.2004.historical_info: "#italic Hiệp ước Vilnius#! xác nhận việc các đẳng cấp Livonia quy phục Liên bang Ba Lan-Litva. Đổi lại, người Livonia được bảo đảm tự do tôn giáo, đặc quyền và #italic Indigenat#!, tức việc công nhận tước quý tộc cho quý tộc ngoại quốc. Ngoài ra, theo hiệp ước, các lãnh thổ Livonia phía nam sông Daugava được gộp lại thành Công quốc Courland-Semigalia mới lập, do Đại đoàn trưởng Livonia cuối cùng, Gotthard Ketler, cai trị tự chủ. Phần lãnh thổ Livonia còn lại ở phía bắc sông trở thành Công quốc Livonia trực thuộc quyền tài phán Litva."
  flavor_plc.2004.a: "Chúng ta sẽ giao phó nó cho [target_country.GetNameWithNoTooltip]."
  flavor_plc.2004.a.entry: "Chúng ta sẽ giao phó việc đó cho họ."
  flavor_plc.2004.b: "Thỏa thuận này vô hiệu đối với chúng tôi."

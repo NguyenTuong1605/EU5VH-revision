@@ -34,18 +34,18 @@
  church_aspects.7.b: "Việc xây dựng một [ShowBuildingTypeNameWithNoTooltip('cathedral')] mới chắc chắn sẽ làm hài lòng [ROOT.GetCountry.GetReligion.GetGodName]."
 
  church_aspects.8.title: "Truyền giảng trong cảnh nghèo khó"
- church_aspects.8.desc: "Kể từ khi [ShowReligiousAspectName('clerical_poverty')] trở nên phổ biến trong số [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng ta, các nhà truyền giáo của chúng ta đã dễ dàng hơn trong việc truyền đạt thông điệp của họ đến người dân thường ở vùng đất của chúng ta. Sống trong nghèo khó dường như đã khiến các giáo sĩ của chúng ta dễ gần hơn và khiến người dân của chúng ta dễ tiếp cận hơn."
+ church_aspects.8.desc: "Kể từ khi [ShowReligiousAspectName('clerical_poverty')] trở nên phổ biến trong số [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng ta, các nhà truyền giáo của chúng ta đã dễ dàng hơn trong việc truyền đạt thông điệp của họ đến người dân thường ở vùng đất của chúng ta. Sống trong nghèo khó dường như đã khiến các giáo sĩ của chúng ta dễ gần hơn và khiến người dân của chúng ta dễ tiếp cận hơn." 
  church_aspects.8.a: "Trong mắt Chúa, tất cả chúng ta đều bình đẳng."
  church_aspects.8.b: "Hãy khen ngợi những nhà thuyết giáo này vì công việc của họ."
 
- church_aspects.9.title: "Hình phạt tương đương"
+ church_aspects.9.title: "Hình phạt tương đương" 
  church_aspects.9.desc: "Việc trừng phạt tất cả những kẻ tội lỗi, bất kể địa vị xã hội của họ, đã mang lại cho [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] nhiều lời khen ngợi và nhờ vào hoạt động phục vụ của nhà thờ chúng tôi, người dân [ROOT.GetCountry.GetName] cảm thấy bình đẳng trước mặt Chúa. Với một chút hướng dẫn, tình cảm này có thể dẫn đến việc giảm bớt các rào cản trong cấu trúc xã hội của chúng ta."
  church_aspects.9.a: "Chúng ta có thể hưởng lợi từ tình huống này."
  church_aspects.9.b: "Điều này sẽ ổn định [ROOT.GetCountry.GetNameWithNoTooltip]."
 
- church_aspects.10.title: "Địa phương [ShowGoodsNameWithNoTooltip('wine')] cho Dịch vụ của chúng tôi"
+ church_aspects.10.title: "Địa phương [ShowGoodsNameWithNoTooltip('wine')] cho Dịch vụ của chúng tôi" 
  church_aspects.10.desc: "Mùa màng ở [ROOT.GetCountry.GetCapital.GetMarket.GetName] bội thu và do đó kho dự trữ [ShowGoodsName('wine')] của chúng ta đã đầy. Điều này có nghĩa là trong tương lai gần, Giáo hội của chúng ta sẽ có thể cử hành Lễ Tiệc Thánh rộng rãi mà không lo lắng về việc cạn kiệt kho dự trữ [ShowGoodsNameWithNoTooltip('wine')]."
- church_aspects.10.a: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] sẽ vô cùng vui mừng."
+ church_aspects.10.a: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] sẽ vô cùng vui mừng." 
  church_aspects.10.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] nên vui mừng."
 
  church_aspects.11.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] Các nhà thờ cầu cứu"
@@ -55,7 +55,7 @@
 
  church_aspects.12.title: "Tính đầy đủ của Kinh Thánh"
  church_aspects.12.desc: "Giáo Hội chúng tôi tin rằng việc nghiên cứu Kinh Thánh là tất cả những gì một người cần làm để sống một cuộc đời [ShowReligionGroupAdjective('christian')] đích thực. Với những tiến bộ trong kỹ thuật in ấn và sự phổ biến của Kinh Thánh, mục tiêu này dường như dễ đạt được hơn bao giờ hết đối với giáo dân của chúng ta. Những nghiên cứu chuyên tâm này đảm bảo cho chúng ta sự ổn định và một cộng đồng tín hữu hài lòng."
- church_aspects.12.a: "Hãy để họ học tập."
+ church_aspects.12.a: "Hãy để họ học tập." 
  church_aspects.12.b: "Góp phần củng cố sự ổn định của vương quốc."
 
  church_aspects.13.title: "Sự thất bại của Kinh Thánh"
@@ -66,19 +66,19 @@
  church_aspects.14.title: "Những người theo Adam trong xã hội"
  church_aspects.14.desc: "Trong vô số các giáo phái thuộc phong trào cải cách, phái Adam được coi là một trong những phái cực đoan nhất. Thậm chí, ngoài việc từ chối mặc quần áo, việc họ từ chối rước lễ và chức tư tế nói chung có tiềm năng gây ra nhiều xung đột với cả người dân trong nước và các cường quốc nước ngoài. Tuy nhiên, việc mạnh dạn chấp nhận giáo lý này cũng mang lại một số lợi ích cho chúng ta. Các nghi lễ và lối sống khỏa thân của họ làm suy yếu địa vị của cá nhân và thúc đẩy sự hiểu biết chung."
  church_aspects.14.a: "Vì lợi ích chung."
- church_aspects.14.b: "Chúng ta sẽ cùng nhau tạo nên một cộng đồng thân thiện."
+ church_aspects.14.b: "Chúng ta sẽ cùng nhau tạo nên một cộng đồng thân thiện." 
 
  church_aspects.15.title: "Sự suy giảm năng suất"
- church_aspects.15.desc: "Việc chúng ta chấp nhận rộng rãi các Cộng đồng Adamite ở [ROOT.GetCountry.GetName] đã dẫn đến sự suy giảm nền kinh tế tư bản của chúng ta và sự củng cố một cách tiếp cận sản xuất truyền thống hơn."
+ church_aspects.15.desc: "Việc chúng ta chấp nhận rộng rãi các Cộng đồng Adamite ở [ROOT.GetCountry.GetName] đã dẫn đến sự suy giảm nền kinh tế tư bản của chúng ta và sự củng cố một cách tiếp cận sản xuất truyền thống hơn." 
  church_aspects.15.a: "Chúng ta phải chấp nhận điều này."
  church_aspects.15.b: "Hãy đẩy lùi xu hướng này."
 
  church_aspects.16.title: "Những kẻ thuộc dòng dõi Adam quấy rối bữa tối"
- church_aspects.16.desc: "Học thuyết Adamite ra lệnh cho chúng ta từ chối Tiệc Thánh thường được cử hành trong các buổi nhóm họp của chúng ta. Vì Giáo hội [ROOT.GetCountry.GetAdjective] đã đề cao cả học thuyết Adamite và việc hiệp thông bằng bánh và rượu, nên những quan điểm này đã dẫn đến những cuộc xung đột dữ dội giữa những người theo học thuyết Adamite và những tín đồ bình thường trong các buổi lễ."
+ church_aspects.16.desc: "Học thuyết Adamite ra lệnh cho chúng ta từ chối Tiệc Thánh thường được cử hành trong các buổi nhóm họp của chúng ta. Vì Giáo hội [ROOT.GetCountry.GetAdjective] đã đề cao cả học thuyết Adamite và việc hiệp thông bằng bánh và rượu, nên những quan điểm này đã dẫn đến những cuộc xung đột dữ dội giữa những người theo học thuyết Adamite và những tín đồ bình thường trong các buổi lễ." 
  church_aspects.16.a: "Lẽ ra chúng ta phải lường trước được điều này."
 
- church_aspects.17.title: "Một vị linh mục sáng suốt"
- church_aspects.17.desc: "Việc được tự do chia sẻ quan điểm thần học chắc chắn có những lợi ích riêng. Người dân của chúng ta không sợ bị bức hại vì niềm tin của mình và có thể tiến hành các hoạt động mà không sợ hãi. Gần đây, chúng tôi nhận được báo cáo về những đột phá khoa học nhỏ, do một linh mục kiêm nhà nghiên cứu địa phương thực hiện, người mà theo luật lệ tôn giáo cũ sẽ bị coi là kẻ dị giáo."
+ church_aspects.17.title: "Một vị linh mục sáng suốt" 
+ church_aspects.17.desc: "Việc được tự do chia sẻ quan điểm thần học chắc chắn có những lợi ích riêng. Người dân của chúng ta không sợ bị bức hại vì niềm tin của mình và có thể tiến hành các hoạt động mà không sợ hãi. Gần đây, chúng tôi nhận được báo cáo về những đột phá khoa học nhỏ, do một linh mục kiêm nhà nghiên cứu địa phương thực hiện, người mà theo luật lệ tôn giáo cũ sẽ bị coi là kẻ dị giáo." 
  church_aspects.17.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  church_aspects.17.b: "Thật là một cá nhân xuất sắc."
 
@@ -88,16 +88,16 @@
  church_aspects.18.b: "Hãy xoa dịu [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] bằng một khoản quyên góp."
 
  church_aspects.19.title: "Đạo đức lao động khổ hạnh"
- church_aspects.19.desc: "Mặc dù đã từ bỏ hầu hết các tập tục cũ, [ShowReligiousAspectName('asceticism')] vẫn là trung tâm của đức tin chúng ta. [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] của chúng ta đã áp dụng những giáo lý này vào cuộc sống và công việc hàng ngày một cách nhiệt thành và nghiêm túc."
- church_aspects.19.a: "Điều này chắc chắn sẽ định hình xã hội của chúng ta."
+ church_aspects.19.desc: "Mặc dù đã từ bỏ hầu hết các tập tục cũ, [ShowReligiousAspectName('asceticism')] vẫn là trung tâm của đức tin chúng ta. [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] của chúng ta đã áp dụng những giáo lý này vào cuộc sống và công việc hàng ngày một cách nhiệt thành và nghiêm túc." 
+ church_aspects.19.a: "Điều này chắc chắn sẽ định hình xã hội của chúng ta." 
  church_aspects.19.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] sẽ củng cố việc kiêng cữ trong xã hội chúng ta."
 
- church_aspects.20.title: "Phản ứng dữ dội chống lại các cộng đồng khổ hạnh"
- church_aspects.20.desc: "Kể từ khi [ShowReligiousAspectName('asceticism')] được thành lập trong Giáo hội [ROOT.GetCountry.GetAdjective], những xung đột nhỏ đã nảy sinh giữa các giáo phái khổ hạnh và các cộng đồng khác cùng đức tin. Các nhóm [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đang xung đột, cáo buộc lẫn nhau về việc thờ phượng sai trái. Chúng ta nên hành động nhanh chóng nếu không muốn tỏ ra yếu đuối trước thần dân của mình."
- church_aspects.20.a: "Hãy trừng phạt những kẻ này [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]."
+ church_aspects.20.title: "Phản ứng dữ dội chống lại các cộng đồng khổ hạnh" 
+ church_aspects.20.desc: "Kể từ khi [ShowReligiousAspectName('asceticism')] được thành lập trong Giáo hội [ROOT.GetCountry.GetAdjective], những xung đột nhỏ đã nảy sinh giữa các giáo phái khổ hạnh và các cộng đồng khác cùng đức tin. Các nhóm [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] đang xung đột, cáo buộc lẫn nhau về việc thờ phượng sai trái. Chúng ta nên hành động nhanh chóng nếu không muốn tỏ ra yếu đuối trước thần dân của mình." 
+ church_aspects.20.a: "Hãy trừng phạt những kẻ này [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]." 
  church_aspects.20.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')] sẽ chịu trách nhiệm."
 
- church_aspects.21.title: "[location_monastery.GetNameWithNoTooltip] Lợi ích từ [ShowBuildingTypeNameWithNoTooltip('monastery')]"
+ church_aspects.21.title: "[location_monastery.GetNameWithNoTooltip] Lợi ích từ [ShowBuildingTypeNameWithNoTooltip('monastery')]" 
  church_aspects.21.desc: "Chính quyền địa phương của chúng tôi ở [location_monastery.GetName] đã báo cáo sự tăng trưởng của ngành công nghiệp địa phương. Việc tái thiết lập các tu viện trong nước dường như tạo điều kiện thuận lợi cho việc sản xuất nguyên liệu thô và giúp nền kinh tế địa phương phát triển mạnh."
  church_aspects.21.a: "Hãy để các vị sư này tiếp tục ở nhà."
  church_aspects.21.b: "Mọi người nên noi theo tấm gương của họ."

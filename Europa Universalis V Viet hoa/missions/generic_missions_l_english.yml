@@ -117,7 +117,7 @@
  mission_base_of_power_tip: "@arrow_bonus_tier_3! Đi đến Thủ đô của Chủ đề của bạn.\n\n@arrow_bonus_tier_2! Nhấp vào @build_icon! #V nút Xây dựng#! để xem danh sách [buildings_with_icon|e] công trình bạn có thể xây dựng trong [location_with_icon|e].\n\n@arrow_bonus_tier_2! Sắp xếp theo lợi nhuận và bắt đầu xây dựng công trình bạn cho là phù hợp nhất."
 
  mission_improve_relations_with_vassal: "Cải thiện mối quan hệ với [ROOT.GetCountry.MakeScope.GetVariable('mission_chosen_vassal_variable').GetCountry.GetNameWithNoTooltip]"
- mission_improve_relations_with_vassal_desc: "Để tăng cường hợp tác giữa các nước, chúng ta phải chủ động tiếp cận các nước chư hầu và thiết lập quan hệ ngoại giao vững mạnh."
+ mission_improve_relations_with_vassal_desc: "Để tăng cường hợp tác giữa các nước, chúng ta phải chủ động tiếp cận các nước chư hầu và thiết lập quan hệ ngoại giao vững mạnh." 
  mission_improve_relations_with_vassal_tip: "@arrow_bonus_tier_3! Vào [Link('diplomacy', 'relations_tab = current_relations', '@diplomacy_panel! Diplomacy > Current Relations')] và nhấp vào #V Quản lý Chủ đề#! để xem [subjects_with_icon|e] của bạn.\n\n@arrow_bonus_tier_2! Nhấp vào tên của [subject] để mở [diplomatic_actions|e].\n\n@arrow_bonus_tier_1! Chọn [opinion_icon] #V $IMPROVE_RELATIONTITLE$#!, trong thẻ Quốc gia ở trên cùng, và chờ cho ý kiến tăng lên. Hãy nhớ rằng hành động này sẽ tốn của bạn #V 1#! [diplomat_with_icon|e]."
 
  mission_joint_military_development: "Phát triển quân sự chung"
@@ -272,7 +272,7 @@
  generic_capital_economy_BUTTON_DETAILS: "$generic_capital_economy_BUTTON_TOOLTIP$"
 
  mission_grant_burghers_privileges: "Cấp đặc quyền cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]"
- mission_grant_burghers_privileges_desc: "Để tạo nền tảng cho sự phục hồi kinh tế, trước hết chúng ta phải giành được lòng tin và thiện chí của giới thương nhân. Việc ban cho họ những đặc quyền hoặc giảm thuế mạnh tay có thể giúp chúng ta có được sự ủng hộ của họ."
+ mission_grant_burghers_privileges_desc: "Để tạo nền tảng cho sự phục hồi kinh tế, trước hết chúng ta phải giành được lòng tin và thiện chí của giới thương nhân. Việc ban cho họ những đặc quyền hoặc giảm thuế mạnh tay có thể giúp chúng ta có được sự ủng hộ của họ." 
  mission_grant_burghers_privileges_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = estates', '@government_panel! Government Panel > Estates')] để xem [estates_with_icon|e] của bạn.\n\n@arrow_bonus_tier_2! Cấp một [privilege_with_icon|e] mới cho [GetEstateName('burghers_estate')].\n\n@arrow_bonus_tier_2! $increase_estate_satisfaction_tip$"
  up_to_4_locations_decaying_mod_based_on_crown_power_tt: "Tối đa #Y 4#! [urban_locations|e] sẽ bị ảnh hưởng bởi [ShowModifier('powerful_center_of_burghers_modifier')] [decaying_modifier|e] dựa trên [crown_power|e] của chúng tôi"
  up_to_5_locations_decaying_mod_based_on_crown_power_and_scale_dev_tt: "Tối đa #Y 5#! [locations|e] sẽ nhận được [development|e] dựa trên [crown_power|e] của chúng tôi. [development|e] Mức tăng sẽ phụ thuộc vào [market_access|e] của từng địa điểm đối với [mission_target_market.GetName] [market|e]"
@@ -368,7 +368,7 @@
  mission_increase_cabinet_efficiency_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government > Cabinet')].\n\n@arrow_bonus_tier_2! Kiểm tra [cabinet_efficiency_with_icon|e].\n\n@arrow_bonus_tier_1! hiện tại của bạn. [mission_task_with_icon|e] Quá trình này sẽ mất #V 180 ngày#! và có thể bắt đầu bất cứ lúc nào. \n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_has_possible_cabinet_action', '$hint_has_possible_cabinet_action$ Hint')] và [Link('hints', 'selected_hint = hint_lack_cabinet_for_cabinet_action', '$hint_lack_cabinet_for_cabinet_action$ Hint')].#!"
 
  meritocratic_approach: "Phương pháp trọng dụng nhân tài"
- meritocratic_approach_desc: "Vì nội các của chúng ta nắm giữ quyền lực to lớn trong việc định hướng cách tiếp cận của chúng ta đối với nhiều vấn đề quan trọng hàng ngày, chúng ta phải đảm bảo rằng các thành viên trong đó đều có năng lực và xuất sắc trong lĩnh vực của mình."
+ meritocratic_approach_desc: "Vì nội các của chúng ta nắm giữ quyền lực to lớn trong việc định hướng cách tiếp cận của chúng ta đối với nhiều vấn đề quan trọng hàng ngày, chúng ta phải đảm bảo rằng các thành viên trong đó đều có năng lực và xuất sắc trong lĩnh vực của mình." 
  meritocratic_approach_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government > Cabinet')].\n\n@arrow_bonus_tier_2! Kiểm tra [cabinet_members_with_icon|e] hiện tại của bạn và thay thế chúng nếu [ability_with_icon|e] liên quan đến [cabinet_action_with_icon|e] đã chọn quá thấp.\n\n@arrow_bonus_tier_1! Cân nhắc tuyển dụng [courtier|e] mới nếu chúng ta không có [characters] tốt. \n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_lack_cabinet_for_cabinet_action', '$hint_lack_cabinet_for_cabinet_action$ Hint')].#!"
 
  royal_authority: "Quyền lực Hoàng gia"
@@ -419,8 +419,8 @@
  mission_build_roads_desc: "Hệ thống đường sá mới, huyết mạch và dây thần kinh của lãnh thổ rộng lớn của chúng ta, sẽ là kết nối kinh đô với các khu định cư lân cận. Hãy mở rộng mạng lưới đường sá để cải thiện khả năng kết nối và thương mại trong khu vực!"
  mission_build_roads_tip: "@arrow_bonus_tier_2! Đi đến [capital_with_icon|e], [Player.GetCapital.GetName] và nhấp vào nút #V Xây đường#!.\n\n@arrow_bonus_tier_1! Xây một [road_with_icon|e] đến [location|e] lân cận."
  mission_task_will_be_bypassed_tt: "[mission_task|e] này sẽ bị bỏ qua"
- mission_home_region_control: "Kiểm soát khu vực"
- mission_home_region_control_desc: "Thu nhập chịu thuế lẽ ra có thể củng cố ngân khố quốc gia thường lại vuột khỏi tầm tay chúng ta. Các chấp hành viên và nhà quản lý phải thiết lập quyền lực chi phối khu vực xung quanh để củng cố ảnh hưởng của thủ đô."
+ mission_home_region_control: "Kiểm soát vùng"
+ mission_home_region_control_desc: "Thu nhập chịu thuế lẽ ra có thể củng cố ngân khố quốc gia thường lại vuột khỏi tầm tay chúng ta. Các chấp hành viên và nhà quản lý phải thiết lập quyền lực chi phối vùng xung quanh để củng cố ảnh hưởng của thủ đô."
  mission_home_region_control_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government Panel > Cabinet')] để xem [cabinet_with_icon|e] của bạn.\n\n@arrow_bonus_tier_2! Gán một [cabinet_member_with_icon|e] cho [ShowCabinetActionName('increase_control_province')] [cabinet_action|e] trên [provinces|e] trong [region_with_icon|e] của [Player.GetCapital.GetProvince.GetArea.GetRegion.GetName].\n\n@arrow_bonus_tier_1! Bạn cũng có thể xây dựng [roads_with_icon|e] từ [capital_with_icon|e] của mình để tăng [control_with_icon|e] trong [region].\n\n #italic Để tìm hiểu thêm, bạn có thể kiểm tra [Link('hints', 'selected_hint = hint_control', '@hint! $hint_control$ Hint')]."
  will_scale_with_average_home_region_control_tt: "Điều này sẽ mở rộng theo mức trung bình của chúng ta [control|e] trên khắp nhà [region|e]"
 
@@ -465,7 +465,7 @@
  mission_raise_literacy_tip: "Có một số việc bạn có thể làm để cải thiện [literacy_with_icon|e] trên toàn bộ [country_with_icon|e]:\n$TAB$@arrow_bonus_tier_1! Tăng số lượng [pops_with_icon|e] của [upper_class|e] bằng cách xây dựng [buildings_with_icon|e] từ [Link('production', '', '@production_panel! Production Panel > Buildings')].\n$TAB$@arrow_bonus_tier_1! Xây dựng [ShowBuildingTypeName('library')] các tòa nhà ở khu vực đông dân nhất của bạn [locations].\n$TAB$@arrow_bonus_tier_1! Nghiên cứu [advances_with_icon|e] giúp tăng [literacy]. Bạn có thể làm điều đó từ [Link('technology_view', '', '@advances_panel! $lateralview_technology_view_entry_name$')].\n$TAB$@arrow_bonus_tier_1! Nâng cấp [rural_locations|e] lên [urban_locations|e].\n\n #italic Bạn có thể kiểm tra [literacy] hiện tại của mình từ @advances_panel![Link('advances', '', 'lateralview_advances_entry_name')]#!."
 
  mission_ensure_book_production_reward_tt: "[location|e] của chúng ta với [development|e] và [market_access|e] cao nhất tạo ra [ShowGoodsName('books')] sẽ nhận được [ShowModifier('center_of_writing_modifier')] [modifier|e] đang phân rã trong #Y 10#! năm."
- scales_with_number_of_libraries: "Tỷ lệ thuận với số lượng nhân viên đầy đủ [ShowBuildingTypeName('library')] [buildings|e]"
+ scales_with_number_of_libraries: "Tỷ lệ thuận với số lượng nhân viên đầy đủ [ShowBuildingTypeName('library')] [buildings|e]" 
  every_location_with_theater_pops_gain_10_satisfaction_tt: "[pops|e] trong [locations|e] với một [ShowBuildingTypeName('theater')] sẽ đạt được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
  monthly_events_about_research_and_thought_tt: "Thông tin hàng tháng [events|e] về những nỗ lực của chúng tôi nhằm lan tỏa sự đổi mới và tiến bộ có thể được đăng tải trong khi [mission_task|e] này đang được tiến hành tích cực."
 

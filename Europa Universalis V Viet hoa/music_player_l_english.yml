@@ -39,7 +39,7 @@
  MusicPlayer_03_Royal_Court_Invitation_flavour: "Haprsichord, heard in this piece, is a keyboard instrument prevalent in Renaissance and Baroque music. It produces sound by mechanically plucking a set of strings mounted on a soundboard by depressing a key that in turn moves a quill plectrum plucking a single string."
  MusicPlayer_25_The_Noble_Art_of_Diplomacy: "25 - The Noble Art of Diplomacy"
  MusicPlayer_25_The_Noble_Art_of_Diplomacy_flavour: "The lute family of instruments have a long history in many regions of the world and periods of history and the European lute is the dominant instrument in Renaissance secular music in Europe."
- MusicPlayer_21_Conquer_or_Fall: "21 - Conquer or Fall"
+ MusicPlayer_21_Conquer_or_Fall: "21 - Conquer or Fall" 
  MusicPlayer_21_Conquer_or_Fall_flavour: "An epic composition including horns, strings and choir. Presents a inspiring variation on one of the main melodic themes of the music in Europa Universalis V."
  MusicPlayer_07_For_the_Lost_Ones: "07 - For the Lost Ones"
  MusicPlayer_07_For_the_Lost_Ones_flavour: "A lamenting and billowing composition, echoing themes and motifs from other compositions in Europa Universalis V."
@@ -89,9 +89,9 @@
  MusicPlayer_sol_ashanti_Asanteman_Yenim_Ko_flavour: "The beginning of the lyrics of the song roughly translates to 'Ashantis know how to fight but not how to run', and it goes on to proclaim the superiority of Ashanti warriors."
  MusicPlayer_sol_ashanti_Seperewa_Akasa: "Ashanti - Seperewa Akasa"
  MusicPlayer_sol_ashanti_Seperewa_Akasa_flavour: "The title of the song translates to 'Seperewa Has Spoken'. The seperewa is an instrument of the harp-lute family, with a box shaped resonator and 10-14 strings connected to the neck of the instrument by winding them directly on the neck. It originates from West Africa, and it's said that King Osei Tutu, the founder of the Asante/Ashanti empire loved it so much that a replica was made in gold for his royal paraphernalia."
- MusicPlayer_sol_aztec_Mictlan: "Aztec - Mictlan"
+ MusicPlayer_sol_aztec_Mictlan: "Aztec - Mictlan" 
  MusicPlayer_sol_aztec_Mictlan_flavour: "$Pierre_Harmon_facts$. The title of the song translates to 'Underworld'."
- MusicPlayer_sol_aztec_Iyac: "Aztec - Iyac"
+ MusicPlayer_sol_aztec_Iyac: "Aztec - Iyac" 
  MusicPlayer_sol_aztec_Iyac_flavour: "$Pierre_Harmon_facts$. The title of the song translates to 'Traditional Warrior'."
  MusicPlayer_sol_aztec_Teotl: "Aztec - Teotl"
  MusicPlayer_sol_aztec_Teotl_flavour: "$Pierre_Harmon_facts$. The title of the song translates to 'Nature God'."
@@ -212,7 +212,7 @@
  Qanun_facts: "The qanun, or kanun, is a stringed instrument in the zither family possibly originating from ancient Mesopotamia, although its origins are uncertain."
  Ilona_Danho: "Ilona Danho (vocals)"
  Feras_Charestan_and_Ilona_Danho: "$Feras_Charestan$, $Ilona_Danho$"
-
+ 
  Dan_Cecil_Hill: "Dan Cecil Hill (flutes)"
  Dan_Cecil_Hill_facts: "Dan Cecil Hill (Cayuga Nation, Heron Clan) is a Haudensaunee (Iroquois) artist and musician specializing in traditional native silversmithing and flute making. An artist, performer, and cultural leader for most of his life, he has worked to preserve and share all aspects of his people’s history going back to US pre-colonial times and earlier."
  Pierre_Harmon: "Pierre Harmon"
@@ -225,7 +225,7 @@
  Rohan_Pillai: "Rohan Pillai (veena)"
  Pancham_Upadhyay: "Pancham Upadhyay (mridangam)"
  Rohan_Pillai_and_Pancham_Upadhay: "$Rohan_Pillai$, $Pancham_Upadhyay$"
-
+ 
  traditional: "Traditional"
  improvisational: "Improvisational"
  Jacob_Regnart: "Jacob Regnart (1540s-1599)"
@@ -251,8 +251,8 @@
  Emelie_Roos: "Emelie Roos (recorder)"
  Dohyo_Sol: "Dohyo Sol (lute)"
  Bjorn_Bjerknaes_Jacobsen: "Bjørn Bjerknæs-Jacobsen (flugelhorn)"
-
-
-
-
+ 
+ 
+ 
+ 
 

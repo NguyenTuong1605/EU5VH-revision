@@ -55,13 +55,6 @@
  flavor_son.7.b: "Chúng ta hãy tôn trọng luật lệ của những người không theo đạo."
  son_all_non_muslim_pops_gain_satisfaction_tt: "Mỗi [pop|e] không phải là [ShowReligionGroupAdjective('muslim')] sẽ đạt được [ShowNamedValue('pop_satisfaction_ultimate_bonus')|+=2%] [pop_satisfaction|e]"
 
- flavor_son.8.title: "Chuyển đổi các quốc gia [ShowReligionGroupAdjectiveWithNoTooltip('folk_african_group')]"
- flavor_son.8.entry: "Chuyển đổi các quốc gia thuộc nhóm dân gian châu Phi."
- flavor_son.8.desc: "Mặc dù chúng ta là cường quốc mạnh nhất ở [ShowRegionName('guinea_region')], vẫn còn những quốc gia không tuân theo [ShowReligionGroupName('muslim')]. Mặc dù chúng ta có thể dùng vũ lực để thuyết phục họ, [target_character.GetName] muốn theo đuổi một chiến lược hòa bình hơn. [target_character.GetSheHe|U] mong muốn sử dụng ngoại giao để truyền bá [ShowReligionGroupNameWithNoTooltip('muslim')] thay vì dùng gươm để gây thêm bất ổn."
- flavor_son.8.a: "Nghe có vẻ là một ý kiến hay."
- flavor_son.8.b: "Sử dụng vũ lực là lựa chọn tốt hơn."
- son_unlock_diplo_action_to_demand_conversion_tt: "Chúng ta sẽ mở khóa [ShowCountryInteractionName('demand_conversion_to_islam')] [country_interaction|E] chống lại những kẻ không tin [ShowRegionName('guinea_region')]"
-
  flavor_son.9.title: "[target_location.GetRank.GetNameWithNoTooltip] của [target_location.GetNameWithNoTooltip]"
  flavor_son.9.entry: "Thành phố Timbuktu"
  flavor_son.9.desc: "Kể từ khi [target_location.GetRank.GetName] thuộc [target_location.GetName], nó đã trở thành một trong những trung tâm học thuật quan trọng nhất. Nơi đây có nhiều nhà thờ Hồi giáo và học giả, điều này đã khiến [target_location.GetRank.GetNameWithNoTooltip] trở thành niềm tự hào văn hóa của toàn [ShowRegionName('guinea_region')]. Một số người thậm chí còn gọi nó là thủ đô thứ hai của [ROOT.GetCountry.GetName]."
@@ -71,14 +64,6 @@
  flavor_son.9.b.entry: "Thủ đô vẫn là thủ đô, trọng tâm nên là nó."
  flavor_son.9.c: "Một thủ đô thứ hai? [target_location.GetNameWithNoTooltip] là thủ đô mới."
  flavor_son.9.c.entry: "Một thủ đô thứ hai? [ShowLocationNameWithNoTooltip('timbuktu')] là thủ đô mới."
-
- flavor_son.10.title: "Sự hưng thịnh của thương mại xuyên Sahara"
- flavor_son.10.entry: "$flavor_son.10.title$"
- flavor_son.10.desc: "Hoạt động thương mại xuyên Sahara đã đạt đến một tầm cao mới kể từ khi chúng ta thống trị các tuyến đường. Thay vì ngồi yên, chúng ta có thể thử mở rộng các tiền đồn của mình tại những điểm đến mà các đoàn lữ hành của chúng ta ghé qua. Cụ thể, [ShowLocationName('alexandria')], [ShowLocationName('tunis')] và [ShowLocationName('fez')] là những điểm đến chính cần được hỗ trợ."
- flavor_son.10.a: "Hãy để những điểm dừng chân cho đoàn lữ hành này phát triển mạnh mẽ."
- flavor_son.10.b: "Thay vì chỉ tập trung vào địa điểm, chúng ta hãy củng cố toàn bộ hoạt động thương mại."
- flavor_son.10.c: "Đầu tư tiền vào việc này không đáng."
- son_unlock_unique_buildings_in_alexandria_tunis_and_fez_tt: "Mở khóa việc xây dựng [ShowBuildingTypeName('trans_saharan_trade_outposts')] trong [ShowLocationName('fez')], [ShowLocationName('tunis')] và [ShowLocationName('alexandria')]"
 
  flavor_son.11.title: "Thư mời của các học giả [ShowReligionGroupNameWithNoTooltip('muslim')]"
  flavor_son.11.entry: "Thư mời các học giả Hồi giáo"

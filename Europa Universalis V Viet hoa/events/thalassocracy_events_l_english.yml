@@ -1,7 +1,7 @@
 ﻿l_english:
- thalassocracy_events.1.title: "Thành quả lao động"
- thalassocracy_events.1.desc_success: "Việc mở rộng hải quân với tốc độ nhanh đã đạt thành công rực rỡ! Rất nhiều tàu mới được đóng hoặc hiện đại hóa, do các thủy thủ lành nghề vận hành, chắc chắn sẽ gieo nỗi sợ cho kẻ thù và đối thủ. Từ nay, hải tặc hung ác hay hạm đội mang cờ xâm lược sẽ không còn cản trở sự thống trị biển khơi của chúng ta. Khi các tuyến hàng hải được bảo đảm, chúng ta sẽ dễ dàng cai trị những bờ biển xa xôi và phô diễn sức mạnh trên khắp đại dương."
- thalassocracy_events.1.desc_failure: "Sau nhiều năm tranh luận khó khăn để tìm nguồn tài trợ cho hải quân, giờ chúng ta buộc phải từ bỏ giấc mơ thống trị bằng biển. Không có hải quân mạnh hậu thuẫn tham vọng quốc gia hùng mạnh trên biển, chúng ta không thể bảo vệ vùng thủy vực trước đối thủ và thuyền độc quyền."
- thalassocracy_events.1.a: "Đế quốc hàng hải của chúng ta sẽ thịnh vượng!"
- unlock_thalassocracy_reform_tt: "Mở khóa [ShowGovernmentReformName('thalassocracy_reform')] [government_reform|e]"
- thalassocracy_events.1.b: "Chúng ta phải sống chung với thất bại của mình."
+ thalassocracy_events.1.title: "The Fruits of our Labor"
+ thalassocracy_events.1.desc_success: "The rapid expansion of our navy was an astounding success! The many newly constructed and modernized ships, manned by skilled sailors, will surely strike fear into our rivals and foes. No longer shall wicked pirates or fleets under hostile banners hinder our domination of the waves. With our shipping lines secured, it will become much easier for us to govern distant shores and project our power across the seas."
+ thalassocracy_events.1.desc_failure: "After years of difficult debates securing funding for our navy, we will now have to abandon our dreams of ruling through the seas. Without a strong navy to back our claims of Thalassocracy, we can not defend our waters against our rivals and privateers alike."
+ thalassocracy_events.1.a: "Our maritime empire shall prosper!"
+ unlock_thalassocracy_reform_tt: "Unlocks the [ShowGovernmentReformName('thalassocracy_reform')] [government_reform|e]"
+ thalassocracy_events.1.b: "We will have to live with our own failure."

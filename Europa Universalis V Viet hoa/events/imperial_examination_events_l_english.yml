@@ -1,5 +1,5 @@
 ﻿l_english:
-
+  
   imperial_examination_events.1.title: "Bổ nhiệm một viên chức mới"
   imperial_examination_events.1.desc: "Ít người có thể tự hào về một hệ thống thăng tiến hành chính như chúng tôi. Sử dụng hệ thống hành chính của [ShowLawName('imperial_examination_law')], chúng tôi tự hào quan sát sự dịch chuyển xã hội của những cá nhân có năng lực trí tuệ xuất sắc.\n\nỨng viên gần đây nhất đã vượt qua kỳ thi thành công, được ca ngợi vì [target_character.GetHerHis] kiến thức về Tứ Thư Ngũ Đại Kinh, cũng như văn học và thơ ca cổ điển, không ai khác ngoài [target_character.GetName]."
   imperial_examination_events.1.a: "Chúng tôi sẽ theo dõi sự nghiệp của bạn với sự quan tâm lớn, [target_character.GetShortNameWithNoTooltip]!"

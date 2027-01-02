@@ -42,7 +42,7 @@
  decline_of_majapahit.100.title: "Một bình minh mới cho [ROOT.GetCountry.GetNameWithNoTooltip]"
  decline_of_majapahit.100.desc: "Bất chấp mọi khó khăn, [ROOT.GetCountry.GetName] đã nổi lên từ nhiều thập kỷ hỗn loạn và suy thoái như một cường quốc mới trỗi dậy. Một [ROOT.GetCountry.GetGovernment.GetCourtTitle] ổn định, thần dân trung thành và một niềm tin [ROOT.GetCountry.GetReligion.GetAdjective] chung củng cố quyết tâm của chúng ta khi chúng ta nhớ lời thề của [target_character.GetName]: rằng một ngày nào đó [ROOT.GetCountry.GetNameWithNoTooltip] sẽ cai trị toàn bộ Nusantara."
  decline_of_majapahit.100.a: "Chúng ta đã thoát khỏi bờ vực thẳm."
- decline_of_majapahit_timer_tt: "Ít nhất 10950 ngày đã trôi qua kể từ khi bắt đầu [ShowDisasterName('decline_of_majapahit')] [disaster|e]. Còn [ROOT.GetCountry.MakeScope.VarRemaining('decline_of_majapahit_timer')] ngày nữa."
+ decline_of_majapahit_timer_tt: "Ít nhất 10950 ngày đã trôi qua kể từ khi bắt đầu [ShowDisasterName('decline_of_majapahit')] [disaster|e]. Còn [ROOT.GetCountry.MakeScope.VarRemaining('decline_of_majapahit_timer')] ngày nữa." 
 
  decline_of_majapahit.101.title: "Sự trỗi dậy của $MTM$"
  decline_of_majapahit.101.desc: "[target_religion.GetAdjective] [ROOT.GetCountry.GetLongName] đã chứng tỏ mình không thể quản lý ngay cả những vùng đất thuộc sở hữu của mình trên [ShowAreaName('java_area')]. Bị gây áp lực từ mọi phía và với những lợi ích của việc chuyển đổi, những người ra quyết định [ROOT.GetCountry.GetAdjectiveWithNoTooltip] đã chọn chuyển đổi sang [ROOT.GetCountry.GetReligion.GetName]. Mặc dù điều này có thể giúp chấm dứt [ShowDisasterName('decline_of_majapahit')], nhưng chắc chắn nó cũng sẽ làm hoen ố uy tín của [ROOT.GetCountry.GetName] mãi mãi."

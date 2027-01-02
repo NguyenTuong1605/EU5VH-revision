@@ -2,7 +2,7 @@
  # Cultural Templates
  #
  #
- NEW_CULTURE_NAME_ADJ_OLD_CULTURE: "$COUNTRY_ADJ$ $OLD_CULTURE_NAME$" #for đặt tên cho các nền văn hóa mới có thể có. COUNTRY_NAME cũng có sẵn
+ NEW_CULTURE_NAME_ADJ_OLD_CULTURE: "$COUNTRY_ADJ$ $OLD_CULTURE_NAME$" #for naming possible new cultures. COUNTRY_NAME is also available
 
  swedish: "Thụy Điển"
  danish: "tiếng Đan Mạch"
@@ -36,6 +36,7 @@
  maltese: "Người Malta"
  neapolitan: "Napoli"
  piedmontese: "Piedmontese"
+ romagnol: "Romagnol"
  romansh: "tiếng Romansh"
  sardinian: "Sardinia"
  sicilian: "Sicilia"
@@ -226,7 +227,7 @@
  rusyn_culture: "Rusyn"
  messufa_culture: "Messufa"
  lamtuna_culture: "Lamtuna"
- godala_culture: "Godala"
+ godala_culture: "Godala" 
  mandinka: "Mandinka"
  soninke: "Soninke"
  susu: "Susu"
@@ -597,6 +598,7 @@
  lombard_dialect: "Lombard"
  ligurian_dialect: "Ligurian"
  emilian_dialect: "Emilian"
+ romagnol_dialect: "Romagnol"
  rhaetian_dialect: "Rhaetian"
  south_italian_language: "Ý"
  tuscan_dialect: "Tuscan"
@@ -868,7 +870,7 @@
  tubai_culture: "Tǔbái" #土白
  yulin_culture: "Yùlín" #郁林
  danzhou_culture: "Dānzhōu" #儋州
- mai_culture_culture: "Mài" #Vượt qua
+ mai_culture_culture: "Mài" #迈
  guibei_culture: "Guìběi" #桂北
  guinan_culture: "Guìnán" #桂南
  mongolian_culture: "Mông Cổ"
@@ -2163,7 +2165,7 @@
  chitimacha_culture: "Chitimacha"
  bayagoula_culture: "Bayagoula"
  asinikawithini_culture: "Asinikawithini"
- oneota_culture: "Oneota"
+ oneota_culture: "Oneota"							
  tinde_culture: "Tindé"
  hende_culture: "Hendé"
  naadahende_culture: "Naadahendé"

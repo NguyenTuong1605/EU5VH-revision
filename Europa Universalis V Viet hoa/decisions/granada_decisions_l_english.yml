@@ -1,4 +1,4 @@
 ﻿l_english:
- gra_expand_seda_de_granada.title: "Mở rộng ngành [ShowGoodsNameWithNoTooltip('silk')] của [ShowLocationNameWithNoTooltip('granada')]"
- gra_expand_seda_de_granada.desc: "Sau khi [ShowLocationName('murcia')] bị chinh phục, chúng ta có cơ hội mở rộng ngành sản xuất [ShowGoodsName('silk')] nổi tiếng và xuất khẩu nhiều hơn ra khắp [ShowContinentName('europe')]."
- gra_expand_seda_de_granada.a: "Hãy mở rộng sản xuất."
+ gra_expand_seda_de_granada.title: "Expand the [ShowGoodsNameWithNoTooltip('silk')] of [ShowLocationNameWithNoTooltip('granada')]"
+ gra_expand_seda_de_granada.desc: "With the conquest of [ShowLocationName('murcia')], we have been given the opportunity to expand our famed [ShowGoodsName('silk')] production, and export even more of it to the rest of [ShowContinentName('europe')]."
+ gra_expand_seda_de_granada.a: "Let us expand our production."

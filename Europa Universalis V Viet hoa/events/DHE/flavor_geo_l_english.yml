@@ -1,5 +1,5 @@
 ﻿l_english:
-
+ 
  flavor_geo.1.title: "Sự [ShowCultureGroupNameWithNoTooltip('mongolian_group')] trục xuất"
  flavor_geo.1.entry: "Vụ trục xuất nhóm người Mông Cổ"
  flavor_geo.1.desc: "Đã mười năm kể từ khi chúng ta cầm vũ khí chống lại những kẻ cầm đầu của [GetUniqueInternationalOrganization('ilkhanate').GetName] và đánh đuổi hàng chục nghìn quân [ShowCultureGroupName('mongolian_group')] khỏi đất nước chúng ta. Đầy rẫy tham nhũng và thực hiện các cuộc đột kích và lạm dụng đối với người dân của chúng ta, các lãnh chúa kỵ binh nước ngoài đã cấu kết chặt chẽ với [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] để kìm kẹp người dân của chúng ta. [target_character1.GetName], lấy cái chết của [target_character2.GetName] làm cái cớ, đã đập tan xiềng xích của chúng ta, yêu cầu rút quân nước ngoài khỏi biên giới của chúng ta và tàn sát những người trong số [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] [target_character1.GetSheHe] bị cho là phản bội hoặc có thế lực. Hôm nay đánh dấu kỷ niệm mười năm sự kiện này, và chúng ta cần tổ chức lễ kỷ niệm…"
@@ -40,7 +40,7 @@
  flavor_geo.5.b: "Chúng tôi không quan tâm đến những hoạt động đáng khinh bỉ như vậy."
  every_christian_pop_gains_25_satisfaction_tt: "Mỗi [ShowReligionGroupAdjective('christian')] [pop|e] trong [GetCountry('MAM').GetName] đều nhận được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
  flavor_geo.5.historical_info: "Vua George V của Georgia duy trì mối quan hệ tích cực với Vương quốc Mamluk thông qua việc trao đổi thư từ giữa ông và người đồng cấp Bahri Mamluk. Nhờ nỗ lực ngoại giao này, một số tu viện Georgia đã được đặt dưới ảnh hưởng của Giáo hội Chính thống Georgia trên khắp Palestine. Thư từ trao đổi giữa hai bên cũng giúp đạt được sự cho phép tự do đi lại cho những người hành hương Georgia đến Đất Thánh."
-
+ 
 
  flavor_geo.6.title: "Phản hồi [target_country2.GetAdjectiveWithNoTooltip]"
  flavor_geo.6.desc.a: "Chúng tôi rất vui mừng khi đọc được phản hồi tích cực từ phía [target_country2.GetAdjective] [target_country2.GetGovernment.GetCourtTitle]. Nhấn mạnh lợi ích chung của cả hai bên, [target_character2.GetName] sẵn sàng liên minh với chúng tôi!"
@@ -90,7 +90,7 @@
  flavor_geo.12.b: "Chúng sẽ bị khuất phục..."
 
  flavor_geo.13.title: "Sắp xếp theo chiều ngang [ShowProvinceDefinitionNameWithNoTooltip('imereti_province')]"
- flavor_geo.13.entry: "Đặt hàng trên toàn tỉnh Imereti$flavor_geo.13.title$"
+ flavor_geo.13.entry: "Đặt hàng trên toàn tỉnh Imereti"
  flavor_geo.13.desc: "Lãnh thổ của chúng tôi bao gồm một số dãy núi hùng vĩ và hiểm trở nhất trong khu vực, với nhiều người dân sinh sống trên các sườn núi và trong những khe nứt sâu nhất của những ngọn núi khổng lồ này. Tuy nhiên, khoảng cách xa xôi với thủ đô đã dẫn đến một mức độ tự trị nhất định, đôi khi gần như là nổi loạn. Bằng cách đầu tư vào cộng đồng của họ, chúng tôi sẽ thành công trong việc hội nhập họ và giảm bớt sự tự trị của họ..."
  flavor_geo.13.a: "Họ cần phải công nhận quyền lực của chúng ta."
  flavor_geo.13.b: "Chúng ta đừng nên thay đổi thỏa thuận hiện tại."
@@ -115,7 +115,7 @@
  flavor_geo.16.b: "Đây là ranh giới mà họ đã vượt qua!"
  flavor_geo.16.c: "Có lẽ lời nói của họ có lý?"
  suffer_20_opinion_with_every_catholic_in_range_tt: "Mọi [ShowReligionAdjectiveWithNoTooltip('catholic')] [country|e] được biết đến trong [diplomatic_range|e] của chúng ta sẽ nhận được [ShowBiasValue('opinion_demolished_catholic_embassies')|-=0] [opinion|e] của chúng ta"
-
+ 
  flavor_geo.17.title: "Một sứ giả từ [target_country.GetLongNameWithNoTooltip]"
  flavor_geo.17.entry: "Sứ giả từ Giáo hoàng"
  flavor_geo.17.desc_common: "Kể từ khi chúng tôi thành lập [ShowBuildingTypeName('missionary_building')] tại [target_location1.GetName], chúng tôi đã có mối quan hệ tốt đẹp với [target_character.GetName]."
@@ -131,7 +131,7 @@
  flavor_geo.19.desc: "Với sự du nhập của [ShowReligionName('catholic')] vào đất nước chúng ta, một số người dân đã tích cực đón nhận nó, mỗi ngày đều có thêm tín đồ mới gia nhập. Lễ rửa tội của [target_character.GetName] là sự phát triển mới nhất trong sự lan rộng của đức tin mới này trong nước. Một số người ủng hộ việc chấp nhận [ShowReligionNameWithNoTooltip('catholic')], kêu gọi thắt chặt quan hệ với phương Tây, trong khi nhiều người lại lo sợ việc từ bỏ đức tin và truyền thống của chúng ta..."
  flavor_geo.19.a: "Việc này phải chấm dứt!"
  flavor_geo.19.b: "Hãy gửi yêu cầu nhận thêm nhiệm vụ."
-
+ 
  flavor_geo.20.title: "[ShowReligionNameWithNoTooltip('catholic')] trong [target_country.GetLongNameWithNoTooltip]"
  flavor_geo.20.desc: "Kể từ khi [target_character.GetName] được rửa tội, nhiều cá nhân có ảnh hưởng trong [target_country.GetAdjective] [target_country.GetGovernment.GetCourtTitle] đã ủng hộ việc chuyển đổi chính thức đất nước của họ sang [ShowReligionName('catholic')]. Để đạt hiệu quả và nhanh chóng, họ đã thỉnh cầu chúng tôi tài trợ cho một [ShowBuildingTypeName('missionary_building')] mới ở một số địa điểm quan trọng hoặc hợp tác với mục tiêu của họ..."
  flavor_geo.20.a: "Chúng tôi sẽ tài trợ cho những nỗ lực của họ."
@@ -158,10 +158,10 @@
  flavor_geo.23.desc: "Một hiện tượng vô cùng kinh ngạc đã được quan sát! Trong một cảnh tượng mang tính biểu tượng nhất, mặt trời bị bao phủ bởi một màu đỏ sẫm, dường như chìm vào bóng tối năm lần! Khi ngày dần chuyển sang đêm, những người mê tín nhất trong dân chúng ta lại chú ý đến sự tái sinh, lời tiên tri, thần thánh và một thời đại bóng tối..."
  flavor_geo.23.a: "Không có thiên đường nào để chúng ta trốn đến cả!"
  flavor_geo.23.b: "Một hiện tượng thiên văn vô cùng kỳ lạ."
-
+ 
  flavor_geo.24.title: "Những yêu cầu của [target_character2.GetShortNameWithNoTooltip]"
  flavor_geo.24.entry: "Những yêu cầu tôn giáo của Timur"
- flavor_geo.24.desc: "Vị chinh phục vĩ đại và chúa tể của vùng lãnh thổ rộng lớn đã đến với chúng ta thông qua các vị quan chức [target_character2.GetHerHis] với một đề nghị không thể tưởng tượng nổi! Qua tiếng cười điên cuồng và những lời yêu cầu, [target_character2.GetSheHe] đòi hỏi [target_character1.GetName] và toàn bộ gia đình [ROOT.GetCountry.GetGovernment.GetAdjective] phải ôm lấy [target_religion.GetName] nếu không chúng ta sẽ phải hứng chịu cơn thịnh nộ của một [target_country2.GetFlavorRank] vô cùng quyền lực...[target_character2.GetHerHis]"
+ flavor_geo.24.desc: "Vị chinh phục vĩ đại và chúa tể của vùng lãnh thổ rộng lớn đã đến với chúng ta thông qua các vị quan chức [target_character2.GetHerHis] với một đề nghị không thể tưởng tượng nổi! Qua tiếng cười điên cuồng và những lời yêu cầu, [target_character2.GetSheHe] đòi hỏi [target_character1.GetName] và toàn bộ gia đình [ROOT.GetCountry.GetGovernment.GetAdjective] phải ôm lấy [target_religion.GetName] nếu không chúng ta sẽ phải hứng chịu cơn thịnh nộ của một [target_country2.GetFlavorRank] vô cùng quyền lực..."
  flavor_geo.24.a: "Than ôi, chúng ta buộc phải làm vậy. Vì lợi ích của người dân chúng ta..."
  flavor_geo.24.b: "Chúng ta sẽ không phản bội đức tin của mình!"
  flavor_geo.24.historical_info: "Vào cuối thế kỷ 14, Vương quốc Georgia phải đối mặt với mối đe dọa nghiêm trọng từ Timur, vị tướng chinh phạt đáng gờm, người mà các cuộc xâm lược đã khiến khu vực rơi vào hỗn loạn. Khi quân đội của Timur tàn phá khắp các vùng đất Georgia, các nhà cai trị địa phương phải đối mặt với sự lựa chọn khó khăn: cải đạo sang Hồi giáo để tránh bị tàn phá thêm hoặc tiếp tục bị hủy diệt. Sau nhiều tuần cân nhắc, đàm phán và áp lực ngày càng tăng, chính quyền Georgia quyết định chỉ cải đạo trên danh nghĩa, nhưng rồi lại từ bỏ vỏ bọc này khi nhận ra quyền lực của Timur đã suy yếu."
@@ -178,6 +178,7 @@
  flavor_geo.26.desc: "Việc [GetCountry('TIM').GetAdjective] gần đây bị ép buộc chấp nhận đức tin [ROOT.GetCountry.GetGovernment.GetRulerTitle] rõ ràng không được đa số dân chúng đón nhận một cách tích cực. Niềm tin [ROOT.GetCountry.GetReligion.GetAdjective] của chúng ta không thể dễ dàng bị lung lay bởi ảnh hưởng nước ngoài, ngay cả khi bị đe dọa bởi chiến tranh. Nhiều người cho rằng [target_character.GetName] nên từ bỏ sự cải đạo đó và thay vào đó chuẩn bị bảo vệ đức tin chân chính."
  flavor_geo.26.a: "Thực chất đó là một mưu mẹo, và nó đã đạt được mục đích của mình."
  flavor_geo.26.b: "Việc đã rồi thì thôi."
+ variable_timur_conversion_variable_tt: "Our Faith was Shaped by Timur's Conquest"
 
  flavor_geo.27.title: "[target_character2.GetNameWithNoTooltip]"
  flavor_geo.27.entry: "Giorgi Saakadze"
@@ -186,7 +187,7 @@
  flavor_geo.27.a.entry: "Mời hắn ra tòa, chúng ta sẽ tận dụng hắn."
  flavor_geo.27.b: "Chúng ta không cần lời khuyên từ những quý tộc mới nổi cấp thấp."
  flavor_geo.27.historical_info: "Được tôn vinh là người bảo vệ Gruzia chống lại các cuộc xâm lược của các thế lực như Ottoman và Safavid, Georgi Saakadze là một nhà lãnh đạo quân sự lỗi lạc của Gruzia vào đầu thế kỷ 17. Xuất thân từ một gia đình danh giá, ban đầu ông phục vụ với tư cách là một chỉ huy trong Vương quốc Kartli. Saakadze nổi tiếng nhờ tài năng chiến lược xuất chúng, đặc biệt là trong Trận Tsitsamuri năm 1625, nơi ông giành được chiến thắng quan trọng trước quân Safavid. Sự nghiệp của ông được đánh dấu bằng cả những chiến thắng quân sự và những biến động chính trị, bao gồm cả các cuộc xung đột với triều đình Gruzia."
-
+ 
  flavor_geo.28.title: "[target_character2.GetNameWithNoTooltip]"
  flavor_geo.28.entry: "Sulkhan-Saba Orbeliani"
  flavor_geo.28.desc: "Sinh ra trong một trong những gia tộc quý tộc nhỏ hơn của chúng ta, [target_character2.GetName] đã thể hiện sự tò mò và thông minh vượt trội từ khi còn nhỏ. Trải qua thời thơ ấu ở quê hương [target_location.GetRank.GetName] của [target_location.GetName], cậu thường xuyên đọc mọi thứ trong thư viện gia đình. Khi sau này được đưa đến sống tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], cậu đã tiếp thu tất cả kiến thức trong thư viện [ROOT.GetCountry.GetGovernment.GetAdjective]. Ngay từ nhỏ, cậu đã bắt đầu thử sức với việc viết lách, và một số tác phẩm đó cho thấy tiềm năng. Nếu được bồi dưỡng, chắc chắn cậu sẽ trở thành một trong những nhà văn xuất sắc nhất của chúng ta."

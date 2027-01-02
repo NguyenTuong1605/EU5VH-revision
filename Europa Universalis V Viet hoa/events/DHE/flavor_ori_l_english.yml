@@ -66,6 +66,7 @@
  flavor_ori.10.desc: "Với sự lên nắm quyền của [target_character.GetName], [target_character.GetSheHe] đã vạch ra kế hoạch cải cách quân đội để hỗ trợ tốt hơn cho các cuộc chinh phạt của [target_character.GetHerHis]. Bằng cách đảm bảo chủ nghĩa quân phiệt thấm nhuần mọi khía cạnh của xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một đội quân thường trực sẽ được thành lập để bảo vệ biên giới và có khả năng phát động các cuộc xâm lược chống lại các nước láng giềng yếu hơn.[ROOT.GetCountry.GetName]"
  flavor_ori.10.a: "Chúng ta hãy cùng nhau thực hiện những cải cách này."
  flavor_ori.10.b: "Không cần thiết phải gia tăng chủ nghĩa quân phiệt."
+ variable_kapilendra_ambitions_var_tt: "Kapilendra Harbors Grand Ambitions"
  ori_every_location_in_orissa_with_armory_gains_2_dev: "Mỗi [ShowBuildingTypeName('armory')] [building|e] [location|e] trong [ShowAreaName('orissa_area')] sẽ nhận được [ShowNamedValue('development_weak_bonus')|+=] [development|e]"
 
  flavor_ori.11.title: "Sự suy giảm của thương mại hàng hải"
@@ -75,14 +76,6 @@
  flavor_ori.11.b: "Chúng tôi sẽ không làm suy yếu [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
  flavor_ori.11.b.entry: "Chúng tôi sẽ không làm suy yếu $burghers_estate$."
  flavor_ori.11.c: "Chúng ta có thể làm cho thỏa thuận hấp dẫn hơn một chút đối với họ..."
-
- flavor_ori.12.title: "Cuộc săn tìm [ShowGoodsNameWithNoTooltip('elephants')]"
- flavor_ori.12.entry: "Cuộc săn voi"
- flavor_ori.12.desc: "Với số lượng [ShowGoodsName('elephants')] dư thừa ở [ROOT.GetCountry.GetName], đã nảy sinh các cuộc thảo luận về việc tăng số lượng trung đoàn sử dụng những con thú hùng mạnh này. Tuy nhiên, [ShowBuildingTypeName('elephant_hunting_grounds')] hiện tại của chúng ta thiếu các nguồn lực cần thiết để mở rộng hoạt động săn bắn và cung cấp đầy đủ thiết bị. Có lẽ đã đến lúc cung cấp cho họ sự hỗ trợ cần thiết. [target_character.GetName] và [ROOT.GetCountry.GetGovernment.GetCourtTitle], đặc biệt, thậm chí sẵn sàng phân bổ một phần kinh phí của riêng họ để biến điều này thành hiện thực."
- flavor_ori.12.a: "Chúng ta hãy tài trợ cho những cuộc săn bắn này."
- flavor_ori.12.b: "Không cần phải lãng phí tiền vào việc này."
- ori_double_elephant_hunting_ground_level_tt: "Mức tối đa của [ShowBuildingTypeName('elephant_hunting_grounds')] [building|e] sẽ được tăng lên #G +2#!"
- INCREASED_MAX_LEVEL_ELEPHANT_HUNTING_GROUND: "Tăng cấp độ tối đa từ [events|e]"
 
  flavor_ori.13.title: "[ShowPolicyNameWithNoTooltip('vedic_education')]"
  flavor_ori.13.entry: "Giáo dục Vệ Đà"

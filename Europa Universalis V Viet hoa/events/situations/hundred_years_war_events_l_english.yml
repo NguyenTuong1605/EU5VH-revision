@@ -3,27 +3,27 @@
  hundred_years_war.1.desc: "Vào năm [GetCurrentYear], căng thẳng giữa [GetCountry('ENG').GetLongName] và [GetCountry('FRA').GetLongName] đã lên đến đỉnh điểm. Những tranh chấp kéo dài về lãnh thổ và yêu sách đối với ngai vàng [GetCountry('FRA').GetAdjectiveWithNoTooltip] đã bùng phát thành xung đột công khai, đánh dấu sự khởi đầu của [ShowSituationName('hundred_years_war')].\n\nCả hai quốc gia hiện đang chuẩn bị cho một cuộc xung đột kéo dài sẽ định hình vận mệnh của [ShowSubContinentName('western_europe')]. Thế giới đang dõi theo khi hai cường quốc này chuẩn bị cho cuộc đụng độ không thể tránh khỏi trên chiến trường."
  hundred_years_war.1.a: "Hi vọng mọi chuyện sẽ sớm kết thúc."
  hundred_years_war_tt: "[ShowSituationName('hundred_years_war')] [situation|e] đã bắt đầu. Chúng ta có thể đứng về phía [GetCountry('FRA').GetLongName] hoặc [GetCountry('ENG').GetLongName], hoặc giữ thái độ trung lập."
- explain_subject_interactions_tt: "Là một [subject|e] của [GetCountry('FRA').GetNameWithNoTooltip], [subject_loyalty|e] của chúng ta sẽ quyết định liệu chúng ta có được triệu tập để bảo vệ lãnh chúa của mình hay không. Trong suốt [situation|e], chúng ta có thể truy cập vào [actions|e] độc đáo như [ShowGenericActionName('demand_autonomy')] và [ShowGenericActionName('demand_appanage_promotion')] thông qua bảng điều khiển [situation|e].[GetCountry('FRA').GetNameWithNoTooltip][GetCountry('ENG').GetNameWithNoTooltip][ShowModifier('diplomatic_betrayal_modifier')][ShowGenericActionName('fra_diplomacy_with_subjects')]"
+ explain_subject_interactions_tt: "Là một [subject|e] của [GetCountry('FRA').GetNameWithNoTooltip], [subject_loyalty|e] của chúng ta sẽ quyết định liệu chúng ta có được triệu tập để bảo vệ lãnh chúa của mình hay không. Trong suốt [situation|e], chúng ta có thể truy cập vào [actions|e] độc đáo như [ShowGenericActionName('demand_autonomy')] và [ShowGenericActionName('demand_appanage_promotion')] thông qua bảng điều khiển [situation|e]."
  hundred_years_war_historical_info: "Chiến tranh Trăm năm là một cuộc xung đột kéo dài và tàn khốc giữa Anh và Pháp, diễn ra từ năm 1337 đến năm 1453. Cuộc chiến bắt đầu khi vua Anh tuyên bố chủ quyền đối với ngai vàng Pháp, dựa trên dòng máu của mẹ mình, trong khi người Pháp bác bỏ điều này theo luật pháp của họ. Cả hai bên đều đã có những vùng lãnh thổ chồng lấn ở Pháp, điều này càng làm cho cuộc chiến thêm gay cấn. Sau đó là một cuộc chiến kéo dài, gián đoạn liên tục, đầy rẫy những trận đánh, sự phản bội và những liên minh thay đổi, kéo dài hơn một thế kỷ và làm thay đổi vĩnh viễn cục diện địa chính trị của toàn bộ Tây Âu."
 
  hundred_years_war.2.title: "Vương miện của [GetCountry('FRA').GetNameWithNoTooltip]"
  hundred_years_war.2.desc: "Chúng ta không thể tiếp tục phớt lờ thực tế rằng [GetCountry('FRA').GetAdjective] tuyên bố rằng [ShowHeirSelectionName('salic_law')] của họ khiến [GetCharacter('fra_philip_vi_valois').GetName] trở thành [GetCountry('FRA').GetGovernment.GetRulerTitle] của [GetCountry('FRA').GetNameWithNoTooltip], trong khi rõ ràng phải là [GetCharacter('eng_edward_iii').GetName], vì mẹ của [GetCharacter('eng_edward_iii').GetHerHis] [GetCharacter('eng_isabella_of_france').GetName] là chị gái của [GetCharacter('fra_charles_iv_capet').GetName]."
  hundred_years_war.2.a: "Chúng tôi là những người [GetCountry('FRA').GetGovernment.GetRulerTitle] hợp pháp của [GetCountry('FRA').GetNameWithNoTooltip]"
- explain_eng_interactions_tt: "Chúng ta sẽ có quyền truy cập vào [actions|e] độc đáo như [ShowGenericActionName('fra_diplomacy_with_subjects')] và [ShowGenericActionName('request_papal_delegates')] thông qua bảng điều khiển [situation|e][ShowGenericActionName('influence_french_subject')][GetCountry('FRA').GetAdjectiveWithNoTooltip][ShowModifier('diplomatic_betrayal_modifier')][GetCountry('FRA').GetNameWithNoTooltip][GetCountry('FRA').GetNameWithNoTooltip]"
+ explain_eng_interactions_tt: "Chúng ta sẽ có quyền truy cập vào [actions|e] độc đáo như [ShowGenericActionName('fra_diplomacy_with_subjects')] và [ShowGenericActionName('request_papal_delegates')] thông qua bảng điều khiển [situation|e]"
 
  hundred_years_war.3.title: "Vương miện của [GetCountry('FRA').GetNameWithNoTooltip]"
  hundred_years_war.3.desc: "[target_eng_ruler.GetName], [GetCountry('ENG').GetGovernment.GetRulerTitle] của [GetCountry('ENG').GetName] bác bỏ tuyên bố rằng ngai vàng của [GetCountry('FRA').GetLongName] nên được quyết định bởi [ShowHeirSelectionName('salic_law')]. Theo chỉ thị của [target_eng_ruler.GetHerHis], [GetCountry('ENG').GetAdjectiveWithNoTooltip] lập luận rằng [target_eng_ruler.GetSheHe] nắm giữ quyền lực mạnh hơn, với tư cách là người thừa kế các điền sản của [GetCharacter('eng_isabella_of_france').GetName], em gái của [GetCharacter('fra_charles_iv_capet').GetName] quá cố. Ngược lại, [GetCharacter('fra_philip_vi_valois').GetName] là họ hàng xa hơn và do đó [GetCountry('ENG').GetAdjectiveWithNoTooltip] [GetCountry('ENG').GetGovernment.GetCourtTitle] coi sự kế vị này là một sự xúc phạm đến công lý và là nguyên nhân gây chiến!"
  hundred_years_war.3.a: "[GetCountry('ENG').GetAdjectiveWithNoTooltip] là những kẻ ngốc!"
- explain_fra_interactions_tt: "Chúng ta sẽ có quyền truy cập vào [actions|e] độc đáo như  và [ShowGenericActionName('request_papal_delegates')] thông qua bảng điều khiển [situation|e][ShowGenericActionName('fra_diplomacy_with_subjects')][ShowGenericActionName('fra_diplomacy_with_subjects')][ShowModifier('strong_diplomacy_modifier')][GetCountry('ENG').GetNameWithNoTooltip]"
+ explain_fra_interactions_tt: "Chúng ta sẽ có thêm các [actions|e] độc đáo như [ShowGenericActionName('fra_diplomacy_with_subjects')] và [ShowGenericActionName('request_papal_delegates')] qua bảng [situation|e]. Dùng [ShowGenericActionName('fra_diplomacy_with_subjects')] sẽ che chắn thuộc quốc của ta bằng [ShowModifier('strong_diplomacy_modifier')], ngăn [GetCountry('ENG').GetNameWithNoTooltip] mua chuộc họ trong thời gian hiệu lực."
 
  hundred_years_war.10.title: "Vấn đề chưa được giải quyết."
  hundred_years_war.10.desc: "Chúng tôi vẫn không đồng ý với quan điểm [GetCountry('FRA').GetAdjective] về việc ai nên cai trị [ShowRegionName('france_region')]. Yêu sách của chúng tôi rất mạnh mẽ, và quân đội của chúng tôi sẽ chứng minh rõ ràng sự chính nghĩa của chúng tôi."
  hundred_years_war.10.a: "Chúng tôi là những người [GetCountry('FRA').GetGovernment.GetRulerTitle] hợp pháp của [GetCountry('FRA').GetNameWithNoTooltip]"
-
+ 
  hundred_years_war.11.title: "Nước Anh xảo quyệt!"
  hundred_years_war.11.desc: "[GetCountry('ENG').GetAdjective] vẫn kiểm soát một phần [ShowRegionName('france_region')]. Rõ ràng đây không phải là điều Chúa muốn, và chúng ta sẽ đuổi chúng ra khỏi đất nước của chúng ta!"
  hundred_years_war.11.a: "[GetCountry('ENG').GetAdjectiveWithNoTooltip] là những kẻ ngốc!"
-
+  
  hundred_years_war.20.title: "Đã đến lúc chiến tranh nổ ra!"
  hundred_years_war.20.desc: "Chúng tôi có quyền претен на ngai vàng của [GetCountry('FRA').GetName], và hiện tại chúng tôi đang ở vị thế để khẳng định sự thống trị của mình trong khu vực.\nĐã đến lúc nối lại các cuộc xung đột trong Chiến tranh Trăm năm. Căng thẳng với [GetCountry('FRA').GetLongNameWithNoTooltip] một lần nữa leo thang, và giờ đây chúng tôi đã sẵn sàng cho một giai đoạn khác của cuộc xung đột kéo dài này."
  hundred_years_war.20.a: "Và chiến tranh sẽ nổ ra!"
@@ -37,21 +37,21 @@
  hundred_years_war.100.title: "[GetCountry('ENG').GetNameWithNoTooltip] Thắng [ShowSituationNameWithNoTooltip('hundred_years_war')]"
  hundred_years_war.100.desc: "Trong một diễn biến đáng chú ý, [GetCountry('ENG').GetLongName] đã giành chiến thắng trong cuộc xung đột kéo dài và khốc liệt được gọi là Chiến tranh Trăm năm. Vương miện [GetCountry('FRA').GetAdjective] đã buộc phải thừa nhận các yêu sách lãnh thổ của [GetCountry('ENG').GetAdjectiveWithNoTooltip] và đưa ra những nhượng bộ đáng kể. Chiến thắng này đã mang lại uy tín và ảnh hưởng mới cho ngai vàng [GetCountry('ENG').GetAdjectiveWithNoTooltip]. \n\n[GetCountry('ENG').GetNameWithNoTooltip] giờ đây có cơ hội thiết lập sự hiện diện mạnh mẽ hơn ở [ShowRegionName('france_region')] và bảo vệ những lãnh thổ đã giành được. Thế giới đang dõi theo xem [GetCountry('ENG').GetNameWithNoTooltip] sẽ sử dụng quyền lực mới của mình trong khu vực như thế nào."
  hundred_years_war.100.a: "Điều này đã được dự đoán trước."
-
-
+ 
+ 
  hundred_years_war.101.title: "[GetCountry('FRA').GetNameWithNoTooltip] Thắng [ShowSituationNameWithNoTooltip('hundred_years_war')]"
  hundred_years_war.101.entry: "$FRA$ Giành chiến thắng trong Chiến tranh Trăm năm"
  hundred_years_war.101.desc: "Trong một bước ngoặt trọng đại, [GetCountry('FRA').GetLongName] đã giành chiến thắng trong cuộc [ShowSituationName('hundred_years_war')] gian khổ và kéo dài. [GetCountry('ENG').GetLongName] đã buộc phải công nhận [GetCountry('FRA').GetAdjectiveWithNoTooltip] toàn vẹn lãnh thổ và nhượng bộ đáng kể. Chiến thắng này đã nâng cao đáng kể uy tín và ảnh hưởng của [GetCountry('FRA').GetNameWithNoTooltip] trên trường [ShowContinentName('europe')]. \n\n[target_char.GetName] có cơ hội củng cố [target_char.GetHerHis] các vùng lãnh thổ đã giành lại, tăng cường [target_char.GetHerHis] quyền lực hoàng gia và thiết lập [target_char.GetHerselfHimself] như một cường quốc hàng đầu trong khu vực."
  hundred_years_war.101.a: "Điều này đã được dự đoán trước."
  hundred_years_war.101.b: "Ai lại muốn [ShowContinentNameWithNoTooltip('europe')] chứ?"
  hundred_years_war.101_tt: "Điều này kết thúc phần [ShowSituationName('hundred_years_war')] [situation|e]"
-
+ 
  # Flavor
  hundred_years_war.200.title: "[fugitive_robert_de_artois.GetNameWithNoTooltip] Chạy trốn đến [GetCountry('ENG').GetNameWithNoTooltip]"
  hundred_years_war.200.entry: "Kẻ đào tẩu Robert De Artois trốn đến $ENG$"
  hundred_years_war.200.desc: "[GetCountry('ENG').GetGovernment.GetRuler.GetName] của [GetCountry('ENG').GetName] đã cho Lãnh chúa bị thất sủng [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortName] tị nạn. Trong vài năm qua, [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] đã tránh bị triệu tập bởi [ROOT.GetCountry.GetGovernment.GetRuler.GetName] vì tội [fugitive_robert_de_artois.GetHerHis] làm giả giấy tờ nhằm chiếm đoạt [GetCountry('ARS').GetLongName]. Trong khi [GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] là người cai trị [GetCountry('ENG').GetNameWithNoTooltip], [fugitive_robert_de_artois.GetSheHe] cũng là chư hầu của chúng ta thông qua [fugitive_robert_de_artois.GetHerHis] cai trị [GetCountry('AQN').GetName]. Do đó, việc che chở kẻ chạy trốn [SCOPE.sCharacter('fugitive_robert_de_artois').GetNameWithNoTooltip] sẽ tạo ra lý do chính đáng để chiếm đoạt [GetCountry('AQN').GetLongNameWithNoTooltip] nếu [GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] từ chối đầu hàng [SCOPE.sCharacter('fugitive_robert_de_artois').GetHerHim]. Tuy nhiên, lời đe dọa ngầm như vậy đối với [GetCountry('ENG').GetAdjectiveWithNoTooltip] [GetCountry('ENG').GetGovernment.GetCourtTitle] có nguy cơ gây ra xung đột."
-
-
+ 
+ 
  hundred_years_war.200.a: "Yêu cầu [GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] giao nộp Chúa tể đang bỏ trốn."
  hundred_years_war.200.b: "Việc khiêu khích [GetCountry('ENG').GetAdjectiveWithNoTooltip] [GetCountry('ENG').GetGovernment.GetCourtTitle] sẽ là điều không nên làm."
 
@@ -61,19 +61,20 @@
 
  hundred_years_war.201.a: "Hãy thách thức [GetCountry('FRA').GetAdjectiveWithNoTooltip] [GetCountry('FRA').GetGovernment.GetRulerTitle] và chuẩn bị xâm lược [GetCountry('FRA').GetNameWithNoTooltip]."
  hundred_years_war.201.b: "Hiện trạng hiện tại phải được tôn trọng, đầu hàng [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip]."
+ variable_tt_robert_the_fugitive_flag: "Robert De Artois is a Fugitive"
 
  hundred_years_war.202.title: "[GetCountry('ENG').GetNameWithNoTooltip] Từ chối đầu hàng [fugitive_robert_de_artois.GetNameWithNoTooltip]"
  hundred_years_war.202.entry: "$ENG$ Từ chối giao nộp kẻ đào tẩu Robert De Artois"
  hundred_years_war.202.desc: "[GetCountry('ENG').GetGovernment.GetCourtTitle] của [GetCountry('ENG').GetName] đã từ chối yêu cầu dẫn độ tên tội phạm [SCOPE.sCharacter('fugitive_robert_de_artois').GetName] của chúng tôi bất chấp những cảnh báo rằng nếu không tuân lệnh sẽ bị tịch thu [GetCountry('AQN').GetLongName]. Tốt nhất nên cho rằng các Lãnh chúa của [GetCountry('ENG').GetNameWithNoTooltip] đang chuẩn bị chiến tranh với [GetCountry('FRA').GetNameWithNoTooltip] để chống lại bất kỳ nỗ lực nào nhằm chiếm đoạt [GetCountry('AQN').GetNameWithNoTooltip] hoặc thậm chí cố gắng tuyên bố chủ quyền đối với ngai vàng [GetCountry('FRA').GetAdjectiveWithNoTooltip]!"
-
+ 
  hundred_years_war.202.a: "[GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] đã từ chối chúng ta, hãy giương cao biểu ngữ!"
  hundred_years_war.202.b: "Ngừng mọi hành động gây hấn tiếp theo đối với [GetCountry('ENG').GetNameWithNoTooltip]"
-
+ 
  hundred_years_war.203.title: "[GetCountry('ENG').GetNameWithNoTooltip] Đầu hàng [fugitive_robert_de_artois.GetNameWithNoTooltip]"
  hundred_years_war.203.entry: "Nước Anh trở về Robert"
  hundred_years_war.203.desc: "[GetCountry('ENG').GetAdjective] [GetCountry('ENG').GetGovernment.GetCourtTitle] đã chấp nhận yêu cầu của chúng tôi về việc trả lại kẻ đào tẩu [SCOPE.sCharacter('fugitive_robert_de_artois').GetName] cho [GetCountry('FRA').GetName]. Không còn nơi nào để chạy trốn, [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] giờ đây phải đứng trước [GetCountry('FRA').GetGovernment.GetRulerTitle] [GetCharacter('fra_philip_vi_valois').GetName] để bị xét xử về tội ác và những nỗ lực chiếm đoạt bất hợp pháp [GetCountry('ARS').GetLongName]."
-
-
+ 
+ 
  hundred_years_war.203.a: "[SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] sẽ bị giam giữ"
  hundred_years_war.203.b: "Những tội ác như vậy là không thể tha thứ. Hãy xử tử [SCOPE.sCharacter('fugitive_robert_de_artois').GetHimHer]!"
  hundred_years_war.203.c: "[SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] sẽ chuộc lại [fugitive_robert_de_artois.GetHerselfHimself] bằng cách phục vụ chúng tôi tại [ROOT.GetCountry.GetGovernment.GetCabinetTitle]"
@@ -86,6 +87,7 @@
  hundred_years_war.204.a: "[ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetNameWithNoTooltip] sẽ cai trị ngai vàng của [GetCountry('FRA').GetNameWithNoTooltip]!"
  hundred_years_war.204.b: "Trường hợp [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] là hợp lý, mặc dù chiến tranh với [GetCountry('FRA').GetNameWithNoTooltip] sẽ là ngu xuẩn."
  hundred_years_war.204.c: "Tham vọng của [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] sẽ mang chiến tranh đến [GetCountry('ENG').GetNameWithNoTooltip], hãy xử tử [SCOPE.sCharacter('fugitive_robert_de_artois').GetHimHer]!"
+ variable_tt_france_no_robert_interest: "France Has Lost Interest in Robert De Artois"
 
 
  hundred_years_war.205.title: "Chúa tể của [GetCountry('ARS').GetNameWithNoTooltip]"
@@ -106,7 +108,7 @@
  hundred_years_war.207.desc: "Từ lâu, cuộc chiến giữa [GetCountry('ENG').GetName] và [GetCountry('FRA').GetName] đã gây ra sự tàn phá cho [ShowReligionGroupName('christian')]. Là sứ giả của [ShowReligionName('catholic')], chúng ta không thể cho phép cuộc đổ máu này tiếp diễn. Chúng ta phải ban hành một sắc lệnh long trọng, kêu gọi cả hai vương quốc hạ vũ khí và tìm kiếm hòa bình nhân danh đức tin và sự đoàn kết. Vẫn còn phải xem liệu những người cai trị này có lắng nghe lời khuyên thiêng liêng của chúng ta hay không, hay lòng kiêu hãnh của họ sẽ dẫn họ đến sự diệt vong hơn nữa nếu chúng ta quyết định yêu cầu chấm dứt chiến sự."
  hundred_years_war.207.a: "Hãy chấm dứt bạo lực vô nghĩa bằng một sắc lệnh mạnh mẽ!"
  hundred_years_war.207.b: "Chúng ta không thể mạo hiểm can thiệp sâu hơn vào cuộc xung đột này."
-
+ 
  hundred_years_war.208.desc: "[actor.GetName] tìm kiếm những đặc quyền từ chúng ta, với hy vọng giành được quyền tự chủ và ảnh hưởng lớn hơn. Cho dù vì lợi ích chính trị, kinh tế hay quân sự, những yêu cầu này đều thách thức quyền lực của [GetCountry('FRA').GetName]. [target_character1.GetName] đang dẫn đầu nỗ lực đòi nhượng bộ này, trong khi người cai trị của chúng ta, [target_character2.GetName], phải quyết định cách phản ứng. Nếu chúng ta nhượng bộ quá nhiều, liệu họ có thể rơi vào tay [GetCountry('ENG').GetName] không?"
  hundred_years_war.208.a: "Hãy tặng họ một món quà mang tính biểu tượng."
  hundred_years_war.208.b: "Chúng ta phải chấp nhận xu hướng bành trướng của họ."
@@ -122,7 +124,7 @@
  england_wont_request_for_at_least_x_years_tt: "[actor.GetName] sẽ không tiếp cận chúng tôi với lời đề nghị như vậy trong ít nhất #Y 3#! năm"
 
  hundred_years_war.210.title: "Ảnh hưởng của [actor.GetNameWithNoTooltip]"
- hundred_years_war.210.desc: "[actor.GetName] đã chính thức đệ đơn lên chúng tôi, [GetCountry('FRA').GetLongName], yêu cầu được công nhận là một [ShowSubjectTypeName('appanage')]. [target_character1.GetName] tìm cách cai trị [target_character1.GetHerHis] vùng đất với quyền tự chủ lớn hơn trong khi vẫn duy trì [target_character1.GetHerHis] mối liên hệ với các lá cờ của chúng tôi. Việc cấp quy chế như vậy có thể ổn định quan hệ nhưng cũng có thể tạo ra tiền lệ nguy hiểm cho những người khác tìm kiếm điều tương tự."
+ hundred_years_war.210.desc: "[actor.GetName] đã chính thức đệ đơn lên chúng tôi, [GetCountry('FRA').GetLongName], yêu cầu được công nhận là một [ShowSubjectTypeName('appanage')]. [target_character1.GetName] tìm cách cai trị [target_character1.GetHerHis] vùng đất với quyền tự chủ lớn hơn trong khi vẫn duy trì [target_character1.GetHerHis] mối liên hệ với các lá cờ của chúng tôi. Việc cấp quy chế như vậy có thể ổn định quan hệ nhưng cũng có thể tạo ra tiền lệ nguy hiểm cho những người khác tìm kiếm điều tương tự." 
  hundred_years_war.210.a: "Hãy chấp nhận yêu cầu của họ."
  hundred_years_war.210.b: "Chúng tôi xin phép từ chối một cách lịch sự."
  inherit_in_case_of_no_heir_tt: "Nếu [ruler|e] của họ chết mà không có [heir|e] của [dynasty|e] chúng ta, chúng ta sẽ thừa kế [actor.GetName] ngay lập tức"
@@ -168,17 +170,18 @@
  hundred_years_war.216.a: "Chúng tôi hoan nghênh sự thay đổi suy nghĩ của họ."
  hundred_years_war.216.b: "Trong hàng ngũ của chúng ta không có chỗ cho những kẻ ngu xuẩn mưu mô!"
  hundred_years_war.216.b.tt: "Chúng ta sẽ nghiền nát đầu bọn phản bội trên chiến trường!"
-
+ hundred_years_war.216.c: "The war is already over. Their change of heart comes too late."
+ 
  # Tooltips
  hundred_years_war.200.tt.a: "Nếu [GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] từ chối, chúng ta có thể khẳng định yêu sách của mình đối với [GetCountry('AQN').GetNameWithNoTooltip], trao cho chúng ta các Lõi.\n Điều này sẽ đưa chúng ta đến gần hơn với cuộc chiến chống lại [GetCountry('ENG').GetNameWithNoTooltip]!"
  hundred_years_war.200.tt.b: "[SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] có thể khuyến khích [GetCountry('ENG').GetGovernment.GetRuler.GetShortNameWithNoTooltip] thúc đẩy yêu sách của mình đối với [GetCountry('FRA').GetNameWithNoTooltip] thông qua [GetCharacter('eng_isabella_of_france').GetName] chống lại [ShowHeirSelectionName('salic_law')] của chúng ta!"
  hundred_years_war.201.tt.a: "Tòa án [GetCountry('FRA').GetAdjectiveWithNoTooltip] sẽ coi đây là hành vi vi phạm nghĩa vụ chư hầu của Edward III và có thể tiến hành tịch thu [GetCountry('AQN').GetLongName], trao cho họ quyền kiểm soát tất cả các địa điểm [GetCountry('AQN').GetAdjectiveWithNoTooltip]."
  hundred_years_war.201.tt.b: "Quan hệ giữa tòa án [GetCountry('ENG').GetAdjectiveWithNoTooltip] và [GetCountry('FRA').GetAdjectiveWithNoTooltip] sẽ ổn định, ít nhất là hiện tại."
- hundred_years_war.202.tt.a: "Điều này sẽ khiến tình hình ến tranh Trăm năm#! bùng nổ sớm hơn!\nChúng ta sẽ giành được quyền kiểm soát tất cả các địa điểm thuộc sở hữu của [GetCountry('AQN').GetLongName].#W"
+ hundred_years_war.202.tt.a: "Điều này sẽ khiến tình hình #WChiến tranh Trăm năm#! bùng nổ sớm hơn!\nChúng ta sẽ giành được quyền kiểm soát tất cả các địa điểm thuộc sở hữu của [GetCountry('AQN').GetLongName]."
  hundred_years_war.203.tt.a: "[SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] Địa vị quý tộc sẽ được tôn trọng và sẽ không bị xử tử."
  hundred_years_war.203.tt.d: "[SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] sẽ trở thành Lãnh chúa của [GetCountry('ARS').GetLongNameWithNoTooltip], và trở thành chư hầu của [ROOT.GetName]!"
  may_grant_robert_artois_tt: "Chúng ta sẽ giành được quyền kiểm soát các vùng lãnh thổ mà [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] yêu sách ở [GetCountry('ARS').GetLongName] thuộc tỉnh Arras, cùng với tỉnh Amiens.\n Nếu chúng ta chinh phục được một phần Artois, chúng ta có thể trao những vùng lãnh thổ đó cho [SCOPE.sCharacter('fugitive_robert_de_artois').GetShortNameWithNoTooltip] và biến [SCOPE.sCharacter('fugitive_robert_de_artois').GetHimHer] thành chư hầu."
- may_still_trigger_hyw_tt: "Tình hình ến tranh Trăm năm#! vẫn có thể bùng phát.#W"
+ may_still_trigger_hyw_tt: "Tình hình #WChiến tranh Trăm năm#! vẫn có thể bùng phát." 
 
  hundred_years_war.217.title: "Lời kêu gọi nhập ngũ"
  hundred_years_war.217.desc: "Khi ngọn lửa chiến tranh thiêu rụi các cánh đồng ở vùng đất [GetCountry('ENG').GetAdjective] và [GetCountry('FRA').GetAdjective], một sứ giả từ [actor.GetName] đến triều đình chúng ta. Với những lời lẽ được lựa chọn cẩn thận và sự khẩn cấp được che giấu, họ nói về những kẻ thù chung, những chính nghĩa và những mối liên kết cao quý.\n\nĐằng sau những lời lẽ hùng hồn là một yêu cầu rõ ràng. Quả thực, họ tìm kiếm sự hỗ trợ của chúng ta trong cuộc đấu tranh của họ, đề nghị đổi tiền lấy cờ hiệu của chúng ta. Cho dù vì lòng trung thành, cơ hội hay tham vọng, sự lựa chọn giờ đây thuộc về chúng ta."
@@ -213,6 +216,7 @@
  slightly_discourage_existing_subjects_from_defecting_tt: "Lập trường đáng tin cậy của chúng ta là không chấp nhận sự đâm sau lưng [actor.GetAdjective] sẽ phần nào ngăn cản những người hiện tại [subjects|e] rời bỏ chúng ta"
  able_to_defect_via_event_tt: "Chúng ta sẽ có thể đào tẩu qua [event|e] nếu phía bên kia chấp nhận"
  ruler_regent_heir_not_overlord_dynasty_tt: "[heir|e] của chúng tôi VÀ [ruler|e] hoặc [regent|e] của chúng tôi không chia sẻ [dynasty|e] của [overlord|e] của chúng tôi"
+ hyw_defect_not_at_war_outside_hyw_tt: "We are at peace, or fighting only as a co-belligerent in the $hundred_years_war$"
 
  hundred_years_war.240.title: "[target_character.GetNameWithNoTooltip] Đăng quang vào [actor.GetCapital.GetNameWithNoTooltip]"
  hundred_years_war.240.desc: "Các thành viên có ảnh hưởng trong phạm vi [actor.GetAdjective] từ lâu đã không hài lòng với tính chất kỹ thuật của sự liên minh giữa [actor.GetFlavorRank] của họ và chúng ta. Trong khi cả hai bên đều coi sự liên minh này là một sự xúc phạm đến Chúa, họ còn đi xa hơn nữa với việc phong vương bất hợp pháp cho [target_character.GetName] làm [actor.GetGovernment.GetRulerTitle]! Đây là lý do chính đáng để gây chiến, chúng cần phải bị tiêu diệt!"
@@ -225,6 +229,6 @@
  based_on_current_relative_strength_with_our_opponent_in_hyw_tt: "Dựa trên [country_strength|e] giữa chúng ta và đối thủ của chúng ta trong [situation|e]:"
 
 
-
-
-
+ 
+ 
+ 

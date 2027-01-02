@@ -12,6 +12,7 @@
  privilege_events.101.title: "Di chuyển đến [target_province.GetNameWithNoTooltip]"
  privilege_events.101.desc: "Được truyền cảm hứng bởi những đặc quyền do [migration_destination_country.GetLongName] ban tặng, nhiều người định cư từ [scope_german_location.GetProvinceDefinition.GetName] đã bỏ rơi gia đình với hy vọng tạo dựng một cuộc sống tốt đẹp hơn ở [target_province.GetName]. Mặc dù luật pháp của chúng ta cho phép những cuộc di cư như vậy, nhưng nhiều cuộc di cư như thế có thể dẫn đến sự suy giảm dân số."
  privilege_events.101.a: "Chúng ta không thể làm gì được sao?"
+ privilege_events.101.migrants_tt: "About #Y [SCOPE.GetValue('german_migration_total_people')|V0]#! [german_migrating_culture.GetName] people will leave [scope_german_location.GetName] for [target_province.GetName] over the next #Y [SCOPE.GetValue('german_migration_years')|V0]#! years."
  privilege_events.101.tt: "[event|e] này đã được kích hoạt do [german_province.GetName] đáp ứng:\n[ShowTriggerConditionsForScope('privilege_events_100_is_in_bad_shape', SCOPE.sProvince('german_province').GetProvince.MakeScope.Self)]"
 
  privilege_events.110.title: "Một gia đình mới nổi lên trong thế giới sách"

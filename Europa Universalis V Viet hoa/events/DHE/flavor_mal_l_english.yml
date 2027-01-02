@@ -76,7 +76,7 @@
  flavor_mal.12.entry: "$flavor_mal.12.title$"
  flavor_mal.12.desc: "Biên giới của chúng ta thường nguy hiểm, và nhiều thương nhân trên khắp lãnh thổ đã trở thành nạn nhân của nạn cướp bóc và tội phạm bất hợp pháp. Mặc dù đã nỗ lực hết sức, chúng ta vẫn thất bại trong việc thiết lập luật pháp và đưa vùng biên giới gần hơn với triều đình của chúng ta ở [target_location.GetName].\n\nDo đó, nhiều thành viên có ảnh hưởng của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã bày tỏ mối quan ngại của họ và đưa ra ý tưởng về việc ủy quyền một số quyền lực cho họ, đặc biệt là xung quanh biên giới phía bắc và phía nam."
  flavor_mal.12.a: "Tàu Farima-Soura sẽ phục vụ chúng ta một cách tận tâm."
- flavor_mal.12.b: "Chúng ta hãy chuyển sang nghiên cứu về Sankar-Zouma."
+ flavor_mal.12.b: "Chúng ta hãy chuyển sang nghiên cứu về Sankar-Zouma." 
  flavor_mal.12.c: "Hãy trao cho họ những đặc quyền rộng rãi!"
  flavor_mal.12.d: "Chúng ta không thể để quyền lực đó rơi vào tay giới quý tộc!"
 

@@ -1,5 +1,5 @@
 ﻿l_english:
-
+  
   flavor_grm.1.title: "Cái chết của [target_character.GetNameWithNoTooltip]"
   flavor_grm.1.desc: "Một trong những người đàn ông được kính trọng nhất của chúng ta và là người sáng lập [target_country.GetFlavorRank] đã qua đời. Triều đại [target_character.GetHerHis|U] cho đến nay đã đánh dấu đỉnh cao ảnh hưởng của chúng ta trên khắp [ShowRegionName('anatolia_region')], thành công trong việc chinh phục nhiều nước láng giềng. Than ôi, sự ra đi của [target_character.GetHerHis] đã gieo rắc sự bất mãn và các hành động nổi loạn khi thần dân của chúng ta tìm cách hưởng lợi từ sự giàu có của người dân chúng ta."
   flavor_grm.1.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"

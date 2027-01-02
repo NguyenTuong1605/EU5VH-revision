@@ -5,17 +5,17 @@
  flavor_mam.1.a: "Hãy viết một bài thơ tặng Quốc vương!"
  mam_poem_recieved: "Bài thơ tự khen ngợi"
  flavor_mam.1.b: "Hãy ủng hộ các hoạt động lễ hội."
-
+ 
  flavor_mam.2.title: "Quy hoạch đô thị của [ShowLocationNameWithNoTooltip('cairo')]"
  flavor_mam.2.entry: "Quy hoạch đô thị Cairo"
  flavor_mam.2.desc: "Rất nhiều nỗ lực đã được đầu tư vào việc cải thiện và phát triển cơ sở hạ tầng của [ShowLocationName('cairo')]. Điều này sẽ mang lại lợi ích to lớn cho tương lai."
  flavor_mam.2.historical_info: "Sultan Abu Al-Nasr Sayf ad-Din Al-Ashraf Qaitbay được biết đến là người rất quan tâm đến quy hoạch đô thị, đặc biệt là ở [ShowLocationNameWithNoTooltip('cairo')]. Năm 1457, Sultan ra lệnh xây dựng hai nhà tắm công cộng mới và một khu nhà ở cộng đồng lớn ở Quận Bayn al-Qasrayn. Trong thời gian đó, ông quyết định mở rộng con đường bắt nguồn từ đó, con đường chính của Cairo, được gọi là Qasaba. Việc này đã phá bỏ một số công trình cũ, nhưng cuối cùng giao thông trở nên nhanh hơn nhiều và theo các nhà sử học quan trọng, điều này đã mang lại lợi ích rất lớn cho người dân."
  flavor_mam.2.a: "[ROOT.GetCountry.GetReligion.GetGodName] Tuyệt vời!"
  flavor_mam.2.a.entry: "Thượng đế của chúng ta thật vĩ đại!"
-
+ 
  flavor_mam.3.title: "Vua Síp"
  flavor_mam.3.entry: "$flavor_mam.3.title$"
- flavor_mam.3.desc: "Năm 1458, Sultan nhận được một người con trai ngoài giá thú của Vua Síp, người này đã cố gắng giành lấy vương miện của cha mình từ người em gái cùng cha khác mẹ, người đã trở thành hoàng hậu. Sultan đã trao cho anh ta một $mamluk$\n"
+ flavor_mam.3.desc: "Năm 1458, Sultan nhận được một người con trai ngoài giá thú của Vua Síp, người này đã cố gắng giành lấy vương miện của cha mình từ người em gái cùng cha khác mẹ, người đã trở thành hoàng hậu. Sultan đã trao cho anh ta một "áo choàng danh dự" và hứa sẽ đưa anh ta lên làm Vua của Síp. Khi Hoàng hậu dâng một khoản cống nạp lớn cho Cairo, Sultan đã nhượng bộ và công nhận quyền lực của Hoàng hậu đối với Síp. Vì Jaques đã kết bạn với một số $mamluk$ vệ sĩ, họ đã phản đối và tấn công phái đoàn ngoại giao Síp để phản đối.\nChúng ta phải làm gì đây?"
  flavor_mam.3.a: "Hãy cử một phái đoàn ngoại giao đến Síp."
  flavor_mam.3.b: "Những việc mà những kẻ ngoại đạo làm không liên quan gì đến chúng ta."
 
@@ -40,20 +40,20 @@
  flavor_mam.7.entry: "$flavor_mam.7.title$"
  flavor_mam.7.desc: "[GetCountry('CYP').GetLongName] từ chối yêu cầu của chúng tôi và tuyên bố rằng Jaques là con của một gái điếm, và [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng tôi chẳng khác gì một kẻ ngoại đạo bẩn thỉu."
  flavor_mam.7.a: "Đây là lý do chính đáng để tiến hành chiến tranh!"
-
+ 
  flavor_mam.8.title: "[target_artist.GetNameWithNoTooltip]"
  flavor_mam.8.entry: "Ibn Taghribirdi, Biên niên sử Ai Cập"
  flavor_mam.8.desc: "[target_artist.GetName] là một nhà sử học nổi tiếng người Ai Cập, thuộc tầng lớp $mamluk$ thượng lưu của Cairo. Ông học tập dưới sự hướng dẫn của các nhà sử học và học giả hàng đầu như al-Ayni và al-Maqrizi. Ông nổi tiếng nhất với bộ biên niên sử nhiều tập về Ai Cập và $mamluk$ Vương quốc Hồi giáo, được viết theo phong cách biên niên sử với ngày tháng chính xác cho hầu hết các sự kiện. Ông có đặc quyền tiếp cận các Sultan và các tài liệu của họ để tạo ra tác phẩm này.\nChúng ta nên làm thế nào?"
  flavor_mam.8.a: "Hãy ủng hộ anh ấy hết mình!"
  chronicle_of_egypt: "Biên niên sử Ai Cập"
  flavor_mam.8.b: "Hãy từ chối cho anh ta truy cập vào hồ sơ của chúng ta."
-
+ 
  flavor_mam.10.title: "Lửa ở [target_location.GetNameWithNoTooltip]"
  flavor_mam.10.entry: "Hỏa hoạn ở Medina"
  flavor_mam.10.desc: "Năm 1481, một trận hỏa hoạn nghiêm trọng đã thiêu rụi Nhà thờ Hồi giáo của Nhà tiên tri ở [target_location.GetName]. Sultan đã bỏ ra rất nhiều công sức để trùng tu lại nó một cách triệt để cho đến khi nó trở nên huy hoàng trở lại.\n Chúng ta nên làm gì?"
  flavor_mam.10.a: "Chúng ta sẽ khôi phục nó!"
  flavor_mam.10.b: "Đó không phải là việc của chúng tôi..."
-
+ 
  flavor_mam.11.title: "Kẻ thù chung trong Đế chế Ottoman"
  flavor_mam.11.entry: "$flavor_mam.11.title$"
  flavor_mam.11.desc: "Đế quốc Ottoman đã là đối thủ chính của chúng ta từ lâu, và chủ nghĩa bành trướng của họ đã là mối đe dọa đối với nhà nước chúng ta từ rất lâu rồi. Tham vọng bành trướng của họ ở Địa Trung Hải cũng đã khiến họ xung đột với các cường quốc Cơ đốc giáo. Trong lịch sử, $mamluks$ và Vua Ferdinand II của Aragon đã lập một liên minh tạm thời từ năm 1488 đến năm 1491, nhằm chống lại Đế quốc Ottoman, trong đó Tây Ban Nha hứa sẽ cung cấp 50 tàu caravel để chống lại Đế quốc Ottoman."
@@ -64,7 +64,7 @@
  flavor_mam.12.entry: "$flavor_mam.12.title$"
  flavor_mam.12.desc: "Sự bành trướng mạnh mẽ của Đế chế Ottoman ở Địa Trung Hải không chỉ khiến vương quốc Cơ Đốc giáo của chúng ta lo ngại, mà còn khiến $mamluks$ thực sự lo lắng. Trong lịch sử, $mamluks$ và Vua Ferdinand II của Aragon đã lập một liên minh tạm thời từ năm 1488 đến năm 1491, nhằm chống lại người Ottoman, trong đó Tây Ban Nha hứa sẽ cung cấp 50 tàu caravel để chống lại Đế chế Ottoman."
  flavor_mam.12.a: "Ngay cả một quốc gia Hồi giáo cũng có thể là đồng minh..."
-
+ 
  flavor_mam.15.title: "Các cuộc chiến thương mại Bồ Đào Nha-$mamluk$"
  flavor_mam.15.entry: "$flavor_mam.15.title$"
  flavor_mam.15.desc: "Khi các thương nhân Bồ Đào Nha phát hiện ra con đường vòng qua [ShowContinentName('africa')] và vào Ấn Độ, họ bắt đầu chuyển hướng hoạt động thương mại phía đông béo bở vòng qua [ShowContinentNameWithNoTooltip('africa')] thay vì đi lên Biển Đỏ. Khi điều này xảy ra, họ đã xung đột với Vương quốc Hồi giáo $mamluk$ ở Ai Cập. Năm 1505, Sultan $mamluk$ đã ra lệnh cho cuộc viễn chinh đầu tiên chống lại người Bồ Đào Nha. Các hạm đội được xây dựng trên Biển Đỏ và được gửi đến để chiến đấu với người Bồ Đào Nha ở Ấn Độ Dương. Năm 1509, người Bồ Đào Nha cuối cùng đã thành công trong việc tiêu diệt Hạm đội $mamluk$ tại Trận Diu, giành chiến thắng trong cuộc chiến. \n Chúng ta nên làm gì?"
@@ -145,14 +145,6 @@
  flavor_mam.25.desc: "Vài năm qua, quyền lực chính trị của chúng ta đã bị đặt dấu hỏi. Cả [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và $mamluks$ đều tìm cách trục lợi từ sự hỗn loạn mà [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã rơi vào. Tuy nhiên, dưới sự dẫn dắt của [target_character.GetName], chúng ta đã lập lại trật tự trên toàn lãnh thổ, kiềm chế tất cả các phần tử bất hảo trong chính quyền và chấm dứt một kỷ nguyên đầy biến động!"
  flavor_mam.25.a: "Không bao giờ có bất kỳ nghi ngờ nào."
 
- flavor_mam.26.title: "Thành trì của [target_location.GetNameWithNoTooltip]"
- flavor_mam.26.entry: "Thành Citadel của Cairo"
- flavor_mam.26.title_fallback: "Thành trì của [ShowLocationNameWithNoTooltip('cairo')]"
- flavor_mam.26.desc: "Là trung tâm tri thức, khai sáng và giao thương rộng lớn giữa vùng sâu thẳm của [ShowContinentName('africa')] và Địa Trung Hải, [target_location.GetName] là trái tim đang đập của [ROOT.GetCountry.GetFlavorRank] đang phát triển của chúng ta. Thành trì này đã phục vụ nhiều thế hệ của những người cai trị lừng lẫy và uy tín nhất. [ROOT.GetCountry.Custom('GetRulerOrRegentTitle')] hiện tại của chúng ta gần đây đã được trình bày những kế hoạch đầy tham vọng để mở rộng nhiều khía cạnh khác nhau của nó, bao gồm một nhà thờ Hồi giáo-trường học mới, một hội trường tiếp kiến được mở rộng cũng như một trung tâm sản xuất Kiswah."
- flavor_mam.26.a: "Rất tốt."
- flavor_mam.26.b: "Thay vào đó, chúng ta sẽ tiết kiệm hơn."
- unlocked_ablaq_palace_tt: "Chúng tôi đã mở khóa [building|e] này thông qua '$flavor_mam.26.title_fallback$' [event|e]"
-
  flavor_mam.27.title: "Awlād al-Nās"
  flavor_mam.27.entry: "$flavor_mam.27.title$"
  flavor_mam.27.desc: "Trong bối cảnh bất ổn chính trị và trì trệ quân sự, nhiều nhà cải cách trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã đề xuất một thế hệ binh lính mới để thay thế những binh lính già cỗi và kém cỏi $mamluks$ hiện tại. Được gọi là 'Những đứa con của nhân dân', những binh lính tinh nhuệ này sẽ không phải là sản phẩm của chế độ nô lệ hay việc giải phóng nô lệ."
@@ -177,7 +169,7 @@
  based_on_average_mil_cabinet_character_total_abilities_tt: "Dựa trên mức trung bình [mil|e] của [cabinet|e]: của chúng tôi"
 
  flavor_mam.30.title: "Phân khu [ShowRegionNameWithNoTooltip('egypt_region')]"
- flavor_mam.30.entry: "Phân khu khu vực Ai Cập$flavor_mam.30.title$"
+ flavor_mam.30.entry: "Phân khu khu vực Ai Cập"
  flavor_mam.30.desc: "Vùng đất của chúng ta trải dài vượt ra ngoài tầm với của [ShowRegionName('egypt_region')] và [ShowAreaName('levant_area')]. Nhiều người với nguồn gốc, truyền thống và quan điểm khác nhau đã tìm thấy mình dưới ngọn cờ của chúng ta. Để cai trị một vương quốc như vậy một cách đúng đắn, chúng ta phải đảm bảo rằng việc phân chia đất nước được soạn thảo cẩn thận. Để chú trọng đến việc quản lý địa phương, đảm bảo sự thịnh vượng và trật tự, chúng ta phải đầu tư đồng tiền quý giá của mình..."
  flavor_mam.30.a: "Một nỗ lực đáng giá."
  flavor_mam.30.b: "Chúng tôi không quan tâm đến những chuyện phù phiếm như vậy."
@@ -191,14 +183,14 @@
  flavor_mam.31.c: "Chúng ta đừng phá vỡ sự yên bình..."
  extreme_fiscal_reforms_tt: "[locations|e] của chúng ta sẽ thua #R -25%#! của [province|e] [food|e], [ShowNamedValue('prosperity_severe_penalty')|+=2%] [prosperity|e] của họ và [pops|e] của họ sẽ thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
  mild_fiscal_reforms_tt: "[locations|e] của chúng ta sẽ thua #R -20%#! của [province|e] [food|e], [ShowNamedValue('prosperity_mild_penalty')|+=2%] [prosperity|e] của họ và [pops|e] của họ sẽ thua [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
- flavor_mam.31.historical_info: "Trong những năm đầu thế kỷ 15, người ta biết rất ít về những nỗ lực nhằm khôi phục sự ổn định tài chính trên toàn vương quốc. Tuy nhiên, trong một trường hợp, vị ustādār giám sát văn phòng tư nhân (dīwān al-mufrad), trong nỗ lực bổ sung ngân khố hoàng gia, đã được giao nhiệm vụ tiến hành các cuộc thám hiểm tài chính quy mô lớn vào các tỉnh. Trong các cuộc thám hiểm này, thuế được thu một cách cưỡng chế, một quá trình gần giống với việc cướp bóc, mặc dù dưới cái cớ thu hồi các khoản phí chưa thanh toán.$mamluk$"
-
+ flavor_mam.31.historical_info: "Trong những năm đầu thế kỷ 15, người ta biết rất ít về những nỗ lực nhằm khôi phục sự ổn định tài chính trên toàn vương quốc. Tuy nhiên, trong một trường hợp, vị ustādār giám sát văn phòng tư nhân (dīwān al-mufrad), trong nỗ lực bổ sung ngân khố hoàng gia, đã được giao nhiệm vụ tiến hành các cuộc thám hiểm tài chính quy mô lớn vào các tỉnh. Trong các cuộc thám hiểm này, thuế được thu một cách cưỡng chế, một quá trình gần giống với việc cướp bóc, mặc dù dưới cái cớ thu hồi các khoản phí chưa thanh toán."
+ 
  flavor_mam.32.title: "Hoàn thiện Furūsiyya"
  flavor_mam.32.entry: "$flavor_mam.32.title$"
  flavor_mam.32.desc: "[ROOT.GetCountry.GetAdjective] Từ lâu, quốc gia này đã dựa vào học thuyết quân sự độc đáo của mình, Furūsiyya, một tập hợp các thực hành hiệp sĩ bắt nguồn từ cả các nguyên tắc [ShowReligionGroupAdjective('muslim')] và truyền thống chiến binh cổ xưa. Được truyền lại qua nhiều thế kỷ, bộ quy tắc võ thuật này nhấn mạnh kỷ luật, cưỡi ngựa và cận chiến, đóng vai trò là xương sống của lực lượng chúng ta. Tuy nhiên, khi chiến tranh phát triển với các chiến thuật và công nghệ mới từ cả phương Đông và phương Tây, một số người trong giới tinh hoa quân sự của chúng ta cho rằng cần phải tinh chỉnh và thể chế hóa các nguyên tắc này."
  flavor_mam.32.a: "Hãy nỗ lực thể chế hóa Furūsiyya."
  flavor_mam.32.b: "Quân đội của chúng ta hoạt động khá tốt."
-
+ 
  flavor_mam.33.title: "Sự xuất hiện của [target_character.GetNameWithNoTooltip]"
  flavor_mam.33.entry: "Sự xuất hiện của Ibn Khaldun"
  flavor_mam.33.desc: "Nhà học giả và sử gia lỗi lạc [target_character.GetName], người có những tác phẩm và lý thuyết về lịch sử, xã hội học và kinh tế đã nhận được sự hoan nghênh rộng rãi trên khắp [ShowRegionName('maghreb_region')], đã đến [ShowLocationName('cairo')]. Là một trong những bộ óc sáng tạo nhất thời đại chúng ta, [target_character.GetHisHer|U] những hiểu biết sâu sắc có thể phục vụ [ROOT.GetCountry.GetGovernment.GetCourtTitle] chúng ta theo những cách vô cùng quý giá, hướng dẫn chúng ta không chỉ trong việc quản trị mà còn trong việc hiểu các nguyên tắc cơ bản củng cố một quốc gia."
@@ -206,7 +198,7 @@
  flavor_mam.33.a.entry: "Hãy mời anh ấy đến triều đình của chúng ta!"
  flavor_mam.33.b: "Chúng ta không đủ khả năng đầu tư vào các học giả vào thời điểm này."
  flavor_mam.33.historical_info: "Khaldūn là một nhà sử học, triết gia và xã hội học nổi tiếng người Ả Rập, được coi là một trong những người đặt nền móng cho ngành sử học, xã hội học và kinh tế học. Các tác phẩm của ông đã đưa ra những lý thuyết đột phá, sau này được hình thành nên các ngành khoa học xã hội."
-
+ 
  flavor_mam.34.title: "Một bi kịch gia đình"
  flavor_mam.34.entry: "$flavor_mam.34.title$"
  flavor_mam.34.desc: "Học giả nổi tiếng [khaldun.GetName] đã phải chịu một mất mát không thể tưởng tượng nổi. Gia đình [khaldun.GetHisHer|U], những người đã khởi hành từ [GetCountry('TUN').GetName] để đến [khaldun.GetHimHer] đoàn tụ tại [ShowLocationName('cairo')], đã gặp phải một số phận bi thảm khi con tàu của họ bị mắc kẹt trong một cơn bão dữ dội gần [ShowLocationName('alexandria')]. Con tàu đã chìm trước khi kịp đến nơi an toàn, và không tìm thấy người sống sót nào. Tin tức đau lòng này đã khiến [khaldun.GetNameWithNoTooltip] chìm trong đau buồn sâu sắc, và tinh thần từng tràn đầy sức sống của [khaldun.GetHisHer] giờ đây dường như bị che mờ bởi nỗi đau. [ROOT.GetCountry.GetGovernment.GetCourtTitle] cảm nhận được sức nặng của sự mất mát [khaldun.GetHisHer], và nhiều người đang tự hỏi làm thế nào để hỗ trợ tốt nhất cho cố vấn đáng kính của chúng ta trong những thời điểm khó khăn này."
@@ -214,52 +206,54 @@
  flavor_mam.34.a.entry: "Hãy cho phép anh ấy được phép để tang người đã khuất."
  flavor_mam.34.b: "Bi kịch này là chuyện riêng tư, và cuộc sống vẫn phải tiếp diễn."
  flavor_mam.34.historical_info: "Sultan Barqūq có mối quan hệ thân thiết và kính trọng với Khaldūn. Mối quan hệ này đã khiến Barqūq đàm phán với người cai trị Tunis để cho phép gia đình Khaldūn rời Bắc Phi và đến Cairo đoàn tụ với ông. Thật không may, trong chuyến hành trình, con tàu chở gia đình Khaldūn đã bị chìm gần cảng Alexandria, dẫn đến cái chết của tất cả mọi người trên tàu."
-
+ 
  flavor_mam.35.title: "[khaldun.GetNameWithNoTooltip] Yêu cầu tài trợ"
- flavor_mam.35.entry: "Ibn Khaldun yêu cầu tài trợ$khaldun$"
+ flavor_mam.35.entry: "Ibn Khaldun yêu cầu tài trợ"
  flavor_mam.35.desc: "Trước khi đến [ShowRegionName('egypt_region')], [khaldun.GetName] đã dành [khaldun.GetHerselfHimself] để viết $kitab_al_ibar$, một bộ sử đồ sộ ban đầu nhằm ghi chép về người Berber và xã hội của họ. Giờ đây, được truyền cảm hứng từ thời gian [khaldun.GetHisHer] ở [ShowRegionNameWithNoTooltip('egypt_region')], [khaldun.GetNameWithNoTooltip] mong muốn mở rộng [khaldun.GetHisHer] công trình của mình thành một bộ sử toàn cầu. Tuy nhiên, một dự án đầy tham vọng như vậy đòi hỏi nguồn lực đáng kể để hỗ trợ nghiên cứu, tài liệu và trợ lý. [khaldun.GetNameWithNoTooltip] đã tìm đến [target_ruler.GetName], tìm kiếm nguồn tài trợ để hoàn thành kiệt tác này."
  flavor_mam.35.a: "Cung cấp nguồn kinh phí cần thiết."
  flavor_mam.35.b: "Chúng tôi không đủ khả năng tài chính."
-
+ 
  flavor_mam.36.title: "[khaldun.GetNameWithNoTooltip] Kết thúc $kitab_al_ibar$"
- flavor_mam.36.entry: "Ibn Khaldun hoàn thành Kitāb al-ʻIbar$khaldun$$kitab_al_ibar$"
+ flavor_mam.36.entry: "Ibn Khaldun hoàn thành Kitāb al-ʻIbar"
  flavor_mam.36.desc: "Sự đầu tư của chúng tôi vào công trình học thuật của [khaldun.GetName] đã mang lại những thành quả phi thường. Sau nhiều năm cống hiến, [khaldun.GetSheHe] đã hoàn thành $kitab_al_ibar$, một kiệt tác vượt xa mọi mong đợi. Khởi đầu là một cuốn lịch sử về các dân tộc [ShowCultureName('mozabite')], nó đã phát triển thành một cuốn lịch sử toàn cầu, nghiên cứu sự trỗi dậy và suy tàn của các nền văn minh, cũng như những khía cạnh triết học sâu sắc hơn của xã hội loài người. Những lý thuyết sâu sắc của [khaldun.GetHisHer|U] sẽ vang vọng qua nhiều thế hệ và các học giả từ khắp nơi chắc chắn sẽ tìm cách nghiên cứu các tác phẩm của ông."
  flavor_mam.36.a: "Một thành tựu huy hoàng!"
  flavor_mam.36.historical_info: "$kitab_al_ibar$ là một bách khoa toàn thư lịch sử toàn diện, không chỉ khám phá lịch sử thế giới mà còn đi sâu vào nhiều khái niệm khác nhau như sự gắn kết xã hội và động lực tác động của chính trị và tôn giáo lên xã hội. $kitab_al_ibar$ đại diện cho một trong những nỗ lực sớm nhất nhằm nghiên cứu lịch sử và xã hội một cách có hệ thống bằng phương pháp khoa học và phân tích, với những tác động lâu dài đến các lĩnh vực lịch sử, xã hội học và khoa học chính trị."
-
+ variable_ibn_khaldun_work_of_art_tt: "Ibn $khaldun$ has Completed $kitab_al_ibar$"
+ 
  flavor_mam.37.title: "Học sinh giỏi nhất của [khaldun.GetNameWithNoTooltip]"
  flavor_mam.37.entry: "Al-Maqrizi"
  flavor_mam.37.desc: "Quyết định chào đón học giả đáng kính [khaldun.GetName] đến [ShowLocationName('cairo')] đã chứng tỏ là một kết quả tốt đẹp. Công trình đồ sộ của [khaldun.GetHisHer|U] đã truyền cảm hứng cho một thế hệ học giả và nhà sử học, và những lời dạy của [khaldun.GetHisHer] tiếp tục định hình tư tưởng của những người theo học dưới sự hướng dẫn của [khaldun.GetHimHer]. Trong số những học trò triển vọng nhất của [khaldun.GetHisHer] có [target_character.GetName], một nhà sử học xuất sắc với niềm đam mê mãnh liệt đối với quá khứ phong phú của [ShowRegionNameWithNoTooltip('egypt_region')] và thế giới rộng lớn hơn. Giờ đây, anh ấy đã sẵn sàng phục vụ [ROOT.GetCountry.GetName], cống hiến chuyên môn của mình trong việc ghi chép và bảo tồn di sản của chúng ta."
  flavor_mam.37.a: "Một sự bổ sung tuyệt vời cho [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi!"
  flavor_mam.37.a.entry: "Một sự bổ sung tuyệt vời cho sân bóng của chúng ta!"
-
+ 
  flavor_mam.38.title: "[ShowCultureNameWithNoTooltip('bedouin_culture')] Chiến tranh làm gián đoạn thương mại"
  flavor_mam.38.entry: "Chiến tranh giữa các bộ lạc du mục làm gián đoạn thương mại"
  flavor_mam.38.desc: "Các cuộc xung đột và tranh giành liên tục giữa các bộ lạc [ShowCultureName('bedouin_culture')] đã leo thang, gây ra sự gián đoạn nghiêm trọng dọc theo các tuyến đường thương mại của chúng ta. Các thương nhân và đoàn lữ hành thường xuyên bị phục kích, hàng hóa bị cướp bóc, và những con đường thương mại từng đáng tin cậy nay trở nên nguy hiểm. Thiệt hại về thu nhập của chúng ta ngày càng gia tăng, và sự bất ổn đe dọa ảnh hưởng của chúng ta đối với các mạng lưới thương mại quan trọng."
  flavor_mam.38.a: "Cấp kinh phí cho chính quyền địa phương để trấn áp chúng."
  flavor_mam.38.a.tt: "[ShowCultureNameWithNoTooltip('bedouin_culture')] [pops|e] trong mọi tài sản [location|e] sẽ mất [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
  flavor_mam.38.b: "Chúng ta không nên can thiệp vào công việc nội bộ của bộ lạc họ."
-
+ 
  flavor_mam.39.title: "Di dời các bộ lạc [ShowCultureNameWithNoTooltip('bedouin_culture')]"
  flavor_mam.39.entry: "Di dời người Bedouin"
  flavor_mam.39.desc: "Để giải quyết các xung đột dai dẳng giữa các bộ lạc [ShowCultureName('bedouin_culture')] làm gián đoạn thương mại và hòa bình ở [ROOT.GetCountry.GetFlavorRank] của chúng ta, một số cố vấn đã đề xuất di dời một số bộ lạc đến [ShowAreaName('upper_egypt_area')]. Việc tách họ khỏi các nhóm đối thủ hy vọng sẽ làm giảm nguy cơ xung đột nội bộ và duy trì sự ổn định trong [ROOT.GetCountry.GetFlavorRank]. Nếu thành công, chính sách này có thể ngăn chặn các cuộc xung đột bộ lạc tiếp theo và bảo vệ các tuyến đường thương mại của chúng ta, mặc dù có một số rủi ro đối với lòng trung thành của [ShowCultureNameWithNoTooltip('bedouin_culture')]."
  flavor_mam.39.a: "Di chuyển chúng đến [ShowAreaNameWithNoTooltip('upper_egypt_area')]."
  flavor_mam.39.b: "Duy trì hiện trạng."
  flavor_mam.39.historical_info: "Vương quốc Mamluk thường xuyên di dời các bộ lạc Bedouin để duy trì quyền kiểm soát và ổn định. Bằng cách di dời các bộ lạc, người Mamluk nhằm mục đích ngăn chặn họ trở thành nguồn gốc của các cuộc nổi dậy, và để ngăn ngừa các cuộc xung đột giữa các bộ lạc thường ảnh hưởng tiêu cực đến thương mại và sự ổn định nội bộ."
-
+ variable_mam_relocate_bedouins_tt: "The [ShowCultureName('bedouin_culture')] Tribes are Being Relocated"
+ 
  flavor_mam.40.title: "Niềm tự hào của [ShowLocationNameWithNoTooltip('alexandria')]"
  flavor_mam.40.entry: "Niềm tự hào của Alexandria"
  flavor_mam.40.desc: "Ngọn hải đăng [ShowBuildingTypeName('lighthouse_of_alexandria')] hùng vĩ từng là một trong những kỳ quan của thế giới cổ đại. Nó là ngọn hải đăng dẫn đường cho tàu thuyền vào cảng an toàn và là biểu tượng cho tầm ảnh hưởng và sự giàu có của [ShowLocationName('alexandria')], hình dáng cao vút của nó đã thống trị bờ biển Địa Trung Hải trong nhiều thế kỷ. Thật không may, niềm tự hào này của [ShowLocationNameWithNoTooltip('alexandria')] đã bị phá hủy bởi một trận động đất vào năm 1323, và không ai sẵn lòng đầu tư vào việc xây dựng lại nó. Gần đây, nhiều người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã đề xuất khôi phục ngọn hải đăng, không chỉ tăng cường an toàn cho cảng của [ShowLocationNameWithNoTooltip('alexandria')] mà còn thể hiện cam kết của chúng ta đối với sự hồi sinh của thành phố như một trung tâm thương mại và văn hóa quan trọng ở Địa Trung Hải."
  flavor_mam.40.a: "Chúng ta sẽ khôi phục lại vinh quang xưa của nó!"
  flavor_mam.40.b: "Ngọn hải đăng thuộc về lịch sử."
-
+ 
  flavor_mam.41.title: "[ShowBuildingTypeNameWithNoTooltip('al_azhar_madrasa')]"
  flavor_mam.41.entry: "Trường Madrasa Al Azhar"
  flavor_mam.41.desc: "[ShowBuildingTypeName('al_azhar_madrasa')] từ lâu đã là trung tâm tri thức và uy tín ở [ShowRegionName('egypt_region')]. Từng là nơi lưu giữ vô số sách vở và học giả, nơi đây đã phải chịu tổn thất nặng nề trong quá trình chuyển đổi từ [ShowRegionNameWithNoTooltip('egypt_region')] sang [ShowReligionName('sunni')] [ShowReligionGroupName('muslim')] dưới thời Saladin, người, trong nỗ lực định hình lại bối cảnh tôn giáo, đã ra lệnh phá hủy hàng nghìn [ShowReligionAdjective('shia')] văn bản. Kể từ đó, trường madrasa đã phải vật lộn để khôi phục lại vị thế trước đây của mình.\n\nViệc khôi phục [ShowBuildingTypeNameWithNoTooltip('al_azhar_madrasa')] về vinh quang trước đây sẽ đòi hỏi một khoản tài trợ đáng kể, nhưng làm như vậy có thể hồi sinh việc học tập và nghiên cứu ở [ROOT.GetCountry.GetFlavorRank] của chúng ta, thậm chí có thể khơi dậy một [ShowReligionGroupAdjectiveWithNoTooltip('muslim')] Thời đại Hoàng kim mới."
  flavor_mam.41.a: "Hãy tài trợ cho việc trùng tu nó."
  flavor_mam.41.b: "Vinh quang trong quá khứ của nó sẽ chỉ còn là ký ức."
  flavor_mam.41.historical_info: "Triều đại Mamluk đã nỗ lực đáng kể trong việc khôi phục uy tín và vinh quang của Al Azhar. Nơi đây đã trải qua một cuộc cải tạo lớn với việc xây dựng một trường cao đẳng mới bên ngoài nhà thờ Hồi giáo, mở rộng ký túc xá cho sinh viên và nhận được nguồn tài chính đáng kể để hỗ trợ tiền lương và học bổng."
-
+ 
  flavor_mam.42.title: "Chinh phục [ShowProvinceDefinitionNameWithNoTooltip('cyprus_province')]"
  flavor_mam.42.entry: "Cuộc chinh phục Síp"
  flavor_mam.42.desc: "Kể từ khi bị quân Thập tự chinh chiếm đóng trong Cuộc Thập tự chinh thứ ba, [ShowProvinceDefinitionName('cyprus_province')] đã đóng vai trò là căn cứ cho các cuộc đột kích và xung đột nhằm vào [ShowAreaName('levant_area')] và [ShowRegionName('egypt_region')]. Hòn đảo này, nằm ở vị trí chiến lược trên Địa Trung Hải, từ lâu đã là cái gai trong mắt chúng ta, thúc đẩy tham vọng của quân Thập tự chinh và làm gián đoạn ảnh hưởng khu vực của chúng ta. Sau nhiều thế kỷ đấu tranh, [ShowProvinceDefinitionNameWithNoTooltip('cyprus_province')] cuối cùng đã nằm dưới sự kiểm soát của [ROOT.GetCountry.GetAdjective]."
@@ -267,7 +261,7 @@
  flavor_mam.42.a.tt: "[GetCountry('CYP').GetName] sẽ được thành lập như là [ShowSubjectTypeName('vassal')] của chúng tôi tại [ShowProvinceDefinitionName('cyprus_province')]. Chúng tôi sẽ chuyển giao quyền sở hữu của [ShowProvinceDefinitionNameWithNoTooltip('cyprus_province')] và [cores|e] của chúng tôi ở đó cho họ."
  flavor_mam.42.b: "Hòn đảo này thuộc về chúng ta!"
  flavor_mam.42.historical_info: "Năm 1426, quân Mamluk phát động một chiến dịch quyết định chống lại Síp, đỉnh điểm là trận chiến Khirokitia. Chiến thắng này đánh dấu một bước ngoặt trong cuộc xung đột kéo dài giữa quân Mamluk và Vương quốc Síp. Quân Mamluk bắt giữ vua Janus của Síp, buộc Síp phải chấp nhận trở thành chư hầu của Vương quốc Hồi giáo Mamluk."
-
+ 
  flavor_mam.43.title: "Diệt trừ những người ngoại đạo vùng Levant"
  flavor_mam.43.entry: "$flavor_mam.43.title$"
  flavor_mam.43.desc: "[ShowAreaName('levant_area')] từ lâu đã là vùng đất có sự đa dạng tôn giáo rất lớn. Mặc dù [ROOT.GetCountry.GetGovernment.GetEstateName('dhimmi_estate')] bảo vệ các cộng đồng này, nhưng đang có mối lo ngại ngày càng tăng rằng một số tín đồ [ShowReligionGroupAdjective('christian')] có thể đang duy trì mối liên hệ bí mật với các thế lực [ShowReligionGroupAdjectiveWithNoTooltip('christian')] ở nước ngoài. Trong lịch sử, các cộng đồng này thường đứng về phía kẻ thù của chúng ta trong thời chiến. Một số cố vấn đề xuất nên có cách tiếp cận cứng rắn hơn để củng cố lòng trung thành trong khu vực, có thể bằng cách khuyến khích việc cải đạo của các nhóm thiểu số này. Mặc dù điều này có thể thúc đẩy sự đoàn kết, nhưng nó cũng có thể gây ra sự phản kháng và bất ổn."
@@ -277,7 +271,7 @@
  flavor_mam.43.b.tt: "#Y 10%#! không phải [ShowReligionAdjective('sunni')] [pops|e] trong [ShowAreaName('levant_area')] sẽ được chuyển đổi thành [ShowReligionNameWithNoTooltip('sunni')]"
  flavor_mam.43.c: "Hãy để mọi việc như hiện trạng."
  flavor_mam.43.historical_info: "Tại Syria, triều đại Mamluk đã tiến hành các hành động đàn áp nhằm vào các nhóm thiểu số tôn giáo, chủ yếu là Kitô giáo Chính thống và Maronite, vì họ bị nghi ngờ có liên hệ với các nước châu Âu và quân Thập tự chinh. Nhiều Kitô hữu đã bị di dời khỏi các khu vực ven biển để họ không dễ dàng tiếp cận với các Kitô hữu bên ngoài Vương quốc Hồi giáo."
-
+ 
  flavor_mam.44.title: "Xử lý cộng đồng [ShowCultureNameWithNoTooltip('coptic_culture')]"
  flavor_mam.44.entry: "Cải đạo người Copt"
  flavor_mam.44.desc: "[ShowRegionName('egypt_region')] có một cộng đồng [ShowCultureName('coptic_culture')] [ShowReligionAdjective('miaphysite')] dân cư đáng kể, một cộng đồng có nguồn gốc và truyền thống sâu xa kéo dài hàng thế kỷ. Mặc dù nhiều người trong số họ vẫn trung thành và đóng góp vào nền kinh tế, một số người cho rằng việc khuyến khích cải đạo sẽ giúp củng cố sự đoàn kết trong lòng [ROOT.GetCountry.GetFlavorRank] chúng ta. Chúng ta phải cân nhắc kỹ lưỡng xem nên thúc đẩy sự phù hợp về tôn giáo hay duy trì hệ thống khoan dung được bảo vệ hiện tại."
@@ -285,31 +279,32 @@
  flavor_mam.44.a.tt: "#Y 20%#! của [ShowReligionAdjective('miaphysite')] [pops|e] trong [ShowAreaName('lower_egypt_area')] sẽ được chuyển đổi thành [ShowReligionName('sunni')]"
  flavor_mam.44.b: "Giữ nguyên tình hình hiện tại."
  flavor_mam.44.historical_info: "Trong thời kỳ cai trị của Mamluk ở Ai Cập, việc người Cơ Đốc giáo Coptic cải đạo sang Hồi giáo đã tăng tốc đáng kể, do cả áp lực xã hội và động lực kinh tế. Thế kỷ 14 chứng kiến một làn sóng đàn áp đặc biệt dữ dội đối với cộng đồng Cơ Đốc giáo Coptic, với những hạn chế về việc xây dựng nhà thờ, giới hạn việc làm và bạo lực lẻ tẻ. Giai đoạn áp lực gia tăng này đã dẫn đến sự gia tăng đáng kể số người cải đạo, và đến cuối thời kỳ cai trị của Mamluk, tỷ lệ người Hồi giáo so với người Cơ Đốc giáo Coptic ở Ai Cập đã chuyển sang khoảng 10:1."
-
+ 
  flavor_mam.45.title: "Lũ lụt sông Nile"
  flavor_mam.45.desc: "Những trận lũ lụt gần đây đã tàn phá sông Nile, gây thiệt hại nghiêm trọng ở nhiều tỉnh thành. Nước lũ cuốn trôi các cánh đồng, làng mạc và cơ sở hạ tầng, khiến vô số nhà cửa và sinh kế bị phá hủy. Nếu chúng ta không can thiệp bằng viện trợ và nguồn lực, thiệt hại sẽ chỉ càng trầm trọng hơn, có thể dẫn đến nạn đói và mất mát về người."
  flavor_mam.45.a: "Huy động nguồn lực để hỗ trợ những người bị ảnh hưởng bởi lũ lụt."
  flavor_mam.45.b: "Người dân phải tự lo liệu cho bản thân."
-
+ 
  flavor_mam.46.title: "Bổ nhiệm Muḥtasib"
  flavor_mam.46.entry: "$flavor_mam.46.title$"
  flavor_mam.46.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng tôi đã bày tỏ lo ngại về tính liêm chính trong thương mại tại các chợ của chúng tôi, phàn nàn rằng các thương nhân không trung thực thường xuyên thao túng cân đo để lừa gạt khách hàng. Tình trạng tham nhũng này đe dọa sự thịnh vượng và uy tín của ngành thương mại của chúng tôi, và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')] đang thúc giục chúng tôi thiết lập một hệ thống các quan chức chịu trách nhiệm đảm bảo các giao dịch trung thực tại chợ."
  flavor_mam.46.a: "Đầu tư vào việc thành lập văn phòng như vậy."
  flavor_mam.46.b: "Hãy bác bỏ những lời phàn nàn của họ."
+ flavor_mam.46.c: "Fold the #italic muḥtasib#! into our existing inspectorate."
  flavor_mam.46.historical_info: "Ở Ai Cập thời Mamluk, Muḥtasib là những quan chức được bổ nhiệm để giám sát tính trung thực của thị trường và đảm bảo các hoạt động thương mại công bằng. Họ theo dõi các thương nhân và trừng phạt những kẻ gian lận trong việc cân đo hàng hóa, thường đánh roi công khai để răn đe. Các Muḥtasib cũng sử dụng các cẩm nang chi tiết về các thủ đoạn phổ biến của thương nhân, giúp tăng cường khả năng phát hiện và ngăn chặn gian lận."
-
+ 
  flavor_mam.47.title: "[ShowAdvanceNameWithNoTooltip('royal_mamluks')]"
  flavor_mam.47.entry: "Mamluk Hoàng gia"
  flavor_mam.47.desc: "Nhằm bảo vệ [ROOT.GetCountry.GetGovernment.GetRulerTitle] và đảm bảo an ninh cho [ROOT.GetCountry.GetFlavorRank], chúng tôi đã thành lập một đội đặc nhiệm tinh nhuệ được gọi là [ShowAdvanceName('royal_mamluks')]. Được tuyển chọn từ những chiến binh ưu tú nhất của chúng tôi, những người lính này trải qua quá trình huấn luyện nghiêm ngặt và được trang bị những vũ khí tốt nhất, trở thành biểu tượng của lòng trung thành, kỷ luật và kỹ năng vô song."
  flavor_mam.47.a: "Niềm tự hào của quân đội chúng ta!"
-
+ 
  flavor_mam.48.title: "[ShowInstitutionNameWithNoTooltip('printing_press')] trong [ShowLocationNameWithNoTooltip('cairo')]"
  flavor_mam.48.entry: "Máy in"
  flavor_mam.48.desc: "Một máy in [ShowReligionAdjective('judaism')], [target_character.GetName], vừa mới đến [ShowLocationName('cairo')] từ [ShowRegionName('italy_region')], mang theo có lẽ là chiếc [ShowInstitutionName('printing_press')] đầu tiên từng thấy ở vùng đất của chúng ta. Công nghệ mang tính cách mạng này, đang lan rộng nhanh chóng khắp [ShowContinentName('europe')], cho phép sản xuất sách hàng loạt, giúp kiến thức dễ tiếp cận hơn bao giờ hết. Với thiết bị này, chúng ta có thể thúc đẩy việc biết chữ, khuyến khích sự lan truyền ý tưởng và có lẽ sẽ giành được lợi thế trong các vấn đề học thuật và hành chính. Mặc dù là công nghệ nước ngoài, nhưng đầu tư vào nó có thể mang lại lợi ích cho [ROOT.GetCountry.GetFlavorRank] về lâu dài."
  flavor_mam.48.a: "Hãy chào đón anh ấy và tìm hiểu về công nghệ này."
  flavor_mam.48.b: "Hãy mua nó từ anh ấy và nghiên cứu kỹ lưỡng."
  flavor_mam.48.c: "Chúng tôi không quan tâm."
-
+ 
  flavor_mam.49.title: "Người châu Âu đi vòng quanh thế giới [ShowContinentNameWithNoTooltip('africa')]"
  flavor_mam.49.entry: "Người châu Âu đi vòng quanh châu Phi"
  flavor_mam.49.desc: "Tin khủng khiếp đã đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta. Các nhà thám hiểm từ [ShowContinentName('europe')] đã phát hiện ra một tuyến đường biển vòng quanh [ShowContinentName('africa')], cho phép họ tiếp cận trực tiếp với sự giàu có của $india$ và bỏ qua các tuyến đường thương mại quan trọng của chúng ta. Người dân của chúng ta vô cùng lo lắng, sợ rằng thị trường của chúng ta sẽ sụp đổ khi các thương nhân phương Tây tràn ngập thị trường buôn bán gia vị với giá thấp hơn."
@@ -318,7 +313,7 @@
  flavor_mam.49.b: "Hãy công bố các sứ mệnh thám hiểm của riêng chúng ta."
  flavor_mam.49.b.tt: "Mở khóa thêm các sự kiện liên quan đến [exploration|e]"
  flavor_mam.49.historical_info: "Bằng cách bỏ qua các tuyến đường bộ và đường biển Đỏ truyền thống do Mamluk kiểm soát, các thương nhân châu Âu, đặc biệt là người Bồ Đào Nha, đã có thể tiếp cận trực tiếp thị trường gia vị béo bở của châu Á. Điều này làm giảm vai trò trung gian của Mamluk trong buôn bán gia vị, làm suy yếu nền kinh tế của họ và làm giảm ảnh hưởng của họ đối với thương mại Đông-Tây."
-
+ 
  flavor_mam.50.title: "Nhu cầu về vật tư đóng tàu ngày càng tăng."
  flavor_mam.50.entry: "$flavor_mam.50.title$"
  flavor_mam.50.desc: "Sau thông báo của chúng tôi về các nhiệm vụ thám hiểm mới, thị trường trên khắp [ROOT.GetCountry.GetFlavorRank] đã chứng kiến sự tăng vọt về nhu cầu vật liệu đóng tàu. Các thương gia và thợ thủ công đang háo hức cung cấp vật liệu để hỗ trợ việc xây dựng một hạm đội có khả năng đến những vùng đất xa xôi và bảo vệ lợi ích thương mại của chúng ta."
@@ -326,13 +321,14 @@
  flavor_mam.50.a.entry: "$common_string_brilliant$"
  flavor_mam.50.b: "Cấp trợ cấp cho các nhà đóng tàu và thương nhân."
  flavor_mam.50.b.tt: "Mỗi địa điểm thuộc sở hữu có [ShowBuildingTypeName('naval_supplies_workshop')] sẽ nhận được [ShowNamedValue('prosperity_severe_bonus')|+=2%] [prosperity|e]"
-
+ variable_mam_enable_exploration_events_tt: "Demand for Ship Supplies is Rising"
+ 
  flavor_mam.51.title: "Che khuất [GetCountry('POR').GetNameWithNoTooltip]"
  flavor_mam.51.entry: "Vượt mặt Bồ Đào Nha"
  flavor_mam.51.desc: "Sau nhiều năm cạnh tranh và căng thẳng, cuối cùng chúng ta đã vượt qua [GetCountry('POR').GetAdjective] về sức mạnh hải quân. Hạm đội của chúng ta giờ đây là một lực lượng hùng mạnh có thể sánh ngang với sự thống trị của châu Âu trong khu vực, điều này giúp các thương nhân của chúng ta yên tâm rằng chúng ta có khả năng bảo vệ các tuyến đường thương mại [ShowAreaName('red_sea_area')]. Thành tựu quân sự này tăng cường đáng kể an ninh hải quân của chúng ta và cho phép chúng ta hướng tới việc mở rộng phạm vi hoạt động và giành lại quyền kiểm soát các tuyến đường buôn bán gia vị béo bở."
  flavor_mam.51.a: "Hãy ăn mừng ưu thế hải quân của chúng ta!"
  flavor_mam.51.historical_info: "Cuộc đối đầu hải quân giữa Mamluk và Bồ Đào Nha bắt đầu vào đầu thế kỷ 16 khi người Bồ Đào Nha bỏ qua các tuyến đường thương mại do Mamluk kiểm soát bằng cách đi vòng qua châu Phi. Căng thẳng leo thang khi người Bồ Đào Nha thiết lập các căn cứ ở Ấn Độ Dương, và Mamluk, liên minh với Đế quốc Ottoman, tìm cách chống lại ảnh hưởng của Bồ Đào Nha bằng cách tăng cường hạm đội của riêng mình."
-
+ 
  flavor_mam.52.title: "[target_character.GetNameWithNoTooltip]"
  flavor_mam.52.entry: "Amir Husain Al-Kurdi"
  flavor_mam.52.desc: "[target_character.GetName] là một đô đốc tài giỏi với kinh nghiệm dày dặn trong các trận hải chiến chống lại lực lượng châu Âu tại [ShowAreaName('gujarat_area')]. Nổi tiếng với chuyên môn về điều khiển tàu và chiến lược hải quân, [target_character.GetLastNameWithNoTooltip] đã mài giũa kỹ năng của mình trong những trận đánh khốc liệt, bảo vệ các cường quốc địa phương khỏi sự xâm lược của nước ngoài. Khi chúng ta tìm cách mở rộng năng lực hải quân và chống lại ảnh hưởng của châu Âu tại [ShowContinentName('indian_ocean_continent')], kinh nghiệm và khả năng lãnh đạo của ông ấy chắc chắn sẽ củng cố hạm đội của chúng ta."
@@ -341,13 +337,13 @@
  flavor_mam.52.b: "Anh ấy sẽ phục vụ [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta thật tốt."
  flavor_mam.52.b.entry: "Ông ấy sẽ phục vụ triều đình chúng ta rất tốt."
  flavor_mam.52.c: "Hãy tận dụng chuyên môn của ông ấy để hướng dẫn hải quân của chúng ta."
-
+ 
  flavor_mam.53.title: "Hạm đội [ShowAreaNameWithNoTooltip('red_sea_area')]"
  flavor_mam.53.entry: "Hạm đội Biển Đỏ"
  flavor_mam.53.desc: "Chiến tranh hải quân từ lâu đã bị xem nhẹ so với thế mạnh trên bộ của chúng ta, nhưng mối đe dọa sắp xảy ra từ việc người châu Âu tiến vào $india$ và [ShowAreaName('red_sea_area')] đòi hỏi sự chú ý của chúng ta. Gần đây, nhiều báo cáo cho thấy các cường quốc châu Âu có thể tìm cách xâm phạm vùng biển của chúng ta. Để đối phó, chúng ta đã cho đóng một hạm đội mới, hiện đang được xây dựng tại cảng [target_location.GetName]. Tất cả những gì còn lại là [ROOT.GetCountry.GetGovernment.GetRulerTitle] đưa ra quyết định cuối cùng về loại tàu sẽ được đóng."
  flavor_mam.53.a: "Chúng ta cần một lực lượng chiến đấu thiện chiến."
  flavor_mam.53.b: "Ưu tiên vận chuyển quân đội của chúng ta."
-
+ 
  flavor_mam.54.title: "Sự trỗi dậy của [scope_barquq.GetLastNameWithNoTooltip]"
  flavor_mam.54.entry: "Sự trỗi dậy của Barquq"
  flavor_mam.54.desc: "Nhiều năm bất ổn và sự cai trị kém hiệu quả của [target_ruler.GetName] đã khiến [ROOT.GetCountry.GetFlavorRank] rơi vào tình trạng hỗn loạn. Nhiều người thất vọng với chế độ hiện tại đang tìm kiếm một nhà lãnh đạo có khả năng khôi phục ổn định và gần đây đã tập hợp lại ủng hộ một người đàn ông tên là [scope_barquq.GetName]. Hiện đang có tin đồn rằng [scope_barquq.GetNameWithNoTooltip] đang lên kế hoạch lật đổ [ROOT.GetCountry.GetGovernment.GetRulerTitle] và lên ngôi."
@@ -358,7 +354,7 @@
  flavor_mam.54.b.entry: "Người cầm quyền là người cầm quyền hợp pháp!"
  flavor_mam.54.b.tt: "Tất cả $slaves$ [pops|e] trong [ShowRegionName('egypt_region')] sẽ thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] và tham gia [barquq_support.GetName]"
  flavor_mam.54.historical_info: "Barqūq là một nô lệ người Circassian, người đã vươn lên nắm quyền trong bối cảnh bất ổn chính trị cuối thế kỷ 14. Năm 1382, ông đã lợi dụng sự suy yếu của vị Sultan trẻ tuổi Aṣ-Ṣāliḥ và tập hợp nhiều phe phái quyền lực hoạt động phía sau ngai vàng để ủng hộ tham vọng nắm quyền của mình. Cuối cùng, Barqūq đã phế truất vị Sultan trẻ tuổi, đánh dấu sự kết thúc của triều đại Bahri Mamluk và bắt đầu thời kỳ Burji."
-
+ 
  flavor_mam.55.title: "Cải cách Hải quân của [target_character.GetLastNameWithNoTooltip]"
  flavor_mam.55.entry: "Cuộc cải cách hải quân vĩ đại"
  flavor_mam.55.desc: "Khi người châu Âu tiếp tục thống trị biển cả và đe dọa thương mại cũng như chủ quyền của chúng ta, nhu cầu đầu tư lớn vào hải quân là điều hiển nhiên. [target_character.GetName], một chiến lược gia hải quân có ảnh hưởng, đã đề xuất một cuộc cải cách táo bạo để giành lại sức mạnh trên biển của chúng ta. Ông lập luận rằng việc phụ thuộc vào nhập khẩu tàu thuyền từ châu Âu chỉ khiến chúng ta dễ bị tổn thương trước các thiết kế và hạn chế của nước ngoài. Thay vào đó, ông đề xuất đầu tư đáng kể vào các xưởng đóng tàu trong nước, ủng hộ việc đóng các tàu dựa trên các mẫu mã mới nhất của châu Âu, nhưng được chế tạo bởi các nhà đóng tàu địa phương và được điều chỉnh cho phù hợp với nhu cầu của chúng ta."
@@ -366,7 +362,7 @@
  flavor_mam.55.b: "Chỉ nên áp dụng một vài ý tưởng của ông ấy."
  flavor_mam.55.c: "Chúng ta không cần thiết phải thực hiện những cải cách tốn kém vào thời điểm này."
  flavor_mam.55.historical_info: "Cuộc cải cách hải quân vĩ đại dưới thời Alā ad-Dīn đã nâng tầm hạm đội Mamluk lên ngang tầm với các hạm đội châu Âu. Cuộc cải cách này đã chứng tỏ tầm quan trọng trong các trận chiến như trận Chaul năm 1508, nơi người Mamluk đánh bại người Bồ Đào Nha, những người được coi là siêu cường hải quân thống trị thời bấy giờ."
-
+ 
  flavor_mam.56.title: "Hệ thống tỉnh Niyābat"
  flavor_mam.56.entry: "$flavor_mam.56.title$"
  flavor_mam.56.desc: "Do các cuộc chiến tranh bộ lạc liên mieu giữa các bộ lạc [ShowCultureName('bedouin_culture')], một loạt các cải cách hành chính đã được đề xuất, chia đất nước thành nhiều #italic Niyābat#!, các tỉnh với hình thức quản trị tập trung hơn. Cấu trúc này sẽ cho phép chúng ta quản lý hiệu quả hơn các vấn đề của lãnh thổ, đảm bảo rằng mỗi khu vực được quản lý với sự giám sát chặt chẽ hơn. Nó cũng sẽ cho phép giám sát sát sao hơn các bộ lạc [ShowCultureNameWithNoTooltip('bedouin_culture')], những xung đột nội bộ của họ thường lan sang các khu vực thịnh vượng hơn của chúng ta."
@@ -374,13 +370,13 @@
  flavor_mam.56.a.tt: "Tất cả [ShowCultureName('bedouin_culture')] [pops|e] đều thua [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
  flavor_mam.56.b: "Hiện tại, chúng ta cần tập trung vào những ưu tiên khác."
  flavor_mam.56.historical_info: "Trước tình trạng bất ổn kéo dài do xung đột nội bộ giữa các bộ lạc Bedouin, Sultan Barqūq đã cải tiến hệ thống hành chính Ai Cập bằng cách chia khu vực thành ba #italic Niyābat#!, các tỉnh, cho phép chính quyền Mamluk kiểm soát người Bedouin tốt hơn."
-
+ 
  flavor_mam.57.title: "[ShowCultureNameWithNoTooltip('bedouin_culture')] Chiến tranh bộ lạc"
  flavor_mam.57.entry: "Các cuộc chiến tranh bộ lạc Bedouin tại địa điểm"
  flavor_mam.57.desc: "Cuộc xung đột bộ lạc đang diễn ra giữa các bộ lạc [ShowCultureName('bedouin_culture')] một lần nữa đã lan ra khỏi sa mạc và vào các vùng lãnh thổ thịnh vượng hơn của chúng ta. Lần này, các cuộc xung đột của họ đã đến gần [target_location.GetName], và người dân địa phương lo sợ rằng điều này có thể gây thiệt hại đáng kể về tài sản và cướp đi sinh mạng của những công dân vô tội bị mắc kẹt trong làn đạn nếu chúng ta không can thiệp."
  flavor_mam.57.a: "Hãy bỏ qua sự việc đó."
  flavor_mam.57.b: "Hãy tiêu diệt chúng trước khi chúng gây ra bất kỳ thiệt hại nào."
-
+ 
  flavor_mam.58.title: "[target_character.GetNameWithNoTooltip]"
  flavor_mam.58.entry: "Al-Damiri, nhà tự nhiên học Hồi giáo"
  flavor_mam.58.desc: "[target_character.GetName] được biết đến rộng rãi ở [ShowLocationName('cairo')] nhờ công trình bách khoa toàn thư về thế giới tự nhiên. Những hiểu biết sâu sắc của ông về động vật học và kiến thức uyên thâm về luật Hồi giáo đã mang lại cho ông sự kính trọng to lớn với tư cách là một nhà thần học và nhà tự nhiên học. Ông đã thu hút sự chú ý của các cố vấn của chúng tôi, những người hiện đang khuyên [ROOT.GetCountry.GetGovernment.GetRulerTitle] nên mời ông một vị trí tại [ROOT.GetCountry.GetGovernment.GetCourtTitle], vì chuyên môn hiếm có của ông về thế giới tự nhiên có thể mang lại lợi ích cho sự hiểu biết khoa học và giáo dục của chúng ta."
@@ -388,7 +384,7 @@
  flavor_mam.58.a.entry: "Hãy dẫn hắn đến tòa án của chúng ta!"
  flavor_mam.58.b: "Chúng ta không đủ khả năng mua các tác phẩm của ông ấy."
  flavor_mam.58.historical_info: "Kamāl al-Damīrī là một học giả, luật gia và nhà thần học nổi tiếng của triều đại Mamluk, được biết đến nhiều nhất với tác phẩm động vật học toàn diện #italic Ḥayāt al-ḥayawān#!, đã biên soạn một cách có hệ thống kiến thức về động vật và thế giới tự nhiên. Tác phẩm của ông có ý nghĩa quan trọng nhờ những mô tả chi tiết, phân loại và sự tích hợp kiến thức động vật học với luật học và tục ngữ Hồi giáo."
-
+ 
  flavor_mam.59.title: "[target_character.GetNameWithNoTooltip]"
  flavor_mam.59.entry: "Ibn Iyās, nhà sử học Ai Cập"
  flavor_mam.59.desc: "Một nhà sử học và nhà thơ tài năng, [target_character.GetName] đã nổi tiếng nhờ những ghi chép chi tiết về lịch sử, phong tục và các sự kiện gần đây của [ShowRegionName('egypt_region')]. Tác phẩm quan trọng nhất của ông, #italic Badā'i al-Zuhūr fī Waqā'i al-Duhūr#!, là một cuốn lịch sử toàn diện về [ShowRegionNameWithNoTooltip('egypt_region')] trải dài hơn 3000 trang, ghi lại cả sự huy hoàng và những cuộc đấu tranh của đất nước chúng ta. Đất nước [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta sẽ được vinh dự đón nhận một nhân vật quan trọng như vậy."
@@ -396,31 +392,31 @@
  flavor_mam.59.a.entry: "Hãy bổ nhiệm ông ấy làm sử gia của triều đình chúng ta."
  flavor_mam.59.b: "Những tác phẩm của ông ta không có ích gì cho chúng ta."
  flavor_mam.59.historical_info: "Ibn Iyās được coi là một trong những nhà sử học quan trọng nhất của Ai Cập thời trung cổ muộn. Ông là nhân chứng trực tiếp của cuộc xâm lược Ai Cập của đế chế Ottoman năm 1517 và đã ghi chép lại rất chi tiết quá trình chuyển giao từ chế độ Mamluk sang Ottoman. Biên niên sử của ông vô cùng quý giá để hiểu được tình hình xã hội, chính trị và kinh tế của Ai Cập trong giai đoạn chuyển đổi này."
-
+ 
  flavor_mam.60.title: "Người bảo hộ các Thành phố Thánh"
  flavor_mam.60.entry: "$flavor_mam.60.title$"
  flavor_mam.60.desc: "Với [ShowLocationName('mecca')], [ShowLocationName('medina')] và [ShowLocationName('jerusalem')] dưới sự cai trị trực tiếp của chúng tôi, giờ đây chúng tôi đứng vững như tấm khiên thực sự của [ShowReligionGroupName('muslim')] và là người bảo vệ những địa điểm linh thiêng nhất của nó. Trách nhiệm thiêng liêng này mang lại cho chúng tôi uy tín nhưng cũng đòi hỏi sự cảnh giác và tận tâm. Khi [target_ruler.GetName] tự hào gọi [target_ruler.GetHerselfHimself] là Người Giữ Gác Các Thành Phố Linh Thiêng, những người hành hương từ khắp mọi nơi trên thế giới [ShowReligionGroupAdjectiveWithNoTooltip('muslim')|U] sẽ trông cậy vào chúng tôi để được bảo vệ trên những hành trình linh thiêng của họ, và giờ đây chúng tôi được coi là những người bảo vệ chính đức tin. Mong rằng chúng tôi xứng đáng với nhiệm vụ thiêng liêng này."
  flavor_mam.60.a: "[ROOT.GetCountry.GetReligion.GetGodName] ưu ái những người trung thành của Ngài!"
  flavor_mam.60.a.entry: "Đức Chúa Trời ưu ái những người trung thành với Ngài!"
-
+ 
  flavor_mam.61.title: "Khám phá phiến đá Rosetta"
  flavor_mam.61.entry: "$flavor_mam.61.title$"
  flavor_mam.61.desc: "Các công nhân ở thị trấn [ShowLocationName('rashid')] đã tình cờ phát hiện ra một tảng đá kỳ lạ được gắn vào bức tường của một tòa nhà, dường như được tái sử dụng làm vật liệu xây dựng. Tảng đá trông có vẻ cổ xưa, bề mặt của nó được bao phủ bởi các dòng chữ khắc bằng ba loại chữ viết khác nhau. Các học giả địa phương rất tò mò về phát hiện này, tin rằng nó có thể chứa đựng những bí mật về quá khứ xa xưa của vùng đất chúng ta. Phát hiện đáng chú ý này đã thu hút sự tò mò của cả người dân và [ROOT.GetCountry.GetGovernment.GetCourtTitle]; có lẽ nó đáng được nghiên cứu thêm."
  flavor_mam.61.a: "Hãy huy động những chuyên gia giỏi nhất của chúng ta để nghiên cứu các dòng chữ khắc."
  flavor_mam.61.tt: "Sẽ có một nỗ lực để giải mã những dòng chữ khắc trên đá."
  flavor_mam.61.b: "Điều này không quan trọng đối với chúng tôi."
-
+ 
  flavor_mam.62.title: "Giải mã phiến đá Rosetta"
  flavor_mam.62.desc: "Sau nhiều năm làm việc tận tụy, các học giả của chúng tôi đã đạt được một bước đột phá đáng kinh ngạc. Sử dụng kiến thức về tiếng Hy Lạp cổ đại, một trong những ngôn ngữ được khắc trên phiến đá được phát hiện ở [ShowLocationName('rashid')], họ đã giải mã thành công các dòng chữ khắc khác. Nhờ những nỗ lực của họ, giờ đây chúng ta có thể đọc và hiểu chữ viết Ai Cập cổ đại, mở khóa kiến thức từ quá khứ xa xôi của [ShowRegionName('egypt_region')]. Khám phá này là một thành tựu to lớn đối với các học giả của chúng tôi và là niềm tự hào của [ROOT.GetCountry.GetFlavorRank]."
  flavor_mam.62.a: "Một thành tựu thực sự huy hoàng!"
  flavor_mam.62.historical_info: "Việc giải mã phiến đá Rosetta là một thành tựu vĩ đại, cung cấp chìa khóa để hiểu được chữ tượng hình Ai Cập cổ đại, một loại chữ viết mà người ta đã không thể giải mã trong gần 1500 năm. Phiến đá này khắc cùng một sắc lệnh bằng ba loại chữ viết: chữ tượng hình, chữ Demotic và chữ Hy Lạp cổ đại. Vì các học giả vẫn có thể đọc được tiếng Hy Lạp cổ đại, họ đã sử dụng nó như một điểm khởi đầu để giải mã hai loại chữ viết còn lại."
 
  flavor_mam.63.title: "[target_character.GetNameWithNoTooltip] Di chuyển đến [target_country_2.GetNameWithNoTooltip]"
- flavor_mam.63.desc: "Từ những bãi cát [target_country.GetName] đến ánh sáng [target_country_2.GetAdjective],\n[target_character.GetName] theo đuổi [target_character.GetHerHis] giấc mơ của học giả.\n Qua cung đình và ân sủng của  chúng ta,\n tìm kiếm trí tuệ mới, một nơi chân thực hơn.\n Tiếng gọi của sông Nile, một sức hút của học giả,\n Trong [target_country_2.GetAdjectiveWithNoTooltip] các sảnh đường, [target_character.GetHerHis] con đường được đảm bảo.\n Nhưng vẫn [target_character.GetSheHe] suy ngẫm về dòng chảy bao la của thời gian,\n Lịch sử được khắc ghi nơi những dòng sông chảy qua.[target_character.GetHerHim][target_character.GetSheHe]"
+ flavor_mam.63.desc: "Từ triều đình [target_country.GetName] đến ánh sáng xứ [target_country_2.GetAdjective],\n[target_character.GetName] theo đuổi giấc mộng học giả của [target_character.GetHerHis].\nMạnh thường quân ta cho [target_character.GetHerHim] nơi nương náu, thư viện ta ban ân,\nThế mà [target_character.GetSheHe] vẫn tìm trí tuệ mới, chốn chân thật hơn.\nMột lời mời xa xôi, một sức hút của học thuật,\nTrong sảnh đường [target_country_2.GetAdjectiveWithNoTooltip], đường [target_character.GetHerHis] đã định.\nVà [target_character.GetSheHe] vẫn ngẫm dòng thời gian mênh mang,\nSử sách khắc ghi nơi những con sông trôi."
  flavor_mam.63.a: "[target_character.GetSheHe|U] theo đuổi một cuộc sống phiêu lưu!"
  flavor_mam.63.a.entry: "Anh ấy theo đuổi một cuộc sống phiêu lưu!"
  ibn_khaldun_hit_the_road_tt: "[target_character.GetNameWithNoTooltip] đã chuyển đến [target_country_2.GetLongNameWithNoTooltip]"
-
+ 
  flavor_mam.64.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] Kế vị"
  flavor_mam.64.desc: "Cái chết của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã khiến [ROOT.GetCountry.GetNameWithNoTooltip] mất đi [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Tất cả các gia tộc [ROOT.GetCountry.GetAdjective] quan trọng của [ROOT.GetCountry.GetFlavorRank] đều đang kêu gọi ảnh hưởng của mình để có tiếng nói trong việc lựa chọn người kế vị. Tùy thuộc vào người chiến thắng, người cai trị mới của chúng ta sẽ nhận được sự ủng hộ từ các gia tộc khác nhau và các khu vực khác nhau của [ROOT.GetCountry.GetFlavorRank]. Chỉ có một điều chắc chắn, những người muốn thấy lợi ích của nhóm mình chiếm ưu thế sẽ không chào đón [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của chúng ta với niềm vui. Một số người thậm chí có thể dành cả đời để cố gắng hạn chế ảnh hưởng của họ."
  flavor_mam.64.a: "Chúng ta cần sự hỗ trợ của [target_culture.GetNameWithNoTooltip] Mamlūks."
@@ -445,7 +441,7 @@
  tarh: "Tarh"
  lack_of_demand_for_fine_goods: "Thiếu nhu cầu đối với hàng hóa cao cấp"
 
- flavor_mam.67.title: "Cuộc nổi dậy của Thống đốc  $mamluk$[target_location.GetNameWithNoTooltip]"
+ flavor_mam.67.title: "Thống đốc $mamluk$ tại [target_location.GetNameWithNoTooltip] Nổi loạn"
  flavor_mam.67.desc: "Một vị thống đốc $mamluk$ quyền lực đã xây dựng được cơ sở quyền lực ở [target_area.GetName] và hiện đang tiến quân về [ROOT.GetCountry.GetCapital.GetName]. Có tin đồn rằng cuộc nổi dậy $mamluk_pretender$ này nhận được sự ủng hộ rộng rãi từ các gia tộc $mamluk$ ở kinh đô và thậm chí cả bên trong thành trì."
  flavor_mam.67.a: "Hình phạt cho tội phản quốc là tử hình!"
  mamluk_pretender: "$mamluk$ Kẻ giả mạo"
@@ -484,7 +480,7 @@
  flavor_mam.71.d: "Những người mộ đạo như [adm_candidate.GetNameWithNoTooltip] sẽ đảm nhiệm vai trò này."
  flavor_mam.71.d.entry: "Những người mộ đạo như ứng viên này sẽ đảm nhiệm vai trò này."
  flavor_mam.71.e: "Chỉ một người trung thành như $mamluk$ như [mamluk_candidate.GetNameWithNoTooltip] mới có thể thực hiện nhiệm vụ này."
- flavor_mam.71.e.entry: "Chỉ một người trung thành như ứng viên mới có thể thực hiện nhiệm vụ này.$mamluk$"
+ flavor_mam.71.e.entry: "Chỉ một người trung thành như ứng viên mới có thể thực hiện nhiệm vụ này."
 
  flavor_mam.72.title: "Awlād al-Nās"
  flavor_mam.72.desc: "Được giáo dục để trở thành những chiến binh trung thành từ nhỏ $mamluk$, những người lính thường có được sự tin tưởng tuyệt đối của chủ nhân hoặc người sử dụng lao động của họ. Tuy nhiên, con trai của họ, Awlād al-Nās, lớn lên trong hoàn cảnh thuận lợi và dễ dãi hơn nhiều, thường được coi là kém năng lực và trung thành hơn. Không thể phục vụ với tư cách là [ROOT.GetCountry.GetGovernment.GetAdjective|U] $mamluk$, Awlād al-Nās thay vào đó tạo thành một tầng lớp ưu tú trong các đơn vị quân đội chính quy và trong bộ máy hành chính cấp thấp hơn.\n Tuy nhiên, bản thân những người con trai quý tộc này liên tục cố gắng chứng minh rằng họ đã sẵn sàng cho những trách nhiệm lớn hơn. Với vị trí chỉ huy đang bỏ trống cho việc phòng thủ của [target_location.GetName], một số người trong số họ hy vọng rằng chúng ta sẽ giao phó nhiệm vụ này cho họ."
@@ -510,21 +506,21 @@
  flavor_mam.76.entry: "$flavor_mam.76.title$"
  flavor_mam.76.desc: "Một đoàn hành hương đến các địa điểm linh thiêng [ShowLocationName('medina')] và [ShowLocationName('mecca')] gần đây đã bị phục kích và cướp bóc. Nhiệm vụ của chúng ta là bảo vệ những người trong số thần dân của mình đang hướng đến những nơi linh thiêng, và giờ đây khả năng thực hiện điều đó của chúng ta đang bị đặt dấu hỏi."
  flavor_mam.76.a: "Việc này sẽ không xảy ra nữa."
-
+ 
  flavor_mam.77.title: "Vựa lúa của Địa Trung Hải"
  flavor_mam.77.entry: "$flavor_mam.77.title$"
  flavor_mam.77.desc: "Các vùng đồng bằng ngập lũ màu mỡ của [ShowRegionName('egypt_region')], đặc biệt là ở Đồng bằng sông Nile, vẫn là vựa lúa của khu vực phía đông Địa Trung Hải. [ShowGoodsName('wheat')] của chúng ta cung cấp lương thực cho các thành phố từ [ShowLocationName('constantinople')] đến [ShowLocationName('damascus')] và đảm bảo vị thế của chúng ta như một cường quốc kinh tế và hậu cần quan trọng. Một số người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề xuất đầu tư hơn nữa vào cải cách nông nghiệp và mở rộng sản xuất ngũ cốc để đảm bảo ổn định lương thực và lợi nhuận."
  flavor_mam.77.a: "Đầu tư để thúc đẩy sản xuất."
  flavor_mam.77.b: "Sản lượng hiện tại là đủ."
  flavor_mam.77.historical_info: "Dưới thời Mamluk, Ai Cập nổi tiếng với sự trù phú về nông nghiệp và xuất khẩu ngũ cốc. Các thung lũng sông Nile màu mỡ và hệ thống thủy lợi phức tạp đã biến Ai Cập thành nhà cung cấp lương thực quan trọng cho thế giới Hồi giáo rộng lớn hơn. Điều này đã mang lại cho khu vực này biệt danh "Vựa lúa của Địa Trung Hải"."
-
+ 
  flavor_mam.78.title: "[target_character.GetNameWithNoTooltip]"
  flavor_mam.78.entry: "Al-Sakhawi, học giả Hadith"
  flavor_mam.78.desc: "[target_character.GetName] đã bắt đầu xuất bản một loạt các tác phẩm về hadith, phong tục xã hội và lịch sử. Thông qua sự kết hợp giữa nghiên cứu hadith nghiêm túc và ghi chép về đời sống hàng ngày, công trình nhân học của ông, tập trung chủ yếu vào hôn nhân và ly hôn, đã mang lại những phát hiện thú vị. Nghiên cứu cho thấy ít nhất một phần ba phụ nữ ở [ShowLocationName('cairo')] đã kết hôn ít nhất hai lần, nhiều người kết hôn ba lần, và khoảng một phần ba số cuộc hôn nhân kết thúc bằng ly hôn. Mặc dù nhiều người tin rằng việc hỗ trợ công việc của ông có thể mang lại những kết quả thú vị hơn nữa, nhưng những người khác lại cho rằng việc tài trợ cho một nghiên cứu tập trung vào những điều tầm thường như hôn nhân sẽ là lãng phí tiền bạc của chúng ta."
  flavor_mam.78.a: "Hãy hỗ trợ anh ấy trong nghiên cứu và xuất bản."
  flavor_mam.78.b: "Chúng ta không đủ khả năng tài trợ cho mọi nghiên cứu."
  flavor_mam.78.historical_info: "Shams al-Dīn al-Sakhāwī là một trong những học giả hadith và nhà sử học hàng đầu của thời kỳ cuối triều đại Mamluk, tác giả của hàng chục luận văn về hadith, lịch sử, văn học và phong tục xã hội. Dữ liệu nhân chủng học của ông, chẳng hạn như ghi chép về mô hình hôn nhân của 500 phụ nữ ở Cairo, đại diện cho một cái nhìn thống kê rất hiếm hoi về xã hội Hồi giáo thời trung cổ, và là nghiên cứu mẫu lớn nhất được thực hiện về phụ nữ trong thời Trung cổ."
-
+ 
  flavor_mam.79.title: "[target_character.GetNameWithNoTooltip]"
  flavor_mam.79.entry: "Ibn Hajar al-Asqalani"
  flavor_mam.79.desc: "Trong những năm gần đây, Imam [target_character.GetName] đã trở thành một nhân vật kiệt xuất trong đời sống trí thức ở [ShowLocationName('cairo')]. Là một bậc thầy về hadith, [ShowReligionGroupAdjective('muslim')] luật học và lịch sử, kiến thức uyên bác của ông đã mang lại uy tín cho [ROOT.GetCountry.GetGovernment.GetCourtTitle] và các tổ chức của chúng ta. Ông được kính trọng rộng rãi vì đã khôi phục lại vị thế nổi bật cho việc nghiên cứu hadith, và những lời dạy của ông thu hút sinh viên từ khắp [ROOT.GetCountry.GetFlavorRank]."

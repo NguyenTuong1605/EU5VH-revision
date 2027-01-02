@@ -1,21 +1,28 @@
 ﻿l_english:
-
+ 
  ap_falls_desc_key: "Sau một cuộc vây hãm hỗn loạn và sự phòng thủ quả cảm của quân đồn trú, [target_location.GetName] đã thất thủ trước sức mạnh của các đạo quân hùng mạnh của chúng ta."
- ap_diplomatic_desc_key: "Với việc kết hợp [target_location.GetName] vào  của ,[winner.GetFlavorRank][winner.GetName]"
- ap_falls_desc_key_2: "Bên trong những bức tường của nó ẩn chứa một quyền lực tôn giáo mạnh mẽ, vì [target_location.GetRank.GetNameWithNoTooltip] từng là nơi đón tiếp các chức sắc của tín ngưỡng . Câu hỏi đặt ra là, liệu chúng ta nên bãi bỏ thể chế tương tự này hay nhận nó dưới sự bảo hộ của mình?[target_religion.GetAdjective]"
+ ap_diplomatic_desc_key: "Với việc sáp nhập [target_location.GetName] vào [winner.GetFlavorRank] của [winner.GetName],"
+ ap_falls_desc_key_2: "Bên trong tường thành là một thế lực tôn giáo hùng mạnh, bởi [target_location.GetRank.GetNameWithNoTooltip] từng đón tiếp các chức sắc của đức tin [target_religion.GetAdjective]. Câu hỏi còn đó: ta nên giải thể định chế thân thuộc này hay thu nhận nó dưới sự bảo hộ của mình?"
  autocephalous_patriarchates.1.title: "Tòa Thượng phụ tự trị sụp đổ!"
  autocephalous_patriarchates.1.desc: "$ap_falls_desc_key$ Đó là nơi đặt [target_ap.GetName], và giờ đây chúng ta phải quyết định xem nên làm gì với quyền lực gia trưởng này."
  autocephalous_patriarchates.1.desc_diplomatic: "$ap_diplomatic_desc_key$ Tòa [target_ap.GetName] giờ đây thuộc quyền quản lý của chúng ta. Chúng ta có trách nhiệm quyết định phải làm gì với thể chế gia trưởng này."
+ autocephalous_patriarchates.1.desc_dissolved: "$ap_falls_desc_key$ It was the seat of the [target_ap.GetName], but with its leader gone and no other member able to succeed it, the Patriarchate has dissolved."
+ autocephalous_patriarchates.1.desc_dissolved_diplomatic: "$ap_diplomatic_desc_key$ the seat of the [target_ap.GetName] now falls under our authority. With its leader gone and no other member able to succeed it, the Patriarchate has dissolved."
  autocephalous_patriarchates.1.a: "Chúng ta không cần đến Tòa Thượng phụ của họ khi chúng ta đã có Tòa Thượng phụ của riêng mình."
+ autocephalous_patriarchates.1.a_dissolved: "So ends the Patriarchate."
  autocephalous_patriarchates.1.b: "Chúng tôi sẽ không can thiệp vào quyền uy của Đức Thượng phụ."
  autocephalous_patriarchates.1.c: "Giờ đây, chúng ta sẽ là người phải đối phó với tộc trưởng."
  every_member_of_scopeloser_ap_loses_opinion_of_scopewinner_tt: "Mỗi thành viên của [target_ap.GetName] sẽ mất [ShowBiasValue('destroyed_my_autocephalous_patriarchate')|+=0] thiện cảm với chúng tôi"
  every_member_of_winner_ap_gains_opinion_of_scopewinner_tt: "Mỗi thành viên của [target_winner_ap.GetName] sẽ có được [ShowBiasValue('destroyed_another_autocephalous_patriarchate')|+=0] ý kiến về chúng tôi"
+ autocephalous_patriarchates_no_successor_tt: "No other member of the [target_ap.GetName] can take over its leadership, so it will dissolve anyway"
 
  autocephalous_patriarchates.2.title: "Tòa Thượng phụ tự trị sụp đổ!"
  autocephalous_patriarchates.2.desc: "$ap_falls_desc_key$ $ap_falls_desc_key_2$"
  autocephalous_patriarchates.2.desc_diplomatic: "$ap_diplomatic_desc_key$ Chúng ta có trách nhiệm quyết định những vấn đề liên quan đến đức tin của nó. $ap_falls_desc_key_2$"
+ autocephalous_patriarchates.2.desc_dissolved: "$ap_falls_desc_key$ Within its walls resided the seat of the [target_ap.GetName], a religious authority of the [target_religion.GetAdjective] faith. With its leader gone and no other member able to succeed it, the Patriarchate has dissolved."
+ autocephalous_patriarchates.2.desc_dissolved_diplomatic: "$ap_diplomatic_desc_key$ the seat of the [target_ap.GetName] now falls under our authority. With its leader gone and no other member able to succeed it, the Patriarchate has dissolved."
  autocephalous_patriarchates.2.a: "Giải tán Tòa Thượng phụ."
+ autocephalous_patriarchates.2.a_dissolved: "So ends the Patriarchate."
  autocephalous_patriarchates.2.b: "Hãy giữ lấy nó."
 
  autocephalous_patriarchates.3.title: "Khôi phục chức vụ Thượng phụ của [target_location.GetNameWithNoTooltip]"

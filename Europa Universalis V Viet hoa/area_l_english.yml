@@ -205,7 +205,7 @@
  badlands_area: "Wyoming"
  upper_missouri_area: "Thượng Missouri"
  athabasca_area: "Athabasca"
- saskatchewan_area: "Saskatchewan"
+ saskatchewan_area: "Saskatchewan" 
  keewatin_n_area: "Bắc Keewatin"
  red_river_area: "Sông Hồng"
  mascarene_islands_area: "Quần đảo Mascarene"
@@ -526,7 +526,7 @@
     #Southeast Asia
       #Indochina Region
  arakhan_area: "Arakhan"
- champa_area: "Champa"
+ champa_area: "Champa" 
  chao_phraya_area: "Chao Phraya"
  irrawady_area: "Irrawady"
  irrawady_delta_area: "Đồng bằng Irrawady"
@@ -698,7 +698,7 @@
  andalusia_area: "Andalusia"
  andalusia_area_ADJ: "Andalusi"
  aragon_area: "Aragon"
- aragon_area_ADJ: "Aragon"
+ aragon_area_ADJ: "Aragon" 
  balearics_area: "Quần đảo Balearic"
  balearics_area_ADJ: "Balearic"
  castile_area: "Castile"

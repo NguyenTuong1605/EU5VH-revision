@@ -1,6 +1,6 @@
 ﻿l_english:
- DUMMY: "(chỗ giữ chỗ)[country|e]"
- DUMMY_ADJ: "(chỗ giữ chỗ)[country|e]"
+ DUMMY: "(chỗ giữ chỗ)"
+ DUMMY_ADJ: "(chỗ giữ chỗ)"
  PIR: "Cướp biển"
  PIR_ADJ: "Cướp biển"
  MER: "Lính đánh thuê"
@@ -16,6 +16,24 @@
  SAINT_GEORGE_ADJ: "Thánh George"
  MONTE_PASCHI: "Monte dei Paschi"
  MONTE_PASCHI_ADJ: "Monte dei Paschi"
+ TAULA: "Taula de Canvi"
+ TAULA_ADJ: "Taula de Canvi"
+ BERENBERG: "Berenberg"
+ BERENBERG_ADJ: "Berenberg"
+ HAMBURGER_BANK: "Bank of Hamburg"
+ HAMBURGER_BANK_ADJ: "Hamburger"
+ HAMBURGER_BANK_THE: "$common_string_prefix_article$"
+ GRIMALDI: "Grimaldi"
+ GRIMALDI_ADJ: "Grimaldi"
+ SPINOLA: "Spinola"
+ SPINOLA_ADJ: "Spinola"
+ PALLAVICINO_BANK: "Pallavicino"
+ PALLAVICINO_BANK_ADJ: "Pallavicino"
+ MENDES: "Mendes"
+ MENDES_ADJ: "Mendes"
+ BANCO_DEL_GIRO: "Banco del Giro"
+ BANCO_DEL_GIRO_ADJ: "Del Giro"
+ BANCO_DEL_GIRO_THE: "$common_string_prefix_article$"
  SWE: "Thụy Điển"
  SWE_ADJ: "Thụy Điển"
  SCA: "Scandinavia"
@@ -189,8 +207,8 @@
  ICE_ADJ: "tiếng Iceland"
  GLH: "Jochi"
  GLH_ADJ: "Jochid"
- GLH_THE: "$common_string_prefix_article$"
  GLH_horde: "Kim Trúc Hãn quốc"
+ GLH_horde_THE: "$common_string_prefix_article$"
  GLH_horde_ADJ: "Vàng"
  ATR: "Astrakhan"
  ATR_ADJ: "Astrakhani"
@@ -319,8 +337,8 @@
  GWR_ADJ: "Gower"
  GMG: "Glamorgan"
  GMG_ADJ: "Glamorgan"
- MAC: "Bước đều"
- MAC_ADJ: "Bước đều"
+ MAC: "March"
+ MAC_ADJ: "March"
  AUD: "Arundel"
  AUD_ADJ: "Arundel"
  BRO: "Brecknock"
@@ -626,10 +644,10 @@
  NAP_LONG: "Vương quốc Naples"
  PAD: "Padua"
  PAD_ADJ: "Paduan"
- PAP_THE: "$common_string_prefix_article$"
  PAP: "Rome"
  PAP_ADJ: "La Mã"
  PAP_papacy: "Lãnh thổ Giáo hoàng"
+ PAP_papacy_THE: "$common_string_prefix_article$"
  PAP_papacy_ADJ: "Giáo hoàng"
  PAR: "Parma"
  PAR_ADJ: "Phô mai Parmesan"
@@ -657,6 +675,8 @@
  SAL_ADJ: "Saluzzese"
  SAR: "Sardinia"
  SAR_ADJ: "Sardinia"
+ SAR_piedmont: "Sardinia-Piedmont"
+ SAR_piedmont_ADJ: "Sardinia-Piedmontese"
  SAV: "Savoy"
  SAV_ADJ: "Savoyard"
  SIC: "Sicilia"
@@ -912,6 +932,20 @@
  GRA_ADJ: "Granadan"
  POR: "Bồ Đào Nha"
  POR_ADJ: "tiếng Bồ Đào Nha"
+ ALV: "Algarve"
+ ALV_ADJ: "Algarvian"
+ ATU: "Asturias"
+ ATU_ADJ: "Asturian"
+ CRD: "Córdoba"
+ CRD_ADJ: "Cordoban"
+ JAE: "Jaén"
+ JAE_ADJ: "Jiennense"
+ MUC: "Murcia"
+ MUC_ADJ: "Murcian"
+ SEV: "Sevilla"
+ SEV_ADJ: "Sevillian"
+ TOL: "Toledo"
+ TOL_ADJ: "Toledan"
  ADU: "Andalusia"
  ADU_ADJ: "Andalusi"
  ADU_arabic: "Al-'Andalus"
@@ -998,6 +1032,11 @@
  DJE_ADJ: "Djerid"
  GFS: "Gafsa"
  GFS_ADJ: "Gafsid"
+ ALM: "Almohads"
+ ALM_ADJ: "Almohad"
+ ALM_THE: "$common_string_prefix_article$"
+ BIJ: "Bijaya"
+ BIJ_ADJ: "Bijayan"
  GBS: "Gabès"
  GBS_ADJ: "Gabèsian"
  BTL: "Tellīs"
@@ -1056,6 +1095,8 @@
  PRO_ADJ: "vùng Provence"
  TOU: "Toulouse"
  TOU_ADJ: "người Toulouse"
+ OCC: "Occitania"
+ OCC_ADJ: "Occitan"
  NRB: "Narbonne"
  NRB_ADJ: "Narbonnese"
  BER: "Quả mọng"
@@ -1306,8 +1347,20 @@
  TKR_ADJ: "Takruran"
  TMK: "Tadmekka"
  TMK_ADJ: "Tadmekkan"
+ KAY: "Kel Ayr"
+ KAY_ADJ: "Kel Ayr"
  TRG: "Tuareg"
  TRG_ADJ: "Tuareg"
+ AHG: "Kel Ahaggar"
+ AHG_ADJ: "Kel Ahaggar"
+ AJJ: "Kel Ajjer"
+ AJJ_ADJ: "Kel Ajjer"
+ KAH: "Kel Adagh"
+ KAH_ADJ: "Kel Adagh"
+ IWL: "Iwellemmeden"
+ IWL_ADJ: "Iwellemmeden"
+ KGS: "Kel Gres"
+ KGS_ADJ: "Kel Gres"
  SON: "Songhai"
  SON_ADJ: "Songhai"
  BOR: "Borgu"
@@ -3103,7 +3156,7 @@
  CLE_ADJ: "Chēlēi"
  BZU: "Bōzhōu" #播州
  BZU_ADJ: "Bōzhōu"
- NPG: "Qíjiāng" #綦江 Về mặt kỹ thuật, nó là Nanping cho đến năm 1363, nhưng xung đột với CNP nên đã sử dụng tên sau này.
+ NPG: "Qíjiāng" #綦江 Technically it's Nanping until 1363, but clashes with CNP so used the later name
  NPG_ADJ: "Khí công"
  RNG: "Róng" #戎
  RNG_ADJ: "Róng"
@@ -3151,13 +3204,13 @@
  PTZ_ADJ: "Píngtóuzhekě"
  LGQ: "Lóngquán" #龙泉
  LGQ_ADJ: "Longquán"
- RGS: "Rongshan" #Unknown ký tự không rõ bính âm
+ RGS: "Rongshan" #Unknown characters so unknown pinyin
  RGS_ADJ: "Dung Sơn"
  BNI: "Báiní" #白泥
  BNI_ADJ: "Báiní"
  COG: "Cǎotáng" #草塘
  COG_ADJ: "Cǎotáng"
- XNL: "Xinlong" #Unknown chữ Hán không rõ bính âm
+ XNL: "Xinlong" #Unknown characters so unknown pinyin
  XNL_ADJ: "Xinlong"
  ALI: "Kǎilǐ" #凯里
  ALI_ADJ: "Kǎilǐ"
@@ -3167,7 +3220,7 @@
  PYE_ADJ: "Píngyuè"
  DZH: "Dǐzhài" #底寨
  DZH_ADJ: "Dǐzhài"
- XNG: "Xianning" #Unknown các ký tự không rõ bính âm
+ XNG: "Xianning" #Unknown characters so unknown pinyin
  XNG_ADJ: "Hàm Ninh"
  PDG: "Píngdìng" #平定
  PDG_ADJ: "Píngdìng"
@@ -3177,13 +3230,13 @@
  PGB_ADJ: "Píngbà"
  PAN: "Pǔ'ān" #普安
  PAN_ADJ: "Pǔ'ān"
- YNN: "Yongning" #Unknown ký tự nên bính âm không xác định
+ YNN: "Yongning" #Unknown characters so unknown pinyin
  YNN_ADJ: "Vĩnh Ninh"
- LIN: " Lai'an " #Unknown các ký tự không rõ bính âm
+ LIN: " Lai'an " #Unknown characters so unknown pinyin
  LIN_ADJ: "Lai An"
  NLG: "Ānlóng" #安龙
  NLG_ADJ: "Ānlóng"
- SHG: "Shanglin" #Unknown chữ Hán không rõ bính âm
+ SHG: "Shanglin" #Unknown characters so unknown pinyin
  SHG_ADJ: "Shanglin"
  QYN: "Qìngyuǎn" #庆远
  QYN_ADJ: "Thanh Vũ"
@@ -3193,7 +3246,7 @@
  DLN_ADJ: "Donglán"
  XCG: "Xīnchéng" #忻城
  XCG_ADJ: "Xīnching"
- YSN: "Yǒngshùn Zhuang" #永顺 phải thêm văn hóa Zhuang vào để phân biệt với YGS
+ YSN: "Yǒngshùn Zhuang" #永顺 had to add Zhuang culture to it to distinguish it from YGS
  YSN_ADJ: "Yǒngshùn"
  TNZ: "Tiánzhōu" #田州
  TNZ_ADJ: "Thiên Trương"
@@ -3215,9 +3268,9 @@
  LZO_ADJ: "Luózuǒ"
  FZH: "Fùzhōu" #富州
  FZH_ADJ: "Fùzhōu"
- LZI: "Lianghzai" #Unknown các ký tự không rõ bính âm
+ LZI: "Lianghzai" #Unknown characters so unknown pinyin
  LZI_ADJ: "Lương Tế"
- SZI: "Shezi" #Unknown các ký tự không rõ bính âm
+ SZI: "Shezi" #Unknown characters so unknown pinyin
  SZI_ADJ: "Shezi"
  DYN: "Dūyún" #都匀
  DYN_ADJ: "Dūyún"
@@ -3227,7 +3280,7 @@
  GZH_ADJ: "Gǔzhōu"
  LPG: "Lípíng" #黎平
  LPG_ADJ: "Licíng"
- ZLD: "Zhonglindong" #Unknown ký tự nên bính âm không xác định
+ ZLD: "Zhonglindong" #Unknown characters so unknown pinyin
  ZLD_ADJ: "Trung Lâm Đông"
  HZH: "Hóngzhōu" #洪州
  HZH_ADJ: "Hồ Châu"
@@ -3801,8 +3854,8 @@
  MSG_ADJ: "Thông điệp"
  MIK: "Mi'kmaq"
  MIK_ADJ: "Mi'kmaq"
- PEN: "Penobscot"
- PEN_ADJ: "Penobscot"
+ PEN: "Penobscot" 
+ PEN_ADJ: "Penobscot" 
  PQD: "Passamaquoddy"
  PQD_ADJ: "Passamaquoddy"
  WSK: "Weskarini"
@@ -4062,7 +4115,7 @@
  SML_ADJ: "Sanmalan"
  ILC: "Ilocos"
  ILC_ADJ: "Ilocos"
- #Kongo Region
+ #Kongo Region 
  VUN: "Vungu"
  VUN_ADJ: "Vungu"
  NSU: "Nsudi"
@@ -4604,8 +4657,8 @@
  YAM_ADJ: "Khoai lang"
  YAS: "Yas"
  YAS_ADJ: "Yas"
- #GMD: "Ghammed"
- #GMD_ADJ: "Ghammed"
+ #GMD: "Ghamd"
+ #GMD_ADJ: "Ghamd"
  #ZHR: "Zahran"
  #ZHR_ADJ: "Zahranī"
  MDA: "Medina"
@@ -4887,6 +4940,8 @@
  OIR_ADJ: "Oirat"
  NTR: "Nu Tireni"
  NTR_ADJ: "Nu Tireni"
+ NTR_native: "Aotearoa"
+ NTR_native_ADJ: "Aotearoa"
  SGN: "Sonargaon"
  SGN_ADJ: "Sonargaon"
  GAU: "Gaur"

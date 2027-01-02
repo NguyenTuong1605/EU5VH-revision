@@ -5,7 +5,7 @@
  flavor_flo.1.a: "Một người đàn ông thực sự tài năng."
  flavor_flo.2.title: "Hoàng đế lên án việc thăng cấp của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_flo.2.entry: "$flavor_flo.2.title$"
- flavor_flo.2.desc: "[ROOT.GetCountry.GetName|U] Sức mạnh của [ROOT.GetCountry.GetLongName] đã phát triển trong một thời gian dài, và thật đúng đắn khi Giáo hoàng cuối cùng cũng công nhận những thành tựu của [GetCountry('PAP').GetGovernment.GetRuler.GetName].  đã tuyên bố quốc gia của chúng ta là một Đại Công quốc, và [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đáng kính là Đại Công tước của nó. Tuy nhiên, tuyên bố này đã gặp phải sự phản đối. \n\n Mặc dù chỉ trên danh nghĩa, Hoàng đế vẫn coi [ROOT.GetCountry.GetNameWithNoTooltip] là một thái ấp của hoàng gia, và tuyên bố tuyên bố của Giáo hoàng là bất hợp pháp!"
+ flavor_flo.2.desc: "[ROOT.GetCountry.GetName|U] Sức mạnh của [ROOT.GetCountry.GetLongName] đã phát triển trong một thời gian dài, và thật đúng đắn khi Giáo hoàng cuối cùng cũng công nhận những thành tựu của [GetCountry('PAP').GetGovernment.GetRuler.GetName]. [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã tuyên bố quốc gia của chúng ta là một Đại Công quốc, và [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đáng kính là Đại Công tước của nó. Tuy nhiên, tuyên bố này đã gặp phải sự phản đối. \n\n Mặc dù chỉ trên danh nghĩa, Hoàng đế vẫn coi [ROOT.GetCountry.GetNameWithNoTooltip] là một thái ấp của hoàng gia, và tuyên bố tuyên bố của Giáo hoàng là bất hợp pháp!"
  flavor_flo.2.a: "Hoàng đế sẽ không cản trở ý muốn của Thượng đế."
  opinion_emperor_tus_refused: "Từ chối khuất phục trước Hoàng đế"
  opinion_papal_tus_refused: "Từ chối khuất phục trước Hoàng đế"
@@ -47,7 +47,7 @@
 
  flavor_flo.27.title: "Tháp đồng hồ của Palazzo della Signoria"
  flavor_flo.27.entry: "$flavor_flo.27.title$"
- flavor_flo.27.desc: "Trong nhiều năm qua, Palazzo della Signoria#! đã sừng sững, tự hào thể hiện những phẩm chất tốt nhất và sự chú trọng đến từng chi tiết của chúng ta như một biểu tượng của đất nước. Gần đây, chúng tôi được biết rằng một số kiến trúc sư ít tên tuổi từ [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã bày tỏ mong muốn thiết kế một tháp đồng hồ mới cho cung điện của chúng tôi. Mặc dù chi phí của dự án chắc chắn không hề rẻ, nhưng nó sẽ mở rộng đáng kể uy tín và độ tin cậy của chúng tôi với tư cách là cơ quan quyền lực thực sự ở [target_location.GetName].#italic"
+ flavor_flo.27.desc: "Bao năm nay #italic Palazzo della Signoria#! đã sừng sững, kiêu hãnh phô bày những phẩm chất tốt đẹp nhất và sự chăm chút tỉ mỉ của ta như biểu tượng của đất nước. Gần đây, ta được biết vài kiến trúc sư nhỏ thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] sẵn lòng thiết kế một tháp đồng hồ mới cho cung điện. Dù dự án chắc chắn không rẻ, nó sẽ nâng cao đáng kể uy tín và tư thế chính danh của ta với tư cách quyền uy thực sự tại [target_location.GetName]."
  flavor_flo.27.a: "Hãy gây quỹ xây dựng tháp đồng hồ."
  flavor_flo.27.b: "Số tiền đó nên được dùng cho mục đích từ thiện."
  flavor_flo.27.c: "Chúng tôi không đủ khả năng chi trả cho việc này..."
@@ -113,7 +113,7 @@
  flavor_flo.37.desc: "[target_artist.GetName], thường được biết đến với tên Donatello, là một nhà điêu khắc người Ý nổi tiếng, được biết đến với việc cách mạng hóa nghệ thuật điêu khắc thông qua các kỹ thuật sáng tạo và những hình ảnh sống động như thật. Các tác phẩm của ông được đặc trưng bởi kỹ năng xuất sắc và sự chú ý đến từng chi tiết, những tác phẩm điêu khắc nổi tiếng của ông, chẳng hạn như '#italic David#!' và '#italic Bữa tiệc của Herod#!', thể hiện sự thành thạo của ông trong việc nắm bắt cảm xúc và biểu hiện của con người. Những đóng góp của ông cho thế giới nghệ thuật đã có tác động sâu sắc, ảnh hưởng đến các thế hệ nhà điêu khắc tương lai, và các tác phẩm của ông luôn được ca ngợi vì vẻ đẹp, tính hiện thực và vai trò quan trọng của chúng trong sự phát triển của nghệ thuật Phục Hưng."
  flavor_flo.37.a: "Chúng tôi rất hoan nghênh ông ấy đến làm đẹp thêm cho sân của chúng tôi."
  flavor_flo.37.b: "Chúng tôi không cần đến những người thợ chạm khắc đá tài ba!"
-
+ 
  flavor_flo.38.title: "[target_character.GetNameWithNoTooltip] Viết #italic Nuova Cronica#!"
  flavor_flo.38.entry: "Nuova Cronica"
  flavor_flo.38.desc: "Trong những chuyến du hành quanh [target_location_rome.GetName], [target_character.GetName] đã nhận ra lịch sử sống động và tươi đẹp gắn liền với kinh đô cũ của vùng. Vì vậy, ông đã tha thiết đề nghị chúng tôi tài trợ cho tác phẩm mới nhất của ông, #italic Nuova Cronica#!, một cuốn biên niên sử toàn diện về lịch sử của thành phố và toàn bộ khu vực. Biên niên sử này chắc chắn sẽ là một nguồn tư liệu quý giá về cuộc đời của các nhân vật nổi bật, các cuộc xung đột và những thay đổi xã hội thời bấy giờ."
@@ -121,24 +121,30 @@
  flavor_flo.38.b: "Đây sẽ là một món quà tuyệt vời dành cho [target_location_rome.GetNameWithNoTooltip]."
  flavor_flo.38.b.entry: "Đây sẽ là một món quà tuyệt vời dành cho [ShowLocationNameWithNoTooltip('rome')]."
  flavor_flo.38.c: "Chúng tôi không đủ khả năng tài trợ cho cậu ấy..."
-
+ 
  flavor_flo.39.title: "Nhà sử học hiện đại đầu tiên"
  flavor_flo.39.entry: "$flavor_flo.39.title$"
  flavor_flo.39.desc: "Một nhà nhân văn và sử học người Ý, [target_artist.GetName] sinh ra trong một gia đình danh giá ở Florence, nơi ông được hưởng một nền giáo dục xuất sắc, nuôi dưỡng sự tò mò trí tuệ và tình yêu học hỏi của mình. Nổi tiếng với khả năng ngôn ngữ đặc biệt, [target_artist.GetNameWithNoTooltip] thông thạo tiếng Latin và tiếng Hy Lạp, cho phép ông tiếp cận sâu sắc với các văn bản và ý tưởng cổ điển. Một tuổi thơ sung túc và được dạy dỗ bài bản đã hun đúc những đặc điểm tính cách mạnh mẽ của ông như sự tò mò, tư duy phản biện và niềm đam mê tri thức. Khát khao không ngừng nghỉ của ông trong việc hiểu biết về quá khứ và sự tận tâm của ông trong việc bảo tồn và quảng bá kiến thức cổ điển chắc chắn đã biến ông thành một nhân vật nổi bật trong phong trào nhân văn, để lại dấu ấn lâu dài trong tư tưởng trí thức thời Phục Hưng."
  flavor_flo.39.a: "Một cá nhân thú vị, hãy đưa anh ta đến tòa án của chúng ta!"
  flavor_flo.39.b: "Chúng ta không đủ khả năng mua các tác phẩm của ông ấy."
-
+ 
  flavor_flo.40.title: "Lịch sử của người dân Florence bởi [target_character.GetNameWithNoTooltip]"
  flavor_flo.40.entry: "Lịch sử Florence của Leonardo Bruni"
- flavor_flo.40.desc: "Được thúc đẩy bởi niềm đam mê nghiên cứu lịch sử và mong muốn ghi lại di sản phong phú của [ROOT.GetCountry.GetName], [target_character.GetName] đã tiếp cận tòa án của chúng tôi để xin tài trợ cho những nỗ lực mới nhất của mình. Ấn phẩm mà ông ấy dự định viết sẽ là một bản tường thuật toàn diện về lịch sử chính trị, xã hội và văn hóa của [target_location.GetName]. \n\nNghiên cứu tỉ mỉ và phong cách viết hùng hồn của ông chắc chắn sẽ thu hút độc giả, cung cấp những hiểu biết quý giá về sự trỗi dậy và suy tàn của các gia đình có ảnh hưởng, sự phát triển của chính quyền và sự phát triển của xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Theo nhiều cố vấn có ảnh hưởng nhất của chúng tôi, #italic Lịch sử của người dân Florence#! sẽ thể hiện sự hiểu biết sâu sắc của Bruni về các ý tưởng cổ điển và nhân văn, cũng như cam kết của ông trong việc bảo tồn kiến thức lịch sử cho các thế hệ tương lai."
+ flavor_flo.40.desc: "Được thúc đẩy bởi niềm đam mê nghiên cứu lịch sử và mong muốn ghi lại di sản phong phú của [ROOT.GetCountry.GetName], [target_character.GetName] đã tiếp cận tòa án của chúng tôi để xin tài trợ cho những nỗ lực mới nhất của mình. Ấn phẩm mà ông ấy dự định viết sẽ là một bản tường thuật toàn diện về lịch sử chính trị, xã hội và văn hóa của [target_location.GetName]. \n\nNghiên cứu tỉ mỉ và phong cách viết hùng hồn của ông chắc chắn sẽ thu hút độc giả, cung cấp những hiểu biết quý giá về sự trỗi dậy và suy tàn của các gia đình có ảnh hưởng, sự phát triển của chính quyền và sự phát triển của xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Theo nhiều cố vấn có ảnh hưởng nhất của chúng tôi, #italicLịch sử của người dân Florence#! sẽ thể hiện sự hiểu biết sâu sắc của Bruni về các ý tưởng cổ điển và nhân văn, cũng như cam kết của ông trong việc bảo tồn kiến thức lịch sử cho các thế hệ tương lai."
  flavor_flo.40.a: "Việc bảo tồn lịch sử của chúng ta là vô cùng quan trọng!"
  flavor_flo.40.b: "Đây là một công việc mà chúng ta không đủ khả năng chi trả..."
 
  flavor_flo.42.title: "Công ty Nhôm"
  flavor_flo.42.entry: "$flavor_flo.42.title$"
- flavor_flo.42.desc: "Phèn chua là một nguyên liệu được sử dụng trong nhiều ngành công nghiệp, khiến nó trở thành một mặt hàng thiết yếu. Nó rất quan trọng trong sản xuất vải từ len để làm sạch dầu mỡ, trong quá trình nhuộm để giúp cố định thuốc nhuộm, và trong nhiều ngành công nghiệp khác như sản xuất thủy tinh và thuộc da. Nhu cầu cao và sự khan hiếm tương đối khiến nó trở thành một mặt hàng được săn đón, dẫn đến giá cả cao và lợi nhuận từ việc buôn bán nó. Giới thượng lưu của  luôn tìm kiếm các nguồn phèn chua thay thế để khai thác và thu lợi. Một cơ hội như vậy đã xuất hiện gần đây, với việc phát hiện ra một mỏ phèn chua chưa được khai thác ở vùng đất [target_country.GetAdjective] của [target_location.GetName]. Nếu chúng ta có thể đàm phán để mua lại quyền khai thác độc quyền tại địa điểm này và thành lập một tổ chức để giám sát việc khai thác, chúng ta có thể tăng cường quyền kiểm soát của mình đối với việc buôn bán phèn chua, và do đó, lợi ích của chúng ta từ nó.[ShowGoodsName('alum')][ShowGoodsNameWithNoTooltip('alum')][ShowGoodsNameWithNoTooltip('alum')]"
+ flavor_flo.42.desc: "[ShowGoodsName('alum')] là nguyên liệu dùng trong nhiều ngành, nên là một mặt hàng thiết yếu. Nó rất quan trọng trong sản xuất vải len để tẩy sạch mỡ, trong khâu nhuộm để giúp giữ màu, và trong nhiều ngành khác như làm thủy tinh và thuộc da. Nhu cầu cao và nguồn cung tương đối khan hiếm khiến nó rất được săn đón, kéo theo giá cao và lợi nhuận lớn từ buôn bán. Thợ thủ công và thương nhân của ta luôn tìm kiếm các nguồn [ShowGoodsNameWithNoTooltip('alum')] khác để khai thác và hưởng lợi. Một cơ hội như thế vừa xuất hiện, khi người ta phát hiện một mỏ chưa khai thác trên đất [target_country.GetAdjective] tại [target_location.GetName]. Nếu đàm phán giành được độc quyền khai mỏ tại đó và lập một tổ chức giám sát việc khai thác, ta có thể tăng quyền kiểm soát ngành buôn [ShowGoodsNameWithNoTooltip('alum')], và nhờ đó tăng lợi nhuận."
  flavor_flo.42.a: "Mua quyền khai thác mỏ."
  flavor_flo.42.b: "Chúng ta nên dùng tiền vào những việc khác thì tốt hơn."
+
+ flavor_flo.4201.title: "[requesting_country.GetAdjectiveWithNoTooltip] Mining Proposition"
+ flavor_flo.4201.desc: "[requesting_country.GetName] has approached us with a proposal to purchase exclusive mining rights to the [ShowGoodsName('alum')] deposits recently discovered in [target_location.GetName]. Their merchants claim this arrangement would be mutually beneficial, but granting access to our lands' resources is not a decision to be taken lightly."
+ flavor_flo.4201.a: "Grant them the mining rights."
+ flavor_flo.4201.b: "We cannot agree to this arrangement."
+ flo_societas_alum: "Societas Aluminum"
 
  flavor_flo.43.title: "[target_location.GetNameWithNoTooltip] Mỏ phèn"
  flavor_flo.43.entry: "Mỏ phèn Volterra"
@@ -151,7 +157,8 @@
  flavor_flo.44.desc: "Trong suốt [GetCurrentYear], hội đồng [ROOT.GetCountry.GetName] đã lên tiếng yêu cầu triển khai một hệ thống đăng ký quy hoạch đô thị mới tại [target_location.GetName] và các khu dân cư lân cận, nhằm mục đích điều tiết và tổ chức sự phát triển đô thị của thành phố. Được thiết kế bởi các cố vấn và kiến trúc sư giỏi nhất của chúng tôi, hệ thống này bao gồm việc lập hồ sơ và đăng ký các bất động sản, đường phố và tòa nhà để thiết lập sự kiểm soát tốt hơn đối với sự mở rộng đô thị. Hệ thống này cũng bao gồm các quy định về phân vùng và hướng dẫn xây dựng, đảm bảo rằng thành phố phát triển một cách có trật tự và được quy hoạch hơn. Như một động thái hướng tới sự tập trung hóa và đô thị hóa mạnh mẽ hơn, hệ thống này sẽ phản ánh nỗ lực của thành phố trong việc quản lý sự phát triển và duy trì các tiêu chuẩn kiến trúc và thẩm mỹ của mình."
  flavor_flo.44.a: "Hãy cấp kinh phí cho các nỗ lực lập kế hoạch!"
  flavor_flo.44.b: "Chúng tôi không đủ khả năng chi trả cho việc này..."
-
+ variable_medici_in_power_tt: "The Medici Hold Power in Florence"
+ 
  flavor_flo.45.title: "[target_artist.GetNameWithNoTooltip] Yêu cầu tài trợ của chúng tôi"
  flavor_flo.45.entry: "Leonardo da Vinci vẽ bức Mona Lisa."
  flavor_flo.45.desc: "[target_artist.GetName], nghệ sĩ nổi tiếng, đề nghị tài trợ tại [target_location.GetName] để vẽ #italic $mona_lisa$#!. Được kỳ vọng sẽ trở thành biểu tượng cho sự xuất sắc về nghệ thuật của [target_artist.GetLastNameWithNoTooltip], ông mong muốn nhận được sự hỗ trợ tài chính để có thể toàn tâm toàn ý cống hiến cho kiệt tác sắp tới này. Danh tiếng của [target_artist.GetShortNameWithNoTooltip] với tư cách là một họa sĩ tài năng và cách tiếp cận sáng tạo của ông khiến ông trở thành ứng cử viên lý tưởng cho sự bảo trợ, đồng thời chúng ta cũng có thể hưởng lợi từ việc trở thành người bảo trợ của ông. Yêu cầu này nhấn mạnh tầm quan trọng của việc tài trợ trong việc giúp các nghệ sĩ tạo ra những tác phẩm nghệ thuật trường tồn, và chất lượng tác phẩm của ông chắc chắn sẽ nâng cao uy tín của chúng ta trong mắt thế giới trong và ngoài nước."
@@ -162,7 +169,7 @@
  flavor_flo.46.entry: "Machiavelli"
  flavor_flo.46.desc: "[target_artist.GetName] là một trong những nhà văn quan trọng nhất hiện nay, đồng thời cũng là một nhà ngoại giao cho [ROOT.GetCountry.GetLongName]. Ông được nhớ đến nhiều nhất với tư cách là người sáng lập ra ngành khoa học chính trị hiện đại, nhưng cũng đã viết hài kịch và thơ."
  flavor_flo.46.a: "Có lẽ ông ấy sẽ viết một cuốn sách cho chúng ta."
-
+ 
  flavor_flo.4601.title: "[target_artist.GetNameWithNoTooltip] Xuất bản một kiệt tác!"
  flavor_flo.4601.entry: "Niccolò Machiavelli xuất bản một kiệt tác!"
  flavor_flo.4601.desc: "Con trai vĩ đại của [ROOT.GetCountry.GetName] đã xuất bản một cuốn sách có tên là [target_art.GetName]. $the_prince_desc$"
@@ -176,7 +183,7 @@
  flavor_flo.47.title: "Thời đại hoàng kim của [target_character.GetNameWithNoTooltip]"
  flavor_flo.47.entry: "Thời kỳ hoàng kim của nhà Medici"
  flavor_flo.47.desc: "Nhiều cá nhân qua các thời đại đã để lại dấu ấn của mình, dù là người cai trị hay tướng lĩnh. [target_character.GetName] đã thể hiện tiềm năng to lớn để trở thành một người cai trị xuất sắc khi [target_character.GetSheHe] tiếp tục vươn lên vị trí nổi bật trong [target_location.GetName]. [target_character.GetSheHe|U] đã trở thành một người bảo trợ nghệ thuật nổi tiếng và một nhân vật nổi bật trong bối cảnh chính trị của thành phố. Là thành viên của gia đình [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName] quyền lực, [target_character.GetNameWithNoTooltip] được nuôi dưỡng trong đặc quyền và nhận được một nền giáo dục xuất sắc. \n\nĐắm mình trong giới trí thức và nghệ thuật của [ROOT.GetCountry.GetNameWithNoTooltip], [target_character.GetSheHe] đã phát triển sự trân trọng sâu sắc đối với văn học, triết học và mỹ thuật. Sự nuôi dưỡng và giáo dục của [target_character.GetHerHis|U] chắc chắn sẽ đặt nền móng cho những thành tựu trong tương lai của [target_character.GetHerHis] với tư cách là một người bảo trợ vĩ đại và nhân vật có ảnh hưởng trong thời kỳ Phục Hưng [ROOT.GetCountry.GetNameWithNoTooltip], mở ra một kỷ nguyên vàng cho văn hóa và nghệ thuật của chúng ta."
-
+ 
  flavor_flo.47.a: "Chúng ta hãy tập trung vào việc đạt được thành tích xuất sắc trong công tác quản lý."
  flavor_flo.47.b: "Chúng ta phải tăng cường các nỗ lực ngoại giao và văn hóa!"
  flavor_flo.47.c: "Việc xây dựng một đội quân hùng mạnh phải được ưu tiên hàng đầu."
@@ -184,7 +191,7 @@
 
  flavor_flo.48.title: "Học viện danh giá của [target_location.GetNameWithNoTooltip]"
  flavor_flo.48.entry: "Học viện danh giá Florence"
- flavor_flo.48.desc: "#italic Accademia delle Arti del Disegno#! là một trong những tổ chức văn hóa và nghệ thuật quan trọng nhất của chúng ta, được thành lập vào năm [target_location.GetName], đóng vai trò là nơi quy tụ các nghệ sĩ, kiến trúc sư và thợ thủ công. Mục đích chính của nó là thúc đẩy và duy trì nghệ thuật, nhấn mạnh vẽ là một kỹ năng cơ bản, và nó đóng vai trò quan trọng trong việc nuôi dưỡng sự xuất sắc về nghệ thuật, cung cấp một nền tảng cho sự trao đổi và hợp tác nghệ thuật. Ảnh hưởng của nó lan rộng ra ngoài [target_location.GetNameWithNoTooltip], định hình các thực tiễn nghệ thuật và nuôi dưỡng tài năng của các nghệ sĩ nổi tiếng trên khắp đất nước chúng ta."
+ flavor_flo.48.desc: "#italicAccademia delle Arti del Disegno#! là một trong những tổ chức văn hóa và nghệ thuật quan trọng nhất của chúng ta, được thành lập vào năm [target_location.GetName], đóng vai trò là nơi quy tụ các nghệ sĩ, kiến trúc sư và thợ thủ công. Mục đích chính của nó là thúc đẩy và duy trì nghệ thuật, nhấn mạnh vẽ là một kỹ năng cơ bản, và nó đóng vai trò quan trọng trong việc nuôi dưỡng sự xuất sắc về nghệ thuật, cung cấp một nền tảng cho sự trao đổi và hợp tác nghệ thuật. Ảnh hưởng của nó lan rộng ra ngoài [target_location.GetNameWithNoTooltip], định hình các thực tiễn nghệ thuật và nuôi dưỡng tài năng của các nghệ sĩ nổi tiếng trên khắp đất nước chúng ta."
  flavor_flo.48.a: "Học viện nên tập trung vào việc trau dồi và thúc đẩy những khát vọng văn hóa của chúng ta!"
  flavor_flo.48.b: "Hãy chỉ đạo các bậc thầy thúc đẩy tư duy khoa học."
  flavor_flo.48.c: "Hãy để học viện trở thành diễn đàn tư tưởng cho tất cả mọi người!"
@@ -194,6 +201,7 @@
  flavor_flo.49.desc: "Trong một thời gian khá dài, triều đình của chúng ta đã thịnh vượng dưới sự dẫn dắt tài tình của [target_character.GetName]. Không gì khác ngoài một bậc thầy về quản lý, ngoại giao và chiến tranh đã đưa chúng ta đến một thời kỳ thịnh vượng và ổn định.\n\nTuy nhiên, vẫn còn một trở ngại giữa sự vươn lên đỉnh cao quyền lực hoàng gia của chúng ta và tình hình hiện tại. Các tiểu lãnh chúa, thành viên thượng viện, quý tộc và thương gia giàu có liên tục đặt ra những yêu cầu đối với quyền lực của [target_character.GetNameWithNoTooltip] và có lẽ đã đến lúc chúng ta phải giải quyết vấn đề gai góc này..."
  flavor_flo.49.a: "Đã đến lúc cải cách."
  flavor_flo.49.b: "Bước đi này có thể vẫn còn quá rủi ro..."
+ variable_golden_age_medici_variable_tt: "The Medici Golden Age has Dawned"
 
  flavor_flo.50.title: "Văn phòng của đêm"
  flavor_flo.50.entry: "$flavor_flo.50.title$"
@@ -209,7 +217,7 @@
  STATIC_MODIFIER_NAME_flo_medici_giraffe_renown: "Một món quà nổi tiếng"
  flo_medici_giraffe_opinion: "Món quà của hươu cao cổ"
  flo_not_accepting_gifts_from_heathens: "Từ chối quà tặng từ người ngoại đạo."
-
+ 
  flavor_flo.52.title: "Con hươu cao cổ chết"
  flavor_flo.52.entry: "$flavor_flo.52.title$"
  flavor_flo.52.desc: "Con hươu cao cổ từ [egyptian_tag.GetName] đã vượt qua được cuộc hành trình đầy nguy hiểm từ [ShowRegionName('egypt_region')] đến [ShowRegionName('italy_region')]. Khi đến nơi, nó đã gây ra sự náo động lớn trong số [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] những người chưa từng thấy một con vật nào như vậy. Sau khi được đưa vào vườn thú, nó đã trở thành một minh chứng tuyệt vời cho sự giàu có mà [ROOT.GetCountry.GetGovernment.GetRulerTitle] đang sở hữu.\n\nTuy nhiên, những ngày đó đã kết thúc, khi chúng tôi nhận được tin khủng khiếp về cái chết bi thảm của con vật. Những người quản lý vườn thú cho rằng con hươu cao cổ đã bị mắc kẹt cổ trong chuồng nhốt và sau khi hoảng loạn, nó đã bị gãy cổ dẫn đến cái chết oan nghiệt."
@@ -249,7 +257,7 @@
  flavor_flo.57.historical_info: "Ngân hàng Medici, được thành lập năm 1397, là một trong những ngân hàng quốc tế có ảnh hưởng nhất và gia đình sở hữu nó là một trong những gia đình giàu có nhất. Một trong những chủ sở hữu của doanh nghiệp này, Cosimo de' Medici, đã giành được đủ ảnh hưởng chính trị để thiết lập bản thân và gia đình mình trở thành những người cai trị Cộng hòa Florence và sau này là Công quốc Tuscany trong vài thế kỷ tiếp theo."
  flavor_flo.57.a: "Đã hiểu."
  flavor_flo.57.b: "Tôi muốn sống cuộc đời của một nhân viên ngân hàng!"
-
+ 
  flavor_flo.58.title: "$flavor_flo.57.title$"
  flavor_flo.58.desc: "$flavor_flo.57.desc$"
  flavor_flo.58.historical_info: "$flavor_flo.57.historical_info$"
@@ -281,6 +289,8 @@
  flavor_flo.62.a: "Chúng tôi chào đón [target_character.GetNameWithNoTooltip] bằng vòng tay rộng mở."
  flavor_flo.62.a.entry: "Chúng tôi chào đón ông ấy bằng vòng tay rộng mở."
  flavor_flo.62.b: "Giàu có không phải là nền tảng cho một hệ thống chính phủ."
+ flo_medici_tag_exists: "[ShowCountryNameIfActive('MEDICI')] [country|e] Exists"
+ our_ruler_is_the_same_as_medici_tag: "The [ruler|e] of [ROOT.GetCountry.GetName] is the same as of the [ShowCountryNameIfActive('MEDICI')]"
 
  flavor_flo.63.title: "[target_character.GetNameWithNoTooltip]"
  flavor_flo.63.entry: "John Hawkwood, một tay sai quân sự người Anh."
@@ -299,12 +309,12 @@
  flavor_vlt.2.title: "Bán hết"
  flavor_vlt.2.entry: "$flavor_vlt.2.title$"
  flavor_vlt.2.desc: "Vừa mới đây, người ta phát hiện ra rằng [target_character.GetName] đã cố gắng bán [target_country.GetFlavorRank] cho một thế lực láng giềng. Phản ứng của người dân rất trái chiều. Thậm chí, [target_country.GetGovernment.GetRulerTitle] đã bị một đám đông giận dữ bắt giữ và đang lên kế hoạch hành hình [target_character.GetHerHim]."
- flavor_vlt.2.historical_info: "$flavor_vlt.1.historical_info$"
- flavor_vlt.2.a: "Treo [target_character.GetHerHim]!"
- flavor_vlt.2.a.entry: "Treo cổ hắn!"
+ flavor_vlt.2.historical_info: "$flavor_vlt.1.historical_info$" 
+ flavor_vlt.2.a: "Treo [target_character.GetHerHim]!" 
+ flavor_vlt.2.a.entry: "Treo cổ hắn!" 
  flavor_vlt.2.b: "Các cuộc bạo loạn sẽ dạy cho [target_character.GetHerHim] một bài học."
  flavor_vlt.2.b.entry: "Các cuộc bạo loạn sẽ dạy cho ông ta một bài học."
-
+ 
  flavor_vlt.3.title: "Hỗn loạn trong [target_country.GetNameWithNoTooltip]"
  flavor_vlt.3.desc_consul_dead: "Người dân của [target_country.GetName] đang nổi dậy chống lại [target_country.GetGovernment.GetRulerTitle] sau khi [target_character.GetSheHe] cố gắng bán đất nước cho một thế lực nước ngoài. Hiện tại, [target_character.GetName] đã chết và nhà nước thực tế đang trong tình trạng vô pháp."
  flavor_vlt.3.desc: "Người dân của [target_country.GetName] đã nổi dậy chống lại [target_country.GetGovernment.GetRulerTitle] sau khi [target_character.GetSheHe] cố gắng bán đất nước cho chúng ta! May mắn thay, [target_character.GetName] đã sống sót qua tình thế khó khăn và việc bảo vệ [target_character.GetHerHis] sẽ là lý do chính đáng để xâm lược đất nước này."
@@ -317,4 +327,4 @@
  FLO_events_will_fire_to_give_more_banks: "Cứ 2-4 năm một lần, chúng tôi sẽ nhận được một [event|e] để thiết lập một [ShowBuildingTypeName('banking_office')] mới tại một [location|e]."
  FLO_end_of_events: "Sẽ không có thêm [event|e] nào được kích hoạt để thêm [ShowBuildingTypeName('banking_office')] vào [location|e]."
  FLO_giraffe_death_information: "Hươu cao cổ sẽ không sống mãi mãi. Chúng tôi ước tính rằng nó có thể sống được khoảng từ 90 đến 180 ngày."
-
+ 

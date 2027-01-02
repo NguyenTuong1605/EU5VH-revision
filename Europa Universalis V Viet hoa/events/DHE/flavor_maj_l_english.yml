@@ -1,5 +1,5 @@
 ﻿l_english:
-
+ 
  flavor_maj.1.title: "Sách Các Vua"
  flavor_maj.1.entry: "$flavor_maj.1.title$"
  flavor_maj.1.desc: "Đỉnh cao của lịch sử và nguồn gốc của nền văn minh chúng ta đều được ghi chép rất đầy đủ. Gần đây, [target_artist.GetName] đã tiếp cận [target_character.GetName] với một đề xuất. Dưới sự chỉ đạo của [target_artist.GetHerHis], một biên niên sử sẽ được viết ra. Tác phẩm văn học này sẽ mô tả chi tiết những người cai trị đã dẫn dắt [ROOT.GetCountry.GetLongName] đến sự vĩ đại. Trong nỗ lực tôn vinh quá khứ và vinh danh những người mà chúng ta đã xây dựng nên [ROOT.GetCountry.GetFlavorRank] vĩ đại này, chúng ta phải cố gắng nhớ về nguồn gốc của mình."
@@ -65,7 +65,7 @@
 
  flavor_maj.10.title: "Phổ biến thơ Kakawin"
  flavor_maj.10.entry: "$flavor_maj.10.title$"
- flavor_maj.10.desc: "Trong bối cảnh văn hóa và xã hội phát triển rực rỡ mà người dân chúng ta đang trải nghiệm, một hình thức văn học mới nổi bật đã xuất hiện. Những bài thơ mới này bắt nguồn từ ảnh hưởng lan rộng của các sử thi như [ShowCultureGroupName('indian_group')], $ramayana$#! và #italic, $mahabarata$#!. Sự lan rộng của các tín ngưỡng nước ngoài và, như một hệ quả tất yếu, sự giao lưu văn hóa, đã dẫn đến những hình thức biểu đạt văn học mới. \n\n Mặc dù chịu ảnh hưởng nặng nề từ các tác phẩm [ShowCultureGroupNameWithNoTooltip('indian_group')] tương ứng, thơ Kakawin không chỉ đơn thuần là sự bắt chước hay thậm chí là bản dịch, mà chúng đã kết hợp thành công sự phong phú về văn hóa trong nước và quốc tế để tạo nên thần thoại và câu chuyện sử thi. Sự biểu đạt nghệ thuật như vậy chắc chắn là dấu hiệu của thời đại hoàng kim của chúng ta, được thúc đẩy bởi ngòi bút của những người như [target_artist.GetName]!#italic"
+ flavor_maj.10.desc: "Giữa lúc văn hóa và xã hội của dân ta đang nở rộ, một thể loại văn chương nổi bật mới đã xuất hiện. Những bài thơ này bắt nguồn từ ảnh hưởng lan tỏa của các sử thi [ShowCultureGroupName('indian_group')] như #italic $ramayana$#! và #italic $mahabarata$#!. Sự truyền bá tín ngưỡng ngoại lai và, kéo theo đó, giao lưu văn hóa đã dẫn đến những hình thức biểu đạt văn học mới.\n\nDù chịu ảnh hưởng sâu đậm từ các tác phẩm [ShowCultureGroupNameWithNoTooltip('indian_group')], thơ Kakawin không đơn thuần là mô phỏng hay dịch lại, bởi chúng hòa quyện thành công vốn văn hóa bản địa và ngoại lai để tạo nên thần thoại sử thi và nghệ thuật kể chuyện đặc sắc. Sự thể hiện nghệ thuật ấy chắc chắn là dấu hiệu của thời hoàng kim, được chắp cánh bởi ngòi bút của những người như [target_artist.GetName]!"
  flavor_maj.10.a: "Được rồi, hãy cấp kinh phí cho những dự án này."
  flavor_maj.10.b: "Chúng ta đừng lãng phí tiền bạc quý giá."
  flavor_maj.10.historical_info: "Việc phổ biến các bài thơ tự sự dài, được viết theo thể thơ với nhịp điệu và vần điệu lấy cảm hứng từ văn học tiếng Phạn, đã đóng một vai trò thiết yếu trong việc định hình bản sắc và văn hóa của xã hội Majapahit."
@@ -92,6 +92,7 @@
  flavor_maj.13.b: "Nước sạch cho người dân."
  flavor_maj.13.c: "Đây chỉ là một khoản chi tiêu phù phiếm, chúng ta không cần đến nó."
  flavor_maj.13.historical_info: "Với hồ nước trũng cùng các điện thờ và kênh dẫn nước, khu phức hợp này tượng trưng cho núi Meru và đại dương vũ trụ trong vũ trụ học Hindu-Phật giáo. Nơi đây được sử dụng cho các nghi lễ thanh tẩy và phản ánh sự coi trọng tính thiêng liêng của nước trong thời kỳ Đế chế Majapahit."
+ variable_maj_had_temples_event_variable_tt: "Our Temples have been Restored"
 
  flavor_maj.14.title: "Candi Surawana"
  flavor_maj.14.entry: "$flavor_maj.14.title$"
@@ -198,4 +199,4 @@
 
  MAJ_we_will_play_as_malacca: "Chúng tôi sẽ ngừng chơi với tư cách là [ROOT.GetCountry.GetName] và sẽ tiếp tục chơi với tư cách là [ShowFormableCountryName('MLC_f')] mới được phát hành."
 
- demak_progress_at_least_20: "Sự thống trị của Sunni ít nhất là 20.0!#r#!"
+ demak_progress_at_least_20: "Sự thống trị của Sunni ít nhất là 20.0!"

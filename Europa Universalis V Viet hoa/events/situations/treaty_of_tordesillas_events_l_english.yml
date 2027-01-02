@@ -47,3 +47,5 @@
  treaty_of_tordesillas.7.a: "Chúng ta hãy mạnh dạn và đón nhận đề xuất của họ."
  treaty_of_tordesillas.7.a.tt: "[GetSituationByKey('treaty_of_tordesillas').MakeScope.GetVariable('var_east_country').GetCountry.GetLongName] và [GetSituationByKey('treaty_of_tordesillas').MakeScope.GetVariable('var_west_country').GetCountry.GetLongName] sẽ đổi chỗ cho nhau về phía thế giới mà mỗi người tuyên bố thuộc về."
  treaty_of_tordesillas.7.b: "Chúng tôi sẽ không chấp nhận yêu cầu vô lý này."
+
+ treaty_of_tordesillas_can_end_tt: "The [GetSituationByKey('treaty_of_tordesillas').GetName] is in its second phase and all treaty relevance has been depleted"

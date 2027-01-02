@@ -1,5 +1,5 @@
 ﻿l_english:
-
+ 
 flavor_nur.1.title: "[target_character.GetNameWithNoTooltip]"
  flavor_nur.1.entry: "Ulman Stromer, thương gia Nuremberg"
  flavor_nur.1.desc: "Ít người thành công trong cuộc sống ở mức độ như [target_character.GetName]. Xuất thân từ một gia đình thương gia, [target_character.GetShortNameWithNoTooltip] đã vô cùng thành công khi kinh doanh khắp [ShowRegionName('italy_region')]. Toàn bộ mạng lưới thương mại do gia đình ông xây dựng chiếm phần lớn trong sự giàu có lưu thông trên bán đảo trù phú này. Tuy nhiên, theo thời gian, thương gia nổi tiếng này mong muốn trở về quê hương và bắt đầu đầu tư vào thị trường của chúng ta, thậm chí còn mang đến nhiều đổi mới từ [ShowRegionNameWithNoTooltip('italy_region')]..."

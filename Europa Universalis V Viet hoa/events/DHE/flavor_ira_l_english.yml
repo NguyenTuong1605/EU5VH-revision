@@ -49,6 +49,7 @@
  flavor_ira.7.entry: "Tārīkh-e 'Ālam-ārā-ye"
  flavor_ira.7.desc: "Sau cả đời làm việc trong bộ máy quan liêu [target_country.GetGovernment.GetAdjective], [target_character.GetName] đã hoàn thành một biên niên sử tuyệt vời về lịch sử của đất nước chúng ta. Bắt đầu từ khi thành lập [target_country.GetFlavorRank], [target_character.GetLastName] tiếp tục kể lại các sự kiện của mỗi vị vua kể từ đó - với trọng tâm rõ ràng vào [target_ruler.GetName]. Những phần gần đây hơn của giai đoạn được đề cập trong biên niên sử được rút ra từ kinh nghiệm phong phú của chính [target_character.GetLastNameWithNoTooltip] trong thời gian [target_character.GetHerHis] phục vụ cho [target_country.Custom('GetSeatOfPower')]."
  flavor_ira.7.a: "Một bản kể lại xuất sắc!"
+ variable_iskander_munshi_tt: "Eskandar Beg Munshi Chronicles the Reign"
 
  flavor_ira.8.title: "An-Najaf al-Ashraf"
  flavor_ira.8.entry: "$flavor_ira.8.title$"
@@ -91,13 +92,13 @@
  flavor_ira.13.title: "[target_culture.GetNameWithNoTooltip] Người dân ở [target_country.GetLongNameWithNoTooltip]"
  flavor_ira.13.entry: "Người Armenia ở Ba Tư"
  flavor_ira.13.desc: "Chinh phục luôn mang đến những người mới cho chúng ta. Đối với người [target_culture.GetName], những chiến binh danh dự của Caucasus, số phận đã định đoạt sự sụp đổ của họ dưới tay [target_character.GetName]. Khi những phần tử ly khai cuối cùng của họ bị dập tắt bằng nhiều cách khác nhau, câu hỏi về việc phải làm gì với dân số của họ đang lơ lửng trên đầu các cố vấn [target_character.GetNameWithNoTooltip] và [target_character.GetHerHis]. Nhiều người trong số [target_country.Custom('GetQizilbashEstateName')] cho rằng chúng ta không cần những kẻ ngoại đạo ngỗ nghịch trong chính quyền của mình. Tuy nhiên, việc cho phép họ phát triển hài hòa dưới ngọn cờ của chúng ta lại có giá trị và tiềm năng phát triển..."
- flavor_ira.13.historical_info: "Luôn có sự tương tác giữa người Armenia và Ba Tư, thậm chí cả triều đại Seljuk cũng đưa nhiều nô lệ và thương nhân Armenia đến Ba Tư. Nhưng cuộc Đại lưu đày (Great Surgun) do 'Abbās Đại đế' thực hiện vào năm 1604-1605 trong cuộc chiến Ottoman-Saffavid, và hàng trăm nghìn người Armenia đã bị cưỡng bức trục xuất đến Ba Tư. Nhiều thành phố của Armenia đã bị cướp phá và san bằng, và phần lớn dân số bị trục xuất đã chết dọc đường. Ở Ba Tư, ban đầu họ được đối xử tốt và được phép phát triển, nhưng sau đó cũng bị buộc phải chấp nhận đạo Hồi và phải chịu sự phân biệt đối xử. Các khu vực bị bỏ hoang được tái định cư bởi các bộ lạc người Thổ Nhĩ Kỳ và người Kurd khác nhau, làm thay đổi đáng kể nhân khẩu học của khu vực.#italic#!"
+ flavor_ira.13.historical_info: "Luôn có sự tương tác giữa người Armenia và Ba Tư, thậm chí cả triều đại Seljuk cũng đưa nhiều nô lệ và thương nhân Armenia đến Ba Tư. Nhưng cuộc Đại lưu đày (Great Surgun) do 'Abbās Đại đế' thực hiện vào năm 1604-1605 trong cuộc chiến Ottoman-Saffavid, và hàng trăm nghìn người Armenia đã bị cưỡng bức trục xuất đến Ba Tư. Nhiều thành phố của Armenia đã bị cướp phá và san bằng, và phần lớn dân số bị trục xuất đã chết dọc đường. Ở Ba Tư, ban đầu họ được đối xử tốt và được phép phát triển, nhưng sau đó cũng bị buộc phải chấp nhận đạo Hồi và phải chịu sự phân biệt đối xử. Các khu vực bị bỏ hoang được tái định cư bởi các bộ lạc người Thổ Nhĩ Kỳ và người Kurd khác nhau, làm thay đổi đáng kể nhân khẩu học của khu vực."
  flavor_ira.13.a: "Hãy cho phép dòng chảy của họ vào xã hội chúng ta!"
  flavor_ira.13.a.tt: "#Y 40%#! trong số [ShowCultureName('armenian_culture')] [people|e] từ #Y 5#! địa điểm đông dân nhất của chúng tôi ở [ShowRegionName('caucasus_region')] sẽ chuyển đến [target_location.GetName]"
  flavor_ira.13.b: "Chúng ta không thể làm suy yếu đẳng cấp thượng lưu của mình."
 
  flavor_ira.14.title: "[ShowCultureNameWithNoTooltip('turkmen_culture')] Tân binh đổ xô đến với các lá cờ"
- flavor_ira.14.entry: "Những người yêu thích văn hóa Turkmenistan đổ xô gia nhập lực lượng vũ trang.$flavor_ira.14.title$"
+ flavor_ira.14.entry: "Những người yêu thích văn hóa Turkmenistan đổ xô gia nhập lực lượng vũ trang."
  flavor_ira.14.desc: "Sau khi rất nhiều vùng đất [ShowCultureName('turkmen_culture')] rơi vào tay [ROOT.GetCountry.GetFlavorRank] của chúng ta, nhiều chiến binh của họ đã lang thang khắp vùng nông thôn cằn cỗi, cướp bóc và quấy rối các thương nhân và nông dân đi đường. Những người đàn ông không còn mục đích, những người từng tràn đầy niềm tin và lòng trung thành với chủ nhân cũ, giờ đây lạc lõng trong một thế giới đang thay đổi nhanh hơn họ, bỏ lại họ phía sau. Đối với những người đàn ông này, chúng ta phải giương cao ngọn cờ của mình và gieo mầm đức tin vào trái tim họ. Hãy kêu gọi những người đàn ông dày dạn kinh nghiệm chiến đấu trên thảo nguyên này và để họ dẫn dắt quân đội của chúng ta đến vinh quang!"
  flavor_ira.14.a: "Tập hợp ngựa lại, chúng ta cùng lên đường lúc bình minh!"
  flavor_ira.14.b: "Chúng chỉ là lũ vô lại!"
@@ -149,7 +150,7 @@
  flavor_ira.21.a.entry: "Hãy biến [ShowLocationNameWithNoTooltip('constantinople')] thành Thủ đô thứ hai của chúng ta."
  flavor_ira.21.b: "[target_location.GetNameWithNoTooltip] sẽ chỉ là một tỉnh khác đối với [ROOT.GetCountry.GetFlavorRank] của chúng ta."
  flavor_ira.21.b.entry: "[ShowLocationNameWithNoTooltip('constantinople')] sẽ chỉ là một tỉnh khác trong vương quốc của chúng ta."
-
+ 
 
  flavor_ira.22.title: "[ShowCultureGroupNameWithNoTooltip('turkic_group')] Tích hợp"
  flavor_ira.22.entry: "Sự hội nhập nhóm người Turk"
@@ -240,7 +241,7 @@
  ira_currency_reforms: "Cải cách tiền tệ"
 
  flavor_ira.37.title: "[ShowCultureNameWithNoTooltip('armenian_culture')] Ảnh hưởng"
- flavor_ira.37.entry: "Ảnh hưởng của văn hóa Armenia$flavor_ira.37.title$"
+ flavor_ira.37.entry: "Ảnh hưởng của văn hóa Armenia"
  flavor_ira.37.desc: "Người [ShowCultureName('armenian_culture')] có thể là thiểu số trong [ROOT.GetCountry.GetFlavorRank], nhưng không ai có thể phủ nhận ảnh hưởng của họ đối với [ROOT.GetCountry.GetName]. Được [ROOT.GetCountry.GetGovernment.GetCourtTitle] ưu ái, họ có thể phát triển mạnh mẽ trong [ROOT.GetCountry.GetFlavorRank], thiết lập nhiều cộng đồng trên khắp vùng đất. Với tầm ảnh hưởng của mình, họ muốn kết hợp những người như [target_character2.GetName] vào [ROOT.GetCountry.GetGovernment.GetCabinetTitle]. Mặc dù điều này sẽ làm hài lòng nhóm thiểu số này, nhưng có những thành viên trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] coi đây là một sự xúc phạm đến chính nền văn hóa [ROOT.GetCountry.GetCulture.GetName]."
  flavor_ira.37.a: "Những người có năng lực được phép vào [ROOT.GetCountry.GetGovernment.GetCabinetTitle]."
  flavor_ira.37.a.entry: "Những người có năng lực được phép tham gia nội các của chúng ta."
@@ -265,7 +266,7 @@
  flavor_ira.40.entry: "Vấn đề Zoroastrian"
  flavor_ira.40.desc: "Người dân [ShowReligionAdjective('zoroastrian')] có thể là người bản địa của [ShowRegionName('persia_region')], nhưng đức tin [ROOT.GetCountry.GetReligion.GetAdjective] của chúng tôi đã thống trị khu vực này trong nhiều thế kỷ, và lối sống của chúng tôi thống trị [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Mặc dù vậy, một số ít vẫn tuân theo giáo lý của [ShowReligionNameWithNoTooltip('zoroastrian')], chống lại lời dạy của Nhà tiên tri, cầu bình an cho Người. Mặc dù họ được [ROOT.GetCountry.GetGovernment.GetEstateName('dhimmi_estate')] bảo vệ, [target_character.GetName] vẫn muốn ép buộc họ cải đạo, điều này không chỉ nhắc nhở họ rằng [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] là người cai trị họ, mà còn làm hài lòng [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] của chúng tôi."
  flavor_ira.40.a: "Họ sẽ học cách thức của [ShowReligionGroupNameWithNoTooltip('muslim')]."
- flavor_ira.40.b: "Chúng tôi sẽ không phớt lờ quyền của họ với tư cách là con người.[ShowReligionAdjectiveWithNoTooltip('zoroastrian')]"
+ flavor_ira.40.b: "Chúng tôi sẽ không phớt lờ quyền của họ với tư cách là con người."
  ira_conversion_of_zoroastrians_tt: "Một lượng lớn [ShowReligionAdjective('zoroastrian')] [pops|e] của chúng ta sẽ chuyển đổi thành [ROOT.GetCountry.GetReligion.GetName], nhưng tất cả [ShowReligionAdjective('zoroastrian')] [pops|e] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
  ira_satisfaction_for_zoroastrians_tt: "Tất cả chúng ta [ShowReligionAdjective('zoroastrian')] [pops|e] sẽ đạt được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
 
@@ -313,6 +314,7 @@
  flavor_ira.46.a: "Chúng ta sẽ không đẩy [ROOT.GetCountry.GetFlavorRank] vào tình trạng hỗn loạn."
  flavor_ira.46.a.entry: "Chúng ta sẽ không đẩy vương quốc vào hỗn loạn."
  flavor_ira.46.b: "Chúng tôi sẵn sàng chiến đấu chống lại những kẻ giả mạo này."
+ variable_ira_qajar_dynasty_rebellion_flag_tt: "The Qajar Tribes are in Rebellion"
  qajar_pretenders: "[ShowDynastyNameWithNoTooltip('qajar_dynasty')] Kẻ giả mạo"
 
  flavor_ira.47.title: "Sự trỗi dậy của triều đại [ShowDynastyNameWithNoTooltip('safavid_dynasty')]"
@@ -320,7 +322,7 @@
  flavor_ira.47.a: "Chúng ta hãy giao đất cho [ShowDynastyNameWithNoTooltip('safavid_dynasty')] dòng."
  flavor_ira.47.a.tt: "[GetCountry('ABL').GetLongName] sẽ được thành lập như [ShowSubjectTypeName('vassal')] của chúng ta tại [target_area.GetName] với [target_character.GetName] là người cai trị. Chúng ta sẽ chuyển giao quyền sở hữu khu vực và các vùng lõi của chúng ta ở đó cho họ."
  flavor_ira.47.b: "Họ sẽ không chiếm được đất đai của chúng ta."
- flavor_ira.47.c: "Cách làm của họ khiến chúng ta tò mò...[ShowReligiousSchoolNameWithNoTooltip('safavid_school')]"
+ flavor_ira.47.c: "Cách làm của họ khiến chúng ta tò mò..."
 
  flavor_ira.48.title: "Chủ nghĩa quân phiệt của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_ira.48.entry: "$flavor_ira.48.title$"
@@ -359,11 +361,12 @@
  flavor_ira.1000.a: "Sự cạnh tranh này là di sản của chúng ta..."
  flavor_ira.1000.a.tt: "Chúng ta sẽ tạo điều kiện cho nhiều [events|e] hơn nữa, điều này càng làm trầm trọng thêm [target_country.GetName]"
  flavor_ira.1000.b: "...nhưng đó không nhất thiết phải là số phận của chúng ta."
+ variable_strongest_beylik_variable_tt: "We are the Strongest of the Beyliks"
  flavor_ira.1001.a: "Cuối cùng, chúng sẽ phải quỳ gối trước chúng ta."
 
  flavor_ira.1010.title: "$qizilbash$ Các cuộc nổi dậy ở [target_location.GetNameWithNoTooltip]"
  flavor_ira.1010.entry: "Các cuộc nổi dậy Qizilbash ở nước ngoài"
- flavor_ira.1010.desc: "Với sự trỗi dậy của [ShowReligionName('shia')] trong khu vực [ShowRegionName('persia_region')], [root_country.Custom('GetQizilbashEstateName')] của nước láng giềng [target_country.GetLongName] của chúng ta dường như đang gặp phải những hoàn cảnh ngày càng khó khăn hơn. Họ đã liên lạc với chúng ta để yêu cầu sự hỗ trợ chống lại những kẻ thống trị [target_country.GetAdjectiveWithNoTooltip] của họ và giải phóng [target_location.GetName] khỏi sự kìm kẹp của [ShowReligionName('sunni')]."
+ flavor_ira.1010.desc: "Với sự trỗi dậy của [ShowReligionName('shia')] trong vùng [ShowRegionName('persia_region')], [root_country.Custom('GetQizilbashEstateName')] của nước láng giềng [target_country.GetLongName] của chúng ta dường như đang gặp phải những hoàn cảnh ngày càng khó khăn hơn. Họ đã liên lạc với chúng ta để yêu cầu sự hỗ trợ chống lại những kẻ thống trị [target_country.GetAdjectiveWithNoTooltip] của họ và giải phóng [target_location.GetName] khỏi sự kìm kẹp của [ShowReligionName('sunni')]."
  flavor_ira.1010.historical_info: "Kể từ khi Ismail trẻ tuổi, người đứng đầu triều đại Safavid, rũ bỏ ách thống trị của Aq Qoyunlu để tự xưng là $rank_kingdom_persian_ruler_male$ của Iran vào năm 1501, dị giáo Qizilbash đã ngày càng mạnh lên ở Anatolia. Gần cuối triều đại của Bayezid II, $qizilbash$ đã nổi dậy chống lại những nỗ lực tập trung hóa của chế độ Sunni của Ottoman. Được $rank_kingdom_persian_ruler_male$ Ismail ủng hộ, và lợi dụng cuộc tranh giành quyền kế vị giữa các con trai của Bayezid, những kẻ nổi loạn đã đe dọa thay đổi tiến trình lịch sử Ottoman..."
  flavor_ira.1010.a: "Hỗ trợ [target_country.GetCulture.GetNameWithNoTooltip] $qizilbash$."
  flavor_ira.1010.a.entry: "Hỗ trợ $qizilbash$ của họ."
@@ -375,7 +378,7 @@
  flavor_ira.1011.a.tt: "Mọi [ShowReligionName('shia')] [pop|e] trong [THIS.GetProvince.GetName] sẽ bị ép buộc chuyển đổi thành [ShowReligionName('sunni')]. #Y 10%#! dân số sẽ bị #R mất#! trong quá trình này"
  flavor_ira.1011.b: "Chúng ta có thể chờ đợi họ."
  flavor_ira.1011.c: "Hãy nhượng bộ trước yêu cầu của họ."
- flavor_ira.1011.c.tt: "Mỗi [location|e] được sở hữu trong  thay đổi [control|e] bằng #R -100.0%#![ROOT.GetVariable('var_target_area').GetName]"
+ flavor_ira.1011.c.tt: "Mọi [location|e] thuộc sở hữu tại [ROOT.GetVariable('var_target_area').GetName] thay đổi [control|e] #R -100.0%#!"
 
  flavor_ira.1020.title: "Chiến dịch [root_country.GetAdjectiveWithNoTooltip] chống lại [target_country.GetNameWithNoTooltip]"
  flavor_ira.1020.entry: "Chiến dịch của Đế quốc Ottoman chống lại Ba Tư"
@@ -400,6 +403,7 @@
  flavor_ira.1101.desc: "Tầng lớp quý tộc của [target_country.GetName] cũng giống như bất kỳ tầng lớp nào khác: bao gồm các thành viên trong xã hội sở hữu đất đai và tận tâm với các vấn đề chiến tranh của nhà nước. Tương tự như tất cả các gia tộc quý tộc trong lịch sử, tầng lớp quý tộc của chúng ta cố gắng mở rộng ảnh hưởng của họ đối với nhà nước bằng cách làm suy yếu quyền cai trị của [target_country.GetGovernment.GetRulerTitle], làm suy yếu quyền lực của [target_character.GetHerHis]. \n\n[origin_character.GetName] đã có sự khôn ngoan và tầm nhìn xa để dự đoán cuộc đấu tranh quyền lực, và do đó đã thành lập [ShowUnitDefinitionNameWithNoTooltip('a_ghilman')]. Giờ đây, dưới sự cai trị tài giỏi của [target_character.GetName], quyền lực chính trị của tất cả các phe phái đã bị loại bỏ. Cả [target_country.GetGovernment.GetEstateName('nobles_estate')] lẫn [target_country.Custom('GetQizilbashEstateName')] đều không có sự ủng hộ của các nhà lãnh đạo quân sự khác để áp đặt ý chí của họ lên [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  flavor_ira.1101.a: "Chia để trị."
  flavor_ira.1101.b: "Tuy nhiên, có lẽ chúng ta cần đến sự ảnh hưởng của họ vào lúc này."
+ variable_ira_ghilman_event_tt: "The Ghilman Slave-Soldiers Rise in Influence"
 
  flavor_ira.1200.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ShowReligionNameWithNoTooltip('shia')]"
  flavor_ira.1200.entry: "$IRA_ADJ$ Shia"

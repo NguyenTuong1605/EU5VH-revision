@@ -1,5 +1,5 @@
 ﻿l_english:
- charter_manila_galleon.title: "Cấp phép một chiếc thuyền Galleon Manila"
- charter_manila_galleon.desc: "Khi tuyến đường về băng qua Thái Bình Dương đã được khảo sát và chứng minh khả thi, đại dương không còn là rào cản mà trở thành con đường. Hãy trang bị một chiếc galleon lớn trên bờ biển phía tây, chất đầy khoang bằng bạc và cho con tàu đi theo tuyến phía bắc đến châu Á rồi trở về — bạc mang đi, lụa và gia vị mang về. Chi phí ban đầu nặng nề và hành trình kéo dài, nhưng chỉ cần một chiếc galleon cập bờ an toàn cũng đủ bù đắp nhiều lần. Nó sẽ không trở lại trong vòng một năm, và biển khơi có thể nuốt chửng nó; nhưng nếu nó về nhà, tài lộc cũng sẽ theo về."
- charter_manila_galleon.a: "Trang bị galleon và chất đầy bạc của mùa."
- manila_galleon_charter_cooldown_tt: "Chúng ta đã không cấp phép Manila Galleon trong 5 năm qua"
+ charter_manila_galleon.title: "Charter a Manila Galleon"
+ charter_manila_galleon.desc: "With the return route across the Pacific charted and proven, the ocean is no longer a barrier but a road. Let us fit out a great galleon on our western coast, load her holds with silver, and send her along the northern passage to Asia and back — silver going out, silk and spices coming home. The outlay is heavy and the voyage long, but a single galleon safely returned pays for itself many times over. She will not be back within the year, and the sea may yet take her; but if she comes home, so will her fortune."
+ charter_manila_galleon.a: "Fit out the galleon and load the season's silver."
+ manila_galleon_charter_cooldown_tt: "We have not chartered a Manila Galleon in the past 5 years"

@@ -10,6 +10,7 @@
  flavor_khm.1001.desc: "[ShowBuildingTypeName('khmer_baray')] hiện đã xuống cấp trầm trọng đến mức chúng ta sẽ không còn có thể sử dụng nguồn dự trữ nước khổng lồ của nó để cung cấp cho người dân nữa."
  flavor_khm.1001.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_khm.1001.a.entry: "$common_string_curses$"
+ variable_khm_baray_in_disrepair_tt: "The Barays of [ShowLocationName('angkor')] have Fallen into Disrepair"
 
  flavor_khm.1100.title: "Sự mất mát của [target_art.GetNameWithNoTooltip]"
  flavor_khm.1100.entry: "Tượng Phật Ngọc đang bị bao vây."

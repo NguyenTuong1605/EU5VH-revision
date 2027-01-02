@@ -203,7 +203,7 @@
  ship_name_triumph: "Chiến thắng"
  ship_name_trusty: "Đáng tin cậy"
  ship_name_unicorn: "Kỳ lân"
- ship_name_union: "Công đoàn"
+ ship_name_union: "Liên hiệp"
  ship_name_unity: "Đoàn kết"
  ship_name_valiant: "Dũng cảm"
  ship_name_vanguard: "Tiên phong"
@@ -220,72 +220,72 @@
  ship_name_warspite: "Warspite"
  ship_name_zealous: "Nhiệt huyết"
 
- ship_name_anfarwol: "Anfarwol" # Bất tử
- ship_name_ardderchog: "Ardderchog" # Xuất sắc
- ship_name_brwd: "Brwd" # Mạnh mẽ
- ship_name_brwdfrydig: "Brwdfrydig" # Nhiệt tình
- ship_name_cadarn: "Cadarn" # Mạnh mẽ
- ship_name_cain: "Cain" # Công bằng
- ship_name_cawr: "Cawr" # Người khổng lồ
- ship_name_cerddgar: "Cerddgar" # Du dương
- ship_name_clyd: "Clyd" # Ấm cúng
- ship_name_cyfareddol: "Cyfareddol" # Phấn khởi
+ ship_name_anfarwol: "Anfarwol" # Immortal
+ ship_name_ardderchog: "Ardderchog" # Excellent
+ ship_name_brwd: "Brwd" # Fierce
+ ship_name_brwdfrydig: "Brwdfrydig" # Enthusiastic
+ ship_name_cadarn: "Cadarn" # Strong
+ ship_name_cain: "Cain" # Fair
+ ship_name_cawr: "Cawr" # Giant
+ ship_name_cerddgar: "Cerddgar" # Melodious
+ ship_name_clyd: "Clyd" # Cozy
+ ship_name_cyfareddol: "Cyfareddol" # Exhilarating
  ship_name_cymreig: "Cymreig" # Welsh
- ship_name_cywir: "Cywir" # Chính xác
- ship_name_cywirdeb: "Cywirdeb" # Tính toàn vẹn
- ship_name_dewr: "Dewr" # Dũng cảm
- ship_name_direidus: "Direidus" # Nhanh nhẹn
- ship_name_dirgel: "Dirgel" # Bí ẩn
- ship_name_dirgelwch: "Dirgelwch" # Bí ẩn
- ship_name_eglurhaol: "Eglurhaol" # Trong suốt
- ship_name_eithriadol: "Eithriadol" # Đặc biệt
- ship_name_euraid: "Euraid" # Vàng
- ship_name_fflamgoch: "Fflamgoch" # Ngọn lửa đỏ
- ship_name_galwadwy: "Galwadwy" # Đáng tin cậy
- ship_name_garw: "Garw" # Thô ráp
- ship_name_gloyw: "Gloyw" # Sáng
- ship_name_gorfoledd: "Gorfoledd" # Vui vẻ
- ship_name_gorlif: "Golif" # Hùng vĩ
- ship_name_gwawr: "Gwawr" # Bình minh
- ship_name_gwyntog: "Gwyntog" # Gió
- ship_name_haerllug: "Haerllug" # Hùng vĩ
- ship_name_heddwen: "Heddwen" # Hòa bình trắng
- ship_name_heddychlon: "Heddychlon" # Bình yên
+ ship_name_cywir: "Cywir" # Correct
+ ship_name_cywirdeb: "Cywirdeb" # Integrity
+ ship_name_dewr: "Dewr" # Brave
+ ship_name_direidus: "Direidus" # Agile
+ ship_name_dirgel: "Dirgel" # Mysterious
+ ship_name_dirgelwch: "Dirgelwch" # Mystery
+ ship_name_eglurhaol: "Eglurhaol" # Transparent
+ ship_name_eithriadol: "Eithriadol" # Exceptional
+ ship_name_euraid: "Euraid" # Golden
+ ship_name_fflamgoch: "Fflamgoch" # Red flame
+ ship_name_galwadwy: "Galwadwy" # Reliable
+ ship_name_garw: "Garw" # Rough
+ ship_name_gloyw: "Gloyw" # Bright
+ ship_name_gorfoledd: "Gorfoledd" # Joyful
+ ship_name_gorlif: "Golif" # Majestic
+ ship_name_gwawr: "Gwawr" # Dawn
+ ship_name_gwyntog: "Gwyntog" # Windy
+ ship_name_haerllug: "Haerllug" # Majestic
+ ship_name_heddwen: "Heddwen" # White peace
+ ship_name_heddychlon: "Heddychlon" # Peaceful
  ship_name_helyg: "Helyg" # Willow
- ship_name_hirfelyn: "Hirfelyn" # Răng nanh dài
- ship_name_hirionedd: "Hirionedd" # Sự thật
- ship_name_hudolus: "Hudolus" # Mê hoặc
- ship_name_hynod: "Hynod" # Phi thường
- ship_name_iaithlawn: "Iaithlawn" # Ngôn ngữ học
- ship_name_iraidd: "Iraidd" # Tức giận
- ship_name_jawdropping: "Syfrdanol" # Ngạc nhiên
- ship_name_lleddf: "Lleddf" # Mượt mà
- ship_name_llongyfarch: "Llongyfarch" # Xin chúc mừng
- ship_name_lluddias: "Lluddias" # Lén lút
- ship_name_llwyd: "Llwyd" # Xám
- ship_name_llyfn: "Llyfn" # Mượt mà
- ship_name_llygadwyllt: "Llygadwyllt" # Mắt hoang dã
- ship_name_llygaid-wen: "Llygaid-wen" # Mắt trắng
- ship_name_lysieuol: "Lysieuol" # Cây thân thảo
- ship_name_mawreddog: "Mawreddog" # Hùng vĩ
- ship_name_medrus: "Medrus" # Có kỹ năng
- ship_name_melyngoch: "Melyngoch" # Vàng-đỏ
- ship_name_mewnfwyafn: "Mewnfwyafn" # Sâu nhất
- ship_name_morol: "Morol" # Đại dương
- ship_name_nawddgar: "Nawddgar" # Bảo vệ
- ship_name_noddfa: "Noddfa" # Thánh địa
+ ship_name_hirfelyn: "Hirfelyn" # Long fang
+ ship_name_hirionedd: "Hirionedd" # Truth
+ ship_name_hudolus: "Hudolus" # Enchanting
+ ship_name_hynod: "Hynod" # Extraordinary
+ ship_name_iaithlawn: "Iaithlawn" # Linguistic
+ ship_name_iraidd: "Iraidd" # Furious
+ ship_name_jawdropping: "Syfrdanol" # Jaw-dropping
+ ship_name_lleddf: "Lleddf" # Smooth
+ ship_name_llongyfarch: "Llongyfarch" # Congratulations
+ ship_name_lluddias: "Lluddias" # Stealthy
+ ship_name_llwyd: "Llwyd" # Grey
+ ship_name_llyfn: "Llyfn" # Smooth
+ ship_name_llygadwyllt: "Llygadwyllt" # Wild-eyed
+ ship_name_llygaid-wen: "Llygaid-wen" # White-eyed
+ ship_name_lysieuol: "Lysieuol" # Herbaceous
+ ship_name_mawreddog: "Mawreddog" # Majestic
+ ship_name_medrus: "Medrus" # Skilled
+ ship_name_melyngoch: "Melyngoch" # Yellow-red
+ ship_name_mewnfwyafn: "Mewnfwyafn" # Deepest
+ ship_name_morol: "Morol" # Ocean
+ ship_name_nawddgar: "Nawddgar" # Protective
+ ship_name_noddfa: "Noddfa" # Sanctuary
  ship_name_oerfel: "Oerfel" # Frosty
- ship_name_olau: "Olau" # Ánh sáng
- ship_name_parhadol: "Parhadol" # Bền bỉ
- ship_name_poblogaidd: "Poblogaidd" # Phổ biến
- ship_name_rhamantus: "Rhamantus" # Lãng mạn
- ship_name_sefyllfa: "Sefyllfa" # Vị trí
- ship_name_seren: "Seren" # Ngôi sao
- ship_name_talgarth: "Talgarth" # Pháo đài cao
- ship_name_taranau: "Taranau" # Sấm sét
- ship_name_tosturiol: "Tosturiol" # Gây rối
- ship_name_uchelgeisiol: "Uchelgeisiol" # Tham vọng
- ship_name_unben: "Unben" # Lãnh đạo
- ship_name_wawddeg: "Wawddeg" # ồn ào
- ship_name_ymylchgrawn: "Ymylchgrawn" # Vùng ngoại vi
- ship_name_ynfydgar: "Ynfydgar" # Tuyệt vời
+ ship_name_olau: "Olau" # Light
+ ship_name_parhadol: "Parhadol" # Enduring
+ ship_name_poblogaidd: "Poblogaidd" # Popular
+ ship_name_rhamantus: "Rhamantus" # Romantic
+ ship_name_sefyllfa: "Sefyllfa" # Position
+ ship_name_seren: "Seren" # Star
+ ship_name_talgarth: "Talgarth" # High-fortress
+ ship_name_taranau: "Taranau" # Thunderous
+ ship_name_tosturiol: "Tosturiol" # Disruptive
+ ship_name_uchelgeisiol: "Uchelgeisiol" # Ambitious
+ ship_name_unben: "Unben" # Leader
+ ship_name_wawddeg: "Wawddeg" # Boisterous
+ ship_name_ymylchgrawn: "Ymylchgrawn" # Periphery
+ ship_name_ynfydgar: "Ynfydgar" # Magnificent

@@ -13,7 +13,7 @@
  flavor_hun.2.b: "Hãy cập nhật thông tin cho hội đồng hiện tại."
  flavor_hun.2.c: "[janos_hunyadi.GetName] sẽ là vị Vua mới của chúng ta."
  flavor_hun.2.c.entry: "$name_john.hungarian_language$ Hunyadi sẽ là vị vua mới của chúng ta."
- flavor_hun.110.title: "Một cuộc cải cách cho [ROOT.GetCountry.GetNameWithNoTooltip]"
+ flavor_hun.110.title: "Một Cải cách cho [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_hun.110.entry: "$flavor_hun.110.title$"
  flavor_hun.110.desc: "Vị vua kính yêu của chúng ta [ruler.GetName] có một tầm nhìn cho [ROOT.GetCountry.GetName] — một tầm nhìn về một vương quốc hiện đại và thịnh vượng, không hề thua kém bất kỳ triều đình châu Âu nào khác. [ruler.GetSheHe|U] đã bắt đầu áp dụng những ý tưởng [ruler.GetHerHis] và tập hợp sự ủng hộ từ những bộ óc tiến bộ nhất trong triều đình. Thời điểm để khởi động một cuộc cải cách thực sự mang tính cách mạng đã đến."
  flavor_hun.110.historical_info: "Trong thời kỳ trị vì của Mathias Corvinus, ông đã thay đổi đáng kể nhà nước và xã hội Hungary. Ông đã thành công trong việc tăng thu nhập hoàng gia một cách đáng kể bằng cách thuyết phục các thành viên nghèo hơn trong Quốc hội, những người không thể tham dự thường xuyên, đồng ý nộp thuế trước nhiều năm, bằng cách thiết lập một hệ thống thu thuế thường xuyên và hiệu quả, đồng thời giao cho các chuyên gia có chức năng riêng biệt quản lý ngân khố."
@@ -42,11 +42,11 @@
  flavor_hun.150.a: "Chúng ta phải đoàn kết chống lại kẻ thù của Cơ Đốc giáo!"
  flavor_hun.160.title: "Cuộc nổi dậy của nông dân Hungary"
  flavor_hun.160.entry: "$flavor_hun.160.title$"
- flavor_hun.160.desc: "Một kế hoạch tập hợp một đội quân cho cuộc thập tự chinh trong tương lai chống lại Đế chế Ottoman đã phản tác dụng nghiêm trọng. Nhiệm vụ tuyển mộ và huấn luyện quân đội được giao cho György Dózsa, một cựu chiến binh dày dạn kinh nghiệm từ các cuộc chiến chống lại người Thổ Nhĩ Kỳ, nhưng cũng là một lính đánh thuê với lòng trung thành đáng ngờ. Dózsa tiến hành huấn luyện và trang bị cho một đội quân khổng lồ được tuyển mộ từ những tầng lớp nghèo khổ và bị tước quyền nhất trong xã hội Hungary. Với vũ khí trong tay và một chút huấn luyện, những nông dân, sinh viên và linh mục nông thôn này tỏ ra háo hức chống lại chủ nhân của họ hơn là hành quân chống lại người Thổ Nhĩ Kỳ, và một trong những cuộc nổi dậy của nông dân lớn nhất trong lịch sử vương quốc chúng ta hiện đang diễn ra sôi nổi. Các trang viên bị đốt phá và cướp bóc, các giáo sĩ bị đóng cọc và các quan chức chính phủ bị tra tấn đến chết.\n"
+ flavor_hun.160.desc: "Một kế hoạch tập hợp một đội quân cho cuộc thập tự chinh trong tương lai chống lại Đế chế Ottoman đã phản tác dụng nghiêm trọng. Nhiệm vụ tuyển mộ và huấn luyện quân đội được giao cho György Dózsa, một cựu chiến binh dày dạn kinh nghiệm từ các cuộc chiến chống lại người Thổ Nhĩ Kỳ, nhưng cũng là một lính đánh thuê với lòng trung thành đáng ngờ. Dózsa tiến hành huấn luyện và trang bị cho một đội quân khổng lồ được tuyển mộ từ những tầng lớp nghèo khổ và bị tước quyền nhất trong xã hội Hungary. Với vũ khí trong tay và một chút huấn luyện, những nông dân, sinh viên và linh mục nông thôn này tỏ ra háo hức chống lại chủ nhân của họ hơn là hành quân chống lại người Thổ Nhĩ Kỳ, và một trong những cuộc nổi dậy của nông dân lớn nhất trong lịch sử vương quốc chúng ta hiện đang diễn ra sôi nổi. Các trang viên bị đốt phá và cướp bóc, các giáo sĩ bị đóng cọc và các quan chức chính phủ bị tra tấn đến chết."
  flavor_hun.160.a: "Đồ phản loạn!"
  flavor_hun.170.title: "Tamás Bakócz"
  flavor_hun.170.entry: "$flavor_hun.170.title$"
- flavor_hun.170.desc: "Với tư cách là Giám mục, Hồng y và thành viên Hội đồng Hoàng gia, nhân cách năng động của Tamás Bakócz đã phục vụ vương quốc chúng ta rất tốt. Sau một nền giáo dục và sự nghiệp vững chắc, Bakócz đã nắm quyền chi phối chính sách đối ngoại cũng như các vấn đề nội bộ của Hungary. Một trong những nền tảng của chính sách đối ngoại của Bakócz là chúng ta phải vun đắp mối quan hệ chặt chẽ với những người cai trị Áo ở Vienna, chỉ có họ mới có thể giúp chúng ta chống lại người Thổ Nhĩ Kỳ.\n"
+ flavor_hun.170.desc: "Với tư cách là Giám mục, Hồng y và thành viên Hội đồng Hoàng gia, nhân cách năng động của Tamás Bakócz đã phục vụ vương quốc chúng ta rất tốt. Sau một nền giáo dục và sự nghiệp vững chắc, Bakócz đã nắm quyền chi phối chính sách đối ngoại cũng như các vấn đề nội bộ của Hungary. Một trong những nền tảng của chính sách đối ngoại của Bakócz là chúng ta phải vun đắp mối quan hệ chặt chẽ với những người cai trị Áo ở Vienna, chỉ có họ mới có thể giúp chúng ta chống lại người Thổ Nhĩ Kỳ."
  flavor_hun.170.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
  flavor_hun.170.a.entry: "$common_string_alright$"
  hun_bakocz_foreign_policy: "Chính sách ủng hộ Habsburg của Tamás Bakócz"
@@ -63,7 +63,7 @@
  flavor_hun.181.a: "Tội phản quốc!"
  flavor_hun.190.title: "Nạn cướp bóc ở Thượng Hungary"
  flavor_hun.190.entry: "$flavor_hun.190.title$"
- flavor_hun.190.desc: "Sau cuộc Thập tự chinh giành Varna, các cuộc chiến tranh Hussite và các cuộc đấu tranh nội bộ của Hungary trong những năm 1430 và 1440, một số lượng lớn lính đánh thuê có tay nghề cao đã rơi vào tình trạng thất nghiệp. Không thể kiếm sống bằng bất kỳ cách nào khác, những người này đã chọn cách tự làm giàu bằng cách cướp bóc và tàn phá. Trong một số trường hợp, các quý tộc địa phương đã tham gia cùng những kẻ gây rối và dường như hy vọng sử dụng những binh lính này để tạo ra một nền tảng quyền lực mạnh mẽ hơn cho chính họ. Không nghi ngờ gì nữa, cuộc nổi dậy sẽ bị lực lượng địa phương của chúng ta dập tắt theo thời gian, nhưng điều đó có thể gây ra tổn thất đáng kể cho nền kinh tế địa phương.\n"
+ flavor_hun.190.desc: "Sau cuộc Thập tự chinh giành Varna, các cuộc chiến tranh Hussite và các cuộc đấu tranh nội bộ của Hungary trong những năm 1430 và 1440, một số lượng lớn lính đánh thuê có tay nghề cao đã rơi vào tình trạng thất nghiệp. Không thể kiếm sống bằng bất kỳ cách nào khác, những người này đã chọn cách tự làm giàu bằng cách cướp bóc và tàn phá. Trong một số trường hợp, các quý tộc địa phương đã tham gia cùng những kẻ gây rối và dường như hy vọng sử dụng những binh lính này để tạo ra một nền tảng quyền lực mạnh mẽ hơn cho chính họ. Không nghi ngờ gì nữa, cuộc nổi dậy sẽ bị lực lượng địa phương của chúng ta dập tắt theo thời gian, nhưng điều đó có thể gây ra tổn thất đáng kể cho nền kinh tế địa phương."
  flavor_hun.190.a: "Chúng ta phải tiêu diệt bọn cướp này!"
  flavor_hun.190.b: "Hãy để các lãnh chúa địa phương lo liệu."
  flavor_hun_show_rebels_tt: "Khoảng [ROOT.GetVariable('display_num_rebelling_pops_variable').GetValue|V0]#Y K#! [pops|e] trên [ROOT.GetVariable('display_num_locations_variable').GetValue|V0] [locations|e] ở [ShowAreaName('slovakia_area')] sẽ mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e]"
@@ -81,9 +81,9 @@
  flavor_hun.220.entry: "$flavor_hun.220.title$"
  flavor_hun.220.desc: "Với sự sụp đổ của Serbia, một lượng lớn người tị nạn Serbia đã bắt đầu tràn vào biên giới của chúng ta từ phía nam. Họ tìm kiếm một mái nhà mới trong biên giới của chúng ta và nhiều người đã bắt đầu định cư ở khu vực xung quanh [belgrade_localized.GetName], để bắt đầu cuộc sống mới giữa những người đồng hương của họ, những người đã được chúng ta bảo vệ."
  flavor_hun.220.a: "Có chỗ cho tất cả mọi người..."
- flavor_hun.230.title: "Thượng hội đồng [debrecen_province.GetNameWithNoTooltip]"
+ flavor_hun.230.title: "Công nghị [debrecen_province.GetNameWithNoTooltip]"
  flavor_hun.230.entry: "Thượng hội đồng tỉnh Debrecen"
- flavor_hun.230.desc: "Kể từ khi các nhà tư tưởng Calvin bắt đầu truyền bá tư tưởng tôn giáo của họ, họ đã có một lượng tín đồ đông đảo trong vương quốc của chúng ta. Những tư tưởng Calvin như tiền định đã được cả giới quý tộc và thường dân đón nhận, và các trường học và cao đẳng Tin Lành Cải cách đã bắt đầu mọc lên ở nhiều tỉnh thành của chúng ta. Với sự chấp nhận dè dặt của Tuyên ngôn Helvetic thứ hai, các nhà thờ Tin Lành Cải cách cũng đã bắt đầu hợp nhất với các nhà thờ Tin Lành Cải cách khác trong thời đại chúng ta. Tuy nhiên, giới giáo sĩ Công giáo luôn là những người ủng hộ mạnh mẽ quyền lực hoàng gia và nhìn nhận những diễn biến này với sự ngờ vực. Mặc dù mạnh mẽ, Giáo hội Tin Lành Cải cách vẫn còn non trẻ và dễ bị tổn thương. Chúng ta có muốn tạo điều kiện cho Giáo hội Tin Lành Cải cách phát triển hay nên cố gắng loại bỏ nó trước khi quá muộn?[ROOT.GetCountry.GetAdjective]\n"
+ flavor_hun.230.desc: "Kể từ khi các nhà tư tưởng Calvin bắt đầu truyền bá tư tưởng tôn giáo của họ, họ đã có một lượng tín đồ đông đảo trong vương quốc của chúng ta. Những tư tưởng Calvin như tiền định đã được cả giới quý tộc và thường dân đón nhận, và các trường học và cao đẳng Tin Lành Cải cách đã bắt đầu mọc lên ở nhiều tỉnh thành của chúng ta. Với sự chấp nhận dè dặt của Tuyên ngôn Helvetic thứ hai, các nhà thờ Tin Lành Cải cách cũng đã bắt đầu hợp nhất với các nhà thờ Tin Lành Cải cách khác trong thời đại chúng ta. Tuy nhiên, giới giáo sĩ Công giáo luôn là những người ủng hộ mạnh mẽ quyền lực hoàng gia và nhìn nhận những diễn biến này với sự ngờ vực. Mặc dù mạnh mẽ, Giáo hội Tin Lành Cải cách vẫn còn non trẻ và dễ bị tổn thương. Chúng ta có muốn tạo điều kiện cho Giáo hội Tin Lành Cải cách phát triển hay nên cố gắng loại bỏ nó trước khi quá muộn?"
  flavor_hun.230.a: "Đã đến lúc mời các tu sĩ Dòng Tên."
  hun_invited_jesuits: "Các tu sĩ Dòng Tên được mời"
  flavor_hun.230.b: "Đã đến lúc tiến hành cải cách!"
@@ -119,7 +119,7 @@
  flavor_hun.290.b: "Chúng ta không cần thêm những kẻ lừa đảo nữa."
  flavor_hun.300.title: "Liên đoàn các thành phố của Thượng Hungary"
  flavor_hun.300.entry: "$flavor_hun.300.title$"
- flavor_hun.300.desc: "Nhiều mỏ giàu có ở Thượng Hungary có tầm quan trọng sống còn đối với lợi ích kinh tế của chúng ta và do đó thường được hưởng nhiều quyền tự do hơn so với các khu định cư khác trong nước. Câu tục ngữ Đức 'Stadtluft macht frei' (Không khí thành phố giải phóng) đúng với cả các thành phố và bất kỳ nông nô nào có thể tìm đường vào các cộng đồng. Với nguồn cung vàng khan hiếm trên khắp châu Âu, các liên minh thành phố hiện giàu có và tự tin hơn bao giờ hết. Tuy nhiên, một số quý tộc của chúng ta lập luận rằng chúng ta đang cho phép họ quá tự do và ít nhất chúng ta nên yêu cầu họ đóng góp vào việc phòng thủ đất nước.\n"
+ flavor_hun.300.desc: "Nhiều mỏ giàu có ở Thượng Hungary có tầm quan trọng sống còn đối với lợi ích kinh tế của chúng ta và do đó thường được hưởng nhiều quyền tự do hơn so với các khu định cư khác trong nước. Câu tục ngữ Đức 'Stadtluft macht frei' (Không khí thành phố giải phóng) đúng với cả các thành phố và bất kỳ nông nô nào có thể tìm đường vào các cộng đồng. Với nguồn cung vàng khan hiếm trên khắp châu Âu, các liên minh thành phố hiện giàu có và tự tin hơn bao giờ hết. Tuy nhiên, một số quý tộc của chúng ta lập luận rằng chúng ta đang cho phép họ quá tự do và ít nhất chúng ta nên yêu cầu họ đóng góp vào việc phòng thủ đất nước."
  flavor_hun.300.a: "Họ cũng phải đóng góp như mọi người khác!"
  STATIC_MODIFIER_NAME_hun_city_league_obligation: "Hàng phòng thủ Liên đoàn Thành phố"
  STATIC_MODIFIER_DESC_hun_city_league_obligation: "Ngành khai thác mỏ địa phương hiện đang phát triển mạnh ở tỉnh này và để đổi lại việc khai thác, các liên đoàn thành phố địa phương đang đóng góp vào quốc phòng của đất nước."
@@ -210,14 +210,14 @@
  flavor_hun.400.historical_info: "Được thành lập vào năm 1367, là một trong những trường đại học sớm nhất ở Trung Âu, với sự chúc phúc của Giáo hoàng Urban V và ảnh hưởng của Giám mục William xứ Koppenbach, trường chủ yếu được thành lập để giảng dạy luật Giáo hội và tiếng Latinh, giúp sinh viên Hungary không cần phải đi du học. Mặc dù tồn tại không lâu, trường đại học đã có những đóng góp đáng kể dưới sự hướng dẫn của các nhân vật như Galvano di Bologna và Giám mục Bálint Alsáni, cuối cùng tan rã vào cuối thế kỷ 14. Đại học Pécs hiện đại tiếp nối di sản trí tuệ của trường, và một phần lịch sử thời trung cổ của trường được tưởng niệm trong một triển lãm lịch sử đại học chuyên biệt."
  flavor_hun.410.title: "Hội Rồng"
  flavor_hun.410.entry: "$flavor_hun.410.title$"
- flavor_hun.410.desc: "[turkish_scope.GetAdjective] [turkish_scope.GetFlavorRank] đặt ra mối đe dọa ngày càng leo thang không chỉ đối với vùng Balkan mà còn đối với toàn thể Cơ Đốc giáo. Mặc dù  hiện tại đã đoàn kết nhiều chiến binh cao quý, nhưng trọng tâm của nó vẫn là tinh thần hiệp sĩ hơn là trực tiếp chống lại #italic Tai họa của Chúa#!.\n\n[ruler_scope.GetName] đã triệu tập các thành viên của hội và các nhà lãnh đạo quốc gia khác để thảo luận về việc thành lập : một #Y Hội Hiệp sĩ mới#! chuyên nhằm làm suy yếu [turkish_scope.GetNameWithNoTooltip] và bảo vệ Cơ Đốc giáo trong thời điểm khó khăn này.[ShowChivalricOrderName('order_of_saint_george')][ShowChivalricOrderName('order_of_the_dragon')]"
- flavor_hun.410.a: "Thời điểm cho  đã đến.[ShowChivalricOrderNameWithNoTooltip('order_of_the_dragon')]"
- flavor_hun.410.a.tt: "Mỗi #Y $romanian_language$#!, #Y $hungarian_language$#!, #Y $serbo_croatian_language$#! hoặc #Y $albanian_language$#! nói [country|e] sẽ có thể tham gia [ShowChivalricOrderName('order_of_the_dragon')]"
+ flavor_hun.410.desc: "[turkish_scope.GetFlavorRank] [turkish_scope.GetAdjective] đang là mối đe dọa ngày một lớn không chỉ với vùng Balkan mà với cả Kitô giới. Tuy [ShowChivalricOrderName('order_of_saint_george')] hiện có đã quy tụ nhiều chiến binh cao quý, trọng tâm của hội vẫn là tinh thần hiệp sĩ hơn là trực tiếp chống lại #italic Ngọn roi của Chúa#!.\n\n[ruler_scope.GetName] đã triệu tập các thành viên hội cùng nhiều lãnh đạo khác để bàn việc lập [ShowChivalricOrderName('order_of_the_dragon')]: một #Y Hội Hiệp sĩ#! mới chuyên làm suy yếu [turkish_scope.GetNameWithNoTooltip] và che chở Kitô giới trong thời khắc nguy nan này."
+ flavor_hun.410.a: "Thời của [ShowChivalricOrderNameWithNoTooltip('order_of_the_dragon')] đã đến."
+ flavor_hun.410.a.tt: "Mọi [country|e] nói #Y $romanian_language$#!, #Y $hungarian_language$#!, #Y $serbo_croatian_language$#! hoặc #Y $albanian_language$#! đều có thể gia nhập [ShowChivalricOrderName('order_of_the_dragon')]"
  flavor_hun.410.b: "Chúng ta có thể tự mình đối mặt với mối đe dọa [turkish_scope.GetAdjectiveWithNoTooltip]!"
  flavor_hun.410.b.entry: "Chúng ta có thể tự mình đối phó với mối đe dọa của chúng!"
  flavor_hun.410.historical_info: "Trong bối cảnh hỗn loạn chính trị và các mối đe dọa từ cả trong và ngoài nước, Sigismund của Luxembourg, Vua Hungary, đã thành lập Huân chương Rồng vào ngày 12 tháng 12 năm 1408, cùng với hoàng hậu Barbara von Cilli. Ban đầu được hình thành như một hội, huân chương này lấy Thánh George làm thánh bảo trợ và lấy cảm hứng từ Huân chương Thánh George do Vua Charles I của Hungary thành lập. Với nhiệm vụ bảo vệ chế độ quân chủ Hungary, Giáo hội Công giáo và toàn thể Kitô giáo, huân chương đã đoàn kết giới quý tộc trong một mục tiêu chung và trở thành biểu tượng của cuộc đấu tranh chống lại "Kẻ thù xảo quyệt" - chủ yếu là người Thổ Ottoman. Thông qua biểu tượng ouroboros và chữ thập đỏ, huân chương đã tạo nên một bản sắc độc đáo, ràng buộc các thành viên bằng lời thề trung thành với nhà vua, hoàng hậu và người thừa kế của họ, hứa hẹn sự bảo vệ của hoàng gia, vinh dự và đặc quyền để đổi lấy sự phục vụ tận tụy."
  flavor_hun.411.title: "$flavor_hun.410.title$"
- flavor_hun.411.desc: "[ruler_scope.GetName] của [founder_of_order_of_the_dragon.GetLongName] đã mời [our_ruler.GetName] tham gia một cuộc thảo luận quan trọng: việc thành lập . Mục đích được cho là của nó là xây dựng một mạng lưới các thành viên của hội sẽ sát cánh bên nhau chống lại mối đe dọa ngày càng tăng từ người Thổ Nhĩ Kỳ [turkish_scope.GetAdjective].[ShowChivalricOrderName('order_of_the_dragon')]"
+ flavor_hun.411.desc: "[ruler_scope.GetName] của [founder_of_order_of_the_dragon.GetLongName] đã mời [our_ruler.GetName] dự một cuộc bàn luận trọng đại: việc thành lập [ShowChivalricOrderName('order_of_the_dragon')]. Mục đích của hội được cho là xây dựng một mạng lưới thành viên sát cánh bên nhau trước mối đe dọa ngày càng lớn từ người Turk [turkish_scope.GetAdjective]."
  flavor_hun.411.a: "Mệnh lệnh này sẽ đảm bảo tương lai của chúng ta."
  flavor_hun.411.b: "Chúng ta có thể tự xử lý [turkish_scope.GetNameWithNoTooltip] rồi."
  flavor_hun.411.b.entry: "Chúng ta có thể tự xử lý chúng rồi."
@@ -233,7 +233,7 @@
  flavor_hun.420.c.tt: "Trận đấu không phân thắng bại"
  flavor_hun.421.title: "Giải đấu đấu thương [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_hun.421.entry: "$flavor_hun.421.title$"
- flavor_hun.421.desc: "Trong khi sự phổ biến của đấu thương đang giảm dần ở Châu Âu, [ruler_scope.GetName] vẫn cam kết duy trì truyền thống hiệp sĩ. Ông coi giải đấu là ngọn hải đăng của danh dự và thậm chí đã đưa ra những phần thưởng mới cho những người tham gia chiến thắng.\n\n Để phù hợp với truyền thống này, [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã ban hành một giải đấu lớn khác trong năm nay, tạo ra một nền tảng cho những người giỏi nhất trong số [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta tranh giành sự ưu ái của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHerFormal|U]. Hai ứng cử viên - [first_tournament_participant.GetName] và [second_tournament_participant.GetName] - đặc biệt đã thể hiện tài năng xuất chúng trong giải đấu. Trận đấu tay đôi cuối cùng của họ sắp diễn ra, và chỉ một trong số họ có thể được [ROOT.GetCountry.GetGovernment.GetRulerTitle] ưu ái.[ruler_scope.GetHeShe|U]"
+ flavor_hun.421.desc: "Trong khi sự phổ biến của đấu thương đang giảm dần ở Châu Âu, [ruler_scope.GetName] vẫn cam kết duy trì truyền thống hiệp sĩ. Ông coi giải đấu là ngọn hải đăng của danh dự và thậm chí đã đưa ra những phần thưởng mới cho những người tham gia chiến thắng.\n\n Để phù hợp với truyền thống này, [ROOT.GetCountry.GetGovernment.GetRulerTitle] đã ban hành một giải đấu lớn khác trong năm nay, tạo ra một nền tảng cho những người giỏi nhất trong số [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta tranh giành sự ưu ái của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHerFormal|U]. Hai ứng cử viên - [first_tournament_participant.GetName] và [second_tournament_participant.GetName] - đặc biệt đã thể hiện tài năng xuất chúng trong giải đấu. Trận đấu tay đôi cuối cùng của họ sắp diễn ra, và chỉ một trong số họ có thể được [ROOT.GetCountry.GetGovernment.GetRulerTitle] ưu ái."
  flavor_hun.421.a: "Ưu ái [first_tournament_participant.GetNameWithNoTooltip]."
  flavor_hun.421.a.entry: "Ưu tiên thí sinh đầu tiên."
  flavor_hun.421.a.tt: "Chúng ta sẽ ưu tiên [first_tournament_participant.GetName] trong cuộc đấu tay đôi. Nếu [first_tournament_participant.GetSheHe] thắng, chúng ta sẽ nhận được thêm một điểm cộng trong [prestige|e]"
@@ -247,7 +247,7 @@
  flavor_hun.422.tournament_winning_character_small_loss: "Mặc dù giành chiến thắng, rõ ràng là các trận chiến đã đòi hỏi sự cống hiến từ [ROOT.GetCharacter.GetNameWithNoTooltip]. Một vết thương ngoài da và nhiễm trùng sau đó sẽ mãi mãi hạn chế kỹ năng võ thuật của [ROOT.GetCharacter.GetHerHis], dù không nhiều."
  flavor_hun.422.tournament_winning_character_big_loss: "Chiến thắng phải trả giá rất đắt. Mặc dù [ROOT.GetCharacter.GetNameWithNoTooltip] thể hiện kỹ năng vượt trội của [ROOT.GetCharacter.GetHerHis], số phận lại có những dự định khác cho [ROOT.GetCharacter.GetHerHim]. Do một cú ngã nặng trong cuộc đấu thương, chân của [ROOT.GetCharacter.GetNameWithNoTooltip] đã bị tổn thương không thể phục hồi, buộc [ROOT.GetCharacter.GetHerHim] phải rút lui khỏi các hoạt động chiến đấu."
  flavor_hun.422.tournament_losing_character_big_gain: "Mặc dù bị đánh bại, [ROOT.GetCharacter.GetNameWithNoTooltip] có thể coi [ROOT.GetCharacter.GetHerselfHimself] là may mắn. Trong khi nhiều người tham gia khác có thể đã bị thương hoặc thậm chí mất mạng, [ROOT.GetCharacter.GetNameWithNoTooltip] chỉ bị trầy xước nhẹ và tổn thương lòng tự trọng."
- flavor_hun.422.tournament_losing_character_small_gain: "Thất bại trong một giải đấu thường đồng nghĩa với tổn thương về thể chất. Mặc dù [ROOT.GetCharacter.GetHerHis] đã cố gắng hết sức, [ROOT.GetCharacter.GetNameWithNoTooltip] vẫn không thể chịu đựng được những cú đánh của đối thủ và cuối cùng bị thương ở phần thịt, vết thương này sau đó bị nhiễm trùng. May mắn thay, căn bệnh đã không cướp đi sinh mạng của [ROOT.GetCharacter.GetHerHis], nhưng những trận chiến trong tương lai sẽ khiến hiệp sĩ kiệt sức hơn.[ROOT.GetCharacter.GetHerHis]"
+ flavor_hun.422.tournament_losing_character_small_gain: "Thất bại trong một giải đấu thường đồng nghĩa với tổn thương về thể chất. Mặc dù [ROOT.GetCharacter.GetHerHis] đã cố gắng hết sức, [ROOT.GetCharacter.GetNameWithNoTooltip] vẫn không thể chịu đựng được những cú đánh của đối thủ và cuối cùng bị thương ở phần thịt, vết thương này sau đó bị nhiễm trùng. May mắn thay, căn bệnh đã không cướp đi sinh mạng của [ROOT.GetCharacter.GetHerHis], nhưng những trận chiến trong tương lai sẽ khiến hiệp sĩ kiệt sức hơn."
  flavor_hun.422.tournament_losing_character_small_loss: "Mặc dù [ROOT.GetCharacter.GetNameWithNoTooltip] đã thể hiện kỹ năng của [ROOT.GetCharacter.GetHerHis], nhưng số phận lại có những dự định khác cho [ROOT.GetCharacter.GetHerHim]. Do một cú ngã nặng trong cuộc đấu thương, chân của [ROOT.GetCharacter.GetNameWithNoTooltip] đã bị tổn thương không thể phục hồi, buộc [ROOT.GetCharacter.GetHerHim] phải giải nghệ khỏi các hoạt động chiến đấu."
  flavor_hun.422.tournament_losing_character_big_loss: "Tham gia một giải đấu không phải là hoạt động không tiềm ẩn rủi ro chết người. Thật không may cho [ROOT.GetCharacter.GetNameWithNoTooltip], việc thua cuộc trong giải đấu không chỉ là một đòn giáng mạnh vào lòng tự trọng của [ROOT.GetCharacter.GetHerHis] với tư cách là một hiệp sĩ, mà còn là dấu chấm hết cho cuộc đời của [ROOT.GetCharacter.GetHerHis]. Một cú đánh trực diện trong cuộc đấu thương đã đẩy [ROOT.GetCharacter.GetNameWithNoTooltip] ngã khỏi [ROOT.GetCharacter.GetHerHis] ngựa, con ngựa đã giẫm chết [ROOT.GetCharacter.GetHerHim] ngay sau đó."
  flavor_hun.422.fallback: "[ROOT.GetCharacter.GetNameWithNoTooltip] đã có khoảng thời gian vui vẻ trong những hoạt động thú vị này."
@@ -260,23 +260,23 @@
  flavor_hun.430.c: "Hãy cứ để nguyên như vậy. Đó là một dấu hiệu từ trời."
  flavor_hun.430.d: "Hãy tìm ra thủ phạm! Đánh đòn hắn và bất cứ ai dám than phiền về tình trạng của vương miện!"
 
- flavor_hun.440.title: "Truyền thống bị phá vỡ"
+ flavor_hun.440.title: "Truyền thống bị phá vỡ" 
  flavor_hun.440.desc: "Từ thời vua Béla III, [scope_holy_crown_of_hungary.GetName] đã được dùng để đăng quang cho mọi vị vua.\n\n Truyền thống đó kết thúc vào ngày hôm nay, khi [ruler_scope.GetName] lên ngôi [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của [ROOT.GetCountry.GetName] với một chiếc vương miện khác trên đầu.\n\n [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] vô cùng bất mãn trước việc thiếu Vương miện Thánh và nhiều người cho rằng lễ đăng quang không thể thực sự hợp lệ nếu không có nó."
  flavor_hun.440.a: "Chúng ta phải lấy lại nó bằng mọi giá!"
-
+ 
  flavor_hun.450.title: "Mở rộng Lâu đài [ShowLocationNameWithNoTooltip('buda')]"
  flavor_hun.450.entry: "Mở rộng Lâu đài Phật Đản"
  flavor_hun.450.desc: "Khi tầm ảnh hưởng và quyền lực của quốc gia chúng ta tiếp tục phát triển, nhu cầu cấp thiết về một dinh thự hoàng gia xứng tầm với sự tráng lệ, giàu có và uy tín của [GetCountry('HUN').GetName] ngày càng trở nên cấp thiết. Lâu đài [ShowLocationName('buda')], nằm trên những ngọn đồi hùng vĩ nhìn ra thủ đô của chúng ta, là biểu tượng cho chủ quyền và di sản của chúng ta. Tuy nhiên, cấu trúc hiện tại của nó lại kém xa so với nhiều cung điện hoàng gia của các cường quốc phương Tây, và không còn là một nơi cư trú phù hợp để phản ánh quyền lực và sự giàu có của quốc gia chúng ta. Có những lời kêu gọi biến Lâu đài [ShowLocationNameWithNoTooltip('buda')] thành một nơi ngự trị lộng lẫy của hoàng gia - một nơi thậm chí còn vượt trội hơn cả những cung điện tráng lệ của hoàng gia phương Tây."
  flavor_hun.450.a: "Ý tưởng tuyệt vời!"
  flavor_hun.450.b: "Nó sẽ quá tốn kém."
-
+ 
  flavor_hun.460.title: "Biên niên sử được soi sáng"
  flavor_hun.460.entry: "$flavor_hun.460.title$"
  flavor_hun.460.desc: "Nhận thức được bề dày lịch sử phong phú của [ROOT.GetCountry.GetAdjective] và nhu cầu bảo tồn di sản của chúng ta cho các thế hệ tương lai, [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã xem xét việc đặt hàng một biên niên sử mới ghi lại lịch sử hàng thế kỷ của chúng ta. Được thực hiện bởi các nhà sử học và nghệ sĩ giỏi nhất của [ROOT.GetCountry.GetFlavorRank], tác phẩm nghệ thuật vĩ đại này sẽ là một kiệt tác minh họa, được tạo ra để mô tả những sự kiện quan trọng nhất đã định hình nên tiến trình lịch sử của [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Biên niên sử như vậy sẽ là minh chứng cho quá khứ của chúng ta và sẽ là biểu tượng trường tồn của bản sắc văn hóa và niềm tự hào dân tộc. Tuy nhiên, một tác phẩm nghệ thuật đồ sộ như vậy cũng sẽ đòi hỏi nguồn kinh phí đáng kể."
  flavor_hun.460.a: "Chúng ta phải trân trọng lịch sử hào hùng của mình."
  flavor_hun.460.b: "Chúng ta nên đầu tư vào những thứ quan trọng hơn."
  flavor_hun.460.historical_info: "#italic Biên niên sử minh họa#! là một bản thảo được minh họa công phu ghi lại các sự kiện quan trọng trong lịch sử Hungary, được vua Louis I của Hungary ủy thác thực hiện vào thế kỷ 14."
-
+ 
  flavor_hun.470.title: "Privilegium Pro Slavis"
  flavor_hun.470.entry: "$flavor_hun.470.title$"
  flavor_hun.470.desc: "Một cuộc xung đột đã nổ ra trong [ROOT.GetCountry.GetFlavorRank] của chúng ta giữa cộng đồng [ShowCultureName('slovak')] và [ShowCultureName('german_carpathian')] về truyền thống lâu đời luân phiên chức thị trưởng thành phố và duy trì số ghế ngang nhau trong hội đồng thành phố. Các đại diện [ShowCultureNameWithNoTooltip('german_carpathian')], được củng cố bởi ảnh hưởng ngày càng tăng và sức mạnh kinh tế của họ, đã tỏ ra coi thường những phong tục cổ xưa này, dẫn đến căng thẳng và bất mãn ngày càng gia tăng trong dân chúng [ShowCultureNameWithNoTooltip('slovak')]. Chúng ta phải đưa ra quyết định về lập trường của mình trong vấn đề tế nhị này."
@@ -286,7 +286,7 @@
  support_slovak_side: "Tất cả [ShowCultureName('slovak')] [pops|e] trong [ShowAreaName('slovakia_area')] lợi ích [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
  support_german_carpathian_side: "Tất cả [ShowCultureName('german_carpathian')] [pops|e] trong [ShowAreaName('slovakia_area')] lợi ích [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
  flavor_hun.470.historical_info: "#italic Privilegium Pro Slavis#! là một sắc lệnh do Vua Louis I ban hành năm 1381, trao đặc quyền cho cộng đồng người Slovak, những người phàn nàn về việc người Đức không tôn trọng các phong tục cũ, chẳng hạn như quyền luân phiên làm thị trưởng thành phố và duy trì số ghế ngang nhau trong hội đồng thành phố, thường dẫn đến xung đột khi những đặc quyền này bị coi thường hoặc vi phạm."
-
+ 
  flavor_hun.480.title: "[GetCountry('HAB').GetAdjectiveWithNoTooltip] Cuộc nổi dậy của quý tộc"
  flavor_hun.480.entry: "Cuộc nổi dậy của giới quý tộc Áo"
  flavor_hun.480.desc: "Quyền thống trị của chúng ta đối với vùng đất [GetCountry('HAB').GetAdjective] ngày càng khó duy trì do yêu cầu về quyền và sự đại diện của người dân địa phương, cũng như cảm giác không có tiếng nói trong các vấn đề nhà nước với tư cách là một quốc gia bị khuất phục. Một số người cho rằng cuộc khủng hoảng có thể được giải quyết bằng cách khôi phục quyền tự trị [GetCountry('HAB').GetAdjectiveWithNoTooltip]. Mặc dù cải cách và phân quyền như vậy chắc chắn không phải là kết quả mong muốn từ phía chúng ta, vì nhượng bộ trước các cuộc nổi dậy sẽ là một sự ô nhục và mất danh dự, nhưng cuộc khủng hoảng nội bộ sâu sắc mà chúng ta hiện đang phải đối mặt cần phải được giải quyết."
@@ -294,14 +294,14 @@
  flavor_hun.480.b: "Chúng ta nên nhượng bộ trước những yêu cầu của họ."
  austrian_nobles: "Cuộc nổi dậy của giới quý tộc Áo"
  austrian_nobles_joining: "Tất cả [ShowCultureName('danube_bavarian')] [pops|e] sẽ tham gia [austrian_nobles.GetName]"
-
+ 
  flavor_hun.490.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hun.490.entry: "Balázs Magyar"
  flavor_hun.490.desc: "[target_character.GetName] là một chỉ huy chủ chốt của Quân đội Đen của [ROOT.GetCountry.GetName], từng giữ chức Ban của [ShowAreaName('croatia_area')], [ShowAreaName('slavonia_area')], [ShowAreaName('bosnia_area')], Voivode của [ShowAreaName('transylvania_area')] và đội trưởng của Cao nguyên. Tài năng chiến đấu và lòng trung thành của [target_character.GetLastNameWithNoTooltip] đối với [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] đã giúp ông nổi bật trong quân đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. [target_character.GetShortNameWithNoTooltip] đã đóng vai trò quan trọng trong nhiều trận chiến trên khắp [ROOT.GetCountry.GetNameWithNoTooltip], [GetCountry('BOH').GetName] và [ShowRegionName('balkan_region')]. Quân đội Đen được hưởng lợi rất nhiều từ khả năng lãnh đạo xuất sắc của [target_character.GetLastNameWithNoTooltip], và giờ là lúc chúng ta vinh danh người anh hùng của [ROOT.GetCountry.GetNameWithNoTooltip] vì nhiều năm cống hiến bằng cách trao cho ông một vị trí và sự công nhận xứng đáng."
  flavor_hun.490.a: "Ông ấy phải lãnh đạo quân đội của chúng ta một lần nữa!"
  flavor_hun.490.b: "Chúng tôi sẽ tận dụng chuyên môn của ông ấy ở những lĩnh vực khác."
  flavor_hun.490.historical_info: "Balázs Magyar, một vị tướng lừng danh của Quân đội Đen, đóng vai trò then chốt trong lực lượng quân sự của Vua Matthias Corvinus. Quân đội Đen, một lực lượng lính đánh thuê thường trực, đã chinh phục phần lớn lãnh thổ Áo và hơn một nửa Vương quốc Bohemia, giành được những chiến thắng quan trọng trước Đế quốc Ottoman. Tài năng lãnh đạo và những đóng góp chiến lược của Magyar là yếu tố quan trọng dẫn đến những thành tựu này, biến ông trở thành một nhân vật chủ chốt trong lịch sử quân sự Hungary."
-
+ 
  flavor_hun.500.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hun.500.entry: "Pál Kinizsi"
  flavor_hun.500.desc: "[target_character.GetName] là một nhân vật huyền thoại của quân đội chúng ta, đã từng phục vụ [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] trong một thời gian dài. Vị cựu chiến binh này đã tham gia vô số trận chiến và giành được nhiều chiến thắng trước các dân tộc [ShowCultureName('turkish_culture')] và những người khác, và nhờ kỹ năng quân sự xuất chúng của mình, [target_character.GetLastNameWithNoTooltip] chưa từng thua một trận nào trong suốt sự nghiệp. Trong một thời gian khá dài, ông là người duy nhất chịu trách nhiệm phòng thủ các vùng lãnh thổ rộng lớn trải dài từ [ShowAreaName('slavonia_area')] đến [ShowAreaName('transylvania_area')] và cũng đã nắm giữ nhiều vị trí hành chính khác nhau. Khi sự nghiệp quân sự của ông đang dần kết thúc, [ROOT.GetCountry.GetFlavorRank] có cơ hội tận dụng chuyên môn của ông ở một lĩnh vực khác. Chúng ta nên sử dụng kỹ năng của ông như thế nào?"
@@ -309,14 +309,7 @@
  flavor_hun.500.b: "Hãy đề nghị anh ấy một vị trí tại [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_hun.500.b.entry: "Hãy đề nghị anh ấy một vị trí tại tòa án."
  flavor_hun.500.historical_info: "Kinizsi là một trong những vị tướng tài năng và nổi tiếng nhất trong đội quân Hắc quân của Vua Matthias Corvinus. Tài năng lãnh đạo xuất sắc của ông trong các chiến dịch chống Ottoman vào cuối thế kỷ XV đã để lại dấu ấn lâu dài. Đặc biệt, Kinizsi đã đánh bại Ali Bey trong Trận Breadfield năm 1479 dù quân số ít hơn 3 người. Chiến thắng lớn này đảm bảo rằng người Thổ Nhĩ Kỳ sẽ không dám tấn công Hungary trong nhiều năm tới."
-
- flavor_hun.510.title: "[ShowBuildingTypeNameWithNoTooltip('bibliotheca_corviniana')]"
- flavor_hun.510.entry: "Thư viện Corviniana"
- flavor_hun.510.desc: "Khi [ShowInstitutionName('renaissance')] lan rộng khắp lục địa như một đám cháy rừng, thổi bùng ngọn lửa tri thức và sự hồi sinh văn hóa, [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta đã rộn ràng với những khả năng mà nó mang lại. Các học giả, nghệ sĩ và nhà tư tưởng đã bắt đầu tụ họp tại các thành phố của chúng ta, được truyền cảm hứng bởi làn sóng ý tưởng mới đang lan rộng khắp [ShowContinentName('europe')]. Một đề xuất đã được đưa ra - xây dựng một thư viện lớn ở [ROOT.GetCountry.GetCapital.GetName] - một thư viện sẽ thu hút các học giả từ khắp nơi và biến [GetCountry('HUN').GetName] thành một thành trì của [ShowInstitutionNameWithNoTooltip('renaissance')]. Tuy nhiên, việc tài trợ cho một dự án đầy tham vọng như vậy sẽ khá tốn kém. Liệu chúng ta có nên đầu tư vào việc xây dựng [ShowBuildingTypeName('bibliotheca_corviniana')] không?"
- flavor_hun.510.a: "Tuyệt vời!"
- flavor_hun.510.b: "Chúng ta không đủ khả năng chi trả."
- flavor_hun.510.historical_info: "Matthias Corvinus, được mệnh danh là "Vua Phục Hưng", là một người bảo trợ vĩ đại cho nghệ thuật và khoa học. Trong thời kỳ trị vì của ông, Hungary trở thành quốc gia đầu tiên ngoài Ý đón nhận phong trào Phục Hưng, và Thư viện Corviniana trở thành một trong những đóng góp lớn nhất của ông cho sự phục hưng văn hóa ở Hungary. Nó đóng vai trò là trung tâm giao lưu học thuật và giữ vai trò then chốt trong việc phổ biến kiến thức khắp cả nước. Các học giả từ khắp châu lục đã đổ về thư viện, góp phần vào sự sôi động trí tuệ của thời kỳ Phục Hưng. Nó là biểu tượng cho sự nhiệt huyết trí tuệ của thời kỳ Phục Hưng ở Hungary và sức mạnh của sự bảo trợ trong việc nuôi dưỡng tri thức và sự đổi mới."
-
+ 
  flavor_hun.520.title: "Lâu đài Bran"
  flavor_hun.520.entry: "$flavor_hun.520.title$"
  flavor_hun.520.desc: "Mặc dù dãy núi Carpathian cung cấp cho chúng ta một tuyến phòng thủ tự nhiên, nhưng các đèo núi lại là điểm yếu có thể tạo điều kiện cho kẻ thù dễ dàng xâm nhập vào đất nước. Người dân địa phương [ShowCultureName('german_transylvanian')] đề xuất đầu tư chung để xây dựng một lâu đài ở [ShowLocationName('brasov')] nhằm bảo vệ một trong những đèo núi."
@@ -324,7 +317,7 @@
  flavor_hun.520.b: "Tăng cường các biện pháp phòng thủ rộng hơn sẽ là một quyết định khôn ngoan hơn."
  flavor_hun.520.c: "Chúng tôi không đủ khả năng đầu tư."
  flavor_hun.520.historical_info: "Lâu đài Bran được xây dựng vào thế kỷ 14 bởi người Đức vùng Transylvania ở Kronstadt như một pháo đài để bảo vệ con đèo chiến lược trên núi và củng cố quyền kiểm soát khu vực."
-
+ 
  flavor_hun.530.title: "[ShowCultureNameWithNoTooltip('slovak')] Sự thức tỉnh quốc gia"
  flavor_hun.530.entry: "Sự thức tỉnh dân tộc Slovakia"
  flavor_hun.530.desc: "Thượng [GetCountry('HUN').GetName] luôn là quê hương của cả người [ShowCultureName('slovak')] và nhiều nhóm khác nhau đến khai thác các mỏ giàu có trong khu vực. Được truyền cảm hứng từ phong trào toàn Slav đang phát triển mạnh mẽ và lý tưởng của [ShowInstitutionName('enlightenment')], các trí thức và những người có tầm nhìn [ShowCultureNameWithNoTooltip('slovak')] mơ ước về một quốc gia [ShowCultureNameWithNoTooltip('slovak')] thống nhất, được hưởng vị thế đặc biệt và quyền tự trị trong vương quốc. Họ miệt mài làm việc để hệ thống hóa và tổ chức ngôn ngữ [ShowCultureNameWithNoTooltip('slovak')], đặt nền móng cho một truyền thống văn học riêng biệt. Việc đón nhận tinh thần phục hưng dân tộc nhiệt thành này có thể thúc đẩy tinh thần đoàn kết và niềm tự hào giữa người [ShowCultureNameWithNoTooltip('slovak')], nhưng việc nhượng bộ yêu cầu tự trị của họ cuối cùng có thể dẫn đến sự chia cắt đất nước chúng ta."
@@ -333,14 +326,14 @@
  flavor_hun.530.historical_info: "Mặc dù Phong trào Thức tỉnh Dân tộc Slovakia cuối cùng đã dẫn đến việc chuẩn hóa ngôn ngữ Slovak và sự phát triển của một số thể chế văn hóa, nhưng giấc mơ về một nền tự trị chưa bao giờ thành hiện thực, vì chính phủ đã đáp trả bằng một loạt luật đàn áp nhằm thúc đẩy ngôn ngữ và bản sắc Hungary bằng cách hy sinh quyền lợi của các dân tộc thiểu số trong nước."
  hungary_accepted_slovak_autonomy: "Tất cả [ShowCultureName('slovak')] [pops|e] đạt được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
  hungary_rejected_slovak_autonomy: "Tất cả [ShowCultureName('slovak')] [pops|e] đều thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]"
-
+ 
  flavor_hun.540.title: "Nhiệm vụ của [target_character.GetNameWithNoTooltip]"
  flavor_hun.540.entry: "Người Đức vùng Transylvania cải đạo sang đạo Tin Lành"
  flavor_hun.540.desc: "[target_character.GetName] là một nhân vật then chốt trong bối cảnh tôn giáo và trí thức của [ShowAreaName('transylvania_area')], hiện đang đóng vai trò quan trọng trong việc truyền bá [ShowReligionName('lutheran')] trong cộng đồng [ShowCultureName('german_transylvanian')]. Sinh ra ở [ShowLocationName('fagaras')], [target_character.GetShortNameWithNoTooltip] là một học giả, nhà nhân văn và giáo sĩ chịu ảnh hưởng sâu sắc bởi tư tưởng của Cải cách Tin lành. Được giáo dục ở Đức và thấm nhuần tinh thần Cải cách, ông trở về [ShowAreaNameWithNoTooltip('transylvania_area')] với lòng nhiệt thành truyền bá các nguyên tắc của [ShowReligionNameWithNoTooltip('lutheran')]. Dưới ảnh hưởng của [target_character.GetShortNameWithNoTooltip], người Saxon ở [ShowAreaNameWithNoTooltip('transylvania_area')] bắt đầu đón nhận giáo lý Tin lành. Những bài thuyết giảng hùng hồn, các tác phẩm học thuật và sự vận động không mệt mỏi cho cải cách của ông đã gây được tiếng vang với nhiều người trong cộng đồng địa phương, dẫn đến một sự chuyển dịch dần dần nhưng đáng kể khỏi [ShowReligionName('catholic')] truyền thống."
  flavor_hun.540.a: "Vậy thì cứ như thế đi."
  hungary_transylvanian_germans_convert: "#Y 30%#! của tất cả [ShowCultureName('german_transylvanian')] [pops|e] ôm [ShowReligionName('lutheran')]."
  flavor_hun.540.historical_info: "Việc người Saxon cải đạo sang đạo Tin Lành dưới sự lãnh đạo của Honterus đã có tác động sâu sắc đến bản sắc tôn giáo và văn hóa của Transylvania. Ảnh hưởng của ông lớn đến mức, ngoại trừ một số khu vực nhỏ vẫn kiên định theo Công giáo, phần lớn các vùng đất có người Saxon sinh sống ở Transylvania đã chấp nhận đạo Tin Lành."
-
+ 
  flavor_hun.550.title: "[ShowLocationNameWithNoTooltip('vienna')] - Một Thủ đô mới"
  flavor_hun.550.entry: "Vienna - Thủ đô mới"
  flavor_hun.550.desc: "Với bước tiến thắng lợi vào lãnh thổ [ShowAreaName('austria_area')], quân đội của chúng ta đã giành được chiến thắng vang dội bằng cách chiếm được Thành phố Hoàng gia [ShowLocationName('vienna')]. Để thiết lập quyền thống trị và khẳng định quyền kiểm soát vững chắc đối với khu vực và [GetUniqueInternationalOrganization('hre').GetName], một số người đề nghị chúng ta nên chuyển [ROOT.GetCountry.GetGovernment.GetCourtTitle] đến thành phố. Tuy việc chiếm được [ShowLocationNameWithNoTooltip('vienna')] quả thực là một chiến công đáng kể, nhưng những người khác lại nhắc nhở chúng ta rằng chúng ta phải thận trọng trong tham vọng của mình. [ROOT.GetCountry.GetCapital.GetName] từ lâu đã là trái tim của quốc gia chúng ta, và sẽ là không khôn ngoan nếu từ bỏ ý nghĩa lịch sử của nó."
@@ -349,20 +342,20 @@
  flavor_hun.550.b.entry: "Thủ đô phục vụ chúng ta rất tốt."
  flavor_hun.550.historical_info: "Matthias Corvinus đã chuyển Hungary [ROOT.GetCountry.GetGovernment.GetCourtTitle] đến Vienna vào năm 1485 để củng cố quyền kiểm soát của mình đối với Áo và tập trung quyền lực, nhằm mục đích mở rộng ảnh hưởng và củng cố quyền cai trị của mình đối với Đế chế La Mã Thần thánh."
  STATIC_MODIFIER_NAME_new_hungarian_capital: "Thủ đô mới của Hungary"
-
+ 
  flavor_hun.560.title: "Tripartitum"
  flavor_hun.560.entry: "$flavor_hun.560.title$"
  flavor_hun.560.desc: "Tripartitum, còn được gọi là #italic Opus Tripartitum#!, là một tác phẩm pháp luật quan trọng được biên soạn vào năm [GetCountry('HUN').GetName]. Tripartitum đóng vai trò là bộ luật toàn diện, bao gồm luật pháp của tất cả các tầng lớp và giai cấp trong xã hội chúng ta. Cẩm nang pháp luật này nhằm mục đích hợp nhất và hệ thống hóa [GetCountry('HUN').GetAdjectiveWithNoTooltip] luật pháp, dựa trên luật tục đã được thiết lập trước đó. Việc biên soạn nó là một công việc đồ sộ, phản ánh cam kết của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đối với cải cách pháp luật và quản trị. Mặc dù có tầm ảnh hưởng lớn, Tripartitum vẫn chưa được công nhận chính thức trên toàn quốc."
  flavor_hun.560.a: "Hãy thực hiện nó!"
  flavor_hun.560.b: "Không cần thiết phải có quy tắc như vậy."
-
+ 
  flavor_hun.570.title: "[target_character.GetNameWithNoTooltip]"
  flavor_hun.570.entry: "Adam František Kollár"
  flavor_hun.570.desc: "[target_character.GetName] là một nhân vật vĩ đại, từng giữ các chức danh luật gia, Cố vấn Hoàng gia [ROOT.GetCountry.GetGovernment.GetCourtTitle] và Thủ thư Hoàng gia. Ông cũng là một nhà sử học và là người ủng hộ có ảnh hưởng của [GetUniqueInternationalOrganization('hre').GetName].\n\n Ông đã tiến hành nghiên cứu sâu rộng về dân tộc học, phát triển nó thành một ngành khoa học, và công việc của ông khiến nhiều người coi ông là người tiên phong của hoạt động toàn [ShowCultureGroupName('slavic_group')].\n\n Thật đáng tiếc khi một người có tầm ảnh hưởng như vậy, sinh ra ở [ROOT.GetCountry.GetName], lại đang phục vụ một thế lực nước ngoài. Có lẽ, chúng ta nên xem xét đề nghị ông một vị trí cao tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta, để ông có thể phục vụ quê hương thay vì bảo vệ lợi ích nước ngoài."
  flavor_hun.570.a: "Chúng ta sẽ tìm một chỗ cho anh ấy ở [ROOT.GetCountry.GetGovernment.GetCourtTitle]!"
  flavor_hun.570.a.entry: "Chúng ta sẽ tìm một chỗ cho anh ta ở tòa án!"
  flavor_hun.570.b: "Hãy để anh ấy tiếp tục công việc hiện tại."
-
+  
  flavor_hun.580.title: "Sơ tán thủ đô"
  flavor_hun.580.entry: "$flavor_hun.580.title$"
  flavor_hun.580.desc: "Với sự mở rộng gần đây [GetCountry('TUR').GetAdjective], thủ đô [ROOT.GetCountry.GetCapital.GetName] của chúng ta đang ở trong một vị trí rất dễ bị tổn thương. Mặc dù [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip] được củng cố tốt, nhưng địa hình xung quanh không mang lại lợi thế nào cho quân phòng thủ nếu thành phố bị kẻ thù bao vây. Nhiều người cho rằng sẽ khôn ngoan hơn nếu di dời [ROOT.GetCountry.GetGovernment.GetCourtTitle] đến một thành phố khác, xa hơn biên giới với kẻ thù [GetCountry('TUR').GetAdjectiveWithNoTooltip]. Thị trấn phía trên [ROOT.GetCountry.GetAdjectiveWithNoTooltip] của [ShowLocationName('bratislava')] dường như là ứng cử viên tốt nhất."
@@ -371,14 +364,14 @@
  flavor_hun.580.b: "Chúng ta không thể bỏ rơi [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]!"
  flavor_hun.580.b.entry: "Chúng ta không thể bỏ thủ đô!"
  flavor_hun.580.historical_info: "Sau thất bại thảm hại trong trận Mohács năm 1526, thủ đô của Hungary được chuyển đến thị trấn Pressburg, nay là Bratislava, và thành phố này đã giữ vai trò thủ đô của quốc gia trong hơn 250 năm."
-
+ 
  flavor_hun.590.title: "Nguồn gốc của kỵ binh Hussar"
  flavor_hun.590.entry: "$flavor_hun.590.title$"
  flavor_hun.590.desc: "Trong những năm hỗn loạn sau cuộc bành trướng [GetCountry('TUR').GetAdjective] vào [ShowRegionName('balkan_region')], nhiều người tị nạn [ShowCultureName('serbian')] đã chạy trốn khỏi quê hương, tìm kiếm sự an toàn và cơ hội mới trong [ROOT.GetCountry.GetLongName]. Trong số những người lưu vong này có những chiến binh dày dạn kinh nghiệm, bị đuổi khỏi vùng đất của họ nhưng không mất đi tinh thần chiến đấu. Khi định cư ở [GetCountry('HUN').GetNameWithNoTooltip], họ bắt đầu tự tổ chức thành các đơn vị quân sự riêng biệt, tạo nên đội kỵ binh Hussar hùng mạnh. Được trang bị giáp nhẹ nhưng có tính cơ động cao, họ xuất sắc trong các cuộc tấn công chớp nhoáng, quấy rối lực lượng địch và gieo rắc nỗi sợ hãi vào lòng đối thủ. Hiệu quả của họ trên chiến trường nhanh chóng được chứng minh, và danh tiếng của họ như một đội kỵ binh tinh nhuệ lan rộng khắp nơi."
  flavor_hun.590.a: "Chúng sẽ phục vụ chúng ta tốt."
  flavor_hun.590.b: "Chúng ta hãy tổ chức lại họ thành một đơn vị thường trực."
  flavor_hun.590.historical_info: "Từ xuất thân khiêm tốn, kỵ binh Hussar đã trở thành một trong những đơn vị dễ nhận biết nhất của các cường quốc Trung Âu, phục vụ trong Quân đội Đen của Hungary và Chiến tranh Ba mươi năm. Cuối cùng, họ lan rộng đến Ba Lan, nơi họ trở thành một trong những đơn vị kỵ binh hùng mạnh và mang tính biểu tượng nhất trong lịch sử - Kỵ binh Hussar có cánh."
-
+ 
  flavor_hun.600.title: "Câu hỏi [GetCountry('BOS').GetAdjectiveWithNoTooltip]"
  flavor_hun.600.entry: "Vấn đề Bosnia"
  flavor_hun.600.desc: "Trong những năm gần đây, [GetCountry('BOS').GetName] ngày càng trở nên bất trung với chúng ta, và những nỗ lực của [bosnian_ruler.GetName] nhằm làm suy yếu quyền lực của chúng ta và loại bỏ những tàn dư cuối cùng của ảnh hưởng của chúng ta khỏi [GetCountry('BOS').GetNameWithNoTooltip] không còn chỉ là tin đồn nữa. Các cố vấn của chúng ta lo ngại rằng những người ủng hộ nền độc lập của [GetCountry('BOS').GetAdjectiveWithNoTooltip] có thể đang âm mưu với kẻ thù của chúng ta, và nếu chúng ta vẫn không biết về tình hình này, chúng ta có thể bị cuốn vào một cuộc chiến mà chúng ta không thể để thua. Có lẽ sẽ khôn ngoan hơn nếu lặng lẽ để họ ra đi, thay vì cố gắng áp đặt sự cai trị của chúng ta lên [GetCountry('BOS').GetNameWithNoTooltip] bằng mọi giá."

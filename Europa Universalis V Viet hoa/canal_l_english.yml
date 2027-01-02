@@ -1,20 +1,20 @@
 ﻿l_english:
  # Decision category
- DECISION_CATEGORY_INFRASTRUCTURE: "Cơ sở hạ tầng"
+ DECISION_CATEGORY_INFRASTRUCTURE: "Infrastructure"
 
  # CConstruction name/tooltip strings used by CConstruction::GetNameWithNoTooltip
  # and CConstruction::GetTooltip when _IsCanal is set.
- CANAL_CONSTRUCTING: "Đang xây kênh đào tại [LOCATION.GetNameWithNoTooltip]"
- CANAL_CONST_DETAILS_TIP: "Một kênh đào có thể thông hành sẽ được xây xuyên qua [LOCATION.GetNameWithNoTooltip], mở ra tuyến đường mới giữa các biển mà nó nối."
+ CANAL_CONSTRUCTING: "Constructing canal in [LOCATION.GetNameWithNoTooltip]"
+ CANAL_CONST_DETAILS_TIP: "A navigable canal will be cut through [LOCATION.GetNameWithNoTooltip], opening a new passage between the seas it connects."
 
  # Advances
- suez_canal_advance: "Dự án kênh đào Suez"
- suez_canal_advance_desc: "Khảo sát và bắt đầu xây dựng con kênh xuyên eo đất Suez, mở tuyến đường trực tiếp giữa Địa Trung Hải và Biển Đỏ.\n\nMở khóa [decision|e] #Y $build_suez_canal.title$#!, yêu cầu chúng ta nắm giữ cả Suez và Tinnis."
- panama_canal_advance: "Dự án kênh đào Panama"
- panama_canal_advance_desc: "Khảo sát và bắt đầu xây dựng con kênh xuyên eo đất Panama, nối liền Đại Tây Dương và Thái Bình Dương.\n\nMở khóa [decision|e] #Y $build_panama_canal.title$#!, yêu cầu chúng ta nắm giữ Panama."
+ suez_canal_advance: "Suez Canal Project"
+ suez_canal_advance_desc: "Survey and begin construction of a channel through the Isthmus of Suez, opening a direct route between the Mediterranean and the Red Sea.\n\nUnlocks the #Y $build_suez_canal.title$#! [decision|e], which requires us to hold both Suez and Tinnis."
+ panama_canal_advance: "Panama Canal Project"
+ panama_canal_advance_desc: "Survey and begin construction of a channel through the Isthmus of Panama, linking the Atlantic and Pacific oceans.\n\nUnlocks the #Y $build_panama_canal.title$#! [decision|e], which requires us to hold Panama."
 
- CANAL_LOCATION: "Kênh đào"
- CANAL_LOCATION_DESC: "Một kênh đào có thể thông hành cắt ngang địa điểm này, mở thông lối giữa các biển mà nó nối."
- CANAL_LOCATION_RESTRICTED: "Hiện chỉ cho phép đồng minh và chư hầu của chủ sở hữu kênh đào qua lại."
- CANAL_LOCATION_RESTRICTED_FOR_US: "Chúng ta không đủ điều kiện và hiện không thể đi qua kênh đào này."
- CANAL_LOCATION_NOT_RESTRICTED: "Hiện chúng ta có thể đi qua kênh đào này."
+ CANAL_LOCATION: "Canal"
+ CANAL_LOCATION_DESC: "A navigable canal cuts through this location, opening a passage between the seas it connects."
+ CANAL_LOCATION_RESTRICTED: "Passage is currently restricted to the allies and subjects of the canal owner."
+ CANAL_LOCATION_RESTRICTED_FOR_US: "We do not qualify, and cannot currently pass through this canal."
+ CANAL_LOCATION_NOT_RESTRICTED: "We may currently pass through this canal."

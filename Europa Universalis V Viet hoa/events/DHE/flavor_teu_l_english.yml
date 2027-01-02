@@ -7,15 +7,15 @@
  flavor_teu.1.tooltip: "[prussian_confederation.GetName] sẽ yêu cầu hỗ trợ [GetCountry('POL').GetAdjective]"
  flavor_teu.1.b: "Đây không phải là cuộc chiến mà chúng ta có thể thắng."
  prussian_confederation: "Liên minh Phổ"
-
-
+ 
+ 
  flavor_teu.2.title: "Liên minh Phổ tìm kiếm sự hỗ trợ từ Ba Lan"
  flavor_teu.2.entry: "$flavor_teu.2.title$"
  flavor_teu.2.desc: "Một tổ chức tự xưng là [prussian_confederation.GetName] đã nổi dậy chống lại sự bất công của chế độ cai trị của Hiệp sĩ Teuton! Trước đây, chúng ta đã ngầm đảm bảo với các thành viên của tổ chức này rằng chúng ta sẽ ủng hộ chính nghĩa của họ nếu xảy ra chiến tranh công khai. Đổi lại, Liên minh đã đồng ý rằng các vùng đất của Phổ sẽ do Ba Lan cai trị sau khi các Hiệp sĩ bạo chúa bị trục xuất. Chúng ta có nhiều điều để đạt được từ thỏa thuận này, nhưng chúng ta nên chuẩn bị cho một cuộc chiến đẫm máu."
  flavor_teu.2.a: "Chúng ta sẽ hoàn toàn ủng hộ họ. Tiến lên!"
  flavor_teu.2.b: "Đây không phải việc của chúng tôi."
-
-
+ 
+ 
  flavor_teu.3.title: "Liên minh Thằn lằn"
  flavor_teu.3.entry: "$flavor_teu.3.title$"
  flavor_teu.3.desc: "Chúng tôi nhận được tin về việc người dân địa phương [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] ở [ShowProvinceDefinitionName('chelmno_province')] đang tự tổ chức thành một tổ chức có tên là 'Liên minh Thằn lằn'. Mục đích chính thức của liên minh này là chống lại tình trạng vô pháp và bảo vệ quyền lợi của họ. Mặc dù tổ chức này có vẻ hợp pháp về mặt tinh thần, nhưng một số người lại cho rằng việc họ ở gần biên giới [GetCountry('POL').GetAdjective] có thể là dấu hiệu cho thấy họ đang bí mật là một phong trào ly khai."
@@ -38,13 +38,13 @@
  flavor_teu.5.a: "#italic Chúa đã hiểu rồi!#!"
  flavor_teu.5.b: "Chúng ta không cần bất kỳ cuộc xung đột nào vào lúc này."
 
- flavor_teu.6.title: "Những người ngoại đạo ở [ShowReligionAdjectiveWithNoTooltip('romuva')][target_location.GetNameWithNoTooltip]"
+ flavor_teu.6.title: "Những người ngoại đạo ở [ShowReligionAdjectiveWithNoTooltip('romuva')]"
  flavor_teu.6.desc: "Không thể tin tưởng vào tà giáo [ShowReligionAdjective('romuva')] đáng khinh. Những kẻ ngoại đạo đáng khinh này, bất chấp tất cả lòng tốt và sự khoan dung mà chúng ta đã dành cho chúng bất chấp niềm tin của chúng, đã dàn dựng một cuộc nổi dậy mới ở [target_location.GetName]. Mặc dù không lớn và không cần phải huy động lực lượng của chúng ta ngay lập tức, nhưng điều này vẫn gây bất tiện cho sứ mệnh thiêng liêng của chúng ta và do đó phải bị dập tắt. Nếu những đám đông vô tổ chức như vậy tập hợp lại thành một lực lượng lớn hơn, [ROOT.GetCountry.GetAdjective] quyền kiểm soát các tỉnh ngoại đạo đó có thể bị đe dọa."
  flavor_teu.6.a: "Xây dựng một [ShowBuildingTypeNameWithNoTooltip('castle')] để giám sát [target_location.GetProvince.GetNameWithNoTooltip]."
  flavor_teu.6.a.entry: "Xây dựng một [ShowBuildingTypeNameWithNoTooltip('castle')] để giám sát tỉnh."
- flavor_teu.6.b: "Buộc Komtur cục bộ #italic xử lý việc này.#!"
+ flavor_teu.6.b: "Buộc #italic Komtur#! địa phương giải quyết chuyện này."
 
- teuton_6_event_trigger_information: "[event|e] Điều này có thể xảy ra do những lý do sau:\n[ShowTriggerConditionsForScope('teu_event_6_trigger', SCOPE.sLocation('target_location').GetLocation.MakeScope.Self)]"
+ teuton_6_event_trigger_information: "[event|e] này có thể xảy ra do những điều sau:\n[ShowTriggerConditionsForScope('teu_event_6_trigger', SCOPE.sLocation('target_location').GetLocation.MakeScope.Self)]"
 
  flavor_teu.7.title: "Luật Thành phố của [target_location.GetNameWithNoTooltip]"
  flavor_teu.7.entry: "Luật Thành phố Gdańsk"
@@ -59,12 +59,6 @@
  flavor_teu.8.b: "Hãy đánh thuế họ một khoản nhỏ."
  flavor_teu.8.c: "Chúng ta sẽ tìm nguồn thu nhập khác."
 
- flavor_teu.11.title: "Sửa đổi [ShowEstatePrivilegeNameWithNoTooltip('kulm_law')]"
- flavor_teu.11.entry: "Sửa đổi Luật Kulm"
- flavor_teu.11.desc: "[ShowSituationName('black_death')] đã tàn phá toàn bộ lục địa [ShowContinentName('europe')], tàn phá nhiều thị trấn và đẩy các khu định cư vào cảnh hoang tàn. Mặc dù tác động kinh tế đối với [ROOT.GetCountry.GetLongName] rất khủng khiếp, nhưng điều tồi tệ hơn nữa là dân số giảm ở Đức đã làm giảm áp lực di cư, làm giảm tốc độ tăng trưởng dân số ở [ShowAreaName('prussia_area')]. Trừ khi chúng ta cung cấp thêm các ưu đãi để khuyến khích di cư đến vùng đất [ROOT.GetCountry.GetAdjectiveWithNoTooltip], chúng ta sẽ sớm không còn người di cư nào, những người là một phần thiết yếu trong sứ mệnh Cơ Đốc hóa của chúng ta."
- flavor_teu.11.a: "Cung cấp thêm phúc lợi cho người di cư."
- flavor_teu.11.b: "Chúng ta sẽ cần phải đối phó với điều này."
-
  flavor_teu.12.title: "[ShowGoodsNameWithNoTooltip('amber')] Độc quyền"
  flavor_teu.12.entry: "Độc quyền hổ phách"
  flavor_teu.12.desc: "[ROOT.GetCountry.GetLongName] sở hữu nhiều tài nguyên và của cải tự nhiên, nhưng ít có tài nguyên nào quan trọng và được săn đón như [target_goods.GetName]. Đó là lý do tại sao [ROOT.GetCountry.GetFlavorRank] đã đặt nó dưới quyền tài phán của [ROOT.GetCountry.GetGovernment.GetAdjective] và sẽ tiếp tục coi nó như một độc quyền quý giá. Tuy nhiên, chủ nghĩa bảo hộ như vậy có nguy cơ làm phật lòng [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], những người muốn được tham gia vào hoạt động thương mại này và có thể thu được lợi ích rất lớn từ việc buôn bán với một nguồn tài nguyên quý giá như vậy."
@@ -72,6 +66,7 @@
  flavor_teu.12.b: "Hãy tiết lộ bí mật độc quyền của chúng tôi."
  flavor_teu.12.c: "Hãy trao nó cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] thay vào đó."
  flavor_teu.12.c.entry: "Hãy trao nó cho $peasants_estate$ thay vào đó."
+ governmental_monopoly_renewed: "Renewed Governmental Monopoly"
 
  flavor_teu.13.title: "[target_character.GetNameWithNoTooltip]"
  flavor_teu.13.entry: "Dorothy von Montau, Nữ ẩn sĩ"
@@ -105,11 +100,6 @@
  flavor_teu.17.a: "Trở thành người bảo trợ của [target_character.GetArtistType.GetNameWithNoTooltip]."
  flavor_teu.17.a.entry: "Hãy trở thành người bảo trợ cho nghệ sĩ."
  flavor_teu.17.b: "Chúng tôi không thể dành ra số tiền lớn như vậy."
-
- teu_impact_on_kulm_law: "[ShowEstatePrivilegeName('kulm_law')] sẽ được sửa đổi bởi:\n#g +10.0%#! [ShowModifierTypeName('rural_migration_attraction')]\n#r -10.0%#! [ShowModifierTypeName('burghers_estate_max_tax')]"
- teu_impact_on_kulm_law_not_revised: "[ShowEstatePrivilegeName('kulm_law')] sẽ được sửa đổi bởi:\n#r -50.0%#! [ShowModifierTypeName('german_migration_attraction_modifier')]"
- kulm_law_revised_tooltip: "Đã sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua $flavor_teu.11.title$ [event|e]."
- kulm_law_not_revised_tooltip: "Đã chọn không sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua $flavor_teu.11.title$ [event|e]."
 
  flavor_teu.100.title: "Cuộc Thập tự chinh Phổ"
  flavor_teu.100.desc: "Nhiều năm trước, các chiến binh thập tự chinh vinh quang của vùng Baltic đã tuyên bố Cuộc Thập tự chinh Phổ của họ vì vinh quang của Chúa Kitô. Nhiều người đã hưởng ứng lời kêu gọi đó, một trong số họ là niềm tự hào của [ROOT.GetCountry.GetAdjective] Vương miện: [target.GetName]."
@@ -173,7 +163,7 @@
  flavor_pol_teu.5.desc: "Lời thỉnh cầu của chúng tôi gửi đến Đức Thánh Cha đã thành công vang dội. Lời kêu gọi và bằng chứng chúng tôi đệ trình đã khiến [the_pope.GetName] xác định rằng chúng tôi đúng và ủy ban [the_pope.GetHerHis] đã hành động không trung thực. Sau khi chế giễu phía [pol_polish_side.GetAdjective], [the_pope.GetSheHe] đã trấn an chúng tôi rằng tài sản của chúng tôi thực sự thuộc về [pol_teutonic_side.GetName]. Hơn nữa, chúng tôi đã nhận được lời khen ngợi vì sự tận tâm của chúng tôi trong việc truyền bá [ShowReligionGroupName('christian')] và nỗ lực không ngừng để cải đạo những người ngoại đạo sang đức tin chân chính."
  flavor_pol_teu.5.a: "Và chúng ta sẽ tiếp tục cuộc đấu tranh!"
  STATIC_MODIFIER_NAME_teu_papal_resolution: "Nghị quyết của Giáo hoàng"
-
+ 
  flavor_pol_teu.6.title: "[GetCountry('PAP').GetAdjectiveWithNoTooltip] Sự lên án"
  flavor_pol_teu.6.desc: "Đã nhận được thư từ [GetCountry('PAP').GetName], lên án quyết định của chúng tôi không tuân theo phán quyết năm 1339. Thật đáng tiếc khi [the_pope.GetName] tin rằng chúng tôi nên tin tưởng những thẩm phán rõ ràng đã bị phía bên kia mua chuộc."
  flavor_pol_teu.6.a: "Mọi chuyện là như vậy thôi."
@@ -208,7 +198,7 @@
  flavor_swe_teu.1.entry: "Anh em nhà Victual"
  flavor_swe_teu.1.victual_brother_info: "Vùng Baltic đã là nơi trú ngụ của cướp biển từ thời xa xưa. Trong số các thủy thủ và ngư dân của [target_location.GetName], có rất nhiều người cố gắng theo đuổi cuộc sống cướp biển và tội phạm. Trong số đó, [target_character.GetName] và băng nhóm được gọi là Likedeelers của hắn hiện đang giương cao lá cờ đen trên biển của chúng ta, với ý định làm giàu bằng cách cướp bóc tất cả những ai không may gặp phải chúng. Một số tên lưu manh này, được gọi là 'Vitalienbrüder', hiện đã chiếm giữ đảo [ShowProvinceDefinitionName('gotland_province')] và thiết lập thủ đô của chúng ở [ShowLocationName('visby')]. Hành động của chúng đã dẫn đến sự suy giảm thương mại trong khu vực và nạn cướp biển liên tục của chúng cuối cùng sẽ dẫn đến sự sụp đổ hoàn toàn của thương mại của chúng ta."
  flavor_swe_teu.1.desc: "$flavor_swe_teu.1.victual_brother_info$ Chúng ta cần phải đối phó với chúng trước khi chúng có thể củng cố vị thế trên hòn đảo của chúng ta."
- flavor_swe_teu.1.historical_info: "Klaus Störtebeker là một tên cướp biển huyền thoại người Đức vào cuối thế kỷ 14, nổi tiếng với việc tấn công các tàu của Liên minh Hanseatic. Ông lãnh đạo Vitalienbrüder, một nhóm cướp biển ban đầu được các Công tước xứ Mecklenburg thuê để chống lại Nữ hoàng Margaret nhưng sau đó lại quay lưng chống lại chủ nhân của mình. Bị bắt vào năm 1401 gần Heligoland, ông và thủy thủ đoàn của mình đã bị hành quyết ở Hamburg. Theo truyền thuyết, ông đã thỏa thuận: những người ông có thể đi qua sau khi bị chặt đầu sẽ được tha mạng. Người ta cho rằng ông đã успел đi qua một số đồng đội của mình trước khi đao phủ ngáng chân ông, bất chấp thỏa thuận. Tên của ông, có nghĩa là #italic#!"
+ flavor_swe_teu.1.historical_info: "Klaus Störtebeker là một tên cướp biển huyền thoại người Đức vào cuối thế kỷ 14, nổi tiếng với việc tấn công các tàu của Liên minh Hanseatic. Ông lãnh đạo Vitalienbrüder, một nhóm cướp biển ban đầu được các Công tước xứ Mecklenburg thuê để chống lại Nữ hoàng Margaret nhưng sau đó lại quay lưng chống lại chủ nhân của mình. Bị bắt vào năm 1401 gần Heligoland, ông và thủy thủ đoàn của mình đã bị hành quyết ở Hamburg. Theo truyền thuyết, ông đã thỏa thuận: những người ông có thể đi qua sau khi bị chặt đầu sẽ được tha mạng. Người ta cho rằng ông đã успел đi qua một số đồng đội của mình trước khi đao phủ ngáng chân ông, bất chấp thỏa thuận. Tên của ông, có nghĩa là "#italic uống cạn cốc trong một hơi#!", phản ánh khả năng uống rượu khét tiếng của ông."
  flavor_swe_teu.1.a: "Hãy nhờ [fief_offer_target.GetNameWithNoTooltip] giúp đỡ."
  flavor_swe_teu.1.a.entry: "Chúng ta hãy nhờ ông ấy giúp đỡ."
  flavor_swe_teu.1.b: "Chúng tôi sẽ tự mình giải quyết vấn đề này, dù tốn kém đến mấy."
@@ -226,7 +216,7 @@
  flavor_swe_teu.3.desc_failure: "$flavor_swe_teu.3.common_desc$ Thật đáng tiếc, họ đã từ chối lời mời hòa bình của chúng ta để giải quyết bọn cướp biển tàn ác ở [pirate_nation.GetName]. Có vẻ như chúng ta sẽ phải tự mình giải quyết, cho dù hiện tại chúng ta có đang bận rộn đến đâu đi nữa."
  flavor_swe_teu.3.a: "Vậy thì chúng ta hãy tập trung vào những ưu tiên của mình!"
  flavor_swe_teu.3.b: "Được rồi, chúng tôi sẽ tự làm."
-
+ 
  flavor_swe_teu.4.title: "Hội Anh Em Thực Phẩm"
  flavor_swe_teu.4.entry: "$flavor_swe_teu.4.title$"
  flavor_swe_teu.4.desc: "Bị các đối tác [GetCountry('HSA').GetAdjective] phản bội, liên minh của chúng ta buộc phải dùng đến một phương thức sinh tồn tồi tệ hơn - cướp biển. Để làm căn cứ hoạt động, chúng ta đã chọn đảo [ShowProvinceDefinitionName('gotland_province')]. Nếu thế giới chống lại chúng ta, thì chúng ta sẽ đối mặt với toàn thế giới. Hãy để những thương nhân kiêu ngạo run sợ khi những con chó săn biển của chúng ta giẫm đạp lên những con tàu buôn nhỏ bé của chúng."
@@ -288,7 +278,7 @@
  flavor_dan_teu.6.title: "$flavor_dan_teu.2.title$"
  flavor_dan_teu.6.desc: "Một cuộc nổi dậy vũ trang [ShowCultureName('estonian')] tập trung tại [TEU_denmark_from.GetAdjective] [ShowProvinceDefinitionName('estonia_province')] đã tiến hành tấn công các đồng minh của chúng ta. $flavor_dan_teu.2.attack$"
  flavor_dan_teu.6.a: "Hãy tăng thuế!"
-
+ 
  flavor_dan_teu.7.title: "Gây ra rắc rối"
  flavor_dan_teu.7.desc: "Những vùng đất chúng ta nắm giữ ở [ShowProvinceDefinitionName('estonia_province')] đã trở thành một cái gai trong mắt chúng ta. Bị ngăn cách với kinh đô bởi những vùng biển rộng lớn, quyền kiểm soát của chúng ta ở đây rất bấp bênh. Giờ đây, với một cuộc tấn công bất ngờ do người dân bản địa [ShowCultureName('estonian')] phát động, và đã lan sang các nước láng giềng ở [teu_receives_estonia.GetName], có lẽ tốt hơn hết là chúng ta nên cố gắng hàn gắn mối quan hệ với nước láng giềng và bán đi tỉnh nghèo nàn này, vốn đã nằm trong phạm vi ảnh hưởng của [teu_receives_estonia.GetNameWithNoTooltip]."
  flavor_dan_teu.7.desc_hyperlink: "$flavor_dan_teu.7.desc$ Chúng ta hãy nói chuyện với những người ra quyết định tại [the_deciding_nation.GetName]."
@@ -297,13 +287,13 @@
  flavor_dan_teu.7.a: "Bán tỉnh này đi."
  flavor_dan_teu.7.b: "Chúng ta sẽ vượt qua được tình trạng bất ổn này."
  teu_if_teutons_accept: "Nếu [the_deciding_nation.GetName] chấp nhận:"
-
+ 
  flavor_dan_teu.8.title: "Bán Estonia"
  flavor_dan_teu.8.desc: "Trước cuộc nổi dậy [ShowProvinceDefinitionName('estonia_province')] gần đây, [TEU_denmark_from.GetAdjective] đã quyết định đề nghị nhượng lại các vùng đất của họ ở [ShowProvinceDefinitionNameWithNoTooltip('estonia_province')] cho chúng ta. Nếu chúng ta chấp nhận lời đề nghị, những vùng lãnh thổ đó sẽ nằm trong phạm vi ảnh hưởng của chúng ta và [TEU_denmark_from.GetAdjectiveWithNoTooltip] sẽ rút lui khỏi cuộc chiến, để chúng ta tự mình đối phó với những kẻ phản bội."
  flavor_dan_teu.8.historical_info: "$flavor_dan_teu.7.historical_info$"
  flavor_dan_teu.8.a: "Chúng tôi sẽ chấp nhận lời đề nghị của họ."
  flavor_dan_teu.8.b: "Chúng ta cũng không cần những rắc rối đó!"
-
+ 
  flavor_dan_teu.9.title: "$flavor_dan_teu.8.title$"
  flavor_dan_teu.9.desc_common: "Cuối cùng chúng tôi đã nhận được phản hồi về lời đề nghị hào phóng của mình về quyền đối với [ShowProvinceDefinitionName('estonia_province')]."
  flavor_dan_teu.9.desc_success: "$flavor_dan_teu.9.desc_common$ Để chúng ta vui mừng, [the_deciding_nation.GetName] đã chấp nhận đề xuất, giải thoát chúng ta khỏi nhiệm vụ quản lý vùng đất đầy những kẻ phản bội này."

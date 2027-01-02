@@ -1,5 +1,24 @@
 ﻿l_english:
+ opinion_shirked_holy_war: "Shirked the Holy War"
+ opinion_declined_cardinal_seat: "Spurned our Cardinal Seat"
+ opinion_refused_holy_war_call: "Refused the Call to the Holy War"
+ opinion_answered_the_holy_call: "Answered the Holy Call"
+ opinion_shunned_the_holy_call: "Shunned the Holy Call"
+ opinion_abandoned_holy_war: "Abandoned the Holy War"
+ opinion_helped_win_holy_war: "Helped Win the Holy War"
+ opinion_allied_our_rival: "Allied Our Rival"
+ opinion_guaranteed_our_rival: "Guaranteed Our Rival"
+ opinion_embargoed_our_rival: "Embargoed Our Rival"
+ opinion_subjugated_our_neighbor: "Subjugated Our Neighbor"
+ opinion_married_our_rival: "Married Into Our Rival"
+ opinion_broke_treaty_with_friend: "Broke a Treaty with Our Friend"
  #
+ BIAS_MODIFIER_VALUE_OPINION: "$VAL|+=0$ [opinion|e]"
+ BIAS_MODIFIER_VALUE_TRUST: "$VAL|+=0$ [trust|e]"
+ BIAS_MODIFIER_VALUE_ANTAGONISM: "$VAL|-=0$ [antagonism|e]"
+ BIAS_MODIFIER_YEARLY_DECAY: "Decays by #G $VAL|0$#! per year"
+ BIAS_MODIFIER_YEARLY_GAIN: "Grows by $VAL|0$ per year"
+ BIAS_MODIFIER_FIXED_DURATION: "Lasts $VAL$ months"
  RELATION_VALUES: "$VAL|=+$"
  COUNTRY_OPINION_OF_SELF: "#T $WHO$ Ý kiến#!\nRõ ràng $TARGET|Y$ họ nhìn nhận bản thân một cách tích cực."
  COUNTRY_OPINION_OF_SELF_PLAYER: "#T $WHO$ Ý kiến#!\n$TARGET|Y$ là đất nước của chúng ta!"
@@ -7,7 +26,7 @@
  COUNTRY_OPINION_OF_TT: "Ý kiến hiện tại của ($OPINION|2+=$) là do:"
  COUNTRY_TRUST_OF_SELF: "#T $WHO$ Niềm tin#!\nRõ ràng $TARGET|Y$ họ tin tưởng bản thân mình bằng cả mạng sống."
  COUNTRY_TRUST_OF_SELF_PLAYER: "#T Hãy tin tưởng vào $TARGET$#!\n$TARGET|Y$ đất nước của chúng ta!"
- COUNTRY_TRUST_OF: "#T [COUNTRY.GetAdjectiveWithNoTooltip] Niềm tin của [TARGET_COUNTRY.GetLongNameWithNoTooltip]#![Select_CString(TARGET_COUNTRY.IsPlayer, 'Their', 'Our')] là $TRUST$ và trong tháng tới nó sẽ thay đổi bởi  do:\nTrạng thái cân bằng là  do:"
+ COUNTRY_TRUST_OF: "#T Sự tin cậy [COUNTRY.GetAdjectiveWithNoTooltip] đối với [TARGET_COUNTRY.GetLongNameWithNoTooltip]#!\nSự tin cậy của [Select_CString(TARGET_COUNTRY.IsPlayer, 'họ', 'chúng ta')] là $TRUST$ do:"
  COUNTRY_TRUST_OF_TT: "Sự tin tưởng của ($TRUST|+=$) là do:"
  COUNTRY_ANTAGONISM_TOWARDS_SELF: "#T [COUNTRY.GetAdjective] Sự đối kháng#!\nRõ ràng [TARGET_COUNTRY.GetName] không cảm thấy sự đối kháng nào đối với chính mình."
  COUNTRY_ANTAGONISM_TOWARDS_SELF_PLAYER: "#T Sự thù địch đối với [TARGET_COUNTRY.GetName]#!\n[TARGET_COUNTRY.GetName] chính là đất nước của chúng ta!"
@@ -22,7 +41,14 @@
  COUNTRY_VOTING_BIAS_OF: "#T Thiên vị trong việc bỏ phiếu đối với $TARGET$#!\nThiên vị trong việc bỏ phiếu đối với $WHO|Y$ $TARGET|Y$ ($VOTINGBIAS|+=$) là do các yếu tố sau:"
  COUNTRY_OPINION_OF_MYSELF: "Amandi te ipsum non est vanitas. Est sanitatem giảm bớt."
  OPINION_ENTRY: "$NAME$: $VAL|2=+$\n"
+ OPINION_RELIGIOUS_ASPECT_ENTRY: "$SOURCE$ toward $TARGET$: $VAL|2=+$\n"
  OPINION_ANTAGONISM_ENTRY: "$NAME$: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|+2$#!\n"
+ # Timed-opinion entries carry a temporal suffix ($SUFFIX$) so grudges and gratitude visibly fade
+ OPINION_TIMED_ENTRY: "$NAME$ $SUFFIX$: $VAL|2=+$\n"
+ OPINION_TIMED_ENTRY_CHANGE: "$NAME$ $SUFFIX$: $VAL|0=+$ ($CHANGE|2=+$ yearly)\n"
+ # Temporal suffixes appended to timed opinion / trust / antagonism breakdown lines (decaying entries only)
+ BIAS_TEMPORAL_EXPIRES: " #flavor (expires $DATE$)#!"
+ BIAS_TEMPORAL_FADING: " #flavor (fades ~$YEAR$)#!"
  OPINION_BASE_FROM_ANTAGONISM: "#T Tác động đối kháng#!\nMỗi sự đối kháng mang lại $EACH|+=$ [opinion|e]\nTừ $BASE|R0$ [antagonism|e]: $VAL|+$"
  OPINION_MODIFIED_BY_TITLE: "Sau đó, nó được sửa đổi thêm (xuống mức tối thiểu là 5%):"
  OPINION_MODIFIED_BY_NEIGHBOUR: "Hàng xóm: $VAL|-%$"
@@ -34,8 +60,8 @@
  OPINION_MODIFIED_BY_DEFENSIVE_SUPPORT: "Nhận được sự hỗ trợ phòng thủ: $VAL|-%$"
  OPINION_MODIFIED_BY_ROYAL_MARRIAGE: "[royal_marriage|e]: $VAL|-%$"
  OPINION_MODIFIED_BY_IO: "Chia sẻ một [international_organization|e]: $VAL|-%$"
- TRUST_ENTRY: "$NAME$: $VAL|=+2$"
- TRUST_ENTRY_CHANGE: "$NAME$:  ($CHANGE|2=+$ hàng năm)$VAL|2=+$"
+ TRUST_ENTRY: "$NAME$: $VAL|=+0$"
+ TRUST_ENTRY_CHANGE: "$NAME$: $VAL|0=+$ ($CHANGE|2=+$ hàng năm)"
  ANTAGONISM_ENTRY_FOR_COUNTRY_WITH_BREAKDOWN: "[COUNTRY.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|-V2$#!"
  ANTAGONISM_ENTRY_WITH_BREAKDOWN: "$NAME$: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|-=1$#!"
  ANTAGONISM_ENTRY: "$NAME$: $VAL|1=-$"
@@ -73,10 +99,39 @@
  opinion_war: "Tại [war|e]"
  opinion_different_culture: "Khác nhau [primary_culture|e]"
  opinion_shared_culture_group: "Đã chia sẻ [culture_group|e]"
+ opinion_shared_primary_culture: "We share the same [primary_culture|e]"
  opinion_we_accept_their_culture: "Chúng tôi [accept|e] của họ [culture|e]"
  opinion_they_accept_our_culture: "Họ [accept|e] của chúng tôi [culture|e]"
  opinion_we_tolerate_their_culture: "Chúng tôi [tolerate|e] của họ [culture|e]"
  opinion_they_tolerate_our_culture: "Họ [tolerate|e] của chúng tôi [culture|e]"
+ opinion_we_discriminate_their_culture: "We [discriminate|e] their [culture|e]"
+ opinion_they_discriminate_our_culture: "They [discriminate|e] our [culture|e]"
+ opinion_we_accept_their_accepted_culture: "We [accept|e] one of their [accepted_cultures|e]"
+ opinion_they_accept_our_accepted_culture: "They [accept|e] one of our [accepted_cultures|e]"
+ opinion_we_accept_their_tolerated_culture: "We [accept|e] one of their [tolerated_cultures|e]"
+ opinion_they_accept_our_tolerated_culture: "They [accept|e] one of our [tolerated_cultures|e]"
+ opinion_we_accept_their_kindred_culture: "We [accept|e] one of their Kindred [cultures|e]"
+ opinion_they_accept_our_kindred_culture: "They [accept|e] one of our Kindred [cultures|e]"
+ opinion_we_accept_their_positive_culture: "We [accept|e] one of their Positive [cultures|e]"
+ opinion_they_accept_our_positive_culture: "They [accept|e] one of our Positive [cultures|e]"
+ opinion_we_accept_their_negative_culture: "We [accept|e] a [culture|e] they view as Negative"
+ opinion_they_accept_our_negative_culture: "They [accept|e] a [culture|e] we view as Negative"
+ opinion_we_accept_their_enemy_culture: "We [accept|e] a [culture|e] they view as Enemy"
+ opinion_they_accept_our_enemy_culture: "They [accept|e] a [culture|e] we view as Enemy"
+ opinion_shared_accepted_culture: "We share [accepted_cultures|e]"
+ opinion_we_discriminate_their_accepted_culture: "We [discriminate|e] one of their [accepted_cultures|e]"
+ opinion_they_discriminate_our_accepted_culture: "They [discriminate|e] one of our [accepted_cultures|e]"
+ opinion_we_discriminate_their_tolerated_culture: "We [discriminate|e] one of their [tolerated_cultures|e]"
+ opinion_they_discriminate_our_tolerated_culture: "They [discriminate|e] one of our [tolerated_cultures|e]"
+ opinion_we_discriminate_their_kindred_culture: "We [discriminate|e] one of their Kindred [cultures|e]"
+ opinion_they_discriminate_our_kindred_culture: "They [discriminate|e] one of our Kindred [cultures|e]"
+ opinion_we_discriminate_their_positive_culture: "We [discriminate|e] one of their Positive [cultures|e]"
+ opinion_they_discriminate_our_positive_culture: "They [discriminate|e] one of our Positive [cultures|e]"
+ opinion_we_discriminate_their_negative_culture: "We [discriminate|e] a [culture|e] they view as Negative"
+ opinion_they_discriminate_our_negative_culture: "They [discriminate|e] a [culture|e] we view as Negative"
+ opinion_we_discriminate_their_enemy_culture: "We [discriminate|e] a [culture|e] they view as Enemy"
+ opinion_they_discriminate_our_enemy_culture: "They [discriminate|e] a [culture|e] we view as Enemy"
+ opinion_shared_discriminated_culture: "We share [discriminated_cultures|e]"
  opinion_same_court_language: "Giống nhau [court_language|e]"
  opinion_same_court_language_family: "[court_language|e] trong cùng [language_family_short|e]"
  opinion_same_common_language: "Giống nhau [common_language|e]"
@@ -85,14 +140,25 @@
  opinion_enforced_peace_when_losing: "Hòa bình được duy trì khi thua trận chiến"
  opinion_royal_marriage: "Hôn nhân hoàng gia"
  opinion_same_dynasty: "Giống nhau [dynasty|e]"
+ opinion_married_to_dynasty: "Married to [dynasty|e]"
  opinion_promised_land_unfulfilled: "Không thực hiện lời hứa về đất đai."
  opinion_positive_societal_values: "Đã chia sẻ [societal_values|e]"
  opinion_negative_societal_values: "Khác nhau [societal_values|e]"
  opinion_border_percentage: "Biên giới chung"
- opinion_union: "Công đoàn"
+ opinion_import_tariff: "[import_tariffs|e]"
+ opinion_tariff: "[tariffs|e]"
+ opinion_trade_subsidies: "[import_subventions|e]"
+ opinion_import_subsidies: "[import_subventions|e]"
+ opinion_export_tariff: "[export_tariffs|e]"
+ opinion_export_subsidies: "[export_subventions|e]"
+ opinion_union: "Liên hiệp"
  opinion_alliance: "Đồng minh"
  opinion_threatened_us: "Đe dọa chúng tôi"
  opinion_fighting_same_war: "Cùng nhau chiến đấu"
+ opinion_leading_war_against_rival_leader: "Leading War Against Rival Leader"
+ opinion_leading_war_against_rival: "Leading War Against Rival"
+ opinion_in_war_against_rival_leader: "In War Against Rival Leader"
+ opinion_in_war_against_rival: "In War Against Rival"
  opinion_they_defend_us: "Bảo vệ chúng ta"
  opinion_they_saved_us: "Đã bảo vệ chúng tôi trước đây"
  opinion_they_aid_us: "Giúp đỡ chúng tôi"
@@ -118,7 +184,8 @@
  opinion_created_subject: "Hãy giải phóng chúng tôi"
  opinion_broke_alliance: "Liên minh tan vỡ"
  opinion_decline_alliance: "Liên minh bị từ chối"
- opinion_dishonored_alliance: "Liên minh bị ô nhục"
+ opinion_dishonored_alliance_offensive: "Dishonored Alliance (Offensive)"
+ opinion_dishonored_alliance_defensive: "Dishonored Alliance (Defensive)"
  opinion_declined_tribute_offer: "Từ chối cống nạp"
  opinion_broke_tribute: "Lời tri ân tan vỡ"
  opinion_decline_military_access: "Từ chối quyền tiếp cận quân sự"
@@ -134,12 +201,13 @@
  opinion_insult: "Sự sỉ nhục"
  opinion_changed_subject_type: "Thay đổi quyền tự chủ của chúng ta với tư cách là chủ thể"
  opinion_supported_rebels: "Những kẻ nổi loạn được ủng hộ"
- io_opinion_coalition: "Cùng nhau liên minh"
+ io_opinion_coalition: "Cùng nhau liên quân"
  io_opinion_independence_movement: "Cùng nhau hỗ trợ nền độc lập"
  io_opinion_defensive_league: "Cùng nhau trong giải đấu phòng thủ"
  io_opinion_hre: "Đồng chí [member|e] của Đế chế"
  io_opinion_high_kingship: "[member|e] cùng cấp bậc Vương quyền tối cao"
  io_opinion_high_king: "Đức Vua Tối Cao của chúng ta"
+ opinion_voted_for_high_king: "We backed them for High King"
  io_opinion_lordship_of_ireland: "[member|e] của Lãnh địa Ireland"
  io_opinion_lord_of_ireland: "Chúa tể của Ireland"
  io_opinion_autocephalous_patriarchate: "Trong cùng một Tòa Thượng phụ Tự trị"
@@ -165,6 +233,7 @@
  opinion_threatening_rival: "Đối thủ đe dọa"
  opinion_enemy: "Kẻ thù"
  opinion_defending_our_rival: "Bảo vệ đối thủ của chúng ta"
+ opinion_expelled_from_league: "Expelled from League"
  opinion_enemy_of_my_enemy: "Kẻ thù của kẻ thù tôi"
  opinion_rival_of_my_rival: "Đối thủ của đối thủ tôi"
  opinion_defended_our_land: "Bảo vệ đất nước chúng ta"
@@ -177,7 +246,7 @@
  opinion_tried_to_excommunicate_us: "Họ đã cố gắng khai trừ chúng tôi khỏi giáo hội."
  opinion_forced_succession_law_on_partner: "Luật thừa kế bắt buộc đối với vợ/chồng"
  opinion_receiving_trade_access: "Tiếp cận thị trường"
- opinion_receiving_embargo_nation: "Cấm vận[embargoed|e]"
+ opinion_receiving_embargo_nation: "Cấm vận"
  opinion_receiving_forced_divert_trade: "Chuyển hướng thương mại bắt buộc"
  opinion_pap_reassign_cleric_negative: "Điều chuyển giáo sĩ của chúng tôi"
  opinion_pap_reassign_cleric_positive: "Linh mục được điều chuyển đến chỗ chúng tôi"
@@ -188,7 +257,7 @@
  trust_war: "Tại [war|e]"
  trust_they_have_casus_belli: "Có [casus_belli|e]"
  trust_different_culture: "Khác nhau [primary_culture|e]"
- io_trust_union: "Công đoàn"
+ io_trust_union: "Liên hiệp"
  trust_same_dynasty: "Cùng triều đại"
  trust_royal_marriage: "Hôn nhân hoàng gia"
  trust_different_language: "Khác nhau [court_language|e]"
@@ -203,6 +272,10 @@
  trust_receiving_guarantee: "Bảo đảm"
  trust_alliance: "Liên minh"
  trust_declared_war: "Tuyên chiến"
+ trust_broke_truce_in_range: "Từng phá vỡ đình chiến trong Vùng của ta"
+ trust_call_to_arms_rejected_offensive: "Refused our Offensive Call to Arms"
+ trust_call_to_arms_rejected_defensive: "Refused our Defensive Call to Arms"
+ trust_broke_land_promise_in_range: "Từng nuốt lời hứa đất đai trong Vùng của ta"
  trust_cant_afford_tribute: "Không thể cống nạp"
  trust_broke_alliance: "Liên minh tan vỡ"
  trust_dishonored_alliance: "Liên minh bị ô nhục"
@@ -239,12 +312,14 @@
  maha_samanta_overlord_opinion: "Của chúng tôi $maha_samanta$"
  pradhana_maha_samanta_subject_opinion: "Của chúng tôi [overlord|e]"
  pradhana_maha_samanta_overlord_opinion: "Của chúng tôi $pradhana_maha_samanta$"
- opinion_have_food_access: "Có nguồn cung cấp thực phẩm"
+ opinion_have_food_access: "Có nguồn cung cấp thực phẩm"	
  opinion_influence_nation: "Quốc gia có ảnh hưởng được chấp nhận"
  opinion_decline_influence_nation: "Quốc gia suy yếu ảnh hưởng"
  opinion_receiving_deny_market_access: "Quyền tiếp cận thị trường bị từ chối"
  opinion_annoyed_about_denying_market_access: "Bực mình vì những hạn chế về tiếp cận thị trường"
  opinion_accepted_jesuits: "Dòng Tên được chấp nhận"
+ opinion_great_pilgrimage: "Great Pilgrimage"
+ opinion_hajj_splendor: "Awed by their pilgrimage's splendor"
  opinion_confront_spies: "Gián điệp đối đầu"
  opinion_broke_trade_access: "Sở thích thị trường bị phá vỡ"
  brahmins_alienating_merchants: "Bà La Môn xa lánh giới thương nhân"
@@ -260,11 +335,13 @@
  schism_rewarded_loyalty: "Lòng trung thành được tưởng thưởng"
  schism_scorned_loyalty: "Lòng trung thành bị khinh miệt"
  schism_called_council: "Được gọi là Hội đồng"
+ schism_bought_loyalty: "Bought Loyalty"
+ schism_faithless_neutrality: "Faithless Neutrality"
 
  destroyed_my_autocephalous_patriarchate: "Tòa Thượng phụ Tự trị bị phá hủy"
  destroyed_another_autocephalous_patriarchate: "Đã phá hủy thêm một Tòa Thượng phụ Tự trị khác."
- opinion_forced_me_to_embargo_someone: "Buộc tôi phải cấm vận một quốc gia khác.[embargo|e]"
- opinion_forced_embargo_on_me: "Họ đã áp đặt lệnh cấm vận đối với chúng tôi.[embargo|e]"
+ opinion_forced_me_to_embargo_someone: "Buộc tôi phải cấm vận một quốc gia khác."
+ opinion_forced_embargo_on_me: "Họ đã áp đặt lệnh cấm vận đối với chúng tôi."
  opinion_reformation_diplomacy: "Ngoại giao Cải cách"
  opinion_bosnian_church_diplomacy: "Ngoại giao Giáo hội Bosnia"
  opinion_order_commandery_built: "$order_commandery$ đã xây dựng"
@@ -318,6 +395,7 @@
  denied_petition_for_crusade_modifier: "Đơn thỉnh cầu tham gia cuộc Thập tự chinh bị bác bỏ."
  disputed_title_of_jerusalem: "Tranh chấp quyền sở hữu Jerusalem"
  restored_title_of_jerusalem_modifier: "Khôi phục danh hiệu Jerusalem"
+ opinion_violated_sovereignty: "Vi phạm chủ quyền"
  allows_state_piracy_modifier: "Cho phép vi phạm bản quyền của nhà nước"
  protected_from_critics: "Được che chở khỏi sự chỉ trích"
  opinion_union_of_crowns_pact: "Hiệp ước Liên hiệp các vương miện"
@@ -327,6 +405,7 @@
  opinion_jurchen_friction: "Ma sát liên minh"
  opinion_unfavorable_judgement: "Phán quyết không thuận lợi"
  opinion_favorable_judgement: "Phán quyết thuận lợi"
+ opinion_joined_jurchen_confederation: "Joined the Confederation"
  opinion_accepted_chinese_influences: "Hợp tác Trung Quốc"
  opinion_denied_chinese_influences: "Kháng cự lại quá trình Hán hóa"
  opinion_anti_chinese_legislation: "Hạn chế ảnh hưởng của Trung Quốc"
@@ -391,6 +470,7 @@
  opinion_fra_aggressive_entrance_into_italy: "Cuộc xâm nhập mạnh mẽ vào Ý"
  opinion_fra_allied_aggression_concerns: "Về việc nhập cảnh vào Ý"
  opinion_mlo_betrayal: "Sự phản bội của người Milan"
+ opinion_mfa_betrayal: "Did not Join the Campaign against $BYZ$"
  opinion_mor_betrayal: "Sự phản bội của người Maroc"
  opinion_seized_our_courts_resources: "Đã chiếm đoạt tài nguyên của tòa án chúng ta!"
  opinion_called_into_war_by_overlord: "Được triệu tập vào cuộc chiến của Chúa tể tối cao."
@@ -439,7 +519,6 @@
  opinion_levies_requested_by_overlord: "Thuế do lãnh chúa yêu cầu"
  opinion_joined_our_order_of_chivalry: "Gia nhập Hội Hiệp sĩ của chúng tôi"
  opinion_opinion_influenced: "Ý kiến bị ảnh hưởng"
- opinion_violated_sovereignty: "Vi phạm chủ quyền"
  opinion_increased_loan_interest: "Tăng lãi suất khoản vay của chúng tôi"
  opinion_diplomatic_outreach: "Hoạt động ngoại giao"
  opinion_refused_demands: "Yêu cầu bị từ chối"
@@ -452,6 +531,8 @@
  opinion_denied_special_access: "Bị từ chối quyền truy cập đặc biệt"
  opinion_religious_hostilities: "Sự thù địch tôn giáo"
  pol_political_intervention_modifier: "Sự can thiệp chính trị"
+ opinion_pol_reform_threatens_neighbors: "Polish Reform Alarm"
+ opinion_pol_constitution_threatens_neighbors: "Polish Constitution Crisis"
  opinion_decline_crown_of_vassal: "Từ chối vương miện của chư hầu chúng ta"
  opinion_common_enemy: "Kẻ thù chung"
  opinion_elevated_to_celestial_governor: "Được nâng lên $celestial_governor$"
@@ -523,6 +604,7 @@
  opinion_demanded_additional_tribute: "Yêu cầu cống nạp thêm"
  opinion_formed_closer_bonds_iro: "Tạo dựng mối quan hệ gắn bó hơn"
  opinion_ruler_culture: "Người cai trị đã bỏ rơi nền văn hóa"
+ opinion_ruler_religion: "Ruler Abandoned Religion"
  opinion_asked_for_favor: "Đã nhờ vả một việc."
  opinion_got_our_claim_revoked: "Yêu cầu bồi thường của chúng tôi đã bị hủy bỏ."
  opinion_denied_sinicization_modifier: "Từ chối Hán hóa"
@@ -536,7 +618,7 @@
  opinion_enforced_culture: "Họ áp đặt văn hóa của họ lên chúng ta"
  opinion_tried_enforced_religion: "Họ cố gắng áp đặt tôn giáo của họ lên chúng tôi."
  opinion_tried_enforced_culture: "Họ cố gắng áp đặt văn hóa của họ lên chúng tôi."
-
+ 
 #Italian Wars
  member_same_league: "Thành viên của cùng một Liên đoàn"
  opinion_weakened_our_league: "Làm suy yếu Liên đoàn của chúng ta"
@@ -549,14 +631,16 @@
  io_opinion_italian_league_2: "$member_same_league$"
  io_opinion_italian_league_3: "$member_same_league$"
  opinion_refused_invitation_to_league: "Lời mời bị từ chối"
+ opinion_diplomatic_misunderstanding: "Diplomatic Misunderstanding"
+ opinion_diplomatic_accord: "Diplomatic Accord"
  opinion_steadfast_loyalty: "Lòng trung thành kiên định"
  fought_with_us_modifier: "Đã chiến đấu bên phe ta trong các cuộc chiến tranh ở Ý."
- iw_victors_of_the_war_trust: "Những người chiến thắng trong Chiến tranh Ý"
  opinion_refuses_to_join_our_side: "Từ chối gia nhập phe chúng ta"
  opinion_guelphs_sanction_emperor: "Gây thù địch với Đế chế"
  opinion_ghibellines_sanction_pope: "Gây thù địch với Giáo hoàng"
  opinion_guelphs_support_imperial_rivals: "Sự ủng hộ dành cho Guelphs"
  opinion_ghibellines_refuses_to_support_us: "Từ chối hỗ trợ chúng tôi"
+ opinion_ghibellines_agreed_to_support_us: "Intervention in Italy"
 
 #Rise of the Ottomans
  opinion_death_of_yakub_i: "Cái chết của Yakub I"
@@ -568,7 +652,7 @@
  opinion_kicked_out_italians: "Những thương nhân cưỡi ngựa"
  opinion_joined_catholicism: "Cải đạo sang Công giáo"
  opinion_allowed_italian_influence_in_constantinople: "Cho phép ảnh hưởng của Ý trong nước"
-
+ 
  opinion_sided_with_immortal_seven: "Đứng về phe Thất Vũ Hải Bất Tử"
  opinion_did_not_claim_throne: "Các yêu cầu được tôn trọng"
  opinion_appeased_english_in_parliament: "Đã xoa dịu người Anh trong Quốc hội"
@@ -580,9 +664,9 @@
  opinion_did_not_support_rebels: "Không ủng hộ phe nổi dậy"
  opinion_crushed_shiite_revolt: "Đánh bại người Shia $qizilbash$"
  opinion_attempts_of_reconciliation: "Nỗ lực hòa giải"
-
+ 
  #Vijayanagar
-
+ 
  opinion_northern_nemesis: "Kẻ thù của người Hồi giáo"
 
  #Cossacks
@@ -633,6 +717,7 @@
  opinion_refused_imperial_petition: "Đơn thỉnh cầu của Hoàng đế bị từ chối"
  opinion_refused_shogunate_authority: "Từ chối quyền lực của Shogun"
  trust_common_enemy: "Kẻ thù chung"
+ iw_shared_defeat_trust: "End of the Italian Wars"
  opinion_revoked_shugo_office: "Văn phòng Shugo bị thu hồi"
  opinion_usurped_shugo_office: "Văn phòng Shugo bị chiếm đoạt"
  opinion_demanded_extra_payment: "Yêu cầu thanh toán thêm"
@@ -640,7 +725,7 @@
  jap_on_kanrei_council: "Thành viên Hội đồng Kanrei"
  jap_on_kanrei_council_weak_authority: "Ảnh hưởng yếu trong Hội đồng Kanrei"
  jap_shukuro_kaigi_council_member: "Thành viên của Shukurō Kaigi"
- jap_granted_office_of_samurai_dokoro: "Được phong chức Samurai-Dokoro"
+ jap_granted_office_of_samurai_dokoro: "Được phong chức Samurai-Dokoro" 
  jap_submission_to_the_shogunate: "Phục tùng Mạc phủ"
  jap_refused_submission_offer: "Đề nghị nộp hồ sơ bị từ chối"
  jap_shiba_ashikaga_discontent: "Sự bất mãn với chế độ Shogun."
@@ -655,7 +740,7 @@
  #American Revolution
  opinion_agitated_colony: "Đàn gia súc bị kích động"
  opinion_given_support: "Đã hỗ trợ"
-
+ 
  #Songhai
  opinion_diplomatic_hajj: "Hành hương ngoại giao"
 
@@ -663,11 +748,11 @@
  opinion_refused_prosecute_pirates: "Từ chối truy tố cướp biển"
  opinion_accepted_prosecute_pirates: "Đồng ý truy tố cướp biển"
  opinion_confiscated_food_stockpiles: "Kho dự trữ lương thực bị tịch thu"
-
+ 
  #Holy League
  pap_joined_the_holy_league: "Gia nhập Liên minh Thánh"
  pap_refused_the_holy_league: "Từ chối gia nhập Liên minh Thánh"
-
+ 
  #Papal State
  opinion_tur_betrayed_the_true_faith: "Phản bội đức tin chân chính"
  opinion_tur_embraced_the_true_faith: "Đã đón nhận đức tin chân chính"
@@ -693,10 +778,10 @@
  ori_friendly_portuguese_ties: "Mối quan hệ thân thiện"
  ori_hostility_against_por: "Sự thù địch leo thang"
  ori_rejected_investment_plan: "Các khoản đầu tư bị từ chối"
-
+ 
  #Bengal
  bng_chinese_ties: "Ngoại giao tại Trung Quốc"
-
+ 
  #Propagate Religion Events
  opinion_discriminated_our_countrymen: "Phân biệt đối xử với đồng bào của chúng ta"
  opinion_adopted_islamic_titles: "Danh hiệu Hồi giáo được chấp nhận"
@@ -707,7 +792,7 @@
  opinion_went_on_grand_tour: "Đã tham gia chuyến du lịch vòng quanh nước Mỹ"
  opinion_traders_in_x: "Các nhà giao dịch được phép"
  opinion_refused_traders_in_x: "Thương nhân bị từ chối"
-
+ 
  #Austria
  hab_austro_burgundian_friendship: "Tình hữu nghị Áo-Burgundy"
  hab_austro_burgundian_friendship_refused: "Bị từ chối hôn nhân hoàng gia"
@@ -720,13 +805,13 @@
  hab_austro_spanish_friendship: "Tình hữu nghị Áo-Tây Ban Nha"
  hab_austro_spanish_friendship_refused: "Bị từ chối hôn nhân hoàng gia"
  hab_proclaimed_austrian_empire: "Tuyên bố thành lập Đế quốc Áo"
-
+ 
  #Castile
  CAS_claimed_portuguese_throne: "Tuyên bố chủ quyền đối với ngai vàng Bồ Đào Nha"
  CAS_respected_portuguese_claims: "Tôn trọng các yêu sách của Bồ Đào Nha"
  CAS_rejected_royal_marriage: "Từ chối hôn lễ hoàng gia"
-
-
+ 
+ 
  bah_rejected_giving_up_throne: "Đề xuất ngừng bắn bị bác bỏ"
 
  #Timurids
@@ -745,6 +830,7 @@
  antagonism_released_nation_in_peace_scope: "Phát hành [ROOT.GetLocation.GetOwner.GetName] vào [peace_treaty|e]"
  antagonism_gave_up_locations_in_peace: "Đã từ bỏ [locations|e] trong [peace_treaty|e]"
  antagonism_gave_up_locations_in_peace_scope: "Đã từ bỏ [locations|e] trong [peace_treaty|e]"
+ antagonism_sold_locations: "Sold [locations|e] cheaply"
  antagonism_peace_treaty_demands: "Các yêu cầu của Hiệp ước hòa bình"
  antagonism_taking_land: "Đã lấy [locations|e] trong [peace_treaty|e]"
  antagonism_taking_land_scope: "Đưa [ROOT.GetLocation.GetName] vào [peace_treaty|e]"
@@ -806,12 +892,14 @@
  antagonism_skilled_diplomat: "Nhà ngoại giao tài ba"
  antagonism_revealed_sham_documents: "Các tài liệu giả mạo đã được tiết lộ."
  antagonism_created_splinter_autocephalous_patriarchate: "Đã tạo mảnh vỡ [autocephalous_patriarchate|e]"
+ antagonism_destroyed_autocephalous_patriarchate: "Destroyed our $autocephalous_patriarchate$"
  antagonism_claimed_empire: "Đế chế tuyên bố"
  antagonism_embraced_piracy: "Chấp nhận nạn vi phạm bản quyền"
  antagonism_rejected_piracy: "Từ chối vi phạm bản quyền"
  antagonism_trade_wars: "Chiến tranh thương mại"
  antagonism_cultural_development: "Phát triển văn hóa"
  antagonism_maps_stolen: "Bản đồ bị đánh cắp"
+ antagonism_casus_belli_annulled: "Casus Belli Annulled"
  antagonism_bav_ignore_feudal_traditions_mild: "Đã trở thành chư hầu $LBV$"
  antagonism_bav_ignore_feudal_traditions_harsh: "Sáp nhập bằng vũ lực $LBV$"
  antagonism_broke_subject_union: "Liên minh môn học bị phá vỡ"
@@ -841,7 +929,7 @@
  bav_awarded_with_electorship: "Được Hoàng đế trao tặng $elector$"
  bav_refused_electorship: "Hoàng đế từ chối ban thưởng cho chúng tôi $elector$"
 
-#Hussite Wars
+#Hussite Wars 
  opinion_religious_outreach_during_the_hussite_wars_modifier: "Hoạt động truyền bá tôn giáo trong $hussite_wars$"
  opinion_religious_radicalism_during_the_hussite_wars: "Chủ nghĩa cực đoan tôn giáo trong $hussite_wars$"
 
@@ -855,7 +943,7 @@
  accepted_demands_modifier: "Đã chấp nhận yêu cầu của chúng tôi"
  declined_demands_modifier: "Từ chối yêu cầu của chúng tôi"
  recent_appanage_opinion: "Mới đây đã trở thành [ShowSubjectTypeName('appanage')]"
-
+ 
 #Fall of Delhi
 
  opinion_fall_of_delhi_delegates: "[GetCountry('DLH').GetAdjectiveWithNoTooltip] Đại biểu"
@@ -891,13 +979,33 @@
  ath_proclaimed_rival_thessalonica_kingdom: "Được tuyên bố là vương quốc đối địch với Thessalonica"
  lat_patriarchate_of_constantinople_restored: "Tòa Thượng phụ Latinh Constantinople được khôi phục"
 
+#Navarre
+ nav_seized_appanage_land: "Seized Appanage Lands" 
+ nav_claimed_the_french_throne: "Claimed the Throne of France"
+ nav_cas_contested_border_lands_talks: "Contested Borderlands Talks"
+ nav_cas_abandoned_border_lands_talks: "Abandoned Borderlands Talks"
+ nav_cas_biscay_anarchy: "Anarchy in Biscay"
+
+# Italian Cultural Events
+ italian_culture_hired_our_artist: "Covertly Hired Artist!"
+
+# Mallorca
+ mll_ara_strained_relationship: "Strained Relations"
+ mll_exchange_of_montpellier_opinion: "Sale of montpellier"
+ mll_exchange_of_montpellier_huge_opinion: "Exchange of montpellier"
+ mll_fra_gifted_manuscript: "Gifted Manuscript"
+ mll_ara_approve_of_manuscript: "Approved of Manuscript"
+ mll_ara_insulted_by_manuscript: "Insulted by Manuscript"
+ mll_ara_relations_at_boiling_point: "Relations at Boiling Point"
+ mll_ara_relations_repaired: "Relations Mended"
+
 #Misc
  burned_venice: "Bị cháy $venice$"
  ayd_byz_cooperation: "Hợp tác chống lại [GetCountry('TUR').GetNameWithNoTooltip]"
  prevented_ship_building_technology_from_spreading: "Ngăn cản việc chia sẻ công nghệ đóng tàu."
  sided_with_palamas_opinion_modifier: "Đứng về phía Palamas"
  sided_with_barlaam_opinion_modifier: "Đứng về phía Barlaam"
-
+ 
 
  ira_rejected_persian_diplomats: "Các nhà ngoại giao bị từ chối"
  ira_visited_capital: "Đã đến thăm thủ đô"
@@ -923,7 +1031,7 @@
  opinion_joined_war_against_revolution_modifier: "Chiến tranh chống lại cuộc cách mạng"
  opinion_forced_to_contribute_modifier: "Bị ép buộc phải đóng góp"
  opinion_rtr_loyal_subject: "Thần dân trung thành"
-
+ 
 
 # Iroquois
  iro_walking_sale: "Hiệp ước mua bán đi bộ"
@@ -948,24 +1056,71 @@ opinion_bra_changing_allegiances_positive: "Thay đổi lòng trung thành"
  opinion_invited_patriarch_delegation: "Đoàn đại biểu Thượng phụ được mời"
  orthodox_synod_diplomatic_embassy_modifier: "Đại sứ quán ngoại giao"
 
+#Religious Orders
+ opinion_order_border_raid: "Raided by Their Religious Order"
+
  #Greek Generic
  alliance_with_lutherans: "Kẻ thù của kẻ thù tôi"
  mocked_nation: "Đã chế nhạo quốc gia của chúng ta"
-
+ 
  #Bosnia
  opinion_bos_aspirations_of_liberty: "Khát vọng tự do"
  opinion_bos_proclaimed_kingdom_of_bosnia: "Tuyên bố thành lập Vương quốc Bosnia"
  opinion_bos_diplomatic_restraint: "Kiềm chế ngoại giao"
  opinion_bos_became_catholic: "Cải đạo sang Công giáo"
  opinion_bos_became_orthodox: "Đã cải đạo sang Chính thống giáo"
-
+ 
  #Ragusa
  opinion_rag_ottoman_partnership: "Quan hệ đối tác Ottoman"
  #Bulgaria
  opinion_bul_proclaimed_an_empire: "Tuyên bố thành lập Đế chế"
-
+ opinion_bul_placated_subject: "Placated Subject"
+ 
  #Croatia
  cro_approved_the_merge: "Phê duyệt việc sáp nhập Croatia và Slavonia."
  cro_rejected_the_merge: "Bác bỏ việc sáp nhập Croatia và Slavonia."
  cro_dismissal_of_nelipic: "Bác bỏ yêu cầu của Nelipić"
  cro_legitimation_of_nelipic: "Xác minh tính chính đáng của tuyên bố của Nelipić"
+
+ luc_refused_alliance: "Refused Our Alliance"
+ luc_refused_to_sell_us: "Refused to Sell Us"
+ luc_did_not_intervene_in_trade: "Did Not Intervene in Our Trade"
+ luc_refused_to_buy_our_subject: "Refused to Buy Our Subject"
+ 
+ #Pisa
+ pis_salted_genoa: "Salted Genoa"
+ pis_rejected_rulership_of_country: "Rejected Rulership"
+ pis_rejected_university_papal_bull: "Rejected our Papal Bull"
+
+ #Imperial Circles
+ opinion_refused_my_bribe: "Refused Our Bribe"
+ opinion_received_imperial_grant: "Received Imperial Grant"
+ opinion_demanded_loyalty: "Demanded Our Loyalty"
+ opinion_reformed_circle_coinage: "Reformed Circle Coinage"
+ opinion_reduction_of_circle_titles: "Perfomed a Reduction of Circle Titles"
+
+ #"The Venetian Overture" - flavor_byz_ven.16
+ byz_ven_anti_genoese_pact: "Joint pact against Genoa."
+ ven_anti_genoese_pact_against_them: "Joint pact with Byzantium against them."
+ byz_refused_venetian_pact: "Refused our anti-Genoese pact."
+
+
+ opinion_broke_inheritance_contract: "Broke Inheritance Contract"
+ opinion_giving_inheritance_contract: "Inheritance Contract"
+ opinion_receiving_inheritance_contract: "Inheritance Contract"
+ opinion_was_defaulted_on: "Defaulted on Our Loans"
+ opinion_others_were_defaulted_on: "Defaulted on Other Creditors"
+
+ opinion_rejected_our_protection: "Rejected Our Protection"
+
+ antagonism_ignore_sicilian_treaty: "Ignored Treaty in $sicily_area$"
+ antagonism_ignore_sicilian_treaty_harsher: "$antagonism_ignore_sicilian_treaty$"
+ gra_aided_us: "Sent Us Aid"
+ gra_sent_big_aid: "Sent Us Strong Aid"
+ gra_did_not_aid_us: "Did not Aid Us"
+ gra_received_military_help: "Received Military Help"
+ gra_received_gold: "Received Gold"
+ gra_rejected_helping_us: "Rejected Helping Us"
+ gra_supported_pretender_in_civil_war: "Supported Pretender in Civil War"
+ gra_maintained_tributary: "Maintained Tributary Status"
+ opinion_invited_foreign_cleric: "Clerical Exchange"

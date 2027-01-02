@@ -28,14 +28,17 @@
  flavor_wittelsbach_house_union.4.a: "Đã đến lúc thống nhất các vùng đất [target_ruler.GetDynasty.GetNameWithNoTooltip]!"
  flavor_wittelsbach_house_union.4.a.entry: "Đã đến lúc thống nhất các vùng đất của triều đại!"
 
- flavor_wittelsbach_house_union.5.title: "Sự khuất phục của  Dòng[palatine_country.GetAdjectiveWithNoTooltip]"
+ flavor_wittelsbach_house_union.5.title: "Khuất phục Chi [palatine_country.GetAdjectiveWithNoTooltip]"
  flavor_wittelsbach_house_union.5.entry: "Sự khuất phục của Đường ranh giới vùng Palatine"
  flavor_wittelsbach_house_union.5.desc: "Nền chính trị phức tạp của [GetInternationalOrganization('hre').GetName] đã thay đổi. [palatine_country.GetName], do một nhánh của triều đại [bavaria_ruler.GetDynasty] cai trị, đã trở thành thần dân của [bavaria_country.GetName]. Sự hợp nhất quyền lực này đặt ra một câu hỏi quan trọng về sự đại diện của triều đại [bavaria_ruler.GetDynasty] trong [GetInternationalOrganization('hre').GetName]. Với [palatine_country.GetName] hiện đang nằm dưới sự kiểm soát của [bavaria_country.GetAdjectiveWithNoTooltip], người ta đã quyết định chuyển danh hiệu [ShowSpecialStatusName('elector')] cho [bavaria_country.GetName]."
  flavor_wittelsbach_house_union.5.a: "Hãy để [bavaria_country.GetNameWithNoTooltip] chiếm vị trí xứng đáng của nó như một [ShowSpecialStatusName('elector')]."
  flavor_wittelsbach_house_union.5.a.entry: "Hãy để chúng chiếm lấy vị trí xứng đáng của nó như một [ShowSpecialStatusNameWithNoTooltip('elector')]."
 
- flavor_wittelsbach_house_union.6.title: "Sự khuất phục của  Dòng[bavaria_country.GetAdjectiveWithNoTooltip]"
+ flavor_wittelsbach_house_union.6.title: "Khuất phục Chi [bavaria_country.GetAdjectiveWithNoTooltip]"
  flavor_wittelsbach_house_union.6.entry: "Sự khuất phục của Đường ranh giới nông thôn Bavaria"
  flavor_wittelsbach_house_union.6.desc: "Sự cân bằng quyền lực mong manh bên trong [GetInternationalOrganization('hre').GetName] đã thay đổi. [bavaria_country.GetName], do một nhánh của triều đại [palatine_ruler.GetDynasty] cai trị, đã bị [palatine_country.GetName] khuất phục. Sự đảo ngược này đặt ra một câu hỏi quan trọng về sự đại diện của triều đại [palatine_ruler.GetDynasty] trong [GetInternationalOrganization('hre').GetName]. Với [bavaria_country.GetName] hiện đang nằm dưới sự kiểm soát của [palatine_country.GetAdjectiveWithNoTooltip], người ta đã quyết định chuyển danh hiệu [ShowSpecialStatusName('elector')] cho [bavaria_country.GetName]."
  flavor_wittelsbach_house_union.6.a: "Hãy để [palatine_country.GetNameWithNoTooltip] chiếm vị trí xứng đáng của nó như một [ShowSpecialStatusName('elector')]."
  flavor_wittelsbach_house_union.6.a.entry: "Hãy để $PAL$ chiếm vị trí xứng đáng của nó như một [ShowSpecialStatusNameWithNoTooltip('elector')]."
+
+ variable_tt_wittelsbach_treaty_pavia_yes: "The Treaty of [ShowLocationName('pavia')] is signed"
+ variable_tt_wittelsbach_treaty_pavia_undecided: "The Treaty of [ShowLocationName('pavia')] has not been signed"

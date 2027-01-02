@@ -87,6 +87,7 @@
  flavor_tim.11.b: "Họ có thể sử dụng nó cho các công trình của riêng mình."
  flavor_tim.11.c: "[target_character.GetNameWithNoTooltip] sẽ dẫn dắt kiến trúc mới này!"
  flavor_tim.11.c.entry: "Nhân vật chính sẽ dẫn dắt công trình kiến trúc mới này!"
+ variable_tim_allow_timurid_architecture_event_tt: "The Timurid Architectural Style is Emerging"
 
  flavor_tim.12.title: "Phát triển của $tamerlane_chess$"
  flavor_tim.12.entry: "$flavor_tim.12.title$"

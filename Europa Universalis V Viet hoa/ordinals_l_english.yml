@@ -1,9 +1,9 @@
 ﻿l_english:
  #
  # If you really wanted you could manually write out each ordinal just by omitting the $NUM$
- # ordinal_numeral.english_language.000000001: "Đầu tiên"
- # ordinal_numeral.english_language.000000002: "Thứ hai"
- # ordinal_numeral.english_language.000000003: "Thứ ba"
+ # ordinal_numeral.english_language.000000001: "First"
+ # ordinal_numeral.english_language.000000002: "Second"
+ # ordinal_numeral.english_language.000000003: "Third"
  #
  ordinal_numeral: "$NUM$."
  #
@@ -49,7 +49,7 @@
  #
  # Unit-type-specific ordinals. Each prefix selects the correct grammatical gender for that word.
  # Regiment names are almost universally masculine so they fall through to the base ordinals.
- # Ordinal resolution order: Phương ngữ > ngôn ngữ > cơ sở, vì vậy các mục phương ngữ phản ánh các mục ngôn ngữ.
+ # Ordinal resolution order: dialect > language > base, so dialect entries shadow language entries.
  #
  ordinal_numeral.unit_army.swedish_dialect: "$NUM$:a"
  ordinal_numeral.unit_navy.swedish_dialect: "$NUM$:a"
@@ -112,7 +112,7 @@
  ordinal_numeral.breton_dialect.03: "$NUM$ᵉ"
  ordinal_numeral.breton_dialect.04: "$NUM$ᵉ"
  #
- ordinal_numeral.welsh_dialect: "$NUM$ᵃⁱⁿ" # Tiếng Wales
+ ordinal_numeral.welsh_dialect: "$NUM$ᵃⁱⁿ" # Welsh 
  ordinal_numeral.welsh_dialect.00: "$NUM$ᶠᵉᵈ"
  ordinal_numeral.welsh_dialect.01: "$NUM$ᵃᶠ"
  ordinal_numeral.welsh_dialect.02: "$NUM$ⁱˡ"

@@ -1,4 +1,6 @@
 ﻿l_english:
+ exploration_unfunded_penalty_tt: "With no funds set aside for exploration, our explorers cannot act on this and our reputation suffers"
+
  exploration_monthly.1.title: "Thử thách trong [ROOT.GetExploration.GetArea.GetNameWithNoTooltip]"
  exploration_monthly.1.desc: "Trong nhiệm vụ tìm kiếm các tỉnh khả thi để thuộc địa hóa, chúng tôi tình cờ phát hiện ra [ROOT.GetExploration.GetLocation.GetName]. Người dân bản địa ở đây phần lớn thù địch, nhưng vùng đất này rất trù phú. Chúng tôi sẽ thu được nhiều lợi ích từ việc giao thương với tỉnh này. Mặc dù chúng tôi có thể cần phải hối lộ một hoặc hai thủ lĩnh..."
  exploration_monthly.1.a: "Hãy đưa ra một thỏa thuận công bằng với họ."
@@ -14,7 +16,7 @@
  exploration_monthly.3.a: "Hãy chấp nhận những truyền thống nguyên thủy của họ."
  opinion_good_first_impression: "Ấn tượng đầu tiên tốt đẹp"
  exploration_monthly.3.b: "Hãy tránh xa chúng và đừng để chúng đổ bộ lên bờ!"
-
+ 
  exploration_monthly.4.title: "Đường Vinh Quang"
  exploration_monthly.4.desc: "Người canh gác đã báo cáo về những ngôi nhà rải rác, nhưng không thấy người bản địa nào, cho đến khi cuối cùng một ngôi làng ven biển ở [ROOT.GetExploration.GetLocation.GetName] được phát hiện.\n\n Một lực lượng nhỏ đã đổ bộ và được dân làng [native_pop.GetCulture.GetName] đón tiếp nồng hậu, điều này được cho là do họ rất thích thú với ba thủy thủ [explorers_pop.GetCulture.GetName] có râu và cao lớn. Người bản địa không có râu, và với một chút khó khăn, họ đã truyền đạt được rằng thần thoại và truyền thuyết của họ đã tiên tri về một thời điểm khi các vị thần có râu của họ sẽ đến từ biển để thăm họ.\n\n Người bản địa đã tặng thức ăn và kho báu, điều này cho [target_character.GetName] thấy rằng tỉnh này thịnh vượng và sẽ có giá trị lớn đối với chúng ta."
  exploration_monthly.4.a: "Đây là một vùng đất đầy hứa hẹn!"
@@ -57,22 +59,22 @@
  exploration_monthly.12.a: "Rượu trái cây à? Anh/chị có mang về không?"
  STATIC_MODIFIER_NAME_drunken_explorer: "Nhà thám hiểm say xỉn"
 
-
+ 
  exploration_monthly.16.title: "Kẻ đột kích đền thờ"
  exploration_monthly.16.desc: "Sau khi được mời đến một địa điểm tôn giáo địa phương ở [ROOT.GetExploration.GetLocation.GetName], lòng tham của [target_character.GetName] đã lấn át [target_character.GetHimHer].\n\nKhoảnh khắc các vị linh mục [pop.GetReligion.GetName] quay mặt đi, [target_character.GetHeShe] đã lén bỏ vật phẩm quý giá của họ vào áo khoác của [target_character.GetHisHer] và vội vã rời đi trước khi họ kịp nhận ra [target_character.GetHeShe] đã đi mất."
  exploration_monthly.16.a: "$common_string_it_belongs_in_a_museum$"
 
-
+ 
  exploration_monthly.17.title: "Đi thuyền trên sông"
  exploration_monthly.17.desc: "Một nhóm thợ săn tốt bụng [pop.GetCulture.GetName] đã giúp đỡ đoàn thám hiểm của [target_character.GetName] [ROOT.GetExploration.GetArea.GetName] bằng cách chở đoàn [target_character.GetHisHer] đi khắp các con sông và bờ biển bằng những chiếc thuyền chèo kỳ lạ."
  exploration_monthly.17.a: "Tham quan ngắm cảnh cùng người dân địa phương luôn là trải nghiệm tuyệt vời nhất!"
 
-
+ 
  exploration_monthly.18.title: "Yên lặng"
  exploration_monthly.18.desc: "Sau vài ngày gió lặng, đoàn thám hiểm hầu như không tiến được chút nào qua [ROOT.GetExploration.GetArea.GetName]. [target_character.GetName] cầu mong gió sẽ sớm mạnh lên trở lại."
  exploration_monthly.18.a: "Chúng ta đã lãng phí rất nhiều thời gian..."
 
-
+ 
  exploration_monthly.19.title: "Khám phá tự nhiên"
  exploration_monthly.19.desc: "Trong khi đi qua [ROOT.GetExploration.GetArea.GetName], nhà thám hiểm của chúng ta—nhà khoa học tự nhiên [target_character.GetName]—tuyên bố [target_character.GetHeShe] đã có một khám phá quan trọng liên quan đến hệ thực vật bản địa.\n\nHiện tại vẫn chưa rõ chính xác đó là gì, nhưng chắc chắn một điều là [target_character.GetHeShe] cần nhiều thời gian hơn để viết một báo cáo đầy đủ."
  exploration_monthly.19.a: "Điều này chắc chắn sẽ thúc đẩy sự phát triển của khoa học tự nhiên."
@@ -111,7 +113,7 @@
  exploration_monthly.25.desc: "Tàu [target_explorer.GetName] và [target_explorer.GetHerHis] đã bị mắc kẹt trên biển khơi [ROOT.GetExploration.GetArea.GetName] một thời gian, không có gió hay dòng chảy nào để đẩy chúng đi. Nguồn cung cấp đang bắt đầu cạn kiệt, và thủy thủ đoàn ngày càng trở nên kích động. Một số động vật mà họ mang theo đã bị ăn thịt hoặc bị ném xuống biển để giảm bớt áp lực lên nguồn nước và lương thực. Nếu không có biện pháp gì được thực hiện, ai biết họ có thể sống sót được bao lâu nữa."
  exploration_monthly.25.a: "Việc này vượt quá khả năng của con người, chúng ta phải tin tưởng vào một sức mạnh cao hơn."
  exploration_monthly.25.b: "Chắc chắn phải có cách nào đó, chúng ta phải thử mọi cách."
-
+ 
  exploration_monthly.26.title: "Một con chim dẫn đường"
  exploration_monthly.26.desc: "Hành trình đơn điệu của con tàu [target_explorer.GetName] và [target_explorer.GetHerHis] ở [ROOT.GetExploration.GetArea.GetName] đã không thay đổi trong một thời gian. Thời tiết không thay đổi cũng như cảnh quan biển xung quanh không có gì biến đổi, khiến thủy thủ đoàn bắt đầu tự hỏi liệu họ có thực sự đang di chuyển hay không. Trong buổi bình minh cuối cùng, những người trên boong tàu đã rất ngạc nhiên khi thấy một con mòng biển bay lượn trên tàu, dường như đang cố gắng dẫn đường cho họ đến vùng đất liền gần nhất. Một số thành viên thủy thủ đoàn cho rằng đó là dấu hiệu rõ ràng của sự hiện diện của đất liền gần đó, và muốn thay đổi hướng đi của tàu để theo nó đến đó, ít nhất là để giải tỏa sự nhàm chán nếu không phải để tiếp tế."
  exploration_monthly.26.a: "Tốt nhất là chúng ta nên làm theo."
@@ -190,4 +192,4 @@
  exploration_monthly.40.a: "Thật là một thời đại tuyệt vời để sống!"
  exploration_monthly.40.historical_info: "Năm 1492, Christopher Columbus ra khơi với hy vọng tìm được một tuyến đường mới đến châu Á. Thay vào đó, ông tình cờ phát hiện ra châu Mỹ, một vùng đất vốn đã là quê hương của hàng triệu người bản địa. Khoảnh khắc này đánh dấu sự khởi đầu của việc châu Âu khám phá và thuộc địa hóa #italic Tân Thế Giới#!, từ đó thay đổi lịch sử mãi mãi. Nó mang đến những cơ hội mới, nhưng cũng gây ra sự tàn phá, khi các cộng đồng bản địa phải đối mặt với sự chinh phục, bệnh tật và biến động văn hóa. Khám phá này được cho là sẽ kết nối hai thế giới, định hình lại xã hội và cán cân quyền lực toàn cầu theo những cách chưa từng có."
 
-
+ 

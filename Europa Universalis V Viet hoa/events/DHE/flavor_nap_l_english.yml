@@ -47,7 +47,7 @@
 
  flavor_nap.11.title: "Những người ủng hộ Fraticelli"
  flavor_nap.11.entry: "$flavor_nap.11.title$"
- flavor_nap.11.desc: "Hôm nay lại có thêm một lá thư nữa từ [the_pope.GetName] đến, một lần nữa cầu xin [target_character.GetName] ngừng tỏ ra thông cảm với những kẻ dị giáo Fraticelli. Mặc dù những lá thư trước đó đã mang lại kết quả trái chiều, nhưng có lẽ lần này, [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ thay đổi suy nghĩ.[target_character.GetSheHe]"
+ flavor_nap.11.desc: "Hôm nay lại có thêm một lá thư nữa từ [the_pope.GetName] đến, một lần nữa cầu xin [target_character.GetName] ngừng tỏ ra thông cảm với những kẻ dị giáo Fraticelli. Mặc dù những lá thư trước đó đã mang lại kết quả trái chiều, nhưng có lẽ lần này, [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ thay đổi suy nghĩ."
  flavor_nap.11.desc_with_felip: "$flavor_nap.11.desc$ Cốt lõi của cuộc xung đột nằm ở người anh trai của [GetCharacter('nap_sancha_aragon').GetName], [brother_of_queen.GetName], một người ủng hộ nhiệt thành của Fraticelli."
  flavor_nap.11.historical_info: "Dưới thời trị vì của Vua Robert xứ Anjou, Vương quốc Naples là nơi trú ẩn an toàn cho dòng Phanxicô. Giáo hoàng đã gửi nhiều bức thư cho Robert vào các năm 1325, 1327, 1330 và 1331, nhưng tất cả đều thất bại trong việc buộc nhà vua giam cầm hoặc hạn chế tự do của dòng Phanxicô trong lãnh thổ của mình. Một trong những cận thần của Naples, Philip xứ Majorca, đã công khai bày tỏ sự cảm thông với các tu sĩ dòng Phanxicô và thậm chí công khai lên án Giáo hoàng."
  flavor_nap.11.a: "Hãy bỏ qua các chữ cái."
@@ -59,7 +59,7 @@
  flavor_nap.12.title: "#italic Stato dei Presidi#!"
  flavor_nap.12.entry: "$flavor_nap.12.title$"
  flavor_nap.12.desc: "Các dải đất ven biển dọc theo bờ biển của [target_location.GetName] và [target_location2.GetName] tạo thành một phần nhỏ nhưng cần thiết cho quyền bá chủ của chúng ta ở [ShowRegionName('italy_region')]. Các thị trấn cảng và đảo Elba đóng vai trò là những bến cảng tốt, cho phép chúng ta kiểm soát quyền lực của các tiểu bang phía bắc và cho phép các thương nhân của chúng ta tiến hành thương mại xa hơn khỏi quê hương."
- flavor_nap.12.historical_info: "Theo Hiệp ước Cá nhân với Tây Ban Nha, Naples sở hữu một dải đất hẹp dọc theo bờ biển còn lại của Cộng hòa Siena, sau này được gọi là $flavor_nap.12.title$, có nghĩa là 'Tiểu bang của các Đồn trú'. Nó nằm dưới sự cai trị của người Naples từ năm 1557 cho đến năm 1801, khi nó được nhượng lại cho nước Pháp Cách mạng."
+ flavor_nap.12.historical_info: "Theo Liên hiệp cá nhân với Tây Ban Nha, Naples sở hữu một dải đất hẹp dọc theo bờ biển còn lại của Cộng hòa Siena, sau này được gọi là $flavor_nap.12.title$, có nghĩa là 'Tiểu bang của các Đồn trú'. Nó nằm dưới sự cai trị của người Naples từ năm 1557 cho đến năm 1801, khi nó được nhượng lại cho nước Pháp Cách mạng."
  flavor_nap.12.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_nap.12.a.entry: "$common_string_brilliant$"
  STATIC_MODIFIER_NAME_nap_state_of_the_presidi: "Tình trạng của Tổng thống"
@@ -103,7 +103,7 @@
  flavor_nap.221.b.entry: "Đó là quyền cai trị do Chúa ban cho cô ấy $NAP$."
 
  flavor_nap.222.title: "Điều sai trái được sửa chữa"
- flavor_nap.222.desc: "[pope_scope.GetRuler.GetName] đã thấy sự chính đáng trong lời cầu xin của chúng ta và đã thương xót chấp thuận.  sẽ được khôi phục hoàn toàn quyền lợi và được phong làm Vua của [ROOT.GetCountry.GetName].[ROOT.GetCountry.GetGovernment.GetConsort.GetName]"
+ flavor_nap.222.desc: "[pope_scope.GetRuler.GetName] đã thấy lời khẩn cầu của ta là chính đáng và rộng lòng chấp thuận. [ROOT.GetCountry.GetGovernment.GetConsort.GetName] sẽ được phục hồi trọn vẹn quyền lợi và được đăng quang làm Vua của [ROOT.GetCountry.GetName]."
  flavor_nap.222.a: "Đức vua muôn năm!"
 
  flavor_nap.223.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] Từ chối yêu cầu của chúng tôi"
@@ -121,7 +121,7 @@
  flavor_nap.230.b.entry: "Chúng tôi sẽ không can thiệp vào các vấn đề của $NAP$."
 
  flavor_nap.231.title: "Gia tộc của vị vua bất lực"
- flavor_nap.231.desc: "Tình cảnh của [GetCountry('NAP').GetAdjective] Thái tử phu quân [prince_consort.GetName] được người thân cận của [GetCountry('HUN').GetGovernment.GetRuler.GetName] [GetCountry('HUN').GetName] \n\n[GetCountry('HUN').GetGovernment.GetRuler.GetHisHer|U] báo cáo cho chúng tôi. Họ hàng của  tiếp tục phải chịu sự sỉ nhục khi không có quyền lực thực sự ở [GetCountry('NAP').GetNameWithNoTooltip] ngay cả khi ông ta là vị vua hợp pháp, vì triều đình và giới quý tộc hoàn toàn bị [GetCountry('NAP').GetGovernment.GetRuler.GetName] điều khiển. \n\n[GetCountry('HUN').GetGovernment.GetRuler.GetNameWithNoTooltip] yêu cầu chúng tôi chấm dứt tình trạng bất công này và phong vương cho [prince_consort.GetNameWithNoTooltip]."
+ flavor_nap.231.desc: "Tình cảnh của [GetCountry('NAP').GetAdjective] Thái tử phu quân [prince_consort.GetName] được người thân cận của [GetCountry('HUN').GetGovernment.GetRuler.GetName] [GetCountry('HUN').GetName] \n\n[GetCountry('HUN').GetGovernment.GetRuler.GetHisHer|U] báo cáo cho chúng tôi. Họ hàng của [GetCountry('NAP').GetNameWithNoTooltip] tiếp tục phải chịu sự sỉ nhục khi không có quyền lực thực sự ở [GetCountry('NAP').GetNameWithNoTooltip] ngay cả khi ông ta là vị vua hợp pháp, vì triều đình và giới quý tộc hoàn toàn bị [GetCountry('NAP').GetGovernment.GetRuler.GetName] điều khiển. \n\n[GetCountry('HUN').GetGovernment.GetRuler.GetNameWithNoTooltip] yêu cầu chúng tôi chấm dứt tình trạng bất công này và phong vương cho [prince_consort.GetNameWithNoTooltip]."
  flavor_nap.231.a: "Tình trạng này không thể tiếp tục được nữa. [prince_consort.GetShortNameWithNoTooltip] sẽ là Vua."
  flavor_nap.231.a.entry: "Tình trạng này không thể tiếp tục kéo dài. Người phối ngẫu sẽ trở thành Quốc vương."
  flavor_nap.231.b: "Chúng tôi sẽ không cho phép [GetCountry('HUN').GetGovernment.GetRuler.GetShortNameWithNoTooltip] can thiệp vào công việc của người khác."
@@ -176,6 +176,7 @@
  flavor_nap.250.b: "Chúng tôi sẽ không tham gia vào trò hề này!"
  flavor_nap.250.c: "Danh tiếng là trên hết. [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ từ chức và tuyên thệ."
  flavor_nap.250.c.entry: "Danh tiếng là trên hết. Người cai trị sẽ thoái vị và tuyên thệ trung thành."
+ variable_andras_was_killed_flag_tt: "Andrew of Hungary was Murdered"
 
  flavor_nap.260.title: "[luigi_durazzo.GetNameWithNoTooltip], một cái gai trong mắt chúng ta"
  flavor_nap.260.entry: "Louis, một cái gai trong mắt chúng ta."
@@ -186,12 +187,12 @@
  flavor_nap.270.title: "Người ngoan đạo [elzear_sabran.GetNameWithNoTooltip]"
  flavor_nap.270.entry: "Elzéar mộ đạo của Sabran"
  flavor_nap.270.desc: "Giám mục của chúng ta nhắc nhở chúng ta về lịch sử của [elzear_sabran.GetName], gia sư và quản lý lâu đài của [carlo_anjou.GetName]. Ông sống một cuộc đời đạo đức mẫu mực, tập trung vào việc cầu nguyện, hãm mình và bác ái đối với người nghèo. Ông đã hoàn thành bổn phận của mình đối với gia tộc bằng cách kết hôn với Delphine xứ Glandèves và thậm chí còn chọn cùng bà giữ lời thề trinh tiết, điều mà họ giữ suốt đời."
- flavor_nap.270.a: "Chúng ta hãy đề xuất ông ấy lên Tòa Giám mục với tư cách là một vị Thánh mới.[GetCountry('NAP').GetAdjectiveWithNoTooltip]"
- flavor_nap.270.a.entry: "Chúng ta hãy đề xuất ông ấy lên Tòa Giám mục với tư cách là một vị Thánh mới.$NAP_ADJ$"
+ flavor_nap.270.a: "Chúng ta hãy đề xuất ông ấy lên Tòa Giám mục với tư cách là một vị Thánh mới."
+ flavor_nap.270.a.entry: "Chúng ta hãy đề xuất ông ấy lên Tòa Giám mục với tư cách là một vị Thánh mới."
  flavor_nap.270.b: "Chúng ta sẽ không lãng phí thời gian với những câu chuyện này."
 
  flavor_nap.280.title: "Hai vùng Sicilia tái hợp!"
- flavor_nap.280.desc: "Người dân hân hoan! Cả hai Sicilia lại được thống nhất dưới sự cai trị của [GetCountry('TWS').GetGovernment.GetRulerOrRegent.GetName] vĩ đại của chúng ta. \n\nKể từ Chiến tranh Chiều tối Sicilia, vương quốc mà Roger II tạo ra đã bị chia cắt, và những người từng là anh em đã biến thành người xa lạ, đối thủ và kẻ thù. Nhờ  của chúng ta, thời kỳ đen tối đó đã kết thúc và chúng ta có thể lại đoàn tụ với những người thân đã mất từ lâu như một dân tộc thống nhất.[GetCountry('TWS').Custom('GetRulerOrRegentTitle')]"
+ flavor_nap.280.desc: "Muôn dân hân hoan! Cả hai xứ Sicily lại được hợp nhất dưới quyền [GetCountry('TWS').GetGovernment.GetRulerOrRegent.GetName] vĩ đại của chúng ta.\n\nKể từ Chiến tranh Kinh chiều Sicily, vương quốc do Roger II dựng nên đã bị chia cắt, và những người từng là anh em theo thời gian hóa thành người dưng, kình địch rồi thù địch. Nhờ có [GetCountry('TWS').Custom('GetRulerOrRegentTitle')] của ta, thời đen tối ấy đã chấm dứt và ta lại được đoàn tụ với anh em xa cách bấy lâu thành một dân tộc thống nhất."
  flavor_nap.280.a: "Chúng ta hãy khôi phục lại kinh đô cổ xưa của Vương quốc!"
  flavor_nap.280.b: "Kỷ nguyên mới đòi hỏi một nguồn vốn mới!"
  flavor_nap.280.c: "Sự đoàn kết của nhân dân ta sẽ tạo nên những ảnh hưởng sâu rộng trong lịch sử."
@@ -215,7 +216,7 @@
  flavor_nap.300.d.entry: "Người cai trị $FRA$ sẽ cai trị $NAP$."
 
  flavor_nap.301.title: "[GetCountry('NAP').GetAdjectiveWithNoTooltip] Quyết định"
- flavor_nap.301.desc: "[GetCountry('NAP').GetLongName] có người cai trị mới, và vì trước đây chúng ta từng liên kết với nhau bằng một liên minh cá nhân, nên nếu muốn duy trì liên minh này, chúng ta cần mời [naples_ruler.GetName] cùng cai trị [ROOT.GetCountry.GetName]. Làm như vậy có thể đảm bảo liên minh nhưng cũng có thể khiến chúng ta trông giống như đối tác nhỏ hơn."
+ flavor_nap.301.desc: "[GetCountry('NAP').GetLongName] có người cai trị mới, và vì trước đây chúng ta từng liên kết với nhau bằng một liên hiệp cá nhân, nên nếu muốn duy trì liên hiệp này, chúng ta cần mời [naples_ruler.GetName] cùng cai trị [ROOT.GetCountry.GetName]. Làm như vậy có thể đảm bảo liên hiệp nhưng cũng có thể khiến chúng ta trông giống như đối tác nhỏ hơn."
  flavor_nap.301.a: "Chúng ta sẽ tiếp tục chia sẻ vận mệnh."
  flavor_nap.301.b: "Đã đến lúc chúng ta bước đi trên con đường của mình."
 
@@ -368,7 +369,7 @@
  flavor_nap.121.desc: "Với trái tim nặng trĩu và tâm hồn nặng trĩu, [target_character.GetName], một nghệ sĩ rất tài năng trong triều đình chúng ta, đã buộc phải ra đi đột ngột, bỏ lại người yêu dấu [ROOT.GetCountry.GetName], đến [GetCountry('FLO').GetName]. Nợ nần của cha anh phủ bóng đen của sự hỗn loạn tài chính, buộc anh phải rời bỏ vòng tay ấm áp quen thuộc của gia đình và bắt đầu một cuộc hành trình đầy bất trắc, cây bút trở thành người bạn đồng hành vừa ngọt ngào vừa cay đắng trên suốt chặng đường."
  flavor_nap.121.a: "$common_string_what_can_we_do$"
  flavor_nap.121.b: "Chúng tôi sẽ trả hết nợ để anh ấy ở lại với chúng tôi."
-
+  
  flavor_nap.400.title: "Thuế nặng"
  flavor_nap.400.entry: "$flavor_nap.400.title$"
  flavor_nap.400.desc: "Các cuộc chiến tranh gần đây đã làm cạn kiệt ngân khố của chúng ta. Để chống lại sự sụp đổ kinh tế và sự suy giảm mức sống của tầng lớp xã hội quan trọng nhất, [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], chúng ta cần hành động nhanh chóng và đánh thuế thêm vào [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], những người rõ ràng đã không cày cấy ruộng đồng của họ đủ."
@@ -384,12 +385,12 @@
  flavor_nap.401.title: "Cuộc nổi dậy của quần chúng ở [ROOT.GetCountry.GetCapital.GetNameWithNoTooltip]"
  flavor_nap_masaniello: "Cuộc nổi dậy của Masaniello"
  flavor_nap.401.desc: "Chán ngấy với chính sách thuế hà khắc của [ROOT.GetCountry.GetFlavorRank] và sự cai trị độc đoán của nó, người dân [ROOT.GetCountry.GetName] đã nổi dậy với số lượng lớn dưới sự lãnh đạo của một ngư dân [masaniello_scope.GetName] rất lôi cuốn nhưng mù chữ, người trước đây chỉ được biết đến với những chiến tích trốn thuế. Chính quyền [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle] không được lòng dân đến mức cuộc nổi dậy đã lan rộng ra nhiều vùng nông thôn, đe dọa áp đảo quân đội của chúng ta bằng số lượng đông đảo của họ."
- flavor_nap.401.historical_info: ""
  flavor_nap.401.a: "Hãy đàn áp nông dân bằng vũ lực!"
  flavor_nap.401.a.tt1: "Mọi [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] [pop|e] không phải [ROOT.GetCountry.GetCulture.GetName] văn hóa trong [ShowRegionName('italy_region')] đều mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e] và tham gia [rebel_target.GetName]."
  flavor_nap.401.a.tt2: "5 [locations|e] với ít nhất [control|e] sẽ có [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] [pops|e] mất [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e] và tham gia [rebel_target.GetName]."
  flavor_nap.401.b: "Chúng ta sẽ đạt được thỏa thuận."
-
+ flavor_nap.401.historical_info: "$flavor_nap.400.historical_info$"
+  
  flavor_nap.402.title: "Một nền cộng hòa mới"
  flavor_nap.402.desc: "Việc [root_naples.GetAdjective] dập tắt cuộc nổi dậy của nông dân [GetCharacter('nap_masaniello').GetName] chỉ dẫn đến thêm nhiều bất đồng. Cư dân của [republic_of_naples_capital.GetName] đã xuống đường, đuổi quân đồn trú của chúng ta và tuyên bố thành lập một nhà nước mới. Thời gian sẽ cho biết liệu cuộc nổi dậy này có mang lại kết quả gì đáng kể hay không."
  flavor_nap.402.historical_info: "Nền Cộng hòa Serene của Naples là một nhà nước tồn tại ngắn ngủi, chỉ trong vài tháng từ năm 1647 đến năm 1648. Nó được mô phỏng theo chính quyền Venice, lấy biệt danh và tước hiệu người cai trị từ đó, đồng thời cũng mang một số đặc điểm của chế độ quân chủ."
@@ -399,7 +400,7 @@
  STATIC_MODIFIER_NAME_nap_struggle_for_independence: "Cuộc đấu tranh giành độc lập"
  STATIC_MODIFIER_NAME_nap_favor_monarchy: "Ủng hộ phe quân chủ"
  STATIC_MODIFIER_NAME_nap_favor_republic: "Thiên về đảng Cộng hòa"
-
+  
  flavor_nap.403.title: "$flavor_nap.402.title$"
  flavor_nap.403.desc: "$flavor_nap.402.desc$"
  flavor_nap.403.historical_info: "$flavor_nap.402.historical_info$"

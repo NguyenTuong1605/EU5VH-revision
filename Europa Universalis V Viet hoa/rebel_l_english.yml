@@ -9,11 +9,12 @@
  REBEL_PROGRESS_SIZE: "Sức mạnh của sự hỗ trợ: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2-=%L$#!"
  REBEL_PROGRESS_NATIONALISM: "Chủ nghĩa dân tộc: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2-=%L$#!"
  REBEL_PROGRESS_FOREIGN: "Hỗ trợ từ [COUNTRY.GetName]: $VAL|2-=%$"
- REBEL_PROGRESS_ESTATE_INVEST: "Từ $GOLD|2$@gold! do các khoản đầu tư [ESTATE.GetName]: $VAL|2-=%$"
- REBEL_PROGRESS_LACK_OF_CONTROL: "Từ $GOLD|2$@gold! do thiếu [control|e]: $VAL|2-=%$"
+ REBEL_PROGRESS_ESTATE_INVEST: "Từ $GOLD|2$@gold! do các khoản đầu tư [ESTATE.GetName]: $VAL|2-=%$" 
+ REBEL_PROGRESS_LACK_OF_CONTROL: "Từ $GOLD|2$@gold! do thiếu [control|e]: $VAL|2-=%$" 
  REBEL_PROGRESS_MODIFIER: "$REBEL$ Bộ điều chỉnh tiến trình nổi loạn"
+ RELATIVE_REBEL_SIZE: "Size of the revolt, relative to population"
  REBEL_HOUSE_SUPPORT: "Được hỗ trợ bởi [DYNASTY.GetName]: $VAL|2-=%$"
- REBEL_POWER_OF_SUPPORT: "Cơ sở Nổi dậy : Tổng  của :  -\n[political_power|e] của  yếu tố: \nQuy mô: \nNếu sức mạnh của phe nổi dậy vượt quá  sức mạnh của nền văn hóa chính, họ sẽ đạt được tiến bộ.[political_power]$VAL|V2$$REQUIRED_POWER|V2$$SHORTFALL|V2$$PROGRESS|+=2%$"
+ REBEL_POWER_OF_SUPPORT: "[political_power|e] của quân nổi dậy: $VAL|V2$\n[political_power] Yêu cầu: $REQUIRED_POWER|V2$\nQuyền lực Chính trị Còn thiếu: $SHORTFALL|V2$\nTiến độ Hằng tháng: $PROGRESS|+=2%$"
  REBEL_STALLED_CIVIL_WAR: "Bị đóng băng do [civil_war|e]."
  REBEL_STALLED_NOT_ENOUGH: "Bị đóng băng do không có đủ người ủng hộ: #V +/-0.0%#!"
  REBEL_PROGRESS_ESTATE: "[estate_power|e]: $VAL|2-=%$"
@@ -21,16 +22,22 @@
  REBEL_NATIONALISM_SOURCE: "Chủ nghĩa dân tộc\nChủ nghĩa dân tộc cơ bản: $VAL|2=-%$"
  REBEL_NATIONALISM_CULTURE_WAR: "[CULTURE.GetName] [cultural_influence|e] so với [TARGET_CULTURE.GetName] [cultural_tradition|e]: $VAL|-=2%$"
  REBEL_LACK_OF_INTEGRATION: "Thiếu [integration|e]: $VAL|2=-%$"
-
+ 
+ all_other_pops_tt: "All other [pops|e] loses #R 20#! [pop_satisfaction|e]."
+ 
  RSI_HEADER: "Lý do [pops|e] ủng hộ những kẻ nổi loạn này."
  RSI_ESTATE: "$BULLET$[estate|e] [ESTATE.GetNameWithNoTooltip] lý do"
  RSI_ENTRY: "$NAME$: $VAL|2+=%$"
+ RSI_ESTATE_POP_SATISFACTION: "[pops|e] join these rebels because of their own [pop_satisfaction|e], not the [estate_satisfaction|e] of the [ESTATE.GetNameWithNoTooltip] ($SAT|1%$). A [pop|e] keeps rebelling until its [pop_satisfaction] rises above the threshold of its [location|e]."
+ RSI_LOCATION_ENTRY: "$BULLET$[LOCATION.GetName]: $POP|V$@population! at $SAT|1%$, stops rebelling above $LEAVE|0%$"
+ RSI_MORE_LOCATIONS: "$BULLET$$COUNT|V$ more [locations|e]"
  rsi_separatism: "[separatism|e]"
  rsi_culture: "[cultural_opinion|e]"
  rsi_religion: "[religion|e]"
  rsi_primary: "[primary_culture|e]"
  rsi_accepted: "[accepted_culture|e]"
  rsi_tolerated: "[tolerated_culture|e]"
+ rsi_discriminated: "[discriminated_culture|e]"
  rsi_estate: "[estate|e]"
  rsi_unrest: "Địa phương [unrest|e]"
  rsi_tolerance: "[tolerance|e]"
@@ -41,21 +48,21 @@
  rsi_interventions: "cục bộ [building|e] được xây dựng"
 
  FOREIGN_SUPPORT: "Hỗ trợ nước ngoài"
-
+ 
  NO_LOCATIONS_FOR_REBELS: "@trigger_no! Không có [locations|e] nơi họ nhận được sự hỗ trợ đầy đủ."
-
+ 
  REBEL_POP_AND_X_MORE: "Và $VAL|V$ từ $NUM$ khác biệt hơn [pops|e]."
  REBEL_POP_ENTRY: "$POP_TOOLTIP_STRING$"
  REBEL_LOCATION_TITLE: "Những kẻ nổi loạn ở [Location.GetNameWithNoTooltip]"
  REBEL_LOCATION_WILL_REVOLT: "[location|e] này sẽ tham gia cuộc nổi dậy nếu nó nổ ra!"
  REBEL_LOCATION_UNAFFECTED: "[location|e] này không hỗ trợ bộ [rebels|e] cụ thể này."
  REBEL_LOCATION_UNAFFECTED2: "[location|e] này không có [pops|e] là [rebels|e]."
-
+ 
  REBEL_COUNTRY_SUPPORT_ENTRY: "[COUNTRY.GetLongNameWithFlag]: [COUNTRY.GetTotalTaxBase]"
-
- REBEL_SUPPORT_COUNTRY_TT: "ỗ trợ từ nước ngoài#!\nHọ nhận được sự hỗ trợ từ những nguồn sau [countries|e]#T"
+ 
+ REBEL_SUPPORT_COUNTRY_TT: "#THỗ trợ từ nước ngoài#!\nHọ nhận được sự hỗ trợ từ những nguồn sau [countries|e]"
  REBEL_COUNTRY_SUPPORT_NONE: "Hiện tại chưa có quốc gia nào."
-
+ 
  REBELS_CATEGORY_estate_DESC: "Những kẻ nổi loạn này đang nỗ lực thúc đẩy những lợi ích bị bỏ quên của [ESTATE_TYPE.GetName], và sẽ bắt đầu một [civil_war_with_icon|e] khi họ sẵn sàng."
  REBELS_CATEGORY_nationalist_DESC: "Những kẻ nổi loạn này đang nỗ lực hướng tới [CULTURE.GetName] nền độc lập. Họ sẽ tạo ra [revolt_with_icon|e] khi họ sẵn sàng."
  REBELS_CATEGORY_pretender_DESC: "Những kẻ nổi loạn này đang nỗ lực thay thế [ruler|e] của [REBEL.GetOwner.GetName], và sẽ bắt đầu [civil_war_with_icon|e] khi họ sẵn sàng."
@@ -66,7 +73,7 @@
  REBEL_TT_TEXT_MINOR_REVOLT: "[minor_revolt_icon] Những kẻ nổi loạn này sẽ bắt đầu một [minor_revolt|e] khi tiến độ của họ đạt #W 100%#!."
  REBEL_TT_TEXT_REVOLT: "[civil_war_icon] Những kẻ nổi loạn này sẽ bắt đầu một [civil_war|e] khi tiến độ của họ đạt #W 100%#!."
  REBEL_TT_TEXT_CIVIL_WAR: "[revolt_icon] Những kẻ nổi loạn này sẽ bắt đầu một [revolt|e] khi tiến độ của họ đạt #W 100%#!."
-
+ 
  horde_civil_war_pretender: "Lãnh chúa đối địch của [COUNTRY.GetNameWithNoTooltip]"
  horde_civil_war_pretender_country: "$ADJ$ Lãnh chúa đối thủ"
  horde_civil_war_pretender_country_adjective: "$ADJ$ Lãnh chúa đối thủ"
@@ -100,6 +107,10 @@
  jacquerie_revolt_country_adjective: "$jacquerie_revolt$"
  union_of_aragon_name_country: "$ADJ$ Quân nổi dậy Liên bang"
  union_of_aragon_name_country_adjective: "Quân nổi dậy Liên bang"
+ oligarchic_faction_name_country: "$ADJ$ Oligarchic Faction"
+ oligarchic_faction_name_country_adjective: "Oligarchic Faction's"
+ schismatic_clergy_name_country: "$ADJ$ Schismatics"
+ schismatic_clergy_name_country_adjective: "Schismatics'"
  rebellious_prince_name_country: "$rebellious_prince_name$"
  rebellious_prince_name_country_adjective: "$rebellious_prince_name$"
  cola_rebels_country: "$cola_rebels$"
@@ -146,6 +157,8 @@
  percy_uprising_country_adjective: "$percy_uprising$"
  mortimer_uprising_country: "$mortimer_uprising$"
  mortimer_uprising_country_adjective: "$mortimer_uprising$"
+ percy_and_mortimer_uprising_country: "$percy_and_mortimer_uprising$"
+ percy_and_mortimer_uprising_country_adjective: "$percy_and_mortimer_uprising$"
  lollard_uprising_country: "$lollard_uprising$"
  lollard_uprising_country_adjective: "$lollard_uprising$"
  henry_tudor_support_country: "$henry_tudor_support$"
@@ -369,12 +382,15 @@
 
  nikephoros_ii_orsini_revolt_country: "$nikephoros_ii_orsini_revolt$"
  nikephoros_ii_orsini_revolt_country_adjective: "$ADJ$ $Orsini$"
-
+ catalan_rebels_country: "$catalan_rebels$"
+ catalan_rebels_country_adjective: "$catalan_rebels$"
+ braganca_rebels_country: "$braganca_rebels$"
+ braganca_rebels_country_adjective: "$braganca_rebels$"
  #
  pretender_rebels: "[pretender_rebels_icon] Kẻ giả mạo"
  slave_rebels: "Nô lệ"
  REVOLT_NAME_ENTRY: "$NAME$ Cuộc nổi dậy"
- #
+ # 
  CIVILWAR_FACTION_NAME: "$ADJ$ Cuộc nổi dậy"
  CIVILWAR_FACTION_ADJECTIVE: "$ADJ$"
  CIVILWAR_FACTION_nationalist_NAME: "$ADJ$ Những người theo chủ nghĩa dân tộc"
@@ -398,7 +414,7 @@
  CIVILWAR_FACTION_peasants_estate_ADJECTIVE: "Nông dân"
  CIVILWAR_FACTION_tribes_estate_ADJECTIVE: "Bộ lạc"
  CIVILWAR_FACTION_cossacks_estate_ADJECTIVE: "Cossack"
-
+ 
  REBEL_NAME_religious: "[RELIGION.GetAdjectiveWithNoTooltip] Những người cuồng tín"
  REBEL_NAME_nationalist: "[CULTURE.GetNameWithNoTooltip] Những người yêu nước"
  REBEL_NAME_slave: "[COUNTRY.GetAdjectiveWithNoTooltip] Cuộc nổi dậy của nô lệ"
@@ -420,9 +436,23 @@
  REBELS_CABINET_MODIFIER: "@rebels_default! Tiến độ hàng tháng của phe nổi dậy: #G -0,25%#!"
  REBEL_SUPPORT_HEADER: "Các quốc gia ủng hộ [Rebel.GetNameWithNoTooltip]"
  REBEL_DOES_HAVE_SUPPORTERS: "[Rebel.GetName] được hỗ trợ bởi những điều sau đây [countries|e]:"
+ REBEL_VICTORY_DEMANDS_TOOLTIP_TITLE: "If They Win"
+
  REBEL_SUPPRESS_PRIORITY_TOOLTIP_ON: "Ưu tiên trấn áp: #G Đang hoạt động#!\n\nCác đội quân sử dụng tính năng tự động trấn áp phiến quân sẽ được gửi đến cuộc nổi dậy này trước các đội quân khác."
  REBEL_SUPPRESS_PRIORITY_TOOLTIP_OFF: "Ưu tiên trấn áp: #R Không hoạt động#!\n\nNhấp chuột để đánh dấu cuộc nổi dậy này là ưu tiên. Các đạo quân sử dụng tính năng tự động trấn áp phiến quân sẽ được gửi đến đây trước những đạo quân khác."
  REBEL_SUPPRESS_PRIORITY_TITLE: "Ưu tiên trấn áp"
  REBEL_SUPPRESS_PRIORITY_DESC: "Các đạo quân sử dụng hệ thống tự động hóa "Đàn áp phiến quân" sẽ được điều đến cuộc nổi dậy này trước các đạo quân khác."
  REBEL_SUPPRESS_PRIORITY_MARK: "Hãy ưu tiên xem cuộc nổi dậy này."
  REBEL_SUPPRESS_PRIORITY_UNMARK: "Bỏ đánh dấu cuộc nổi dậy này là ưu tiên"
+ REBEL_LEGEND_WILL_REVOLT: "Will join the revolt"
+ REBEL_LEGEND_HAS_SUPPORT: "Has some rebel support"
+ REBEL_LOCATION_FACTIONS_HEADER: "Rebel Factions:"
+ REBEL_MAPMODE_COUNTRY_TITLE: "Rebels in [Country.GetNameWithNoTooltip]"
+ REBEL_FACTION_MAPMODE_ENTRY: "#T [REBEL.GetName] ($PROGRESS|%$)#!"
+ REBEL_FACTION_LOCATION_ENTRY: "[LOCATION.GetName]: $POP|Y$ [people|e]"
+ REBEL_LEGEND_SELECTED_COUNTRY: "No Active Rebels"
+ REBEL_LEGEND_IMMINENT_REVOLT: "Imminent Revolt"
+ REBEL_LEGEND_READY_UPRISING: "Ready for Uprising"
+ REBEL_LEGEND_GROWING: "Growing Threat"
+ REBEL_LEGEND_MINOR_SUPPORT: "Minor Rebel Support"
+ REBEL_MAPMODE_NO_PRESENCE: "No rebel presence in this territory."

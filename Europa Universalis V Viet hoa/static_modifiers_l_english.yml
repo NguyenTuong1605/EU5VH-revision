@@ -1,6 +1,30 @@
 ﻿l_english:
+ STATIC_MODIFIER_NAME_crusader_indulgence: "Crusader Indulgence"
+ STATIC_MODIFIER_NAME_shahada_zeal: "Promise of Martyrdom"
+ STATIC_MODIFIER_NAME_crusade_victor: "Crusade Victor"
+ STATIC_MODIFIER_NAME_jihad_victor: "Jihād Victor"
+ STATIC_MODIFIER_NAME_took_the_cross: "Took the Cross"
+ STATIC_MODIFIER_NAME_ghazi_warrior: "Ghazi"
+ STATIC_MODIFIER_NAME_rejuvenating_waters_modifier: "Rejuvenating Waters"
+ STATIC_MODIFIER_NAME_mustered_against_raiders: "Mustered Against Raiders"
+ STATIC_MODIFIER_NAME_crusade_privileges: "Crusading Privileges"
+ STATIC_MODIFIER_DESC_crusade_privileges: "The spiritual privileges of a papal bull, won by those who have taken up the crusade."
+ STATIC_MODIFIER_NAME_crusade_levy_fervor: "Crusading Fervor"
+ STATIC_MODIFIER_DESC_crusade_levy_fervor: "The commons have taken up the cross, and fight with the ardor of the faithful."
+ STATIC_MODIFIER_NAME_jihad_privileges: "Merits of Jihad"
+ STATIC_MODIFIER_DESC_jihad_privileges: "The spiritual merits of the holy war, proclaimed to all who take up arms in its cause."
+ STATIC_MODIFIER_NAME_deserter: "Deserter"
+ STATIC_MODIFIER_DESC_deserter: "We took the enemy's silver and abandoned the holy war."
+ STATIC_MODIFIER_NAME_withdrawn_obedience: "Withdrawal of Obedience"
+ STATIC_MODIFIER_DESC_withdrawn_obedience: "We recognize neither claimant to the See of Saint Peter until the schism is healed."
+ crusader_indulgence: "Crusader Indulgence"
+ shahada_zeal: "Promise of Martyrdom"
+ took_the_cross: "Took the Cross"
+ ghazi_warrior: "Ghazi"
  STATIC_MODIFIER_NAME_is_bankrupt: "Là [bankrupt|e]"
  STATIC_MODIFIER_NAME_is_subject: "Là một [subject|e]"
+ STATIC_MODIFIER_NAME_is_losing_war: "Losing a [war|e]"
+ STATIC_MODIFIER_NAME_in_defensive_war: "Defending in a [war|e]"
  STATIC_MODIFIER_NAME_taken_the_vows: "Đã tuyên thệ"
  STATIC_MODIFIER_NAME_better_morale: "Tinh thần làm việc tốt hơn"
  STATIC_MODIFIER_DESC_better_morale: "Đôi khi bạn chỉ đơn giản là chiến đấu tốt hơn... Và lý do thì vẫn chưa rõ."
@@ -32,12 +56,14 @@
  STATIC_MODIFIER_NAME_permanently_banned_from_cabinet: "Bị cấm vĩnh viễn khỏi nội các"
  STATIC_MODIFIER_DESC_permanently_banned_from_cabinet: "Nhân vật này đã mất đi sự tín nhiệm của những cá nhân quyền lực trong chính phủ của chúng ta và do đó đã bị cấm giữ chức vụ trong [cabinet|e] suốt đời."
  STATIC_MODIFIER_NAME_unsupported_building_levels: "Các tầng nhà không có giá đỡ"
+ STATIC_MODIFIER_NAME_unestablished_buildings: "Crowded Establishment"
  STATIC_MODIFIER_NAME_bastard: "Đồ khốn"
  STATIC_MODIFIER_NAME_imprisoned: "Bị giam cầm"
  STATIC_MODIFIER_NAME_paranoid_regent: "Nhiếp chính đa nghi"
  STATIC_MODIFIER_NAME_investigating_regent: "Điều tra viên Regent"
  STATIC_MODIFIER_NAME_country_art: "Của chúng tôi [works_of_art|e]"
  STATIC_MODIFIER_NAME_num_of_market_centers_in_country: "Số lượng [market_centers|E]"
+ STATIC_MODIFIER_NAME_num_of_foreign_markets_with_merchants: "Foreign [market_centers|e] with a [merchant|e]"
  STATIC_MODIFIER_NAME_country_coastal_population: "Dân cư ven biển"
  STATIC_MODIFIER_NAME_current_army_size: "Kích thước quân đội"
  STATIC_MODIFIER_NAME_current_navy_size: "Kích cỡ hải quân"
@@ -58,6 +84,10 @@
  STATIC_MODIFIER_NAME_religious_intolerance: "Sự bất dung thứ tôn giáo"
  STATIC_MODIFIER_NAME_religious_tolerance: "Sự khoan dung tôn giáo"
  STATIC_MODIFIER_NAME_recovery_motivation: "Chủ nghĩa phục thù"
+ STATIC_MODIFIER_NAME_foreign_debt_impact: "Impact of Foreign [debt|e]"
+ STATIC_MODIFIER_NAME_current_bonds_impact: "Impact of [government_bonds|e]"
+ STATIC_MODIFIER_NAME_debt_to_estates_impact: "Impact of [debt|e] to the [estate|e]"
+ STATIC_MODIFIER_NAME_total_debt_impact: "Impact of Total [debt|e]"
  STATIC_MODIFIER_NAME_call_for_peace: "Lời kêu gọi hòa bình"
  STATIC_MODIFIER_NAME_location_template_natural_harbor_suitability_location: "[natural_harbor_suitability|e]"
  STATIC_MODIFIER_NAME_location_template_natural_harbor_suitability: "[natural_harbor_suitability|e]"
@@ -71,10 +101,14 @@
  STATIC_MODIFIER_NAME_threatening_rivals: "[rivals|e] là một [threat|e]"
  STATIC_MODIFIER_NAME_non_threatening_rivals: "Thiếu [threatening|e] [rivals|e]"
  STATIC_MODIFIER_NAME_is_great_power: "Là một [great_power|e]"
+ STATIC_MODIFIER_NAME_is_regional_power: "Is a [regional_power|e]"
  STATIC_MODIFIER_NAME_num_hegemonies: "Số lượng [hegemonies|e]"
+ STATIC_MODIFIER_NAME_hegemon_status: "Holds a [hegemony|e]"
  STATIC_MODIFIER_NAME_num_embraced_institutions: "Số lượng được ôm [institutions|e]"
  STATIC_MODIFIER_NAME_power_relative_to_overlord: "Công suất tương đối so với [overlord|e]"
  STATIC_MODIFIER_NAME_forced_us_to_use_their_court_language: "Buộc chúng tôi phải sử dụng $game_concept_court_language$ của họ"
+ STATIC_MODIFIER_NAME_parliament_recently_changed_court_language: "Parliament Recently Changed our $game_concept_court_language$"
+ STATIC_MODIFIER_NAME_parliament_recently_changed_liturgical_language: "Parliament Recently Changed our $game_concept_liturgical_language$"
  STATIC_MODIFIER_NAME_forced_us_to_use_their_policy: "Buộc chúng tôi phải sử dụng $game_concept_policy$ của họ"
  STATIC_MODIFIER_NAME_percent_liturgical_speakers_in_country: "Người phát ngôn của [liturgical_language|e]"
  STATIC_MODIFIER_NAME_liturgical_language_power: "Sức mạnh của [liturgical_language|e]"
@@ -92,6 +126,7 @@
  STATIC_MODIFIER_NAME_saints_from_country: "[saints|e] Từ [country|e]"
  STATIC_MODIFIER_NAME_relation_improvements: "Cải thiện ý kiến"
  STATIC_MODIFIER_NAME_receiving_guarantee: "Nhận được bảo lãnh"
+ STATIC_MODIFIER_NAME_receiving_parias_payments: "Sub-Saharan Trade"
  STATIC_MODIFIER_NAME_receiving_corrupt_officials: "Tiếp nhận các quan chức tham nhũng"
  STATIC_MODIFIER_NAME_receiving_sow_discontent: "Nhận được sự bất mãn của lợn nái"
  STATIC_MODIFIER_NAME_receiving_agitate_for_liberty: "Tiếp nhận bài viết "Đấu tranh vì tự do""
@@ -101,6 +136,8 @@
  STATIC_MODIFIER_NAME_receiving_rein_in_junior_diplomacy: "Kiềm chế ngoại giao cấp dưới"
  STATIC_MODIFIER_NAME_giving_support_loyalists: "Hỗ trợ những người trung thành"
  STATIC_MODIFIER_NAME_receiving_support_loyalists: "Nhận được sự ủng hộ của những người trung thành"
+ STATIC_MODIFIER_NAME_giving_strengthen_family_ties: "Giving Strengthen Family Ties"
+ STATIC_MODIFIER_NAME_receiving_strengthen_family_ties: "Receiving Strengthen Family Ties"
  STATIC_MODIFIER_NAME_giving_curb_pronoia_military_action: "Hạn chế $pronoia$ Hành động quân sự"
  STATIC_MODIFIER_NAME_receiving_curb_pronoia_military_action: "Hạn chế hành động quân sự"
  STATIC_MODIFIER_NAME_receiving_divert_trade: "Tiếp nhận giao dịch chuyển hướng"
@@ -351,6 +388,7 @@
  STATIC_MODIFIER_NAME_development: "[development|e]"
  STATIC_MODIFIER_NAME_capital: "[capital|e]"
  STATIC_MODIFIER_NAME_province_capital: "[province_capital|e]"
+ STATIC_MODIFIER_NAME_historical_capital: "[historical_capital|e]"
  STATIC_MODIFIER_NAME_control: "[control|e]"
  STATIC_MODIFIER_NAME_control_50: "[control|e]"
  STATIC_MODIFIER_NAME_relative_subject_power: "[economical_base|e] của [subjects|e]"
@@ -362,8 +400,10 @@
  STATIC_MODIFIER_NAME_market_center: "Trung tâm chợ"
  STATIC_MODIFIER_NAME_building_levels: "Đã bố trí nhân viên [buildings|e] tại [location|e]"
  STATIC_MODIFIER_NAME_overpopulation: "Dân số quá đông"
+ STATIC_MODIFIER_NAME_overpopulation_growth: "Overpopulation"
  STATIC_MODIFIER_NAME_available_free_land: "Đất trống có sẵn"
  STATIC_MODIFIER_NAME_abundant_free_land: "Đất đai miễn phí dồi dào"
+ STATIC_MODIFIER_NAME_approaching_capacity: "Approaching Capacity"
  STATIC_MODIFIER_NAME_surplus_jobs: "Dư thừa việc làm"
  STATIC_MODIFIER_NAME_unemployed_peasants: "Nông dân thất nghiệp"
  STATIC_MODIFIER_NAME_refugees_welcome: "Chào mừng người tị nạn"
@@ -451,7 +491,6 @@
  STATIC_MODIFIER_NAME_monumental_architecture: "Kiến trúc hoành tráng"
  STATIC_MODIFIER_NAME_industrious_boost: "Sự phát triển trong sản xuất"
  STATIC_MODIFIER_NAME_cruel_overlord: "Chúa tể tàn bạo"
- STATIC_MODIFIER_NAME_positive_province_food_growth: "Dung lượng lưu trữ lớn [food|e] trong [province|e]"
  STATIC_MODIFIER_NAME_province_starving: "[province|e] [starving|e]"
  STATIC_MODIFIER_NAME_raised_offensive_levies_repeatedly: "Tăng thuế tấn công nhiều lần"
  STATIC_MODIFIER_NAME_raised_defensive_levies_repeatedly: "Tăng cường lực lượng phòng thủ nhiều lần"
@@ -469,14 +508,59 @@
  STATIC_MODIFIER_NAME_economic_downturn_modifier: "Chính sách kinh tế liều lĩnh"
  STATIC_MODIFIER_NAME_increasing_local_authority: "Tăng cường chính quyền địa phương"
  STATIC_MODIFIER_NAME_christiana_pietas: "Christiana Pietas"
+ STATIC_MODIFIER_NAME_christiana_pietas_weak: "Christiana Pietas (Weak)"
+ STATIC_MODIFIER_NAME_christiana_pietas_zealous: "Christiana Pietas (Zealous)"
+ STATIC_MODIFIER_DESC_christiana_pietas: "Increases tolerance of heretics and heathens across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_christiana_pietas_weak: "$STATIC_MODIFIER_DESC_christiana_pietas$"
+ STATIC_MODIFIER_DESC_christiana_pietas_zealous: "$STATIC_MODIFIER_DESC_christiana_pietas$"
  STATIC_MODIFIER_NAME_illius_qui_se_pro_divini: "Illius Qui Se Pro Divini"
+ STATIC_MODIFIER_NAME_illius_qui_se_pro_divini_weak: "Illius Qui Se Pro Divini (Weak)"
+ STATIC_MODIFIER_NAME_illius_qui_se_pro_divini_zealous: "Illius Qui Se Pro Divini (Zealous)"
+ STATIC_MODIFIER_DESC_illius_qui_se_pro_divini: "Reduces the antagonism the Catholic world receives from other powers. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_illius_qui_se_pro_divini_weak: "$STATIC_MODIFIER_DESC_illius_qui_se_pro_divini$"
+ STATIC_MODIFIER_DESC_illius_qui_se_pro_divini_zealous: "$STATIC_MODIFIER_DESC_illius_qui_se_pro_divini$"
  STATIC_MODIFIER_NAME_apostolicae_servitutis: "Apostolicae Servitutis"
+ STATIC_MODIFIER_NAME_apostolicae_servitutis_weak: "Apostolicae Servitutis (Weak)"
+ STATIC_MODIFIER_NAME_apostolicae_servitutis_zealous: "Apostolicae Servitutis (Zealous)"
+ STATIC_MODIFIER_DESC_apostolicae_servitutis: "Increases the clergy estate's satisfaction across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_apostolicae_servitutis_weak: "$STATIC_MODIFIER_DESC_apostolicae_servitutis$"
+ STATIC_MODIFIER_DESC_apostolicae_servitutis_zealous: "$STATIC_MODIFIER_DESC_apostolicae_servitutis$"
  STATIC_MODIFIER_NAME_immensa_aeterni_dei: "Immensa Aeterni Dei"
+ STATIC_MODIFIER_NAME_immensa_aeterni_dei_weak: "Immensa Aeterni Dei (Weak)"
+ STATIC_MODIFIER_NAME_immensa_aeterni_dei_zealous: "Immensa Aeterni Dei (Zealous)"
+ STATIC_MODIFIER_DESC_immensa_aeterni_dei: "Speeds the growth of new institutions across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_immensa_aeterni_dei_weak: "$STATIC_MODIFIER_DESC_immensa_aeterni_dei$"
+ STATIC_MODIFIER_DESC_immensa_aeterni_dei_zealous: "$STATIC_MODIFIER_DESC_immensa_aeterni_dei$"
  STATIC_MODIFIER_NAME_libertas_ecclesiae: "Libertas Ecclesiae"
+ STATIC_MODIFIER_NAME_libertas_ecclesiae_weak: "Libertas Ecclesiae (Weak)"
+ STATIC_MODIFIER_NAME_libertas_ecclesiae_zealous: "Libertas Ecclesiae (Zealous)"
+ STATIC_MODIFIER_DESC_libertas_ecclesiae: "Strengthens Imperial Authority across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_libertas_ecclesiae_weak: "$STATIC_MODIFIER_DESC_libertas_ecclesiae$"
+ STATIC_MODIFIER_DESC_libertas_ecclesiae_zealous: "$STATIC_MODIFIER_DESC_libertas_ecclesiae$"
  STATIC_MODIFIER_NAME_dei_gratia_rex: "Dei Gratia Rex"
+ STATIC_MODIFIER_NAME_dei_gratia_rex_weak: "Dei Gratia Rex (Weak)"
+ STATIC_MODIFIER_NAME_dei_gratia_rex_zealous: "Dei Gratia Rex (Zealous)"
+ STATIC_MODIFIER_DESC_dei_gratia_rex: "Increases every estate's satisfaction across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_dei_gratia_rex_weak: "$STATIC_MODIFIER_DESC_dei_gratia_rex$"
+ STATIC_MODIFIER_DESC_dei_gratia_rex_zealous: "$STATIC_MODIFIER_DESC_dei_gratia_rex$"
  STATIC_MODIFIER_NAME_in_coena_domini: "In Coena Domini"
+ STATIC_MODIFIER_NAME_in_coena_domini_weak: "In Coena Domini (Weak)"
+ STATIC_MODIFIER_NAME_in_coena_domini_zealous: "In Coena Domini (Zealous)"
+ STATIC_MODIFIER_DESC_in_coena_domini: "Strengthens maritime presence across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_in_coena_domini_weak: "$STATIC_MODIFIER_DESC_in_coena_domini$"
+ STATIC_MODIFIER_DESC_in_coena_domini_zealous: "$STATIC_MODIFIER_DESC_in_coena_domini$"
  STATIC_MODIFIER_NAME_benedictus_deus: "Đức Chúa Trời Benedictus"
+ STATIC_MODIFIER_NAME_benedictus_deus_weak: "Benedictus Deus (Weak)"
+ STATIC_MODIFIER_NAME_benedictus_deus_zealous: "Benedictus Deus (Zealous)"
+ STATIC_MODIFIER_DESC_benedictus_deus: "Speeds the conversion of foreign pops across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_benedictus_deus_weak: "$STATIC_MODIFIER_DESC_benedictus_deus$"
+ STATIC_MODIFIER_DESC_benedictus_deus_zealous: "$STATIC_MODIFIER_DESC_benedictus_deus$"
  STATIC_MODIFIER_NAME_inter_gravissimas: "Inter Gravissimas"
+ STATIC_MODIFIER_NAME_inter_gravissimas_weak: "Inter Gravissimas (Weak)"
+ STATIC_MODIFIER_NAME_inter_gravissimas_zealous: "Inter Gravissimas (Zealous)"
+ STATIC_MODIFIER_DESC_inter_gravissimas: "Improves legislative efficiency across the Catholic world. Applies individually to each Catholic country; those who have enacted the Placitum Regium are exempt."
+ STATIC_MODIFIER_DESC_inter_gravissimas_weak: "$STATIC_MODIFIER_DESC_inter_gravissimas$"
+ STATIC_MODIFIER_DESC_inter_gravissimas_zealous: "$STATIC_MODIFIER_DESC_inter_gravissimas$"
  STATIC_MODIFIER_NAME_papacy_blocked_modifier: "Giáo hoàng bị giải thể"
  STATIC_MODIFIER_NAME_high_papal_authority: "Quyền lực tối cao của Giáo hoàng"
  STATIC_MODIFIER_NAME_low_papal_authority: "Quyền lực Giáo hoàng thấp"
@@ -493,6 +577,8 @@
  STATIC_MODIFIER_NAME_in_siege: "Trong cuộc vây hãm"
  STATIC_MODIFIER_NAME_is_blockading: "Việc phong tỏa"
  STATIC_MODIFIER_NAME_block_marriage: "Không thể kết hôn"
+ STATIC_MODIFIER_NAME_royal_mistress: "Royal Mistress"
+ STATIC_MODIFIER_DESC_royal_mistress: "This character is the acknowledged mistress of a monarch, and cannot marry while holding that position."
  STATIC_MODIFIER_NAME_settling_no_mans_land: "Khai hoang vùng biên giới"
  STATIC_MODIFIER_DESC_settling_no_mans_land: "Nhân vật này đang bận rộn với công việc giành thêm lãnh thổ chưa có chủ quyền cho quê hương của họ.\n\n#Y Bộ điều chỉnh này sẽ bị loại bỏ sau khi [province|e] được chỉ định đã được giải quyết.#!"
  STATIC_MODIFIER_NAME_granted_cabinet_right: "Được trao quyền nội các"
@@ -647,16 +733,26 @@
  STATIC_MODIFIER_NAME_ruler_adm: "Khả năng quản lý của người cai trị"
  STATIC_MODIFIER_NAME_ruler_dip: "Khả năng ngoại giao của người cai trị"
  STATIC_MODIFIER_NAME_ruler_mil: "Khả năng quân sự của người cai trị"
+ STATIC_MODIFIER_NAME_mercenaries_abandoned: "[mercenaries|e] Abandoned"
+ STATIC_MODIFIER_NAME_mercenaries_rescued: "[mercenaries|e] Rescued"
  STATIC_MODIFIER_NAME_ruler_primary_culture: "Người cai trị của [primary_culture|e]"
  STATIC_MODIFIER_NAME_ruler_accepted_culture: "Người cai trị của [accepted_culture|e]"
  STATIC_MODIFIER_NAME_ruler_tolerated_culture: "Người cai trị của [tolerated_culture|e]"
- STATIC_MODIFIER_NAME_ruler_foreign_culture: "Người cai trị của [foreign_culture|e]"
+ STATIC_MODIFIER_NAME_ruler_ignored_culture: "Ruler of [non_accepted_culture|e]"
+ STATIC_MODIFIER_NAME_ruler_discriminated_culture: "Ruler of [discriminated_culture|e]"
+ STATIC_MODIFIER_NAME_heir_of_different_dynasty: "Heir of a Different Dynasty"
+ STATIC_MODIFIER_NAME_underage_heir: "Underage Heir"
+ STATIC_MODIFIER_NAME_no_heir: "No Heir"
  STATIC_MODIFIER_NAME_parliament_location: "Vị trí Quốc hội"
  STATIC_MODIFIER_DESC_parliament_location: "Những người giàu có và quyền lực đổ xô đến đây [location|e] để tham dự [parliament|e]."
  STATIC_MODIFIER_NAME_parliament_in_capital: "Quốc hội tại thủ đô"
  STATIC_MODIFIER_DESC_parliament_in_capital: "[parliament|e] đang được tổ chức tại [capital|e] của [country|e]."
  STATIC_MODIFIER_NAME_parliament_outside_capital: "Nghị viện bên ngoài thủ đô"
  STATIC_MODIFIER_DESC_parliament_outside_capital: "[parliament|e] đang được tổ chức tại [location|e] bên ngoài [capital|e] của [country|e]."
+ STATIC_MODIFIER_NAME_coastal_capital: "Coastal Capital"
+ STATIC_MODIFIER_DESC_coastal_capital: "The [capital|e] of the [country|e] is a coastal [location|e]."
+ STATIC_MODIFIER_NAME_inland_capital: "Inland Capital"
+ STATIC_MODIFIER_DESC_inland_capital: "The [capital|e] of the [country|e] is not a coastal [location|e]."
  STATIC_MODIFIER_NAME_merchant_expedition: "Cuộc thám hiểm thương mại"
  STATIC_MODIFIER_DESC_merchant_expedition: "[parliament|e] quyết định tài trợ cho một chuyến thám hiểm thương mại."
  STATIC_MODIFIER_NAME_restoration_of_the_mongol_empire: "Người khôi phục Đế chế Mông Cổ"
@@ -665,33 +761,36 @@
  STATIC_MODIFIER_DESC_reformation_of_the_horde: "[ShowGovernmentTypeName('steppe_horde')] đang trải qua một quá trình chuyển đổi dài thành [ShowGovernmentTypeName('monarchy')]. Đương nhiên, sự cải cách như vậy phải đối mặt với sự ngờ vực và bất ổn khi hiện trạng bị thách thức."
  STATIC_MODIFIER_NAME_unsupported_diplomatic_capacity: "Không được hỗ trợ [diplomatic_capacity_used|e]"
  STATIC_MODIFIER_DESC_unsupported_diplomatic_capacity: "Số lượng quan hệ ngoại giao đã vượt quá giới hạn."
-
+ 
  STATIC_MODIFIER_NAME_has_road: "Có đường"
  STATIC_MODIFIER_DESC_has_road: "[location|e] này có ít nhất một [road|e] liên kết với [location] lân cận."
-
+ 
  STATIC_MODIFIER_NAME_has_road_connected_to_capital: "Con đường nối liền với thủ đô"
  STATIC_MODIFIER_DESC_has_road_connected_to_capital: "[location|e] này có một mạng [road|e] được kết nối với [capital|e]."
-
+ 
  STATIC_MODIFIER_NAME_harbor: "[harbor_capacity|e]"
- STATIC_MODIFIER_NAME_raw_material_relative_price: " giá của [raw_materials|e] ở đây[market_price|e]"
+ STATIC_MODIFIER_NAME_raw_material_relative_price: "[market|e] giá của [raw_materials|e] ở đây"
 
-
+ 
 
  STATIC_MODIFIER_NAME_location_size_impact: "[location_size|e]"
  STATIC_MODIFIER_NAME_location_closeness_to_equator_impact: "Gần xích đạo"
 
  STATIC_MODIFIER_NAME_movement_cost: "Chi phí di chuyển"
  STATIC_MODIFIER_DESC_movement_cost: "[ShowModifier('movement_cost')] trong [location|e], chủ yếu dựa trên [topography|e] và [vegetation|e] của nó."
-
+ 
  STATIC_MODIFIER_NAME_nobles_estate_less_tax_burden: "Giảm thuế cho $nobles_estate$"
  STATIC_MODIFIER_NAME_dhimmi_estate_less_tax_burden: "Giảm thuế cho $dhimmi_estate$"
  STATIC_MODIFIER_NAME_clergy_estate_less_tax_burden: "Giảm thuế cho $clergy_estate$"
  STATIC_MODIFIER_NAME_burghers_estate_less_tax_burden: "Giảm thuế cho $burghers_estate$"
- STATIC_MODIFIER_NAME_peasants_estate_less_tax_burden: "Giảm thuế cho $peasants_estate$"
+ STATIC_MODIFIER_NAME_peasants_estate_less_tax_burden: "Giảm thuế cho $peasants_estate$" 
  STATIC_MODIFIER_NAME_nobles_estate_less_levy_obligations: "Giảm nghĩa vụ đóng thuế cho $nobles_estate$"
  STATIC_MODIFIER_NAME_clergy_estate_less_levy_obligations: "Giảm nghĩa vụ đóng thuế cho $clergy_estate$"
  STATIC_MODIFIER_NAME_burghers_estate_less_levy_obligations: "Giảm nghĩa vụ đóng thuế cho $burghers_estate$"
  STATIC_MODIFIER_NAME_peasants_estate_less_levy_obligations: "Giảm nghĩa vụ đóng thuế cho $peasants_estate$"
+
+ STATIC_MODIFIER_NAME_tribes_estate_pasture_rights: "Pasture Rights for $tribes_estate$"
+ STATIC_MODIFIER_NAME_tribes_estate_subsidies: "Subsidies for $tribes_estate$"
 
  STATIC_MODIFIER_NAME_rise_of_the_horde: "Sự trỗi dậy của bầy đàn"
 
@@ -709,7 +808,7 @@
  STATIC_MODIFIER_NAME_maintaining_heathen_autocephalous_patriarchate: "Duy trì Giáo trưởng tự trị của tín ngưỡng ngoại giáo"
  is_ecumenical_patriarchate: "Là một Tòa Thượng phụ Đại kết"
  is_autocephalous_patriarchate: "Trong một Tòa Thượng phụ Tự trị"
- STATIC_MODIFIER_NAME_local_fort_maintenance_cost: "Bảo trì công sự địa phương"
+ STATIC_MODIFIER_NAME_local_fort_maintenance_efficiency: "Local Fortification Maintenance Efficiency"
  STATIC_MODIFIER_NAME_is_blockaded_by_enemies: "Bị kẻ thù phong tỏa"
  STATIC_MODIFIER_NAME_is_blockaded_by_ice: "Bị băng bao vây"
  STATIC_MODIFIER_NAME_character_base_values: "Giá trị cơ bản cho mỗi [character|e]"
@@ -718,20 +817,27 @@
  STATIC_MODIFIER_NAME_mai_and_warrior_modifier: "Mai và Chiến binh"
  STATIC_MODIFIER_NAME_mai_and_strategist_modifier: "Mai và Chiến lược gia"
  STATIC_MODIFIER_NAME_on_grand_embassy: "Trong một Đại sứ quán"
+ on_grand_embassy_duration_desc: "until the grand embassy ends"
  STATIC_MODIFIER_NAME_parliament_approved_extra_taxes: "Các loại thuế được Quốc hội phê duyệt"
  STATIC_MODIFIER_NAME_parliament_approved_extra_levies: "Quốc hội đã phê duyệt các khoản phí."
  STATIC_MODIFIER_NAME_parliament_approved_law_changes: "Quốc hội đã thông qua các thay đổi luật."
+ STATIC_MODIFIER_NAME_parliament_declared_holidays: "Parliament Declared Holidays"
+ STATIC_MODIFIER_NAME_itinerant_court_in_session: "Court in Session"
+ STATIC_MODIFIER_DESC_itinerant_court_in_session: "The royal court is freshly convened here, temporarily strengthening its hold over the surrounding lands."
  STATIC_MODIFIER_NAME_has_ongoing_colonial_charter_migration: "Nguồn gốc của Hiến chương thuộc địa"
-
+ STATIC_MODIFIER_NAME_parliament_approved_militarization: "Parliament Approved Militarization"
+ STATIC_MODIFIER_NAME_recently_negotiated_succession_law: "Recently Negotiated Succession Law"
+ STATIC_MODIFIER_DESC_recently_negotiated_succession_law: "Our [union_partner|e] has recently enforced a change to our [heir_selection|e] or [ShowLawName('heir_religion_law')]. We are bound by that agreement and cannot change these laws while this modifier is active."
+ 
  STATIC_MODIFIER_NAME_trade_vs_tax: "[trade_income|e] so với [tax_base|e]"
- STATIC_MODIFIER_NAME_wealth: "Sự giàu có"
+ STATIC_MODIFIER_NAME_cash_in_the_bank: "Cash in the Bank"
  STATIC_MODIFIER_NAME_parliament_in_session: "[Localize('game_concept_parliament')] trong Phiên"
  STATIC_MODIFIER_NAME_parliament_not_called: "[parliament|e] Không được gọi"
  STATIC_MODIFIER_NAME_enforced_internal_peace: "Duy trì hòa bình nội bộ"
  STATIC_MODIFIER_NAME_hre_internal_peace_enforced: "Duy trì hòa bình nội bộ"
  STATIC_MODIFIER_DESC_hre_internal_peace_enforced: "Điều này cấm tất cả [members|e] của [GetUniqueInternationalOrganization('hre').GetName] tuyên bố bất kỳ loại [war|e] nào chống lại nhau."
  STATIC_MODIFIER_NAME_possible_promotion_percentage: "Rất nhiều cơ hội"
-
+ 
  STATIC_MODIFIER_NAME_societal_value_push_centralization: "Áp lực xã hội đối với $centralization_focus$"
  STATIC_MODIFIER_NAME_societal_value_push_decentralization: "Áp lực xã hội đối với $decentralization_focus$"
  STATIC_MODIFIER_NAME_societal_value_push_traditionalist: "Áp lực xã hội đối với $traditionalist_focus$"
@@ -762,9 +868,11 @@
  STATIC_MODIFIER_NAME_societal_value_push_unsinicized: "Áp lực xã hội đối với $unsinicized_focus$"
  STATIC_MODIFIER_NAME_societal_value_push_absolutism: "Áp lực xã hội đối với $absolutism_focus$"
  STATIC_MODIFIER_NAME_societal_value_push_liberalism: "Áp lực xã hội đối với $liberalism_focus$"
-
+ 
  STATIC_MODIFIER_NAME_hundred_years_war_impact: "$hundred_years_war$"
  STATIC_MODIFIER_NAME_rise_of_timur_impact: "$rise_of_timur$"
+
+ #Battle for the Strait — tracker carriers (display labels mirror the modifier_type names)
 
  STATIC_MODIFIER_NAME_infrastructure_funds_modifier: "Quỹ cơ sở hạ tầng"
  STATIC_MODIFIER_NAME_warrior_banners_modifier: "Cờ hiệu chiến binh"
@@ -773,15 +881,17 @@
  STATIC_MODIFIER_NAME_flourishing_capital_modifier: "Một thủ đô thịnh vượng"
  STATIC_MODIFIER_NAME_on_prussian_crusade: "Về cuộc Thập tự chinh Phổ"
  STATIC_MODIFIER_NAME_completed_prussian_crusade: "Hoàn thành cuộc Thập tự chinh Phổ"
+ STATIC_MODIFIER_NAME_crusader: "Crusader"
+ STATIC_MODIFIER_DESC_crusader: "This character has taken up the cross and sworn a holy vow, leading the faithful into battle against the enemies of the Church with the fervor of a righteous cause."
  STATIC_MODIFIER_NAME_jerusalem_resurgent_modifier: "Jerusalem hồi sinh"
  STATIC_MODIFIER_NAME_executed_a_ruler: "Hành quyết một vị vua"
  STATIC_MODIFIER_NAME_assassinated_character: "Ám sát một nhân vật"
  STATIC_MODIFIER_NAME_assassinated_heir: "Ám sát người thừa kế"
  STATIC_MODIFIER_NAME_assassinated_ruler: "Ám sát một vị vua"
-
-
+ 
+ 
  STATIC_MODIFIER_NAME_new_dynasty_seat: "Tòa vị triều đại mới"
-
+ 
  STATIC_MODIFIER_NAME_average_development: "Trung bình [development|e] trong [country|e]"
  STATIC_MODIFIER_NAME_average_control: "Trung bình [control|e] trong [country|e]"
  STATIC_MODIFIER_NAME_average_control_50: "$STATIC_MODIFIER_NAME_average_control$"
@@ -832,7 +942,7 @@
  STATIC_MODIFIER_NAME_golden_age_florence_mil_modifier: "Tập trung vào các vấn đề quân sự"
  STATIC_MODIFIER_NAME_golden_age_florence_balanced_modifier: "Tập trung cân bằng"
 
- #Bohemia
+ #Bohemia 
  STATIC_MODIFIER_NAME_hussite_heresy_modifier: "Tà giáo Hussite"
  STATIC_MODIFIER_DESC_hussite_heresy_modifier: "[ShowReligionName('hussite')] gần đây đang trỗi dậy, với những người theo dõi họ yêu cầu cải cách trong [ShowReligionAdjective('catholic')] Giáo hội."
  STATIC_MODIFIER_NAME_expanded_mines_modifier: "Mỏ mở rộng"
@@ -964,7 +1074,7 @@
  STATIC_MODIFIER_NAME_joined_society_hubertus_cologne: "Đã tham gia $society_hubertus_cologne$"
  STATIC_MODIFIER_EFFECT_joined_order_of_saint_george: "[ShowModifierEffect('joined_order_of_saint_george')]"
  STATIC_MODIFIER_EFFECT_joined_order_of_the_ermine: "[ShowModifierEffect('joined_order_of_the_ermine')]"
- STATIC_MODIFIER_EFFECT_joined_order_of_the_dragon: "[ShowModifierEffect('joined_order_of_the_dragon')]"
+ STATIC_MODIFIER_EFFECT_joined_order_of_the_dragon: "[ShowModifierEffect('joined_order_of_the_dragon')]" 
  STATIC_MODIFIER_EFFECT_joined_order_of_the_band: "[ShowModifierEffect('joined_order_of_the_band')]"
  STATIC_MODIFIER_EFFECT_joined_order_of_the_swan: "[ShowModifierEffect('joined_order_of_the_swan')]"
  STATIC_MODIFIER_EFFECT_joined_order_of_the_black_eagle: "[ShowModifierEffect('joined_order_of_the_black_eagle')]"
@@ -975,7 +1085,7 @@
  STATIC_MODIFIER_EFFECT_joined_society_furspang_franconia: "[ShowModifierEffect('joined_society_furspang_franconia')]"
  STATIC_MODIFIER_EFFECT_joined_society_elephant_tyrol: "[ShowModifierEffect('joined_society_elephant_tyrol')]"
  STATIC_MODIFIER_EFFECT_joined_society_hubertus_cologne: "[ShowModifierEffect('joined_society_hubertus_cologne')]"
-#Hussite Flavor
+#Hussite Flavor 
 
  STATIC_MODIFIER_NAME_tolerant_court_modifier: "Tòa án Hussite khoan dung"
  STATIC_MODIFIER_DESC_tolerant_court_modifier: "Bất chấp những khác biệt giữa chúng ta với các tôn giáo anh em và các khía cạnh tín ngưỡng, chúng ta vẫn công nhận tính hữu ích và giá trị của chúng trong cộng đồng, tạo nên làn sóng hợp tác và hòa hợp, dù phải trả giá bằng sự bất bình đẳng giữa các lãnh đạo tôn giáo."
@@ -1010,6 +1120,8 @@
  STATIC_MODIFIER_DESC_movement_restrictions: "Chúng tôi áp đặt các hạn chế đối với sự di chuyển của người dân để tránh tình trạng quá tải cơ sở hạ tầng của thủ đô."
  STATIC_MODIFIER_NAME_urban_growing_pains: "Tăng trưởng không kiểm soát"
  STATIC_MODIFIER_DESC_urban_growing_pains: "Thủ đô của chúng ta đang mở rộng một cách không kiểm soát, phát triển nhanh hơn khả năng quản lý hiện tại."
+ STATIC_MODIFIER_NAME_scorched_earth: "Scorched Earth"
+ STATIC_MODIFIER_DESC_scorched_earth: "Fields razed, wells fouled and granaries emptied. The land will recover, but for now it offers little to those who pass through."
  STATIC_MODIFIER_NAME_wokou_pirate_stronghold_indifferent: "Thành trì của hải tặc"
  STATIC_MODIFIER_DESC_wokou_pirate_stronghold_indifferent: "Một thủ lĩnh hải tặc địa phương đã thiết lập một căn cứ kiên cố tại đây."
  STATIC_MODIFIER_NAME_wokou_pirate_stronghold_friendly: "Pháo đài cướp biển thân thiện"
@@ -1033,7 +1145,7 @@
  STATIC_MODIFIER_NAME_nanban_production_investments: "Đầu tư sản xuất"
  STATIC_MODIFIER_DESC_nanban_production_investments: "Chúng tôi đang tập trung vào các nghệ nhân trong nước để cung cấp hàng hóa cho mình."
  STATIC_MODIFIER_NAME_firearm_restrictions: "Hạn chế về vũ khí"
- STATIC_MODIFIER_DESC_firearm_restrictions: "Chúng tôi đang áp đặt các hạn chế đối với việc sở hữu súng."
+ STATIC_MODIFIER_DESC_firearm_restrictions: "Chúng tôi đang áp đặt các hạn chế đối với việc sở hữu súng." 
  STATIC_MODIFIER_NAME_shinto_harsh_initial_stance_on_christianity: "Những nhà thuyết giáo Kirishitan bị từ chối"
  STATIC_MODIFIER_DESC_shinto_harsh_initial_stance_on_christianity: "Những người truyền đạo Kirishitan không được chào đón trên vùng đất của chúng tôi."
  STATIC_MODIFIER_NAME_shinto_religious_tensions: "Căng thẳng tôn giáo"
@@ -1112,6 +1224,7 @@
  STATIC_MODIFIER_NAME_struggle_against_china_modifier: "Cuộc đấu tranh chống Trung Quốc"
  STATIC_MODIFIER_NAME_embracing_sinicization_modifier: "Chấp nhận Hán hóa"
  STATIC_MODIFIER_NAME_mch_manchu_identity: "Bản sắc Mãn Châu"
+ STATIC_MODIFIER_NAME_jc_unification_loyalty_grace: "Confederation Unification"
 
 #Sinicization Soc. Value Modifiers
 
@@ -1152,7 +1265,7 @@
  STATIC_MODIFIER_NAME_secured_raw_materials_modifier: "Nguyên liệu thô được bảo đảm"
  STATIC_MODIFIER_NAME_new_capital_economy: "Nền kinh tế tư bản mới"
  STATIC_MODIFIER_NAME_profit_dividents_modifier: "Cổ tức lợi nhuận"
-
+ 
 #Witch Trials
 
  STATIC_MODIFIER_NAME_local_witch_hunts: "Săn phù thủy địa phương"
@@ -1181,11 +1294,11 @@
  STATIC_MODIFIER_NAME_minting_of_the_franc: "Việc đúc tiền Franc"
  STATIC_MODIFIER_NAME_fra_sco_expanded_support_for_david: "Sự ủng hộ của Pháp"
  STATIC_MODIFIER_NAME_french_court_education_large: "Giáo dục tại Hoàng gia Pháp"
- STATIC_MODIFIER_NAME_french_court_education_medium: "Giáo dục tại triều đình Pháp"
+ STATIC_MODIFIER_NAME_french_court_education_medium: "Giáo dục tại triều đình Pháp" 
  STATIC_MODIFIER_NAME_french_advisor_to_david_ii: "Cố vấn người Pháp được đào tạo"
  STATIC_MODIFIER_NAME_fra_scottish_exiles_upkeep: "Người Scotland lưu vong"
  STATIC_MODIFIER_NAME_sbl_david_is_prisoner: "Quyền giám hộ kẻ giả mạo"
- STATIC_MODIFIER_NAME_david_ii_is_prisoner: "Vua bị lưu đày ở nước ngoài"
+ STATIC_MODIFIER_NAME_david_ii_is_prisoner: "Vua bị lưu đày ở nước ngoài" 
  STATIC_MODIFIER_NAME_david_ii_has_been_executed: "Cuộc hành quyết David II"
  STATIC_MODIFIER_NAME_balliol_claims_to_scotland: "Những tuyên bố của Edward Balliol"
  STATIC_MODIFIER_NAME_guesclin_eagle_of_brittany: "Đại bàng xứ Brittany"
@@ -1280,6 +1393,7 @@
  STATIC_MODIFIER_NAME_fra_sun_king_court_patronage: "Sự ưu ái quá mức đối với các quan chức tòa án"
  STATIC_MODIFIER_NAME_fra_sun_king_scaled_back_court_patronage: "Giảm bớt sự bảo trợ"
  STATIC_MODIFIER_NAME_is_byz_john_kantakouzenos: "Megas Domestikos"
+ STATIC_MODIFIER_NAME_is_tim_timur: "Conqueror's Vitality"
  STATIC_MODIFIER_NAME_the_sun_king_bonus: "Vua Mặt Trời"
  STATIC_MODIFIER_NAME_vauban_engineering: "Kỹ thuật Vauban"
  STATIC_MODIFIER_NAME_is_andre_fleury: "Bộ trưởng Fleury"
@@ -1301,7 +1415,7 @@
  STATIC_MODIFIER_NAME_fra_general_private_bank_benefits: "Các quyền lợi từ Ngân hàng Hoàng gia"
  STATIC_MODIFIER_NAME_fra_general_private_bank_collapse_full_negatives: "Sự sụp đổ của Banque Générale"
  STATIC_MODIFIER_NAME_fra_general_private_bank_collapse_colonies_bankrupted: "Các công ty thương mại thuộc địa phá sản"
- STATIC_MODIFIER_NAME_fra_general_private_bank_collapse_overeliance_penalty: "Sự phụ thuộc quá mức Fallout từ Banque Générale"
+ STATIC_MODIFIER_NAME_fra_general_private_bank_collapse_overeliance_penalty: "Sự phụ thuộc quá mức Fallout từ Banque Générale" 
  STATIC_MODIFIER_NAME_fra_general_private_bank_collapse_partial_negation: "Giảm nhẹ một phần sự sụp đổ của Banque Générale"
  STATIC_MODIFIER_NAME_fra_jansenism_unigenitus_conflict: "Xung đột giữa chủ nghĩa Jansen và Unigenitus"
  STATIC_MODIFIER_NAME_fra_cinquantieme_tax: "Cinquantième Tax"
@@ -1424,6 +1538,18 @@
  STATIC_MODIFIER_NAME_teu_baltic_opposition_brewing: "Sự phản đối từ vùng Baltic đang gia tăng"
  STATIC_MODIFIER_NAME_teu_seat_of_strong_burghers: "Nơi hội tụ những nhà tài phiệt quyền lực"
 
+# Tunis
+ STATIC_MODIFIER_NAME_tun_hafsid_caliphate_spending: "Caliphal Spending"
+ STATIC_MODIFIER_NAME_tun_tax_raid_modifier: "Extorted via Tax Raid"
+ STATIC_MODIFIER_NAME_tun_ifriqiya_reunited_modifier: "$flavor_tun.11.title$"
+ STATIC_MODIFIER_NAME_tun_arab_tribe_rights_quelled: "'Arab Tribe Rights Quelled"
+ STATIC_MODIFIER_NAME_tun_control_over_countryside_restored: "Control over Countryside Restored"
+ STATIC_MODIFIER_NAME_tun_trust_in_dynasty_restored: "Trust in Dynasty Restored"
+
+# Montferrat
+ STATIC_MODIFIER_NAME_mfa_honored_claim: "Cooperation with $MFA$"
+ STATIC_MODIFIER_NAME_mfa_elevation_modifier: "Elevation to $rank_duchy$"
+
 #Delhi
  STATIC_MODIFIER_NAME_dlh_outside_interference_modifier: "Sự can thiệp của đối thủ"
  STATIC_MODIFIER_NAME_dlh_heirs_of_delhi_modifier: "Người thừa kế của Delhi"
@@ -1472,6 +1598,21 @@
  STATIC_MODIFIER_NAME_BYZ_lacking_jewels: "Thiếu đá quý"
  STATIC_MODIFIER_NAME_BYZ_violated_agreement: "Các thỏa thuận bị vi phạm"
  STATIC_MODIFIER_NAME_BYZ_co_emperor_country: "Đồng Hoàng đế của Nam tước"
+ STATIC_MODIFIER_NAME_vignoso_garrison_modifier: "Vignoso's Garrison"
+ STATIC_MODIFIER_DESC_vignoso_garrison_modifier: "The Genoese expeditionary force under Simone Vignoso has established a garrison here. The Latin troops bolster the local defenses, but the Greek population resents their presence."
+ STATIC_MODIFIER_NAME_anti_genoese_pact_modifier: "Anti-Genoese Pact"
+ STATIC_MODIFIER_DESC_anti_genoese_pact_modifier: "Our joint pact with the Republic of Venice against the Genoese has bolstered our naval cooperation and the effectiveness of our fleets."
+
+#Tlemcen
+ STATIC_MODIFIER_NAME_tle_zayyanid_tribe_support: "Support from the $banu_al_wad$"
+ STATIC_MODIFIER_NAME_tle_support_of_the_tribes: "Support from the Arab Tribes"
+ STATIC_MODIFIER_NAME_TLE_algerian: "Arabization of Algieria"
+ STATIC_MODIFIER_NAME_TLE_stayed_berber: "Tribal Connections"
+ STATIC_MODIFIER_NAME_tle_wehran_privileges: "Privileges for [ShowLocationNameWithNoTooltip('oran')]"
+
+#Ibadi
+ STATIC_MODIFIER_NAME_imam_al_shari_weak_modifier: "$ibadi_shari_imam_policy$"
+ STATIC_MODIFIER_NAME_rustamid_legacy_modifier: "A New Imamate"
 
 #Frankokratia
  STATIC_MODIFIER_NAME_ach_sale_of_albania: "Mua bán các danh hiệu Albania"
@@ -1480,7 +1621,7 @@
  STATIC_MODIFIER_NAME_ach_focus_on_restoration: "Tập trung vào việc phục hồi tiếng Latinh"
  STATIC_MODIFIER_NAME_ach_crush_the_purple_phoenix: "Đánh bại Phượng Hoàng Tím"
  STATIC_MODIFIER_NAME_ach_avoided_byzantine_civil_war: "Tránh can thiệp"
- STATIC_MODIFIER_NAME_ach_favored_the_french: "Hãy ưu ái giới quý tộc Pháp."
+ STATIC_MODIFIER_NAME_ach_favored_the_latin: "Favor the Latin Nobility"
  STATIC_MODIFIER_NAME_ach_compromise_wth_the_greeks: "Thỏa hiệp với người Hy Lạp"
  STATIC_MODIFIER_NAME_ach_crowning_of_a_new_emperor: "Lễ đăng quang của vị Hoàng đế La Mã mới"
  STATIC_MODIFIER_NAME_ach_bolster_calls_for_restoration: "Tăng cường nỗ lực khôi phục đế chế"
@@ -1502,18 +1643,56 @@
  STATIC_MODIFIER_NAME_lat_crusader_inspired_bureaucracy: "Bộ máy quan liêu lấy cảm hứng từ Thập tự chinh"
  STATIC_MODIFIER_NAME_lat_strike_the_beyliks: "Tấn công Beyliks"
  STATIC_MODIFIER_NAME_lat_defensive_approach_to_anatolia: "Chiến lược phòng thủ đối với Anatolia"
- STATIC_MODIFIER_NAME_lat_avoided_bulgaria_serbia_campaigns: "Tránh được cuộc tái chiếm Balkan tiếp theo"
- STATIC_MODIFIER_NAME_lat_leveraged_patriarchate_for_estate_gain: "Tận dụng quyền lực của Tòa Thượng phụ"
- STATIC_MODIFIER_NAME_lat_refused_to_restore_patriarchate: "Từ chối khôi phục chức vụ Thượng phụ"
- STATIC_MODIFIER_NAME_lat_end_of_byzantine_culture: "Sự kết thúc của nền văn hóa Byzantine"
- STATIC_MODIFIER_NAME_lat_legacy_of_rome: "Di sản của người La Mã"
+ STATIC_MODIFIER_NAME_lat_avoided_bulgaria_serbia_campaigns: "Tránh được cuộc tái chiếm Balkan tiếp theo" 
+ STATIC_MODIFIER_NAME_lat_leveraged_patriarchate_for_estate_gain: "Tận dụng quyền lực của Tòa Thượng phụ" 
+ STATIC_MODIFIER_NAME_lat_refused_to_restore_patriarchate: "Từ chối khôi phục chức vụ Thượng phụ" 
+ STATIC_MODIFIER_NAME_lat_end_of_byzantine_culture: "Sự kết thúc của nền văn hóa Byzantine" 
+ STATIC_MODIFIER_NAME_lat_legacy_of_rome: "Di sản của người La Mã" 
  STATIC_MODIFIER_NAME_lat_restoration_of_the_constantinople_patriarchate: "Khôi phục Tòa Thượng phụ Constantinople"
  STATIC_MODIFIER_NAME_ath_permitted_catalan_settlements: "Khu định cư Catalan được cho phép"
  STATIC_MODIFIER_NAME_ath_a_permanent_capital: "Thủ đô vĩnh viễn của Athens"
  STATIC_MODIFIER_NAME_ath_benefits_of_the_shifting_capitals: "Sự dịch chuyển vốn"
  STATIC_MODIFIER_NAME_lat_improved_location_integration: "Nỗ lực hội nhập được cải thiện"
 
+#Mallorca
+ STATIC_MODIFIER_NAME_mll_levy_new_crown_tax: "Levy New Crown Tax" 
+ STATIC_MODIFIER_NAME_mll_divert_resources_from_the_crown: "Divert Resources from the Crown" 
+ STATIC_MODIFIER_NAME_mll_rely_on_the_nobility: "Rely on the Nobility" 
+ STATIC_MODIFIER_NAME_mll_viceroyalty_focus_on_the_balearics: "Focus on the Balearics" 
+ STATIC_MODIFIER_NAME_mll_viceroyalty_focus_on_the_mediterranean: "Focus on the Mediterranean" 
+ STATIC_MODIFIER_NAME_mll_viceroyalty_rejected: "Rejected Viceroyalty" 
+ STATIC_MODIFIER_NAME_mll_burghers_assisted_rebuilding_trade_influence: "Burghers Assisting in Rebuilding Trade Influence" 
+ STATIC_MODIFIER_NAME_mll_court_rebuilding_trade_influence: "Court Focused on Rebuilding Trade" 
+ STATIC_MODIFIER_NAME_mll_rejected_rebuilding_trade_influence: "Avoided Focus on Trade" 
+ STATIC_MODIFIER_NAME_mll_curry_favor_with_montpellier_nobles: "Levied Montpellier Nobles Support" 
+ STATIC_MODIFIER_NAME_mll_expansion_of_coastal_fortifications: "Expansion of Coastal Fortifications" 
+ STATIC_MODIFIER_NAME_mll_walls_of_alcudia: "Walls of Alcúdia" 
 
+#Navarre
+ STATIC_MODIFIER_NAME_nav_equal_administration_of_territories: "Equal Administration of Territories"
+ STATIC_MODIFIER_NAME_nav_focus_on_french_holdings: "Focus on French Holdings"
+ STATIC_MODIFIER_NAME_nav_focus_on_navarre: "Focus on Navarre"
+ STATIC_MODIFIER_NAME_nav_abandoned_claims_to_french_throne: "Abandoned Claim to the French Throne"
+ STATIC_MODIFIER_NAME_nav_seized_normandy_politically: "Seizure of Normandy"
+ STATIC_MODIFIER_NAME_nav_contacts_in_the_french_court: "Contacts in the French Court"
+ STATIC_MODIFIER_NAME_nav_fra_marcel_military_support: "Marcel's Influence over the Military"
+ STATIC_MODIFIER_NAME_nav_siphoning_french_treasury_income: "Siphoning of the French Treasury"
+ STATIC_MODIFIER_NAME_nav_fra_marcel_siphoning_french_treasury: "Treasury Siphoned"
+ STATIC_MODIFIER_NAME_nav_towards_a_new_future: "Towards a New Future"
+ STATIC_MODIFIER_NAME_nav_early_family_feuds: "Boiling Feuds"
+ STATIC_MODIFIER_NAME_nav_open_blood_feuds_in_navarre: "Open Blood Feuds"
+ STATIC_MODIFIER_NAME_nav_haro_family_displeased: "Haro Family Displeased"
+ STATIC_MODIFIER_NAME_nav_haro_family_pleased: "Haro Family Pleased"
+ STATIC_MODIFIER_NAME_nav_clamp_down_on_family_clashes: "Clamp Down on Feud Clashes"
+ STATIC_MODIFIER_NAME_nav_allowed_feud_clashes: "Permitted Feud Clashes"
+ STATIC_MODIFIER_NAME_nav_expansion_of_the_royal_hermandades: "Expansion of the Royal Hermandades"
+ STATIC_MODIFIER_NAME_nav_end_of_the_blood_feuds: "End of the Blood Feuds"
+ STATIC_MODIFIER_NAME_nav_sowed_division: "Sowed Division"
+ STATIC_MODIFIER_NAME_nav_feud_crossfire: "Feud Crossfire"
+ STATIC_MODIFIER_NAME_nav_destructive_feuds: "Destructive Feuds"
+ STATIC_MODIFIER_NAME_nav_widespread_distrust_caused_by_feuds: "Widespread Distrust Caused by Blood Feuds"
+ STATIC_MODIFIER_NAME_nav_the_ambitions_of_charles_ii: "Ambitions of Charles II"
+ STATIC_MODIFIER_NAME_nav_encouraged_anarchy: "Encouraged Anarchy"
 #Poland
  STATIC_MODIFIER_NAME_pol_krakow_university_modifier: "Studium Generale"
  STATIC_MODIFIER_NAME_pol_prosperity_works_modifier: "Công việc thịnh vượng"
@@ -1525,8 +1704,17 @@
  STATIC_MODIFIER_NAME_character_mourning_modifier: "Tang lễ"
  STATIC_MODIFIER_NAME_stronghold_of_the_burghers_modifier: "Thành trì của dân thị trấn"
  STATIC_MODIFIER_NAME_pol_levy_support_modifier: "Hỗ trợ thuế"
+ STATIC_MODIFIER_NAME_pol_sobieski_crown_authority_modifier: "Victor's Prerogative"
+ STATIC_MODIFIER_DESC_pol_sobieski_crown_authority_modifier: "The prestige of Vienna grants the crown unprecedented authority to push through reform without noble obstruction."
+ STATIC_MODIFIER_NAME_pol_saxon_administration_modifier: "Saxon Model of Governance"
+ STATIC_MODIFIER_DESC_pol_saxon_administration_modifier: "Augustus II introduces the administrative principles of his Saxon homeland, strengthening the crown's executive machinery."
+ STATIC_MODIFIER_NAME_pol_enlightenment_reforms_modifier: "Enlightenment Governance"
+ STATIC_MODIFIER_DESC_pol_enlightenment_reforms_modifier: "The king's reform program, inspired by Enlightenment principles, gradually shifts political culture toward a centralized modern state."
+ STATIC_MODIFIER_NAME_pol_may_constitution_modifier: "Constitutional Settlement"
+ STATIC_MODIFIER_DESC_pol_may_constitution_modifier: "The constitution of 1791 establishes a modern constitutional order, strengthening both the crown and the legislative Sejm."
 
 #China
+ STATIC_MODIFIER_NAME_sovereign_realm_modifier: "Sovereign Realm"
  STATIC_MODIFIER_NAME_victory_over_china: "Chiến thắng trước Trung Quốc"
  STATIC_MODIFIER_NAME_mercury_elixir_modifier: "Thuốc tiên thủy ngân"
  STATIC_MODIFIER_NAME_away_from_the_court_modifier: "Ngoài sân bóng"
@@ -1592,19 +1780,20 @@
  STATIC_MODIFIER_NAME_chi_salt_black_market: "Chợ đen cho $salt$"
  STATIC_MODIFIER_NAME_wokou_chance_for_a_new_life: "Cơ hội cho một cuộc sống mới"
  STATIC_MODIFIER_NAME_chi_leading_expedition: "Dẫn đầu cuộc thám hiểm"
+ chi_leading_expedition_duration_desc: "until the treasure voyage ends"
  STATIC_MODIFIER_NAME_reshaped_bureaucracy: "Tái cấu trúc bộ máy hành chính"
- STATIC_MODIFIER_NAME_strengthened_ministry_of_rites: "Đã tăng cường $ministry_of_rites$"
- STATIC_MODIFIER_NAME_strengthened_ministry_of_personnel: "Đã tăng cường $ministry_of_personnel$"
- STATIC_MODIFIER_NAME_strengthened_ministry_of_revenue: "Đã tăng cường $ministry_of_revenue$"
- STATIC_MODIFIER_NAME_strengthened_ministry_of_war: "Đã tăng cường $ministry_of_war$"
- STATIC_MODIFIER_NAME_strengthened_ministry_of_justice: "Đã tăng cường $ministry_of_justice$"
- STATIC_MODIFIER_NAME_strengthened_ministry_of_works: "Đã tăng cường $ministry_of_works$"
- STATIC_MODIFIER_NAME_expanded_palace_bureaucracy: "Bộ máy quan liêu cung đình mở rộng"
- STATIC_MODIFIER_NAME_conducted_population_census: "Điều tra dân số được tiến hành"
- STATIC_MODIFIER_NAME_increased_tariff_control: "Tăng cường kiểm soát thuế quan"
- STATIC_MODIFIER_NAME_issued_great_warnings: "Đã đưa ra những cảnh báo quan trọng."
- STATIC_MODIFIER_NAME_commenced_infrastructure_works: "Khởi công các công trình hạ tầng"
- STATIC_MODIFIER_NAME_reinforced_fortifications: "Công sự gia cố"
+ STATIC_MODIFIER_NAME_strengthened_ministry_of_rites: "Đã tăng cường $ministry_of_rites$" 
+ STATIC_MODIFIER_NAME_strengthened_ministry_of_personnel: "Đã tăng cường $ministry_of_personnel$" 
+ STATIC_MODIFIER_NAME_strengthened_ministry_of_revenue: "Đã tăng cường $ministry_of_revenue$" 
+ STATIC_MODIFIER_NAME_strengthened_ministry_of_war: "Đã tăng cường $ministry_of_war$" 
+ STATIC_MODIFIER_NAME_strengthened_ministry_of_justice: "Đã tăng cường $ministry_of_justice$" 
+ STATIC_MODIFIER_NAME_strengthened_ministry_of_works: "Đã tăng cường $ministry_of_works$" 
+ STATIC_MODIFIER_NAME_expanded_palace_bureaucracy: "Bộ máy quan liêu cung đình mở rộng" 
+ STATIC_MODIFIER_NAME_conducted_population_census: "Điều tra dân số được tiến hành" 
+ STATIC_MODIFIER_NAME_increased_tariff_control: "Tăng cường kiểm soát thuế quan" 
+ STATIC_MODIFIER_NAME_issued_great_warnings: "Đã đưa ra những cảnh báo quan trọng." 
+ STATIC_MODIFIER_NAME_commenced_infrastructure_works: "Khởi công các công trình hạ tầng" 
+ STATIC_MODIFIER_NAME_reinforced_fortifications: "Công sự gia cố" 
  STATIC_MODIFIER_NAME_chi_personal_recommendation: "Tôi đích thân giới thiệu sản phẩm này."
  STATIC_MODIFIER_NAME_chi_tumu_crisis_benefit: "Một chiến thắng vĩ đại trước $CHI$"
  STATIC_MODIFIER_NAME_chi_red_turban_propaganda: "Tuyên truyền Khăn Đỏ"
@@ -1654,10 +1843,10 @@
  STATIC_MODIFIER_NAME_cracked_down_on_minorities_modifier: "đàn áp các nhóm thiểu số"
  STATIC_MODIFIER_NAME_chinese_architectural_influences_modifier: "Ảnh hưởng kiến trúc Trung Quốc"
  STATIC_MODIFIER_NAME_extensive_turorship_modifier: "Hướng dẫn chuyên sâu"
-
+ 
 
 #Korea
- STATIC_MODIFIER_NAME_kor_cotton_seed: "Giống mới [ShowGoodsNameWithNoTooltip('cotton')|U]"
+ STATIC_MODIFIER_NAME_kor_cotton_seed: "Giống mới [ShowGoodsNameWithNoTooltip('cotton')|U]" 
  STATIC_MODIFIER_NAME_kor_hall_of_worthies_modifier: "Sảnh Danh Nhân"
  STATIC_MODIFIER_NAME_kor_sayeogwon: "Sayeogwon"
  STATIC_MODIFIER_NAME_kor_diplomatic_issues: "Sự thiếu hiệu quả trong ngoại giao"
@@ -1700,6 +1889,8 @@
  STATIC_MODIFIER_NAME_cas_converted_behetrias: "Đã cải đạo Behetrías"
  STATIC_MODIFIER_NAME_cas_rights_of_behetrias: "Bảo vệ quyền của Behetrías"
  STATIC_MODIFIER_NAME_cas_magellan_expedition: "Cuộc thám hiểm Magellan"
+ STATIC_MODIFIER_NAME_first_circumnavigation: "First Circumnavigation of the Globe"
+ STATIC_MODIFIER_DESC_first_circumnavigation: "This nation has completed the first circumnavigation of the Earth, proving that the sea routes connecting every ocean are navigable. The knowledge and prestige from the voyage reduces the cost of future exploration."
  STATIC_MODIFIER_NAME_cas_herreras_innovation: "Đổi mới nông nghiệp của Herrera"
  STATIC_MODIFIER_NAME_cas_azpilicuetas_theory: "Lý thuyết kinh tế của Azpilicueta"
  STATIC_MODIFIER_NAME_spa_inspiring_heroism: "Truyền cảm hứng cho chủ nghĩa anh hùng"
@@ -1712,6 +1903,12 @@
  STATIC_MODIFIER_NAME_spa_royal_tobacco_factory: "Nhà máy thuốc lá Hoàng gia"
  STATIC_MODIFIER_NAME_spa_castrato_of_ensenada: "Catastro của Ensenada"
  STATIC_MODIFIER_NAME_spa_efficient_market_system: "Hệ thống thị trường hiệu quả"
+ STATIC_MODIFIER_NAME_cas_colonial_reputation_slandered: "Colonial Reputation Slandered"
+ STATIC_MODIFIER_DESC_cas_colonial_reputation_slandered: "Our decision to ignore the accusations of our colonial rivals has led to many falling for their propaganda, and believing their lies about our cruelty."
+ STATIC_MODIFIER_NAME_cas_naples_crackdown: "Spanish Garrisons Reinforced"
+ STATIC_MODIFIER_DESC_cas_naples_crackdown: "Increased presence of Spanish troops are able to reduce unrest for the time."
+ STATIC_MODIFIER_NAME_cas_catalan_crackdown: "Union of Arms Enforced"
+ STATIC_MODIFIER_DESC_cas_catalan_crackdown: "The enforcement of the Union of Arms allows Spanish troops to reduce unrest among the Catalans for the time."
  #HRE
  STATIC_MODIFIER_NAME_rome_reborn: "Rome tái sinh"
  STATIC_MODIFIER_NAME_cas_spanish_dollar: "Đồng đô la Tây Ban Nha được chấp nhận"
@@ -1725,10 +1922,21 @@
  STATIC_MODIFIER_DESC_bav_reinheitsgebot: "Luật Bia Tinh Khiết Bavaria quy định nghiêm ngặt về sản xuất bia, chỉ cho phép sử dụng lúa mạch, hoa bia và nước. Biện pháp này đảm bảo chất lượng bia Bavaria, ổn định giá cả và ngăn chặn sự cạnh tranh về lúa mì cần thiết cho sản xuất bánh mì. Kết quả là, bia Bavaria được công nhận rộng rãi, thúc đẩy thương mại và sự hài lòng của công chúng, đồng thời tăng nguồn thu cho nhà nước từ ngành công nghiệp sản xuất bia đang phát triển mạnh."
 
 #Italian Wars
- STATIC_MODIFIER_NAME_iw_attract_condottieri_modifier: "Thu hút Condottieri"
- STATIC_MODIFIER_DESC_iw_attract_condottieri_modifier: "Những thương vụ béo bở và lời hứa về tiền bạc sẽ khiến lính đánh thuê đổ xô về với chúng ta!"
+ STATIC_MODIFIER_NAME_iw_fortify_key_location_modifier: "Fortified Position"
+ STATIC_MODIFIER_DESC_iw_fortify_key_location_modifier: "This location has been heavily fortified, making it harder for enemies to advance through or hold."
  STATIC_MODIFIER_NAME_iw_victory_in_the_italian_wars_modifier: "Chiến thắng trong các cuộc chiến tranh ở Ý"
  STATIC_MODIFIER_DESC_iw_victory_in_the_italian_wars_modifier: "Cuộc đấu tranh của chúng ta chống lại những kẻ muốn khuất phục chúng ta đã giành được thắng lợi vang dội, nước Ý đã tự do!"
+ STATIC_MODIFIER_NAME_iw_france_victory_modifier: "French Supremacy"
+ STATIC_MODIFIER_NAME_iw_iberia_victory_modifier: "Iberian Supremacy"
+ STATIC_MODIFIER_NAME_iw_rom_byz_latin_victory_dlc_modifier: "Roman Revival"
+ STATIC_MODIFIER_DESC_iw_rom_byz_latin_victory_dlc_modifier: "Our conquest of Italy has revitalized the Roman military tradition. Legions march once more, and our new subjects are swiftly drawn into the fold."
+ STATIC_MODIFIER_NAME_iw_byz_hellenic_victory_dlc_modifier: "Hellenization of the West"
+ STATIC_MODIFIER_DESC_iw_byz_hellenic_victory_dlc_modifier: "Byzantine arms have brought Italy under Greek dominion. Our cataphract regiments swell with Italian recruits, and Hellenic culture takes root across the peninsula."
+ STATIC_MODIFIER_NAME_iw_balkan_victory_no_dlc_modifier: "Masters of Italy"
+ STATIC_MODIFIER_DESC_iw_balkan_victory_no_dlc_modifier: "Our dominion over Italy brings great renown and the authority of a new imperial power."
+ STATIC_MODIFIER_NAME_iw_balkan_victory_cabinet_modifier: "Imperial Spoils of Italy"
+ STATIC_MODIFIER_DESC_iw_balkan_victory_cabinet_modifier: "The wealth and complexity of ruling Italy demands an expanded imperial administration."
+ STATIC_MODIFIER_NAME_battle_hardened_veterans_modifier: "Battle-Hardened Veterans"
  #Guelphs and Ghibellines
  STATIC_MODIFIER_NAME_guelphs_sanction_emperor_modifier: "Phê chuẩn của $rank_empire$"
  STATIC_MODIFIER_NAME_guelphs_sanction_emperor_own_modifier: "Đã bãi bỏ nhiệm vụ"
@@ -1742,14 +1950,14 @@
 
  #Rise of Timur
  STATIC_MODIFIER_NAME_timmy_wants_to_play: "Tai họa từ $central_asia$"
- STATIC_MODIFIER_DESC_timmy_wants_to_play: "Vị vua này được trời phú cho một trí tuệ uyên bác và tinh tế, đã chứng minh khả năng của mình trên chiến trường nhiều lần. Hành động của họ sẽ nhuộm đỏ đất đai của kẻ thù trong khi đế chế của họ trỗi dậy trở thành một trong những mối đe dọa lớn nhất ở [ShowSubContinentName('central_asia')], [ShowSubContinentName('middle_east')] và $india$.\n\n#Y Trong khi [modifier|e] này đang hoạt động, [locations|e] trong Khu vực Cốt lõi được chỉ định sẽ nhận được phần thưởng [ShowModifier('rot_timurs_core_region')].#!"
- STATIC_MODIFIER_NAME_rot_timurs_core_region: "Vùng trung tâm"
+ STATIC_MODIFIER_DESC_timmy_wants_to_play: "Vị vua này được trời phú cho một trí tuệ uyên bác và tinh tế, đã chứng minh khả năng của mình trên chiến trường nhiều lần. Hành động của họ sẽ nhuộm đỏ đất đai của kẻ thù trong khi đế chế của họ trỗi dậy trở thành một trong những mối đe dọa lớn nhất ở [ShowSubContinentName('central_asia')], [ShowSubContinentName('middle_east')] và $india$.\n\n#Y Trong khi [modifier|e] này đang hoạt động, [locations|e] trong Vùng lõi được chỉ định sẽ nhận được phần thưởng [ShowModifier('rot_timurs_core_region')].#!"
+ STATIC_MODIFIER_NAME_rot_timurs_core_region: "Vùng lõi"
  STATIC_MODIFIER_NAME_rot_timur_scare: "Timur Scare"
  STATIC_MODIFIER_DESC_rot_timur_scare: "Địa điểm này đang bị bao trùm bởi nỗi kinh hoàng tột độ khi [ShowModifier('timmy_wants_to_play')] có ý định chinh phục vùng đất này và tiêu diệt bất cứ ai cản đường chúng."
  STATIC_MODIFIER_NAME_rot_legacy_islam: "Thanh kiếm của Hồi giáo"
  STATIC_MODIFIER_NAME_rot_legacy_borjigin: "Di sản của $genghis_khan_name_no_tooltip$"
  STATIC_MODIFIER_NAME_rot_legacy_fallback: "Số phận của Amir"
-
+ 
  #Ottoman Situation
  STATIC_MODIFIER_NAME_sovereign_of_anatolia: "Vua của Anatolia"
  STATIC_MODIFIER_DESC_sovereign_of_anatolia: "Những kẻ thống trị hùng mạnh một thời của [ShowLocationName('constantinople')] công nhận quyền lực tối cao của chúng ta đối với [ShowRegionName('anatolia_region')]!"
@@ -1766,13 +1974,13 @@
  STATIC_MODIFIER_DESC_local_abuses_modifier: "Người dân ở địa phương này phải chịu đựng những hủ tục và sự ngược đãi tàn bạo."
  STATIC_MODIFIER_NAME_ibn_khaldun_mourning: "Thương tiếc sự mất mát"
  STATIC_MODIFIER_NAME_mam_granary_of_the_mediterranean: "Vựa lúa của Địa Trung Hải"
-
+ 
  STATIC_MODIFIER_NAME_de_ruyter: "De Ruyter"
  STATIC_MODIFIER_DESC_de_ruyter: "Nhờ lòng dũng cảm phi thường mà 'De Ruyter' thể hiện ngay cả trong những tình huống tồi tệ nhất, tương lai của đất nước chúng ta sẽ tươi sáng hơn."
-
+ 
  STATIC_MODIFIER_NAME_urbanized_province: "Tỉnh đô thị hóa"
  STATIC_MODIFIER_DESC_urbanized_province: "Người dân nơi đây đang sống một cuộc sống xa hoa, rời xa những cánh đồng nơi họ làm việc và chuyển đến những ngôi nhà sang trọng trong thành phố."
-
+ 
  STATIC_MODIFIER_NAME_ned_secured_baltic_grain: "Ngũ cốc Baltic được bảo đảm"
  STATIC_MODIFIER_DESC_ned_secured_baltic_grain: "Với việc các thương nhân của chúng ta đã đảm bảo nguồn cung ngũ cốc từ [ShowAreaName('baltic_area')], họ đã sẵn sàng gửi hàng về nước ta."
 
@@ -1786,7 +1994,7 @@
  STATIC_MODIFIER_NAME_horde_inspiring_speech: "Bài diễn văn truyền cảm hứng"
  STATIC_MODIFIER_NAME_horde_show_of_strength: "Biểu lộ sức mạnh"
  STATIC_MODIFIER_NAME_horde_battle_plans: "Kế hoạch chiến đấu"
-
+ 
  #Oman
  STATIC_MODIFIER_NAME_increased_incense_production: "Tăng cường trồng cây hương liệu"
  STATIC_MODIFIER_DESC_increased_incense_production: "Các trang trại [ShowGoodsName('incense')] của [location|e] này là một trong những trang trại sinh lời nhất ở [ShowRegionName('arabia_region')]."
@@ -1817,7 +2025,7 @@
  STATIC_MODIFIER_NAME_ira_sponsorship_of_christian_armenians_modifier: "Tài trợ cho người Armenia theo đạo Cơ đốc"
  STATIC_MODIFIER_NAME_ira_elitist_caste_modifier: "Tầng lớp thượng lưu"
  STATIC_MODIFIER_NAME_ira_well_renowned_artist: "Nghệ sĩ nổi tiếng"
-
+ 
  #Morocco
  STATIC_MODIFIER_NAME_period_of_instability_modifier: "Thời kỳ bất ổn"
  STATIC_MODIFIER_DESC_period_of_instability_modifier: "Những âm mưu và thủ đoạn mới nhất của các đối thủ đã thành công trong việc gieo rắc nghi ngờ về quyền lực của chúng ta."
@@ -1825,6 +2033,7 @@
  STATIC_MODIFIER_DESC_banu_marin_wool_modifier: "Những người chăn cừu địa phương vui vẻ bán [ShowGoodsNameWithNoTooltip('wool')] của họ vào chợ của chúng tôi để đổi lấy hàng hóa của chúng tôi."
  STATIC_MODIFIER_NAME_viziernomics_modifier: "Giảm thuế"
  STATIC_MODIFIER_DESC_viziernomics_modifier: "Để xoa dịu tầng lớp quyền lực cao nhất trong triều đình, việc giảm thuế là điều cần thiết."
+ STATIC_MODIFIER_NAME_mor_granadan_submission_modifier: "Granadan Submission"
  STATIC_MODIFIER_NAME_al_qaim_bi_amrillah_modifier: "Al-Qa'im bi-Amr Allāh"
  STATIC_MODIFIER_DESC_al_qaim_bi_amrillah_modifier: "Người cai trị của chúng ta là người phân xử ý chí thiêng liêng."
 
@@ -1843,6 +2052,12 @@
  STATIC_MODIFIER_DESC_cossacks_expanded_power: "$cossacks_estate$ đã và đang gia tăng tầm ảnh hưởng của họ trên toàn quốc, và sức ảnh hưởng của họ đã tăng lên."
  STATIC_MODIFIER_NAME_cossacks_declining_power: "Sự suy giảm của $cossacks_estate$ Ảnh hưởng"
  STATIC_MODIFIER_DESC_cossacks_declining_power: "$cossacks_estate$ gần đây đã thấy sự ủng hộ của tòa án giảm sút và tiếng nói của họ không còn có sức ảnh hưởng lớn như trước nữa."
+ STATIC_MODIFIER_NAME_nobles_declining_power: "Decline of $nobles_estate$ Influence"
+ STATIC_MODIFIER_DESC_nobles_declining_power: "Infighting and poorly coordinated power plays have cost the $nobles_estate$ their standing at court, and many have retired to their country estates."
+ STATIC_MODIFIER_NAME_burghers_declining_power: "Decline of $burghers_estate$ Influence"
+ STATIC_MODIFIER_DESC_burghers_declining_power: "Financial misfortune and misdirected political ambitions have cost the $burghers_estate$ much of their standing."
+ STATIC_MODIFIER_NAME_clergy_declining_power: "Decline of $clergy_estate$ Influence"
+ STATIC_MODIFIER_DESC_clergy_declining_power: "The $clergy_estate$ have recently lost influence over our affairs, and their voice carries less weight than it once did."
  STATIC_MODIFIER_NAME_cossacks_supplied: "Đã cung cấp $cossacks_estate$"
  STATIC_MODIFIER_DESC_cossacks_supplied: "Chúng tôi đã đồng ý cung cấp thêm vật tư cho $cossacks_estate$ để chúng có thể phát triển tốt hơn trong môi trường khắc nghiệt của mình."
  STATIC_MODIFIER_NAME_cossacks_fending_for_themselves: "$cossacks_estate$ Bị bỏ mặc tự xoay xở"
@@ -1851,7 +2066,7 @@
  STATIC_MODIFIER_DESC_cossacks_supported: "Chúng tôi đã quyết định ủng hộ $cossacks_estate$ trong cuộc xung đột của họ với $burghers_estate$"
  STATIC_MODIFIER_NAME_cossacks_burghers_supported: "$burghers_estate$ Được hỗ trợ"
  STATIC_MODIFIER_DESC_cossacks_burghers_supported: "Chúng tôi đã quyết định ủng hộ $burghers_estate$ trong cuộc xung đột của họ với $cossacks_estate$"
-
+ 
  #Lithuania
  STATIC_MODIFIER_NAME_lit_conversion_efforts_modifier: "Nỗ lực chuyển đổi"
  STATIC_MODIFIER_DESC_lit_conversion_efforts_modifier: "Nỗ lực của chúng ta để đón nhận [ShowReligionName('catholic')] cần sự hỗ trợ tối đa nếu chúng ta muốn tránh khỏi nguy hiểm chắc chắn!"
@@ -1877,6 +2092,7 @@
 
  #Shinto
  STATIC_MODIFIER_NAME_character_on_pilgrimage: "Trên đường hành hương"
+ character_on_pilgrimage_duration_desc: "until the pilgrimage ends"
  STATIC_MODIFIER_NAME_injured: "Bị thương"
  STATIC_MODIFIER_NAME_severely_injured: "Bị thương nặng"
  STATIC_MODIFIER_NAME_gravely_injured: "Bị thương nặng"
@@ -1959,6 +2175,7 @@
  STATIC_MODIFIER_DESC_fc_mercenary_contracts: "Quốc gia này đang tập trung vào việc đàm phán các hợp đồng giá rẻ hơn với lính đánh thuê để bảo vệ đất nước."
  STATIC_MODIFIER_NAME_fc_league_reforms_timer: "Cải cách Liên đoàn"
 
+
 #Black Death
  STATIC_MODIFIER_NAME_hiding_from_black_death: "Tòa án trong tình trạng cách ly"
  STATIC_MODIFIER_NAME_control_the_food_market: "Kiểm soát thị trường thực phẩm"
@@ -2009,7 +2226,7 @@
  STATIC_MODIFIER_NAME_decreased_morale_modifier: "Tinh thần sa sút"
  STATIC_MODIFIER_NAME_reduced_war_expenditures: "Giảm chi tiêu chiến tranh"
 
-
+  
  #Mamluks
  STATIC_MODIFIER_NAME_mam_bedoin_warfare: "Thương mại bị gián đoạn"
  STATIC_MODIFIER_NAME_mam_bedoin_warfare_severe: "Thương mại bị gián đoạn"
@@ -2027,7 +2244,7 @@
  STATIC_MODIFIER_DESC_ori_rise_of_kapilendra: "Trước nhiều mối đe dọa trên toàn quốc, nhân vật này đã xoay xở để tập hợp được sự ủng hộ và tạo được ảnh hưởng trong triều đình."
  STATIC_MODIFIER_NAME_ori_decline_of_trade: "Sự suy giảm thương mại"
  STATIC_MODIFIER_DESC_ori_decline_of_trade: "Do sự lơ là trong các hoạt động thương mại, nhiều thương nhân của chúng ta đã phớt lờ lợi ích của vương triều, rút khỏi các cảng của chúng ta."
-
+  
  #Propagate Religion Events
  STATIC_MODIFIER_NAME_trading_settlement: "Thanh toán giao dịch"
  STATIC_MODIFIER_NAME_muslim_traders_controlled: "Thương mại có kiểm soát"
@@ -2064,7 +2281,7 @@
 
  #Treaty of Tordesillas
  STATIC_MODIFIER_NAME_violate_treaty_of_tordesillas: "Vi phạm hiệp ước"
-
+  
  #Austria
  STATIC_MODIFIER_NAME_walls_of_vienna: "Tường thành Vienna"
  STATIC_MODIFIER_NAME_hab_recatholicization: "Công giáo hóa Áo"
@@ -2173,11 +2390,10 @@
  STATIC_MODIFIER_NAME_promoted_moderates_modifier: "Đề cử phe ôn hòa"
  STATIC_MODIFIER_NAME_promoted_radicals_modifier: "Những người cấp tiến được đề cử"
  STATIC_MODIFIER_NAME_in_defense_of_hussitism_modifier: "Để bảo vệ $hussite$"
- STATIC_MODIFIER_NAME_heretical_bohemian_defense_modifier: "Phòng thủ Bohemia dị giáo"
-
+ 
 #Union-Republic
- STATIC_MODIFIER_NAME_forbidden_from_joining_unions: "Bị cấm bầu chọn lãnh đạo công đoàn"
- STATIC_MODIFIER_DESC_forbidden_from_joining_unions: "Do sự can thiệp vào công việc của các công đoàn trong quá khứ và mối quan tâm của người dân đối với [ShowGovernmentTypeName('republic')], nhà nước không còn được phép bầu bất kỳ vị vua nào cai trị một [GetInternationalOrganizationType('union').GetName].\n\n#Y Chừng nào [modifier] còn hiệu lực, các hành động như [ShowCountryInteractionName('invite_prince')] không còn có thể nhắm mục tiêu vào các nhà lãnh đạo của một [union|e].#!"
+ STATIC_MODIFIER_NAME_forbidden_from_joining_unions: "Bị cấm bầu chọn lãnh đạo liên hiệp"
+ STATIC_MODIFIER_DESC_forbidden_from_joining_unions: "Do sự can thiệp vào công việc của các liên hiệp trong quá khứ và mối quan tâm của người dân đối với [ShowGovernmentTypeName('republic')], nhà nước không còn được phép bầu bất kỳ vị vua nào cai trị một [GetInternationalOrganizationType('union').GetName].\n\n#Y Chừng nào [modifier] còn hiệu lực, các hành động như [ShowCountryInteractionName('invite_prince')] không còn có thể nhắm mục tiêu vào các nhà lãnh đạo của một [union|e].#!"
 
 #Industrialization Events
  STATIC_MODIFIER_NAME_introduction_of_newcommen_engine: "Giới thiệu về Động cơ Khí quyển"
@@ -2195,9 +2411,10 @@
  STATIC_MODIFIER_NAME_gave_in_to_luddite_protests: "Nghệ nhân được bảo hộ"
  STATIC_MODIFIER_NAME_impoverished_artisans: "Những người thợ thủ công nghèo khổ"
  STATIC_MODIFIER_NAME_fire_compensation: "Các nhà công nghiệp chi trả cho việc phục hồi"
-
+ 
 #Pirates
  STATIC_MODIFIER_NAME_thorough_careening: "Sự lao dốc hoàn toàn"
+ STATIC_MODIFIER_NAME_extensive_training_modifier: "Extensive Training"
  STATIC_MODIFIER_NAME_smugglers_struggling_modifier: "Những kẻ buôn lậu đang chật vật"
  STATIC_MODIFIER_NAME_strongest_pirate_modifier: "Áo choàng của Vua Hải Tặc"
  as_long_as_strongest_pirate_desc: "miễn là họ là những hải tặc mạnh nhất"
@@ -2225,12 +2442,11 @@
 #HYW
 
  STATIC_MODIFIER_NAME_strong_diplomacy_modifier: "Ngoại giao mạnh mẽ"
+ STATIC_MODIFIER_NAME_aggressive_planning: "Aggressive Planning"
  STATIC_MODIFIER_NAME_reduced_payment_obligations: "Giảm nghĩa vụ thanh toán"
- STATIC_MODIFIER_NAME_appanage_diplomatic_betrayal_modifier: "Sự phản bội ngoại giao"
- STATIC_MODIFIER_DESC_appanage_diplomatic_betrayal_modifier: "Chúng tôi đã quyết định đổi việc không can thiệp vào tình hình chính trị giữa lãnh chúa của chúng tôi và [GetCountry('ENG').GetLongName] lấy một lượng vàng dồi dào."
  STATIC_MODIFIER_NAME_victory_in_the_hyw_modifier: "Chiến thắng trong $hundred_years_war$"
  STATIC_MODIFIER_NAME_diplomatic_betrayal_modifier: "Sự phản bội ngoại giao"
- STATIC_MODIFIER_DESC_diplomatic_betrayal_modifier: "[GetCountry('ENG').GetLongName]"
+ STATIC_MODIFIER_DESC_diplomatic_betrayal_modifier: "Chúng ta đã quyết định đổi việc đứng ngoài tình hình chính trị giữa tông chủ của mình và [GetCountry('ENG').GetLongName] lấy một khoản vàng hậu hĩnh."
 #Western Schism
  STATIC_MODIFIER_NAME_ws_show_unity_of_faith: "Thể hiện sự thống nhất niềm tin"
 
@@ -2272,14 +2488,14 @@
  STATIC_MODIFIER_NAME_lessors_from_the_port_of_martaban_modifier: "Bài học từ Cảng $martaban$"
  STATIC_MODIFIER_NAME_angkor_architecture_modifier: "Kiến trúc của $angkor$"
  STATIC_MODIFIER_NAME_application_of_chinese_legal_practices_modifier: "Ứng dụng các thực tiễn pháp lý $chinese_group$"
-
+ 
 # BYZ & TUR
  STATIC_MODIFIER_NAME_repopulation_of_anatolia_modifier: "Tái lập dân số của $anatolia_region$"
  STATIC_MODIFIER_NAME_cultural_intermixing_modifier: "Sự giao thoa văn hóa"
 
  STATIC_MODIFIER_NAME_kie_crown_controlled_metropolitan: "Đô thị do Nhà nước kiểm soát"
  STATIC_MODIFIER_NAME_kie_patriarch_controlled_metropolitan: "Giám mục tôn giáo"
-
+ 
  #Knights Hospitaller
  STATIC_MODIFIER_NAME_fidei_defensor: "Fidei Defensor"
  STATIC_MODIFIER_NAME_kni_tripoli_harbor: "Cảng thịnh vượng"
@@ -2295,7 +2511,7 @@
  STATIC_MODIFIER_NAME_disputed_succession_modifier: "Tranh chấp thừa kế"
  STATIC_MODIFIER_NAME_plotting_rebellion_modifier: "Lên kế hoạch nổi loạn"
  STATIC_MODIFIER_NAME_conversion_efforts_modifier: "Nỗ lực chuyển đổi"
-
+ 
  #Venice
  STATIC_MODIFIER_NAME_ven_accommodate_the_growing_population: "Đáp ứng nhu cầu ngày càng tăng của dân số"
  STATIC_MODIFIER_NAME_ven_reforms_of_lazzaretto_vecchio: "Cải cách Lazzaretto Vecchio"
@@ -2317,7 +2533,7 @@
  STATIC_MODIFIER_NAME_awlad_al_nas_commander: "Awlād al-Nās Commander"
  STATIC_MODIFIER_NAME_trusting_old_guard: "Tin tưởng người bảo thủ cũ"
  STATIC_MODIFIER_NAME_mamluk_commander: "Chỉ huy Mamlūk"
-
+ 
  #Denmark
  STATIC_MODIFIER_NAME_dan_integrating_scania: "Tích hợp Scania"
  STATIC_MODIFIER_NAME_royal_dowry_modifier: "Của hồi môn hoàng gia"
@@ -2327,7 +2543,7 @@
  STATIC_MODIFIER_NAME_iro_three_sisters_harvest: "Ba chị em thu hoạch"
  STATIC_MODIFIER_NAME_sainte_marie_de_gannentaha: "Thánh Marie de Gannentaha"
  STATIC_MODIFIER_NAME_iro_simon_treatments: "Phương pháp điều trị theo sứ mệnh của Simon"
-
+ 
  # Cahokia
  STATIC_MODIFIER_NAME_chk_exodus_of_cahokia: "Cuộc xuất hành của Cahokia"
  STATIC_MODIFIER_NAME_chk_preservation_of_cahokia: "Bảo tồn Cahokia"
@@ -2352,7 +2568,7 @@
  STATIC_MODIFIER_NAME_chk_fortifying_center: "Củng cố Trung tâm"
  STATIC_MODIFIER_NAME_chk_shadow_of_cahokia_city: "Bóng tối bao trùm Cahokia"
  STATIC_MODIFIER_NAME_chk_venerated_ruler: "Vị vua đáng kính"
-
+ 
  # Pueblo
  STATIC_MODIFIER_NAME_pue_return_to_mesa_verde: "Trở lại Mesa Verde"
  STATIC_MODIFIER_NAME_pue_unifying_campaign: "Đoàn kết những người Puebloan bị chia rẽ"
@@ -2378,13 +2594,12 @@
  STATIC_MODIFIER_NAME_nov_control_of_peterhof_kontor: "Kiểm soát Peterhof Kontor"
 
 #Milan
- STATIC_MODIFIER_NAME_war_against_verona_modifier: "$antagonism_anti_scaligeri_league$"
  STATIC_MODIFIER_NAME_new_capital_modifier: "Thủ đô mới"
 
-#Complacent Decline Disaster
+#Decline of Empire Disaster
  STATIC_MODIFIER_NAME_recent_inspection_modifier: "Kiểm tra gần đây"
  STATIC_MODIFIER_NAME_entrenched_cabinet_member: "Thành viên kỳ cựu của Nội các"
-
+ 
 #Orthodoxy
  STATIC_MODIFIER_NAME_orthodox_clerical_proceedings_modifier: "Thủ tục hành chính"
  STATIC_MODIFIER_DESC_orthodox_clerical_proceedings_modifier: "Việc xem xét kỹ hơn các quy trình hành chính của chúng ta chắc chắn sẽ nâng cao hiệu quả của chúng."
@@ -2449,12 +2664,94 @@
  STATIC_MODIFIER_DESC_greek_culture_mystras_scholarship_teachings_spread: "Những lời dạy của Học viện $mystras$ đã lan rộng đến địa điểm này, cho phép người dân có được cái nhìn cởi mở hơn về thế giới."
  STATIC_MODIFIER_NAME_increased_kephale_support: "Tăng cường hỗ trợ Kephalē"
 
+ #Italian Cultural Events
+ STATIC_MODIFIER_NAME_italian_culture_rival_wool_trade: "Local Wool Guild"
+ STATIC_MODIFIER_DESC_italian_culture_rival_wool_trade: "A wool guild has been establish here in hopes of challenging the dominant Florentine Wool industry."
+ STATIC_MODIFIER_NAME_italian_culture_push_for_ancient_greek_rediscovery: "Rediscovery of Ancient Greek Literature"
+ STATIC_MODIFIER_NAME_italian_culture_patronage_of_new_arts: "Patronage of the New Arts"
+ STATIC_MODIFIER_NAME_italian_culture_employ_condottieri: "Seeking Employment of Condottieri"
+ STATIC_MODIFIER_NAME_italian_culture_expansion_of_influence: "Expansion of Influence"
+ STATIC_MODIFIER_NAME_italian_culture_spread_of_florentine_culture: "Spread of Florentine Culture"
+ STATIC_MODIFIER_NAME_italian_culture_neglected_peasants_for_art: "Neglected the Peasantry for Art Patronage"
+ STATIC_MODIFIER_NAME_italian_culture_aid_the_peasantry: "Aid for the Peasantry"
+ STATIC_MODIFIER_NAME_italian_culture_renowned_architect: "Renowned Architect"
+ STATIC_MODIFIER_NAME_italian_culture_funded_artist_resources: "Provided Additional Court Resources"
+ STATIC_MODIFIER_NAME_italian_culture_scale_back_on_patronage_of_arts: "Scaled Back Patronage of the Arts"
+ STATIC_MODIFIER_NAME_italian_culture_continue_patronage_of_arts: "Continued Patronage of the Arts"
+ STATIC_MODIFIER_NAME_italian_culture_coluccio_salutati_in_the_court: "Salutati in Court"
+ STATIC_MODIFIER_NAME_italian_culture_luomo_universale: "L'Uomo Universale"
+ STATIC_MODIFIER_NAME_italian_culture_translation_works_of_guarino: "Translation Works of Guarino"
+ STATIC_MODIFIER_NAME_italian_culture_move_countryside_to_capital: "Migration from the Countryside"
+ STATIC_MODIFIER_NAME_italian_culture_center_of_humanism: "Center of Renaissance Humanism"
+ STATIC_MODIFIER_NAME_italian_culture_major_center_of_art_and_culture: "Major Center of Renaissance Art and Culture"
+
+ # Italian Wars
+ STATIC_MODIFIER_NAME_conflict_yields_military_advances_modifier: "Conflict Yields Military Advances"
+ STATIC_MODIFIER_NAME_iw_army_tradition_momentum_modifier: "Martial Momentum"
+ STATIC_MODIFIER_NAME_iw_quality_push_modifier: "Drive Toward Quality"
+ STATIC_MODIFIER_NAME_iw_martial_grasp_modifier: "Martial Grasp"
+ STATIC_MODIFIER_NAME_iw_siege_engineer_modifier: "Expert Siege Engineer"
+ STATIC_MODIFIER_NAME_italian_culture_rising_artist: "Rising Artist of the Renaissance"
+ STATIC_MODIFIER_NAME_italian_culture_prominent_condottiero: "Prominent Condottiero"
+ STATIC_MODIFIER_NAME_italian_culture_student_of_oil_painting: "Student of Oil Painting"
+ STATIC_MODIFIER_NAME_italian_culture_coluccio_salutati_blocked_cabinet: "Salutati Position in the Court"
+ STATIC_MODIFIER_NAME_italian_culture_coluccio_salutati_in_the_cabinet: "Salutati Influence in the Cabinet"
+ STATIC_MODIFIER_NAME_italian_culture_master_of_oil_painting: "Master of Oil Painting"
+ STATIC_MODIFIER_NAME_italian_culture_satisfied_condottieri: "Satisfied Condottieri"
+ STATIC_MODIFIER_NAME_italian_culture_disgruntled_condottieri: "Disgruntled Condottieri"
+
+ #Maghreb Cultural Events
+ STATIC_MODIFIER_NAME_maghrebi_culture_pave_way_for_new_strong_ibadi_state: "Pave the way for a Strong Ibadi State"
+ STATIC_MODIFIER_NAME_maghrebi_culture_on_our_own_path: "On Our Own Path"
+ STATIC_MODIFIER_NAME_maghrebi_culture_ibadi_reconvert_the_maghreb: "Reconvert the Maghreb"
+ STATIC_MODIFIER_NAME_maghrebi_culture_ibadi_tolerate_our_brethren: "Tolerate our Brethren"
+ STATIC_MODIFIER_NAME_maghrebi_culture_reconvert_the_maghrebi_ibadi: "Reconvert the Maghrebi Ibadi"
+ STATIC_MODIFIER_NAME_maghrebi_culture_tolerate_the_ibadi_populace: "Tolerate the Ibadi Populace"
+ STATIC_MODIFIER_NAME_maghrebi_culture_growing_influence_throughout_the_maghreb: "Growing Influence Throughout the Maghreb"
+ STATIC_MODIFIER_NAME_maghrebi_culture_learn_from_desert_architecture: "Learn from Desert Architecture"
+ STATIC_MODIFIER_NAME_maghrebi_culture_welcomed_arab_elite: "Welcome Arab Elite"
+ STATIC_MODIFIER_NAME_maghrebi_culture_preserve_amazigh_traditions: "Preserve Amazigh Traditions"
+ STATIC_MODIFIER_NAME_maghrebi_culture_tunis_benevolent_vassalage: "Benevolent Vassalage"
+ STATIC_MODIFIER_NAME_maghrebi_culture_tunis_break_free_from_tunisian_yoke: "Break Free from the Tunisian Yoke"
+ STATIC_MODIFIER_NAME_maghrebi_culture_support_from_amazigh_tribes: "Support from the Amazigh Tribes"
+ STATIC_MODIFIER_NAME_maghrebi_culture_leverage_amazigh_tribal_loyalty: "Leverage Amazigh Tribal Loyalty"
+ STATIC_MODIFIER_NAME_maghrebi_culture_rejected_tribal_general: "Rejected Tribal General"
+ STATIC_MODIFIER_NAME_maghrebi_culture_seek_diplomatic_allies: "Seek Diplomatic Allies"
+ STATIC_MODIFIER_NAME_maghrebi_culture_focus_on_internal_affairs: "Focus on Internal Affairs"
+ STATIC_MODIFIER_NAME_maghrebi_culture_assimilate_the_amazigh: "Assimilate the Amazigh"
+ STATIC_MODIFIER_NAME_maghrebi_culture_strive_to_integrate_the_amazigh: "Strive to Integrate the Amazigh"
+ STATIC_MODIFIER_NAME_maghrebi_culture_refuse_to_yield: "Refuse to Yield"
+ STATIC_MODIFIER_NAME_maghrebi_culture_defense_against_iberia: "Defense Against Iberia"
+ STATIC_MODIFIER_NAME_maghrebi_culture_compromise_with_arab_the_elite: "Compromise with the Arab Elite"
+ STATIC_MODIFIER_NAME_maghrebi_culture_new_kilims: "New Kilims"
+ STATIC_MODIFIER_NAME_maghrebi_culture_rein_in_the_tribes: "Rein in the Tribes"
+ STATIC_MODIFIER_NAME_maghrebi_culture_autonomy_for_the_tribes: "Autonomy for the Tribes"
+ STATIC_MODIFIER_NAME_maghrebi_culture_heirs_of_the_almohads: "Heirs of the Almohads"
+ STATIC_MODIFIER_NAME_maghrebi_culture_rebirth_of_the_maghreb: "Rebirth of the Maghreb"
+ STATIC_MODIFIER_NAME_maghrebi_culture_back_the_corsairs: "Back the Corsairs"
+ STATIC_MODIFIER_NAME_maghrebi_culture_clamp_down_on_the_corsairs: "Clamp Down on the Corsairs"
+ STATIC_MODIFIER_NAME_maghrebi_culture_sophisticated_architecture: "Sophisticated Architecture"
+ STATIC_MODIFIER_NAME_maghrebi_culture_important_saharan_trade_post: "Important Saharan Trade Post"
+ STATIC_MODIFIER_NAME_maghrebi_culture_palm_irrigation_yields_benefits: "Palm Irrigation Yields Benefits"
+ STATIC_MODIFIER_NAME_character_may_lead_armies: "May Lead Armies"
+
  #Bulgaria
  STATIC_MODIFIER_NAME_bul_patron_of_bulgarias_revival: "Người bảo trợ cho sự hồi sinh của Bulgaria"
  STATIC_MODIFIER_DESC_bul_patron_of_bulgarias_revival: "Vị vua của chúng ta cam kết phục hưng nghệ thuật, văn hóa và khoa học nhằm khôi phục lại thời kỳ huy hoàng dưới triều đại của Simeon Đại đế."
  STATIC_MODIFIER_NAME_bul_conqueror_of_constantinople: "Người chinh phục Constantinople"
  STATIC_MODIFIER_DESC_bul_conqueror_of_constantinople: "Những vị chinh phục vĩ đại trong quá khứ, dù là Krum hay Simeon, đều từng đứng trước những bức tường thành Constantinople, nhưng chưa bao giờ chứng kiến chúng sụp đổ dưới ngọn cờ Bulgaria. Điều mà họ không thể làm được đã thành hiện thực, và vị vua của chúng ta sẽ được ghi nhớ bằng một danh hiệu xứng đáng với chiến thắng vô song này."
-
+ STATIC_MODIFIER_NAME_bul_unrecognized_imperial_title: "Unrecognized Imperial Title"
+ STATIC_MODIFIER_DESC_bul_unrecognized_imperial_title: "Although our imperial title is acknowledged at home, foreign countries question its legitimacy and perceive us as merely kings cloaked in borrowed grandeur."
+ STATIC_MODIFIER_NAME_bul_powerful_local_elites: "Powerful Local Elites"
+ STATIC_MODIFIER_DESC_bul_powerful_local_elites: "This location is ruled by powerful elites who largely act independently, which undermines our control over the area and the legitimacy of the crown alike."
+ STATIC_MODIFIER_NAME_bul_diplomatic_reintegration: "Diplomatic Reintegration"
+ STATIC_MODIFIER_DESC_bul_diplomatic_reintegration_desc: "The lands that have been separated from Bulgaria must be brought back under our authority. Old divisions shall be mended diplomatically without the need for further bloodshed."
+ STATIC_MODIFIER_NAME_bul_mutineers_in_the_army: "Army in Disarray"
+ STATIC_MODIFIER_DESC_bul_mutineers_in_the_army: "With unpaid and rebellious soldiers, our army has become a source of instability and potentially a threat to the realm itself."
+ STATIC_MODIFIER_NAME_bul_unpaid_garrison: "Unpaid Garrison"
+ STATIC_MODIFIER_DESC_bul_unpaid_garrison: "The defenders of the fort have not received a proper wage, and thus they are largely ignoring their duties, leaving our defenses weakened."
+ STATIC_MODIFIER_NAME_bul_unhappy_marriage: "Unhappily Married"
+ STATIC_MODIFIER_DESC_bul_unhappy_marriage: "Being denied the companionship he desired, Ivan Alexander's disappointment has turned to bitterness, causing him to neglect important matters of state and weakening royal authority. Many now worry that such sorrow is not merely a burden upon the mind, but one upon the body as well."
  #Bosnia
  STATIC_MODIFIER_NAME_bos_devils_student: "Học trò của quỷ"
  STATIC_MODIFIER_DESC_bos_devils_student: "Chúng ta đang đứng trước một cơ hội độc nhất vô nhị để khôi phục nền độc lập của quốc gia, và chúng ta phải làm mọi điều có thể để bảo vệ nó."
@@ -2507,8 +2804,8 @@
  STATIC_MODIFIER_NAME_local_quality_standards_modifier: "Tiêu chuẩn chất lượng"
  STATIC_MODIFIER_NAME_urban_center_attracts_artisans_modifier: "Thu hút các nghệ nhân"
  STATIC_MODIFIER_NAME_local_brewing_boom_modifier: "Sự bùng nổ của bia"
-
-
+ 
+ 
  STATIC_MODIFIER_NAME_capital_in_ocean: "thủ đô trong đại dương"
  STATIC_MODIFIER_NAME_capital_in_deep_ocean: "vốn ở đại dương sâu thẳm"
  STATIC_MODIFIER_NAME_capital_in_coastal_ocean: "thủ đô ở vùng biển ven biển"
@@ -2529,8 +2826,232 @@
  STATIC_MODIFIER_NAME_byz_born_in_the_purple_modifier: "Sinh ra trong nhung lụa"
  STATIC_MODIFIER_NAME_sold_core_territory: "Đã bán khu vực cốt lõi"
  STATIC_MODIFIER_NAME_ai_stability_target_peasant_wars_disaster: "Chiến tranh nông dân"
+ STATIC_MODIFIER_NAME_ai_stability_target_decline_of_empire: "Decline of Empire"
  STATIC_MODIFIER_NAME_ai_succession_disaster_targets: "Thảm họa kế vị"
+ STATIC_MODIFIER_NAME_ai_oligarchic_capture_targets: "Oligarchic Capture"
+ STATIC_MODIFIER_NAME_ai_crisis_of_faith_targets: "Crisis of Faith"
+ STATIC_MODIFIER_NAME_oligarchic_entrenchment: "Oligarchic Entrenchment"
+ STATIC_MODIFIER_DESC_oligarchic_entrenchment: "A faction-written constitution has locked the oligarchs into power, stifling reform and eroding our republican tradition."
+ STATIC_MODIFIER_NAME_entrenched_schism: "Entrenched Schism"
+ STATIC_MODIFIER_DESC_entrenched_schism: "A schismatic doctrine has taken root in our church, draining religious influence, sapping devotion, and leaving the clergy estate embittered."
  STATIC_MODIFIER_NAME_pious_prosperity_modifier: "Sự thịnh vượng ngoan đạo"
  STATIC_MODIFIER_DESC_pious_prosperity_modifier: "Tinh thần đạo đức và quan tâm đến dân chúng, như đã được Thượng Hội đồng phê chuẩn, đã mang lại sự thịnh vượng và ổn định mới cho cộng đồng chúng ta."
  STATIC_MODIFIER_NAME_enforced_peace: "Hòa bình được duy trì"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_nobles: "Emergency Noble Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_burghers: "Emergency Burgher Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_clergy: "Emergency Clergy Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_peasants: "Emergency Peasant Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_tribes: "Emergency Tribal Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_dhimmi: "Emergency Dhimmi Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_taxes_cossacks: "Emergency Cossack Taxation"
+ STATIC_MODIFIER_NAME_estate_emergency_extra_levies: "Emergency Extra Levies"
+ STATIC_MODIFIER_NAME_rebel_country_slave: "Slave Rebellion"
+ STATIC_MODIFIER_NAME_rebel_country_nationalist: "Nationalist Rebellion"
+ STATIC_MODIFIER_NAME_rebel_country_religious: "Religious Rebellion"
+ STATIC_MODIFIER_NAME_rebel_country_pretender: "Pretender Rebellion"
+ STATIC_MODIFIER_NAME_rebel_country_estate: "Estate Rebellion"
+ STATIC_MODIFIER_NAME_civil_war_pretender_victor: "Pretender's Victory"
+ STATIC_MODIFIER_DESC_civil_war_pretender_victor: "This ruler seized power through civil war rather than legitimate succession, undermining the stability of the realm."
  STATIC_MODIFIER_NAME_is_lbv_heinrich_xiv_wittelsbach: "Bệnh phong của Công tước Heinrich"
+ # Imperial Circles
+ STATIC_MODIFIER_NAME_distributed_circle_levy: "Distributed Circle Levy"
+ STATIC_MODIFIER_NAME_circle_landfriede_enforcer: "Circle Landfriede Enforcer"
+ STATIC_MODIFIER_NAME_received_imperial_circle_grant: "Received Imperial Grant"
+ STATIC_MODIFIER_NAME_distributed_imperial_circle_grant: "Distributed Imperial Grant"
+ STATIC_MODIFIER_NAME_pressured_circle_loyalty: "Pressured for Loyalty"
+ STATIC_MODIFIER_NAME_imposed_circle_authority: "Imposed Circle Authority"
+ STATIC_MODIFIER_NAME_granted_circle_privilege: "Imperial Circle Support"
+ STATIC_MODIFIER_NAME_imperial_intervention: "Imperial Circle Intervention"
+ STATIC_MODIFIER_NAME_consolidating_circle_leadership: "Consolidating Circle Leadership"
+ STATIC_MODIFIER_NAME_granted_circle_infrastructure_expansion: "Expansion of Circle Troops"
+ STATIC_MODIFIER_NAME_granted_new_circle_titles: "Elevated Position in Circle"
+ STATIC_MODIFIER_NAME_reformed_circle_coinage_leader: "Reformed Circle Coinage"
+ STATIC_MODIFIER_NAME_reformed_circle_coinage_member: "Circle Leader Reformed Coinage"
+ STATIC_MODIFIER_NAME_reduction_of_circle_titles: "Reduced Circle Titles"
+ 
+ STATIC_MODIFIER_NAME_sie_golden_age_of_siena: "Golden Age of $siena$"
+ STATIC_MODIFIER_NAME_sie_machiavellian_thinker: "Machiavellian Thinker"
+ STATIC_MODIFIER_DESC_sie_machiavellian_thinker: "This courtier's shrewd political counsel bolsters the ruler's standing and republican traditions, while subtly steering society toward established hierarchies."
+ STATIC_MODIFIER_NAME_luc_fine_cloth_productions: "Increased $fine_cloth$ Production"
+ STATIC_MODIFIER_NAME_luc_expansion_of_borders: "Expansion of Borders"
+ #Pisa
+ STATIC_MODIFIER_NAME_pis_condottieri_contracts: "Condottieri Contracts"
+ STATIC_MODIFIER_NAME_pis_salted_the_soil: "Salted the Soil"
+ STATIC_MODIFIER_NAME_pis_gem_of_sardinia: "Gem of Sardinia"
+ STATIC_MODIFIER_NAME_years_since_game_start: "Years Since Game Start"
+ STATIC_MODIFIER_DESC_years_since_game_start: "With each passing year, the accumulated experience and development of the realm continues to grow."
+ STATIC_MODIFIER_NAME_ara_official_coronation: "Official Coronation"
+ STATIC_MODIFIER_NAME_ara_lack_of_coronation: "Lack of Coronation"
+ STATIC_MODIFIER_NAME_ara_honorable_ruler: "Honorable Ruler"
+ STATIC_MODIFIER_NAME_ara_main_court: "Reinforced Main Court"
+ STATIC_MODIFIER_NAME_ara_political_gathering: "Recent Political Gathering"
+ STATIC_MODIFIER_NAME_ara_curtailing_the_union: "Curtailing the Union"
+
+ STATIC_MODIFIER_NAME_gra_prominent_leader: "Prominent Leader"
+ STATIC_MODIFIER_NAME_seda_de_granada: "[ShowGoodsNameWithNoTooltip('silk')] of [ShowLocationNameWithNoTooltip('granada')]"
+ STATIC_MODIFIER_NAME_gra_exiled_threat: "Exiled Military Threat"
+ STATIC_MODIFIER_NAME_gra_a_rising_star: "A Rising Star"
+ STATIC_MODIFIER_NAME_gra_a_wordly_general: "A Wordly Leader"
+ STATIC_MODIFIER_NAME_gra_a_general_too_powerful: "A General Too Powerful"
+ STATIC_MODIFIER_NAME_gra_protector_of_islam_in_iberia: "Protector of the Faith"
+
+ # Cape Route to India modifiers
+ STATIC_MODIFIER_NAME_cape_route_pioneer: "Pioneers of the Cape Route"
+ STATIC_MODIFIER_DESC_cape_route_pioneer: "Our fleet was the first to round the Cape of Good Hope and reach India by sea, opening a direct route to the spice markets of the East that bypasses every middleman between here and the Malabar coast."
+ STATIC_MODIFIER_NAME_cape_route_established: "Cape Route Established"
+ STATIC_MODIFIER_DESC_cape_route_established: "Our feitorias along the African coast provide resupply, intelligence, and a foothold in the Indian Ocean trade network."
+ STATIC_MODIFIER_NAME_portuguese_african_network: "Portuguese African Trade Network"
+ STATIC_MODIFIER_DESC_portuguese_african_network: "A chain of feitorias and trading posts along the African coast gives us a commanding position in the southern Atlantic and Indian Ocean trades."
+ STATIC_MODIFIER_NAME_east_africa_trade_dominance: "Dominance of the East African Trade"
+ STATIC_MODIFIER_DESC_east_africa_trade_dominance: "Our extensive network of fortified feitorias from the Cape to Malindi gives Portugal effective control of the East African coastal trade, displacing the Arab merchant houses that have dominated it for centuries."
+ STATIC_MODIFIER_NAME_calicut_trade_rights: "Calicut Trading Rights"
+ STATIC_MODIFIER_DESC_calicut_trade_rights: "A formal trading arrangement with the Zamorin of Calicut grants our merchants preferred access to the greatest spice emporium in the Indian Ocean."
+ STATIC_MODIFIER_NAME_east_india_intelligence: "Indian Ocean Intelligence"
+ STATIC_MODIFIER_DESC_east_india_intelligence: "Knowledge gained from an experienced Indian Ocean pilot gives our navigators and merchants a significant advantage in the waters east of the Cape."
+ STATIC_MODIFIER_NAME_kongo_diplomatic_contact: "Contact with the Kingdom of Kongo"
+ STATIC_MODIFIER_DESC_kongo_diplomatic_contact: "Diplomatic contact with the powerful ManiKongo opens possibilities for trade, missionary activity, and political alignment in Central Africa."
+ STATIC_MODIFIER_NAME_mozambique_trading_rights: "Mozambique Trading Rights"
+ STATIC_MODIFIER_DESC_mozambique_trading_rights: "A negotiated arrangement with the Sultan of Mozambique Island gives our merchants access to one of the Indian Ocean's most strategically placed harbors."
+ STATIC_MODIFIER_NAME_malindi_alliance: "Alliance with Malindi"
+ STATIC_MODIFIER_DESC_malindi_alliance: "The ruler of Malindi is a firm friend of Portugal, providing pilots, intelligence, and safe harbor to our Indian Ocean fleets."
+ STATIC_MODIFIER_NAME_gold_coast_feitoria: "Gold Coast Trading Post"
+ STATIC_MODIFIER_DESC_gold_coast_feitoria: "A fortified trading post on the Gold Coast grants our merchants direct access to the Akan gold trade, displacing the Arab and Wangara intermediaries who long controlled these markets."
+
+ # Pacific Crossing modifiers
+ STATIC_MODIFIER_NAME_manila_galleon_route: "Manila Galleon Route"
+ STATIC_MODIFIER_DESC_manila_galleon_route: "Our fleet has completed the first crossing of the Pacific Ocean, establishing the western sea route to the Spice Islands and the Philippines. The knowledge gained opens the Pacific to regular trade and reduces the cost of maintaining our exploration fleets."
+ STATIC_MODIFIER_NAME_southern_return_route: "Southern Return Route"
+ STATIC_MODIFIER_DESC_southern_return_route: "$STATIC_MODIFIER_DESC_manila_galleon_route$"
+ # Grand Tour modifiers
+ STATIC_MODIFIER_NAME_returned_from_grand_tour: "Returned from the Grand Tour"
+ STATIC_MODIFIER_DESC_returned_from_grand_tour: "This character has completed the circuit of the great Italian cities, studying in their libraries, attending their courts, and observing the art and scholarship of the Renaissance at its source. The experience has broadened their mind and sharpened their judgment."
+ STATIC_MODIFIER_NAME_hajji_pilgrim: "Ḥājjī"
+ STATIC_MODIFIER_DESC_hajji_pilgrim: "This character has completed the Ḥajj, the pilgrimage to Mecca, and is honored among the faithful as a Ḥājjī for the rest of their life. The prestige and legitimacy of this accomplishment endure long after the journey itself is over."
+ STATIC_MODIFIER_NAME_leading_hajj_caravan: "Leading the Ḥajj"
+ STATIC_MODIFIER_DESC_leading_hajj_caravan: "This character is leading a pilgrimage caravan to Mecca."
+ STATIC_MODIFIER_NAME_hajj_pious_return: "Blessings of the Ḥajj"
+ STATIC_MODIFIER_DESC_hajj_pious_return: "The ruler's return from Mecca has renewed the devotion of the faithful and the standing of the clergy at court."
+ STATIC_MODIFIER_NAME_pilgrim_ruler: "Pilgrim Ruler"
+ STATIC_MODIFIER_DESC_pilgrim_ruler: "This ruler has completed the Great Pilgrimage to the holy sites of Catholic Christendom, culminating at the Holy Sepulchre of Jerusalem, and is honored among the faithful for the rest of their life. The prestige and legitimacy of this accomplishment endure long after the journey itself is over."
+
+
+
+ # Survey expeditions
+ STATIC_MODIFIER_NAME_accurate_charts: "Accurate Charts"
+ STATIC_MODIFIER_DESC_accurate_charts: "Our coasts have been surveyed in detail, with soundings taken, harbours noted, and hazards plotted. The new charts hold for a generation and make every future expedition cheaper to outfit and faster to launch."
+ STATIC_MODIFIER_NAME_western_ocean_pioneer: "Discoverers of the New World"
+ STATIC_MODIFIER_DESC_western_ocean_pioneer: "Our fleet was the first to cross the western ocean and return to tell of it. Our pilots now know its winds and currents better than any others, and every voyage we launch westward sets out sooner and sails faster."
+ STATIC_MODIFIER_NAME_thorough_survey: "Highland Survey Returned"
+ STATIC_MODIFIER_DESC_thorough_survey: "The prospecting team is back with their notebooks and sample chests. The maps they produced will be studied by every mine-master in the realm, and the techniques they tested at the working face are already being passed on to overseers everywhere. Every quarry, pit, and shaft in the country benefits from the accumulated craft, and the kingdom's raw materials flow a little more freely as a result."
+
+
+ # Mining survey: per-raw-material discoveries
+ STATIC_MODIFIER_NAME_rich_iron_seam: "Rich Iron Seam"
+ STATIC_MODIFIER_DESC_rich_iron_seam: "The prospectors have struck a seam of high-grade ore that runs deep into the mountain. The forges and the foundries downstream will eat well for a generation."
+ STATIC_MODIFIER_NAME_rich_copper_lode: "Rich Copper Lode"
+ STATIC_MODIFIER_DESC_rich_copper_lode: "A new lode of copper has been opened in the hills, the green stain on the rock face visible from the valley road. The smelters are already at work."
+ STATIC_MODIFIER_NAME_rich_tin_lode: "Rich Tin Lode"
+ STATIC_MODIFIER_DESC_rich_tin_lode: "The prospectors have followed a tin-bearing vein from the streambed up into a hillside where it runs thicker and cleaner than anyone expected. The bronze-founders will pay handsomely."
+ STATIC_MODIFIER_NAME_rich_lead_seam: "Rich Lead Seam"
+ STATIC_MODIFIER_DESC_rich_lead_seam: "A galena seam has been opened in the hills, its dark crystals shot through with silver glints. The pipes, the roofs, and the printer's type will all be cheaper for a generation."
+ STATIC_MODIFIER_NAME_rich_silver_vein: "Rich Silver Vein"
+ STATIC_MODIFIER_DESC_rich_silver_vein: "The prospectors have struck silver, a vein wide enough to swing a pick at and pure enough to take a polish straight from the rock. The mint will not lack for bullion this generation."
+ STATIC_MODIFIER_NAME_rich_gold_strike: "Rich Gold Strike"
+ STATIC_MODIFIER_DESC_rich_gold_strike: "The prospectors have struck gold, a quartz vein shot through with the metal in coarse threads, bright in the lamplight and untouched since the rock was laid down. There will be no shortage of stamping at the mint for years to come."
+ STATIC_MODIFIER_NAME_productive_coal_seam: "Productive Coal Seam"
+ STATIC_MODIFIER_DESC_productive_coal_seam: "A thick coal seam runs through the hills here, broken to the surface in two places and easy to follow. The forges, the salt-pans, and the glasshouses can all be fed without further deforesting the country."
+ STATIC_MODIFIER_NAME_productive_stone_quarry: "Productive Stone Quarry"
+ STATIC_MODIFIER_DESC_productive_stone_quarry: "A new quarry has been opened in the hills, with stone that cuts cleanly and cures hard. Every cathedral and curtain wall for a hundred miles will draw on it for a generation."
+ STATIC_MODIFIER_NAME_productive_marble_quarry: "Productive Marble Quarry"
+ STATIC_MODIFIER_DESC_productive_marble_quarry: "Veined marble of the finest grade has been found in a sheltered hollow, and the masons are already cutting blocks for shipment to the workshops of the capital. The sculptors will have what they need for a generation."
+ STATIC_MODIFIER_NAME_productive_gem_pit: "Productive Gem Workings"
+ STATIC_MODIFIER_DESC_productive_gem_pit: "The prospectors have found gem-bearing gravels in a streambed and traced them to a richer pocket in the hillside above. The lapidaries' shops will have stones to cut for a generation."
+ STATIC_MODIFIER_NAME_productive_mercury_mine: "Productive Mercury Mine"
+ STATIC_MODIFIER_DESC_productive_mercury_mine: "A cinnabar deposit has been opened in the highlands, its bright red ore the unmistakable sign of mercury in the rock. The alchemists, the assayers, and the gilders will all draw on it for a generation."
+ STATIC_MODIFIER_NAME_productive_salt_mine: "Productive Salt Mine"
+ STATIC_MODIFIER_DESC_productive_salt_mine: "A new rock-salt deposit has been opened in the highlands, with brine springs flowing where the strata cross the valley floor. The cured meat trade and the table will both improve."
+ STATIC_MODIFIER_NAME_productive_alum_workings: "Productive Alum Workings"
+ STATIC_MODIFIER_DESC_productive_alum_workings: "The prospectors have found alum-bearing shales in the hill country, the rock weathering naturally to a salt that the dyers will pay any price for. The cloth trade has waited a long time for a source closer to home."
+ STATIC_MODIFIER_NAME_productive_saltpeter_workings: "Productive Saltpeter Workings"
+ STATIC_MODIFIER_DESC_productive_saltpeter_workings: "Saltpeter has been extracted from the soil of a sheltered valley, the white crystals bloomed on the rock face after the spring melt. The powder mills will not lack for nitre this generation."
+
+ # Cartographic survey: per-raw-material coastal discoveries
+ STATIC_MODIFIER_NAME_surveyed_fishing_grounds: "Charted Fishing Grounds"
+ STATIC_MODIFIER_DESC_surveyed_fishing_grounds: "The survey vessel has mapped the local fishing banks, recording the seasonal runs, the depth ranges where the schools gather, and the prevailing currents that carry the boats home. The local fishermen, who once worked by tradition and guess, now sail with charts in hand."
+ STATIC_MODIFIER_NAME_surveyed_lumber_coast: "Charted Timber Coast"
+ STATIC_MODIFIER_DESC_surveyed_lumber_coast: "The surveyors have walked the coastal forests, marked the best stands of mast pine and shipbuilding oak, and noted the streams down which the logs can be driven to the loading beaches. The naval yards will not lack for timber this generation."
+ STATIC_MODIFIER_NAME_surveyed_salt_pans: "Charted Salt Pans"
+ STATIC_MODIFIER_DESC_surveyed_salt_pans: "The survey vessel has logged every salt pan, brine spring, and shoal flat along the coast. The salt-boilers and the salt-traders now have a proper map of where the trade can grow."
+ STATIC_MODIFIER_NAME_surveyed_pearl_beds: "Charted Pearl Beds"
+ STATIC_MODIFIER_DESC_surveyed_pearl_beds: "The survey has located and mapped the local pearl beds, sounding the depths, marking the season of the gather, and recording the customary diving grounds. The court jewellers will have stones of the first water for a generation."
+ STATIC_MODIFIER_NAME_surveyed_vineyard_coast: "Charted Vineyard Coast"
+ STATIC_MODIFIER_DESC_surveyed_vineyard_coast: "The surveyors have ridden the coastal hill country with the vintners, noted the best slopes for the grape, and charted the loading beaches where the casks can be put aboard for export. The wine trade will run on better information for a generation."
+ STATIC_MODIFIER_NAME_surveyed_dye_coast: "Charted Dye Coast"
+ STATIC_MODIFIER_DESC_surveyed_dye_coast: "The survey has located the murex beds, the kermes oaks, the indigo plantings, or whatever yields the local dye, and put each into the proper chart and gazetteer. The cloth trade will pay well for this knowledge."
+ STATIC_MODIFIER_NAME_surveyed_amber_coast: "Charted Amber Coast"
+ STATIC_MODIFIER_DESC_surveyed_amber_coast: "The survey has mapped the beaches where the amber washes up after storms, and identified the foreshores worth working for the resin. The amber-cutters of the cities will have material to work for a generation."
+
+ # Cartographic survey: generic harbor improvements
+ STATIC_MODIFIER_NAME_surveyed_safe_harbour: "Charted Safe Harbour"
+ STATIC_MODIFIER_DESC_surveyed_safe_harbour: "The survey has identified a sheltered anchorage long known to local fishermen but never set down on any chart. With proper soundings, transit lines, and a noted holding bottom, the harbour's suitability for serious shipping is materially improved."
+ STATIC_MODIFIER_NAME_surveyed_reef_passage: "Charted Reef Passage"
+ STATIC_MODIFIER_DESC_surveyed_reef_passage: "The survey has mapped a navigable channel through the offshore reefs, marked it with transit poles ashore, and recorded the soundings on a proper chart. The approach to the harbour is now considerably shortened, and vessels reach the port at a far lower cost in time and provisions."
+ STATIC_MODIFIER_NAME_surveyed_smugglers_cove: "Charted Smugglers' Cove"
+ STATIC_MODIFIER_DESC_surveyed_smugglers_cove: "The survey has located a previously unmapped cove long used by the unofficial trades, and brought it into the official record. The smuggler-merchants who once worked the cove in the shadows have, in remarkable numbers, agreed to operate legitimately under crown licence in exchange for keeping their warehouses, and the local trade has more hands to it as a result."
+
+ STATIC_MODIFIER_NAME_culture_tradition_power: "[cultural_tradition|e] Power"
+ STATIC_MODIFIER_NAME_culture_influence_power: "[cultural_influence|e] Power"
+ STATIC_MODIFIER_NAME_center_of_authority_ruins_modifier: "Center of Authority Ruins"
+ STATIC_MODIFIER_NAME_gag_winner_timer: "Victor of the [ShowSituationName('guelphs_and_ghibellines')]"
+ STATIC_MODIFIER_NAME_giving_inheritance_contract: "Inheritance Contract Granted"
+ STATIC_MODIFIER_NAME_receiving_inheritance_contract: "Inheritance Contract"
+ STATIC_MODIFIER_NAME_recently_defaulted: "Recently Defaulted on Creditor"
+ STATIC_MODIFIER_DESC_recently_defaulted: "We repudiated the debts owed to one of our creditors. Trade partners and lenders have not forgotten."
+ 
+ #Iberian Cultural Events
+ 
+ STATIC_MODIFIER_NAME_iberian_culture_songs_of_the_reconquista_battle: "Songs of the Reconquista"
+ STATIC_MODIFIER_DESC_iberian_culture_songs_of_the_reconquista_battle: "Our military engagements have led to the creation of folk songs celebrating the bravery of our soldiers, which shall further inspire them on the battlefield."
+ STATIC_MODIFIER_NAME_iberian_culture_songs_of_the_reconquista_recruitment: "Songs of the Reconquista"
+ STATIC_MODIFIER_DESC_iberian_culture_songs_of_the_reconquista_recruitment: "Our military engagements have led to the creation of folk songs celebrating the bravery of our soldiers, which shall help us recruit more men for our cause."
+ STATIC_MODIFIER_NAME_iberian_culture_mudejar_physicians: "Mudéjar Physicians"
+ STATIC_MODIFIER_DESC_iberian_culture_mudejar_physicians: "Despite protests from the Clergy, we have decided to employ highly skilled Mudéjar doctors to serve as official court physicians."
+ STATIC_MODIFIER_NAME_iberian_culture_christian_physicians: "Christian Physicians"
+ STATIC_MODIFIER_DESC_iberian_culture_christian_physicians: "Although far less talented than the available Mudéjar physicians, the clergy believes that having loyal Christians at the court is more important than their skills."
+ STATIC_MODIFIER_NAME_iberian_culture_whitewashed_houses: "Whitewashed Houses"
+ STATIC_MODIFIER_DESC_iberian_culture_whitewashed_houses: "Local houses have been whitewashed with bright lime coating that protects from heat and is also believed to help against diseases."
+ STATIC_MODIFIER_NAME_iberian_culture_fishing_brotherhood: "Fishing Brotherhood"
+ STATIC_MODIFIER_DESC_iberian_culture_fishing_brotherhood: "The Fishing Brotherhood is a pillar of the local community that bolsters fishing efficiency and helps the community grow."
+
+ STATIC_MODIFIER_NAME_POR_into_the_beyond: "Into the Beyond"
+ STATIC_MODIFIER_DESC_POR_into_the_beyond: "The promise of eastern riches and the hope of finding distant Christian allies have stirred our people to look beyond the horizon in search of uncharted lands."
+ STATIC_MODIFIER_NAME_POR_restorer: "The Restorer"
+ STATIC_MODIFIER_DESC_POR_restorer: "Having proved himself as a capable ruler during the restoration war, he is now being celebrated as 'O Restaurador' — the Restorer of Portugal."
+ STATIC_MODIFIER_NAME_POR_brazilian_gold_rush: "Brazilian Gold Rush"
+ STATIC_MODIFIER_DESC_POR_brazilian_gold_rush: "The discovery of large deposits of precious metals in Brazil attracts settlers from all over the nation to migrate to the New World in search for wealth."
+ STATIC_MODIFIER_NAME_POR_encourage_brazilian_slavery: "Encourage Brazilian Slavery"
+ STATIC_MODIFIER_DESC_POR_encourage_brazilian_slavery: "Since our mines in Brazil are heavily reliant on forced labor, we must not stand in the way of Bandeirantes and their use of natives as a workforce."
+ STATIC_MODIFIER_NAME_POR_discourage_brazilian_slavery: "Discourage Brazilian Slavery"
+ STATIC_MODIFIER_DESC_POR_discourage_brazilian_slavery: "Despite the reliance of our Brazilian mines on forced labor, we must discourage the exploitation of natives."
+ STATIC_MODIFIER_NAME_POR_emerald_hunter: "The Emerald Hunter"
+ STATIC_MODIFIER_DESC_POR_emerald_hunter: "The expedition's success has earned Dias the nickname 'the Emerald Hunter'."
+
+
+ STATIC_MODIFIER_NAME_flo_societas_alum_mine: "Societas Aluminum"
+ STATIC_MODIFIER_DESC_flo_societas_alum_mine: "A Florentine-backed company supervises the extraction of alum from these deposits, increasing their output."
+
+ #Generic Decisions
+ STATIC_MODIFIER_NAME_thalassocracy_striving_modifier: "Establishing a Thalassocracy"
+ STATIC_MODIFIER_DESC_thalassocracy_striving_modifier: "We have committed ourselves to a dominion over the seas."
+ STATIC_MODIFIER_NAME_thalassocracy_achieved_modifier: "Dominion over the Seas"
+ STATIC_MODIFIER_DESC_thalassocracy_achieved_modifier: "We have a dominion over the seas."
+ STATIC_MODIFIER_NAME_asian_trade_boom_modifier: "Indian Trade Company"
+ STATIC_MODIFIER_DESC_asian_trade_boom_modifier: "Our efforts assists with the extraction of goods from foreign markets."
+ 
+ #Misc
+ STATIC_MODIFIER_NAME_efficient_mining_expansion_plans_modifier: "Efficient Mining Expansion Plans"
+ STATIC_MODIFIER_NAME_benefits_from_mining_discoveries_modifier: "Benefits from Mining Discoveries"
+ STATIC_MODIFIER_NAME_andalusia_resurgent_modifier: "Andalusia Resurgent"
+ STATIC_MODIFIER_NAME_invited_foreign_cleric_modifier: "Invited Foreign Cleric"
+ STATIC_MODIFIER_NAME_seat_of_governance_modifier: "Seat of Wālī"
+

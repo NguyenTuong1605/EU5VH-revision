@@ -455,7 +455,7 @@
  seram_mountains: "Vườn Seram"
  cordillera_mountains1: "Dãy núi Cordillera"
  cordillera_mountains2: "Dãy núi Cordillera"
- luzon_jungle: "Rừng Luzon"
+ luzon_jungle: "Rừng Luzon" 
  mindanao_mountains: "Động vật hoang dã Mindanao"
  borneo_jungle1: "Rừng rậm Borneo"
  borneo_jungle2: "Rừng rậm Borneo"
@@ -471,18 +471,18 @@
  borneo_jungle12: "Rừng rậm Borneo"
  borneo_jungle13: "Rừng rậm Borneo"
  borneo_jungle14: "Rừng rậm Borneo"
- izu_islands: "Quần đảo Izu" #Quần đảo Izu
- makanru: "Makanru" #Makanru
- shasukotan: "Shasukotan" #Suteko Furutan
- rasshua: "Rasshua" #Rasshua
+ izu_islands: "Quần đảo Izu" #伊豆諸島
+ makanru: "Makanru" #磨勘留
+ shasukotan: "Shasukotan" #捨子古丹
+ rasshua: "Rasshua" #羅処和
  repunmoshiri: "Repunmoshiri"
- kumejima: "Kumejima" #Kumejima
- yonaguni: "Yonaguni" #Yonaguni
- tarama: "Tarama" #Tarama
- habomai: "Habomai" #Habomai
- mishima_island: "Mishima" #Mishima
+ kumejima: "Kumejima" #久米島
+ yonaguni: "Yonaguni" #与那国
+ tarama: "Tarama" #多良間
+ habomai: "Habomai" #歯舞
+ mishima_island: "Mishima" #見島
  koshikishima: "Koshikishima" #甑島
- satsunan_islands: "Quần đảo Satsunan" #Quần đảo Satsunan
+ satsunan_islands: "Quần đảo Satsunan" #薩南諸島
 
  ishikari_mountains: "Dãy núi Ishikari"
  hidaka_mountains: "Dãy núi Hidaka"
@@ -551,7 +551,7 @@ atlantic_irminger_current13: "Dòng hải lưu Irminger Đại Tây Dương"
 atlantic_irminger_current14: "Dòng hải lưu Irminger Đại Tây Dương"
 atlantic_irminger_current15: "Dòng hải lưu Irminger Đại Tây Dương"
 atlantic_irminger_current16: "Dòng hải lưu Irminger Đại Tây Dương"
-atlantic_irminger_current17: "Hy-Brasil" # https:///en.wikipedia.org/wiki/Brasil_(mythical_island)
+atlantic_irminger_current17: "Hy-Brasil" # https://en.wikipedia.org/wiki/Brasil_(mythical_island)
 atlantic_west_spitzbergen_current1: "Dòng hải lưu Tây Spitzbergen Đại Tây Dương"
 atlantic_west_spitzbergen_current2: "Dòng hải lưu Tây Spitzbergen Đại Tây Dương"
 atlantic_west_spitzbergen_current3: "Dòng hải lưu Tây Spitzbergen Đại Tây Dương"

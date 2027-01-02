@@ -24,6 +24,7 @@
  flavor_ben.4.desc: "Do những hành động của chúng ta chống lại [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], họ đã liên kết lại và nổi dậy chống lại [target_character.GetName]. Giờ đây, họ muốn thoát khỏi ảnh hưởng của [target_character.GetHerHis], chuyển [ROOT.GetCountry.GetFlavorRank] trở lại tay họ. Điều này thực sự đã trở thành một cuộc khủng hoảng, nhưng những người ủng hộ [target_character.GetNameWithNoTooltip] nên đứng lên hay nên khuất phục trước những yêu cầu của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]?"
  flavor_ben.4.a: "Cầm vũ khí lên!"
  flavor_ben.4.b: "Có lẽ họ nói đúng..."
+ variable_ben_upset_nobility_flag_tt: "The [ShowEstateTypeName('nobles_estate')] has been Angered"
  ben_all_nobles_join_revolt: "Tất cả [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] sẽ tham gia [target_rebel.GetName]"
  uzama_revolt: "Cuộc nổi dậy Uzama"
 

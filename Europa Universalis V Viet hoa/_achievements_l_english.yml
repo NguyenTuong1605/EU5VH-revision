@@ -6,7 +6,8 @@
  ACHIEVEMENT_NOT_POSSIBLE_TITLE: "Thành tích không khả dụng"
  ACHIEVEMENT_REQUIRES_DLC_TITLE: "Thành tích DLC"
  ACHIEVEMENT_REQUIRES_DLC: "Đã bật DLC: [GameDLC.GetName]"
- ACHIEVEMENT_NOT_POSSIBLE_IRONMAN: "Thành tích chỉ có thể đạt được ở chế độ Ironman."
+ ACHIEVEMENT_REQUIRES_DLC_PASS: "#indent_newline:0 #trigger_pass @trigger_pass! $ACHIEVEMENT_REQUIRES_DLC$#!#!"
+ ACHIEVEMENT_REQUIRES_DLC_FAIL: "#indent_newline:0 #trigger_fail @trigger_fail! $ACHIEVEMENT_REQUIRES_DLC$#!#!"
  IRONMAN_LABEL: "Người Sắt"
  IRONMAN_SAVEGAME_NAME: "Người Sắt của $COUNTRY$"
  IRONMAN_SAVELABEL_NAME: "Ironman Đã Lưu Trò Chơi"
@@ -79,8 +80,8 @@
  ACHIEVEMENT_at_every_continent: "Trên mọi lục địa"
  ACHIEVEMENT_DESC_at_every_continent: "Sở hữu một địa điểm kinh doanh tại mỗi châu lục."
 
- ACHIEVEMENT_grand_coalition: "Liên minh lớn"
- ACHIEVEMENT_DESC_grand_coalition: "Tham gia liên minh gồm hơn 5 quốc gia."
+ ACHIEVEMENT_grand_coalition: "Liên quân lớn"
+ ACHIEVEMENT_DESC_grand_coalition: "Tham gia liên quân gồm hơn 5 quốc gia."
 
  ACHIEVEMENT_it_belongs_in_a_museum: "Nó xứng đáng được trưng bày trong bảo tàng!"
  ACHIEVEMENT_DESC_it_belongs_in_a_museum: "Sở hữu ngay một tác phẩm nghệ thuật mới."
@@ -267,6 +268,63 @@
  ACHIEVEMENT_a_tale_of_two_cities: "Câu chuyện về hai thành phố"
  ACHIEVEMENT_DESC_a_tale_of_two_cities: "Giả sử có hai thành phố trong cùng một tỉnh"
 
+ ACHIEVEMENT_gilt_edged: "Gilt-Edged"
+ ACHIEVEMENT_DESC_gilt_edged: "Reach 80 Creditworthiness without ever going bankrupt."
+
+ ACHIEVEMENT_cowabunga: "Cowabunga!"
+ ACHIEVEMENT_DESC_cowabunga: "Have a painter, a sculptor, an architect, and a scientist at your court at the same time."
+
+ ACHIEVEMENT_counting_circles: "Counting Circles"
+ ACHIEVEMENT_DESC_counting_circles: "Starting as a County, become the leader of an Imperial Circle."
+
+ ACHIEVEMENT_if_you_cant_beat_em_join_em: "If You Can't Beat 'Em, Join 'Em"
+ ACHIEVEMENT_DESC_if_you_cant_beat_em_join_em: "Win the Guelphs and Ghibellines situation after switching sides at least once, spending at least one month in each faction."
+
+ ACHIEVEMENT_league_of_legends: "League of Legends"
+ ACHIEVEMENT_DESC_league_of_legends: "Emerge victorious from the Italian Wars situation as the leader of any League."
+
+ ACHIEVEMENT_uomo_universale: "Uomo Universale"
+ ACHIEVEMENT_DESC_uomo_universale: "As a country of Italian culture, own the birthplace of the Renaissance while being fully Innovative."
+
+ ACHIEVEMENT_crossing_the_pillars: "Crossing the Pillars"
+ ACHIEVEMENT_DESC_crossing_the_pillars: "Starting as Castile, Morocco, or Granada, win both the \"Battle of the Strait\" and \"The Golden Century\" situations."
+
+ ACHIEVEMENT_getting_things_strait: "Getting Things Strait"
+ ACHIEVEMENT_DESC_getting_things_strait: "Starting as Castile, have a cored city with a Coastal Fort in each side of the Strait of Gibraltar."
+
+ ACHIEVEMENT_re_re_reconquista: "Re-Re-Reconquista"
+ ACHIEVEMENT_DESC_re_re_reconquista: "Starting as Granada, form Al-Andalus, and control directly or through subjects the former Umayyad Caliphate of Córdoba territories."
+ re_re_reconquista_owner_tt: "Owned by us or by one of our [subjects|e]"
+
+ ACHIEVEMENT_the_road_to_el_dorado: "The Road to El Dorado"
+ ACHIEVEMENT_DESC_the_road_to_el_dorado: "Discover the legendary city of El Dorado with an expedition."
+
+ ACHIEVEMENT_there_and_back_again: "There and Back Again"
+ ACHIEVEMENT_DESC_there_and_back_again: "Be the first nation to complete the 'Circumnavigation of the Globe' expedition."
+
+ ACHIEVEMENT_the_last_crusade: "The Last Crusade"
+ ACHIEVEMENT_DESC_the_last_crusade: "As a Catholic country, lead a winning Crusade in Northern Africa or the Middle East."
+
+ ACHIEVEMENT_tinto_monta: "Tinto Monta"
+ ACHIEVEMENT_DESC_tinto_monta: "Starting either as Castile or Aragon, become the Senior Partner of the Iberian Union."
+
+ ACHIEVEMENT_live_forever: "Live Forever"
+ ACHIEVEMENT_DESC_live_forever: "Enact the 'Masters of the Sahara' decision."
+
+ ACHIEVEMENT_the_catalan_atlas: "The Catalan Atlas"
+ ACHIEVEMENT_DESC_the_catalan_atlas: "As Aragon, Mallorca, or Sicily, reunite directly, through subjects, or with Junior Personal Unions all the lands of the 'Aragonese Titular Holdings'."
+ the_catalan_atlas_owner_tt: "Owned by us, by one of our [subjects|e], by a [junior_partner|e] in a [personal_union|e] with us, or by a subject of such a [junior_partner|e]"
+
+ ACHIEVEMENT_family_matters: "Family Matters"
+ ACHIEVEMENT_DESC_family_matters: "Starting as Tunis, remove the 'Hafsid Familial Governor' reform and have no remaining 'Familial Governor' subject."
+
+ ACHIEVEMENT_endured_atlas: "Endured Atlas"
+ ACHIEVEMENT_DESC_endured_atlas: "Starting as Morocco, secure a strong homeland and either centralize your government or maintain strong support among your Tribesmen."
+ endured_atlas_owner_tt: "Owned by us or by one of our [subjects|e]"
+
+ ACHIEVEMENT_divide_the_land: "Divide the Land!"
+ ACHIEVEMENT_DESC_divide_the_land: "Build a Canal."
+
  ACHIEVEMENT_GROUP_very_easy_achievements: "Rất dễ"
  ACHIEVEMENT_GROUP_easy_achievements: "Dễ"
  ACHIEVEMENT_GROUP_medium_achievements: "Trung bình"
@@ -280,3 +338,15 @@
  has_emerged_victorious_during_rise_of_ottomans_situation_tt: "Chúng tôi đã giành chiến thắng trong [ShowSituationName('rise_of_the_ottomans')] [situation|e] với tư cách là Beylik mạnh nhất"
  had_timur_as_past_ruler_tt: "Một trong những [rulers|e] trước đây của chúng tôi là [GetCharacter('chg_timur_lame_borjigin').GetName]"
  hussites_won_hussite_wars_situation_tt: "[ShowReligionName('hussite')] đã chiến thắng trong [ShowSituationName('hussite_wars')] [situation|e]"
+ gilt_edged_tt: "We have never gone bankrupt"
+ if_you_cant_beat_em_join_em_win_tt: "We emerged victorious in the [ShowSituationName('guelphs_and_ghibellines')] [situation|e]"
+ if_you_cant_beat_em_join_em_switch_tt: "We switched sides at least once, spending at least one month in each faction"
+ league_of_legends_tt: "We led a League to victory in the [ShowSituationName('italian_wars')] [situation|e]"
+ uomo_universale_renaissance_tt: "We own the birthplace of the Renaissance"
+ crossing_the_pillars_battle_for_the_strait_tt: "We emerged victorious from the [ShowSituationName('battle_for_the_strait')] [situation|e]"
+ crossing_the_pillars_golden_century_tt: "We have emerged triumphant from the [ShowSituationName('golden_century')] [situation|e]"
+ the_road_to_el_dorado_tt: "We have discovered the legendary city of El Dorado with an [expedition|e]"
+ tinto_monta_iberian_union_active_tt: "The Iberian Union has been established"
+ tinto_monta_senior_partner_tt: "We are the Senior Partner of the Iberian Union"
+ the_last_crusade_tt: "We led a winning [crusade|e] in Northern Africa or the Middle East"
+ live_forever_tt: "We have enacted the $maghreb_masters_of_the_sahara.title$ [decision|e]"

@@ -144,7 +144,7 @@
  olives: "Ô liu"
  olives_desc: "Ô liu được thu hoạch từ cây cùng tên, được trồng quanh Biển Địa Trung Hải từ hàng ngàn năm nay. Chúng được đánh giá rất cao trong ẩm thực, đặc biệt là dầu ô liu được dùng để nấu và trộn một loạt các món ăn trong ẩm thực Địa Trung Hải."
  slaves_goods: "Nô lệ"
- slaves_goods_desc: "Nô lệ từng là một mặt hàng buôn bán kể từ thời Cổ đại, nhưng nhu cầu đã tăng mạnh vào cuối thế kỷ 16 khi Nô lệ mang đến một trong những nguồn lao động rẻ nhất cho các đồn điền châu Âu ở châu Mỹ.[goods_with_icon|e][ShowGoodsName('slaves_goods')][ShowPopTypeName('slaves')][markets_with_icon|e]@slaves!"
+ slaves_goods_desc: "Nô lệ từng là một mặt hàng buôn bán kể từ thời Cổ đại, nhưng nhu cầu đã tăng mạnh vào cuối thế kỷ 16 khi Nô lệ mang đến một trong những nguồn lao động rẻ nhất cho các đồn điền châu Âu ở châu Mỹ."
  tropical_wood: "Gỗ nhiệt đới"
  saltpeter: "Diêm tiêu"
  saltpeter_desc: "Diêm tiêu đã được biết đến từ thời cổ đại, và công dụng của nó rất đa dạng như làm phân bón hoặc làm muối cho chế biến thịt. Tuy nhiên, chính việc phát minh ra thuốc súng và súng cầm tay trong thời Trung Cổ mới thực sự nâng tầm quan trọng của nó, vì nó là một trong những thành phần chính của chúng, cùng với than củi và lưu huỳnh. Được khai thác with số lượng lớn trên khắp thế giới, kim loại này sẽ tiếp tục có được một danh tiếng khét tiếng."
@@ -176,9 +176,18 @@
  pottery_desc: "Một trong những dấu hiệu lâu đời nhất của xã hội loài người, khả năng biến đất sét thành các đồ vật khác nhau là một trong những yếu tố then chốt trong sự phát triển của nhân loại. Từ những bình hoa bằng đất nung thô sơ của thời tiền sử, đến các hình thức phức tạp hơn, đồ gốm hiện diện ở bất kỳ nền văn hóa nào."
  furniture: "Đồ nội thất"
  furniture_desc: "Đồ nội thất cung cấp nhu cầu của con người để có nhiều hơn chỉ là một mái nhà che thân. Từ những chiếc giường và bàn đơn giản nhất đến những thứ tinh xảo hơn, từ gỗ trơn hoặc thậm chí là đá cho đến những vật liệu đắt tiền hơn, đồ nội thất sẽ phục vụ mọi mục đích và phù hợp với mọi sở thích cũng như ngân sách."
-
-
+ camels: "Camels"
+ camels_desc: "Hardy and enduring, the camel is the lifeblood of the desert. Caravans of these beasts carry salt, gold, and cloth across the trackless sands of Africa and Asia, sustaining trade where no other animal could survive the journey. Their milk, hair, and hide provision the nomads who herd them, and in war riders mounted on camels strike swiftly before vanishing back into the dunes."
+ 
  # Goods Demand Names
+ camel_cavalry_early_construction: "Camel Cavalry Construction"
+ camel_cavalry_early_maintenance: "Camel Cavalry Maintenance"
+ camel_cavalry_late_construction: "Camel Cavalry Construction"
+ camel_cavalry_late_maintenance: "Camel Cavalry Maintenance"
+ camel_heavy_cavalry_early_construction: "Heavy Camel Cavalry Construction"
+ camel_heavy_cavalry_early_maintenance: "Heavy Camel Cavalry Maintenance"
+ camel_heavy_cavalry_late_construction: "Heavy Camel Cavalry Construction"
+ camel_heavy_cavalry_late_maintenance: "Heavy Camel Cavalry Maintenance"
  elephant_auxiliary_construction: "Xây dựng Doanh trại Phụ trợ Voi"
  elephant_cavalry_construction: "Xây dựng Kỵ binh Voi"
  elephant_infantry_construction: "Xây dựng Bộ binh Voi"
@@ -197,70 +206,99 @@
  clan_retainers_construction: "Xây dựng Thuộc hạ Thị tộc"
  clan_retainer_cavalry_maintenance: "Bảo dưỡng Kỵ binh Thuộc hạ Thị tộc"
  clan_retainer_cavalry_construction: "Xây dựng Kỵ binh Thuộc hạ Thị tộc"
-
+ 
  canoe_construction: "Chế tạo thuyền độc mộc"
  canoe_maintenance: "Bảo dưỡng thuyền độc mộc"
-
+ canoe_repair: "Canoe Repair"
+ 
  fishing_boat_construction: "Xây dựng Thuyền đánh cá"
  fishing_boat_maintenance: "Bảo dưỡng Thuyền đánh cá"
+ fishing_boat_repair: "Fishing Boat Repair"
 
  galley_0_construction: "Xây dựng Thuyền ga-lê nhẹ [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
  galley_0_maintenance: "Bảo dưỡng Thuyền ga-lê nhẹ [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
+ galley_0_repair: "[ShowShortAgeNameWithNoTooltip('age_1_traditions')] Light Galley Repair"
  galley_1_construction: "Xây dựng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
  galley_1_maintenance: "Bảo dưỡng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
+ galley_1_repair: "[ShowShortAgeNameWithNoTooltip('age_1_traditions')] Galley Repair"
  galley_2_construction: "Xây dựng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
  galley_2_maintenance: "Bảo dưỡng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
+ galley_2_repair: "[ShowShortAgeNameWithNoTooltip('age_2_renaissance')] Galley Repair"
  galley_3_construction: "Xây dựng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
  galley_3_maintenance: "Bảo dưỡng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
+ galley_3_repair: "[ShowShortAgeNameWithNoTooltip('age_3_discovery')] Galley Repair"
  galley_4_construction: "Xây dựng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
  galley_4_maintenance: "Bảo dưỡng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
+ galley_4_repair: "[ShowShortAgeNameWithNoTooltip('age_4_reformation')] Galley Repair"
  galley_5_construction: "Xây dựng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
  galley_5_maintenance: "Bảo dưỡng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
+ galley_5_repair: "[ShowShortAgeNameWithNoTooltip('age_5_absolutism')] Galley Repair"
  galley_6_construction: "Xây dựng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
  galley_6_maintenance: "Bảo dưỡng Thuyền ga-lê [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
+ galley_6_repair: "[ShowShortAgeNameWithNoTooltip('age_6_revolutions')] Galley Repair"
 
  heavy_ship_1_construction: "Xây dựng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
  heavy_ship_1_maintenance: "Bảo dưỡng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
+ heavy_ship_1_repair: "[ShowShortAgeNameWithNoTooltip('age_1_traditions')] Heavy Ship Repair"
  heavy_ship_2_construction: "Xây dựng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
  heavy_ship_2_maintenance: "Bảo dưỡng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
+ heavy_ship_2_repair: "[ShowShortAgeNameWithNoTooltip('age_2_renaissance')] Heavy Ship Repair"
  heavy_ship_3_construction: "Xây dựng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
  heavy_ship_3_maintenance: "Bảo dưỡng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
+ heavy_ship_3_repair: "[ShowShortAgeNameWithNoTooltip('age_3_discovery')] Heavy Ship Repair"
  heavy_ship_4_construction: "Xây dựng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
  heavy_ship_4_maintenance: "Bảo dưỡng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
+ heavy_ship_4_repair: "[ShowShortAgeNameWithNoTooltip('age_4_reformation')] Heavy Ship Repair"
  heavy_ship_5_construction: "Xây dựng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
  heavy_ship_5_maintenance: "Bảo dưỡng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
+ heavy_ship_5_repair: "[ShowShortAgeNameWithNoTooltip('age_5_absolutism')] Heavy Ship Repair"
  heavy_ship_6_construction: "Xây dựng Tàu hạng nặng [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
  heavy_ship_6_maintenance: "Bảo dưỡng Tàu hạng nặng[ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
+ heavy_ship_6_repair: "[ShowShortAgeNameWithNoTooltip('age_6_revolutions')] Heavy Ship Repair"
  ship_of_the_line_construction: "Xây dựng $n_ship_of_the_line$"
  ship_of_the_line_maintenance: "Bảo dưỡng $n_ship_of_the_line$"
+ ship_of_the_line_repair: "$n_ship_of_the_line$ Repair"
  cakradonya_construction: "Xây dựng $n_cakradonya$"
  cakradonya_maintenance: "Bảo dưỡng $n_cakradonya$"
+ cakradonya_repair: "$n_cakradonya$ Repair"
 
  light_ship_1_construction: "Xây dựng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
  light_ship_1_maintenance: "Bảo dưỡng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
+ light_ship_1_repair: "[ShowShortAgeNameWithNoTooltip('age_1_traditions')] Light Ship Repair"
  light_ship_2_construction: "Xây dựng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
  light_ship_2_maintenance: "Bảo dưỡng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
+ light_ship_2_repair: "[ShowShortAgeNameWithNoTooltip('age_2_renaissance')] Light Ship Repair"
  light_ship_3_construction: "Xây dựng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
  light_ship_3_maintenance: "Bảo dưỡng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
+ light_ship_3_repair: "[ShowShortAgeNameWithNoTooltip('age_3_discovery')] Light Ship Repair"
  light_ship_4_construction: "Xây dựng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
  light_ship_4_maintenance: "Bảo dưỡng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
+ light_ship_4_repair: "[ShowShortAgeNameWithNoTooltip('age_4_reformation')] Light Ship Repair"
  light_ship_5_construction: "Xây dựng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
  light_ship_5_maintenance: "Bảo dưỡng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
+ light_ship_5_repair: "[ShowShortAgeNameWithNoTooltip('age_5_absolutism')] Light Ship Repair"
  light_ship_6_construction: "Xây dựng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
  light_ship_6_maintenance: "Bảo dưỡng Tàu hạng nhẹ [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
+ light_ship_6_repair: "[ShowShortAgeNameWithNoTooltip('age_6_revolutions')] Light Ship Repair"
 
  transport_1_construction: "Xây dựng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
  transport_1_maintenance: "Bảo dưỡng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_1_traditions')]"
+ transport_1_repair: "[ShowShortAgeNameWithNoTooltip('age_1_traditions')] Transport Repair"
  transport_2_construction: "Xây dựng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
  transport_2_maintenance: "Bảo dưỡng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_2_renaissance')]"
+ transport_2_repair: "[ShowShortAgeNameWithNoTooltip('age_2_renaissance')] Transport Repair"
  transport_3_construction: "Xây dựng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
  transport_3_maintenance: "Bảo dưỡng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_3_discovery')]"
+ transport_3_repair: "[ShowShortAgeNameWithNoTooltip('age_3_discovery')] Transport Repair"
  transport_4_construction: "Xây dựng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
  transport_4_maintenance: "Bảo dưỡng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_4_reformation')]"
+ transport_4_repair: "[ShowShortAgeNameWithNoTooltip('age_4_reformation')] Transport Repair"
  transport_5_construction: "Xây dựng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
  transport_5_maintenance: "Bảo dưỡng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_5_absolutism')]"
+ transport_5_repair: "[ShowShortAgeNameWithNoTooltip('age_5_absolutism')] Transport Repair"
  transport_6_construction: "Xây dựng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
  transport_6_maintenance: "Bảo dưỡng Tàu vận tải [ShowShortAgeNameWithNoTooltip('age_6_revolutions')]"
+ transport_6_repair: "[ShowShortAgeNameWithNoTooltip('age_6_revolutions')] Transport Repair"
 
  heavy_infantry_construction: "Xây dựng Bộ binh Hạng nặng"
  early_heavy_infantry_construction: "Xây dựng Bộ binh Hạng nặng Sơ kỳ"
@@ -285,6 +323,7 @@
  artillery_construction: "Xây dựng Pháo binh"
  auxuliary_maintenance: "Bảo dưỡng Quân phụ trợ"
  auxuliary_construction: "Xây dựng Quân phụ trợ"
+ tornadizos_maintenance: "$a_tornadizos$ Maintenance"
  upgrade_rgo_demand_mining: "Đang mở rộng Mỏ khai thác"
  upgrade_rgo_demand_farming: "Đang mở rộng Trang trại"
  upgrade_rgo_demand_hunting: "Đang mở rộng Khu săn bắn"
@@ -304,6 +343,7 @@
  build_megalopolis_demand: "Xây dựng Siêu đô thị"
  embrace_institution: "Tiếp nhận Thể chế"
  ship_maintenance: "Bảo dưỡng Tàu"
+ ship_repair: "Ship Repair"
  ship_construction: "Xây dựng Tàu"
  regiment_maintenance: "Bảo dưỡng Trung đoàn"
  regiment_construction: "Xây dựng Trung đoàn"
@@ -314,7 +354,7 @@
  steppe_auxiliary_construction: "Đang chiêu mộ $a_a_urughs$"
  steppe_horse_archers_maintenance: "Bảo dưỡng $a_steppe_horse_archers$"
  steppe_horse_auxiliary_maintenance: "Bảo dưỡng $a_a_urughs$"
-
+ 
  #
  # Event specific demands
  silver_fancy: "Lòng tham Bạc"
@@ -372,26 +412,28 @@
  naval_supplies_guild_maintenance: "Bang hội Vật tư Hải quân"
  naval_supplies_manufactory_maintenance: "Công xưởng Vật tư Hải quân"
  printing_manufactory_maintenance: "Công xưởng In ấn"
+ printing_manufactory_leather_maintenance: "Leather-Bound Manufactories"
  printing_mill_maintenance: "Xưởng In ấn"
+ printing_mill_leather_maintenance: "Leather-Bound Mills"
  paper_workshop_fiber_pulp_maintenance: "Giấy Bột Sợi"
  paper_workshop_cloth_maintenance: "Giấy Vải"
  paper_manufactory_maintenance: "Công xưởng Giấy"
  paper_mill_maintenance: "Xưởng làm Giấy"
  paper_wood_pulp_maintenance: "Giấy Bột Gỗ"
  qalat_al_mashwar_maintenance: "Bảo dưỡng $qalat_al_mashwar$"
-
-
+ 
+ 
  early_council_hall_maintenance: "Tòa thị chính Sơ kỳ"
  council_hall_maintenance: "Tòa thị chính"
  modern_council_hall_maintenance: "Tòa thị chính Hiện đại"
-
-
+ 
+ 
  bog_iron_maintenance: "Lò nung Sắt đầm lầy"
-
+ 
  dyes_workshop_maintenance: "Phân xưởng Thuốc nhuộm"
  dyesworks_maintenance: "Xưởng Thuốc nhuộm"
  dyesmill_maintenance: "Xưởng nghiền Thuốc nhuộm"
-
+ 
  shoen_quarries_maintenance: "Mỏ đá $shoen$"
  shoen_lumbermills_maintenance: "Xưởng cưa $shoen$"
  shoen_fiber_crops_farm_maintenance: "Cây lấy sợi $shoen$"
@@ -400,10 +442,10 @@
  tamagahane_blacksmith: "Thợ rèn thép Tamahagane"
  tamagahane_bladesmith: "Thợ rèn kiếm Tamahagane"
  japanese_clan_building_construction: "Công trình Gia tộc Nhật Bản"
-
+ 
  guns_workshop_slot_0: "$gun_smith_slot_0$"
  guns_workshop_slot_1: "$gun_smith_slot_1$"
-
+ 
  gun_smith_slot_0: "Phương pháp Nòng"
  guns_guild_lumber_maintenance: "Nòng Gỗ"
  guns_guild_bronze_maintenance: "Nòng Đồng Đúc"
@@ -413,11 +455,11 @@
  guns_guild_ammunition_stone_maintenance: "Đạn Đá"
  guns_guild_ammunition_lead_maintenance: "Đạn Chì"
  guns_guild_ammunition_iron_maintenance: "Đạn Sắt"
-
+ 
  cannon_maker_slot_0: "$gun_smith_slot_0$"
  cannon_maker_slot_1: "$gun_smith_slot_1$"
-
-
+ 
+ 
  cannon_workshop_bronze_maintenance: "$guns_guild_bronze_maintenance$"
  cannon_workshop_iron_maintenance: "$guns_guild_iron_maintenance$"
  cannon_workshop_ammunition_stone_maintenance: "$guns_guild_ammunition_stone_maintenance$"
@@ -426,13 +468,13 @@
  weapon_workshop_maintenance: "Phân xưởng Vũ khí"
  cannon_workshop_slot_0: "$gun_smith_slot_0$"
  cannon_workshop_slot_1: "$gun_smith_slot_1$"
-
+ 
  naval_supplies_workshop_maintenance: "Phân xưởng Vật tư Hải quân"
  naval_supplies_mill_maintenance: "Xưởng nghiền Vật tư Hải quân"
  saltpeter_workshop_demands: "Phân xưởng Diêm tiêu"
  putrefaction_mill_demands: "Xưởng Phân hủy"
-
-
+ 
+ 
  cotton_cloth_workshop_maintenance: "Phân xưởng Vải Bông"
  wool_cloth_workshop_maintenance: "Phân xưởng Vải Len"
  fiber_crops_cloth_workshop_maintenance: "Phân xưởng Vải Lanh"
@@ -442,10 +484,10 @@
  spanish_cloth_workshop_maintenance: "Len Merino"
  base_fine_cloth_workshop_maintenance: "$base_fine_cloth_guild_maintenance$"
  alum_fine_cloth_workshop_maintenance: "$alum_fine_cloth_guild_maintenance$"
-
-
-
-
+ 
+ 
+ 
+ 
  firearms_guild_steel_maintenance: "Bang hội Súng cầm tay"
  cannon_maker_lumber_maintenance: "$guns_guild_lumber_maintenance$"
  cannon_maker_bronze_maintenance: "$guns_guild_bronze_maintenance$"
@@ -454,42 +496,39 @@
  cannon_maker_ammunition_stone_maintenance: "$guns_guild_ammunition_stone_maintenance$"
  cannon_maker_ammunition_lead_maintenance: "$guns_guild_ammunition_lead_maintenance$"
  cannon_maker_ammunition_iron_maintenance: "$guns_guild_ammunition_iron_maintenance$"
-
+ 
  metalwork_workshop_maintenance: "Phân xưởng Kim khí"
  iron_mill_maintenance: "Xưởng Sắt"
  steel_tools: "Công cụ Thép"
-
+ 
  cannon_foundry_maintenance: "Xưởng Đúc Đại bác"
  firearms_manufactory_maintenance: "Công xưởng Súng cầm tay"
-
+ 
  stone_bricks: "Gạch Đá"
  stone_bricks_desc: "Đá đang là một vật liệu rất bền bỉ được săn lùng để xây dựng các tòa nhà, đặc biệt là những công trình kiến trúc dự kiến sẽ tồn tại trong thời gian dài. Tuy nhiên, bản thân đá không dễ xử lý để xây dựng khi vừa lấy lên từ mặt đất, vì vậy việc định hình nó thành các khối đều đặn cho phép sử dụng tiện lợi và dễ dàng hơn."
  clay_bricks: "Gạch Đất sét"
  clay_bricks_desc: "Đất sét là một vật liệu rất dễ xử lý và làm việc cùng. Việc tạo hình nó thành các khối có kích thước đều đặn và nung chúng để chống thấm nước sẽ tạo ra một vật liệu xây dựng dễ kiếm, sản xuất nhanh và có thể sử dụng cho hầu hết mọi loại công trình."
-
-
+ 
+ 
  furniture_workshop_maintenance: "Phân xưởng Nội thất"
  metal_glass_workshop_maintenance: "Phân xưởng Thủy tinh"
  glassmill_maintenance: "Xưởng Thủy tinh"
-
+ 
  fine_cloth_workshop_slot_0: "Phân xưởng Vải xịn"
  fine_cloth_workshop_slot_1: "Phân xưởng Vải xịn"
-
-
-
-
+ 
  pottery_w_maintenance: "Phân xưởng Gốm"
  pottery_maintenance: "Xưởng Gốm"
  pottery_manufactory_maintenance: "Công xưởng Gốm"
  pottery_mill_maintenance: "Xưởng làm Gốm"
  rural_pottery_maker: "Thợ Gốm Làng"
-
+ 
  furniture_maintenance: "Thợ mộc"
  furniture_manufactory_maintenance: "Công xưởng Nội thất"
  furniture_mill_maintenance: "Xưởng sản xuất Nội thất"
-
+ 
  tribes_of_galway_maintenance: "$tribes_of_galway$"
-
+ 
  great_madrasa_maintenance: "$great_madrasa$"
  imperial_halic_shipyards_maintenance: "$imperial_halic_shipyards$"
  globe_theater_maintenance: "$globe_theater$"
@@ -505,22 +544,22 @@
  royal_society_maintenance: "$royal_society$"
  royal_atarazanas_seville_maintenance: "$royal_atarazanas_seville$"
  bey_fortress_maintenance: "$bey_fortress$"
-
+ 
  brethren_marsh_maintenance: "$brethren_marsh$"
-
-
-
-
-
-
-
-
-
-
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  bronze_tools_guild_maintenance: "Thợ làm Công cụ Đồng thau"
  stone_tools_guild_maintenance: "Thợ làm Công cụ Đá"
  copper_tools_guild_maintenance: "Thợ làm Công cụ Đồng"
- # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+ # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # 
  cloth_manufactory_slot_0: "Phương pháp $wool_cloth_manufactory_maintenance$"
  wool_cloth_manufactory_maintenance: "Thợ làm Vải Len"
  cloth_manufactory_slot_1: "Phương pháp $cotton_cloth_manufactory_maintenance$"
@@ -533,10 +572,12 @@
  rice_liquor_guild_maintenance: "Chưng cất Gạo"
  paper_workshop_maintenance: "Phân xưởng Giấy"
  scriptorium_maintenance: "Bảo dưỡng Scriptorium"
+ scriptorium_leather_maintenance: "Leather-Bound Manuscripts"
  jewelry_guild_maintenance: "Bang hội Thợ kim hoàn"
  leather_guild_maintenance: "Bang hội Thợ da"
  metalwork_guild_maintenance: "Thợ rèn"
  printing_press_maintenance: "Thợ in"
+ printing_press_leather_maintenance: "Leather-Bound Printers"
  guild_construction: "Xây dựng Bang hội"
  workshop_construction: "Xây dựng Phân xưởng"
  manufactory_construction: "Xây dựng Công xưởng"
@@ -548,6 +589,7 @@
  caravanserai_building_construction: "Xây dựng Caravanserai"
  funduq_building_construction: "Xây dựng Funduq"
  caravan_stop_building_construction: "Xây dựng Trạm dừng Caravan"
+ maghreb_palm_irrigation_building_construction: "Constructing Palm Irrigation Network"
  marketplace_maintenance: "Khu chợ"
  grand_marketplace_maintenance: "Khu chợ Lớn"
  commerce_center_maintenance: "Trung tâm Thương mại"
@@ -583,7 +625,24 @@
  korean_gunnery_construction: "Xây dựng Trận địa pháo Hàn Quốc"
  korean_gunnery_maintenance: "Trận địa pháo Hàn Quốc"
  jurchen_barracks_maintenance: "$jurchen_barracks$"
+ sergeantry_maintenance: "$sergeantry$"
+ city_guard_maintenance: "$city_guard$"
+ temple_militia_maintenance: "$temple_militia$"
+ thema_headquarters_maintenance: "$thema_headquarters$"
+ warrior_temple_maintenance: "$warrior_temple$"
+ warrior_lodge_maintenance: "$warrior_lodge$"
+ sofa_barracks_maintenance: "$sofa_barracks$"
+ kalari_maintenance: "$kalari$"
+ kurmina_headquarter_maintenance: "$kurmina_headquarter$"
+ hre_imperial_armory_own_maintenance: "$hre_imperial_armory_own$"
+ hre_imperial_armory_foreign_maintenance: "$hre_imperial_armory_foreign$"
+ korean_barracks_maintenance: "$korean_barracks$"
+ provincial_garrison_maintenance: "$provincial_garrison$"
+ telpochcalli_maintenance: "$telpochcalli$"
+ segovia_artillery_academy_maintenance: "$segovia_artillery_academy$"
+ trade_company_governance_maintenance: "$trade_company_governance$"
  granary_maintenance: "Kho thóc Lúa mì"
+ village_granary_maintenance: "Village Granary"
  qullqa_maintenance: "Kho thóc Qullqa"
  char_coal_maintenance: "Tạo Than củi"
  improved_char_coal_maintenance: "$char_coal_maintenance$"
@@ -668,7 +727,7 @@
  leather_wildgame_workshop_maintenance: "Phân xưởng Thuộc da"
  tannery_mill_maintenance: "Xưởng Thuộc da"
  leather_mill_maintenance: "Nhà máy Đồ da"
-
+ 
  potato_liquor_guild_maintenance: "Chưng cất Khoai tây"
  potato_distillery_maintenance: "Chưng cất Khoai tây"
  pounamou_carver_maintenance: "Thợ chạm khắc Pounamu"
@@ -715,10 +774,10 @@
  kontor_maintenance: "Trạm Giao dịch Hanseatic"
  fondaco_construction: "Xây dựng Fondaco"
  fondaco_maintenance: "Fondaco"
- wheat_brewery_maintenance: "Nhà máy ủ Bia Lúa mì"
- bavarian_brewery_maintenance: "Nhà máy ủ Bia Bayern"
- millet_brewery_maintenance: "Nhà máy ủ Bia Ngũ cốc"
- brewery_manufactory_maintenance: "Công xưởng Bia"
+ wheat_brewery_maintenance: "Nhà máy ủ Bia Lúa mì" 
+ bavarian_brewery_maintenance: "Nhà máy ủ Bia Bayern" 
+ millet_brewery_maintenance: "Nhà máy ủ Bia Ngũ cốc" 
+ brewery_manufactory_maintenance: "Công xưởng Bia" 
  pirate_haven_maintenance: "Nơi trú ẩn của Cướp biển"
  order_stronghold_maintenance: "Thành trì của Dòng tu"
  order_stronghold_construction: "Xây dựng Thành trì Dòng tu"
@@ -732,10 +791,12 @@
  bank_construction: "Xây dựng Ngân hàng"
  bank_maintenance: "Nhu cầu của Ngân hàng"
  wissel_bank_maintenance: "Ngân hàng Wisselbank"
+ riksbank_maintenance: "Riksbank"
  minting_office_construction: "Xây dựng Văn phòng Đúc tiền"
  basic_construction_needs: "Xây dựng Cơ bản"
  cathedral_construction: "Xây dựng Nhà thờ lớn"
  granary_construction: "Xây dựng Kho thóc"
+ village_granary_construction: "Constructing Village Granaries"
  qullqa_construction: "Xây dựng Kho Qullqa"
  sand_pit_construction: "Xây dựng Bãi cát"
  clay_pit_construction: "Xây dựng Bãi đất sét"
@@ -753,6 +814,7 @@
  farm_constructions: "Xây dựng Trang trại"
  caravanserai_maintenance: "Caravanserai"
  caravan_stop_maintenance: "Trạm dừng Caravan"
+ maghreb_palm_irrigation_maintenance: "Palm Irrigation Network Maintenance"
  road_maintenance: "Bảo trì Đường sá"
  colonial_charter_maintenance: "Bảo trì Đặc hứa thư Thuộc địa"
  slave_rgo_demands: "Nô lệ cần cho [rgo|e]"
@@ -793,7 +855,7 @@
  bridge_construction: "Xây dựng Cây cầu"
  bridge_maintenance: "Cây cầu"
  pound_lock_canal_infrastructure_construction: "Xây dựng Kênh đào âu tàu"
- art_school_construction: "Xây dựng Trường Nghệ thuật"
+ art_school_construction: "Xây dựng Trường Nghệ thuật" 
  art_school_maintenance: "Trường Nghệ thuật"
  arts_academy_maintenance: "Học viện Nghệ thuật"
  polders_construction: "Xây dựng Đê lấn biển"
@@ -829,16 +891,17 @@
  alum_fine_cloth_manufactory_maintenance: "Thuốc nhuộm có Phèn"
  bailiff_input: "Quan chấp hành"
  arctic_fishing_village_maintenance: "Làng chài Bắc Cực"
+ coastal_boatyard: "Coastal Boatyards"
  market_village_slot_1: "Sản xuất"
  rural_blacksmith: "Thợ rèn Nông thôn"
  rural_glassmaker: "Thủy tinh Nông thôn"
  rural_weaponmaker: "Thợ làm vũ khí Nông thôn"
  rural_jewelry_carver: "Thợ kim hoàn Nông thôn"
  local_newspaper_needs: "Báo chí"
- maize_granary_maintenance: "Kho thóc Ngô"
- rice_granary_maintenance: "Kho thóc Gạo"
+ maize_granary_maintenance: "Kho thóc Ngô" 
+ rice_granary_maintenance: "Kho thóc Gạo" 
  potato_granary_maintenance: "Kho thóc Khoai tây"
- millet_granary_maintenance: "Kho thóc Ngũ cốc cứng"
+ millet_granary_maintenance: "Kho thóc Ngũ cốc cứng" 
  order_commandery_maintenance: "Bảo dưỡng Bộ tư lệnh Dòng tu"
  order_commandery_construction: "Xây dựng Bộ tư lệnh Dòng tu"
  order_stronghold_slot_0: "Ô Phương pháp Sản xuất Thành trì Dòng tu"
@@ -864,22 +927,22 @@
  dual_nature_maintenance: "$dual_nature$ $monastery$"
  separate_nature_maintenance: "$separate_nature$ $monastery$"
  sevilla_bullfighting_school_maintenance: "$sevilla_bullfighting_school$"
-
+ 
  natural_medicine_apotechary: "Dược phẩm Tự nhiên"
  ancient_medicine_apotechary: "Dược phẩm Cổ đại"
-
+ 
  fortress_granary_maintenance: "Kho thóc Pháo đài"
  fortress_millet_granary_maintenance: "Kho thóc Ngũ cốc cứng Pháo đài"
  fortress_rice_granary_maintenance: "Kho thóc Gạo Pháo đài"
  fortress_maize_granary_maintenance: "Kho thóc Ngô Pháo đài"
  fortress_qullqa_maintenance: "Kho thóc Qullqa Pháo đài"
-
+ 
  firearms_factory_maintenance: "Nhà máy Súng cầm tay"
  bund_maintenance: "Đê chắn nước"
  great_zimbabwe_maintenance: "Cấu trúc của Đại Zimbabwe"
  khmer_baray_construction: "Xây dựng $khmer_baray$"
  khmer_baray_maintenance: "$KHM_ADJ$ Hồ chứa nước Baray"
-
+ 
  embassy_requirements: "Yêu cầu Đại sứ quán"
  pirate_stronghold_maintenance: "Bảo dưỡng $pirate_stronghold$"
  black_market_maintenance: "Bảo dưỡng $black_market$"
@@ -889,14 +952,16 @@
  trans_saharan_trade_outposts_maintenance: "Tiền đồn Thương mại xuyên Sahara"
  ori_portuguese_quarters_maintenance: "Khu phố Bồ Đào Nha"
  feitoria_maintenance: "Thương điếm Feitoria"
+ trading_post_maintenance: "Trading Post"
  por_feitoria_building_construction: "Xây dựng $por_feitoria$"
+ por_trading_post_construction: "$por_trading_post$ Construction"
  ruined_great_wall_of_china_construction: "Xây dựng $ruined_great_wall_of_china$"
  ruined_great_wall_of_china_maintenance: "Bảo dưỡng $ruined_great_wall_of_china$"
  repaired_great_wall_of_china_construction: "Xây dựng $repaired_great_wall_of_china$"
  repaired_great_wall_of_china_maintenance: "Bảo dưỡng $repaired_great_wall_of_china$"
  zhixian_construction: "Xây dựng $zhixian$"
  zhixian_maintenance: "Bảo dưỡng $zhixian$"
-
+ 
  salt_collector_maintenance: "Người thu hoạch muối"
  windmill_maintenance: "Cối xay gió"
  sawmill_maintenance: "Xưởng cưa"
@@ -905,8 +970,8 @@
  hippodrome_construction: "Xây dựng $hippodrome$"
  merchant_guild_chapel_construction: "Xây dựng $merchant_guild_chapel$"
 
-
- seljuk_mint_maintenance: "Bảo dưỡng $seljuk_mint$"
+  
+ seljuk_mint_maintenance: "Bảo dưỡng $seljuk_mint$" 
  #
  # Pop Demands
  pop_needs: "Nhu cầu Dân số"
@@ -920,7 +985,7 @@
  tribesmen_demand: "Nhu cầu của [ShowPopTypeName('tribesmen')]"
  soldiers_demand: "Nhu cầu của [ShowPopTypeName('soldiers')]"
  laborers_demand: "Nhu cầu của [ShowPopTypeName('laborers')]"
-
+ 
 
  POP_DEMAND_BURGHERS: "[ShowPopTypeName('burghers')] [pop_type|e]"
  POP_DEMAND_CLERGY: "[ShowPopTypeName('clergy')] [pop_type|e]"
@@ -980,27 +1045,31 @@
  POP_DEMAND_CLIMATE_MAX_WINTER_LEVEL_NORMAL: "[winter|e] Bình thường"
  POP_DEMAND_CLIMATE_MAX_WINTER_LEVEL_SEVERE: "[winter|e] Khắc nghiệt"
  POP_DEMAND_TOPOGRAPHY_MOUNTAINS: "Sinh sống vùng Đồi núi"
-
+ 
  rural_wool_clothmaker: "Thợ làm Vải Len"
  rural_cotton_clothmaker: "Thợ làm Vải Bông"
  rural_fiber_clothmaker: "Thợ làm Vải Sợi"
-
-
+ 
+ 
  expensive_capital_administration_maintenance: "Tòa nhà Hành chính Đắt tiền"
  endrun_academy_maintenance: "$enderun_academy$"
  moscow_artillery_yard_maintenance: "$moscow_artillery_yard$"
  hippodrome_maintenance: "$hippodrome$"
-
+ 
  capital_administration_maintenance: "Tòa nhà Hành chính"
  royal_court_maintenance: "Hoàng cung"
  chancery_maintenance: "Tòa án Đại Pháp quan"
  republican_assembly_maintenance: "Hội đồng Cộng hòa"
+ sacred_council_maintenance: "Sacred Council"
+ khan_ordu_maintenance: "Khan's Ordu"
+ chieftain_hall_maintenance: "Chieftain's Hall"
+ patrician_hall_maintenance: "Patrician Hall"
 
  admiralty_construction: "Xây dựng Bộ Hải quân"
  minting_maintenance: "Đúc tiền"
  important_building_construction: "Xây dựng Công trình Quan trọng"
  war_college_requirements: "Trường Cao đẳng Chiến tranh"
-
+ 
  royal_garden_maintenance: "Khu vườn Hoàng gia"
  armory_maintenance: "Kho vũ khí"
  training_fields_maintenance: "Sân huấn luyện"
@@ -1015,9 +1084,9 @@
  protected_harbor_maintenance: "Cảng được Bảo vệ"
  cathedral_maintenance: "Nhà thờ lớn"
  wharf_maintenance: "Cầu tàu"
-
+ 
  rural_millet_brewery: "Xưởng ủ bia Chợ Nông thôn"
-
+ 
  hab_reformed_monastery_maintenance_desc: "Hội đồng Tu viện sẽ quản lý Tu viện, đảm bảo sự tồn tại của tu viện trong bối cảnh đầy biến động của cuộc Cải cách."
  jesuit_college_maintenance_desc: "Các trường đại học Dòng Tên sẽ đóng vai trò là cơ sở giáo dục dành cho hàng giáo sĩ Công giáo của chúng ta."
  janissary_barracks_maintenance_desc: "$janissary_barracks$ cần các vật tư quân sự để huấn luyện và đào tạo các chiến binh $janissary$ tương lai của họ."
@@ -1042,6 +1111,7 @@
  admiralty_requirements: "$admiralty$"
  tax_assessor_requirements: "$tax_assessor$"
  supreme_court_requirements: "$supreme_court$"
+ burgtor_maintenance: "Burgtors"
  bajang_ratu_maintenance: "Bajang Ratu"
  bubu_building_maintenance: "Bubu"
  eghabho_nore_mansion_construction: "$eghabho_nore_mansion$ Xây dựng"
@@ -1080,3 +1150,6 @@
  merchant_guild_chapel_requirements: "Nhà thờ của Hiệp hội Thương gia"
  viceroyalty_maintenance: "$viceroyalty$ Bảo trì"
  lieutenancy_maintenance: "$lieutenancy$ Bảo trì"
+ lutheran_preachers_building: "$lutheran_preachers$"
+ calvinist_preachers_building: "$calvinist_preachers$"
+ porto_pisano_maintenance: "$porto_pisano$"

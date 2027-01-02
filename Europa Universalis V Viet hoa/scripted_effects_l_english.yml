@@ -305,7 +305,7 @@
 
  SET_INDIVIDUAL_INTEGRATION_LEVEL_EFFECT: "Đặt [union_integration_level_member|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] thành $VALUE|0Y$"
  NEG_SET_INDIVIDUAL_INTEGRATION_LEVEL_EFFECT: "Đặt [union_integration_level_member|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] thành #Y 0#!"
- WE_SET_INDIVIDUAL_INTEGRATION_LEVEL_EFFECT: "Chúng tôi đặt [union_integration_level_member|e] của mình trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] thành $VALUE|0Y$"
+ WE_INTEGRATION_LEVEL_SET_INDIVIDUAL_EFFECT: "We set our [union_integration_level_member|e] in [TARGET_INTERNATIONAL_ORGANIZATION.GetName] to $VALUE|0Y$"
  WE_NEG_SET_INDIVIDUAL_INTEGRATION_LEVEL_EFFECT: "Chúng tôi đặt [union_integration_level_member|e] trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] thành #Y 0#!"
  THIRD_SET_INDIVIDUAL_INTEGRATION_LEVEL_EFFECT: "[COUNTRY.GetName] đặt [union_integration_level_member|e] của họ trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] thành $VALUE|0Y$"
  THIRD_NEG_SET_INDIVIDUAL_INTEGRATION_LEVEL_EFFECT: "[COUNTRY.GetName] đặt [union_integration_level_member|e] của chúng trong [TARGET_INTERNATIONAL_ORGANIZATION.GetName] thành #Y 0#!"
@@ -962,6 +962,20 @@
  SET_SITUATION_END_FLAG_EFFECT: "Kết thúc [SITUATION.GetName] [situation|e]"
  PAST_SET_SITUATION_END_FLAG_EFFECT: "Đã kết thúc [SITUATION.GetName] [situation|e]"
 
+ #Italian Wars
+ iw_increase_tension_effect_tt: "[GetSituationByKey('italian_wars').GetName] gains $VALUE|+$ [situation_tension|e]"
+ iw_decrease_tension_effect_tt: "[GetSituationByKey('italian_wars').GetName] loses $VALUE|-$ [situation_tension|e]"
+ iw_reset_tension_effect_tt: "[GetSituationByKey('italian_wars').GetName] [situation_tension|e] is reset to #Y 0#!"
+
+ #Battle for the Strait — influence_over_granada signed axis
+ change_influence_over_granada_effect_tt: "$influence_over_granada$ shifts $VALUE|+$ toward [GetCountry('MOR').GetName]"
+ pull_granada_toward_castile_effect_tt: "$influence_over_granada$ shifts $VALUE|-$ toward [GetCountry('CAS').GetName]"
+ reset_influence_over_granada_effect_tt: "$influence_over_granada$ resets to neutral, undoing every gain [GetCountry('CAS').GetName] has made"
+
+ #Battle for the Strait — granadan_sovereignty [0..100]
+ challenge_action_locked_for_everyone_for_10_years_tt: "The [ShowGenericActionName('challenge_league_leadership')] [action|e] will be unavailable for [members|e] of our League for #Y 10#! Years"
+
+
  historical_rival_key: "#Y $opinion_historical_rival$#!"
  ADD_HISTORICAL_RIVAL_EFFECT: "Sẽ coi [TARGET_COUNTRY.GetName] là $historical_rival_key$ của họ"
  WE_ADD_HISTORICAL_RIVAL_EFFECT: "Chúng ta sẽ coi [TARGET_COUNTRY.GetName] là $historical_rival_key$ của chúng ta"
@@ -1004,10 +1018,10 @@
  THIRD_PAST_SET_NEW_RULER_WITH_UNION: "[TARGET_CHARACTER.GetName] đã trở thành [ruler|e] mới của [COUNTRY.GetDiplomacy.GetUnion.GetName] của [COUNTRY.GetName]"
 
  ####SCRIPTED LISTS####
- # ally: "Bất kỳ [ally|e]"
+ # ally: "Any [ally|e]"
  # ally_count: "$PARAMETERS$ [allies|e]"
  # ally_percent: "$PARAMETERS$ [allies|e]"
- # ally_all: "Tất cả [allies|e]"
+ # ally_all: "All [allies|e]"
 
  ###SCRIPT VALUES DESCRIPTION###
  script_value_base: "Căn cứ"
@@ -1017,5 +1031,7 @@
  ####
  add_random_dip_ruler_trait_tt: "[ruler|e] của chúng ta sẽ nhận được một [trait|e] ngẫu nhiên liên quan đến [diplomacy|e]"
  add_random_dip_regent_trait_tt: "[regent|e] của chúng ta sẽ nhận được một [trait|e] ngẫu nhiên liên quan đến [diplomacy|e]"
+ gain_random_positive_trait_for_cabinet_tt: "Gains a random positive [trait|e] suited to service in our [cabinet|e]"
  new_child_for_ruler: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] có thêm một đứa con"
+ holy_war_scaled_gold_transfer_fallback_tt: "Pays gold to the demanding realm"
 

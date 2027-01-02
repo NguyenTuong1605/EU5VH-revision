@@ -5,18 +5,18 @@
  treasure_fleet_events.1.desc: "The last prosperous decades have aided us with plenty of disposable gold and resources to spend on our diplomatic efforts. We could, and most certainly should, make use of those funds to further bolster the already strong position of the [GetInternationalOrganization('middle_kingdom').GetName] in the eyes of the world. To do so, we shall send forward various maritime expeditions full of the richest gifts that [ROOT.GetCountry.GetName] can afford, so as to convince more nations to become part of our [ShowSubjectTypeName('tributary')] network."
  treasure_fleet_events.1.a: "So, we shall!"
  treasure_fleet_events.1.zheng_he_owned_tt: "Zhèng Hé must currently be in our service"
- chi_able_to_send_treasure_voyages: "[ROOT.GetCountry.GetName] will be able to use the [ShowGenericActionName('start_a_treasure_voyage')] [action|e] to expend their [gold|e] in order to get more nations to join their [ShowSubjectTypeName('tributary')] network. This will only be possible as long as they are the [international_organization_leader_short|e] of the [GetInternationalOrganizationType('middle_kingdom').GetName]."
+ chi_able_to_send_treasure_voyages: "[ROOT.GetCountry.GetName] sẽ có thể sử dụng [ShowGenericActionName('start_a_treasure_voyage')] [action|e] để mở rộng [gold|e] của họ nhằm thu hút thêm nhiều quốc gia tham gia mạng lưới [ShowSubjectTypeName('tributary')] của họ. Điều này chỉ có thể thực hiện được miễn là họ là [international_organization_leader_short|e] của [GetInternationalOrganizationType('middle_kingdom').GetName]."
 
  treasure_fleet_events.2.title: "The End of an Age"
  treasure_fleet_events.2.desc: "Today, the state of [ROOT.GetCountry.GetName] looks back on the achievements of the Treasure Voyages and it sees nothing more than vain squandering of funds done for nothing but a little bit of prestige. It would be best if historians simply omitted the existence of those exploits."
  treasure_fleet_events.2.a: "It is what it is."
- chi_unable_to_send_treasure_voyages: "[ROOT.GetCountry.GetName] will no longer be able to use [ShowGenericActionName('start_a_treasure_voyage')]."
+ chi_unable_to_send_treasure_voyages: "[ROOT.GetCountry.GetName] sẽ không còn có thể sử dụng [ShowGenericActionName('start_a_treasure_voyage')] nữa."
 
  treasure_fleet_events.3.title: "Start of an Expedition"
  treasure_fleet_events.3.desc: "After weeks of preparation, our grand navy is finally ready to set sail for the [target_area.GetName]. It is unknown what kind of adventures or misadventures $expedition_leader_name$ and $expedition_leader_name_herhis$ crew will encounter on the way, but, considering that [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] has entrusted them with such a responsibility, we are sure that they will not disappoint.\n\nAs per the plan, the fleet will set sail at daybreak from the port of [start_location.GetName] and it might take years until they return to our shores. We bid them farewell!"
  treasure_fleet_events.3.a: "Good luck!"
 
- chinese_treasure_expeditions_send_tooltip: "The $expedition_name_treasure_voyage$ is sent towards [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] under the leadership of [character_expedition_leader_target.GetName].\nThe fleet holds #g [ROOT.GetVariable('chinese_treasure_voyage_cargo').GetValue|2]#! [gold|e] worth in cargo intended for gifts to [countries|e] that they will visit"
+ chinese_treasure_expeditions_send_tooltip: "$expedition_name_treasure_voyage$ được phái đến [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] dưới sự chỉ huy của [character_expedition_leader_target.GetName].\nHạm đội mang theo hàng hóa trị giá #g [ROOT.GetVariable('chinese_treasure_voyage_cargo').GetValue|2]#! [gold|e] dùng làm tặng phẩm cho các [countries|e] sẽ ghé thăm"
 
  treasure_fleet_events.4.title: "Word from the $expedition_name_treasure_voyage$"
  treasure_fleet_events.4.desc: "A junk has put in at one of the southern ports with news from the $expedition_name_treasure_voyage$. The fleet under $expedition_leader_name$ has reached the harbor of [port_location.GetName] in the country of [port_country.GetName], and the [port_country.GetGovernment.GetCourtTitle] has received them in due form. Our envoys have exchanged trade goods and presented the customary gifts to the [port_country.Custom('GetRulerOrRegentTitle')]. The fleet's chronicler reports the wind and the season are favorable for the next leg of the journey. There is, the captain notes, no immediate reason for the [ROOT.GetCountry.GetGovernment.GetCourtTitle] to expect ill news."
@@ -26,15 +26,15 @@
  treasure_fleet_events.5.desc: "At daybreak, the [target_stop.GetRank.GetName] dwellers of [target_stop.GetName] were greeted with a most terrifying yet astounding sight. The entire horizon over the [coastal_sea_tile.GetName] was covered in ships of none other than the [GetInternationalOrganization('middle_kingdom').GetName], the [expedition_initiator.GetLongName]. The leader of the fleet, $expedition_leader_name$, promptly disembarked at our port and obtained permission to restock over at [target_stop.GetNameWithNoTooltip]. What followed next is truly bizarre, as the [expedition_initiator.GetAdjectiveWithNoTooltip] sailors got in contact with the local bailiffs, showering them in gifts and asking for an audience with the [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
  treasure_fleet_events.5.a: "Welcome them to the [ROOT.GetCountry.GetGovernment.GetCourtTitle]!"
  treasure_fleet_events.5.a.entry: "Welcome them to the court!"
-
+ 
  treasure_fleet_events.6.title: "Audience of the [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  treasure_fleet_events.6.desc: "$expedition_leader_name$ and $expedition_leader_name_herhis$ retinue have finally managed to get in contact with our benevolent [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Their massive fleet and a shower of gifts have made a great impression on us all and so we were most appalled when they offered us what amounts to a [ShowSubjectTypeName('tributary')] relationship under the [expedition_initiator.GetAdjective] rule. Perhaps, being subject to such a powerful state would offer us more good than it seems."
  treasure_fleet_events.6.a: "Friendship has a price."
  treasure_fleet_events.6.b: "We will have none of that!"
 
+ 
 
-
- chinese_expedition_resolution_tt: "For the following months, the Chinese $expedition_name_treasure_voyage$ will stay in our port of [target_stop.GetName]. We will receive [events|e] allowing us to interact with them and that will modify their opinion of us. Depending on the opinion at the end of the stay, we will get different results:\n\nObedient (#y 67#! - #y 100#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_positive', ROOT.GetCountry.MakeScope.Self)]\nFavorable (#y 33#! - #y 66#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_positive', ROOT.GetCountry.MakeScope.Self)]\nLukewarm (#y -32#! - #y 32#!):\n$NOTHING_HAPPENS_EFFECT$\nDisrespectful (#y -66#! - #y -33#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_negative', ROOT.GetCountry.MakeScope.Self)]\nArrogant (#y -100#! - #y -67#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_negative', ROOT.GetCountry.MakeScope.Self)]"
+ chinese_expedition_resolution_tt: "Trong những tháng tới, người Trung Quốc $expedition_name_treasure_voyage$ sẽ ở lại cảng [target_stop.GetName] của chúng tôi. Chúng tôi sẽ tiếp đón [events|e], cho phép chúng tôi tương tác với họ và điều đó sẽ thay đổi quan điểm của họ về chúng tôi. Tùy thuộc vào ý kiến vào cuối kỳ nghỉ, chúng ta sẽ nhận được các kết quả khác nhau:\n\nTuân thủ (#y 67#! - #y 100#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_positive', ROOT.GetCountry.MakeScope.Self)]\nThuận lợi (#y 33#! - #y 66#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_positive', ROOT.GetCountry.MakeScope.Self)]\nLạnh nhạt (#y -32#! - #y 32#!):\n$NOTHING_HAPPENS_EFFECT$\nThiếu tôn trọng (#y -66#! - #y -33#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_negative', ROOT.GetCountry.MakeScope.Self)]\nKiêu ngạo (#y -100#! - #y -67#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_negative', ROOT.GetCountry.MakeScope.Self)]"
 
  treasure_fleet_events.7.title: "Appropriate Gifts"
  treasure_fleet_events.7.desc_shared: "With their mission in [ROOT.GetCountry.GetName] complete, the treasure fleet of [expedition_initiator.GetName] is currently restocking their supplies, anticipating to leave within a matter of several months. It would be customary to provide them with the best that our [ROOT.GetCountry.GetFlavorRank] can offer as a token of appreciation"
@@ -47,10 +47,10 @@
  treasure_fleet_events.8.title: "Expedition Departs"
  treasure_fleet_events.8.desc: "At long last, the [expedition_initiator.GetAdjective] treasure fleet has finally departed [target_stop.GetName]. We have shown them great hospitality and we hope their journey will be full of good graces."
  treasure_fleet_events.8.a: "Farewell!"
- chi_fleet_will_depart: "The [expedition_initiator.GetAdjective] expedition will depart from [ROOT.GetCountry.GetName]"
+ chi_fleet_will_depart: "[expedition_initiator.GetAdjective] đoàn thám hiểm sẽ khởi hành từ [ROOT.GetCountry.GetName]."
 
- chinese_expedition_opinion: "Treasure Expedition Trust"
- based_on_expedition_opinion: "Based on the $chinese_expedition_opinion$ (Currently [ROOT.GetVariable('chinese_expedition_opinion').GetValue]), the following will happen:"
+ chinese_expedition_opinion: "Quỹ Thám hiểm Kho báu"
+ based_on_expedition_opinion: "Dựa trên $chinese_expedition_opinion$ (Hiện tại: [ROOT.GetVariable('chinese_expedition_opinion').GetValue]), những điều sau đây sẽ xảy ra:"
 
  treasure_fleet_events.9.title: "Return of the $expedition_name_treasure_voyage$"
  treasure_fleet_events.9.desc: "Our fleet that we sent out years ago to [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] has finally returned bearing many envoys and gifts that they have received during their long trip. $expedition_leader_name$ is now heading with the riches and the foreign representatives towards our capital."
@@ -66,9 +66,9 @@
  treasure_fleet_events.11.desc: "The $expedition_name_treasure_voyage$ has finally come to an end. Let us review whether our investment was worth it in the end and consider whether to send another one in the future as they are a costly matter."
  treasure_fleet_events.11.a: "We need more missions like those."
 
- chi_we_will_gift_cloves: "We will give [expedition_initiator.GetName] a gift of [ShowGoodsName('cloves')]"
- chi_we_will_gift_giraffe: "We will give [expedition_initiator.GetName] a giraffe"
- chi_we_will_gift_persian_blue: "We will give [expedition_initiator.GetName] a gift of our local [ShowGoodsName('dyes')]"
+ chi_we_will_gift_cloves: "Chúng tôi sẽ tặng [expedition_initiator.GetName] một món quà trị giá [ShowGoodsName('cloves')]."
+ chi_we_will_gift_giraffe: "Chúng tôi sẽ tặng [expedition_initiator.GetName] một con hươu cao cổ."
+ chi_we_will_gift_persian_blue: "Chúng tôi sẽ tặng [expedition_initiator.GetName] một món quà từ địa phương [ShowGoodsName('dyes')] của chúng tôi."
 
  treasure_fleet_events.12.title: "An Exotic Beast"
  treasure_fleet_events.12.desc: "Our $expedition_name_treasure_voyage$ has brought a truly exceptional and outstanding creature back to the [ROOT.GetCountry.GetGovernment.GetCourtTitle] of the [ROOT.GetCountry.GetGovernment.GetRulerTitle]! It is a massive beast with tall neck and covered in darker spots, and it has been labeled as a giraffe overseas. Our courtiers, however, have identified the creature with the legendary [ShowCultureGroupName('chinese_group')] #italic qílín#!, which signifies an oncoming golden era under the rule of an illustrious ruler. We could buy into the theory, bolstering our prestige, but setting higher expectations for our actions."
@@ -121,26 +121,26 @@
  treasure_fleet_events.21.title: "Death of [target.GetNameWithNoTooltip]"
  treasure_fleet_events.21.desc: "Word has reached us that our $expedition_name_treasure_voyage$ leader, $expedition_leader_name$, has perished while on $expedition_leader_name_herhis$ journey. The second in command, [new_leader.GetName], has assumed command and will have to lead the journey on his own."
  treasure_fleet_events.21.a: "Let this not be an omen of what is to come."
- chi_new_expedition_leader: "[new_leader.GetName] is now the leader of our $expedition_name_treasure_voyage$"
+ chi_new_expedition_leader: "[new_leader.GetName] hiện là người lãnh đạo của $expedition_name_treasure_voyage$ chúng ta."
 
  treasure_fleet_events.22.title: "Low on Funds"
  treasure_fleet_events.22.desc: "We have received information that the $expedition_name_treasure_voyage$ has run short of gifts to conduct diplomacy with. Without appropriate gifts to offer, the fleet will forgo further courtesy calls at foreign ports for the remainder of the voyage. Perhaps next time we should grant more appropriate funds to our expeditions."
  treasure_fleet_events.22.a: "This is embarrassing."
- chi_expedition_is_returning_to_china: "The $expedition_name_treasure_voyage$ has run out of gifts and will no longer call at foreign ports for the rest of the voyage"
+ chi_expedition_is_returning_to_china: "$expedition_name_treasure_voyage$ đã cạn tặng phẩm và sẽ không ghé các cảng ngoại quốc nữa trong phần còn lại của chuyến đi"
 
  show_current_chinese_expedition_amount: "[COUNTRY.MakeScope.GetVariable('chinese_expedition_opinion').GetValue]"
- change_amount_of_treasure_voyage_tt: "The amount of cargo carried by the $expedition_name_treasure_voyage$ is increased by $VALUE|+$"
- change_amount_of_treasure_voyage_tt_neg: "The amount of cargo carried by the $expedition_name_treasure_voyage$ is decreased by $VALUE|-$"
- change_opinion_of_expedition: "The $chinese_expedition_opinion$ towards us is increased by $VALUE|0Y$. (Currently $show_current_chinese_expedition_amount$)"
- change_opinion_of_expedition_neg: "The $chinese_expedition_opinion$ towards us is decreased by $VALUE|0Y$. (Currently $show_current_chinese_expedition_amount$)"
- give_gold_to_expedition: "$VALUE|2Y$ will be gifted to the $expedition_name_treasure_voyage$."
- chi_gift_received_count: "We have received [ROOT.GetVariable('gifts_received').GetValue|2+=] in [gold|e] which is converted into:"
+ change_amount_of_treasure_voyage_tt: "Lượng hàng hóa được vận chuyển bởi $expedition_name_treasure_voyage$ tăng thêm $VALUE|+$."
+ change_amount_of_treasure_voyage_tt_neg: "Lượng hàng hóa được vận chuyển bởi $expedition_name_treasure_voyage$ giảm đi $VALUE|-$."
+ change_opinion_of_expedition: "$chinese_expedition_opinion$ hướng về phía chúng ta được tăng thêm $VALUE|0Y$. (Hiện tại: $show_current_chinese_expedition_amount$)"
+ change_opinion_of_expedition_neg: "Lượng $chinese_expedition_opinion$ hướng về phía chúng ta giảm đi $VALUE|0Y$. (Hiện tại: $show_current_chinese_expedition_amount$)"
+ give_gold_to_expedition: "$VALUE|2Y$ sẽ được tặng cho $expedition_name_treasure_voyage$."
+ chi_gift_received_count: "Chúng tôi đã nhận được [ROOT.GetVariable('gifts_received').GetValue|2+=] trong [gold|e] được chuyển đổi thành:"
 
  treasure_fleet_events.23.title: "Treasure Fleet Caught in a Storm"
  treasure_fleet_events.23.desc: "During their voyage, our most grand treasure fleet has encountered a most troubling foe during their sail: none other than the powerful forces of nature in the form of a massive storm that has taken our most experienced sailors by surprise. Numerous ships were lost during this calamity, losing many of our gifts and goods in the process."
  treasure_fleet_events.23.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
  treasure_fleet_events.23.a.entry: "$common_string_nothing_we_can_do_about_it$"
-
+ 
  treasure_fleet_events.24.title: "Clash with a Pirate Fleet"
  treasure_fleet_events.24.desc: "While sailing through the [target_location.GetTopography.GetName] of [target_location.GetName], our glorious $expedition_name_treasure_voyage$ under the watchful eye of $expedition_leader_name$ has encountered a vile fleet of rowdy pirates. Our brave soldiers would not, of course, cower in fear, and promptly engaged the enemy in a decisive battle where the enemy ruffians were utterly defeated and their leaders captured. However, such an engagement was not without losses in manpower and ships, depriving our grand fleet of many resources."
  treasure_fleet_events.24.a: "This will earn us some appreciation."
@@ -263,7 +263,7 @@
  treasure_fleet_events.49.a: "We must repair our relations."
  treasure_fleet_events.49.b: "Good Riddance!"
 
- chinese_interregnum: "[THIS.GetCountry.GetName] will be placed under a [ShowCultureGroupName('chinese_group')] interregnum."
+ chinese_interregnum: "[THIS.GetCountry.GetName] sẽ được đặt trong thời kỳ [ShowCultureGroupName('chinese_group')] chuyển tiếp."
 
  treasure_fleet_events.50.title: "A Belligerent Request"
  treasure_fleet_events.50.desc: "The leader of the $expedition_name_treasure_voyage$ $expedition_leader_name_herselfhimself$, $expedition_leader_name$, has submitted a serious appeal to us, requesting a military intervention against [target_country.GetName]. From what we know, for one reason or another, the [target_country.GetAdjectiveWithNoTooltip] [target_country.GetFlavorRank] has become a target for the [ShowCultureGroupName('chinese_group')], and the expedition leaders are calling for us to execute Heaven's punishment on the defiant [target_country.GetGovernment.GetRulerTitle]."

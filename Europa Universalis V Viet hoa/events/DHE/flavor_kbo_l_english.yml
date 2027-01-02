@@ -5,14 +5,14 @@
  flavor_kbo.2.a: "Xây dựng [target_location.GetNameWithNoTooltip]."
  flavor_kbo.2.a.entry: "Xây dựng [ShowLocationNameWithNoTooltip('ngazargamu')]."
  flavor_kbo.2.b: "Vốn hiện tại của chúng ta vẫn ổn."
-
-
+ 
+  
  flavor_kbo.3.title: "Thực thi chính thống Hồi giáo"
  flavor_kbo.3.entry: "$flavor_kbo.3.title$"
  flavor_kbo.3.desc: "Mặc dù đạo Hồi [ROOT.GetCountry.GetFlavorRank] của chúng ta là một trong những đạo lâu đời nhất trong khu vực này, [ROOT.GetCountry.GetReligion.GetName] ngay cả trong giới thượng lưu cũng là một tôn giáo không chính thống và pha trộn. Được truyền cảm hứng từ nhiều học giả đến kinh đô, chúng tôi đang cân nhắc việc thanh lọc chủ nghĩa pha trộn tôn giáo, đặc biệt là trong giới quý tộc và các thành viên của triều đại [ROOT.GetCountry.GetGovernment.GetRuler.GetDynasty.GetName]. Vì các nhánh xung đột hơn của nó nhận được một số sự ủng hộ từ những người ngoại đạo, chúng tôi chỉ có thể hy vọng rằng điều này có lẽ cũng sẽ làm giảm bớt sự bất ổn chính trị của đất nước chúng ta."
  flavor_kbo.3.a: "Không còn sự pha trộn tín ngưỡng nữa!"
  flavor_kbo.3.b: "Chúng ta đừng nên làm quá lên về vấn đề này."
-
+ 
  flavor_kbo.6.title: "Cải cách của [target_character.GetNameWithNoTooltip]"
  flavor_kbo.6.entry: "Cải cách sau lễ Hajj"
  flavor_kbo.6.desc: "Lấy cảm hứng từ những gì [target_character.GetSheHe] đã thấy trong [target_character.GetHerHis] Hajj, [target_character.GetName] quyết định rằng [ROOT.GetCountry.GetLongName] phải hiện đại hóa quân đội và nền kinh tế của mình. [target_character.GetSheHe|U] đã bắt đầu thực hiện các bước để tăng cường lực lượng kỵ binh, mời [ShowCultureName('turkish_culture')] lính pháo binh và áp dụng các kỹ thuật quản lý mà anh ấy đã thấy ở những người anh em Hồi giáo của chúng ta giữa đây và [ShowLocationName('mecca')]."
@@ -70,6 +70,7 @@
  flavor_kbo.13.entry: "Tái chiếm Kanem"
  flavor_kbo.13.desc: "Sau khi bị trục xuất khỏi vùng đất tổ tiên [ShowProvinceDefinitionName('kanem_province')] và phải chịu đựng nỗi nhục nhã khi bị suy giảm chỉ còn là cái bóng của vinh quang xưa, chúng ta đã giành lại được những vùng đất đó từ kẻ thù. Với tỉnh [ShowProvinceDefinitionName('kanem_province')] và [ShowLocationName('njimi')] một lần nữa nằm trong tầm tay, chúng ta có thể khôi phục lại vinh quang trước đây và trở thành người cai trị không thể tranh cãi của toàn bộ khu vực xung quanh Hồ Chad."
  flavor_kbo.13.a: "Vinh quang thuộc về chúng ta!"
+ variable_kbo_lost_kanem_tt: "[ShowProvinceDefinitionName('kanem_province')] has been Lost"
 
  flavor_kbo.14.title: "Hồ Chad và $kanembu_culture$ Thương mại"
  flavor_kbo.14.entry: "$flavor_kbo.14.title$"
@@ -77,28 +78,8 @@
  flavor_kbo.14.a: "Chúng ta phải nắm bắt cơ hội này."
  flavor_kbo.14.b: "Chúng ta không thể tuân theo ý muốn của các thương nhân..."
 
- flavor_kbo.15.title: "Buôn bán nô lệ ở [ROOT.GetCountry.GetNameWithNoTooltip]"
- flavor_kbo.15.entry: "$flavor_kbo.15.title$"
- flavor_kbo.15.desc: "Cũng như ở nhiều nơi khác trên lục địa, nền kinh tế của chúng ta cũng phụ thuộc rất nhiều vào nguồn cung và lợi ích của lao động cưỡng bức. Các cuộc đột kích thường xuyên do quân đội và các lãnh chúa địa phương tiến hành cung cấp cho thị trường nguồn nhân lực dồi dào để phục vụ ở mọi ngóc ngách của xã hội. Tuy nhiên, do những tiến bộ và đầu tư gần đây vào các hoạt động này, chúng ta đã tích lũy được một số lượng lớn người lao động cưỡng bức. Vì vậy, chúng ta cần phải quyết định xem có nên tiếp tục đầu tư vào các cuộc đột kích này và làm gia tăng dòng người bị chinh phục trong thị trường hay nên trao cho họ một vị trí trong xã hội và cho phép họ phát triển như một phần của xã hội đó."
- flavor_kbo.15.a: "Chúng ta hãy cùng nhau nỗ lực để hòa nhập tất cả mọi người vào xã hội."
- flavor_kbo.15.b: "Nền kinh tế của chúng ta sẽ được hưởng lợi rất nhiều từ hoạt động thương mại này."
- kbo_pop_promotion_more_potent_tt: "Chúng ta sẽ có quyền truy cập vào hành động [ShowCabinetActionName('kbo_pop_promote_action')] độc nhất vô nhị [cabinet|e]"
-
- flavor_kbo.16.title: "Azalai & Taghlamt"
- flavor_kbo.16.entry: "$flavor_kbo.16.title$"
- flavor_kbo.16.desc: "Trong nhiều thế kỷ, sau khi lạc đà được đưa vào Tây và Trung Phi, nhiều thương nhân đã tự mình vượt qua những môi trường khắc nghiệt để tìm kiếm lợi nhuận và những cuộc phiêu lưu thương mại bằng cách sử dụng các tuyến đường như Azalai hoặc Taghlamt. Được gọi là Amenokal, những cá nhân quyền lực này sẽ giám sát và đi lại khắp sa mạc, từ ốc đảo này đến ốc đảo khác, kết nối các địa điểm xa xôi và buôn bán những mặt hàng có giá trị [ShowGoodsName('salt')]. Tại các thị trường này, muối được bán theo tấm hoặc khối để đổi lấy thực phẩm, gia súc và các mặt hàng quan trọng khác. Việc có nên trao vị trí giám sát đặc quyền như vậy cho những cá nhân quyền lực hay không là một vấn đề tế nhị, và cần đến sự can thiệp của những cố vấn đáng tin cậy nhất của chúng ta."
- flavor_kbo.16.a: "Hãy để Amenokal của mỗi đoàn lữ hành giám sát hoạt động buôn bán của họ."
- flavor_kbo.16.b: "Quyền hạn này chỉ dành riêng cho [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]!"
- flavor_kbo.16.b.entry: "Quyền hạn này chỉ dành riêng cho ông ấy!"
-
- flavor_kbo.17.title: "$sharia$ trong [ROOT.GetCountry.GetNameWithNoTooltip]"
- flavor_kbo.17.entry: "$flavor_kbo.17.title$"
- flavor_kbo.17.desc: "Quốc gia vĩ đại của chúng ta là một trong những quốc gia lâu đời nhất và nhanh chóng tiếp nhận [ShowReligionAdjective('sunni')] đạo Hồi. Với một sức sống mới cho niềm tin chân chính và được trang bị năng lượng không ngừng nghỉ, chúng ta đã cố gắng hết sức để củng cố các giá trị tôn giáo và bảo vệ người dân khỏi những kẻ ngoại đạo tò mò. Tuy nhiên, một khía cạnh của đức tin chúng ta vẫn chưa được củng cố, đó là $sharia$. Một tập hợp các luật lệ tôn giáo có thể chi phối hiệu quả của chính quyền, cũng như ảnh hưởng của nó đối với người dân. Trong khi nhiều cố vấn của chúng ta ủng hộ việc thực hiện $sharia$, những người khác lại cảnh báo chống lại việc đan xen tôn giáo và chính quyền."
- flavor_kbo.17.a: "Thực hiện $sharia$ là bước tiếp theo hợp lý!"
- flavor_kbo.17.b: "Chúng ta đừng nên phá vỡ hiện trạng."
- kbo_enable_sharia_courts_cabinet_action_tt: "Chúng ta sẽ có quyền truy cập vào hành động [ShowCabinetActionName('kbo_sharia_courts')] độc nhất vô nhị [cabinet|e]"
-
  #Tooltips
  gained_access_to_this_privilege_tt: "Đã được cấp quyền truy cập vào đặc quyền này."
 
-
+ 
+ 

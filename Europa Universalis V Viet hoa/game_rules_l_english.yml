@@ -21,9 +21,9 @@
  setting_ai_hard_difficulty: "Cứng"
  setting_ai_hard_difficulty_desc: "Đây là thiết lập dành cho những người chơi có kinh nghiệm hơn, các quốc gia do AI điều khiển sẽ nhận được phần thưởng và sẽ chơi hung hăng hơn."
  setting_ai_very_hard_difficulty: "Rất khó"
- setting_ai_very_hard_difficulty_desc: "Đây là chế độ chơi khó nhất, AI sẽ được nhận những phần thưởng đáng kể và chúng sẽ hung hăng hơn."
-
-
+ setting_ai_very_hard_difficulty_desc: "Đây là chế độ chơi khó nhất, AI sẽ được nhận những phần thưởng đáng kể và chúng sẽ hung hăng hơn." 
+ 
+ 
  rule_ai_aggression: "Sự hung hăng của AI"
  setting_ai_low_aggression: "Ít hung hăng"
  setting_ai_low_aggression_desc: "Đây là cách chơi game bình tĩnh nhất. AI sẽ chỉ bắt đầu [war|e] nếu nó có bất kỳ [casus_belli|e] nào."
@@ -32,9 +32,15 @@
  setting_ai_high_aggression: "Mức độ hung hăng cao"
  setting_ai_high_aggression_desc: "Điều này tạo ra một thách thức lớn hơn, vì các quốc gia có AI có nhiều khả năng bắt đầu một [war|e]."
 
+ rule_tick_rate: "Time Steps"
+ setting_tick_rate_daily: "Daily"
+ setting_tick_rate_daily_desc: "Time advances one day at a time."
+ setting_tick_rate_hourly: "Hourly"
+ setting_tick_rate_hourly_desc: "Time advances hour by hour, with movement and combat tuned to match. Each day takes longer to play."
+
  rule_ahistorical_formable_countries: "Các quốc gia có thể thành lập"
  setting_no_ahistorical_formable_countries: "Chỉ mang tính lịch sử"
- setting_no_ahistorical_formable_countries_desc: "Chỉ những quốc gia từng tồn tại trong lịch sử mới được phép thành lập.[formable_country_formed|e]"
+ setting_no_ahistorical_formable_countries_desc: "Chỉ những quốc gia từng tồn tại trong lịch sử mới được phép thành lập."
  setting_allow_plausible_ahistorical_formable_countries: "Cho phép điều hợp lý"
  setting_allow_plausible_ahistorical_formable_countries_desc: "Cho phép [formable_country_formation|e] các quốc gia phi lịch sử mà việc thành lập chúng có thể khả thi về mặt lịch sử."
  setting_allow_ahistorical_formable_countries: "Cho phép phi lịch sử"
@@ -89,7 +95,7 @@
  setting_culture_present_in_country_desc: "Các quốc gia có thể chuyển đổi [culture|e] sang bất kỳ nền văn hóa nào hiện có trong nước."
  setting_any_culture: "Bất kỳ nền văn hóa nào"
  setting_any_culture_desc: "Các quốc gia có thể chuyển đổi [culture|e] sang bất kỳ nền văn hóa nào mà không bị hạn chế."
-
+ 
  rule_religion_conversions_rule: "Sự chuyển đổi tôn giáo"
  setting_dynamic_religion: "Quy tắc động"
  setting_dynamic_religion_desc: "Các quốc gia có thể chuyển đổi [religion|e] nếu đáp ứng các tiêu chí hiển thị."
@@ -99,7 +105,7 @@
  setting_religion_present_in_country_desc: "Các quốc gia có thể chuyển đổi [religion|e] sang bất kỳ tôn giáo nào hiện có trong nước."
  setting_any_religion: "Bất kỳ tôn giáo nào"
  setting_any_religion_desc: "Các quốc gia có thể chuyển đổi [religion|e] sang bất kỳ tôn giáo nào mà không bị hạn chế."
-
+ 
  rule_country_change: "Thay đổi quốc gia"
  setting_country_change_allowed: "Cho phép thay đổi quốc gia"
  setting_country_change_allowed_desc: "Cho phép người chơi thay đổi [country|e] sau khi trò chơi bắt đầu."
@@ -111,7 +117,7 @@
  setting_rename_locations_allowed_desc: "Cho phép người chơi đổi tên [locations|e]."
  setting_rename_locations_prohibited: "Nghiêm cấm đổi tên địa điểm."
  setting_rename_locations_prohibited_desc: "Cài đặt này cấm đổi tên [locations|e]."
-
+ 
  IRONMAN_TOOLTIP: "Bật chế độ Ironman để có thể đạt được thành tích. $EXTRA$"
  IRONMAN_DISABLED_TOOLTIP: "\n\n#T Ironman bị vô hiệu hóa vì những lý do sau: #!\n$REASONS$"
  IRONMAN_NOT_AVAILABLE_REASON_rule_country_change: "Bạn không thể chơi chế độ Ironman trong khi cho phép thay đổi [country|e]."
@@ -123,15 +129,23 @@
  IRONMAN_DISABLED: "Chế độ Ironman đã bị vô hiệu hóa trong trò chơi này."
  ACHIEVEMENTS_ENABLED_TOOLTIP: "Hiện tại, người chơi có thể mở khóa các thành tích trong quá trình chơi game."
  ACHIEVEMENTS_DISABLED_TOOLTIP: "Hiện tại, bạn không thể mở khóa thành tích trong khi đang chơi game."
- ACHIEVEMENTS_CONDITION_IRONMAN: "Chế độ Ironman đã được kích hoạt."
- ACHIEVEMENTS_CONDITION_IRONMAN_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_IRONMAN$"
- ACHIEVEMENTS_CONDITION_IRONMAN_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_IRONMAN$"
- ACHIEVEMENTS_CONDITION_MODS: "Không có luật chơi nào cản trở việc đạt được thành tích.#L#!"
+ ACHIEVEMENTS_CONDITION_MODS: "Không có luật chơi nào cản trở việc đạt được thành tích."
  ACHIEVEMENTS_CONDITION_MODS_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_MODS$"
- ACHIEVEMENTS_CONDITION_MODS_FAIL: "@trigger_no! #TOOLTIP:$BREAKDOWN_TAG$ $ACHIEVEMENTS_CONDITION_MODS$#!"
+ ACHIEVEMENTS_CONDITION_MODS_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_MODS$"
+ ACHIEVEMENTS_BLOCKING_RULES_BREAKDOWN: "#T Achievement-blocking game rules#!"
+ ACHIEVEMENTS_BLOCKING_RULE_ENTRY: "$NAME$"
  ACHIEVEMENTS_CONDITION_MP: "Bạn chơi chế độ chơi đơn."
  ACHIEVEMENTS_CONDITION_MP_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_MP$"
  ACHIEVEMENTS_CONDITION_MP_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_MP$"
+ ACHIEVEMENTS_CONDITION_OBSERVER: "You are not in Observer Mode"
+ ACHIEVEMENTS_CONDITION_OBSERVER_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_OBSERVER$"
+ ACHIEVEMENTS_CONDITION_OBSERVER_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_OBSERVER$"
+ ACHIEVEMENTS_CONDITION_MP_SAVE: "You have never played this save in Multiplayer"
+ ACHIEVEMENTS_CONDITION_MP_SAVE_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_MP_SAVE$"
+ ACHIEVEMENTS_CONDITION_MP_SAVE_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_MP_SAVE$"
+ ACHIEVEMENTS_CONDITION_RULES_SAVE: "You have never used any game rule that blocks achievements in this save"
+ ACHIEVEMENTS_CONDITION_RULES_SAVE_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_RULES_SAVE$"
+ ACHIEVEMENTS_CONDITION_RULES_SAVE_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_RULES_SAVE$"
  ACHIEVEMENTS_CONDITION_ENDDATE: "Trò chơi vẫn chưa kết thúc."
  ACHIEVEMENTS_CONDITION_ENDDATE_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_ENDDATE$"
  ACHIEVEMENTS_CONDITION_ENDDATE_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_ENDDATE$"
@@ -141,15 +155,18 @@
  ACHIEVEMENTS_CONDITION_DEBUG: "Không sử dụng bất kỳ tùy chọn khởi chạy đặc biệt nào. (tức là mã kiểm tra không bị sửa đổi)"
  ACHIEVEMENTS_CONDITION_DEBUG_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_DEBUG$"
  ACHIEVEMENTS_CONDITION_DEBUG_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_DEBUG$"
- ACHIEVEMENTS_CONDITION_CHECKSUM: "Các tệp trò chơi ảnh hưởng đến lối chơi không bị sửa đổi."
- ACHIEVEMENTS_CONDITION_CHECKSUM_PASS: "@trigger_yes! $ACHIEVEMENTS_CONDITION_CHECKSUM$"
- ACHIEVEMENTS_CONDITION_CHECKSUM_FAIL: "@trigger_no! $ACHIEVEMENTS_CONDITION_CHECKSUM$"
 
+ GAME_RULE_NOT_ENABLED_BLOCKS_IRONMAN: "$NAME$ can block Ironman, so this rule is locked after the game starts."
+ GAME_RULE_NOT_ENABLED_BLOCKS_ACHIEVEMENTS: "$NAME$ can block achievements, so this rule is locked after the game starts."
+ GAME_RULE_LOCKED_IN_MULTIPLAYER: "This rule is locked once the host starts the multiplayer game."
+ GAME_RULE_LOCKED_UNLESS_PAUSED: "Pause the game to change this rule."
+ GAME_RULE_UNLOCKED_ACHIEVEMENTS_LOST: "Achievements are not available in this playthrough, so you can change this rule."
 
  GAME_RULES_PRESET_AI_BEHAVIOR: "Hành vi AI: [GameRuleSetting.GetName]"
  DELETE_SELECTED_PRESET_BUTTON_TOOLTIP: "Xóa cài đặt sẵn này"
  SAVE_PRESET_BUTTON_TOOLTIP: "Lưu cài đặt sẵn này"
-
+ SELECT_PRESET_BUTTON_TOOLTIP: "Select Preset"
+ 
  rule_black_death_date_rule: "Năm bùng phát dịch hạch đen"
  setting_black_death_date_historical: "1346"
  setting_black_death_date_historical_desc: "[ShowDiseaseName('bubonic_plague')] [disease|e] và [ShowSituationName('black_death')] [situation|e] sẽ xuất hiện vào năm lịch sử 1346."
@@ -157,13 +174,13 @@
  setting_black_death_date_random_desc: "[ShowDiseaseName('bubonic_plague')] [disease|e] và [ShowSituationName('black_death')] [situation|e] sẽ xuất hiện vào một thời điểm ngẫu nhiên trong [ShowAgeName('age_2_renaissance')] hoặc [ShowAgeName('age_3_discovery')]."
  setting_black_death_date_off: "Tàn tật"
  setting_black_death_date_off_desc: "[ShowDiseaseName('bubonic_plague')] [disease|e] và [ShowSituationName('black_death')] [situation|e] sẽ không bao giờ xuất hiện."
-
+ 
  rule_black_death_origin_rule: "Nguồn gốc bệnh dịch hạch"
  setting_black_death_origin_historical: "Trung Á"
  setting_black_death_origin_historical_desc: "[ShowDiseaseName('bubonic_plague')] [disease|e] và [ShowSituationName('black_death')] [situation|e] sẽ xuất hiện từ một [location|e] ngẫu nhiên ở bất kỳ đâu trong [ShowAreaName('desht_kipchak_area')], [ShowAreaName('astrakhan_area')], hoặc [ShowAreaName('lower_yik_area')] [areas|e]."
  setting_black_death_origin_random: "Ngẫu nhiên"
  setting_black_death_origin_random_desc: "[ShowDiseaseName('bubonic_plague')] [disease|e] và [ShowSituationName('black_death')] [situation|e] sẽ xuất hiện từ một [location|e] ngẫu nhiên ở bất kỳ đâu trong [ShowContinentName('asia')], [ShowContinentName('europe')] hoặc [ShowSubContinentName('north_africa')]."
-
+ 
  rule_institution_spawn_rule: "Sự xuất hiện của tổ chức"
  setting_institution_spawn_plausible: "Năng động"
  setting_institution_spawn_plausible_desc: "[institutions|e] sẽ xuất hiện trong [locations|e] một cách động tùy thuộc vào những trường hợp nào đã từng khiến chúng xuất hiện trong quá khứ."
@@ -172,7 +189,13 @@
  setting_institution_spawn_random_city: "Thành phố ngẫu nhiên"
  setting_institution_spawn_random_city_desc: "[institutions|e] sẽ xuất hiện ngẫu nhiên ở [ShowLocationRankName('city')]."
 
+ rule_institution_could_have_spawned_spread_rule: "Could-Have-Spawned Spread"
+ setting_institution_could_have_spawned_spread_enabled: "Enabled"
+ setting_institution_could_have_spawned_spread_enabled_desc: "[locations|e] that could have spawned an [institution|e] but did not, gain a bonus to spreading that [institution|e]."
+ setting_institution_could_have_spawned_spread_disabled: "Disabled"
+ setting_institution_could_have_spawned_spread_disabled_desc: "[locations|e] that could have spawned an [institution|e] gain no extra spread. [institutions|e] spread only through borders, trade, markets, and capitals."
 
+ 
  rule_byz_name: "Tên Byzantium"
  setting_byz_name_default: "Mặc định"
  setting_byz_name_default_desc: "[ShowCultureName('greek_culture')] [country|e] tập trung quanh [ShowProvinceDefinitionName('constantinople_province')] sẽ được gọi là Đế chế $BYZ_ADJ$."
@@ -201,7 +224,7 @@
  setting_allow_client_pause: "Cho phép khách hàng tạm dừng/unpause"
  setting_allow_client_pause_desc: "Khách hàng có thể tạm dừng và tiếp tục chơi game bất cứ lúc nào."
 
- rule_unpause_timeout: "Hết thời gian chờ tạm dừng nhiều người chơi"
+ rule_unpause_timeout: "Hết thời gian chờ tạm dừng nhiều người chơi" 
  setting_timeout_0: "0"
  setting_timeout_0_desc: "Tất cả người chơi đều có thể tiếp tục trò chơi bất cứ lúc nào."
  setting_timeout_30: "30"
@@ -211,7 +234,7 @@
  setting_timeout_120: "120"
  setting_timeout_120_desc: "Người chủ trì và người chơi đã tạm dừng trò chơi luôn có thể tiếp tục. Những người chơi còn lại phải đợi 120 giây mới có thể tiếp tục trò chơi."
 
- rule_go_to_lobby_hotjoin: "Sau khi tham gia Hotjoin, hãy vào phần Chọn quốc gia."
+ rule_go_to_lobby_hotjoin: "Sau khi tham gia Hotjoin, hãy vào phần Chọn quốc gia." 
  setting_go_to_lobby: "Đúng"
  setting_go_to_lobby_desc: "Tất cả người chơi sẽ bị buộc phải tham gia màn hình chọn quốc gia khi có người chơi mới tham gia trò chơi."
  setting_not_go_to_lobby: "KHÔNG"
@@ -223,7 +246,7 @@
  setting_pause_on_leave_disabled: "KHÔNG"
  setting_pause_on_leave_disabled_desc: "Trò chơi sẽ không bị tạm dừng khi người chơi rời khỏi trò chơi."
 
- rule_change_speed_on_multiplayer_wars: "Thay đổi tốc độ trong các cuộc chiến nhiều người chơi"
+ rule_change_speed_on_multiplayer_wars: "Thay đổi tốc độ trong các cuộc chiến nhiều người chơi" 
  setting_change_speed: "Đúng"
  setting_change_speed_desc: "Giảm tốc độ khi bắt đầu một cuộc chiến với ít nhất 2 người chơi."
  setting_do_not_change_speed: "KHÔNG"
@@ -237,9 +260,15 @@
 
  rule_inmersion_mode: "Chế độ đắm chìm"
  setting_inmersion_mode_show_events: "Cho phép xem các sự kiện lịch sử"
- setting_inmersion_mode_show_events_desc: "Cho phép người chơi duyệt tab [dynamic_historical_events|e].#e#!"
+ setting_inmersion_mode_show_events_desc: "Cho phép người chơi duyệt tab [dynamic_historical_events|e]."
  setting_inmersion_mode_hide_events: "Chặn duyệt các sự kiện lịch sử"
- setting_inmersion_mode_hide_events_desc: "Chặn người chơi truy cập vào tab [dynamic_historical_events|e].#e#!"
+ setting_inmersion_mode_hide_events_desc: "Chặn người chơi truy cập vào tab [dynamic_historical_events|e]."
+
+ rule_spy_network_fog: "Spy Network Fog"
+ setting_spy_network_fog_off: "No Spy Network Fog"
+ setting_spy_network_fog_off_desc: "Allows the player to view any information."
+ setting_spy_network_fog_active: "Spy Network Fog Active"
+ setting_spy_network_fog_active_desc: "Forces players to gain [spy_network|e] on other [countries|e] to view certain things."
 
  rule_holy_roman_empire_rank_restriction: "Các hạn chế về cấp bậc đối với Đế chế La Mã Thần thánh"
  setting_historical_rank_restriction: "Lịch sử"

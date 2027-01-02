@@ -21,7 +21,7 @@
  flavor_kni.100.b: "Đừng cho họ bất cứ thứ gì."
  spa_refused_ceding_malta: "Từ chối nhượng lại Malta cho Hiệp sĩ."
 
-#New Events
+#New Events 
  flavor_kni.7.title: "Dịch thuật Biên niên sử"
  flavor_kni.7.entry: "$flavor_kni.7.title$"
  flavor_kni.7.desc: "#italic Biên niên sử Morea#! là một biên niên sử ghi chép chi tiết về việc thành lập #italic Frankokratia#! vào [ShowScriptedGeographyName('greece_geography')], bao gồm phần lớn thế kỷ 13 sau Cuộc Thập tự chinh thứ tư. Mặc dù [GetCountry('LAT').GetLongName] có thể đã sụp đổ trước [GetCountry('BYZ').GetLongName], nhưng nhiều quốc gia khác vẫn còn tồn tại, bao gồm [ROOT.GetCountry.GetName]. Chúng ta hãy dịch nó sang ngôn ngữ của mình đồng thời mở rộng tác phẩm để bao quát lịch sử của chúng ta."
@@ -50,7 +50,8 @@
  flavor_kni.11.entry: "$flavor_kni.11.title$"
  flavor_kni.11.desc: "Một trong những vị tướng của chúng tôi, [target_character.GetName], đã được phong tước hiệu #italic Fidei Defensor#! - Người Bảo vệ Đức tin. Có vẻ như lời thỉnh cầu long trọng của chúng tôi tới Tòa Thánh để được phong tước hiệu này đã có hiệu quả. Chúng tôi tin rằng những nỗ lực của [target_character.GetNameWithNoTooltip] để bảo vệ Kitô giáo là xuất sắc và dưới sự lãnh đạo của [target_character.GetHerHis], quân đội của [target_religion.GetName] sẽ truyền bá đức tin của chúng ta đến mọi ngóc ngách trên thế giới."
  flavor_kni.11.a: "Hoàn toàn xứng đáng!"
-
+ variable_knights_battles_won_tt: "The Order has Won Many Battles"
+ 
  #The Knights of the New World
  flavor_kni.12.title: "Hiệp sĩ Tân Thế giới"
  flavor_kni.12.entry: "$flavor_kni.12.title$"
@@ -107,7 +108,7 @@
  flavor_kni.18.a.entry: "Một cuốn lịch sử xứng đáng với vương quốc của chúng ta cần được viết nên!"
  flavor_kni.18.b: "Chúng tôi không đủ khả năng tài chính cho những thứ xa xỉ như vậy."
  flavor_kni.18.historical_info: "Giacomo Bosio là một nhà sử học người Ý và là thành viên của Hiệp sĩ Bệnh viện, người đã dành phần lớn cuộc đời mình để ghi chép lại lịch sử của Dòng. Tác phẩm nổi tiếng nhất của ông, #italic Dell'Istoria della Sacra Religione et Illustrissima Militia di San Giovanni Gierosolimitano#!, được xuất bản năm 1594. Biên niên sử đồ sộ này đã cung cấp một tài liệu chi tiết về nguồn gốc của Dòng, vai trò của Dòng trong các cuộc Thập tự chinh, cuộc đấu tranh chống lại Đế quốc Ottoman và việc thành lập Dòng ở Malta."
-
+ 
  flavor_kni.110.title: "Hậu quả của thời kỳ Thập tự chinh"
  flavor_kni.110.entry: "$flavor_kni.110.title$"
  flavor_kni.110.desc: "Năm 1291, [ShowLocationName('acre')] thất thủ trước [GetCountry('MAM').GetLongName] và cùng với đó là vị trí cuối cùng của chúng ta trên lãnh thổ Đất Thánh. Hy vọng và đức tin của chúng ta đã bị thử thách khi bị những kẻ ngoại đạo đẩy lùi, cuộc chiến đẫm máu của chúng ta chỉ còn lại những đống xác chết và nỗi nhục nhã.\n\nKể từ đó, chúng ta rút lui về [ShowProvinceDefinitionName('cyprus_province')] và sau đó đến [ShowLocationName('rodos')] trong nỗ lực lấy lại cân bằng và cuối cùng giành lại những vùng đất thuộc về chúng ta một cách chính đáng. Tuy nhiên, thời gian trôi qua và những người lính kỳ cựu từng tham gia cuộc vây hãm [ShowLocationNameWithNoTooltip('acre')] đã rời khỏi thế giới này, nhiều tiếng nói trong triều đình của chúng ta đã dấy lên những nghi ngờ về bản chất của Dòng tu chúng ta..."
@@ -163,10 +164,10 @@
  flavor_kni.151.entry: "Lâu đài nước ngoài ở Bodrum"
  flavor_kni.151.desc: "Những anh em [kni_from.GetAdjective] gian xảo đó đã đổ bộ lên bờ biển [target_location.GetName] và bắt đầu xây dựng một lâu đài. Mặc dù [target_location.GetRank.GetName] trên danh nghĩa là của chúng ta, nhưng các viên chức quản lý gần nhất của chúng ta lại ở cách xa hàng dặm và không thể phản ứng lại mối đe dọa trong một thời gian hợp lý. Chúng ta tin rằng cách duy nhất để dạy cho [kni_from.GetNameWithNoTooltip] một bài học là bằng một chiến dịch quân sự."
  flavor_kni.151.a: "Chúng ta sẽ dạy cho chúng một bài học."
-
+ 
  #Expanding the Caribbean Possessions
  flavor_kni.1000.title: "Mở rộng [ShowRegionNameWithNoTooltip('caribbean_region')] Tài sản"
- flavor_kni.1000.entry: "Mở rộng lãnh thổ thuộc khu vực Caribe$flavor_kni.1000.title$"
+ flavor_kni.1000.entry: "Mở rộng lãnh thổ thuộc khu vực Caribe"
  flavor_kni.1000.desc: "[ROOT.GetCountry.GetFlavorRank] của chúng ta từ lâu đã là một thành trì chống lại các mối đe dọa ngoại đạo ở Địa Trung Hải, nhưng tham vọng của chúng ta không nhất thiết phải giới hạn ở những bờ biển này. Sau khi đã thiết lập sự hiện diện ở [ShowRegionName('caribbean_region')], chúng ta biết rằng các hòn đảo ở đó rất giàu tài nguyên và nằm ở vị trí chiến lược dọc theo các tuyến đường thương mại quan trọng. Một số người trong [ROOT.GetCountry.GetFlavorRank] đề xuất mở rộng phạm vi ảnh hưởng của chúng ta bằng cách mua một hòn đảo từ [target_country.GetLongName]. Các thành viên nổi bật của [ROOT.GetCountry.GetGovernment.GetCabinetTitle] đặc biệt quan tâm đến việc mua [target_location.GetName]."
  flavor_kni.1000.a: "Hãy gửi đề nghị mua hòn đảo."
  kni_if_target_agrees: "Nếu [target_country.GetName] đồng ý:"
@@ -191,7 +192,7 @@
  flavor_kni.1003.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_kni.1003.a.entry: "$common_string_curses$"
  flavor_kni.1003.a.t: "[target_country.GetName] đã từ chối bán [target_location.GetName] cho chúng tôi."
-
+ 
  #The Sale of the Colonies
  flavor_kni.2000.title: "Việc bán các thuộc địa"
  flavor_kni.2000.entry: "$flavor_kni.2000.title$"

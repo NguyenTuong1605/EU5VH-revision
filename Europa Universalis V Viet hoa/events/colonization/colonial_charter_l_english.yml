@@ -43,18 +43,23 @@
  colonial_charter.10.b: "Họ có thể tự xoay xở được."
 
 
- #
- colonial_charter.100.title: "Thuộc địa của [SCOPE.sProvince('target').GetNameWithNoTooltip]"
- colonial_charter.100.desc: "Hiến chương mà chúng ta lập ra để thuộc địa hóa [SCOPE.sProvince('target').GetName] giờ đã hoàn thành vai trò của nó, và nó đã trở thành một thuộc địa hoạt động đầy đủ. Giờ chúng ta cần quyết định xem chúng ta muốn quản lý lãnh thổ này như thế nào!"
- colonial_charter.100.a: "Thành lập một quốc gia thuộc địa mới."
- colonial_charter.100.b: "Hãy để nó tham gia [SCOPE.sCountry('first_neighboring_country').GetNameWithNoTooltip]."
- colonial_charter.100.c: "Hãy để nó tham gia [SCOPE.sCountry('second_neighboring_country').GetNameWithNoTooltip]."
- colonial_charter.100.d: "Tạm thời cứ để nó là một phần của [ROOT.GetCountry.GetNameWithNoTooltip]!"
- colonial_charter.100.e: "Sao không bắt đầu một cuộc sống mới ở thuộc địa?"
- colonial_charter.100.f: "Hãy để nó tham gia [SCOPE.sCountry('regional_subject').GetNameWithNoTooltip]."
- colonial_charter.100.g: "Hãy để nó tham gia [SCOPE.sCountry('scope_adjacent_area_subject').GetNameWithNoTooltip]."
- colonial_charter.100.h: "Hãy để nó tham gia [SCOPE.sCountry('scope_area_subject').GetNameWithNoTooltip]."
- colonial_charter.100.e.tt: "#R Chuyển sang chơi với tư cách là Thần dân thuộc địa mới.#!"
+
+
+ COLONIAL_CHARTER_COMPLETED: "The colonization of $PROVINCE$ is complete. $GOAL$."
+
+ CHARTER_GOAL_NONE: "Outcome: Not Set"
+ CHARTER_GOAL_FORM_NATION_LABEL: "Form Colonial Nation"
+ CHARTER_GOAL_EXPAND_TO: "Give to $SUBJECT$"
+ CHARTER_GOAL_EXPAND_AUTO: "Give to Best Subject"
+ CHARTER_GOAL_KEEP_TERRITORY_LABEL: "Keep as Territory"
+
+ CHARTER_GOAL_AUTO_NAME: "Automated"
+ CHARTER_GOAL_FORM_NATION_NAME: "Form Colonial Nation"
+ CHARTER_GOAL_EXPAND_SUBJECT_NAME: "Give to Colonial Subject"
+ CHARTER_GOAL_KEEP_TERRITORY_NAME: "Keep as Territory"
+
+ set_colonial_charter_goal_form_nation: "Plan: Form Colonial Nation"
+ set_colonial_charter_goal_keep_territory: "Plan: Keep as Territory"
 
  colonial_charter.200.title: "Thuộc địa thất bại của [target.GetNameWithNoTooltip]"
  colonial_charter.200.desc: "Hiến chương mà chúng ta lập ra để thuộc địa hóa [target.GetNameWithNoTooltip] đã hoàn toàn thất bại; [attacker.GetLongName] đã thành công hơn và đánh bại tất cả các nỗ lực của chúng ta!"

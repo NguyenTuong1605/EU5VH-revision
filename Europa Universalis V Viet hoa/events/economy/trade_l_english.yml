@@ -23,7 +23,7 @@
  trade.5.desc: "Một trong những thương nhân của chúng ta ở [target_market.GetName] đã trở về nhà trong cảnh nghèo khó sau khi mất hết tiền. Ông ta đã phá sản, và chúng ta sẽ không còn nhận được lợi ích từ việc buôn bán của ông ta nữa."
  bankrupt_merchant: "Thương nhân phá sản"
  trade.5.a: "Anh ấy không thể làm được..."
- trade.5.b: "Hãy cứu anh ấy"
+ trade.5.b: "Hãy cứu anh ấy" 
  trade.6.title: "Tàu buôn bị đắm!"
  trade.6.desc: "Một thương nhân đã mất tích trên biển khi đang buôn bán ở [target_market.GetName], mang theo toàn bộ hàng hóa của mình xuống đáy biển."
  trade.6.a: "Thật đáng tiếc"

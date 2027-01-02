@@ -15,9 +15,9 @@
  PARLIAMENT_MODIFIER_WHEN_DEBATED: "Trong khi vấn đề đang được tranh luận:"
  PARLIAMENT_ESTATE_EXTRA_POWER_WHEN_DEBATED: "Việc chọn vấn đề này sẽ thêm $VAL|2+=%$ vào sự ủng hộ của quốc hội cơ bản"
  PARLIAMENT_SPECIAL_STATUS_EXTRA_POWER_WHEN_DEBATED: "Việc lựa chọn vấn đề này sẽ thuyết phục thêm nhiều quốc gia $SPECIAL_STATUS$ ủng hộ nghị viện bằng cách $VAL|2+=%$"
-
+ 
  EXTRA_SUPPORT_INFO_FOR_ISSUE_NONE: "#T $crown_estate$ Vấn đề#!\nĐây là một vấn đề có lợi cho các mục tiêu của $crown_estate$ nên không có sự hỗ trợ nào nữa trong [parliament|e] để chuyển tiếp vấn đề này."
-
+ 
  EXTRA_SUPPORT_INFO_FOR_ISSUE: "#T [PARLIAMENT_ISSUE.GetEstateType.GetNameWithNoTooltip] Vấn đề#!\nViệc chọn vấn đề này sẽ bổ sung $VAL|2+=%$ vào sự ủng hộ của quốc hội, vì [PARLIAMENT_ISSUE.GetEstateType.GetName] đang ủng hộ vấn đề này."
 
  BASE_SPECIAL_STATUS_SUPPORT: "Sao lưu trạng thái"
@@ -32,16 +32,17 @@
  PARLIAMENT_CURRENT_SUPPORT: "Tỷ lệ ủng hộ hiện tại của quốc hội là: $SUPPORT$%"
 
  NO_POSSIBLE_AGENDAS: "@trigger_no! Không còn [parliament_agendas|e] khả thi nào nữa."
+ PARLIAMENT_TYPE_ALREADY_SELECTED: "@trigger_no! This is already our current [parliament_type|e]."
 
  LAWS_THAT_CAN_BE_DEBATED: "Các chính sách có thể được tranh luận"
  IO_PARLIAMENT_NO_LAWS_CALL_DIET: "@trigger_no! Không có [laws|e] nào để tranh luận. Hãy kiểm tra Hiến pháp Hoàng gia để xem tất cả các điều luật."
-
+ 
  ACTIVE_PARLIAMENT_SUPPORT_POWER: "Cơ sở là $VAL|2G$ [estate_power|e] được sửa đổi bởi những điều sau:"
  ACTIVE_PARLIAMENT_SUPPORT_IMPORTANCE: "Tầm quan trọng của chương trình nghị sự: $VAL|2+=%$"
  ACTIVE_PARLIAMENT_SUPPORT_SATISFACTION: "[estate_satisfaction|e]: $VAL|2+=%$"
  PARLIAMENT_AGENDA_SUPPORT_TT: "#T Tác động hỗ trợ#!"
  ACTIVE_PARLIAMENT_REPEAT: "Các chương trình nghị sự lặp lại: $VAL|2+=%$"
-
+ 
  ACCEPT_AGENDA: "Chấp nhận chương trình nghị sự"
  ACCEPT_AGENDA_TT: "Chấp nhận $NAME$"
  ACCEPT_AGENDA_EFFECT: "Nhận được sự ủng hộ $VAL|2+=%$ ở [parliament|e]."
@@ -60,25 +61,35 @@
 
  #Actions
  call_parliament: "Hãy gọi điện cho Quốc hội"
- call_parliament_desc: "Điều này sẽ triệu tập Quốc hội nhằm tìm kiếm sự hỗ trợ để giải quyết một [parliament_issue|e], thay đổi [policies|e] trong [laws|e] của chúng ta, tạo ra một [casus_belli|e], nâng cao hơn [taxes|e] hoặc lớn hơn [army_levies|e] và [navy_levies|e].\n\nTrong phiên họp này, chúng ta sẽ nhận được các hiệu ứng sau: [ShowModifier('parliament_in_session')], [ShowModifier('parliament_location')]; và hoặc [ShowModifier('parliament_in_capital')] hoặc [ShowModifier('parliament_outside_capital')] tùy thuộc vào [location|e] đã chọn.\n\n\n"
-
+ call_parliament_desc: "Điều này sẽ triệu tập Quốc hội nhằm tìm kiếm sự hỗ trợ để giải quyết một [parliament_issue|e], thay đổi [policies|e] trong [laws|e] của chúng ta, tạo ra một [casus_belli|e], nâng cao hơn [taxes|e] hoặc lớn hơn [army_levies|e] và [navy_levies|e].\n\nTrong phiên họp này, chúng ta sẽ nhận được các hiệu ứng sau: [ShowModifier('parliament_in_session')], [ShowModifier('parliament_location')]; và hoặc [ShowModifier('parliament_in_capital')] hoặc [ShowModifier('parliament_outside_capital')] tùy thuộc vào [location|e] đã chọn."
+ 
  request_more_taxes: "Yêu cầu bổ sung thuế"
  request_more_taxes_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] cho phép chúng tôi thu thập thêm [tax|e] từ [estates|e]."
-
+ 
  ask_for_larger_levies: "Yêu cầu mức thuế cao hơn"
  ask_for_larger_levies_desc: "Yêu cầu [estates|e] của [Player.GetGovernment.GetParliament.GetName] chúng tôi cung cấp [army_levies|e] và [navy_levies|e] lớn hơn khi được yêu cầu."
-
+ 
  ask_for_law_changes: "Yêu cầu thay đổi luật"
  ask_for_law_changes_desc: "Yêu cầu [estates|e] phê duyệt việc chúng tôi thay đổi một [policy|e] cụ thể trong [laws|e] của chúng tôi."
  ask_for_law_changes_select_law_title: "Chọn một [law|e] mà [Player.GetGovernment.GetParliament.GetName] của chúng tôi sẽ đồng ý thay đổi."
  ask_for_law_changes_select_policies_title: "Chọn một [policy|e] mà [Player.GetGovernment.GetParliament.GetName] của chúng tôi sẽ đồng ý thay đổi."
+ ask_for_law_changes_price_reason: "Parliament Debate"
 
+ declare_holidays_request: "Declare Holidays"
+ declare_holidays_request_desc: "Declaring an upcoming day to be a holiday for all our people will garner us popular support and also help us stabilize our affairs."
 
+ seat_the_itinerant_court: "Seat the Itinerant Court"
+ seat_the_itinerant_court_desc: "Re-seating the roaming court moves the [ShowBuildingTypeName('itinerant_court_seat')] to a [location|e] of our choosing, projecting [proximity|e] there with a temporary boost while the court settles in."
+ seat_the_itinerant_court_select_title: "Select the [location|e] where the royal court shall sit"
+ seat_the_itinerant_court_passed_tt: "The [ShowBuildingTypeName('itinerant_court_seat')] is moved to the chosen [location|e], which becomes the realm's roaming proximity source."
+ seat_the_itinerant_court_in_session_tt: "The chosen [location|e] gains [Player.GetStaticModifier('itinerant_court_in_session').GetNameWithTooltip] for 1 year."
+ 
+ 
  prepare_for_war_select_title: "Chọn [country|e] để nhận [casus_belli|e]"
  prepare_for_war_select_province_title: "Chọn [province|e] để đặt làm [war_goal|e]"
  select_a_country_to_get_casus_belli_on: "Chọn một [country|e] mà [Player.GetGovernment.GetParliament.GetName] của chúng tôi sẽ cấp cho chúng tôi một [casus_belli|e]."
  prepare_for_war: "Tạo ra lý do gây chiến"
- prepare_for_war_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] phê duyệt một [war|e] bằng cách cung cấp cho chúng tôi một [casus_belli|e] hợp lệ.\n• Chúng tôi sẽ chọn một quốc gia không phải là [rebel|e] quốc gia hoặc [subject|e] của chúng tôi, nằm trong [diplomatic_range|e] của chúng tôi và hiện tại chúng tôi không có [truce|e], để nhận được: \n[ShowCasusBelliName('cb_parliament_conquer_province')] [casus_belli|e].\n• [casus_belli|e] sẽ kéo dài [GetDefine('NDiplomacy','CASUS_BELLI_MONTHS')] tháng ([Divide_int32(GetDefine('NDiplomacy','CASUS_BELLI_MONTHS'), '(int32)12')] năm).\n"
+ prepare_for_war_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] phê duyệt một [war|e] bằng cách cung cấp cho chúng tôi một [casus_belli|e] hợp lệ.\n• Chúng tôi sẽ chọn một quốc gia không phải là [rebel|e] quốc gia hoặc [subject|e] của chúng tôi, nằm trong [diplomatic_range|e] của chúng tôi và hiện tại chúng tôi không có [truce|e], để nhận được: \n[ShowCasusBelliName('cb_parliament_conquer_province')] [casus_belli|e].\n• [casus_belli|e] sẽ kéo dài [GetDefine('NDiplomacy','CASUS_BELLI_MONTHS')] tháng ([Divide_int32(GetDefine('NDiplomacy','CASUS_BELLI_MONTHS'), '(int32)12')] năm)."
  PARLIAMENT_IN_SESSION: "[Player.GetGovernment.GetParliament.GetName] trong Phiên"
 
  #Issues
@@ -271,11 +282,11 @@
  appease_english_population_desc: "Thần dân của chúng ta ở Anh đã thể hiện sự bất mãn bất chấp tuyên bố của chúng ta. Việc cho họ thấy rằng chúng ta không phải là kẻ áp bức có thể giúp xoa dịu họ."
  increase_control_in_britain: "Tăng cường kiểm soát ở Anh"
  increase_control_in_britain_desc: "Quần đảo Anh bị tách biệt khỏi phần còn lại của lục địa châu Âu, khiến việc cai trị chúng ta trở nên khó khăn hơn. Chúng ta cần nỗ lực để vượt qua thách thức này và tăng cường quyền kiểm soát của mình ở đó."
-
+ 
  tolerance_of_non_hindus: "Sự khoan dung đối với người ngoại đạo"
  tolerance_of_non_hindus_desc: "Vì vương quốc của chúng ta là một quốc gia đa tôn giáo, và người cai trị lại tin tưởng vào sự khoan dung, chúng ta nên cho phép những tín ngưỡng khác nhau này tồn tại trong đất nước mình."
- VIJ_ALL_NON_HINDU_POPS_GAIN_SATISFACTION: "Tất cả [heretics|e] và [heathen|e] [pops|e] của chúng ta sẽ đạt được [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]."
-
+ VIJ_ALL_NON_HINDU_POPS_GAIN_SATISFACTION: "Tất cả [heretics|e] và [heathen|e] [pops|e] của chúng ta sẽ đạt được [ShowNamedValue('pop_satisfaction_severe_bonus')|+=2%] [pop_satisfaction|e]." 
+ 
  increase_non_hindu_control: "Kiểm soát những người ngoại đạo"
  increase_non_hindu_control_desc: "Thay vì để đất nước ta tràn ngập nhiều tín ngưỡng khác nhau, chúng ta nên cố gắng kiểm soát chúng chặt chẽ hơn để tránh họ nổi loạn."
  VIJ_ALL_NON_HINDU_POPS_LOCATIONS_GAIN_CONTROL: "Tất cả [locations|e] của chúng tôi với ít nhất #Y 5%#! [heretics|e] hoặc [heathen|e] [pops|e] sẽ nhận được [ShowNamedValue('control_mild_bonus')|+=2%] [control|e]."
@@ -319,7 +330,8 @@
  union_enforce_law_implementation: "Thực thi pháp luật"
  union_enforce_law_implementation_desc: "Một số thành viên của [GetInternationalOrganizationType('union').GetName] hoặc là người mới hoặc đã tìm cách đẩy lùi mọi nỗ lực tập trung hóa $union$. Cần phải thực thi những luật này ở mỗi thành viên nếu chúng ta muốn sáp nhập các thành viên khác một cách suôn sẻ."
  union_enforce_law_implementation_at: "Mỗi [member|e] đặt [union_integration_level_member|e] của họ trong [THIS.GetInternationalOrganization.GetName] thành [THIS.GetInternationalOrganization.GetModifierValueString('union_integration_level')]"
-
+ union_enforcement_parliament_failed_cd: "Enforce Law Implementation"
+ 
  #Agendas
  #Agenda to add a privilege for the estate
  pa_add_privilege: "Cấp đặc quyền"
@@ -1052,3 +1064,98 @@
  STATIC_MODIFIER_NAME_parl_parish_waypoints_mod: "Các điểm mốc giáo xứ"
  STATIC_MODIFIER_NAME_parl_coastal_posts_mod: "Các trạm giao dịch ven biển"
  STATIC_MODIFIER_NAME_parl_road_corvee_mod: "Bảo trì đường Corveé"
+ STATIC_MODIFIER_NAME_parl_standing_regiments_mod: "Standing Regiments"
+ STATIC_MODIFIER_NAME_parl_wartime_conscription_mod: "Wartime Conscription"
+ STATIC_MODIFIER_NAME_parl_industrial_workshops_mod: "Industrial Workshops"
+ STATIC_MODIFIER_NAME_parl_wartime_officer_corps_mod: "Reinforced Officer Corps"
+
+ establish_standing_regiments: "Establish Standing Regiments"
+ establish_standing_regiments_desc: "The age of mustering retainers at need has passed. Our noble houses should instead furnish trained officers to lead regiments kept permanent in royal service, a fighting force that owes its discipline to the crown rather than to its lord."
+ mandate_wartime_conscription: "Mandate Wartime Conscription"
+ mandate_wartime_conscription_desc: "Our enemies field armies of conscripted men, and we must do the same. Drawing reserves and recruits through the parish rolls will swell our forces in this hour of need."
+ promote_industrial_workshops: "Promote Industrial Workshops"
+ promote_industrial_workshops_desc: "The craft brotherhoods that once sustained our towns can no longer match the output our age demands. We should invest in the new manufactories and mechanized workshops that produce far more, far faster, and let our trades meet the times."
+ wartime_officer_corps: "Reinforce the Officer Corps"
+ wartime_officer_corps_desc: "The shock of cavalry no longer wins the day. What carries a battle now is the skill of those who command, and parliament should give the army its pick of our finest, trained and posted before the campaign opens."
+
+ pa_accept_estate_culture: "Accept Our Culture"
+ pa_accept_estate_culture_simple: "Bribe Estate"
+ pa_accept_estate_culture_desc: "The [estate|e] demands that the dominant [culture|e] of its people be granted official acceptance."
+
+ pa_add_discriminated_culture: "Discriminate Against Negative Culture"
+ pa_add_discriminated_culture_simple: "Bribe Estate"
+ pa_add_discriminated_culture_desc: "The dominant people of our [estate|e] dislike another [culture|e] and demand that we discriminate against them."
+ pa_add_discriminated_culture_enemy: "Discriminate Against Enemy Culture"
+ pa_add_discriminated_culture_enemy_simple: "Bribe Estate"
+ pa_add_discriminated_culture_enemy_desc: "The dominant people of our [estate|e] hate another [culture|e] and demand that we discriminate against them."
+
+ pa_remove_tolerated_culture_negative: "Stop Tolerating Negative Culture"
+ pa_remove_tolerated_culture_negative_simple: "Bribe Estate"
+ pa_remove_tolerated_culture_negative_desc: "The dominant people of our [estate|e] dislike another [culture|e] and demand that we stop tolerating them."
+ pa_remove_tolerated_culture_enemy: "Stop Tolerating Enemy Culture"
+ pa_remove_tolerated_culture_enemy_simple: "Bribe Estate"
+ pa_remove_tolerated_culture_enemy_desc: "The dominant people of our [estate|e] hate another [culture|e] and demand that we stop tolerating them."
+
+ pa_remove_accepted_culture_negative: "Stop Accepting Negative Culture"
+ pa_remove_accepted_culture_negative_simple: "Bribe Estate"
+ pa_remove_accepted_culture_negative_desc: "The dominant people of our [estate|e] dislike another [culture|e] and demand that we stop accepting them."
+ pa_remove_accepted_culture_enemy: "Stop Accepting Enemy Culture"
+ pa_remove_accepted_culture_enemy_simple: "Bribe Estate"
+ pa_remove_accepted_culture_enemy_desc: "The dominant people of our [estate|e] hate another [culture|e] and demand that we stop accepting them."
+
+ pa_remove_discriminated_culture_positive: "Stop Discriminating Positive Culture"
+ pa_remove_discriminated_culture_positive_simple: "Bribe Estate"
+ pa_remove_discriminated_culture_positive_desc: "The dominant people of our [estate|e] like another [culture|e] and demand that we stop discriminating against them."
+ pa_remove_discriminated_culture_kindred: "Stop Discriminating Kindred Culture"
+ pa_remove_discriminated_culture_kindred_simple: "Bribe Estate"
+ pa_remove_discriminated_culture_kindred_desc: "The dominant people of our [estate|e] love another [culture|e] and demand that we stop discriminating against them."
+
+ pa_add_tolerated_culture_positive: "Tolerate Positive Culture"
+ pa_add_tolerated_culture_positive_simple: "Bribe Estate"
+ pa_add_tolerated_culture_positive_desc: "The dominant people of our [estate|e] like another [culture|e] and demand that we tolerate them."
+ pa_add_tolerated_culture_kindred: "Tolerate Kindred Culture"
+ pa_add_tolerated_culture_kindred_simple: "Bribe Estate"
+ pa_add_tolerated_culture_kindred_desc: "The dominant people of our [estate|e] love another [culture|e] and demand that we tolerate them."
+
+ pa_add_accepted_culture_positive: "Accept Positive Culture"
+ pa_add_accepted_culture_positive_simple: "Bribe Estate"
+ pa_add_accepted_culture_positive_desc: "The dominant people of our [estate|e] like another [culture|e] and demand that we accept them as our own."
+ pa_add_accepted_culture_kindred: "Accept Kindred Culture"
+ pa_add_accepted_culture_kindred_simple: "Bribe Estate"
+ pa_add_accepted_culture_kindred_desc: "The dominant people of our [estate|e] love another [culture|e] and demand that we accept them as our own."
+ pa_convert_to_estate_religion: "Convert to Our Religion"
+ pa_convert_to_estate_religion_simple: "Bribe Estate"
+ pa_convert_to_estate_religion_desc: "The [estate|e] demands that the country convert to the [religion|e] of its people."
+ pa_change_court_language_to_estate_language: "Change Court Language"
+ pa_change_court_language_to_estate_language_simple: "Bribe Estate"
+ pa_change_court_language_to_estate_language_desc: "The [estate|e] demands that the [court_language|e] be changed to one that better reflects its identity."
+ pa_change_liturgical_language_to_estate_language: "Change Liturgical Language"
+ pa_change_liturgical_language_to_estate_language_simple: "Bribe Estate"
+ pa_change_liturgical_language_to_estate_language_desc: "The [estate|e] demands that the [liturgical_language|e] be changed to one that better reflects its identity."
+ force_parliament_support: "Apply Political Pressure"
+ force_parliament_support_desc: "Spend [political_influence|e] to strong-arm the [estates|e] sitting in [parliament|e] into backing the current [parliament_issue|e]. Every [estate|e] with a seat in [parliament|e] resents the coercion."
+
+ pa_join_crusade_nobles: "Take Up the Cross"
+ pa_join_crusade_nobles_simple: "Bribe Estate"
+ pa_join_crusade_nobles_desc: "Our nobles are stirred by tales of the Crusade and demand that we join the holy war to win honor at the side of the faithful."
+ pa_join_crusade_clergy: "Answer the Holy Call"
+ pa_join_crusade_clergy_simple: "Bribe Estate"
+ pa_join_crusade_clergy_desc: "Our clergy insist it is our sacred duty to join the Crusade, and will not rest until the realm has taken up the holy war."
+
+ pa_tribes_pasture_rights: "Guarantee Pasture Rights"
+ pa_tribes_pasture_rights_simple: "Grant Pasture Rights"
+ pa_tribes_pasture_rights_desc: "The tribes of our [estate|e] demand guaranteed access to pasture and grazing lands for their herds."
+ pa_tribes_subsidies: "Subsidize the Tribes"
+ pa_tribes_subsidies_simple: "Grant Subsidies"
+ pa_tribes_subsidies_desc: "The chiefs of our [estate|e] demand a formal subsidy from the treasury to secure their continued loyalty."
+ pa_tribes_punish_rival: "Punish a Rival Tribe"
+ pa_tribes_punish_rival_simple: "Sanction a Raid"
+ pa_tribes_punish_rival_desc: "Our [estate|e] presses us to move against a rival tribe and settle an old feud by force."
+
+ iw_militarize_country: "Militarize the Nation"
+ iw_militarize_country_desc: "Call upon [parliament|e] to support an emergency military buildup, granting [army_tradition|e] and hardening our most experienced [army|e]."
+ pa_endow_order_holding: "Endow a New Order Holding"
+ pa_endow_order_holding_simple: "Bribe Estate"
+ pa_endow_order_holding_desc: "The [estate|e] demands the realm endow a new [holding|E] for one of its religious orders."
+ crown_expel_order_holding: "Expel a Religious Order"
+ crown_expel_order_holding_desc: "The Crown moves to expel a religious order from one of our [holdings|E], curbing its sway over the realm."

@@ -24,7 +24,7 @@
 
  flavor_eth.22.title: "Sự giúp đỡ từ phương Tây"
  flavor_eth.22.entry: "$flavor_eth.22.title$"
- flavor_eth.22.desc: "Một hạm đội nhỏ, chở vũ khí và binh lính, đã đến bờ biển của chúng ta. Người chỉ huy của những binh lính này mang theo một bức thư từ quốc vương của họ, nói rằng 'Cả hai chúng ta đều là những vị vua Cơ Đốc giáo, đoàn kết trong cuộc đấu tranh chống lại những kẻ ngoại đạo.[GetCountry('POR').GetAdjective]"
+ flavor_eth.22.desc: "Một hạm đội nhỏ, chở vũ khí và binh lính, đã đến bờ biển của chúng ta. Người chỉ huy của những binh lính này mang theo một bức thư từ quốc vương của họ, nói rằng 'Cả hai chúng ta đều là những vị vua Cơ Đốc giáo, đoàn kết trong cuộc đấu tranh chống lại những kẻ ngoại đạo."
  flavor_eth.22.a: "Chúa thật tốt lành!"
  STATIC_MODIFIER_NAME_eth_mil_aid_from_portugal: "Viện trợ quân sự từ Bồ Đào Nha"
  STATIC_MODIFIER_DESC_eth_mil_aid_from_portugal: "Viện trợ quân sự từ những anh em cùng đức tin, chống lại những kẻ ngoại đạo mà chúng ta cùng coi là kẻ thù."
@@ -52,7 +52,7 @@
  flavor_eth.50.a: "Đã đến lúc cần có một thủ đô vĩnh viễn."
  flavor_eth.50.b: "Chúng ta đừng nên đoạn tuyệt với truyền thống."
 
- flavor_eth.60.title: " Bị cướp bóc[ShowLocationNameWithNoTooltip('debra_berhan')]"
+ flavor_eth.60.title: "[ShowLocationNameWithNoTooltip('debra_berhan')] bị Cướp phá"
  flavor_eth.60.entry: "Debre Berhan cướp bóc"
  flavor_eth.60.desc: "Những truyền thống cũ khó mà thay đổi và khi vùng nông thôn [ShowLocationName('debra_berhan')] đang bị cướp phá, kinh đô mới đang bị bỏ rơi bởi tất cả mọi người, từ các cận thần cho đến cậu bé giữ ngựa thấp kém nhất. Chúng ta không còn lựa chọn nào khác ngoài việc khôi phục lại tục lệ có một triều đình lưu động."
  flavor_eth.60.a: "Chúng ta phải chuyển đến các tỉnh."
@@ -115,7 +115,7 @@
 
  flavor_eth.100.title: "Các Dòng Tu Viện"
  flavor_eth.100.entry: "$flavor_eth.100.title$"
- flavor_eth.100.desc: "Một trong những thế mạnh lớn nhất của Giáo hội [ROOT.GetCountry.GetAdjective] là số lượng lớn các tu viện thành công nằm rải rác khắp vùng đất của chúng ta. Các dòng tu đã đóng góp vào sự thành công của đất nước bằng cách thành lập các tu viện mới ở những vùng đất mới chinh phục và truyền bá đức tin chân chính ở đó. Các tu viện của [ROOT.GetCountry.GetNameWithNoTooltip] cũng là nguồn giáo dục cho  [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và các nhà quản lý của [ROOT.GetCountry.GetAdjectiveWithNoTooltip], và do đó đã đóng góp rất lớn vào sự hồi sinh của Giáo hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] trong những năm qua. \n\n Mặt khác, các tu viện và các dòng tu điều hành chúng đã trở nên giàu có và tự chủ hơn."
+ flavor_eth.100.desc: "Một trong những thế mạnh lớn nhất của Giáo hội [ROOT.GetCountry.GetAdjective] là số lượng lớn các tu viện thành công nằm rải rác khắp vùng đất của chúng ta. Các dòng tu đã đóng góp vào sự thành công của đất nước bằng cách thành lập các tu viện mới ở những vùng đất mới chinh phục và truyền bá đức tin chân chính ở đó. Các tu viện của [ROOT.GetCountry.GetNameWithNoTooltip] cũng là nguồn giáo dục cho [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và các nhà quản lý của [ROOT.GetCountry.GetAdjectiveWithNoTooltip], và do đó đã đóng góp rất lớn vào sự hồi sinh của Giáo hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip] trong những năm qua. \n\n Mặt khác, các tu viện và các dòng tu điều hành chúng đã trở nên giàu có và tự chủ hơn."
  flavor_eth.100.a: "Hãy cố gắng kiềm chế họ."
  flavor_eth.100.b: "Bảo vệ các đặc quyền của các dòng tu."
 
@@ -227,16 +227,17 @@
  flavor_eth.165.desc: "Với mong muốn bảo vệ đức tin [ShowReligionAdjective('miaphysite')], [target_character.GetName] muốn viết một luận thuyết có tên là $confession_of_faith$. [target_character.GetSheHe|U] nói rằng nó sẽ củng cố những ý tưởng mà mọi tín đồ đã tuân theo, chẳng hạn như việc giữ ngày Sa-bát và cấm ăn thịt lợn. Có lẽ chúng ta có thể cho phép [target_character.GetHerHim] viết nó, nhưng [ROOT.GetCountry.GetName] sẽ phải trả một phần ngân khố của mình."
  flavor_eth.165.a: "Bất cứ điều gì cho [ShowReligionNameWithNoTooltip('miaphysite')]."
  flavor_eth.165.b: "Chúng ta đã vượt qua thời đại của những cuộc tranh luận tôn giáo."
+ 
 
-
- flavor_eth.200.title: "[ewostatewos.GetNameWithNoTooltip] Nhà sư" #senafe Debre Mariam https:///en.wikipedia.org/wiki/Debre_Mariam
+ flavor_eth.200.title: "[ewostatewos.GetNameWithNoTooltip] Nhà sư" #senafe Debre Mariam https://en.wikipedia.org/wiki/Debre_Mariam
  flavor_eth.200.entry: "Ewostatewos, nhà sư"
  flavor_eth.200.desc: "Trong những chuyến đi khắp đất nước để thăm các vị lãnh đạo, chúng tôi đã gặp một người thông thái đang giảng dạy cho dân thường. [ewostatewos.GetName] là một nhà sư và lãnh đạo tôn giáo đến từ phía bắc [ROOT.GetCountry.GetFlavorRank] của chúng tôi, ông có một tu viện và một số ít đệ tử, nhưng chỉ sau vài phút nghe bài giảng của ông, giám mục của chúng tôi đã nhanh chóng tỏ ra khó chịu với ông. \n\n[ewostatewos.GetNameWithNoTooltip] tuyên bố bảo vệ phong tục cổ xưa của [GetCountry('ETH').GetAdjective] [ShowReligionName('miaphysite')] dân thường là coi cả thứ Bảy và Chủ Nhật là ngày lễ. Giám mục của chúng tôi thì nói rằng giáo lý đó đi ngược lại mệnh lệnh của tộc trưởng chúng tôi ở [ShowLocationName('alexandria')] và có thể dẫn đến đủ loại vấn đề. Trong tâm trí ông, cách duy nhất là trừng phạt [ewostatewos.GetNameWithNoTooltip] vì đã dạy điều đó, để làm gương và không ai đi theo bước chân sai lầm của ông."
  flavor_eth.200.a: "Hãy làm theo lời khuyên của giám mục."
  flavor_eth.200.b: "Không cần phải trừng phạt, anh ta có thể đi nơi khác."
- flavor_eth.200.c: "Ông Ewostatewos có vẻ khôn ngoan hơn Giám mục của chúng ta, ông ấy có thể sẽ được bổ nhiệm vào vị trí đó.[ewostatewos.GetShortNameWithNoTooltip][ewostatewos.GetSheHe]"
+ flavor_eth.200.c: "Ông Ewostatewos có vẻ khôn ngoan hơn Giám mục của chúng ta, ông ấy có thể sẽ được bổ nhiệm vào vị trí đó."
+ flavor_eth.200.c.entry: "$name_eustathius.ethiopic_language$ seems wiser than our Bishop, he may get the position."
  flavor_eth.200.d: "Thực ra chúng tôi cũng quan tâm đến những điều ông ấy có thể dạy."
-
+ 
  flavor_eth.201.title: "[ewostatewos.GetNameWithNoTooltip], [GetCountry('ETH').GetAdjectiveWithNoTooltip] Nhà sư"
  flavor_eth.201.desc: "[ewostatewos.GetName] là một [ShowReligionAdjective('miaphysite')] nhà sư đến từ phía bắc của [GetCountry('ETH').GetName]. Chúng tôi được biết rằng ông ấy đến [ROOT.GetCountry.GetFlavorRank] của chúng tôi để trốn tránh sự bức hại vì những giáo lý không chính thống của mình và đang tìm kiếm sự chấp nhận của các [ShowReligionAdjectiveWithNoTooltip('miaphysite')] nhà lãnh đạo ở thủ đô của chúng tôi."
  flavor_eth.201.descB: "[ewostatewos.GetName] là một [ShowReligionAdjective('miaphysite')] nhà sư đến từ phía bắc của [GetCountry('ETH').GetName]. Chúng tôi được biết rằng ông ấy đã đến [ROOT.GetCountry.GetFlavorRank] của chúng tôi để trốn tránh sự bức hại vì những giáo lý không chính thống của mình và có ý định tìm kiếm sự chấp nhận của các [ShowReligionAdjectiveWithNoTooltip('miaphysite')] nhà lãnh đạo ở kinh đô của chúng tôi.\n\n Nhưng may mắn đã không mỉm cười với ông ấy, và chúng tôi được biết ông ấy đã chết trên đường đến đây."
@@ -248,7 +249,8 @@
  flavor_eth.202.title: "Bảy môn đệ của [ewostatewos.GetNameWithNoTooltip]"
  flavor_eth.202.desc: "Những người theo [ewostatewos.GetName], vị sư bất mãn, hầu như đã biến mất trong thời gian sư phụ của họ vắng mặt và chúng tôi gần như đã quên mất ông ấy, đến mức sự trở lại của họ đã không được chúng tôi chú ý.\n\nTrong khi đó, họ đã xây dựng lại tu viện cũ của ông ấy và bắt đầu xây dựng những tu viện khác của riêng họ. Phe phái tu viện mới này bắt đầu tự gọi mình là #italic Ngôi nhà của [ewostatewos.GetNameWithNoTooltip]#!"
  house_of_ewostatewos_name: "Nhà Ewostatewos"
- flavor_eth.202.a: "Hãy cử một giáo sĩ tên Anorewos đến nói chuyện với họ.[anorewos.GetNameWithNoTooltip]"
+ flavor_eth.202.a: "Hãy cử một giáo sĩ tên Anorewos đến nói chuyện với họ."
+ flavor_eth.202.a.entry: "Send a clergyman $name_anorewos$, to talk to them."
  flavor_eth.202.b: "Chúng dám bất tuân lệnh [ROOT.GetCountry.GetGovernment.GetRulerTitle]! Không có cơ hội thứ hai!"
  flavor_eth.202.b.entry: "Chúng dám bất tuân lệnh ông ta! Không có cơ hội thứ hai!"
  flavor_eth.202.c: "Chúng tôi vẫn không quan tâm."
@@ -324,11 +326,11 @@
  flavor_eth.261.desc: "[target_country2.GetName] đã đề nghị chúng ta một khoản tiền nếu chúng ta bán cho họ một số vũ khí của mình, cụ thể là nafts. Chúng ta có thể chấp nhận, nhưng điều đó sẽ cho phép họ có khả năng sử dụng chúng chống lại chúng ta."
  flavor_eth.261.a: "Việc đó sẽ không bao giờ phản tác dụng."
  flavor_eth.261.b: "Chúng sẽ không có được vũ khí của chúng ta!"
-
+ 
  flavor_eth_270_title_common: "[target_character2.GetNameWithNoTooltip] Các cuộc nổi dậy"
 
  flavor_eth.270.title: "$flavor_eth_270_title_common$"
- flavor_eth.270.entry: "$IFA$"
+ flavor_eth.270.entry: "$flavor_eth.270.title$"
  flavor_eth.270.desc: "Do dân số [ShowReligionGroupAdjective('muslim')] của chúng ta ngày càng tăng trong [ROOT.GetCountry.GetName], thống đốc của vùng đất này, [target_character2.GetName], một tín đồ của [ShowReligionGroupNameWithNoTooltip('muslim')], muốn nổi dậy chống lại [GetCountry('ETH').GetName]. [target_character2.GetSheHe|U] sẵn sàng vung kiếm chống lại kẻ thù [target_character2.GetHerHis]."
  flavor_eth.270.a: "Chúng ta sẽ thoát khỏi đây."
  flavor_eth.270.b: "Đó không phải là một việc đáng làm."

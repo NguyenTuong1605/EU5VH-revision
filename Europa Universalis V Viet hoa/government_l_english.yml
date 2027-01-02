@@ -1,7 +1,7 @@
 ﻿l_english:
  #
  # Warnings
- UNSTABLE_UNION_WARNING: "#Y Điều này $game_concept_succession_law$ có thể gây ra những hậu quả không mong muốn đối với bất kỳ công đoàn nào của chúng ta hiện tại hoặc trong tương lai.#!"
+ UNSTABLE_UNION_WARNING: "#Y Điều này $game_concept_succession_law$ có thể gây ra những hậu quả không mong muốn đối với bất kỳ liên hiệp nào của chúng ta hiện tại hoặc trong tương lai.#!"
  #
  # Custom Tags
  cannot_be_transferred: "Không thể chuyển nhượng"
@@ -20,15 +20,27 @@
  LOCK_ONGOING_RELATION_DESC: "Ngăn chặn quá trình tự động hóa thay đổi điều này [diplomatic_action]."
  UNLOCK_ONGOING_RELATION_DESC: "Cho phép tự động hóa thay đổi điều này [diplomatic_action]."
  SELECT_THIS_CABINET: "Chọn khe tủ này"
-
+ CABINET_ACTION_FILTER_ADM: "Administrative"
+ CABINET_ACTION_FILTER_ADM_TITLE: "Filter by Administrative"
+ CABINET_ACTION_FILTER_ADM_DESC: "Show only Administrative cabinet actions."
+ CABINET_ACTION_FILTER_DIP: "Diplomatic"
+ CABINET_ACTION_FILTER_DIP_TITLE: "Filter by Diplomatic"
+ CABINET_ACTION_FILTER_DIP_DESC: "Show only Diplomatic cabinet actions."
+ CABINET_ACTION_FILTER_MIL: "Military"
+ CABINET_ACTION_FILTER_MIL_TITLE: "Filter by Military"
+ CABINET_ACTION_FILTER_MIL_DESC: "Show only Military cabinet actions."
+ CABINET_ACTION_FILTER_RECOMMENDED: "Recommended"
+ CABINET_ACTION_FILTER_RECOMMENDED_TITLE: "Filter by Recommended"
+ CABINET_ACTION_FILTER_RECOMMENDED_DESC: "Show only the cabinet actions recommended for the issue you came here to solve."
+ 
  POLICY_IS_PART_OF_LAW: "Đây là một [policy|e] của [LAW.GetName] [law|e]."
 
  EXPANDED_CABINET_VIEW: "Chế độ xem tủ mở rộng"
  COMPACT_CABINET_VIEW: "Chế độ xem tủ nhỏ gọn"
-
-
+ 
+ 
  ESTATE_TYPE_GIVE_TAX_TO_OTHER: "$BULLET_WITH_TAB$Tùy thuộc vào [ShowModifierTypeName('global_peasant_enfranchisment')] thu nhập sẽ được chuyển cho [ESTATE_TYPE.GetName]."
-
+ 
  TAX_BASE_PEASANT_ENFRANCH: "[peasant_enfranchisement|e]: [Location.GetPeasantEnfranchisment|2G%] [peasant_enfranchisement_icon]"
  PEASANT_ENFRANCHISMENT: "Min $MIN|2%$ và Max là $MAX|2%$"
  PEASANT_ENFRANCHISMENT_TITLE: "[peasant_enfranchisement|e] là [Location.GetPeasantEnfranchisment|2G%] do:"
@@ -37,7 +49,7 @@
  PEASANT_ENFRANCHISMENT_TT_TITLE: "Trung bình $game_concept_peasant_enfranchisement$ của [Country.GetNameWithNoTooltip]"
  PEASANT_ENFRANCHISMENT_TT_TEXT: "[pops|e] trong số này [estate|e] có quyền bầu cử trung bình là #W [Estate.GetAvgEnfranchisment|0%]#![peasant_enfranchisement_icon], vì vậy họ chỉ nhận được tỷ lệ phần trăm đó trong [wealth_share|e] thu nhập của họ. Phần còn lại của thu nhập được chuyển cho [ShowEstateTypeName('nobles_estate')]."
  PEASANT_ENFRANCHISMENT_TT_TABLE: "Bộ điều chỉnh toàn cục trong [Country.GetNameWithNoTooltip] là [Country.GetModifierValueNoFormat('global_peasant_enfranchisment')] do:"
-
+ 
  #
  # Powers
  legitimacy: "Tính hợp pháp"
@@ -90,6 +102,8 @@
  tribal_matrilineal_desc: "Đó là một loại [heir_selection|e] của một Bộ lạc trong đó [ruler|e] là con gái lớn nhất của [ruler] trước đó."
  matrilineal_non_exclusive: "Chế độ mẫu hệ không độc quyền"
  matrilineal_non_exclusive_desc: "Đó là một loại [heir_selection|e] của một vương quốc mà [ruler|e] mới là người có năng lực nhất trong triều đại của [ruler] trước đó."
+ matrilineal_customary_law_policy: "Matrilineal Customary Law"
+ matrilineal_customary_law_policy_desc: "Codify the traditional customs of the realm, recognizing inheritance through the female line while allowing [rulers|e] of either gender."
  bank_selection: "Tuyển chọn Giám đốc điều hành Ngân hàng mới"
  elective_succession: "Kế vị được bầu chọn"
  elective_succession_desc: "Đây là một loại [heir_selection|e] của [ShowGovernmentTypeName('monarchy')], trong đó người cai trị mới được bầu bởi [ShowEstateTypeName('nobles_estate')]. Mặc dù mọi quý tộc đều đủ điều kiện được bầu, nhưng các cử tri lại ưu tiên một thành viên của triều đại hiện tại cho vị trí quốc vương.\n\n$UNSTABLE_UNION_WARNING$"
@@ -154,6 +168,8 @@
  austrian_cognatic_primogeniture_desc: "$cognatic_primogeniture_desc$ Nó có sẵn sau khi cấp [ShowGovernmentReformName('libertas_affectandi')]. Ngoài các quy tắc thừa kế theo dòng họ, dòng họ cầm quyền được ưu tiên hơn dòng dõi nam giới trực hệ."
  matrilineal_salic_law: "Luật Salic theo dòng mẹ"
  matrilineal_salic_law_desc: "$semi_salic_law_desc$ Con cái của những người mẹ thuộc dòng dõi cầm quyền được ưu tiên hơn con cái của những người mẹ thuộc các dòng dõi khác."
+ ibadi_zuhur_heir_selection: "[ShowReligionAdjectiveWithNoTooltip('ibadi')] Succession"
+ ibadi_zuhur_heir_selection_desc: "Successors to the Imamate are chosen according to their virtues as viewed by the [ShowReligionAdjective('ibadi')] [ShowSocietyDirectionName('jurisprudence')]. Recognized virtues are asceticism (#italic zuhd#!), religiosity (#italic war'#!), and above all, sense of justice (#italic 'adl#!). The final point is so important that even a non-Ibadi could be elected, providing they have a very strong sense of justice."
  favorite_son_elective_succession: "Sự kế vị của con trai được sủng ái"
  favorite_son_elective_succession_desc: "Đó là một loại [heir_selection|e] trong đó người cai trị cũ sẽ ưu ái một trong những người con trai của mình hơn những người khác và chỉ định người đó làm người thừa kế mà không quan tâm đến tuổi tác của họ."
  guru_election: "$guru$ Bầu cử"
@@ -173,6 +189,7 @@
  HEIR_SELECTION_ALLOW_MALE: "• Cho phép nam"
  HEIR_SELECTION_ALLOW_FEMALE: "• Cho phép Nữ"
  HEIR_SELECTION_ALLOW_ARTISTS: "• Cho phép nghệ sĩ"
+ HEIR_SELECTION_ALLOW_RELIGIOUS_FIGURE: "• Allow Religious Figures"
  HEIR_SELECTION_ALLOW_CHILDREN: "• Cho phép trẻ em"
  HEIR_SELECTION_IGNORE_RULER: "• Người cai trị hiện tại bị bỏ qua"
  HEIR_SELECTION_IS_RULER: "• Là một người cai trị"
@@ -185,7 +202,7 @@
  HEIR_SELECTION_CAN_NOT_CHANGE: "@trigger_no! Chúng ta không thể thay đổi từ [HEIR_SELECTION.GetName] vì:\n$WHY$"
  HEIR_SELECTION_CAN_NOT_CHANGE_REGENCY: "@trigger_no! Chúng ta không thể thay đổi cách xác định người thừa kế của mình trong [regency|e]."
  HEIR_SELECTION_CAN_NOT_CHANGE_MODIFIER: "@trigger_no! Chúng ta không thể thay đổi do bị ảnh hưởng bởi [ShowModifierTypeName('blocked_from_changing_heir_selection')]."
-
+ 
  #
  # Regency
  CURRENT_REGENCY_TOOLTIP_NAME: "$REGENCY$"
@@ -194,8 +211,9 @@
 
  #
  # Heir Selection custom rules
- supported_heirs_rule: "• Các nhân vật phải được hỗ trợ bởi một quốc gia nước ngoài bằng cách sử dụng [ShowRelationTypeName('support_heir')] hoặc được chúng tôi ưu tiên thông qua [ShowGenericActionName('favor_heir')]"
-
+ supported_heirs_rule: "• Nhân vật phải được một nước ngoài ủng hộ bằng [ShowRelationTypeName('support_heir')] hoặc được ta ưu ái qua [ShowGenericActionName('favor_heir')]"
+ no_female_heirs_for_poland: "• Heir can NOT be female for [GetCountry('POL').GetName]"
+ own_characters_first_rule: "• Characters of the home country have a higher priority"
  #
  # Heir Selection Calculation Descriptions
  BANK_OLDER_HEIR_DESC: "• Điểm số theo số năm tuổi"
@@ -205,7 +223,7 @@
  HEIR_SELECTION_GRANDFATHER_IS_RULER_DESC: "• Điểm cộng khi có ông nội làm người cai trị"
  HEIR_SELECTION_MOTHER_IS_RULER_DESC: "• Điểm cộng khi người mẹ là người cai trị"
  HEIR_SELECTION_GRANDMOTHER_IS_RULER_DESC: "• Điểm cộng khi bà nội là người cai trị"
-
+ 
  HEIR_SELECTION_ADM_DESC: "• Điểm số trên [adm|e]"
  HEIR_SELECTION_DIP_DESC: "• Điểm số trên [dip|e]"
  HEIR_SELECTION_MIL_DESC: "• Điểm số trên [mil|e]"
@@ -216,6 +234,7 @@
  HEIR_SELECTION_TOO_YOUNG_DESC: "• Điểm số dành cho trẻ em dưới 10 tuổi"
  HEIR_SELECTION_TOO_OLD_DESC: "• Điểm số dành cho người trên 40 tuổi"
  HEIR_SELECTION_FEMALE_DESC: "• Điểm số dành cho Nữ"
+ HEIR_SELECTION_POLAND_FEMALE_DESC: "• Score for Female in Poland"
  HEIR_SELECTION_MALE_DESC: "• Điểm số dành cho Nam"
  HEIR_SELECTION_MATRILINEAL: "• Điểm cho chế độ mẫu hệ"
  HEIR_SELECTION_APPOINTED_HEIR_DESC: "• Điểm số cho người thừa kế được chỉ định"
@@ -249,6 +268,22 @@
  HEIR_SELECTION_ADMIRAL_TRAIT_DESC: "• Điểm số cho [admiral|e] [trait|e]"
  HEIR_SELECTION_GENERAL_OR_ADMIRAL_TRAIT_DESC: "• Điểm cho [general|e] hoặc [admiral|e] [traits|e]"
  HEIR_SELECTION_MAMLUK_DESC: "• Điểm số cho $mamluk$ [trait|e]"
+ HEIR_SELECTION_FAMILY_DESC: "• Score from being a close relative"
+ HEIR_SELECTION_RELIGION_DESC: "• Score from being [ShowReligionAdjective('ibadi')]"
+ HEIR_SELECTION_TRAIT_DESC_just: "• Score from [ShowTraitName('just')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_cruel: "• Score from [ShowTraitName('cruel')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_kind_hearted: "• Score from [ShowTraitName('kind_hearted')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_calm: "• Score from [ShowTraitName('calm')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_benevolent: "• Score from [ShowTraitName('benevolent')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_zealot: "• Score from [ShowTraitName('zealot')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_pious: "• Score from [ShowTraitName('pious')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_incorruptible: "• Score from [ShowTraitName('incorruptible')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_scholar: "• Score from [ShowTraitName('scholar')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_embezzler: "• Score from [ShowTraitName('embezzler')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_drunkard: "• Score from [ShowTraitName('drunkard')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_sinner: "• Score from [ShowTraitName('sinner')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_greedy: "• Score from [ShowTraitName('greedy')] [trait|e]"
+ HEIR_SELECTION_TRAIT_DESC_malevolent: "• Score from [ShowTraitName('malevolent')] [trait|e]"
 
  HEIR_SELECTION_MEMBER_OF_SPINOLA_DYNASTY: "• Điểm số khi là thành viên của triều đại [ShowDynastyName('spinola_dynasty')]"
  HEIR_SELECTION_MEMBER_OF_DORIA_DYNASTY: "• Điểm số khi là thành viên của triều đại [ShowDynastyName('doria_dynasty')]"
@@ -261,13 +296,13 @@
  HEIR_SELECTION_SOCIAL_TRAITS: "• Điểm cho #Y Xã hội#! [traits|e]"
  HEIR_SELECTION_MILITARY_TRAITS: "• Điểm số cho #Y Quân đội#! [traits|e]"
  HEIR_SELECTION_TOLERANT_TRAITS: "• Điểm cho #Y Khoan dung#! [traits|e]"
-
+ 
  VECHE_HAS_NO_HEIR: "• Một vị hoàng tử mới được mời, chứ không phải được chọn trước."
  HEIR_SELECTION_PAPAL_ELECTION_HAS_NO_HEIR: "• Một vị Giáo hoàng mới được bầu chọn thông qua một quy trình sau khi vị Giáo hoàng tiền nhiệm qua đời!"
  HEIR_SELECTION_JUDICIAL_ELECTION_HAS_NO_HEIR: "• Một thẩm phán mới được bầu thông qua một quy trình sau khi thẩm phán trước đó qua đời."
  HEIR_SELECTION_FRATICIDE_ELECTION_HAS_NO_HEIR: "• Người kế vị táo bạo và xảo quyệt nhất sẽ loại bỏ các đối thủ cho đến khi không còn ai cản trở."
  HEIR_SELECTION_PODESTA_NO_HEIR: "• Người cai trị mới được mời chứ không phải được chọn trước."
-
+ 
  GOV_ALLOWS_HEIR_SELECTION: "Điều này cho phép thực hiện những điều sau [heir_selections|e]: $NAME$"
 
  #
@@ -284,17 +319,17 @@
  ESTATE_OPINION_ENTRY_FORMAT: "$KEY$: $VALUE|+=2$"
  ESTATE_OPINION_OF: "[ESTATE.GetNameWithNoTooltip] có $VAL$ ý kiến về [TARGET_COUNTRY.GetNameWithNoTooltip]"
  GRANT_PRIVILEDGE_ALREADY: "@trigger_no! Chúng tôi đã cấp [ESTATE_PRIVILEGE.GetName] cho [ESTATE.GetName]"
- GRANT_PRIVILEDGE_TT: "Việc cấp cho [ESTATE.GetName] với chi phí  sẽ mang lại  và sẽ có tác động sau đây đến [estate_satisfaction|e]\n[ESTATE.GetName]: $IMPACT$\n$OTHER$"
+ GRANT_PRIVILEDGE_TT: "Việc ban cho [ESTATE.GetName] sẽ tác động đến [estate_satisfaction|e] như sau\n[ESTATE.GetName]: $IMPACT$\n$OTHER$"  
  ANNOY_OTHER_ESTATE: "[ESTATE.GetName]: $VAL|+=2%$ ([ESTATE.GetSatisfaction|%]@satisfaction!)"
-
+ 
  ESTATE_LOCATIONS_POWER_TITLE: "Vị trí sức mạnh của [ESTATE.GetName] trong [COUNTRY.GetName]"
  ESTATE_LOCATIONS_POWER_ENTRY: "[LOCATION.GetRank.GetIcon] [LOCATION.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|L$#!"
- ESTATE_LOCATION_POWER_BREAKDOWN: "$VAL$ do\nSố lượng [POP_TYPE.GetName] trong [Location.GetName]: $SIZE$\nCơ sở cho : x$BASE$\n$MODIFIER$[POP_TYPE.GetName]"
+ ESTATE_LOCATION_POWER_BREAKDOWN: "$VAL$ do\nSố lượng [POP_TYPE.GetName] tại [Location.GetName]: $SIZE$\nCơ sở cho [POP_TYPE.GetName]: x$BASE$\n$MODIFIER$"
  ESTATE_LOCATION_POWER_LOCAL_MODIFIER_HEADER: "$BULLET_WITH_TAB$ #T $MODIFIER$ từ [LOCATION.GetName]#!\n"
  ESTATE_LOCATION_POWER_GLOBAL_MODIFIER_HEADER: "$BULLET_WITH_TAB$ #T Các bổ ngữ toàn cục từ [Country.GetName]#!\n"
 
-
-
+ 
+ 
  # Estate satisfaction impacts #
  ESTATE_SATISFACTION_CHANGE: "$VAL|+=%$"
  ESTATE_SATISFACTION_CHANGE_INITIAL: "[ESTATE.GetName]: $PRE_POST_HIT_TEXT$"
@@ -310,16 +345,18 @@
 
  INSTANTLY_ALSO: "Và ngay sau đó..."
  GRANT_PRIVILEDGE: "Cấp đặc quyền"
+ GRANT_PRIVILEGE_ACTION: "Grant $NAME$"
  REVOKE_PRIVILEDGE: "Thu hồi đặc quyền"
  REVOKE_PRIVILEDGE_ALREADY: "@trigger_no! Chúng tôi không cấp [ESTATE_PRIVILEGE.GetName] cho [ESTATE.GetName], vì vậy chúng tôi không thể thu hồi nó"
  REVOKE_PRIVILEDGE_STABILITY: "@trigger_no! Chúng ta cần [stability|e] đất nước của chúng ta phải vượt lên trên $VAL|Y$ để thu hồi [ESTATE_PRIVILEGE.GetName] từ [ESTATE.GetName]."
-# REVOKE_PRIVILEDGE_TT: "Thu hồi [ESTATE_PRIVILEGE.GetName] từ [ESTATE.GetName] với chi phí là $COST$"
+# REVOKE_PRIVILEDGE_TT: "Revoke [ESTATE_PRIVILEGE.GetName] from the [ESTATE.GetName] at a cost of $COST$"
  REVOKE_PRIVILEDGE_TT: "Chi phí tháo dỡ: $COST$ và $VAL|+=2%$ [estate_satisfaction|e]"
  GRANT_PRIVILEGE_TRIGGER_NO: "Không thể cấp [ESTATE_PRIVILEGE.GetName] do:\n$WHY$"
  REVOKE_PRIVILEGE_TRIGGER_NO: "Không thể thu hồi [ESTATE_PRIVILEGE.GetName] do:\n$WHY$"
  REVOKE_PRIVILEGE_CONDITIONS: "Hủy bỏ điều kiện"
-
+ 
  ESTATE_OPINION_BASE: "Quốc gia [opinion|e]"
+ ESTATE_OPINION_TARGET_DISCRIMINATES_OUR_CULTURE: "They [discriminate|e] our [culture|e]"
  ESTATE_OPINION_BOTH_MONARCHY: "Cả hai đều là [ShowGovernmentTypeName('monarchy')]"
  ESTATE_OPINION_BOTH_REPUBLIC: "Cả hai đều là [ShowGovernmentTypeName('republic')]"
  ESTATE_OPINION_TARGET_N_ESTATE_POWER: "[ShowEstateTypeName('nobles_estate')] [estate_power|e] trong [target.GetNameWithNoTooltip]"
@@ -359,30 +396,54 @@
  ESTATE_OPINION_OUR_MARKET_LANGUAGE: "Giống nhau [market_language|e]"
  ESTATE_OPINION_RIVAL: "[rival|e]"
  ESTATE_OPINION_PEASANT_REPUBLIC: "[ShowGovernmentReformName('peasant_republic_reform')]"
-
-
+ ESTATE_OPINION_SAME_ESTATE_CULTURE: "Shared [culture|e] with our [estate|e]"
+ ESTATE_OPINION_ACCEPTED_ESTATE_CULTURE: "Accepts our [estate|e]'s [culture|e]"
+ ESTATE_OPINION_TOLERATED_ESTATE_CULTURE: "Tolerates our [estate|e]'s [culture|e]"
+ ESTATE_OPINION_SAME_ESTATE_RELIGION: "Shared [religion|e] with our [estate|e]"
+ 
+ 
  REFORM_SOCIAL_VALUE_TITLE: "#T Yêu cầu đặc biệt đối với [GOVERNMENT_REFORM.GetNameWithNoTooltip]#!"
  REFORM_SOCIAL_VALUE_ENTRY: "Ít nhất $VAL|G$ hướng tới $NAME$"
-
+ 
  MONTHLY_CONTROL_TT_HEADER: "Thay đổi kiểm soát hàng tháng"
  MONTHLY_CONTROL_TT_TEXT: "Sự thay đổi này là do:"
  MAX_CONTROL_TT_HEADER: "Kiểm soát tối đa"
  MAX_CONTROL_TT_TEXT: "Max Control có được là nhờ:"
  ABOVE_MAX_CONTROL: "Hiện tại, đang giảm do [control|e] hiện đang cao hơn [max_control|e]."
-
-
+ 
+ 
  TARGET_SATISFACTION_HEADER: "[estate_satisfaction|e] của [ESTATE.GetName] đang di chuyển về phía $VALUE|2V%$ do:"
  OPINION_ITEM_TOOLTIP: "[ESTATE.GetName] có $OPINION$ cái nhìn về [COUNTRY.GetName]"
  ESTATE_TYPE_POLITICAL_POWER: "$BULLET_WITH_TAB$Mỗi #G 1.000#! [pops|e] mang lại cho điền trang $VAL|+=2$ [estate_power|e]"
  ESTATE_TYPE_TAX_SPLIT: "$BULLET_WITH_TAB$Mỗi #G 1.000#! [pops|e] mang lại cho di sản $VAL|+=2$ cổ phần của [tax_base|e]"
  ESTATE_TYPE_POPTYPE: "$BULLET_WITH_TAB$Cái [POP_TYPE.GetName] [pops|e] có thể thuộc về cái này [estate|e]"
+ ESTATE_TYPE_POPTYPE_WITH_POWER: "$BULLET_WITH_TAB$The [POP_TYPE.GetName] [pops|e] can belong to this [estate|e] (#G 1,000#! [pops|e] give $VAL|+=2$ [estate_power|e])"
  TARGET_SATISFACTION_BUREAUCRACY: "[bureaucracy_icon|e] $NAME$ [bureaucracy|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_CULTURE_MISMATCH_TOLERATED: "[CULTURE.GetName] is only [tolerated_culture_short|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_CULTURE_MISMATCH_ACCEPTED: "[CULTURE.GetName] is only [accepted_culture_short|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_CULTURE_MISMATCH_DISCRIMINATED: "[CULTURE.GetName] is [non_accepted_culture_short|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_RELIGION_SAME: "[RELIGION.GetName] is the [state_religion|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_CULTURE_MISMATCH_ACTIVE_DISCRIMINATED: "[CULTURE.GetName] is [discriminated_culture_short|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_RELIGION_MISMATCH_HERETIC: "[RELIGION.GetName] is [heretic|e]: $VAL|+2V%$"
+ TARGET_SATISFACTION_RELIGION_MISMATCH_HEATHEN: "[RELIGION.GetName] is [heathen|e]: $VAL|+2V%$"
+ ESTATE_CULTURE_STATUS_PRIMARY: "[primary_culture_short|e]"
+ ESTATE_CULTURE_STATUS_ACCEPTED: "[accepted_culture_short|e]"
+ ESTATE_CULTURE_STATUS_TOLERATED: "[tolerated_culture_short|e]"
+ ESTATE_CULTURE_STATUS_NEUTRAL: "[non_accepted_culture_short|e]"
+ ESTATE_CULTURE_STATUS_DISCRIMINATED: "[discriminated_culture_short|e]"
+ ESTATE_RELIGION_STATUS_PRIMARY: "[primary_religion_short|e]"
+ ESTATE_RELIGION_STATUS_HERETIC: "[heretic|e]"
+ ESTATE_RELIGION_STATUS_HEATHEN: "[heathen|e]"
+ ESTATE_CULTURE_RELIGION_DISPLAY_FORMAT: "$NAME$ ($STATUS$)"
  #
  # Reform Mechanics
  ADD_REFORM_TT_TITLE: "Viện [reform|e]"
  REFORMS_SCROLL_LIST_EMPTY: "Không có cải tiến nào khả dụng với tiêu chí tìm kiếm này."
  ADD_REFORM_TT: "Thiết lập [GOVERNMENT_REFORM.GetName] như một phần của Chính phủ chúng ta"
  ADD_REFORM_TT_UNIQUE: "Độc nhất [government_reform|e] cho [Player.GetName]"
+ GOVERNMENT_REFORM_EXCLUSIVE_FOR_COUNTRY: "This reform is exclusive for [Country.GetName]"
+ GOVERNMENT_REFORM_EXCLUSIVE_FOR_CULTURE: "This reform is exclusive for the [Country.GetCulture.GetNameWithNoTooltip] [culture|e]"
+ GOVERNMENT_REFORM_EXCLUSIVE_FOR_RELIGION: "This reform is exclusive for the [Country.GetReligion.GetNameWithNoTooltip] [religion|e]"
  ADD_REFORM_MAJOR: "@trigger_no! Chúng ta đã có [major_reform|e], [GOVERNMENT_REFORM.GetName]"
  ADD_REFORM_ALREADY: "@trigger_no! Chúng ta đã có [GOVERNMENT_REFORM.GetName]"
  ADD_REFORM_AGE_NOT_YET: "@trigger_no! [GOVERNMENT_REFORM.GetName] Quá phức tạp đối với thời đại này, chúng ta cần phải ở [AGE.GetName] trước khi có thể thêm vào"
@@ -394,15 +455,16 @@
  REMOVE_REFORM_TITLE: "Xóa $game_concept_government_reform$"
  REMOVE_REFORM_NOT_CHANGE: "@trigger_no! Chúng tôi không thể xóa [GOVERNMENT_REFORM.GetName] do #TOOLTIP:$WHY_TAG$ #L một hoặc nhiều vật cản#!#!"
  CHANGE_REFORM_TITLE: "Thay đổi $game_concept_government_reform$"
+ CHANGE_REFORM_PER_AGE_TITLE: "Change $game_concept_government_reform$ from Reform Explorer"
  MAJOR_REFORM: "[major_reform|e]"
  FULLY_IMPLEMENTED_TT: "$OBJECT$ đã triển khai vào #V $DATE$#!\nTrạng thái triển khai: 100%\n"
  NEWLY_IMPLEMENTED_TT: "$OBJECT$ đã triển khai vào #V $DATE$#!\nTrạng thái triển khai: #V $PERCENTAGE|2%$#!\nHoàn thành: #V $COMPLETED_DATE$#!\n"
  IO_POLICY_IMPLEMENTED_ON: "Đã triển khai #V $DATE$#!"
- TIME_TO_IMPLEMENT: "Việc này mất $DAYS$ ngày để hoàn tất triển khai.#W#!@time!"
+ TIME_TO_IMPLEMENT: "Việc này mất $DAYS$ ngày để hoàn tất triển khai."
  TIME_TO_REFORM_TITLE: "Đã đến lúc triển khai [GovernmentReformItem.GetReform.GetNameWithNoTooltip]"
  TIME_TO_REFORM: "[GovernmentReformItem.GetTimeToImplementText]"
- MAJOR_REFORM_content: "Mỗi quốc gia chỉ có thể có một $game_concept_major_reform$ tại một thời điểm.[major_reform]"
-
+ MAJOR_REFORM_content: "Mỗi quốc gia chỉ có thể có một $game_concept_major_reform$ tại một thời điểm."
+ 
  ADD_BUREAUCRACY_NOT_ALLOWED: "@trigger_no! Chúng tôi không được phép [bureaucracies|e]."
  ADD_BUREAUCRACY_ALREADY_HAVE: "@trigger_no! Chúng ta đã có cái này rồi [bureaucracy|e]."
  ADD_BUREAUCRACY_ALREADY_HAVE_ENOUGH: "@trigger_no! Chúng tôi đã sử dụng hết số lượng [bureaucracies|e] được phân bổ."
@@ -415,6 +477,7 @@
  SET_CABINET_REBEL: "@trigger_no![CHARACTER.GetName] là một [rebel|e] và không thể phục vụ trong [cabinet|e]."
  SET_CABINET_CHILD: "@trigger_no![CHARACTER.GetName] chưa đủ tuổi để trở thành thành viên của [cabinet|e] chúng tôi."
  SET_CABINET_MERC: "@trigger_no![CHARACTER.GetName] là một [mercenary|e] và không quan tâm đến các vị trí [cabinet|e]."
+ SET_CABINET_DISCRIMINATED_CULTURE: "@trigger_no![CHARACTER.GetName] is of a [discriminated_culture|e] and may not serve in [cabinet|e]."
  SET_CABINET_MALE: "@trigger_no![CHARACTER.GetName] là nam giới, và đất nước chúng ta vẫn chưa cho phép bình đẳng giới."
  SET_CABINET_FEMALE: "@trigger_no![CHARACTER.GetName] là nữ, và đất nước chúng ta vẫn chưa cho phép bình đẳng giới."
  SET_CABINET_RULER: "@trigger_no![CHARACTER.GetName] là [ruler|e] của chúng tôi."
@@ -422,9 +485,11 @@
  SET_CABINET_REGENT: "@trigger_no![CHARACTER.GetName] là [regent|e] của chúng tôi."
  SET_CABINET_ARTIST: "@trigger_no![CHARACTER.GetName] quá bận rộn sáng tạo các tác phẩm nghệ thuật."
  SET_CABINET_RELIGIOUS_FIGURE: "@trigger_no![CHARACTER.GetName] đang bận dạy học ở [CHARACTER.GetHisHer] [religious_school|e]."
+ SET_CABINET_EXPEDITION_LEADER: "@trigger_no![CHARACTER.GetName] is too busy on his [expedition|e] [EXPEDITION.GetName]."
  SET_CABINET_EXPLORER: "@trigger_no![CHARACTER.GetName] quá bận rộn khám phá những nơi xa xôi."
  SET_CABINET_EXPLORER_CONSTRUCTION: "@trigger_no![CHARACTER.GetName] đang quá bận rộn chuẩn bị khám phá những vùng đất xa xôi."
  SET_CABINET_COMMANDER: "@trigger_no![CHARACTER.GetName] đã bận rộn dẫn dắt [UNIT.GetName]."
+ SET_CABINET_COMMANDER_WARNING: "@warning_icon![CHARACTER.GetName] will be relieved of command of [UNIT.GetName] to join the [cabinet|e]."
  SET_CABINET_BLOCKED: "@trigger_no![CHARACTER.GetName] hiện không thể phục vụ do $WHY$."
  SET_CABINET_BLOCKED_ESTATE: "@trigger_no!Các [ESTATE_TYPE.GetName] bị chặn khỏi [cabinet|e]."
  SET_CABINET_NOT_ALLOWED_ESTATE: "@trigger_no!Những [ESTATE_TYPE.GetName] không được phép hoạt động trong [cabinet|e]."
@@ -433,9 +498,13 @@
  NO_POSSIBLE_CHARACTER_TO_CABINET: "@trigger_no! Không có ký tự nào khả dụng cho vị trí nội các này"
  NO_POSSIBLE_PROVINCE_TO_CABINET: "@trigger_no! Không có tỉnh nào khả thi cho hành động của nội các này"
  SET_CABINET_ACTION_ALREADY: "@trigger_no! Chúng tôi đang thực hiện [CABINET_ACTION.GetName], và chỉ có một cố vấn có thể xử lý việc đó cùng một lúc."
+ SET_CABINET_ACTION_WRONG_RELIGION: "@trigger_no![CHARACTER.GetName] does not follow [RELIGION.GetName] and cannot promote it."
  SET_CABINET_TRIGGER_NO: "Không thể thực hiện [CABINET_ACTION.GetName] do:\n$WHY$"
  SET_CABINET_TRIGGER_PROV_NO: "Không thể thực hiện [CABINET_ACTION.GetName] trong [PROVINCE.GetName] do:\n$WHY$"
  SET_CABINET_TT: "Việc bổ nhiệm [CHARACTER.GetName] vào một vị trí trong nội các sẽ tốn $COST$."
+ REMOVE_CABINET_HEAD_OF_CABINET: "@trigger_no![CHARACTER.GetName] is the [head_of_the_cabinet|e] and cannot be dismissed."
+ REMOVE_CABINET_TT: "Dismissing [CHARACTER.GetName] from this [cabinet_seat|e] will cost $COST$."
+ REMOVE_CABINET_MEMBER: "Dismiss the $game_concept_character$ from this $game_concept_cabinet_seat$"
  SET_CABINET_ACTION: "Gán [CABINET_ACTION.GetName] cho [cabinet|e]"
  SET_CABINET_ACTION_COST: "Việc gán [CABINET_ACTION.GetName] cho [cabinet|e] sẽ tốn $COST$"
  SET_CABINET_ACTION_PROV: "Gán [CABINET_ACTION.GetName] trong [PROVINCE.GetName] cho [cabinet|e]"
@@ -465,18 +534,18 @@
  MODIFIER_COUNTRY_TITLE: "Trên mỗi [country|e]:"
  MODIFIER_INTERNATIONAL_ORGANIZATION_TITLE: "Trên [international_organization|e]:"
  MODIFIER_REBEL_TITLE: "Trên [rebels|e]:"
- MODIFIER_WHILE_RESEARCHING: "Trong quá trình nghiên cứu:"
- SET_LAW_ACTION: "Mã hóa [POLICY.GetName] cho [LAW.GetName] sẽ tốn $COST$"
+ MODIFIER_WHILE_RESEARCHING: "Trong quá trình nghiên cứu:" 
  SET_LAW_ALREADY: "@trigger_no! Chúng tôi đã mã hóa [POLICY.GetName] cho [LAW.GetName]"
  LAW_CAN_NOT_CHANGE: "@trigger_no! Chúng tôi không thể thay đổi [LAW.GetName] vì:\n$WHY$"
+ LAW_IS_LOCKED: "@trigger_no! The [LAW.GetName] is locked while the following conditions are met:\n$WHY$"
  LAW_CAN_NOT_CHANGE_NEVER: "@trigger_no! [LAW.GetName] không bao giờ có thể thay đổi!"
  NO_CODIFY_LAW_ENABLED: "@trigger_no! Chúng ta cần phải nghiên cứu [ADVANCE_DEFINITION.GetName] [advance|e] để có thể hệ thống hóa luật"
- LAW_CAN_NOT_CHANGE_SUBJECT_TYPE: "@trigger_no! Là một [SUBJECT_TYPE.GetName], chúng ta bị ràng buộc bởi [policy|e] những gì [overlord|e] của chúng ta quyết định!"
+ LAW_CAN_NOT_CHANGE_SUBJECT_TYPE: "@trigger_no! Là một [SUBJECT_TYPE.GetName], chúng ta bị ràng buộc bởi [policy|e] những gì [overlord|e] của chúng ta quyết định!" 
  TIME_TO_LAW_TITLE: "Đã đến lúc triển khai [Policy.GetNameWithNoTooltip]"
  TIME_TO_LAW: "[Policy.GetImplementableTooltip]"
  CHANGE_POLICY_TOOLTIP: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=$#!"
  UNIQUE_POLICY_TITLE: "Chính sách độc đáo"
- UNIQUE_POLICY_DESC: "Chính sách này chỉ áp dụng riêng cho [Policy.GetUniqueSubjectName]"
+ UNIQUE_POLICY_DESC: "Chính sách này là độc nhất của [Policy.GetUniqueSubjectName]"
  #
  # Integration
  NO_INTEGRATION_PROGRESS: "Hiện tại chưa có tiến triển nào trong việc tích hợp."
@@ -494,6 +563,7 @@
  ASSIMILATE_MERGED_CULTURE_GROUP: "[CULTURE.GetName] là một [merged_culture_group|e] của [TARGET_CULTURE.GetName]: $VAL|+=%2$"
  ASSIMILATE_TARGET_OPINION_OF_OWNER: "[TARGET_CULTURE.GetName] có $OPINION$ [cultural_opinion_short|e] của [CULTURE.GetName]: $VAL|+=%2$"
  ASSIMILATE_OWNER_OPINION_OF_TARGET: "[CULTURE.GetName] có $OPINION$ [cultural_opinion_short|e] của [TARGET_CULTURE.GetName]: $VAL|+=%2$"
+ ASSIMILATE_PRIMARY_CULTURE: "[TARGET_CULTURE.GetName] is the [primary_culture|e]: $VAL|+=%2$"
  ASSIMILATE_ACCEPTED_CULTURE: "[TARGET_CULTURE.GetName] là một [accepted_culture|e]: $VAL|+=%2$"
  ASSIMILATE_TOLERATED_CULTURE: "[TARGET_CULTURE.GetName] là một [tolerated_culture|e]: $VAL|+=%2$"
  ASSIMILATE_SAME_LANGUAGE: "Cả hai đều sử dụng [LANGUAGE.GetName] [language|e]: $VAL|+=%2$"
@@ -504,7 +574,17 @@
  ASSIMILATE_SHARED_CULTURE_GROUPS: "$NUM$ của $TOTAL$ Chia sẻ [culture_groups|e]: $VAL|+=%2$"
  ASSIMILATE_ALREADY_CULTURE: "[CULTURE.GetName] đã là [culture|e] duy nhất trong [LOCATION.GetName]"
  INTEGRATE_BLOCKED_BY_OCCUPATION: "@trigger_no![LOCATION.GetName] hiện đang bị chiếm dụng nên quá trình tích hợp đã bị đình trệ."
+ INTEGRATE_CLAMPED_NEGATIVE: "@trigger_no!Progress is stalled until these modifiers are positive again."
  ASSIMILATE_CULTURE_INDIVIDUAL: "[TARGET_CULTURE.GetName] [pops|e] Đồng hóa với [CULTURE.GetName]: $VAL|+=2$"
+ ASSIMILATE_CULTURE_NON_PRIMARY_HEADER: "Monthly [assimilation_with_icon|e] into [CULTURE.GetName] is $VAL$ due to:"
+ ASSIMILATE_CULTURE_DISCRIMINATED: "[TARGET_CULTURE.GetName] is [non_accepted_culture_short|e]: $VAL|+=%2$"
+ ASSIMILATE_DISCRIMINATED_CULTURE: "[TARGET_CULTURE.GetName] is a [discriminated_culture|e]: $VAL|+=%2$"
+ ASSIMILATE_CULTURE_LOCKED_RELIGION: "@warning_icon! Some [TARGET_CULTURE.GetName] [pops|e] follow [RELIGION.GetName] and cannot change [culture|e]."
+ ASSIMILATE_CULTURE_PRIMARY_DESCRIPTION: "This is the [primary_culture_with_icon|e] in [COUNTRY.GetName]. [pops|e] of other [cultures|e] in this [location|e] may [assimilate|e] into [CULTURE.GetName] every month."
+ ASSIMILATE_CULTURE_ASSIMILATING_DESCRIPTION: "[pops|e] of this [location|e] can be [assimilated_with_icon|e] into this [culture|e]. Assimilation is usually restricted to the [primary_culture|e] of the owner, although [cabinet_actions|e] and other sources may also allow [assimilation] into different [cultures]."
+ CONVERT_RELIGION_NON_PRIMARY_HEADER: "Monthly [conversion_with_icon|e] into [RELIGION.GetName] is $VAL$ due to:"
+ CONVERT_RELIGION_BASE_PER_POP_NOTE: "#italic $BASE$ is the base rate for each [pops|e] group, scaled by its [pop_type|e]. Adding this up over all [pops|e] of other [religions|e] gives the $TOTAL$ expected to convert next month.#!"
+ CONVERT_RELIGION_PRIMARY_DESCRIPTION: "This is the [state_religion_with_icon|e] in [COUNTRY.GetName]. [pops|e] of other [religions|e] in this [location|e] may convert to [RELIGION.GetName] every month."
  #
  # Societal Values
  #
@@ -537,7 +617,7 @@
  belligerent_focus: "Hiếu chiến"
  conciliatory_focus: "Hòa giải"
  quality_vs_quantity: "Chất lượng so với số lượng"
- quality_vs_quantity_desc: "Một [army|e] tập trung vào chất lượng nhằm mục đích giúp mỗi người lính thể hiện tốt hơn, trong khi một [army|e] tập trung vào số lượng cố gắng đưa nhiều người hơn vào chiến đấu."
+ quality_vs_quantity_desc: "Một [army|e] tập trung vào chất lượng nhằm mục đích giúp mỗi người lính thể hiện tốt hơn, trong khi một [army|e] tập trung vào số lượng cố gắng đưa nhiều người hơn vào chiến đấu." 
  quality_focus: "Chất lượng"
  quantity_focus: "Số lượng"
  offensive_vs_defensive: "Tấn công so với phòng thủ"
@@ -563,35 +643,35 @@
  absolutism_focus: "Chủ nghĩa chuyên chế"
  liberalism_focus: "Chủ nghĩa tự do"
  absolutism_vs_liberalism: "Chủ nghĩa chuyên chế so với chủ nghĩa tự do"
- absolutism_vs_liberalism_desc: "Một quốc gia theo chủ nghĩa chuyên chế sẽ tập trung nhiều hơn vào quyền lực tập trung của người cai trị trong khi kiềm chế quyền lực của các tầng lớp khác nhau, còn một quốc gia theo chủ nghĩa tự do sẽ nhấn mạnh tầm quan trọng của các quyền tự do dân sự và các cơ quan lập pháp.[political_influence|e]\n\n"
+ absolutism_vs_liberalism_desc: "Một quốc gia theo chủ nghĩa chuyên chế sẽ tập trung nhiều hơn vào quyền lực tập trung của người cai trị trong khi kiềm chế quyền lực của các tầng lớp khác nhau, còn một quốc gia theo chủ nghĩa tự do sẽ nhấn mạnh tầm quan trọng của các quyền tự do dân sự và các cơ quan lập pháp."
  sinicized_focus: "Hán hóa"
  unsinicized_focus: "Không Hán hóa"
  sinicized_vs_unsinicized: "Ảnh hưởng của văn hóa Hán so với ảnh hưởng của văn hóa không Hán"
  sinicized_vs_unsinicized_desc: "Một quốc gia bị Hán hóa nằm dưới ảnh hưởng của #Y Trung Hoa#!, như một phần mở rộng quyền tài phán của nó. Trong khi đó, một quốc gia không bị Hán hóa đứng vững như một quốc gia có chủ quyền tự hào về chính trị và lãnh thổ của mình."
-
+ 
  mysticism_focus: "Chủ nghĩa thần bí"
  jurisprudence_focus: "Luật học"
  mysticism_vs_jurisprudence: "Chủ nghĩa thần bí so với luật học"
  mysticism_vs_jurisprudence_desc: "Một cách giải thích [country|e] nghiêng về $mysticism_focus$ (một cách giải thích Bāṭin) tìm kiếm những ý nghĩa ẩn giấu và sâu sắc hơn, trong khi cách giải thích $jurisprudence_focus$ (một cách giải thích Ẓāhir) tập trung vào nghĩa đen của Kinh Qur'an và Hadith."
-
+ 
  latinization_focus: "Latinitas"
  hellenization_focus: "Romanismós"
  latinization_vs_hellenization: "$latinization_focus$ so với $hellenization_focus$"
- latinization_vs_hellenization_desc: "Một [country|e] bao trùm $latinization_focus$ tìm kiếm sự hỗ trợ, hợp tác và đổi mới từ các cường quốc Tây La Mã—các nước cộng hòa Ý, triều đình Frank và các trào lưu thời Phục Hưng—thông qua ngoại giao và sự thỏa hiệp có chọn lọc. Một  bám rễ sâu vào $hellenization_focus$ giữ vững di sản La Mã bất diệt của mình, được duy trì bởi đức tin Chính thống giáo, các thể chế hành chính đế quốc và truyền thống trường tồn của Constantinople."
+ latinization_vs_hellenization_desc: "Một [country|e] bao trùm $latinization_focus$ tìm kiếm sự hỗ trợ, hợp tác và đổi mới từ các cường quốc Tây La Mã—các nước cộng hòa Ý, triều đình Frank và các trào lưu thời Phục Hưng—thông qua ngoại giao và sự thỏa hiệp có chọn lọc. Một $hellenization_focus$ bám rễ sâu vào $hellenization_focus$ giữ vững di sản La Mã bất diệt của mình, được duy trì bởi đức tin Chính thống giáo, các thể chế hành chính đế quốc và truyền thống trường tồn của Constantinople."
 
  encourage_societal_value_towards: "Khuyến khích giá trị xã hội hướng tới $VALUE$ trong Nội các"
  ENCOURAGE_SOCIETAL_VALUE_TOWARDS_LEFT: "Khuyến khích [Localize('game_concept_societal_value')] hướng tới [SocietalValue.GetLeftLabelWithNoTooltip]"
  ENCOURAGE_SOCIETAL_VALUE_TOWARDS_RIGHT: "Khuyến khích [Localize('game_concept_societal_value')] hướng tới [SocietalValue.GetRightLabelWithNoTooltip]"
  GOV_REFORMS_BASED_ON: "$game_concept_reforms$ được mở khóa bởi"
  GOTO_REFORMS: "Xem [government_reforms] của chúng tôi"
-
-
+ 
+ 
  #
  # Actions
  #
-
+ 
  select_area_to_benefit: "Chọn khu vực được hưởng lợi"
-
+ 
  soldiers_as_workforce_select_area: "$select_area_to_benefit$"
  soldiers_as_workforce_no_areas: "$NO_POSSIBLE_AREAS$"
  soldiers_as_workforce: "Binh lính với tư cách là lực lượng lao động"
@@ -602,8 +682,8 @@
  soldiers_as_workforce_action_progress_wordier: "#explanation_link Tốc độ xây dựng#!: $soldiers_as_workforce_action_progress$"
  soldiers_as_workforce_action_progress_long_wordier: "@army_strength! $soldiers_as_workforce_action_progress$"
  soldiers_as_workforce_action_progress_tooltip: "[SCOPE.sArea('target').GetConstructionInfo(SCOPE.sCountry('actor'))]"
-
-
+ 
+ 
  settle_tribesmen_select_province: "Tỉnh Settle"
  settle_tribesmen_no_provinces: "$NO_POSSIBLE_PROVINCES$"
  settle_tribesmen: "Giải quyết $tribesmen$"
@@ -614,15 +694,15 @@
  settle_tribesmen_action_progress_wordier: "#explanation_link Khuyến mãi#!: $settle_tribesmen_action_progress$"
  settle_tribesmen_action_progress_long_wordier: "@tribal_cohesion! $settle_tribesmen_action_progress$"
  settle_tribesmen_action_progress_tooltip: "[SCOPE.sProvince('target').GetPopTypeInfo('tribesmen')]"
-
+ 
  POP_TYPE_IN_LOC_ENTRY: "[LOCATION.GetName]: $NUM$[POP_TYPE.GetIcon]"
-
+ 
  AREA_MARITIME_INFO: "[maritime_presence|e] trong [AREA.GetName]"
  AREA_MARITIME_ENTRY: "[LOCATION.GetName]: $VAL|/V$"
 
  AREA_HARBOR_CAPACITY_SUM_INFO: "Kết hợp [harbor_capacity|e] từ #V $NUM$#! [port|e] trong [AREA.GetName]:\n#V $SUM|W2$#!\n$BREAKDOWN$"
  AREA_HARBOR_CAPACITY_ENTRY: "[LOCATION.GetName]: $VAL|W2$"
-
+ 
  naval_focus_select_area: "$select_area_to_benefit$"
  naval_focus_no_areas: "$NO_POSSIBLE_AREAS$"
  cab_naval_focus: "Hỗ trợ Hàng hải"
@@ -633,7 +713,7 @@
  cab_naval_focus_action_progress_wordier: "#explanation_link Sự hiện diện trên biển#!: $cab_naval_focus_action_progress$"
  cab_naval_focus_action_progress_long_wordier: "@naval_regular! $cab_naval_focus_action_progress$"
  cab_naval_focus_action_progress_tooltip: "[SCOPE.sArea('target').GetMaritimeInfo(SCOPE.sCountry('actor'))]"
-
+ 
  area_primary_culture_percentage: "Tỷ lệ nuôi cấy chính"
  assimilate_area_select_area: "Chọn khu vực cần đồng hóa"
  assimilate_area_no_areas: "@trigger_no! Không có [areas|e] nào có sẵn để đồng hóa."
@@ -657,8 +737,8 @@
  reduced_paperwork_action_progress_wordier: ""
  reduced_paperwork_action_progress_tooltip: ""
 
-
-
+ 
+ 
  cab_diplomatic_corps: "Đoàn ngoại giao"
  cab_diplomatic_corps_desc: "Với tư cách là [ShowHegemonyName('diplomatic_hegemon')], chúng tôi có cách để hỗ trợ các nhà ngoại giao của mình, giúp họ trở nên có năng lực và hiệu quả hơn."
  cab_diplomatic_corps_active: "Hỗ trợ Đoàn Ngoại giao của chúng ta"
@@ -667,9 +747,9 @@
  cab_diplomatic_corps_action_progress_wordier: "#explanation_link Năng lực ngoại giao#!: [SCOPE.sCountry('actor').GetDoubleModifierValueNoFormatNoSign('diplomatic_capacity','diplomatic_capacity_modifier')]"
  cab_diplomatic_corps_action_progress_long_wordier: "@diplomatic_capacity! [SCOPE.sCountry('actor').GetDoubleModifierValueNoFormatNoSign('diplomatic_capacity','diplomatic_capacity_modifier')]"
  cab_diplomatic_corps_action_progress_tooltip: "[SCOPE.sCountry('actor').GetDoubleDescriptionFor('diplomatic_capacity','diplomatic_capacity_modifier')]"
-
+ 
  study_institutions: "Thúc đẩy các tổ chức"
- study_institutions_desc: "Điều này sẽ cố gắng thúc đẩy một [institution|e] trong [province|e] đã chọn. Đây là cách chính để các tổ chức lan rộng nhanh hơn trong  của chúng ta.[province|e]"
+ study_institutions_desc: "Điều này sẽ cố gắng thúc đẩy một [institution|e] trong [province|e] đã chọn. Đây là cách chính để các tổ chức lan rộng nhanh hơn trong [country|e] của chúng ta."
  study_institutions_action: "Thúc đẩy các tổ chức trong [SCOPE.sProvince('target').GetNameWithNoTooltip]"
  study_institutions_select_province: "Chọn [province|e] để quảng bá [institution|e] trong:"
  study_institutions_active: "Thúc đẩy các tổ chức trong [SCOPE.sProvince('target').GetNameWithHighlightOnly]"
@@ -677,7 +757,7 @@
  study_institutions_action_progress_wordier: "[SCOPE.sProvince('target').GetInstitutionSummary]"
  study_institutions_action_progress_long_wordier: "@government! [SCOPE.sProvince('target').GetInstitutionSummary]"
  study_institutions_action_progress_tooltip: "[SCOPE.sProvince('target').GetInstitutionDetails]"
-
+ 
  form_new_culture: "Thúc đẩy nền văn hóa mới"
  form_new_culture_active: "Thúc đẩy một nền văn hóa mới [actor.GetAdjectiveWithNoTooltip]"
  form_new_culture_desc: "Hãy tạo ra một [culture|e] hoàn toàn mới sẽ trở thành [primary_culture|e] của chúng ta."
@@ -686,10 +766,11 @@
  form_new_culture_action_progress_wordier: "Nền văn hóa mới sẽ được hình thành tại [cabinet.GetDaysUntilFullyImplemented]"
  form_new_culture_action_progress_long_wordier: "@culture! [cabinet.GetDaysUntilFullyImplemented]"
  form_new_culture_action_progress_tooltip: "[culture|e] mới sẽ được thành lập tại [cabinet.GetDaysUntilFullyImplemented]"
-
+ 
  merge_culture_group: "Nhóm Văn hóa Thống nhất"
  merge_culture_group_active: "Thống nhất nhóm văn hóa [target.GetNameWithNoTooltip]"
- merge_culture_group_desc: "[merged_culture_group_merge] một trong những [culture_groups|e] của chúng tôi [primary_culture|e] thành một [culture|e] mới.[culture|e][pops|e][accepted_culture_short|e][language|e][pop_satisfaction|e][control|e][location|e][countries|e][culture_group|e]"
+ merge_culture_group_desc: "[merged_culture_group_merge] một trong những [culture_groups|e] của chúng tôi [primary_culture|e] thành một [culture|e] mới."
+ merge_culture_group_assimilate_tt: "A proportion of [pops|e] belonging to the [culture_group|e] are immediately [assimilated|e] into the new [culture|e]. The proportion that converts is higher for an [accepted_culture|e] than a merely [tolerated_culture_short|e] one, higher the closer its [language|e] is to the new Culture, and higher where [control|e] and [pop_satisfaction|e] are greater. [discriminated_cultures|e] do not Assimilate."
  merge_culture_group_select_culture_group: "Chọn một mục từ [culture_group|e] đến [merged_culture_group_merge]"
  merge_culture_group_no_culture_group: "@trigger_no! Không [culture_group|e] tới [merged_culture_group_merge]"
  merge_culture_group_action: "Thống nhất nhóm văn hóa [target.GetNameWithNoTooltip]"
@@ -711,13 +792,23 @@
 
  increase_control_province: "Tăng cường kiểm soát tỉnh"
  increase_control_province_desc: "Điều này sẽ từ từ tăng [control|e] của chúng ta trong [province|e] đã chọn. Điều này có thể hữu ích khi hoàn cảnh thay đổi và chúng ta muốn nhanh chóng tăng cường kiểm soát."
- increase_control_province_action: "Tăng cường kiểm soát trong [SCOPE.sProvince('selected_province').GetName][SCOPE.sProvince('selected_province').GetAverageControl|%]"
+ increase_control_province_action: "Tăng cường kiểm soát trong [SCOPE.sProvince('selected_province').GetName]"
  increase_control_province_select_province: "Chọn [province|e] để tăng [control|e] trong:"
  increase_control_province_active: "Tăng cường kiểm soát trong [SCOPE.sProvince('selected_province').GetNameWithHighlightOnly]"
  increase_control_province_action_progress: "[SCOPE.sProvince('selected_province').GetAverageControl|V%2]"
  increase_control_province_action_progress_wordier: "Trung bình [control|e] của [SCOPE.sProvince('selected_province').GetNameWithNoTooltip]: [SCOPE.sProvince('selected_province').GetAverageControl|V%2]"
  increase_control_province_action_progress_long_wordier: "@monthly_control! [SCOPE.sProvince('selected_province').GetAverageControl|V%2] \n\n@max_control! [SCOPE.sProvince('selected_province').GetProvinceLocationModifier('local_max_control')|+=2%]"
  increase_control_province_action_progress_tooltip: "[SCOPE.sProvince('selected_province').GetAverageControlInfo]"
+
+ noblesse_oblige_cabinet_action: "Noblesse Oblige"
+ noblesse_oblige_cabinet_action_desc: "$increase_control_province_desc$"
+ noblesse_oblige_cabinet_action_action: "Increase Control in [SCOPE.sProvince('selected_province').GetName]"
+ noblesse_oblige_cabinet_action_select_province: "Select the [province|e] to increase [control|e] in:"
+ noblesse_oblige_cabinet_action_active: "Increasing Control in [SCOPE.sProvince('selected_province').GetNameWithHighlightOnly]"
+ noblesse_oblige_cabinet_action_action_progress: "[SCOPE.sProvince('selected_province').GetAverageControl|V%2]"
+ noblesse_oblige_cabinet_action_action_progress_wordier: "Average [control|e] of [SCOPE.sProvince('selected_province').GetNameWithNoTooltip]: [SCOPE.sProvince('selected_province').GetAverageControl|V%2]"
+ noblesse_oblige_cabinet_action_action_progress_long_wordier: "@monthly_control! [SCOPE.sProvince('selected_province').GetAverageControl|V%2] \n\n@max_control! [SCOPE.sProvince('selected_province').GetProvinceLocationModifier('local_max_control')|+=2%]"
+ noblesse_oblige_cabinet_action_action_progress_tooltip: "[SCOPE.sProvince('selected_province').GetAverageControlInfo]"
 
  increase_control_area: "Tăng cường kiểm soát khu vực"
  increase_control_area_desc: "Điều này sẽ từ từ tăng [control|e] của chúng ta trong [area|e] đã chọn. Điều này có thể hữu ích khi hoàn cảnh thay đổi và chúng ta muốn nhanh chóng tăng cường kiểm soát."
@@ -739,7 +830,7 @@
  reduce_inflation_action_progress_tooltip: "[SCOPE.sCountry('actor').GetCurrencyTooltipValueDescription('inflation')]"
 
  promote_religion: "Chuyển đổi tỉnh"
- promote_religion_desc: "Điều này sẽ làm tăng số lượng [pops|e] sẽ [convert|e] cho [religion|e] đã chọn mỗi tháng.\n\nChỉ những [primary_religion|e] quốc gia và tôn giáo trong cùng [religion_group|e] có ít nhất 1% hiện diện trong nước mới có thể được chọn.[religion|e][cabinet|e]\n\n"
+ promote_religion_desc: "Điều này sẽ làm tăng số lượng [pops|e] sẽ [convert|e] cho [religion|e] đã chọn mỗi tháng.\n\nChỉ những [primary_religion|e] quốc gia và tôn giáo trong cùng [religion_group|e] có ít nhất 1% hiện diện trong nước mới có thể được chọn."
  promote_religion_action: "Chuyển đổi [SCOPE.sProvince('target_province').GetNameWithNoTooltip] thành [SCOPE.sReligion('target_religion').GetNameWithNoTooltip]"
  promote_religion_select_religion: "Chọn [religion|e] đến [convert|e] [pops|e] trong [province|e] để:"
  promote_religion_select_province: "Chọn [province|e] đến [convert|e] [pops|e] trong:"
@@ -747,7 +838,16 @@
  promote_religion_action_progress: "[SCOPE.sProvince('target_province').GetReligionPercentage(SCOPE.sReligion('target_religion'))|V2%]"
  promote_religion_action_progress_wordier: "[religious_unity|e] của [SCOPE.sProvince('target_province').GetNameWithNoTooltip] là [SCOPE.sProvince('target_province').GetReligionPercentage(SCOPE.sReligion('target_religion'))|V2%]"
  promote_religion_action_progress_long_wordier: "@religious_unity! [SCOPE.sProvince('target_province').GetReligionPercentage(SCOPE.sReligion('target_religion'))|V2%] \n\n@pop_assimilation_speed! [SCOPE.sProvince('target_province').GetProvinceLocationModifier('local_pop_conversion_speed')|+=2]"
- promote_religion_action_progress_tooltip: "Chuyển đổi sang [SCOPE.sReligion('target_religion').GetName] trong @province! [SCOPE.sProvince('target_province').GetName]:\n[SCOPE.sProvince('target_province').GetReligionInfo][SCOPE.sCabinet('cabinet').GetActionEndConditions]#T#!\n\n\n"
+ promote_religion_action_progress_tooltip: "Chuyển đổi sang [SCOPE.sReligion('target_religion').GetName] trong @province! [SCOPE.sProvince('target_province').GetName]:\n[SCOPE.sProvince('target_province').GetReligionInfo]"
+
+ establish_religious_court: "Establish Religious Court"
+ establish_religious_court_desc: "Convene a formal religious tribunal in the selected [province|e] to [convert|e] its [pops|e] to the chosen [religion|e]. Once the state runs its own religious courts, the populace converts at a notably higher rate each month than under ordinary preaching, and the disruption to local migration is avoided.\n\nOnly the country's [primary_religion|e] and religions within the same [religion_group|e] that have at least 1% presence in the country may be selected.\n\nThe [cabinet|e] member performing this action must follow the selected [religion|e]."
+ establish_religious_court_action: "Convene a Religious Court in [SCOPE.sProvince('target_province').GetNameWithNoTooltip] for [SCOPE.sReligion('target_religion').GetNameWithNoTooltip]"
+ establish_religious_court_active: "Holding Religious Court in [SCOPE.sProvince('target_province').GetNameWithHighlightOnly]"
+ establish_religious_court_action_progress: "[SCOPE.sProvince('target_province').GetReligionPercentage(SCOPE.sReligion('target_religion'))|V2%]"
+ establish_religious_court_action_progress_wordier: "[religious_unity|e] of [SCOPE.sProvince('target_province').GetNameWithNoTooltip] is [SCOPE.sProvince('target_province').GetReligionPercentage(SCOPE.sReligion('target_religion'))|V2%]"
+ establish_religious_court_action_progress_long_wordier: "@religious_unity! [SCOPE.sProvince('target_province').GetReligionPercentage(SCOPE.sReligion('target_religion'))|V2%] \n\n@pop_assimilation_speed! [SCOPE.sProvince('target_province').GetProvinceLocationModifier('local_pop_conversion_speed')|+=2]"
+ establish_religious_court_action_progress_tooltip: "Holding Religious Court to convert to [SCOPE.sReligion('target_religion').GetName] in @province! [SCOPE.sProvince('target_province').GetName]:\n[SCOPE.sProvince('target_province').GetReligionInfo]\n\n#T Completed When#!\n[SCOPE.sCabinet('cabinet').GetActionEndConditions]"
 
  lit_promote_catholicism: "Quảng bá $catholic$"
  lit_promote_catholicism_desc: "Điều này sẽ làm tăng số lượng [pops|e] sẽ [convert|e] tới $catholic$ mỗi tháng."
@@ -757,7 +857,7 @@
  lit_promote_catholicism_action_progress: "[SCOPE.sProvince('target_1').GetReligionPercentage(SCOPE.sReligion('target'))|V2%]"
  lit_promote_catholicism_action_progress_wordier: "Sự hiện diện của $catholic$ trong [SCOPE.sProvince('target_1').GetNameWithNoTooltip] là [SCOPE.sProvince('target_1').GetReligionPercentage(SCOPE.sReligion('target'))|V2%]"
  lit_promote_catholicism_action_progress_long_wordier: "@religious_influence_catholic! [SCOPE.sProvince('target_1').GetReligionPercentage(SCOPE.sReligion('target'))|V2%]"
- lit_promote_catholicism_action_progress_tooltip: "[SCOPE.sProvince('target_1').GetReligionInfo][SCOPE.sCabinet('cabinet').GetActionEndConditions]#T#!\n\n\n"
+ lit_promote_catholicism_action_progress_tooltip: "[SCOPE.sProvince('target_1').GetReligionInfo]"
  based_on_religious_unity_at_time_of_conversion_tt: "Dựa trên [religious_unity|e] của chúng tôi vào thời điểm ôm $catholic$:"
 
  frustrate_annexation: "Ngăn chặn việc sáp nhập"
@@ -765,7 +865,7 @@
  frustrate_annexation_action: "Ngăn chặn việc sáp nhập"
  frustrate_annexation_active: "Sáp nhập gây khó chịu"
  frustrate_annexation_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
- frustrate_annexation_action_progress_wordier: "Chi phí sáp nhập: [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
+ frustrate_annexation_action_progress_wordier: "Hiệu quả Sáp nhập: [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
  frustrate_annexation_action_progress_long_wordier: "@annexation_cost! [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
  frustrate_annexation_action_progress_tooltip: "[SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
 
@@ -822,8 +922,8 @@
  strengthen_government_active: "Tăng cường chính phủ"
  strengthen_government_action_progress: "[SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]"
  strengthen_government_action_progress_wordier: "[government_power|e]: [SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]"
- strengthen_government_action_progress_long_wordier: " #W [SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]#![SCOPE.sCountry('actor').GetGovernmentPowerKey]"
- strengthen_government_action_progress_tooltip: "Tặng  @[SCOPE.sCountry('actor').GetGovernmentPowerKey]! [SCOPE.sCountry('actor').GetGovernmentPowerConcept] mỗi tháng, dẫn đến tổng số thay đổi là [SCOPE.sCountry('actor').GetCurrencyBalance('government_power')|+=2].\nChúng ta sẽ mất #W [SCOPE.sCountry('actor').GetCurrencyMonthsToMax('government_power')]#! tháng để đạt mức tối đa.[SCOPE.sCabinet('cabinet').GetGovernmentPowerMonthlyModifier|+=2]"
+ strengthen_government_action_progress_long_wordier: "@legitimacy! #W [SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]#!"
+ strengthen_government_action_progress_tooltip: "Cung cấp [SCOPE.sCabinet('cabinet').GetGovernmentPowerMonthlyModifier|+=2] @[SCOPE.sCountry('actor').GetGovernmentPowerKey]! [SCOPE.sCountry('actor').GetGovernmentPowerConcept] mỗi tháng, tổng thay đổi là [SCOPE.sCountry('actor').GetCurrencyBalance('government_power')|+=2].\nTa sẽ mất #W [SCOPE.sCountry('actor').GetCurrencyMonthsToMax('government_power')]#! tháng để đạt mức tối đa."
 
  integrate_province: "Tích hợp tỉnh"
  integrate_province_desc: "Khi chúng ta chinh phục được một [province|e], chúng ta cần phải [integrate|e] nó trước khi nó trở thành một phần của [country|e] chúng ta. Nếu nó không được tích hợp, [pops|e] trong tỉnh có thể [rebel|e]."
@@ -905,7 +1005,7 @@
  promote_culture_action_progress: "[SCOPE.sProvince('target_1').GetCulturePercentage(SCOPE.sCulture('target'))|V2%]"
  promote_culture_action_progress_wordier: "[cultural_unity|e] của [SCOPE.sProvince('target_1').GetNameWithNoTooltip] là [SCOPE.sProvince('target_1').GetCulturePercentage(SCOPE.sCulture('target'))|V2%]"
  promote_culture_action_progress_long_wordier: "@culture! [SCOPE.sProvince('target_1').GetCulturePercentage(SCOPE.sCulture('target'))|V2%] \n\n@pop_assimilation_speed! [SCOPE.sProvince('target_1').GetProvinceLocationModifier('local_pop_assimilation_speed')|+=2]"
- promote_culture_action_progress_tooltip: "Đồng hóa vào [SCOPE.sCulture('target').GetName] trong @province! [SCOPE.sProvince('target_1').GetName]:\n[SCOPE.sProvince('target_1').GetCulturalInfo][SCOPE.sCabinet('cabinet').GetActionEndConditions]#T#!\n\n\n"
+ promote_culture_action_progress_tooltip: "Đồng hóa vào [SCOPE.sCulture('target').GetName] trong @province! [SCOPE.sProvince('target_1').GetName]:\n[SCOPE.sProvince('target_1').GetCulturalInfo]"
 
  pacify_population: "Bình ổn dân số"
  pacify_population_desc: "Điều này sẽ làm giảm [unrest|e] của [population|e] cục bộ."
@@ -944,6 +1044,28 @@
  appease_estate_hover_tribes: "Sẽ cấp [ShowEstateTypeName('tribes_estate')] [estate_satisfaction|e] khả năng hồi phục và [estate_satisfaction_equilibrium|e] tiền thưởng."
  appease_estate_hover_cossacks: "Sẽ cấp [ShowEstateTypeName('cossacks_estate')] [estate_satisfaction|e] khả năng hồi phục và [estate_satisfaction_equilibrium|e] tiền thưởng."
  appease_estate_active_modifier: "Các phần thưởng được chọn [estate|e]:"
+
+ tyranny_of_the_capital_action: "Align Estate"
+ tyranny_of_the_capital_rebel_growth_tt: "[rebels|e] associated with the [estate|e] will receive a reduction in their growth."
+ tyranny_of_the_capital_action_desc: "This will increase the [estate|e]'s [estate_satisfaction|e]."
+ tyranny_of_the_capital_action_action: "Align Estates"
+ tyranny_of_the_capital_action_active: "Aligning Estates"
+ tyranny_of_the_capital_action_action_progress: "[SCOPE.sEstate('target').GetSatisfaction|2%]"
+ tyranny_of_the_capital_action_action_progress_wordier: "[estate_satisfaction|e] is [SCOPE.sEstate('target').GetSatisfaction|2%]"
+ tyranny_of_the_capital_action_action_progress_long_wordier: "[estate_satisfaction|e] of [SCOPE.sEstate('target').GetName] is [SCOPE.sEstate('target').GetSatisfaction|2%]"
+ tyranny_of_the_capital_action_action_progress_tooltip: "The [SCOPE.sEstate('target').GetName] [estate|e] currently has [SCOPE.sEstate('target').GetSatisfaction|2%] [estate_satisfaction|e] with a target of [SCOPE.sEstate('target').GetTargetSatisfaction|2%]"
+ tyranny_of_the_capital_action_tt: "The chosen Estate will receive a reduction in their Rebel Growth"
+
+ peasant_labor_rights_action: "Oversee Labor Rights"
+ peasant_labor_rights_action_desc: "While we ensured the rights of our laborers and farmers, we can only ensure their wellbeing with direct oversight in a [province|e]."
+ peasant_labor_rights_action_select_province: "$recovery_effort_select_province$"
+ peasant_labor_rights_action_no_provinces: "$no_valid_provinces$"
+ peasant_labor_rights_action_action: "Oversee Labor Rights"
+ peasant_labor_rights_action_active: "Helping [SCOPE.sProvince('target').GetNameWithHighlightOnly] Propser"
+ peasant_labor_rights_action_action_progress: "[SCOPE.sProvince('target').GetAverageProsperity|%V2]"
+ peasant_labor_rights_action_action_progress_wordier: "Average [prosperity|e] of [SCOPE.sProvince('target').GetNameWithNoTooltip]: [SCOPE.sProvince('target').GetAverageProsperity|%V2]"
+ peasant_labor_rights_action_action_progress_long_wordier: "@prosperity! [SCOPE.sProvince('target').GetAverageProsperity|%V2]"
+ peasant_labor_rights_action_action_progress_tooltip: "[SCOPE.sProvince('target').GetAverageProsperityInfo]"
 
  encourage_migration: "Khuyến khích di cư"
  encourage_migration_desc: "Điều này sẽ khiến [pops|e] có nhiều khả năng [migrate|e] hơn [location|e].\n\nLưu ý: việc phân bổ tủ cũng tăng tốc [migration|e] trên tất cả các địa điểm thuộc sở hữu, không chỉ địa điểm đã chọn."
@@ -987,6 +1109,20 @@
  send_people_to_the_colonies_action_progress_tooltip: "[SCOPE.sProvince('target').GetTotalPopulationInfo]\n[SCOPE.sProvince('target_2').GetTotalPopulationInfo]"
  send_people_to_the_colonies_action_progress_long_wordier: "@population! [SCOPE.sProvince('target').GetTotalPopulation] @orange_right! [SCOPE.sProvince('target_2').GetTotalPopulation] ([SCOPE.sProvince('target_2').GetMigrationChange]@migration_speed!)"
 
+ direct_domestic_migration: "Direct Domestic Migration"
+ direct_domestic_migration_desc: "Direct a steady stream of [pops|e] from one of our [provinces|e] to another, settling our own territory the way we see fit."
+ direct_domestic_migration_action: "Move [pops|e] from [SCOPE.sProvince('source').GetName] to [SCOPE.sProvince('destination').GetName]"
+ direct_domestic_migration_select_source: "Select the [province|e] to send [pops|e] from:"
+ direct_domestic_migration_select_destination: "Select the [province|e] to send [pops|e] to:"
+ direct_domestic_migration_no_sources: "@trigger_no! No valid source [province|e]."
+ direct_domestic_migration_no_destinations: "@trigger_no! No valid destination [province|e]."
+ direct_domestic_migration_active: "Moving [pops|e] from [SCOPE.sProvince('source').GetNameWithHighlightOnly] to [SCOPE.sProvince('destination').GetNameWithHighlightOnly]"
+ direct_domestic_migration_action_progress: "[SCOPE.sProvince('destination').GetTotalPopulation] ([SCOPE.sProvince('destination').GetMigrationChange]@population!)"
+ direct_domestic_migration_action_progress_wordier: "[SCOPE.sProvince('destination').GetMigrationChange] [pops|e] migrated last month."
+ direct_domestic_migration_action_progress_long_wordier: "@population! [SCOPE.sProvince('source').GetTotalPopulation] @orange_right! [SCOPE.sProvince('destination').GetTotalPopulation] ([SCOPE.sProvince('destination').GetMigrationChange]@migration_speed!)"
+ direct_domestic_migration_action_progress_tooltip: "[SCOPE.sProvince('source').GetTotalPopulationInfo]\n[SCOPE.sProvince('destination').GetTotalPopulationInfo]"
+ direct_domestic_migration_effect_tt: "A steady stream of [pops|e] will migrate each month from the source [province|e] to the destination, continuing for as long as this cabinet action remains assigned"
+
  expel_people: "Trục xuất người"
  expel_people_desc: "Điều này sẽ buộc [pops|e] phải [migrate|e] rời khỏi [province|e] này."
  expel_people_action: "Đuổi Pops khỏi [SCOPE.sProvince('target').GetName]"
@@ -1020,19 +1156,20 @@
  mlo_restore_kingdom_lombardy_desc: "Nỗ lực thống nhất các vùng đất cũ của Vương quốc Lombard là một sứ mệnh cao cả và chính đáng."
  mlo_restore_kingdom_lombardy_action: "$mlo_restore_kingdom_lombardy$"
  mlo_restore_kingdom_lombardy_active: "Tích hợp các yêu cầu bồi thường của Lombard"
- mlo_restore_kingdom_lombardy_action_progress: "[Cabinet.GetActionNumProgress|%]"
+ mlo_restore_kingdom_lombardy_action_progress: "$mlo_restore_kingdom_lombardy_active$"
  mlo_restore_kingdom_lombardy_action_progress_wordier: "$mlo_restore_kingdom_lombardy_active$"
  mlo_restore_kingdom_lombardy_action_progress_long_wordier: "@restore_lombardy! [SCOPE.sProvince('target').GetIntegrationETA] \n\n@province_integration_speed! #W [Cabinet.GetActionNumProgress|%]#!"
  mlo_restore_kingdom_lombardy_action_progress_tooltip: "$mlo_restore_kingdom_lombardy_active$ \n [integration|e] tại #W [SCOPE.sCabinet('cabinet').GetActionNumProgress|%]#!\n Việc tích hợp nên được thực hiện trên [SCOPE.sProvince('target').GetIntegrationETA|Y]"
-
+ 
  # Swedish/Finnish colonization
  swe_slash_and_burn_new_farms: "Hãy ủng hộ các trang trại mới ở miền Bắc hoặc miền Đông."
  swe_slash_and_burn_new_farms_desc: "Chúng tôi đang hỗ trợ những người định cư [ShowCultureName('finnish')] và [ShowCultureName('swedish')] ở phía bắc để khai hoang và định cư trên những vùng đất mới."
  swe_slash_and_burn_new_farms_action: "Hỗ trợ các trang trại mới ở [SCOPE.sProvince('target').GetNameWithNoTooltip]"
  swe_slash_and_burn_new_farms_active: "Hỗ trợ các trang trại mới ở [SCOPE.sProvince('target').GetNameWithHighlightOnly]"
- swe_slash_and_burn_new_farms_action_progress: "@population![SCOPE.sProvince('target').GetAveragePopulation]"
+ swe_slash_and_burn_new_farms_action_progress: "[SCOPE.sProvince('target').GetAveragePopulation]@population!"
  swe_slash_and_burn_new_farms_action_progress_wordier: "$swe_slash_and_burn_new_farms_action_progress$"
- swe_slash_and_burn_new_farms_action_progress_tooltip: "Tổng [population|e] trong [SCOPE.sProvince('target').GetName]\n[location|e][SCOPE.sProvince('target').GetAveragePopulationWithTooltip][SCOPE.sCabinet('cabinet').GetActionEndConditions]#T#T#!#!\n\n\n"
+ swe_slash_and_burn_new_farms_action_progress_tooltip: "#T Hỗ trợ Nông trại Mới#!\n[population|e] trung bình mỗi [location|e] tại [SCOPE.sProvince('target').GetName]: [SCOPE.sProvince('target').GetAveragePopulationWithTooltip]\n\n#T Hoàn thành Khi#!\n[SCOPE.sCabinet('cabinet').GetActionEndConditions]"
+ swe_slash_and_burn_new_farms_action_progress_tooltip_1: "#T This Month#!\nPopulation Change: [SCOPE.sProvince('target').GetProvincePopulationChangeWithTooltip]\n[population_growth|e]: [SCOPE.sProvince('target').GetProvincePopGrowthWithTooltip]\n[migration_attraction|e]: [SCOPE.sProvince('target').GetProvinceMigrationAttractionWithTooltip]"
  swe_slash_and_burn_new_farms_select_province: "Chọn tỉnh/thành phố để ủng hộ"
 
  #Kanem Bornu Cabinet Actions
@@ -1069,7 +1206,7 @@
  bironovshchina_action_progress_wordier: "Áp dụng ảnh hưởng nước ngoài"
  bironovshchina_action_progress_tooltip: "Áp dụng ảnh hưởng nước ngoài"
  office_of_new_converts: "Văn phòng dành cho người mới cải đạo"
- office_of_new_converts_desc: "Một thành viên  được chỉ định quản lý Văn phòng Tân tín đồ, chuyên về việc cải đạo những người ngoại đạo. Hoạt động tại [ShowLocationName('kazan')], văn phòng này áp dụng phương pháp quyết đoán để đẩy nhanh quá trình cải đạo bằng mọi cách cần thiết, gửi đi một thông điệp mạnh mẽ và đầy thách thức rằng tất cả mọi người phải tuân theo đức tin [ShowReligionAdjective('orthodox')].[cabinet_member|e]"
+ office_of_new_converts_desc: "Một thành viên [cabinet|e] được chỉ định quản lý Văn phòng Tân tín đồ, chuyên về việc cải đạo những người ngoại đạo. Hoạt động tại [ShowLocationName('kazan')], văn phòng này áp dụng phương pháp quyết đoán để đẩy nhanh quá trình cải đạo bằng mọi cách cần thiết, gửi đi một thông điệp mạnh mẽ và đầy thách thức rằng tất cả mọi người phải tuân theo đức tin [ShowReligionAdjective('orthodox')]."
  office_of_new_converts_action: "Cải hóa những linh hồn lạc lối"
  office_of_new_converts_active: "Cải hóa những linh hồn lạc lối"
  office_of_new_converts_action_progress: "Cải hóa những linh hồn lạc lối"
@@ -1120,7 +1257,7 @@
  byz_extensive_conscription_action_progress: "Tuyển quân"
  byz_extensive_conscription_action_progress_wordier: "Tuyển quân"
  byz_extensive_conscription_action_progress_tooltip: "Tuyển quân"
-
+ 
  aid_constantinople: "Viện trợ Constantinople"
  aid_constantinople_desc: "Điều này sẽ tạo điều kiện cho Nội các của chúng ta phát triển [ShowLocationName('constantinople')] và [province|e] của nó, đảm bảo nó vẫn là viên ngọc quý của quốc gia chúng ta."
  byz_aid_constantinople_action_select_province: "Chọn một mục từ [province|e] đến [promote|e] trong:"
@@ -1133,7 +1270,7 @@
 
  pru_deal_with_robber_barons: "Giải quyết vấn đề với các ông trùm tư bản"
  pru_deal_with_robber_barons_desc: "Những tên cướp địa phương đang đe dọa quyền lực của chúng ta trong tỉnh và cả uy tín của chúng ta nữa. Chúng ta phải loại bỏ chúng vì lợi ích của sự huy hoàng của mình! Và có lẽ cũng vì lợi ích của người dân nông thôn địa phương nữa."
- pru_deal_with_robber_barons_active: "Đối phó với các ông trùm tư bản[SCOPE.sProvince('target').GetNameWithNoTooltip]"
+ pru_deal_with_robber_barons_active: "Đối phó với các ông trùm tư bản"
  pru_deal_with_robber_barons_action: "Giải quyết vấn đề với các ông trùm tư bản"
  pru_deal_with_robber_barons_action_progress: "[SCOPE.sCabinet('cabinet').GetDaysUntilFullyImplementedInDays]"
  pru_deal_with_robber_barons_action_progress_wordier: "Đối phó với các ông trùm tư bản"
@@ -1148,9 +1285,9 @@
  posolsky_active_action_title: "Quản lý $posolsky$ prikaz"
  posolsky_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]"
  posolsky_action_progress_wordier: "[diplomatic_reputation|e]: [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')] [annexation|e]: [SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]"
- posolsky_action_progress_long_wordier: "@diplomatic_reputation! [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')]\n  [SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]@annexation_speed!"
+ posolsky_action_progress_long_wordier: "@diplomatic_reputation! [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')]\n@annexation_speed! [SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]"
  posolsky_action_progress_tooltip: "Cải thiện $MODIFIER_TYPE_NAME_diplomatic_reputation$\n[SCOPE.sCountry('actor').GetDescriptionFor('diplomatic_reputation')]"
- posolsky_action_progress_tooltip_1: "Giảm \n[SCOPE.sCountry('actor').GetDescriptionFor('annexation_speed_modifier')]$MODIFIER_TYPE_NAME_annexation_speed_modifier$"
+ posolsky_action_progress_tooltip_1: "Cải thiện $MODIFIER_TYPE_NAME_annexation_speed_modifier$\n[SCOPE.sCountry('actor').GetDescriptionFor('annexation_speed_modifier')]"
 
  razryadny: "Razryadny"
  razryadny_desc: "Điều này sẽ cho phép nội các của chúng ta tập trung vào các vấn đề quân sự, giám sát việc phân phối vật tư và vũ khí quân sự, và giám sát việc tuyển dụng và tổ chức [army|e]."
@@ -1205,6 +1342,8 @@
  aptekarsky_action_progress_wordier: "@disease_resistance!: [SCOPE.sCountry('actor').GetModifierValue('global_disease_resistance')]"
  aptekarsky_action_progress_long_wordier: "@disease_resistance! [SCOPE.sCountry('actor').GetModifierValue('global_disease_resistance')]"
  aptekarsky_action_progress_tooltip: "Tăng $MODIFIER_TYPE_NAME_global_disease_resistance$\n[SCOPE.sCountry('actor').GetDescriptionFor('global_disease_resistance')]"
+ aptekarsky_select_province: "Select the [province|e] to increase [disease_resistance|e] in:"
+ aptekarsky_no_provinces: "$no_valid_provinces$"
 
  bolshogo_dvortsa: "Bolshogo Dvortsa"
  bolshogo_dvortsa_desc: "Điều này sẽ cho phép nội các của chúng ta tập trung vào việc bảo trì các cung điện và giảm bớt các chi phí liên quan đến triều đình. Các tu viện tôn giáo cũng được giám sát để đảm bảo chúng phù hợp với giáo lý nhà nước và tuân thủ pháp luật."
@@ -1231,12 +1370,12 @@
  reform_taxation_system_desc: "Các quan chức địa phương bất tài phụ trách việc thu thuế đã đánh mất khả năng thực hiện nhiệm vụ ít ỏi của mình từ lâu. Giờ đây, trách nhiệm sửa chữa sai lầm này và cải cách hệ thống thuế thuộc về các hội đồng cấp cao nhất. Đây là một quá trình gian khổ có thể kéo dài vài năm, nhưng là bước đi cần thiết để giúp chúng ta vượt qua cuộc khủng hoảng hiện tại."
  reform_taxation_system_active: "Cải cách hệ thống thuế"
  reform_taxation_system_action: "Cải cách hệ thống thuế"
- reform_taxation_system_action_progress: " đang hoạt động[cabinet.GetDaysUntilFullyImplemented]"
- reform_taxation_system_action_progress_wordier: "[cabinet.GetDaysUntilFullyImplemented]"
- reform_taxation_system_action_progress_tooltip: "[cabinet.GetDaysUntilFullyImplemented]"
+ reform_taxation_system_action_progress: "$reform_taxation_system$ đang hoạt động"
+ reform_taxation_system_action_progress_wordier: "$reform_taxation_system_action_progress$"
+ reform_taxation_system_action_progress_tooltip: "$reform_taxation_system_action_progress$"
  reform_taxation_system_wordier: "$reform_taxation_system_action_progress$"
  reform_taxation_system_tooltip: "$reform_taxation_system_action_progress$"
-
+ 
  #Oman Cabinet Actions
  oma_bolster_omani_navy: "Tăng cường lực lượng hải quân"
  oma_bolster_omani_navy_desc: "Điều này sẽ giúp [cabinet|e] của chúng ta củng cố [navy|e]."
@@ -1245,7 +1384,7 @@
  oma_bolster_omani_navy_action_progress: "Tăng cường lực lượng Hải quân"
  oma_bolster_omani_navy_action_progress_wordier: "Tăng cường lực lượng Hải quân"
  oma_bolster_omani_navy_action_progress_tooltip: "Tăng cường lực lượng Hải quân"
-
+ 
  oma_zanzibar_integration: "Hợp nhất tỉnh Swahili"
  oma_zanzibar_integration_desc: "Để phát huy ảnh hưởng của chúng ta ở [ShowRegionName('swahili_coast_region')], chúng ta phải đảm bảo rằng [pops|e] ở đó được chấp nhận đúng cách vào lãnh địa của chúng ta và được hội nhập mà không cần dùng đến vũ lực."
  oma_zanzibar_integration_action: "Tích hợp [SCOPE.sProvince('target').GetNameWithNoTooltip]"
@@ -1268,14 +1407,14 @@
  settle_the_frontier_desc: "[cabinet|e] sẽ nỗ lực định cư [province|e] chưa được thuộc địa hóa với một nhóm [pops|e]."
  settle_the_frontier_action: "Giải quyết [SCOPE.sProvinceDefinition('target').GetNameWithNoTooltip]"
  settle_the_frontier_select_province_definition: "Chọn [province|e] để thanh toán:"
- settle_the_frontier_no_provinces: "@trigger_no! Chúng tôi không thể tìm thấy bất kỳ nơi nào thích hợp để tiến vào. Mục tiêu phải:\n Chưa bị chúng tôi hoặc ít nhất 3 quốc gia khác chiếm đóng;\n Có địa điểm có thể sinh sống được;\n Đã bị phát hiện;\n Nằm liền kề với chúng tôi hoặc một trong những thuộc địa của chúng tôi, hoặc trong tầm bắn.#indent_newline:0#trigger_fail#!#!#!#!#!#!#!#!#!#!#indent_newline:1#indent_newline:1#indent_newline:1#indent_newline:1#trigger_undefined#trigger_undefined#trigger_undefined#trigger_undefined"
+ settle_the_frontier_no_provinces: "@trigger_no! Chúng tôi không thể tìm thấy bất kỳ nơi nào thích hợp để tiến vào. Mục tiêu phải:\n Chưa bị chúng tôi hoặc ít nhất 3 quốc gia khác chiếm đóng;\n Có địa điểm có thể sinh sống được;\n Đã bị phát hiện;\n Nằm liền kề với chúng tôi hoặc một trong những thuộc địa của chúng tôi, hoặc trong tầm bắn."
  settle_the_frontier_select_character: "Chọn [character|e] để gửi đi:"
  settle_the_frontier_no_character: "$NO_POSSIBLE_CHARACTERS$"
  settle_the_frontier_active: "Giải quyết [SCOPE.sProvinceDefinition('target').GetNameWithNoTooltip]"
  settle_the_frontier_action_progress: "[SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]"
  settle_the_frontier_action_progress_wordier: "Việc thanh toán sẽ hoàn tất trong [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationDate('settle_the_frontier')]"
  settle_the_frontier_action_progress_long_wordier: "@province_integration_speed! [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationDate('settle_the_frontier')]"
- settle_the_frontier_action_progress_tooltip: "Tiến trình giải quyết của [SCOPE.sProvinceDefinition('target').GetName]: [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]\n#Y $settler_character_truthfulness$#! của [SCOPE.sCharacter('recipient').GetName]: [SCOPE.sCharacter('recipient').MakeScope.GetVariable('settler_character_truthfulness').GetValue|+=0]"
+ settle_the_frontier_action_progress_tooltip: "Tiến độ khai hoang của [SCOPE.sProvinceDefinition('target').GetName]: [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]\n#Y $settler_character_truthfulness$#! của [SCOPE.sCharacter('recipient').GetName]: [SCOPE.sCharacter('recipient').MakeScope.GetVariable('settler_character_truthfulness').GetValue|+=0]"
  settle_the_frontier_character_specific_tt: "[SCOPE.sCharacter('recipient').GetName] được gửi đến [SCOPE.sProvinceDefinition('target').GetName] để giải quyết vấn đề đất đai chưa được thừa kế."
  settle_the_frontier_specific_tt: "Chúng tôi cho phép [events|e] trong khoảng thời gian #Y 10 năm tiếp theo#! mô tả quá trình giải quyết [SCOPE.sProvinceDefinition('target').GetName]"
  settle_the_frontier_ct: "KHÔNG đang trong quá trình #Y được giải quyết#!"
@@ -1283,8 +1422,8 @@
  settle_the_frontier_character_tt: "Mục tiêu [character|e] được gửi đến mục tiêu [province|e] để giải quyết vấn đề đất đai chưa được xác định."
  settle_the_frontier_modifier_desc: "cho đến khi mục tiêu [province|e] được giải quyết hoặc cho đến khi họ chết"
  settle_the_frontier_select_province_none: "@trigger_no! Không có [provinces|e] nào dọc theo biên giới của chúng tôi giáp với bất kỳ Tỉnh mục tiêu nào đáp ứng các tiêu chí sau:"
-
-
+ 
+ 
 
 # Parliament stuff
  PARLIAMENT_HOW: "Cần thay đổi những điều sau thành [PARLIAMENT_TYPE.GetNameWithNoTooltip]\n$HOW$"
@@ -1305,6 +1444,8 @@
  dutch_parliament_desc: "Các nghị sĩ giàu có được trao quyền lực lớn hơn, trong khi giới giáo sĩ bị cấm có đại diện."
  plc_parliament: "Nghị viện Ba Lan-Lithuania"
  plc_parliament_desc: "Nghị viện của Liên bang Ba Lan-Litva trao quyền lực lớn hơn cho các đại biểu quý tộc."
+ majlis_ammi_said_council: "Majlis 'Ammi Sa'īd Council"
+ majlis_ammi_said_council_desc: "This parliament grants immense power to the [ShowReligionAdjectiveWithNoTooltip('ibadi')] [ShowEstateTypeNameWithNoTooltip('clergy_estate')] who hold a large sway over the proceedings of the parliament."
 
 
 
@@ -1320,7 +1461,7 @@
  SUBTAB_GOVERNMENT_PARLIAMENT: "$game_concept_parliament$"
  SUBTAB_GOVERNMENT_PARLIAMENT_TT_TEXT: "Cửa sổ này cho phép bạn gọi [estates|e] đến [parliament|e]."
  SUBTAB_GOVERNMENT_PARLIAMENT_TT_FLAVOR_TEXT: ""Tầng lớp thứ ba là gì? Tất cả mọi thứ.""
-
+ 
  SUBTAB_GOVERNMENT_CABINET: "$game_concept_cabinet$"
  SUBTAB_GOVERNMENT_CABINET_TT_TEXT: "Cửa sổ này cho phép bạn quản lý [cabinet|e] của chúng tôi bằng cách bổ nhiệm [characters|e] vào [role|e] của [cabinet_member|e] và giao cho họ [cabinet_actions|e]."
  SUBTAB_GOVERNMENT_CABINET_TT_FLAVOR_TEXT: ""Quis custodiet ipsos custodes?""
@@ -1328,6 +1469,8 @@
  SUBTAB_GOVERNMENT_POLITICS: "$game_concept_laws$"
  SUBTAB_GOVERNMENT_POLITICS_TT_TEXT: "Cửa sổ này cho phép bạn thay đổi [laws|e] và [policies|e] trong [country|e] của chúng tôi."
  SUBTAB_GOVERNMENT_POLITICS_TT_FLAVOR_TEXT: ""Dura lex, sed lex""
+ LAWS_VIEW_TOGGLE_TO_LIST: "Switch to the category list"
+ LAWS_VIEW_TOGGLE_TO_CARDS: "Switch to the policy card view"
 
  SUBTAB_GOVERNMENT_VALUES: "Giá trị"
  SUBTAB_GOVERNMENT_VALUES_TT_TITLE: "$game_concept_societal_values$"

@@ -5,7 +5,7 @@
  town_rights_events.1.a: "Hãy để toàn bộ tỉnh được hưởng lợi!"
  town_rights_events.1.b: "Đẩy mạnh phát triển cảng biển."
  town_rights_events.1.c: "Hãy chia sẻ sự giàu có khắp khu vực!"
- every_location_in_province_dev_and_prosperity_tt: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được  [development|e] và [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e][ShowNamedValue('development_weak_bonus')|+=]"
+ every_location_in_province_dev_and_prosperity_tt: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được [ShowNamedValue('development_weak_bonus')|+] [development|e] và [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
 
 
  town_rights_events.2.title: "Tình trạng trì trệ thương mại ở [target_location.GetNameWithNoTooltip]"
@@ -14,7 +14,7 @@
  town_rights_events.2.b: "Than ôi, đó là bản chất của kinh doanh thua lỗ."
  town_rights_events.2.c: "Việc này không xứng tầm với chúng ta."
  administrative_expertise_of_ruler_mitigates_situation_tt: "Ban quản lý [abilities|e] của [target_character.GetName] có thể dễ dàng giải quyết tình huống."
-
+ 
  town_rights_events.3.title: "Những kho thóc trù phú của [target_location.GetNameWithNoTooltip]"
  town_rights_events.3.desc: "Nông dân và công nhân cư trú tại [target_province.GetName] báo cáo rằng [target_location.GetRank.GetName] của [target_location.GetName] đang trải qua sự gia tăng về chất lượng và số lượng hàng hóa lương thực được sản xuất và dự trữ. Cần phải tận dụng ngay sự phát triển tích cực này."
  town_rights_events.3.a: "Hãy để toàn bộ tỉnh [target_province.GetNameWithNoTooltip] được hưởng lợi!"
@@ -22,7 +22,7 @@
  town_rights_events.3.c: "Phân phát nó cho mọi người ở [target_location.GetNameWithNoTooltip]."
  every_location_gains_mild_prosperity: "Mỗi [location|e] trong [target_province.GetName] sẽ nhận được [ShowNamedValue('prosperity_mild_bonus')|+=2%] [prosperity|e]"
  every_pop_in_target_location_mild_satisfaction_tt: "[pops|e] của chúng ta ở [target_location.GetName] sẽ đạt được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e]"
- income_gained_depends_on_crown_estate_power_tt: "Lợi ích [gold|e] đạt được phụ thuộc rất nhiều vào [crown_power|e] của chúng ta"
+ income_gained_depends_on_crown_estate_power_tt: "Lợi ích [gold|e] đạt được phụ thuộc rất nhiều vào [crown_power|e] của chúng ta" 
 
   town_rights_events.4.title: "Các kho thóc của [target_location.GetNameWithNoTooltip] sắp cạn kiệt"
  town_rights_events.4.desc: "Tin xấu đến từ kho thóc [target_location.GetRank.GetName] của [target_location.GetName]. Hư hỏng, quản lý yếu kém, hoặc một sự thay đổi khắc nghiệt của mùa vụ đã khiến nguồn dự trữ bị cạn kiệt vào lúc cần thiết nhất. Người dân [target_province.GetName] giờ đây trông chờ chúng ta cứu giúp, nếu không tình trạng khan hiếm sẽ lan rộng khắp vùng nông thôn."
@@ -74,7 +74,7 @@
  town_rights_events.10.b: "Bù đắp những tổn thất và duy trì sản xuất."
  town_rights_events.10.c: "Người dân địa phương phải gánh chịu gánh nặng này."
  cooldown_10_years: "[town_rights|e] Không thể thu hồi lại một cách cưỡng chế trong #v 10 năm#!"
- laborers_and_peasants_happy_tt: " và  trong [target_location.GetName] đạt được [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]$laborers$$peasants$"
+ laborers_and_peasants_happy_tt: "$laborers$ và $peasants$ tại [target_location.GetName] nhận [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"
 
  town_rights_events.11.title: "Thời trang của [target_location.GetNameWithNoTooltip]"
  town_rights_events.11.desc: "Các thợ may, thợ nhuộm và thương gia vải ở [target_location.GetName] đã thiết lập những tiêu chuẩn mới về trang phục! Những bộ trang phục được may đo tỉ mỉ của nhiều cư dân đã trở thành chủ đề bàn tán vô cùng thú vị! Mỗi bộ sưu tập mới đều trở thành biểu tượng của phong cách và thời trang trên khắp [ROOT.GetCountry.GetFlavorRank]. Thật vậy, chất liệu vải và kiểu dáng của họ giờ đây được bắt chước không chỉ ở [target_province.GetName] mà còn ở nhiều nơi khác, và tên tuổi của [target_location.GetRank.GetName] ngày càng được nhắc đến với sự ngưỡng mộ trong giới thượng lưu. Rốt cuộc thì, mọi người sẽ nhìn chằm chằm. Hãy làm cho họ thấy điều đó xứng đáng!"
@@ -119,7 +119,7 @@
 
  town_rights_events.17.title: "Tay nghề thủ công nổi tiếng tại [target_location.GetNameWithNoTooltip]"
  town_rights_events.17.desc: "Các nghệ nhân của [target_location.GetName] đã tạo dựng được danh tiếng xuất sắc vượt xa phạm vi tỉnh. Sản phẩm của họ được ca ngợi không chỉ vì tính hữu dụng mà còn vì vẻ đẹp đáng ngưỡng mộ. Danh tiếng đó sẽ phản ánh lên toàn bộ [ROOT.GetCountry.GetFlavorRank], nếu chúng ta lựa chọn vun đắp nó."
- town_rights_events.17.a: "Hãy biến sự xuất sắc của họ thành vấn đề chính sách.[ROOT.GetCountry.GetGovernment.GetAdjective]"
+ town_rights_events.17.a: "Hãy biến sự xuất sắc của họ thành vấn đề chính sách."
  town_rights_events.17.b: "Hãy duy trì những tiêu chuẩn này tại địa phương."
  town_rights_events.17.c: "Chỉ riêng danh tiếng của họ đã là niềm vinh dự của chúng ta."
 
@@ -148,7 +148,7 @@
  town_rights_events.21.c: "Đầu tư trực tiếp vào chính [target_location.GetRank.GetName]."
 
  town_rights_events.22.title: "Các chủng loại khai thác đá [target_location.GetNameWithNoTooltip]"
- town_rights_events.22.desc: " Cũng chính thứ [ShowGoodsName('stone')] dùng để xây tường thành và chợ búa chỉ có được nhờ lao động vất vả. Ở [target_location.GetName], việc khai thác đá ngày càng trở nên nặng nhọc, và những người lao động bị ép buộc vào công việc này ngày càng kiệt sức và bất mãn. Năng suất vẫn được duy trì, nhưng cái giá phải trả về mặt con người ngày càng không thể bỏ qua, đe dọa làm đình trệ toàn bộ hoạt động địa phương!"
+ town_rights_events.22.desc: "[ShowGoodsName('stone')] Cũng chính thứ [ShowGoodsName('stone')] dùng để xây tường thành và chợ búa chỉ có được nhờ lao động vất vả. Ở [target_location.GetName], việc khai thác đá ngày càng trở nên nặng nhọc, và những người lao động bị ép buộc vào công việc này ngày càng kiệt sức và bất mãn. Năng suất vẫn được duy trì, nhưng cái giá phải trả về mặt con người ngày càng không thể bỏ qua, đe dọa làm đình trệ toàn bộ hoạt động địa phương!"
  town_rights_events.22.a: "Giảm bớt gánh nặng cho họ bằng sự hỗ trợ và giám sát."
  town_rights_events.22.b: "Hãy tiếp tục tiến lên, bất chấp những lời phàn nàn từ người dân địa phương."
  town_rights_events.22.c: "Cả tỉnh sẽ cảm nhận được áp lực này."

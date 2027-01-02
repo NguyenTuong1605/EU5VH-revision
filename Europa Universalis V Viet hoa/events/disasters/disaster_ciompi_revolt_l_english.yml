@@ -10,7 +10,7 @@
  ciompi_revolt.2.c: "[target_character.GetNameWithNoTooltip] sẽ đàm phán các điều khoản tốt hơn."
 
  ciompi_revolt.3.title: "#italic Popolo Minuto#!"
- ciompi_revolt.3.desc: "Trong cuộc nổi dậy Ciompi [GetCurrentYear], một phe phái mới gồm những công dân bất mãn, Popolo Minuto #!, đã hình thành. Bao gồm những công nhân và thợ thủ công thuộc tầng lớp thấp, họ tham gia cuộc nổi dậy để phản đối tầng lớp quý tộc cầm quyền, đóng vai trò nổi bật trong thời kỳ bất ổn này. Popolo Minuto #! tìm kiếm điều kiện làm việc tốt hơn, mức lương cao hơn và sự đại diện chính trị lớn hơn. Họ nổi tiếng với việc tham gia các cuộc giao tranh và biểu tình trên đường phố, đấu tranh cho quyền lợi của mình và đòi hỏi một xã hội công bằng hơn. Sự tham gia của họ vào cuộc nổi dậy làm nổi bật sự bất bình đẳng về kinh tế và xã hội mà tầng lớp thấp phải đối mặt trong giai đoạn này.#italic#italic"
+ ciompi_revolt.3.desc: "Trong cuộc Khởi nghĩa Ciompi năm [GetCurrentYear], một phe phái mới gồm những thị dân bất mãn đã hình thành: #italic Popolo Minuto#!. Gồm thợ thuyền và nghệ nhân tầng lớp dưới, họ tham gia cuộc nổi dậy để phản đối giới đầu sỏ cầm quyền và đóng vai trò nổi bật trong thời buổi bất định này. #italic Popolo Minuto#! đòi cải thiện điều kiện làm việc, tăng lương và được đại diện chính trị nhiều hơn. Họ nổi tiếng với những trận hỗn chiến đường phố và biểu tình, đấu tranh cho quyền lợi của mình và đòi một xã hội công bằng hơn. Việc họ tham gia khởi nghĩa làm nổi rõ sự chênh lệch xã hội và kinh tế mà tầng lớp dưới phải chịu trong thời kỳ này."
  ciompi_revolt.3.a: "Cần có một số khoản tiền để đảm bảo lòng trung thành của họ."
  ciompi_revolt.3.b: "Họ cũng phải thắt chặt chi tiêu..."
  ciompi_revolt.3.c: "Người dân tin tưởng [target_character.GetNameWithNoTooltip]!"

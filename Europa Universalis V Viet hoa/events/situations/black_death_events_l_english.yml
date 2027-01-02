@@ -52,6 +52,7 @@
  black_death.1003.desc: "[target_portrait_character.GetName] đã che giấu các triệu chứng trong một thời gian. Nhưng than ôi, trên giường bệnh, rõ ràng là họ cũng đã mắc phải căn bệnh khủng khiếp này, căn bệnh đang ám ảnh [ROOT.GetCountry.GetFlavorRank].\n\n Giờ đây không thể làm gì nhiều cho  nữa, chỉ có bóng tối đang chờ đợi, cho [target_portrait_character.GetHerHim] và cho chúng ta.[target_portrait_character.GetSheHe]"
  black_death.1003.a: "Hãy yên nghỉ...[target_portrait_character.GetHerHim]"
  black_death.1003.b: "Hãy tập hợp tất cả các bác sĩ trong thủ đô lại!"
+ black_death.1003.c: "There is nothing we can do..."
 
  black_death.1004.t: "Cái chết khủng khiếp"
  black_death.1004.desc: "Dân làng từ khắp nơi [target_location.GetName] đã bắt đầu tổ chức các nỗ lực để bịt kín các lỗ hổng trên mặt đất, nơi phát sinh khí độc dịch bệnh, bịt kín một cách có hệ thống các khe hở lớn nhỏ trên khắp vùng đất của họ.\n\nDân làng chắc chắn rằng điều này sẽ khắc phục được vấn đề, nhưng các chuyên gia ở [ROOT.GetCountry.GetCapital.GetName] cảnh báo rằng điều này chỉ làm tổn hại đến chất lượng đất của khu vực."

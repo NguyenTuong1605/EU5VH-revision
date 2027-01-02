@@ -1,16 +1,8 @@
 ﻿l_english:
 
- flavor_fra.1.title: "Sự ra đời của một hệ thống thuế vĩnh viễn"
- flavor_fra.1.entry: "$flavor_fra.1.title$"
- flavor_fra.1.desc: "Sau một nỗ lực to lớn, [ruler_fra.GetName] đã hoàn thành việc cải tổ tài chính của [ROOT.GetCountry.GetName]. Trong khi [ROOT.GetCountry.GetNameWithNoTooltip] vẫn duy trì chính sách [ShowPolicyName('exceptional_only')] chỉ thu thuế trong thời chiến, [ruler_fra.GetShortNameWithNoTooltip] đã xây dựng một khuôn khổ cho hệ thống thuế vĩnh viễn. Thông qua một thỏa hiệp với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], chính sách mới có thể được ban hành, mặc dù các chính sách thuế mới này sẽ vấp phải sự phản đối từ [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]."
- flavor_fra.1.a: "Hãy phát hành nó."
- flavor_fra.1.b: "Cách làm cũ vẫn tốt hơn..."
- enables_taille_laws: "[ROOT.GetCountry.GetName] sẽ được tiếp cận với luật [ShowLawName('fra_taille')]"
- flavor_fra.1.historical_info: "Triều đại của Charles VII chứng kiến sự cải tổ nền tài chính Pháp với việc thiết lập thuế Taille, dẫn đến sự ra đời của một hệ thống thuế ổn định ở Pháp. Mặc dù giới quý tộc và giáo sĩ được miễn thuế, thuế Taille mới được thiết lập, một loại thuế đất trực tiếp, đã hỗ trợ đáng kể cho ngân sách nhà nước sau khi Chiến tranh Trăm năm kết thúc."
-
- flavor_fra.2.title: "[ShowDynastyNameWithNoTooltip('anjou_dynasty')] Yêu cầu đối với [naples_country.GetLongNameWithNoTooltip]"
+ flavor_fra.2.title: "Yêu sách của nhà [ShowDynastyNameWithNoTooltip('anjou_dynasty')] đối với [naples_country.GetLongNameWithNoTooltip]"
  flavor_fra.2.entry: "Yêu sách của Anjou đối với Naples"
- flavor_fra.2.desc: "Từng là một trong nhiều [ShowDynastyName('capet_dynasty')] lãnh địa, [ShowDynastyNameWithNoTooltip('capet_dynasty')] sự cai trị đối với  đã kết thúc từ lâu và với sự cai trị hiện tại của [ruler_nap.GetName],   không phải là không có kẻ thù. Mặc dù [ruler_fra.GetName] [ShowDynastyNameWithNoTooltip('capet_dynasty')] nguồn gốc cho phép [ruler_fra.GetHimHer] tuyên bố  thông qua các mối quan hệ triều đại trong quá khứ, nhưng nó vẫn sẽ khá yếu. Tuy nhiên, sự cai trị không được lòng dân của [ruler_nap.GetShortNameWithNoTooltip] mang đến cơ hội để  được giành lại.[naples_country.GetName][naples_country.GetAdjectiveWithNoTooltip][naples_country.GetFlavorRank][naples_country.GetFlavorRank][naples_country.GetLongNameWithNoTooltip]"
+ flavor_fra.2.desc: "Từng là một trong nhiều vương quốc của nhà [ShowDynastyName('capet_dynasty')], ách cai trị của nhà [ShowDynastyNameWithNoTooltip('capet_dynasty')] tại [naples_country.GetName] đã chấm dứt từ lâu, và dưới triều [ruler_nap.GetName] hiện nay, [naples_country.GetFlavorRank] [naples_country.GetAdjectiveWithNoTooltip] không thiếu kẻ thù. Dù gốc [ShowDynastyNameWithNoTooltip('capet_dynasty')] của [ruler_fra.GetName] cho phép [ruler_fra.GetHimHer] đòi [naples_country.GetLongNameWithNoTooltip] qua quan hệ triều đại xưa, yêu sách ấy vẫn khá yếu. Tuy vậy, việc [ruler_nap.GetShortNameWithNoTooltip] bị lòng dân oán ghét đã mở ra cơ hội giành lại [naples_country.GetFlavorRank] này."
  flavor_fra.2.historical_info: "Năm 1442, René xứ Anjou mất quyền kiểm soát Vương quốc Naples vào tay triều đại Trastámara. Mặc dù không bao giờ giành lại được vương miện, René vẫn tiếp tục tự xưng là Vua Naples suốt đời. Louis XII sau này đã lợi dụng tuyên bố chủ quyền của René để xâm lược Naples và thiết lập một liên minh cá nhân. Tuy nhiên, cuộc xâm lược của Louis XII đã dẫn đến các cuộc chiến tranh Ý sau này."
  flavor_fra.2.a: "Hãy đòi lại những gì thuộc về chúng ta một cách chính đáng!"
  fra_claimed_naples: "Naples tuyên bố chủ quyền"
@@ -29,13 +21,13 @@
  flavor_fra.4.historical_info: "Vào thời vua Louis XIII, Hồng y de Richelieu quyết định đàn áp các đặc quyền chính trị của người Tin lành. Một cuộc nổi dậy (1621-1622) chống lại việc du nhập Công giáo vào Béarn đã bị de Richelieu dập tắt, và người Tin lành mất tất cả các thành trì được trao cho họ theo Sắc lệnh Nantes, ngoại trừ Montauban và La Rochelle."
  flavor_fra.4.a: "Đáng quan ngại."
  richelieu_may_cause_more_revolts: "[target_character.GetName] Các chính sách thù địch chống lại [ShowReligionAdjective('lutheran')] có thể ngày càng gia tăng dẫn đến một cuộc nổi dậy công khai chống lại [ROOT.GetCountry.GetName]"
-
+  
  flavor_fra.5.title: "Hồng y Richelieu"
  flavor_fra.5.entry: "$flavor_fra.5.title$"
  flavor_fra.5.desc: "Kể từ khi được bổ nhiệm làm Hồng y, [target_character.GetName] đã trở thành một nhân vật có ảnh hưởng trong chính trường [ROOT.GetCountry.GetGovernment.GetAdjective] của [ROOT.GetCountry.GetName]. Là một bộ trưởng và cố vấn thân cận của [fra_ruler.GetName], ông đã giành được những chiến thắng lớn trong nước, dẫn đến việc làm suy yếu các đặc quyền chính trị của [ROOT.GetCountry.GetGovernment.GetEstateName('nobility')]. Giờ đây, [target_character.GetShortNameWithNoTooltip] đang tìm cách mở rộng ảnh hưởng của [ROOT.GetCountry.GetNameWithNoTooltip] trên lục địa châu Âu, nhưng chỉ làm như vậy nếu [ROOT.GetCountry.GetGovernment.GetCourtTitle] tiếp tục hoan nghênh ảnh hưởng của ông."
  flavor_fra.5.historical_info: "Armand Jean du Plessis, thường được biết đến với tên gọi Hồng y Richelieu, 39 tuổi khi ông trở thành Tể tướng của Vua Louis XIII năm 1624. Những thành công chính của ông trong chính sách đối nội là cuộc đấu tranh chống lại tầng lớp quý tộc thượng lưu và các đặc quyền chính trị của người Tin lành. Ông cũng ủng hộ thương mại quốc tế, mở rộng thuộc địa và thành lập một hải quân hoàng gia thường trực. Thành tựu đáng chú ý nhất vẫn là chiến lược ngoại giao mà ông sử dụng trong Chiến tranh Ba mươi năm, dùng vàng của Pháp để thúc đẩy sự can thiệp của Thụy Điển năm 1630 và cuối cùng là việc Pháp tham gia chiến tranh năm 1635. Mục tiêu của ông là làm suy yếu Nhà Habsburg và giải phóng Pháp khỏi vòng vây của các vùng đất địch. Ông được coi là người phát minh ra khái niệm Chính trị Thực dụng (Real Politik)."
  flavor_fra.5.a: "Ảnh hưởng của ông ấy có thể sẽ hữu ích trong tương lai."
-
+ 
  flavor_fra.6.title: "Phát minh ra dao ăn"
  flavor_fra.6.entry: "$flavor_fra.6.title$"
  flavor_fra.6.desc: "Trong toàn bộ triều đình, Hồng y [target_character.GetName] được mọi người biết đến với gu ẩm thực tinh tế và tao nhã. Với mong muốn nâng tầm hơn nữa sự tinh tế của triều đình, [target_character.GetShortNameWithNoTooltip] đã tự mình thực hiện một nhiệm vụ nhằm cải tiến các dụng cụ được sử dụng bởi các đầu bếp hoàng gia. Giờ đây, sau quá trình nghiên cứu chuyên sâu và nghiêm ngặt, [target_character.GetShortNameWithNoTooltip] đã cho ra mắt thiết kế dao ăn của mình, với lưỡi cong và mũi nhọn, một dụng cụ mà [target_character.GetShortNameWithNoTooltip] khẳng định sẽ hoàn hảo để thái rau củ và thịt. Phát minh này sẽ làm cho các món ăn ngon của triều đình trở nên thú vị hơn."
@@ -58,7 +50,7 @@
  flavor_fra.8.historical_info: "Hồng y Richelieu, một người bảo trợ văn học theo chủ nghĩa tự do, đã thành lập Viện Hàn lâm Pháp (l'Academie Française) vào năm 1636 nhằm thúc đẩy ngôn ngữ Pháp và các hoạt động văn chương. Mặc dù mảng khoa học của viện không bao giờ sánh được với mảng văn học về danh tiếng, nhưng nó đã thực hiện một số khám phá khoa học quan trọng trong thế kỷ XVIII. Ví dụ, chính các cuộc thám hiểm của Pháp vào năm 1735 và 1743 đã xác định hình dạng dẹt của Trái đất."
  flavor_fra.8.a: "Hãy tài trợ cho việc thành lập Viện Hàn lâm Pháp!"
  flavor_fra.8.b: "Không, nó quá đắt."
-
+ 
  flavor_fra.9.title: "Chủ nghĩa Colbert"
  flavor_fra.9.entry: "$flavor_fra.9.title$"
  flavor_fra.9.desc: "Được [fra_ruler.GetName] bổ nhiệm làm bộ trưởng tài chính, [target_character.GetName] đã thực hiện những công việc quan trọng để phát triển nền kinh tế của [ROOT.GetCountry.GetName] trong thời đại hiện đại. Trong nhiệm kỳ hiện tại với tư cách là bộ trưởng tài chính, [target_character.GetLastNameWithNoTooltip] đã cải thiện đáng kể việc thu thuế của tiểu bang và duy trì việc quản lý ngân sách tiểu bang một cách ấn tượng. Hơn nữa, chủ nghĩa trọng thương riêng của [target_character.GetLastNameWithNoTooltip], #italic 'Chủ nghĩa Colbert'#! đã được chứng minh là một phương thức thương mại hiệu quả.\n\nMặc dù các chính sách kinh tế của [target_character.GetLastNameWithNoTooltip] đã được chứng minh là hiệu quả, nhưng lời kêu gọi mở rộng hải quân của tiểu bang đã gây ra một số lo ngại có thể ảnh hưởng đến thặng dư mới đạt được của tiểu bang, và những người trong tòa án đã đề xuất rằng [target_character.GetLastNameWithNoTooltip] nên tập trung hoàn toàn vào kinh tế của tiểu bang."
@@ -73,7 +65,7 @@
  flavor_fra.10.historical_info: "Năm 1669, Louis XIV (1638-1715) quyết định cải tạo một nhà nghỉ săn bắn cũ ở Versailles thành một cung điện tráng lệ chưa từng có. Công trình hoàn thành vào năm 1682, và triều đình chuyển đến đó vào năm 1683. Không có triều đình nào của vua chúa hay hoàng tử ở châu Âu có thể sánh được với Versailles về sự xa hoa của nội thất mạ vàng, những chiếc gương và đèn chùm, cùng với sự phô trương phù hợp trong các nghi lễ cung đình, và không có triều đình nào của vua chúa hay hoàng tử ở châu Âu lại không, dù công khai hay bí mật, khao khát đạt được mô hình này."
  flavor_fra.10.a: "Chúng ta cần điều đó vì vinh quang."
  flavor_fra.10.b: "Dự án như vậy sẽ gây tốn kém rất nhiều cho nhà nước."
-
+ 
  flavor_fra.11.title: "Phòng họp Reunion"
  flavor_fra.11.entry: "$flavor_fra.11.title$"
  flavor_fra.11.desc: "Nhằm thiết lập [ROOT.GetCountry.GetAdjective] bá quyền ở [ShowContinentNameWithNoTooltip('europe')] và củng cố quyền kiểm soát các vùng lãnh thổ tranh chấp với [GetUniqueInternationalOrganization('hre').GetName], [fra_ruler.GetName] đã ra lệnh thành lập các tòa án #italic Phòng Thống nhất#! tại các khu vực tranh chấp này. Mục tiêu của các tòa án này là tạo điều kiện thuận lợi hơn cho tham vọng lãnh thổ của [fra_ruler.GetShortNameWithNoTooltip], đồng thời củng cố hơn nữa sự cai trị của [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Không còn nghi ngờ gì nữa, các chính sách hung hăng của [fra_ruler.GetShortNameWithNoTooltip] có thể sẽ gây ra sự phẫn nộ của các nước láng giềng, mặc dù việc theo đuổi mở rộng vào các khu vực tranh chấp này sẽ dễ dàng hơn nhiều."
@@ -85,7 +77,7 @@
  did_not_form_chambers_of_union_antagonism: "$did_not_form_chambers_of_union$"
  chamber_of_union_claims: "[ROOT.GetCountry.GetName] sẽ giành được quyền yêu sách đối với tất cả các địa điểm lân cận chiếm ưu thế trong ngôn ngữ [GetCountry('FRA').GetAdjective]"
  improve_relations_with_neighbors_with_french_provinces: "[ROOT.GetCountry.GetName] sẽ nhận được nhiều ý kiến ủng hộ hơn từ tất cả những người hàng xóm có vị trí chiếm ưu thế trong ngôn ngữ [GetCountry('FRA').GetAdjective]"
-
+ 
  flavor_fra.12.title: "Hoàn cảnh khốn khổ của [ShowReligionAdjectiveWithNoTooltip('lutheran')]s"
  flavor_fra.12.entry: "Hoàn cảnh của người theo đạo Luther"
  flavor_fra.12.desc: "Mặc dù dân số [ShowReligionAdjective('lutheran')] vẫn khá nhỏ so với dân số [ShowReligionAdjective('calvinist')] đông hơn ở [ROOT.GetCountry.GetName], những người theo đạo này là một trong nhiều nhóm thiểu số tôn giáo ở [ROOT.GetCountry.GetNameWithNoTooltip] được bảo vệ theo [ShowPolicyName('edict_of_nantes')]. Tuy nhiên, với việc [fra_ruler.GetName] bãi bỏ sắc lệnh, nhiều người [ShowReligionAdjective('lutheran')] đã gia nhập cùng người thân theo đạo Huguenot của họ và bỏ trốn [ROOT.GetCountry.GetName] vì sợ bị bức hại."
@@ -93,7 +85,7 @@
  flavor_fra.12.a.entry: "Họ phải rời đi, chúng ta không thể mạo hiểm gây chia rẽ."
  flavor_fra.12.b: "Hãy tỏ lòng thương xót với những người theo dõi còn lại [ShowReligionAdjectiveWithNoTooltip('lutheran')]."
  flavor_fra.12.historical_info: "Sau khi Louis XIV bãi bỏ Sắc lệnh Nantes, nhiều người Tin lành Pháp đã bị ép buộc cải đạo. Để tránh bị đàn áp, nhiều người trong số họ đã chạy trốn sang các nước láng giềng để thoát khỏi chính sách #italic Dragonnades#! của Louis. Việc bãi bỏ này đã tàn sát người Tin lành Pháp."
-
+ 
  flavor_fra.13.title: "Cuộc đàn áp người Huguenot"
  flavor_fra.13.entry: "$flavor_fra.13.title$"
  flavor_fra.13.desc: "Với việc bãi bỏ [ShowPolicyName('edict_of_nantes')], nhiều tín đồ Huguenot đã bỏ trốn [ROOT.GetCountry.GetName] cùng với các nhóm thiểu số tôn giáo khác. Nhằm đảm bảo [ROOT.GetCountry.GetNameWithNoTooltip] sẽ không bao giờ phải chịu đựng xung đột tôn giáo do người Huguenot gây ra nữa, [ROOT.GetCountry.GetGovernment.GetAdjective] đã ban hành lệnh đóng quân kỵ binh trong nhiều nhà của người Huguenot để thực thi chính sách cải đạo trở lại. Với phần lớn dân số Huguenot trước đây hiện đã bỏ trốn khỏi Pháp hoặc đã cải đạo trở lại [ShowReligionName('catholic')], khó có khả năng [ROOT.GetCountry.GetNameWithNoTooltip] sẽ lại rơi vào xung đột tôn giáo."
@@ -102,38 +94,30 @@
  flavor_fra.13.b: "Hãy khoan dung với những khu định cư Huguenot còn lại ở [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_fra.13.b.entry: "Hãy khoan dung với những cộng đồng người Huguenot còn lại trong chúng ta."
  flavor_fra.13.historical_info: "Chính sách cải đạo cưỡng bức của Louis XIV Dragonnades sau khi ông bãi bỏ Sắc lệnh Nantes đã dẫn đến một cuộc trục xuất lớn những người theo đạo Huguenot và các nhóm thiểu số tôn giáo khác của Pháp khỏi đất nước. Mặc dù cơ sở quyền lực của đạo Huguenot đã bị suy yếu đáng kể, nhưng hậu quả của cuộc di cư ồ ạt này đã gây tổn hại cho nhà nước trong những thập kỷ sau đó."
-
- flavor_fra.14.title: Mạng lưới của "[target_character.GetNameWithNoTooltip]" # Charles-François de Broglie
+ 
+ flavor_fra.14.title: "[target_character.GetNameWithNoTooltip]'s Network" # Charles-François de Broglie
  flavor_fra.14.entry: "Charles-François de Broglie"
  flavor_fra.14.desc: "Là một Hầu tước của [ROOT.GetCountry.GetName], [target_character.GetName] đã giữ vai trò là người tổ chức gián điệp bậc thầy dưới quyền [ruler_fra.GetName] trong một thời gian khá dài. Dưới sự chỉ đạo và ý tưởng của [ROOT.GetCountry.GetGovernment.GetRulerTitle], [target_character.GetShortNameWithNoTooltip] đã tổ chức cơ quan tình báo bí mật hoàn chỉnh và có cấu trúc đầu tiên, #italic Le Secret du Roy#!. Ban đầu là một mạng lưới nhỏ hơn, mạng lưới #italic Le Secret du Roy#! đã phát triển để bao phủ hầu hết [ShowContinentNameWithNoTooltip('europe')]. Mạng lưới của [target_character.GetShortNameWithNoTooltip], mặc dù mang tính chiến lược, đã chứng tỏ có tác động đến nguồn lực của nhà nước để đảm bảo [target_character.GetShortNameWithNoTooltip] có thể thực hiện các mục tiêu và lợi ích của [ruler_fra.GetShortNameWithNoTooltip]."
  flavor_fra.14.historical_info: "Charles-François de Broglie là một Hầu tước người Pháp, người đã trở thành bậc thầy tổ chức tình báo của Vua Louis XV. Dưới sự chỉ đạo và ý tưởng của nhà vua, ông đã tổ chức cơ quan tình báo bí mật hoàn chỉnh và có cấu trúc đầu tiên, #italic Le Secret du Roy#!. Mạng lưới của Charles-François bao phủ hầu hết châu Âu và, nếu nhiệm vụ đầu tiên của ông trong vấn đề kế vị Ba Lan thất bại, thì thành tựu lớn nhất của ông là vai trò đóng trong Chiến tranh giành độc lập của Mỹ, trong việc cung cấp sự trợ giúp đầu tiên và quý giá cho quân nổi dậy (vật tư quân sự, tài chính, hỗ trợ ngoại giao cho phái đoàn của Franklin ở Paris, v.v.)."
  flavor_fra.14.a: "Chúng ta phải tiếp tục tài trợ cho #italic Le Secret du Roy#!."
  flavor_fra.14.b: "Mạng lưới này có thể vẫn duy trì, nhưng chúng ta phải chuyển hướng nguồn lực sang những lĩnh vực khác."
-
- flavor_fra.15.title: Sự nổi lên của "[target_character.GetNameWithNoTooltip]" # André-Hercule de Fleury
+ 
+ flavor_fra.15.title: "[target_character.GetNameWithNoTooltip]'s Rise to Prominence" # André-Hercule de Fleury
  flavor_fra.15.entry: "André-Hercule de Fleury"
  flavor_fra.15.desc: "Là con trai của một người thu thuế cho nhà nước, [target_character.GetName] đã chứng tỏ mình là một thành viên có năng lực của chính phủ [ROOT.GetCountry.GetAdjective]. Vốn là thầy dạy của [ROOT.GetCountry.GetGovernment.GetHeir.GetName], [target_character.GetShortNameWithNoTooltip] đã đóng một vai trò đáng kể trong việc quản lý nhà nước và đã soạn thảo các kế hoạch để đảm bảo sự thịnh vượng của [ROOT.GetCountry.GetLongNameWithNoTooltip] trong tương lai. Nhiều thành viên trong hoàng gia đã yêu cầu [target_character.GetShortNameWithNoTooltip] được khen thưởng vì những nỗ lực của ông đối với nhà nước."
  flavor_fra.15.historical_info: "Sinh năm 1653, con trai của một người thu thuế, André-Hercule de Fleury trở thành thầy dạy của vua Louis XV vào ngày 23 tháng 8 năm 1715. Mối quan hệ tin tưởng sâu sắc luôn hiện hữu giữa thầy và trò, và năm 1726, ở tuổi 73, Fleury trở thành Thủ tướng, giữ chức vụ này cho đến khi qua đời năm 1743. Trung thành, liêm khiết, de Fleury trên hết là người ủng hộ hòa bình và đã làm hết sức mình để duy trì nó. Dưới chính quyền của ông, nước Pháp đã trải qua thời kỳ hòa bình dài nhất trong lịch sử suốt 3 thế kỷ qua."
  flavor_fra.15.a: "Ông ấy nhận được lòng biết ơn của nhà nước."
-
- flavor_fra.16.title: "Thuế năm phần trăm của [target_character.GetLastNameWithNoTooltip]"
- flavor_fra.16.entry: "Thuế 5 phần trăm của Machault"
- flavor_fra.16.desc: "Khi [ShowLawName('fra_taille')] được thiết lập ban đầu, nó đã thay thế một hệ thống thuế phong kiến cổ xưa được [ROOT.GetCountry.GetLongName] sử dụng. Tuy nhiên, theo thời gian, những đặc quyền cũ được cấp cho [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã bắt đầu tỏ ra kém hiệu quả trong hệ thống thuế chung của tiểu bang. \n\n[target_character.GetName], một thành viên của chính quyền [ROOT.GetCountry.GetAdjectiveWithNoTooltip], đã đưa ra đề xuất định nghĩa lại [ShowLawNameWithNoTooltip('fra_taille')], bao gồm thuế #italic 5% #! trên thuế đất chung, sẽ được mở rộng để bao gồm [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]. Mặc dù đề xuất này sẽ có lợi cho tài chính của tiểu bang, nhưng [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] đã lên tiếng phản đối kịch liệt."
- flavor_fra.16.historical_info: "Khi Jean-Baptiste de Machault trở thành tổng quản lý tài chính của Pháp vào tháng 12 năm 1745, ông nhận thấy đất nước đang trên bờ vực phá sản. Cả giới quý tộc lẫn giáo sĩ đều không đóng thuế đất đai chung, hay còn gọi là Taille. Năm 1749, Machault cố gắng cải cách hệ thống bằng cách đề xuất thay thế mức thuế cũ là một phần mười, mà nhiều giáo sĩ và quý tộc đã trốn tránh, bằng mức thuế năm phần trăm không có ngoại lệ. Đề xuất này đã vấp phải sự phản đối dữ dội đến mức Machault không thể thực hiện được."
- flavor_fra.16.a: "Hãy ép buộc nó đi!"
- flavor_fra.16.b: "Chúng ta không dám chọc giận họ."
- unlocks_machault_tax_reforms: "[ROOT.GetCountry.GetName] sẽ được tiếp cận với luật [ShowLawName('fra_5_percent_tax')], một phần mở rộng của [ShowLawName('fra_taille')]"
-
+ 
  flavor_fra.17.title: "Cải cách của [target_character.GetLastNameWithNoTooltip]"
  flavor_fra.17.entry: "Cải cách kinh tế của Turgot"
- flavor_fra.17.desc: "Là một nhà kinh tế và chính khách của [ROOT.GetCountry.GetName], vai trò của [target_character.GetName] đã vấp phải sự phản đối từ giới quý tộc [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cũ vì ông ủng hộ chủ nghĩa tự do kinh tế. Mặc dù vậy, [fra_ruler.GetName] vẫn là một đồng minh kiên định của [target_character.GetLastNameWithNoTooltip] trong chính quyền, điều này đã cho phép vị bộ trưởng duy trì vị trí của mình bất chấp những phản đối liên tục.\n\nTuy nhiên, một đề xuất mới, cấp tiến của [target_character.GetLastNameWithNoTooltip] sẽ định hình lại đáng kể nền tảng kinh tế của [ROOT.GetCountry.GetNameWithNoTooltip] đang khiến ngay cả những đồng minh thân cận của [fra_ruler.GetShortNameWithNoTooltip] cũng phải can thiệp và cầu xin [ROOT.GetCountry.GetGovernment.GetRulerTitle] ngăn chặn các cải cách. Được gọi là #italic Sáu Sắc lệnh#!, các cải cách của [target_character.GetLastNameWithNoTooltip] sẽ định hình lại các khía cạnh của nền kinh tế [ROOT.GetCountry.GetAdjectiveWithNoTooltip] mà, mặc dù có lợi, nhưng có thể dẫn đến một thời kỳ bất ổn tài chính và sự bất mãn chung."
- flavor_fra.17.historical_info: "Sáu Sắc lệnh của Turgot #italic đã loại bỏ hệ thống lao động cưỡng bức xây dựng đường sá, giải tán hệ thống phường hội, bãi bỏ mọi loại thuế quan và kiểm soát thương mại nước ngoài, và áp dụng một loại thuế duy nhất đối với chủ đất.#!"
+ flavor_fra.17.desc: "Là một nhà kinh tế và chính khách của [ROOT.GetCountry.GetName], vai trò của [target_character.GetName] đã vấp phải sự phản đối từ giới quý tộc [ROOT.GetCountry.GetAdjectiveWithNoTooltip] cũ vì ông ủng hộ chủ nghĩa tự do kinh tế. Mặc dù vậy, [fra_ruler.GetName] vẫn là một đồng minh kiên định của [target_character.GetLastNameWithNoTooltip] trong chính quyền, điều này đã cho phép vị bộ trưởng duy trì vị trí của mình bất chấp những phản đối liên tục.\n\nTuy nhiên, một đề xuất mới, cấp tiến của [target_character.GetLastNameWithNoTooltip] sẽ định hình lại đáng kể nền tảng kinh tế của [ROOT.GetCountry.GetNameWithNoTooltip] đang khiến ngay cả những đồng minh thân cận của [fra_ruler.GetShortNameWithNoTooltip] cũng phải can thiệp và cầu xin [ROOT.GetCountry.GetGovernment.GetRulerTitle] ngăn chặn các cải cách. Được gọi là #italic Sáu Sắc lệnh#!, các cải cách của [target_character.GetLastNameWithNoTooltip] sẽ định hình lại các khía cạnh của nền kinh tế [ROOT.GetCountry.GetAdjectiveWithNoTooltip] mà, mặc dù có lợi, nhưng có thể dẫn đến một thời kỳ bất ổn tài chính và sự bất mãn chung." 
+ flavor_fra.17.historical_info: "#italic Sáu Sắc lệnh#! của Turgot xóa bỏ chế độ lao dịch làm đường, giải thể phường hội, dỡ bỏ mọi loại thuế quan và kiểm soát ngoại thương, đồng thời áp một loại thuế duy nhất lên điền chủ."
  flavor_fra.17.a: "Cho phép [target_character.GetLastNameWithNoTooltip] ban hành các Cải cách."
  flavor_fra.17.a.entry: "Hãy cho phép ông ấy ban hành các cuộc cải cách."
  STATIC_MODIFIER_NAME_turgots_economic_reforms: "Cải cách kinh tế của Turgot"
- STATIC_MODIFIER_DESC_turgots_economic_reforms: "Sáu Sắc lệnh của Turgot là một loạt các cải cách kinh tế được thực hiện bởi Bộ trưởng Tài chính Anne Robert Jacques Turgot vào giữa thế kỷ 18. Những cải cách này nhằm mục đích hiện đại hóa và tinh giản nền kinh tế, đồng thời giảm bớt ảnh hưởng của các nhóm lợi ích đặc biệt và các tầng lớp đặc quyền.[GetCountry('FRA').GetAdjectiveWithNoTooltip][GetCountry('FRA').GetAdjectiveWithNoTooltip]#italic#!"
+ STATIC_MODIFIER_DESC_turgots_economic_reforms: "Sáu Sắc lệnh của Turgot là một loạt các cải cách kinh tế được thực hiện bởi Bộ trưởng Tài chính Anne Robert Jacques Turgot vào giữa thế kỷ 18. Những cải cách này nhằm mục đích hiện đại hóa và tinh giản nền kinh tế, đồng thời giảm bớt ảnh hưởng của các nhóm lợi ích đặc biệt và các tầng lớp đặc quyền."
  flavor_fra.17.b: "Hãy ngăn chặn các cuộc cải cách!"
-
+ 
  flavor_fra.18.title: "[target_character.GetLastNameWithNoTooltip] và Ngân sách Nhà nước"
  flavor_fra.18.entry: "Necker công bố thâm hụt ngân sách."
  flavor_fra.18.desc: "Đã giữ chức Bộ trưởng Tài chính cho [fra_ruler.GetName] một thời gian, nhiệm kỳ của [target_character.GetName] đã mang tính chuyển đổi. Mặc dù những nỗ lực cải cách tài chính nhà nước của [target_character.GetLastNameWithNoTooltip] đã đạt được một số thành công, nhưng một trong những quyết định gần đây nhất của ông đã gây ra sự phẫn nộ của [fra_ruler.GetShortNameWithNoTooltip] và các thành viên khác trong hoàng gia. Trong một bước tiếp theo của chiến dịch cải cách, [target_character.GetLastNameWithNoTooltip] đã công bố thông tin liên quan đến tài chính nhà nước và tiết lộ một số khoản thâm hụt đáng lo ngại. \n\n[target_character.GetLastNameWithNoTooltip] đã thông báo với hoàng gia rằng mục tiêu của ông khi công bố thông tin này là để cho phép nhà nước tạo điều kiện thuận lợi cho quá trình cải cách nhằm đạt được thặng dư. Tuy nhiên, cho đến nay, tài chính nhà nước vẫn chỉ được giữ bí mật trong hoàng gia. Nhiều người trong hoàng gia đã kêu gọi sa thải ông ngay lập tức, nói rằng việc tiết lộ thông tin này chỉ làm giảm uy tín toàn cầu của [ROOT.GetCountry.GetName]."
@@ -144,8 +128,8 @@
  STATIC_MODIFIER_DESC_necker_reforms: "Các cải cách của Necker là một loạt các cải cách kinh tế và tài chính được thực hiện bởi nhà ngân hàng kiêm Bộ trưởng Tài chính người Thụy Sĩ Jacques Necker."
  necker_resigns: "[target_character.GetName] sẽ bị buộc phải từ chức và rút lui khỏi đời sống công cộng."
  flavor_fra.18.historical_info: "Jacques Necker từng là Bộ trưởng Tài chính, và sau này là Thủ tướng của Louis XVI. Necker được công nhận vì đã xuất bản #italic Compte Rendu#! vào năm 1781, đây là trường hợp đầu tiên ngân sách quốc gia Pháp được công khai. Việc ông công bố ngân sách đã dẫn đến việc ông bị cách chức vài tháng sau đó, trước khi được Louis XVI triệu hồi vào năm 1789 để giữ chức Thủ tướng."
-
-
+ 
+ 
  flavor_fra.19.title: "Thỏa thuận Eden"
  flavor_fra.19.entry: "$flavor_fra.19.title$"
  flavor_fra.19.desc: "Các nhà đàm phán theo yêu cầu của [target_character.GetName] của [GetCountry('ENG').GetName] đã đến tòa án [ROOT.GetCountry.GetAdjective] với hy vọng ký kết một hiệp ước thương mại mới. Mặc dù quan hệ giữa [GetCountry('ENG').GetNameWithNoTooltip] và [ROOT.GetCountry.GetNameWithNoTooltip] luôn căng thẳng, [target_character.GetShortNameWithNoTooltip] đã đưa ra một con đường để hòa giải mối quan hệ giữa hai quốc gia với đề xuất Hiệp ước Eden #italic#!.\n\nNếu tòa án đồng ý, [GetCountry('ENG').GetNameWithNoTooltip] và [ROOT.GetCountry.GetNameWithNoTooltip] sẽ thiết lập mối quan hệ thương mại chặt chẽ hơn, dẫn đến quan hệ thương mại sâu sắc hơn. Tuy nhiên, các thành viên của tòa án đã bày tỏ sự hoài nghi vì hiệp ước này có thể là một mưu đồ nhằm làm cho ảnh hưởng thương mại của [GetCountry('ENG').GetAdjectiveWithNoTooltip] trở nên chi phối hơn."
@@ -154,8 +138,8 @@
  the_eden_agreement: "Thỏa thuận Eden"
  flavor_fra.19.b: "Hãy bác bỏ hiệp ước một chiều này!"
  refusal_of_the_eden_agreement: "Từ chối Thỏa thuận Eden"
-
-
+ 
+ 
  flavor_fra.20.title: "[target_artist.GetLastNameWithNoTooltip] Xuất bản #italic Khế ước xã hội#!"
  flavor_fra.20.entry: "Rousseau xuất bản cuốn "Khế ước xã hội""
  flavor_fra.20.desc: "Tin đồn đang lan truyền khắp [ShowLocationName('paris')] về một cuốn sách mới do [target_artist.GetName] xuất bản, thu hút cả quần chúng và các thành viên của giới tinh hoa chính trị. Được đặt tên là #italic Khế ước xã hội#!, cuốn sách của [target_artist.GetLastNameWithNoTooltip] đã đưa ra một góc nhìn mới, tấn công khái niệm về sự cai trị của đa số, cũng như vạch ra các mục tiêu mà một #italic chính phủ#! nên hướng tới."
@@ -226,7 +210,7 @@
  flavor_fra.1008.a: "Tăng cường sự đàn áp đối với Giáo hội."
  flavor_fra.1008.b: "Ra lệnh phá hủy đền thờ."
  flavor_fra.1008.c: "Phong thánh cho loài chó."
- flavor_fra.1008.historical_info: "Guinefort là con chó săn của một hiệp sĩ sống gần Lyon. Người bạn trung thành này được giao nhiệm vụ trông nom phòng trẻ em trong khi chủ nhân đi săn. Khi trở về, ông ta vô cùng đau buồn, phòng trẻ em đã bị tàn phá, đứa bé biến mất và Guinefort vấy máu của kẻ khác. Trong cơn thịnh nộ vì mất con trai, hiệp sĩ đã giết chết con chó, nhưng sau đó lại tìm thấy con mình an toàn giữa đống đổ nát. Gần đứa trẻ là một con rắn hổ lục mà con chó đã bắt được khi bảo vệ đứa bé. Máu trên người con chó thuộc về con rắn đó. Nhận ra sai lầm vội vàng của mình, hiệp sĩ hối hận và ra lệnh xây một miếu thờ cho con chó dưới đáy giếng. Cho đến ngày nay, người dân Lyon vẫn đến thăm miếu thờ để cầu nguyện cho sức khỏe của những đứa con ốm yếu của họ.\n\n"
+ flavor_fra.1008.historical_info: "Guinefort là con chó săn của một hiệp sĩ sống gần Lyon. Người bạn trung thành này được giao nhiệm vụ trông nom phòng trẻ em trong khi chủ nhân đi săn. Khi trở về, ông ta vô cùng đau buồn, phòng trẻ em đã bị tàn phá, đứa bé biến mất và Guinefort vấy máu của kẻ khác. Trong cơn thịnh nộ vì mất con trai, hiệp sĩ đã giết chết con chó, nhưng sau đó lại tìm thấy con mình an toàn giữa đống đổ nát. Gần đứa trẻ là một con rắn hổ lục mà con chó đã bắt được khi bảo vệ đứa bé. Máu trên người con chó thuộc về con rắn đó. Nhận ra sai lầm vội vàng của mình, hiệp sĩ hối hận và ra lệnh xây một miếu thờ cho con chó dưới đáy giếng. Cho đến ngày nay, người dân Lyon vẫn đến thăm miếu thờ để cầu nguyện cho sức khỏe của những đứa con ốm yếu của họ."
 
  flavor_fra.1009.t.n: "Charivari man rợ chống lại một quý tộc"
  flavor_fra.1009.t.c: "Charivari hung hãn chống lại một giáo sĩ"
@@ -253,7 +237,7 @@
  flavor_fra.1016.t: "Sắc lệnh Normandy"
  flavor_fra.1016.entry: "$flavor_fra.1016.t$"
  flavor_fra.1016.desc: "Mặc dù có nguồn gốc từ thời kỳ trước, nhưng chỉ gần đây chúng ta mới hoàn thiện được Sắc lệnh Normandy. Văn kiện này, với sức mạnh cách mạng hóa nền pháp luật của chúng ta, có thể được sử dụng để thực thi mức độ tập trung quyền lực cao hơn mà trước đây không thể thực hiện được. Giới quý tộc sẽ không hài lòng với sự chuyển dịch của chúng ta từ luật phong kiến sang luật quân chủ, nhưng đó có thể là cái giá đáng phải trả..."
- flavor_fra.1016.historical_info: "#italic Coutume de Normandie#! (Sắc lệnh Normandy) là một loạt các bộ luật được hoàn thiện vào khoảng thế kỷ 14, góp phần trực tiếp vào sự phát triển sau này của luật tục Pháp. Từ việc hệ thống hóa các phong tục địa phương, sự chuyển đổi từ luật phong kiến sang luật hoàng gia, việc giới thiệu luật án lệ và việc đưa ra các điều khoản về thừa kế, văn kiện này thực sự mang tính cách mạng. Tuy nhiên, giá trị thực sự của nó nằm ở chỗ nó đánh dấu sự khởi đầu của một quá trình chuyển đổi lịch sử từ các phán quyết tùy tiện sang luật pháp thành văn và có hệ thống."
+ flavor_fra.1016.historical_info: "#italicCoutume de Normandie#! (Sắc lệnh Normandy) là một loạt các bộ luật được hoàn thiện vào khoảng thế kỷ 14, góp phần trực tiếp vào sự phát triển sau này của luật tục Pháp. Từ việc hệ thống hóa các phong tục địa phương, sự chuyển đổi từ luật phong kiến sang luật hoàng gia, việc giới thiệu luật án lệ và việc đưa ra các điều khoản về thừa kế, văn kiện này thực sự mang tính cách mạng. Tuy nhiên, giá trị thực sự của nó nằm ở chỗ nó đánh dấu sự khởi đầu của một quá trình chuyển đổi lịch sử từ các phán quyết tùy tiện sang luật pháp thành văn và có hệ thống."
  flavor_fra.1016.a: "Sắc lệnh này sẽ được thi hành!"
  flavor_fra.1016.b: "Làm phật lòng giới quý tộc là điều không khôn ngoan..."
 
@@ -270,14 +254,14 @@
  flavor_fra.1020.historical_info: "Sắc lệnh năm 1254 và Bộ luật Saint Louis (1273) là hai bộ luật đã chịu ảnh hưởng lớn từ Luật La Mã, vốn nhấn mạnh quyền lực trung ương, dẫn đến việc hệ thống hóa luật này nhằm trao thêm quyền lực cho vương quyền, và dần dần tập trung hóa luật pháp và chính quyền Pháp. Tuy nhiên, sự phản đối từ các lãnh chúa phong kiến, những người coi đây là mối đe dọa, cùng với sự phức tạp của Luật La Mã so với các hệ thống pháp luật mang tính tự phát thời bấy giờ, đã khiến việc thực thi luật này diễn ra chậm và dần dần, kéo dài cho đến tận thời kỳ Cận đại."
  flavor_fra.1020.a: "Hãy lựa chọn phương pháp tiếp cận từ từ hơn."
  flavor_fra.1020.b: "Thúc đẩy việc áp dụng rộng rãi hơn."
-
+   
  flavor_fra.1023.title: "Việc đúc tiền Franc"
  flavor_fra.1023.entry: "$flavor_fra.1023.title$"
  flavor_fra.1023.desc: "Các sự kiện toàn cầu gần đây đã khiến ngân khố của [GetCountry('FRA').GetName] gặp khó khăn về tài chính. [SCOPE.sCharacter('minister').GetName] từ nội các đã đưa ra ý tưởng đúc tiền xu mới để giải quyết những khó khăn tài chính này, đặt tên cho chúng là 'đồng Franc'. Mặc dù việc đúc tiền xu Franc được đề xuất sẽ giúp ổn định nền kinh tế [GetCountry('FRA').GetAdjectiveWithNoTooltip] và hỗ trợ chúng ta trong các vấn đề hiện tại, nhưng nó cũng mang theo nguy cơ làm tăng lạm phát trong tương lai xa."
  flavor_fra.1023.a: "Cho phép đúc tiền Franc."
  flavor_fra.1023.b: "Chúng ta nên tận dụng loại tiền mới này!"
  flavor_fra.1023.c: "Rủi ro quá lớn."
- flavor_fra.1023.historical_info: "Vào giai đoạn cuối thế kỷ 14, nước Pháp phải gánh chịu gánh nặng tài chính do các cuộc xung đột với Vương quốc Anh trong Chiến tranh Trăm năm. Trong trận Poitiers, Jean II bị Hoàng tử Đen bắt giữ. Sau một loạt cuộc đàm phán, Jean II cùng các tù binh khác được chuộc lại bằng tiền. Sau khi trở về, Jean II ban hành Sắc lệnh cho đúc đồng tiền vàng "Franc" để trả tiền chuộc, có hiệu lực từ năm 1360 đến năm 1380. Đồng Franc được tái phát hành trong những thế kỷ sau đó và trở thành tiền tệ quốc gia của Pháp vào năm 1795."
+ flavor_fra.1023.historical_info: "Vào giai đoạn cuối thế kỷ 14, nước Pháp phải gánh chịu gánh nặng tài chính do các cuộc xung đột với Vương quốc Anh trong Chiến tranh Trăm năm. Trong trận Poitiers, Jean II bị Hoàng tử Đen bắt giữ. Sau một loạt cuộc đàm phán, Jean II cùng các tù binh khác được chuộc lại bằng tiền. Sau khi trở về, Jean II ban hành Sắc lệnh cho đúc đồng tiền vàng "Franc" để trả tiền chuộc, có hiệu lực từ năm 1360 đến năm 1380. Đồng Franc được tái phát hành trong những thế kỷ sau đó và trở thành tiền tệ quốc gia của Pháp vào năm 1795."  
 
  flavor_fra.1100.title: "Hoàng tử dòng máu"
  flavor_fra.1100.entry: "$flavor_fra.1100.title$"
@@ -295,38 +279,18 @@
  flavor_fra.1101.c: "Hãy tước bỏ mọi danh hiệu của ông ta."
 
 
- flavor_fra.1102.title: "Tích hợp của [target.GetNameWithNoTooltip]"
+ flavor_fra.1102.title: "Hợp nhất [target.GetNameWithNoTooltip]"
  flavor_fra.1102.entry: "Sáp nhập một phần phụ thuộc"
  flavor_fra.1102.desc: "Với sự hợp nhất hiện tại của [target.GetName], nhiều lãnh chúa của các thái ấp còn lại đã bày tỏ sự bất mãn sâu sắc, vì họ cảm thấy vương quốc đang cố gắng tước đoạt các quyền quý tộc của họ với tư cách là Hoàng tử Dòng máu. Việc tịch thu thêm đất đai của các thái ấp có thể khiến các thái ấp còn lại theo đuổi những lý tưởng bất trung, mặc dù điều này cũng giúp tập trung hóa [GetCountry('FRA').GetName]."
  flavor_fra.1102.a: "Chúng ta nên thận trọng."
  flavor_fra.1102.b: "[GetCountry('FRA').GetNameWithNoTooltip] phải được tập trung hóa!"
  flavor_fra.1102.b.entry: "$FRA$ phải được tập trung hóa!"
 
-
- flavor_fra.1103.title: "Hợp nhất đất đai phụ thuộc"
- flavor_fra.1103.entry: "$flavor_fra.1103.title$"
- flavor_fra.1103.desc: "Sau nhiều thế kỷ bị chia cắt, vương quyền cuối cùng đã giành lại được nhiều vùng đất phụ thuộc đã không còn tồn tại, tái hợp nhất chúng vào lãnh địa hoàng gia một lần nữa. Mặc dù các nhánh phụ khác nhau của dòng họ Capetian đã chứng tỏ là những thần dân có năng lực, nhưng họ cũng khiến mọi nỗ lực tập trung hóa trở nên bất khả thi. Với những vùng đất này giờ đã được hợp nhất, [ROOT.GetCountry.GetGovernment.GetRuler.GetName] và triều đình của ông có thể tiến hành các bước cải cách [GetCountry('FRA').GetName] thành một quốc gia hiện đại hơn."
- flavor_fra.1103.a: "Một bước tiến lớn hướng tới hiện đại hóa [GetCountry('FRA').GetNameWithNoTooltip]."
- flavor_fra.1103.a.entry: "Một bước tiến lớn hướng tới hiện đại hóa $FRA$."
-
  flavor_fra.1110.title: "Hội đồng Lãnh sự tạm ngừng hỗ trợ."
  flavor_fra.1110.entry: "$flavor_fra.1110.title$"
  flavor_fra.1110.desc: "Mặc dù ban đầu Quốc hội ủng hộ [GetCountry('ENG').GetName] tham chiến, nhưng sự tận tâm quá lớn của [GetCountry('FRA').GetName] đối với cuộc chiến đã gieo rắc sự bất hòa trong toàn Quốc hội. Quốc hội mệt mỏi vì chiến tranh đã ban hành một tuyên bố bãi bỏ mọi sự ủng hộ đối với cuộc xung đột và sẽ từ chối yêu cầu của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] về việc đánh thuế hoặc điều động quân đội mới."
  flavor_fra.1110.a: "Đáng nguyền rủa!"
  flavor_fra.1110.historical_info: "Sau thất bại của quân đội [GetCountry('FRA').GetAdjectiveWithNoTooltip] tại Trận Crecy, Quốc hội Lập hiến, kiệt sức vì những thất bại của Vua Philip trong Chiến tranh Trăm năm, đã ngừng đánh thuế mới cho chiến tranh. Vua Philip đã hy vọng xây dựng một hải quân mới để phản công và xâm lược nước Anh."
-
- flavor_fra.1120.title: "Thuế Fouage"
- flavor_fra.1120.entry: "$flavor_fra.1120.title$"
- flavor_fra.1120.desc: "Trong suốt triều đại của [scope_ruler.GetHisHer], [scope_ruler.GetName] đã sống một lối sống khá xa hoa với tư cách là [ROOT.GetCountry.GetGovernment.GetRulerTitle] [scope_ruler.GetHisHer]. Từ những chuyến du lịch tốn kém khắp các điền trang khác nhau ở [GetCountry('FRA').GetName], đến việc bảo trì cung điện [ROOT.GetCountry.GetGovernment.GetAdjective] ở [ROOT.GetCountry.GetCapital.GetName], ngân khố [ROOT.GetCountry.GetGovernment.GetAdjective] đã bị cạn kiệt nguồn vốn đáng kể. Để đối phó với lối sống xa hoa của [scope_ruler.GetShortNameWithNoTooltip], các thành viên nội các đã đưa ra ý tưởng đánh thuế #italic Thuế Fouage #! như một loại thuế nhà cửa mới đối với các hộ gia đình trên khắp [GetCountry('FRA').GetNameWithNoTooltip]. Mặc dù loại thuế được đề xuất này sẽ là một cái giá khá cao đối với [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], nhưng nó sẽ cho phép ngân khố [ROOT.GetCountry.GetGovernment.GetAdjective] thu hồi lại nguồn vốn đồng thời cho phép [scope_ruler.GetShortNameWithNoTooltip] duy trì lối sống xa hoa của [scope_ruler.GetHisHer]."
- flavor_fra.1120.a: "Đánh thuế cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]."
- flavor_fra.1120.a.entry: "Đánh thuế cho $crown_estate$."
- flavor_fra.1120.b: "Tạm dừng việc thực thi khoản phí này."
- flavor_fra.1120.c: "Nhà nước sẽ không chi trả cho các khoản chi tiêu xa xỉ của [scope_ruler.GetShortNameWithNoTooltip]."
- flavor_fra.1120.c.entry: "Nhà nước sẽ không chi trả cho những khoản chi tiêu xa xỉ của người cai trị."
- flavor_fra.1120.historical_info: "Ban đầu được áp dụng dưới triều đại của Vua Phillipe III để trang trải chi phí hoàng gia cùng với những ảnh hưởng tài chính của dịch hạch và Chiến tranh Trăm năm, Thuế Lò sưởi (Fouage Tax) đã trở thành một trong những loại thuế đáng chú ý được áp dụng để duy trì ngân khố hoàng gia của các vị vua nước Pháp. Mặc dù một số vùng [GetCountry('FRA').GetAdjectiveWithNoTooltip] bị áp thuế này, nhưng cuối cùng nó đã trở nên phổ biến hơn trên toàn nước Pháp vào cuối thế kỷ 14."
-
-
-
 
  flavor_fra.1121.title: "Tin đồn về cuộc nổi dậy ở Tuchin"
  flavor_fra.1121.entry: "$flavor_fra.1121.title$"
@@ -343,26 +307,19 @@
  flavor_fra.1123.b: "Tạm dừng hoạt động của Fouage."
  flavor_fra.1123.c: "Hãy bãi bỏ thuế bằng mọi cách cần thiết!"
  flavor_fra.1123.historical_info: "Trên giường bệnh, Charles (1380) đã ra lệnh bãi bỏ thuế Fouage cùng với các loại thuế khác được thu trong Chiến tranh Trăm năm dưới triều đại của ông. Tuy nhiên, nhà nước, do ngày càng phụ thuộc vào thuế Fouage, đã khôi phục lại loại thuế này trong những tháng sau khi Charles qua đời và dẫn đến một số cuộc nổi dậy chống thuế mới trên khắp nước Pháp."
+ variable_imposed_fouage_tax_tt: "The Fouage Tax has been Imposed"
 
  flavor_fra.1122.title: "Các cuộc nổi dậy Harelle và Maillotin"
  flavor_fra.1122.entry: "$flavor_fra.1122.title$"
  flavor_fra.1122.desc: "Mặc dù việc bãi bỏ ban đầu [ShowLawName('fra_fouage_tax')] theo lệnh của [GetCountry('FRA').GetGovernment.GetPreviousRuler.GetName] đã được nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] hoan nghênh do gánh nặng tài chính mà nó gây ra, việc nhà nước tái áp đặt sau đó đã khiến sự nhẹ nhõm ban đầu biến thành sự tức giận. Tại thành phố [ShowLocationName('rouen')], sự tức giận này đã lên đến đỉnh điểm, nơi các thành viên của các phường hội địa phương đang âm mưu tổ chức một cuộc nổi dậy chống lại nhà nước. Hơn nữa, tại [ShowLocationName('paris')], sự phản đối việc khôi phục [ShowLawNameWithNoTooltip('fra_fouage_tax')] đã khiến nhiều người tự trang bị búa, làm tăng nguy cơ một cuộc nổi dậy khác bùng nổ."
  flavor_fra.1122.a: "Chúng ta sẽ nghiền nát chúng!"
-
+ 
  flavor_fra.1130.title: "Sự trỗi dậy của [etienne_marcel.GetNameWithNoTooltip]"
- flavor_fra.1130.entry: "$name_stephen.french_language$$Marcel$"
+ flavor_fra.1130.entry: "$flavor_fra.1130.title$"
  flavor_fra.1130.desc: "Xuất thân từ một gia đình giàu có [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')], [SCOPE.sCharacter('etienne_marcel').GetName] đã tạo dựng được tên tuổi khá lớn trong những năm gần đây trên khắp [ShowLocationName('paris')], trở thành một nhân vật có ảnh hưởng đáng kể trong chính trị thương mại của thành phố. Chính nhờ ảnh hưởng này mà Marcel cuối cùng đã giành được danh hiệu Trưởng làng, đại diện cho lợi ích của các thương gia khác nhau của [ShowLocationNameWithNoTooltip('paris')]. Mặc dù đã khá lâu kể từ khi ông đảm nhận vai trò Trưởng làng, nhưng các nhà lãnh đạo trong Quốc hội Lập hiến đã nhận thấy ông là một nhân vật có ảnh hưởng và đã bầu ông làm đại biểu đại diện cho Đệ Tam đẳng cấp. Sẽ không có gì đáng ngạc nhiên nếu ảnh hưởng của Marcel tiếp tục gia tăng với vị trí mới của mình."
  flavor_fra.1130.a: "Ông ta chỉ là một đại biểu khác cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]."
  flavor_fra.1130.a.entry: "Ông ta chỉ là một đại biểu khác cho $burghers_estate$."
  flavor_fra.1130.b: "Chào mừng ông ấy đến với Quốc hội."
-
- flavor_fra.1131.title: "Sắc lệnh Lớn"
- flavor_fra.1131.entry: "$flavor_fra.1131.title$"
- flavor_fra.1131.desc: "Các cuộc xung đột gần đây với [GetCountry('ENG').GetName] đã khiến ngân sách của vương triều bị căng thẳng nghiêm trọng, buộc [ROOT.GetCountry.GetGovernment.GetRuler.GetName] phải thỉnh cầu Quốc hội Lập hiến để được hỗ trợ thêm trong việc huy động tiền bạc và quân đội cho vương triều. Tuy nhiên, những thập kỷ gần đây đã gieo rắc sự bất mãn trong toàn bộ Quốc hội Lập hiến, đặc biệt là trong Đệ Tam đẳng cấp, nơi sự ủng hộ cho cuộc chiến đã vấp phải sự hoài nghi liên quan đến việc thay đổi chính sách tài chính kể từ khi bắt đầu cuộc xung đột với [GetCountry('ENG').GetNameWithNoTooltip]. Một trong những nhà lãnh đạo đang lên trong phe đối lập này là [SCOPE.sCharacter('etienne_marcel').GetName] có ảnh hưởng lớn, người đã nhận được sự ủng hộ lớn cho một đề xuất phản biện nhằm huy động thêm kinh phí từ Quốc hội Lập hiến. Trong 'Sắc lệnh Lớn' của mình, [SCOPE.sCharacter('etienne_marcel').GetNameWithNoTooltip] yêu cầu vương triều phải nhượng bộ việc hạn chế quyền lực của mình, mở đường cho các cuộc cải cách do [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] lãnh đạo."
- flavor_fra.1131.a: "Đề xuất như vậy thật vô lý!"
- flavor_fra.1131.b: "Cố gắng thương lượng một thỏa hiệp với Marcel."
- flavor_fra.1131.c: "Hoàn cảnh tuyệt vọng đòi hỏi những biện pháp quyết liệt."
- flavor_fra.1131.historical_info: "Sau trận Poitiers và việc bắt giữ Vua John II, Thái tử Charles, lúc này đang giữ chức Nhiếp chính, buộc phải triệu tập một cuộc họp của Quốc hội Lập hiến để giải quyết hậu quả của trận chiến. Ông vấp phải sự phản đối dữ dội từ Étienne Marcel, người nắm giữ ảnh hưởng của Đệ Tam đẳng cấp, và yêu cầu Charles đồng ý với một số thỏa hiệp, chẳng hạn như việc ký kết Đại Sắc lệnh, cùng với các thỏa hiệp chính trị khác như việc thả Vua Charles "Kẻ Xấu" của Navarre, người mà ông ta có liên minh chính trị. Mặc dù ban đầu Charles chống lại các yêu cầu của Marcel, cuối cùng ông đã nhượng bộ và ký kết Sắc lệnh. Tuy nhiên, Vua John II đã cấm Sắc lệnh này vào năm 1357, ngăn cản nó có hiệu lực hoàn toàn."
 
  flavor_fra.1132.title: "Cấm vận thuế đối với công dân"
  flavor_fra.1132.entry: "$flavor_fra.1132.title$"
@@ -382,16 +339,19 @@
  flavor_fra_hyw.historical_info: "Sau khi mối quan hệ giữa Thái tử Charles và Étienne Marcel xấu đi, viên quan trấn thủ đã lợi dụng vụ ám sát một thường dân để dẫn một đám đông vào cung điện hoàng gia ở Paris. Mặc dù không có hành động nào nhằm bắt giữ nhà vua, viên quan trấn thủ lại xử tử hai thống chế Jean de Conflans và Robert de Clermont trước mặt Thái tử. Hành động của ông ta không chỉ khiến Thái tử kinh hoàng và tỏ ra yếu đuối, mà còn đánh dấu sự suy giảm nhanh chóng ảnh hưởng của Marcel khi các quý tộc nổi giận trước vụ sát hại hai thống chế này."
 
  flavor_fra.1134.title: "Cái chết của [etienne_marcel.GetNameWithNoTooltip]"
- flavor_fra.1134.entry: "$name_stephen.french_language$$Marcel$"
+ flavor_fra.1134.entry: "$flavor_fra.1134.title$"
  flavor_fra.1134.desc_a: "Kể từ khi đột nhập vào cung điện hoàng gia và sát hại hai thống chế của [GetCountry('FRA').GetName], [SCOPE.sCharacter('etienne_marcel').GetName] đã mất dần sự ủng hộ từ các đồng minh. Trong khi vụ sát hại các thống chế khiến nhiều quý tộc từ bỏ sự ủng hộ dành cho ông ta, thì khi tin tức lan truyền, nhiều người trong giới lãnh đạo [GetCountry('FRA').GetGovernment.GetEstateName('burghers_estate')] và [GetCountry('FRA').GetGovernment.GetEstateName('peasants_estate')] đã công khai bày tỏ sự khinh miệt đối với hành động của ông ta. Tuy nhiên, bất chấp điều này, tin tức về cái chết đột ngột của Trưởng đồn tại cổng Porte Saint-Antoine khá bất ngờ vì sau khi nghi ngờ [SCOPE.sCharacter('etienne_marcel').GetNameWithNoTooltip] sẽ mở cổng cho một lực lượng xâm lược, lính canh đã nhanh chóng xử tử Trưởng đồn cùng các thành viên trong đội quân của ông ta. Với việc [SCOPE.sCharacter('etienne_marcel').GetNameWithNoTooltip] đã chết và danh tiếng còn lại của ông ta bị hủy hoại, một số nhà lãnh đạo trong [GetCountry('FRA').GetGovernment.GetEstateName('burghers_estate')] hiện đang bày tỏ sự tha thứ cho những xung đột mà ông ta đã gây ra."
  flavor_fra.1134.desc_b: "[SCOPE.sCharacter('etienne_marcel').GetName] đã bị giết bởi những người lính canh được phái đi tìm ông ta sau những sự kiện diễn ra tại cung điện hoàng gia. Trong khi [SCOPE.sCharacter('etienne_marcel').GetShortNameWithNoTooltip] phạm tội phản quốc nghiêm trọng, lời kêu gọi hành quyết ông ta cũng mang lại hậu quả lớn và các thành viên của [GetCountry('FRA').GetGovernment.GetEstateName('burghers_estate')] và [GetCountry('FRA').GetGovernment.GetEstateName('peasants_estate')] đã bày tỏ sự phẫn nộ tột độ. Trong khi [SCOPE.sCharacter('etienne_marcel').GetShortNameWithNoTooltip] có thể được tôn vinh như một vị tử đạo, cái chết của ông ta theo lệnh của hoàng gia đã làm hài lòng các thành viên của [GetCountry('FRA').GetGovernment.GetEstateName('nobles_estate')], những người đã nổi giận khi đám đông sát hại các thống chế theo lệnh của Marcel."
  flavor_fra.1134.a: "Tham vọng của ông ta sẽ không còn gây phiền hà cho hoàng gia nữa."
  flavor_fra.1134.b: "Mọi thỏa thuận với ông ta hiện đều vô hiệu."
- flavor_fra.1134.c: "Marcel có thể đã qua đời, nhưng di sản có tầm ảnh hưởng của ông vẫn còn mãi.[etienne_marcel.GetLastNameWithNoTooltip]"
+ flavor_fra.1134.c: "Marcel có thể đã qua đời, nhưng di sản có tầm ảnh hưởng của ông vẫn còn mãi."
+ flavor_fra.1134.c.entry: "$Marcel$ may be dead, but his influential legacy remains for now."
+ variable_marcel_executed_by_crown_tt: "Etienne Marcel was Executed by the Crown"
+ variable_marcel_reputation_ruined_tt: "Etienne Marcel's Reputation is Ruined"
 
  flavor_fra.1135.title: "Tiến trình [ROOT.GetCountry.GetGovernment.GetAdjective|U]"
  flavor_fra.1135.entry: "$flavor_fra.1135.title$"
- flavor_fra.1135.desc: "Sự trỗi dậy đột ngột của [target_character.GetName] và sự phản đối sau đó đối với sự cai trị của [fra_ruler.GetName] đã dẫn đến một số xung đột chính trị trên khắp [ROOT.GetCountry.GetName]. Sử dụng mối quan hệ mạnh mẽ của [target_character.GetHisHer] với các phường hội khác nhau trên khắp [ROOT.GetCountry.GetNameWithNoTooltip], chiến dịch của [target_character.GetLastNameWithNoTooltip] chống lại [fra_ruler.GetShortNameWithNoTooltip] đã tạo ra mối lo ngại ngày càng tăng trong hội đồng rằng một cuộc nổi dậy có tổ chức do [target_character.GetNameWithNoTooltip] dẫn đầu có thể sớm thành hiện thực. \n\n Nhằm khẳng định lại quyền lực của [fra_ruler.GetHisHer], [fra_ruler.GetShortNameWithNoTooltip] đã yêu cầu sự hỗ trợ cho một chuyến tham quan qua [target_province.GetName], một trong những thành trì chính được biết đến là có sự trung thành với [target_character.GetNameWithNoTooltip]. Tuy nhiên, một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất rằng [fra_ruler.GetShortNameWithNoTooltip] thay vào đó nên tìm cách giành được sự ủng hộ của người dân [ShowLocationName('paris')], vì [target_character.GetNameWithNoTooltip] có thể cố gắng sử dụng chuyến tham quan để tập hợp người dân của mình chống lại [fra_ruler.GetShortNameWithNoTooltip].[target_character.GetHisHer]"
+ flavor_fra.1135.desc: "Sự trỗi dậy đột ngột của [target_character.GetName] và sự phản đối sau đó đối với sự cai trị của [fra_ruler.GetName] đã dẫn đến một số xung đột chính trị trên khắp [ROOT.GetCountry.GetName]. Sử dụng mối quan hệ mạnh mẽ của [target_character.GetHisHer] với các phường hội khác nhau trên khắp [ROOT.GetCountry.GetNameWithNoTooltip], chiến dịch của [target_character.GetLastNameWithNoTooltip] chống lại [fra_ruler.GetShortNameWithNoTooltip] đã tạo ra mối lo ngại ngày càng tăng trong hội đồng rằng một cuộc nổi dậy có tổ chức do [target_character.GetNameWithNoTooltip] dẫn đầu có thể sớm thành hiện thực. \n\n Nhằm khẳng định lại quyền lực của [fra_ruler.GetHisHer], [fra_ruler.GetShortNameWithNoTooltip] đã yêu cầu sự hỗ trợ cho một chuyến tham quan qua [target_province.GetName], một trong những thành trì chính được biết đến là có sự trung thành với [target_character.GetNameWithNoTooltip]. Tuy nhiên, một số người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất rằng [fra_ruler.GetShortNameWithNoTooltip] thay vào đó nên tìm cách giành được sự ủng hộ của người dân [ShowLocationName('paris')], vì [target_character.GetNameWithNoTooltip] có thể cố gắng sử dụng chuyến tham quan để tập hợp người dân của mình chống lại [fra_ruler.GetShortNameWithNoTooltip]."
  flavor_fra.1135.a: "Hãy tổ chức chuyến tham quan [ROOT.GetCountry.GetGovernment.GetAdjective] qua [target_province.GetNameWithNoTooltip]!"
  flavor_fra.1135.a.entry: "Hãy tổ chức chuyến thăm hoàng gia đến tỉnh này!"
  flavor_fra.1135.b: "Giành được lòng dân của [ShowLocationNameWithNoTooltip('paris')]."
@@ -402,12 +362,12 @@
 
  flavor_fra.1136.title: "Quả cầu của những người đàn ông bốc cháy"
  flavor_fra.1136.entry: "$flavor_fra.1136.title$"
- flavor_fra.1136.desc: "Những lời bàn tán về sự suy đồi [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã lan truyền khắp các đường phố của [ShowLocationName('paris')] sau buổi dạ hội hóa trang tại cung điện [ROOT.GetCountry.GetGovernment.GetAdjective]. Ban đầu, [fra_ruler.GetName] dự định tổ chức một buổi dạ hội truyền thống, nhưng nhanh chóng biến thành một sự kiện hỗn loạn, với bốn vị lãnh chúa thiệt mạng sau khi bị ngọn đuốc do [target_sibling.GetName] mang đến thiêu sống. [fra_ruler.GetNameWithNoTooltip] cùng với bốn vị lãnh chúa khác dự định sẽ dẫn dắt điệu nhảy của buổi dạ hội, nhưng trong số năm người tham gia, [fra_ruler.GetShortNameWithNoTooltip] là người sống sót duy nhất. \n\n Nhiều người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã cáo buộc [target_sibling.GetNameWithNoTooltip] âm mưu ám sát chính người thân của mình và kêu gọi bỏ tù [target_sibling.GetHisHer].[target_sibling.GetHisHer]"
+ flavor_fra.1136.desc: "Những lời bàn tán về sự suy đồi [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã lan truyền khắp các đường phố của [ShowLocationName('paris')] sau buổi dạ hội hóa trang tại cung điện [ROOT.GetCountry.GetGovernment.GetAdjective]. Ban đầu, [fra_ruler.GetName] dự định tổ chức một buổi dạ hội truyền thống, nhưng nhanh chóng biến thành một sự kiện hỗn loạn, với bốn vị lãnh chúa thiệt mạng sau khi bị ngọn đuốc do [target_sibling.GetName] mang đến thiêu sống. [fra_ruler.GetNameWithNoTooltip] cùng với bốn vị lãnh chúa khác dự định sẽ dẫn dắt điệu nhảy của buổi dạ hội, nhưng trong số năm người tham gia, [fra_ruler.GetShortNameWithNoTooltip] là người sống sót duy nhất. \n\n Nhiều người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã cáo buộc [target_sibling.GetNameWithNoTooltip] âm mưu ám sát chính người thân của mình và kêu gọi bỏ tù [target_sibling.GetHisHer]."
  flavor_fra.1136.a: "Giam giữ [target_sibling.GetNameWithNoTooltip]!"
  flavor_fra.1136.a.entry: "Hãy bỏ tù hắn!"
  flavor_fra.1136.b: "Hãy giữ lại [target_sibling.GetNameWithNoTooltip], đây sẽ là một câu chuyện để đời!"
  flavor_fra.1136.b.entry: "Hãy tha cho hắn, chuyện này sẽ trở thành một câu chuyện để đời!"
-
+ 
  flavor_fra.1150.title: "Sự thách thức trong [ShowLocationNameWithNoTooltip('rome')]"
  flavor_fra.1150.desc: "Cái chết gần đây của [GetInternationalOrganization('catholic_church').GetLeaderTitle] đã đánh dấu một sự thay đổi đáng kể trong chính sách, với [pap_ruler.GetName] và các hồng y ủng hộ [pap_ruler.GetHerHim] theo đuổi việc đưa [GetCountry('PAP').GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle] trở lại [ShowLocationName('rome')], đồng thời bầu chọn một [ShowCultureGroupName('italian_group')] [GetInternationalOrganization('catholic_church').GetLeaderTitle]. Kể từ năm 1309, Giáo hoàng vẫn chịu ảnh hưởng mạnh mẽ của [GetCountry('FRA').GetAdjectiveWithNoTooltip], với mỗi [ROOT.GetCountry.GetGovernment.GetRulerTitle] trước đó đều có ảnh hưởng lớn trong việc lựa chọn [GetInternationalOrganization('catholic_church').GetLeaderTitle] kế nhiệm. Tuy nhiên, sự thay đổi chính sách đột ngột của [pap_ruler.GetNameWithNoTooltip] đã gây ra phản ứng dữ dội từ các hồng y [GetCountry('FRA').GetAdjectiveWithNoTooltip], cho rằng những người ở [ShowLocationNameWithNoTooltip('rome')] đã đe dọa sẽ ủng hộ [pap_ruler.GetShortNameWithNoTooltip] hoặc sẽ có hành động được thực hiện sau khi [GetInternationalOrganization('catholic_church').GetLeaderTitle] được bầu chọn. Tức giận trước các sự kiện ở [ShowLocationNameWithNoTooltip('rome')], những hồng y đối lập này đã quyết định bổ nhiệm một [GetInternationalOrganization('catholic_church').GetLeaderTitle] mới ở [target_schism_opponent_cardinal.GetName], tuyên bố họ là [GetInternationalOrganization('catholic_church').GetLeaderTitle] hợp pháp mới.\n\nNhững hồng y này hiện đã thỉnh cầu [ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ruler_fra.GetName] công nhận [target_schism_opponent_cardinal.GetNameWithNoTooltip] [GetInternationalOrganization('catholic_church').GetLeaderTitle], lên án [pap_ruler.GetShortNameWithNoTooltip] là bất hợp pháp."
  flavor_fra.1150.a: "Ủng hộ Giáo hoàng [target_schism_opponent_cardinal.GetNameWithNoTooltip]."
@@ -431,9 +391,9 @@
  flavor_fra.1160.b: "Hãy tiếp tục thuê họ để duy trì hòa bình!"
  flavor_fra.1160.c: "Hãy để chúng tự do đi lại."
  fra_roaming_routiers_faction: "Các công ty tự do bất hảo"
- routier_revolt_provinces: "[locations|e] sau đây sẽ tham gia [fra_roaming_routiers_faction.GetName]: [SCOPE.sLocation('english_french_flashpoint_1').GetName], [SCOPE.sLocation('english_french_flashpoint_2').GetName], [SCOPE.sLocation('english_french_flashpoint_3').GetName], [SCOPE.sLocation('english_french_flashpoint_4').GetName]\n"
- routier_affected_provinces: "Những người sau đây [locations|e] sẽ thua [ShowNamedValue('prosperity_weak_penalty')|+=2%] [prosperity|e]: [SCOPE.sLocation('english_french_flashpoint_1').GetName], [SCOPE.sLocation('english_french_flashpoint_2').GetName], [SCOPE.sLocation('english_french_flashpoint_3').GetName], [SCOPE.sLocation('english_french_flashpoint_4').GetName]\n"
- routiers_affected_provinces_by_undisturbed_raids: "Những người sau đây [locations|e] sẽ được hưởng [ShowModifier('fra_routiers_looted_province')] trong 10 năm: [SCOPE.sLocation('english_french_flashpoint_1').GetName], [SCOPE.sLocation('english_french_flashpoint_2').GetName], [SCOPE.sLocation('english_french_flashpoint_3').GetName], [SCOPE.sLocation('english_french_flashpoint_4').GetName]\n"
+ routier_revolt_provinces: "[locations|e] sau đây sẽ tham gia [fra_roaming_routiers_faction.GetName]: [SCOPE.sLocation('english_french_flashpoint_1').GetName], [SCOPE.sLocation('english_french_flashpoint_2').GetName], [SCOPE.sLocation('english_french_flashpoint_3').GetName], [SCOPE.sLocation('english_french_flashpoint_4').GetName]"
+ routier_affected_provinces: "Những người sau đây [locations|e] sẽ thua [ShowNamedValue('prosperity_weak_penalty')|+=2%] [prosperity|e]: [SCOPE.sLocation('english_french_flashpoint_1').GetName], [SCOPE.sLocation('english_french_flashpoint_2').GetName], [SCOPE.sLocation('english_french_flashpoint_3').GetName], [SCOPE.sLocation('english_french_flashpoint_4').GetName]"
+ routiers_affected_provinces_by_undisturbed_raids: "Những người sau đây [locations|e] sẽ được hưởng [ShowModifier('fra_routiers_looted_province')] trong 10 năm: [SCOPE.sLocation('english_french_flashpoint_1').GetName], [SCOPE.sLocation('english_french_flashpoint_2').GetName], [SCOPE.sLocation('english_french_flashpoint_3').GetName], [SCOPE.sLocation('english_french_flashpoint_4').GetName]"
  hire_rogue_mercenaries: "Những lính đánh thuê bất hảo sẽ được thuê lại, bao gồm hai nhóm lính đánh thuê với #G 7.00#! lính bộ binh mỗi nhóm."
 
  flavor_fra.1161.title: "Các cuộc đột kích của Routiers trong [routiers_target_province.GetNameWithNoTooltip]"
@@ -458,8 +418,8 @@
  flavor_fra.1170_bri_annexed.desc: "Một đoàn tùy tùng từ các thuộc địa của chúng ta ở [ShowAreaName('brittany_area')] đã đến [ROOT.GetCountry.GetCapital.GetName] trước đó, do tướng [GetCountry('BRI').GetAdjective] [bertrand_guesclin.GetName] chỉ huy. Là một vị tướng tài ba, ông ta đã đẩy lùi một số cuộc tấn công [GetCountry('ENG').GetAdjective] vào [GetCountry('BRI').GetNameWithNoTooltip]. Được người dân [ShowAreaNameWithNoTooltip('brittany_area')] ca ngợi như một anh hùng, [bertrand_guesclin.GetShortNameWithNoTooltip] đã đến kinh đô để phục vụ [fra_ruler.GetName] trong cuộc chiến lớn hơn với [GetCountry('ENG').GetNameWithNoTooltip]. Sau khi đã chứng tỏ được khả năng của mình trước [GetCountry('ENG').GetAdjectiveWithNoTooltip], [bertrand_guesclin.GetShortNameWithNoTooltip] có thể đóng vai trò là một vị tướng chủ chốt trong các cuộc chiến sắp tới."
  flavor_fra.1170.a: "Anh ấy nên dẫn đầu cuộc tấn công chống lại [GetCountry('ENG').GetAdjectiveWithNoTooltip]!"
  flavor_fra.1170.a.entry: "Anh ấy nên dẫn đầu cuộc tấn công chống lại $ENG_ADJ$!"
- flavor_fra.1170.b: "Bertrand Du Guesclin cần thiết hơn trong [GetCountry('BRI').GetNameWithNoTooltip].[bertrand_guesclin.GetNameWithNoTooltip]"
- flavor_fra.1170.b.entry: "Bertrand Du Guesclin cần thiết hơn trong $BRI$.$name_bertrand$"
+ flavor_fra.1170.b: "Bertrand Du Guesclin cần thiết hơn trong [GetCountry('BRI').GetNameWithNoTooltip]."
+ flavor_fra.1170.b.entry: "Bertrand Du Guesclin cần thiết hơn trong $BRI$."
  flavor_fra.1170.c: "Cho anh ta nghỉ hưu."
  flavor_fra.1170.historical_info: "Vốn là một vị tướng trong cuộc Nội chiến Brittany, Bertrand sau đó đã giành được sự công nhận của nhà vua Pháp và được thăng chức lãnh đạo quân đội Pháp trong Chiến tranh Trăm năm. Dưới sự lãnh đạo của Guesclin, Pháp đã giành lại được các vùng lãnh thổ đã mất cũng như đẩy lùi các cuộc tấn công của Edward Đen vào lãnh thổ Pháp."
  bertrand_can_lead_troops_tt: "[bertrand_guesclin.GetName] sẽ được phép chỉ huy quân đội, ngay cả khi [ShowEstatePrivilegeName('noble_leaders_only')]"
@@ -467,16 +427,19 @@
  flavor_fra.1171.title: "Chiến lược Fabian của [bertrand_guesclin.GetLastNameWithNoTooltip]"
  flavor_fra.1171.entry: "Chiến lược Fabian của Bertrand Guesclin"
  flavor_fra.1171.desc: "Kể từ khi trở thành tướng của [GetCountry('FRA').GetName], [bertrand_guesclin.GetName] đã chứng tỏ mình là một nhà lãnh đạo tài ba trên chiến trường. Để giành chiến thắng, [bertrand_guesclin.GetLastNameWithNoTooltip] đã sử dụng chiến lược Fabian, một chiến lược tương tự như của tướng La Mã Quintus Fabius trong Chiến tranh Punic lần thứ hai. Mặc dù chiến lược này đã tỏ ra hữu ích đối với [bertrand_guesclin.GetLastNameWithNoTooltip], nhưng các tướng lĩnh khác cùng cấp bậc với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] đã chỉ trích nó, thậm chí còn cho rằng [bertrand_guesclin.GetShortNameWithNoTooltip] giành chiến thắng nhờ may mắn. Tuy nhiên, những người khác lại đề nghị chúng ta nên khuyến khích các tướng lĩnh khác sử dụng chiến lược của [bertrand_guesclin.GetShortNameWithNoTooltip] vì nó đã chứng tỏ là một phương pháp hiệu quả để chống lại kẻ thù."
- flavor_fra.1171.a: "Bertrand sẽ gieo rắc sự tàn phá khủng khiếp trên chiến trường![bertrand_guesclin.GetShortNameWithNoTooltip]"
- flavor_fra.1171.b: "Hãy thuyết phục các nhà lãnh đạo khác [GetCountry('FRA').GetAdjectiveWithNoTooltip] áp dụng chiến thuật của Bertrand.[bertrand_guesclin.GetShortNameWithNoTooltip]"
- flavor_fra.1171.b.entry: "Hãy thuyết phục các nhà lãnh đạo khác $FRA_ADJ$ áp dụng chiến thuật của Bertrand.$name_bertrand$"
+ flavor_fra.1171.a: "Bertrand sẽ gieo rắc sự tàn phá khủng khiếp trên chiến trường!"
+ flavor_fra.1171.a.entry: "$name_bertrand$ will inflict devastation on the Battlefield!"
+ flavor_fra.1171.b: "Hãy thuyết phục các nhà lãnh đạo khác [GetCountry('FRA').GetAdjectiveWithNoTooltip] áp dụng chiến thuật của Bertrand."
+ flavor_fra.1171.b.entry: "Hãy thuyết phục các nhà lãnh đạo khác $FRA_ADJ$ áp dụng chiến thuật của Bertrand."
  flavor_fra.1171.c: "Chúng tôi không cần thay đổi chiến lược."
 
  flavor_fra.1172.title: "Chức danh của cảnh sát"
  flavor_fra.1172.entry: "$flavor_fra.1172.title$"
  flavor_fra.1172.desc: "[bertrand_guesclin.GetName], người đã nhiều lần chứng tỏ mình là một nhà lãnh đạo tài giỏi, một số người trong triều đình đã đề nghị phong cho [bertrand_guesclin.GetShortNameWithNoTooltip] danh hiệu Quan trấn thủ, người đứng đầu quân sự của [GetCountry('FRA').GetName]. Tuy nhiên, nhiều người trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], dù kính trọng [bertrand_guesclin.GetShortNameWithNoTooltip], vẫn phản đối việc trao cho ông chức vụ Quan trấn thủ vì xuất thân thấp kém của ông, bởi danh hiệu này vốn chỉ dành cho những nhà lãnh đạo có dòng dõi quý tộc."
- flavor_fra.1172.a: "Bertrand đã xứng đáng với điều đó.[bertrand_guesclin.GetShortNameWithNoTooltip]"
- flavor_fra.1172.b: "Bertrand cần thiết hơn trên chiến trường.[bertrand_guesclin.GetShortNameWithNoTooltip]"
+ flavor_fra.1172.a: "Bertrand đã xứng đáng với điều đó."
+ flavor_fra.1172.a.entry: "$name_bertrand$ has earned the right."
+ flavor_fra.1172.b: "Bertrand cần thiết hơn trên chiến trường."
+ flavor_fra.1172.b.entry: "$name_bertrand$ is needed more on the battlefield."
  flavor_fra.1172.c: "Người xuất thân thấp kém không bao giờ có thể trở thành cảnh sát."
 
  flavor_fra.1173.title: "Đề xuất tấn công hải quân của [target_character.GetLastNameWithNoTooltip]"
@@ -491,7 +454,7 @@
  flavor_fra.1174.entry: "Các cuộc tấn công hải quân thành công"
  flavor_fra.1174.desc: "Với một hạm đội được tập hợp, [target_character.GetName] đã thành công trong việc tấn công một số cảng quan trọng dọc theo bờ biển [english_nation.GetAdjective], làm tê liệt khả năng tiếp tế quân đội của [english_nation.GetNameWithNoTooltip] trong [ROOT.GetCountry.GetName]. Sẽ mất khá nhiều thời gian trước khi lực lượng của [ruler_eng.GetName] có thể phục hồi, vì vậy chúng ta phải tận dụng lợi thế mà [target_character.GetNameWithNoTooltip] đã tạo ra cho chúng ta!"
  flavor_fra.1174.a: "Đã đến lúc lái xe rời khỏi [english_nation.GetNameWithNoTooltip] từ [ROOT.GetCountry.GetNameWithNoTooltip]!"
- flavor_fra.1174.a.entry: "Đã đến lúc lái xe rời khỏi đây!$ENG$"
+ flavor_fra.1174.a.entry: "Đã đến lúc lái xe rời khỏi đây!"
  ports_raided_by_guesclin: "Những người sau đây [locations|e] sẽ được [ShowModifier('fra_english_ports_raided')] trong 5 năm và mất [ShowNamedValue('prosperity_mild_penalty')|-=2%] [prosperity|e]: [SCOPE.sLocation('target_location_1').GetName], [SCOPE.sLocation('target_location_2').GetName], [SCOPE.sLocation('target_location_3').GetName], [SCOPE.sLocation('target_location_4').GetName]."
 
  flavor_fra.1175.title: "Sự bất trung trong [norman_nation.GetNameWithNoTooltip]"
@@ -529,6 +492,8 @@
  flavor_fra_nrm.2.desc: "Nhận thấy cơ hội thoát khỏi những nỗ lực hợp nhất [french_nation.GetAdjective] [french_nation.GetGovernment.GetAdjective], các lãnh chúa bất mãn [ROOT.GetCountry.GetAdjective] đã bầu [nrm_ruler.GetName] làm [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của [ROOT.GetCountry.GetNameWithNoTooltip]. Nhờ mối quan hệ mật thiết với [eng_ruler.GetName], [nrm_ruler.GetShortNameWithNoTooltip] đã thề trung thành với [english_nation.GetName] và được \n bảo vệ. \n Tin tức về việc [nrm_ruler.GetShortNameWithNoTooltip] lên ngôi đã gây ra sự phẫn nộ trong [french_nation.GetAdjectiveWithNoTooltip] [french_nation.GetGovernment.GetAdjective] [french_nation.GetGovernment.GetCourtTitle] và họ hiện đã tuyên bố tịch thu tất cả đất đai và tước hiệu do các lãnh chúa [ROOT.GetCountry.GetAdjectiveWithNoTooltip] nắm giữ."
  flavor_fra_nrm.2.a: "[ROOT.GetCountry.GetNameWithNoTooltip] sẽ được bảo vệ tốt hơn dưới [english_nation.GetNameWithNoTooltip]."
  flavor_fra_nrm.2.a.entry: "Chúng ta sẽ tìm thấy sự bảo vệ tốt hơn dưới $ENG$."
+ variable_new_norman_duke_tt: "A New Duke of Normandy has been Installed"
+ variable_norman_lords_revolt_tt: "The Norman Lords are in Revolt"
  fra_cores_on_normandy_nrm: "[french_nation.GetName] đạt được [cores|e] trên tất cả [norman_nation.GetAdjective] [locations|e]."
 
  flavor_fra.1180.title: "[joan_of_arc.GetNameWithNoTooltip]"
@@ -537,14 +502,15 @@
  flavor_fra.1180.a: "Nhưng hãy chú ý [fra_ruler.GetHeShe] đã làm vậy."
  flavor_fra.1180.a.entry: "Nhưng ông ấy đã chú ý."
  flavor_fra.1180.b: "Chúng ta có thể giành chiến thắng mà không cần sự giúp đỡ của cô ấy!"
+ variable_recently_lost_to_england_tt: "We have Recently Suffered Defeat by England"
 
 
  # Age 2 Events
  flavor_fra.2000.title: "Sự trỗi dậy chống lại [GetCountry('ENG').GetNameWithNoTooltip]"
  flavor_fra.2000.entry: "Sự trỗi dậy chống lại người Anh"
  flavor_fra.2000.desc: "Mặc dù những xung đột ban đầu của chúng ta với [GetCountry('ENG').GetName] đã khiến [ROOT.GetCountry.GetFlavorRank] mất một số vùng của [ROOT.GetCountry.GetName] vào tay cuộc xâm lược của [ruler_eng.GetDynasty.GetName], nhưng dưới sự lãnh đạo của [ruler_fra.GetName], hầu hết các vùng lãnh thổ này một lần nữa nằm dưới sự kiểm soát của [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Sự hồi sinh này đã nâng cao tinh thần rất nhiều trên khắp [ROOT.GetCountry.GetNameWithNoTooltip] và gieo hy vọng rằng chiến tranh sắp kết thúc, và nếu những thành công này tiếp tục, quân xâm lược [GetCountry('ENG').GetAdjectiveWithNoTooltip] sẽ bị đánh đuổi khỏi [ROOT.GetCountry.GetNameWithNoTooltip]."
- flavor_fra.2000.a: "Tiến lên và đánh đuổi quân địch một lần và mãi mãi![GetCountry('ENG').GetAdjectiveWithNoTooltip]"
- flavor_fra.2000.a.entry: "Tiến lên và đánh đuổi quân địch một lần và mãi mãi!$ENG_ADJ$"
+ flavor_fra.2000.a: "Tiến lên và đánh đuổi quân địch một lần và mãi mãi!"
+ flavor_fra.2000.a.entry: "Tiến lên và đánh đuổi quân địch một lần và mãi mãi!"
  flavor_fra.2000.b: "Tinh thần của chúng ta sẽ không bao giờ bị khuất phục!"
 
  flavor_fra.2002.title: "Bắt giữ [joan_of_arc.GetNameWithNoTooltip]"
@@ -575,6 +541,8 @@
  flavor_fra.2005.b: "Chúng ta không thể mạo hiểm phá sản về mặt tài chính để cứu sống một người."
  flavor_fra.2005.c: "Chào mừng sự trở lại của cô ấy."
  flavor_fra.2005.d: "Sự trở về của cô ấy là một phép màu, nhưng chúng ta không thể mạo hiểm để mất cô ấy thêm lần nữa."
+ variable_fra_joan_peacefully_released_tt: "Joan of Arc was Peacefully Released"
+ variable_fra_joan_ransom_tt: "Joan of Arc was Ransomed"
 
  flavor_fra.2006.title: "Một cuộc tranh chấp kế vị"
  flavor_fra.2006.entry: "$flavor_fra.2006.title$"
@@ -587,13 +555,14 @@
  flavor_fra.2007.title: "Người chính đáng [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  flavor_fra.2007.entry: "$flavor_fra.2007.title$"
  flavor_fra.2007.desc: "Sau một thời kỳ tranh giành quyền kế vị, [ruler_fra.GetName] cuối cùng đã nổi lên như người cai trị hợp pháp, không thể tranh cãi của [GetCountry('FRA').GetName]. Mặc dù ảnh hưởng của [GetCountry('ENG').GetAdjective] ở [GetCountry('FRA').GetNameWithNoTooltip] từng rất lớn nhờ lãnh thổ rộng lớn mà nó kiểm soát, nhưng giờ đây ảnh hưởng đó đã bị suy giảm nghiêm trọng do hành động của triều đình [ruler_fra.GetShortNameWithNoTooltip] và [ruler_fra.GetHisHer]. Những người từng hoài nghi về sự cai trị của [ruler_fra.GetShortNameWithNoTooltip] giờ đây một lần nữa thừa nhận [ruler_fra.GetHimHer] là người cai trị duy nhất của [GetCountry('FRA').GetNameWithNoTooltip], và có tin đồn rằng ảnh hưởng ngày càng giảm của [GetCountry('ENG').GetName] ở các vùng lãnh thổ bị chiếm đóng đã khiến người dân bắt đầu lên án sự cai trị của [GetCountry('ENG').GetAdjectiveWithNoTooltip]."
- flavor_fra.2007.a: "Chúng ta hoàn toàn có được chiến thắng này nhờ công của Joan d'Arc.[joan_of_arc.GetNameWithNoTooltip]"
+ flavor_fra.2007.a: "Chúng ta hoàn toàn có được chiến thắng này nhờ công của Joan d'Arc."
+ flavor_fra.2007.a.entry: "We owe this victory entirely to $name_joanna$ $d_arc$."
  flavor_fra.2007.b: "[GetCountry('ENG').GetAdjectiveWithNoTooltip] tuyên bố [GetCountry('FRA').GetNameWithNoTooltip] ngày càng trở nên yếu ớt."
  flavor_fra.2007.b.entry: "$ENG_ADJ$ tuyên bố $FRA$ ngày càng trở nên yếu ớt."
  flavor_fra.2007.c: "Chúng ta nên củng cố thêm quy tắc của [ruler_fra.GetNameWithNoTooltip]."
  flavor_fra.2007.c.entry: "Chúng ta nên củng cố thêm quyền lực của ông ấy."
- flavor_fra.2007.d: "Chúng ta có được chiến thắng này là nhờ Joan d'Arc đã đảm bảo quyền lợi chính đáng của [ruler_fra.GetShortNameWithNoTooltip].[joan_of_arc.GetName]"
- flavor_fra.2007.d.entry: "Chúng ta có được chiến thắng này là nhờ Joan d'Arc đã bảo vệ quyền lợi chính đáng của mình.$name_joanna$$d_arc$"
+ flavor_fra.2007.d: "Chúng ta có được chiến thắng này là nhờ Joan d'Arc đã đảm bảo quyền lợi chính đáng của [ruler_fra.GetShortNameWithNoTooltip]."
+ flavor_fra.2007.d.entry: "Chúng ta có được chiến thắng này là nhờ Joan d'Arc đã bảo vệ quyền lợi chính đáng của mình."
 
  flavor_fra.2010.title: "Chuyên môn của [target_character.GetNameWithNoTooltip]"
  flavor_fra.2010.entry: "Jean Bureau"
@@ -638,7 +607,7 @@
  flavor_fra.2020.a.entry: "Hãy để anh ấy nắm quyền điều khiển!"
  flavor_fra.2020.b: "Thay vào đó, hãy cho phép [target_character.GetNameWithNoTooltip] quay trở lại công việc kinh doanh riêng của mình."
  flavor_fra.2020.b.entry: "Thay vào đó, hãy cho phép anh ấy quay trở lại công việc kinh doanh riêng của mình."
-
+ 
  flavor_fra.2021.title: "[target_character.GetLastNameWithNoTooltip] và [ROOT.GetCountry.GetGovernment.GetAdjective|U] Chi tiêu"
  flavor_fra.2021.entry: "Couer và Chi tiêu Hoàng gia"
  flavor_fra.2021.desc: "Kể từ khi đảm nhận vai trò Chủ tịch Xưởng đúc tiền, [target_character.GetLastName] đã góp phần ổn định tài chính của [ROOT.GetCountry.GetName]. Mặc dù vai trò Chủ tịch Xưởng đúc tiền của [target_character.GetLastNameWithNoTooltip] đã dẫn đến nhiều cải thiện, nhưng nó cũng bị hạn chế nghiêm ngặt đối với ngân khố nhà nước.\n\nSau khi chứng tỏ [target_character.GetHerselfHimself] có năng lực vượt trội, một số người đã khuyến khích [fra_ruler.GetName] đề bạt [target_character.GetLastNameWithNoTooltip] làm người quản lý chi tiêu [ROOT.GetCountry.GetGovernment.GetAdjective], mở rộng [target_character.GetHisHer] ảnh hưởng sang [ROOT.GetCountry.GetGovernment.GetAdjective] ngân khố."
@@ -683,7 +652,7 @@
 
  flavor_fra.2030.t: "Sự trỗi dậy của [GetCountry('BUR').GetNameWithNoTooltip]"
  flavor_fra.2030.entry: "$flavor_fra.2030.t$"
- flavor_fra.2030.desc: "Trong quá khứ, một số thần dân đầy tham vọng và khát vọng của [GetCountry('FRA').GetName] đã cố gắng cản trở hoặc làm suy yếu quyền lực của nhà vua, nhưng cuối cùng họ đều bị xoa dịu hoặc xử lý khi trở thành một phe phái quá khó kiểm soát đối với triều đình. Tuy nhiên, các lãnh chúa của [GetCountry('BUR').GetName] đã nổi lên như một thách thức nguy hiểm nhất đối với quyền lực của [ruler_fra.GetName]. Từ lâu đã ngừng trả tiền hoặc tuân theo mệnh lệnh của triều đình, [ruler_bur.GetName] hành động như một người cai trị độc lập theo quyền của riêng mình. Mặc dù [GetCountry('BUR').GetNameWithNoTooltip] vẫn là vùng đất hợp pháp của [GetCountry('FRA').GetNameWithNoTooltip] trên danh nghĩa, nhưng người cai trị hiện tại của [GetCountry('BUR').GetNameWithNoTooltip] đang đe dọa làm suy yếu mối quan hệ chính trị giữa thần dân của [ruler_fra.GetShortNameWithNoTooltip] và [ruler_fra.GetHisHer].[ruler_bur.GetHisHer]"
+ flavor_fra.2030.desc: "Trong quá khứ, một số thần dân đầy tham vọng và khát vọng của [GetCountry('FRA').GetName] đã cố gắng cản trở hoặc làm suy yếu quyền lực của nhà vua, nhưng cuối cùng họ đều bị xoa dịu hoặc xử lý khi trở thành một phe phái quá khó kiểm soát đối với triều đình. Tuy nhiên, các lãnh chúa của [GetCountry('BUR').GetName] đã nổi lên như một thách thức nguy hiểm nhất đối với quyền lực của [ruler_fra.GetName]. Từ lâu đã ngừng trả tiền hoặc tuân theo mệnh lệnh của triều đình, [ruler_bur.GetName] hành động như một người cai trị độc lập theo quyền của riêng mình. Mặc dù [GetCountry('BUR').GetNameWithNoTooltip] vẫn là vùng đất hợp pháp của [GetCountry('FRA').GetNameWithNoTooltip] trên danh nghĩa, nhưng người cai trị hiện tại của [GetCountry('BUR').GetNameWithNoTooltip] đang đe dọa làm suy yếu mối quan hệ chính trị giữa thần dân của [ruler_fra.GetShortNameWithNoTooltip] và [ruler_fra.GetHisHer]."
  flavor_fra.2030.a: "Các lãnh chúa của [GetCountry('BUR').GetNameWithNoTooltip] phải bị khuất phục."
  flavor_fra.2030.a.entry: "Các lãnh chúa của $BUR$ phải bị khuất phục."
  flavor_fra.2030.b: "Chúng ta không thể mạo hiểm gây ra một cuộc xung đột lớn hơn với [GetCountry('BUR').GetNameWithNoTooltip]."
@@ -701,6 +670,11 @@
  flavor_fra.2033.desc: "Ban đầu chỉ là một phe phái chính trị nhỏ hơn gồm các chư hầu lo ngại về quá trình tập trung hóa dần dần của [GetCountry('FRA').GetName], Liên minh vì Lợi ích Công cộng đã phát triển để bao gồm một số lãnh chúa nổi bật đến từ các vùng đất Appanage. Được chọn làm lãnh đạo của Liên minh, [league_leader_ruler.GetName] đã đưa ra một danh sách các yêu cầu, trong đó yêu cầu lớn nhất là việc phân quyền nhanh chóng cho nhà nước để trở lại thời kỳ trị vì của [GetCharacter('fra_philippe_iv_capet').GetName].\n\n Nếu triều đình từ chối chấp nhận những yêu cầu này, liên minh sẽ nổi dậy công khai chống lại Vương miện."
  flavor_fra.2033.a: "Những yêu cầu này thật vô lý!"
  flavor_fra.2033.b: "Chúng ta không còn lựa chọn nào khác ngoài việc chấp nhận các yêu cầu của Liên đoàn."
+
+ flavor_fra.2035.t: "A Call to Arms from the League"
+ flavor_fra.2035.desc: "Word has reached us that the League of the Public Weal has risen in open revolt against the [GetCountry('FRA').GetLongName]. As a fellow member of the League, we must now decide whether to honor our commitment and join this fight for our autonomy, or stand aside and let others bear the burden of war."
+ flavor_fra.2035.a: "We stand with the League! Our cause is one."
+ flavor_fra.2035.b: "We shall not risk open war at this time."
 
  flavor_fra.2034.title_royalist: "Sự thắng lợi của Hoàng gia"
  flavor_fra.2034.title_league: "Chiến thắng của Liên minh"
@@ -738,7 +712,7 @@
  flavor_fra.2043.a: "Hãy tài trợ cho việc mở rộng!"
  flavor_fra.2043.b: "Hãy áp dụng phương pháp của các cố vấn."
  flavor_fra.2043.c: "Việc mở rộng đường sá sẽ là sự lãng phí nguồn lực."
-
+ 
  flavor_fra.2044.t: "Nhà nghỉ bưu điện"
  flavor_fra.2044.entry: "$flavor_fra.2044.t$"
  flavor_fra.2044.desc: "Tiếp nối thành công của việc mở rộng các con đường Hoàng gia, [target_character.GetName] hiện đã đề xuất việc xây dựng các quán trọ chuyên biệt dọc theo những con đường mới được tạo ra. Những quán trọ này sẽ đóng vai trò là điểm dừng chân cho các sứ giả cá nhân của [target_character.GetShortNameWithNoTooltip] và các thành viên của triều đình. Những quán trọ như vậy cũng có thể giúp củng cố mạng lưới gián điệp của chúng ta nếu khả năng của chúng được mở rộng."
@@ -747,13 +721,6 @@
  flavor_fra.2044.b: "Mở rộng các nhà nghỉ bưu điện để củng cố mạng lưới gián điệp của chúng ta."
  flavor_fra.2044.c: "Một việc làm tốn kém."
 
- flavor_fra.2100.t: "Các vấn đề của [ShowRegionNameWithNoTooltip('italy_region')]"
- flavor_fra.2100.entry: "$flavor_fra.2100.t$"
- flavor_fra.2100.desc: "Sau khi xung đột với [GetCountry('ENG').GetName] được giải quyết, chúng ta đã có một cách tiếp cận mới đối với biên giới phía nam dọc theo dãy Alps. Mặc dù trước đây hoàng gia đã có liên hệ với một số quốc gia và gia tộc [ShowRegionName('italy_region')] thuộc [ShowCultureGroupName('italian_group')], nhưng khả năng duy trì mối quan hệ gắn kết với khu vực này đã bị hạn chế trong suốt cuộc xung đột với [GetCountry('ENG').GetAdjectiveWithNoTooltip]. Nhiều cố vấn và cận thần đã đề nghị với [fra_ruler.GetName] rằng [GetCountry('FRA').GetNameWithNoTooltip] nên tìm cách gia tăng ảnh hưởng của mình trong khu vực, vì mặc dù [ShowRegionNameWithNoTooltip('italy_region')] là nơi sinh sống của nhiều quốc gia khác nhau, nhưng họ có tiềm năng trở thành những đồng minh chính trị mạnh mẽ. Cũng có những người trong triều đình đề nghị chúng ta nên áp dụng cách tiếp cận độc đoán hơn, và tìm cách dùng vũ lực để đưa các nước láng giềng [ShowCultureGroupNameWithNoTooltip('italian_group')] của chúng ta về dưới sự bảo hộ của [GetCountry('FRA').GetNameWithNoTooltip]."
- flavor_fra.2100.a: "Chúng ta nên duy trì chính sách trung lập vào lúc này."
- flavor_fra.2100.b: "Hãy tìm cách thiết lập quan hệ hữu nghị với các quốc gia có thiện chí."
- flavor_fra.2100.c: "Những người hàng xóm [ShowCultureGroupNameWithNoTooltip('italian_group')] của chúng ta sẽ được phục vụ tốt hơn dưới sự cai trị của chúng ta."
-
  flavor_fra.2101.t: "[ruler_mlo.GetNameWithNoTooltip] gửi lời đề nghị kết bạn"
  flavor_fra.2101.entry: "Nhà lãnh đạo Milan mở rộng tình hữu nghị"
  flavor_fra.2101.desc: "Một vị chức sắc từ [GetCountry('MLO').GetLongName] đã đến nhằm thiết lập quan hệ gần gũi hơn giữa nước này và [GetCountry('FRA').GetLongName]. [ruler_mlo.GetName] là một trong những nhân vật quyền lực nhất trong bối cảnh chính trị hiện tại của [ShowRegionName('italy_region')] và đã đảm bảo với chúng tôi rằng lợi ích của [GetCountry('MLO').GetNameWithNoTooltip] và triều đình của [GetCountry('FRA').GetNameWithNoTooltip] rất tương đồng và mối quan hệ chặt chẽ giữa hai nước sẽ có lợi. Mặc dù [ruler_mlo.GetShortNameWithNoTooltip] đã yêu cầu một liên minh chính thức, nhưng các cố vấn của chúng tôi đề nghị chúng tôi nên thận trọng và chỉ đồng ý thiết lập quan hệ gần gũi hơn với [GetCountry('MLO').GetNameWithNoTooltip] vào thời điểm hiện tại."
@@ -761,52 +728,52 @@
  flavor_fra.2101.a.entry: "Đồng ý thiết lập mối quan hệ thân thiết hơn với $MLO$."
  flavor_fra.2101.b: "Chúng ta hãy giữ thái độ hòa nhã vào lúc này."
  flavor_fra.2101.c: "Sư tử không thương lượng với cừu."
-
- flavor_fra.2102.t: "[GetCountry('MLO').GetNameWithNoTooltip] Yêu cầu hỗ trợ chống lại [naples_country.GetNameWithNoTooltip]"
+ 
+ flavor_fra.2102.t: "[GetCountry('MLO').GetNameWithNoTooltip] Cầu viện chống [naples_country.GetNameWithNoTooltip]"
  flavor_fra.2102.entry: "$flavor_fra.2102.t$"
- flavor_fra.2102.desc: "Người cai trị của [GetCountry('MLO').GetName], [ruler_mlo.GetName] đã cầu cứu chúng tôi chống lại . [ruler_nap.GetName] đã tuyên bố chủ quyền đối với [GetCountry('MLO').GetLongNameWithNoTooltip] và [ruler_mlo.GetShortNameWithNoTooltip] cho rằng quân đội của  sẽ sớm cố gắng chiếm [GetCountry('MLO').GetNameWithNoTooltip] bằng vũ lực. Nếu [GetCountry('MLO').GetNameWithNoTooltip] thất thủ, khu vực phía bắc của [ShowRegionName('italy_region')] sẽ có nguy cơ trở nên dễ bị ảnh hưởng bởi . \n\nNếu chúng tôi đồng ý với yêu cầu của [GetCountry('MLO').GetAdjectiveWithNoTooltip], những người trong triều đình đã lập luận rằng chúng tôi nên tận dụng cơ hội để thúc đẩy yêu sách của [ruler_fra.GetName] đối với , vì vùng đất này từng thuộc về Gia tộc [ShowDynastyName('anjou_dynasty')], những người từng cai trị [ShowAreaName('provence_area')] và giám sát một liên minh với . Tuy nhiên, một cuộc chinh phục như vậy có thể gặp phải phản ứng dữ dội ở [ShowRegionNameWithNoTooltip('italy_region')].[naples_country.GetLongName][naples_country.GetAdjectiveWithNoTooltip][naples_country.GetNameWithNoTooltip][naples_country.GetNameWithNoTooltip][naples_country.GetNameWithNoTooltip]"
- flavor_fra.2102.a: "Hãy chú ý đến yêu cầu của [ruler_mlo.GetShortNameWithNoTooltip] và thúc đẩy yêu sách của chúng tôi tới .[naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2102.desc: "Người cai trị [GetCountry('MLO').GetName], [ruler_mlo.GetName], đã cầu viện ta chống lại [naples_country.GetLongName]. [ruler_nap.GetName] đã đặt yêu sách lên [GetCountry('MLO').GetLongNameWithNoTooltip] và [ruler_mlo.GetShortNameWithNoTooltip] cho rằng quân đội [naples_country.GetAdjectiveWithNoTooltip] sẽ sớm tìm cách chiếm [GetCountry('MLO').GetNameWithNoTooltip] bằng vũ lực. Nếu [GetCountry('MLO').GetNameWithNoTooltip] thất thủ, miền bắc [ShowRegionName('italy_region')] có nguy cơ rơi sâu vào vòng ảnh hưởng của [naples_country.GetNameWithNoTooltip].\n\nNếu chấp thuận lời thỉnh cầu của [GetCountry('MLO').GetAdjectiveWithNoTooltip], một số người trong triều cho rằng ta nên nhân cơ hội này đòi yêu sách của [ruler_fra.GetName] đối với [naples_country.GetNameWithNoTooltip], vì đất ấy từng thuộc Nhà [ShowDynastyName('anjou_dynasty')], dòng họ từng cai trị [ShowAreaName('provence_area')] và nắm một liên hiệp với [naples_country.GetNameWithNoTooltip]. Song cuộc chinh phạt như vậy có thể vấp phải phản ứng dữ dội tại [ShowRegionNameWithNoTooltip('italy_region')]."
+ flavor_fra.2102.a: "Nghe theo lời thỉnh cầu của [ruler_mlo.GetShortNameWithNoTooltip] và đòi yêu sách của ta đối với [naples_country.GetNameWithNoTooltip]." 
  flavor_fra.2102.a.entry: "Hãy đáp ứng yêu cầu của anh ấy và thúc đẩy yêu sách của chúng ta đối với $NAP$."
- flavor_fra.2102.b: "Chúng ta sẽ chỉ phòng thủ nếu [ruler_nap.GetShortNameWithNoTooltip] xâm lược.[ruler_mlo.GetShortNameWithNoTooltip]"
+ flavor_fra.2102.b: "Chúng ta sẽ chỉ phòng thủ nếu [ruler_nap.GetShortNameWithNoTooltip] xâm lược." 
  flavor_fra.2102.b.entry: "Chúng ta sẽ chỉ bảo vệ hắn nếu hắn xâm lược."
  flavor_fra.2102.c: "Những vấn đề này không thuộc thẩm quyền của tòa án [GetCountry('FRA').GetAdjectiveWithNoTooltip]."
  flavor_fra.2102.c.entry: "Những vấn đề này không thuộc thẩm quyền của tòa án $FRA_ADJ$."
 
- flavor_fra.2103.t: "Hậu quả [naples_country.GetAdjectiveWithNoTooltip]"
+ flavor_fra.2103.t: "Hậu chiến [naples_country.GetAdjectiveWithNoTooltip]"
  flavor_fra.2103.entry: "$flavor_fra.2103.t$"
- flavor_fra.2103.desc: "Theo yêu cầu của [ruler_mlo.GetName], [ruler_fra.GetName] đã tập hợp một lực lượng đáng kể và phát động cuộc xâm lược theo lệnh của [ruler_mlo.GetShortNameWithNoTooltip]. Mặc dù cơ hội này tạo điều kiện cho [ruler_fra.GetShortNameWithNoTooltip] khẳng định chủ quyền của [ruler_fra.GetHisHer] đối với , nhưng nó đã vấp phải sự phản đối mạnh mẽ trên toàn bộ giới chính trị [ShowCultureGroupName('italian_group')]. Ngay cả các đồng nghiệp của chúng ta ở [GetCountry('MLO').GetName] cũng đã cắt đứt quan hệ với chúng ta. Trừ khi chúng ta rút khỏi , hành động của [ruler_fra.GetShortNameWithNoTooltip] có nguy cơ bị một liên minh [ShowCultureGroupNameWithNoTooltip('italian_group')] đáp trả nhằm loại bỏ ảnh hưởng của [GetCountry('FRA').GetAdjectiveWithNoTooltip] ở [ShowRegionName('italy_region')].[naples_country.GetLongName][naples_country.GetNameWithNoTooltip]"
- flavor_fra.2103.a: " là quyền lợi chính đáng của chúng ta và chúng ta sẽ bảo vệ nó![naples_country.GetLongNameWithNoTooltip]"
+ flavor_fra.2103.desc: "Theo lời thỉnh cầu của [ruler_mlo.GetName], [ruler_fra.GetName] đã tập hợp một đạo quân đáng kể và phát động cuộc xâm lược theo đề nghị của [ruler_mlo.GetShortNameWithNoTooltip]. Tuy đây là dịp để [ruler_fra.GetShortNameWithNoTooltip] đòi yêu sách của [ruler_fra.GetHisHer] đối với [naples_country.GetLongName], nó đã vấp phải phản ứng dữ dội khắp giới chính trị [ShowCultureGroupName('italian_group')]. Ngay cả những người đồng minh ở [GetCountry('MLO').GetName] cũng đã cắt đứt quan hệ với ta. Nếu không rút khỏi [naples_country.GetNameWithNoTooltip], hành động của [ruler_fra.GetShortNameWithNoTooltip] có nguy cơ khiến một liên quân [ShowCultureGroupNameWithNoTooltip('italian_group')] hình thành để quét sạch ảnh hưởng [GetCountry('FRA').GetAdjectiveWithNoTooltip] tại [ShowRegionName('italy_region')]."
+ flavor_fra.2103.a: "[naples_country.GetLongNameWithNoTooltip] vốn dĩ là của chúng ta!"
  flavor_fra.2103.a.entry: "$NAP$ là quyền lợi chính đáng của chúng ta và chúng ta sẽ bảo vệ nó!"
- flavor_fra.2103.b: "Cướp kho bạc  và rút tiền từ .[naples_country.GetAdjectiveWithNoTooltip][naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2103.b: "Vét sạch ngân khố [naples_country.GetAdjectiveWithNoTooltip] rồi rút khỏi [naples_country.GetNameWithNoTooltip]." 
  flavor_fra.2103.b.entry: "Cướp kho bạc $NAP_ADJ$ và rút tiền từ $NAP$."
- flavor_fra.2103.c: "Hoàn toàn từ bỏ [GetCountry('FRA').GetAdjectiveWithNoTooltip] yêu cầu đối với  và rút lui.[naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2103.c: "Từ bỏ hoàn toàn yêu sách của [GetCountry('FRA').GetAdjectiveWithNoTooltip] đối với [naples_country.GetNameWithNoTooltip] và rút quân."
  flavor_fra.2103.c.entry: "Hoàn toàn từ bỏ $FRA_ADJ$ yêu cầu đối với $NAP$ và rút lui."
  flavor_fra.2103.historical_info: "Trong dòng thời gian lịch sử này, sự hung hăng mà Charles VIII thể hiện đã dẫn đến một tình huống đáng chú ý. Các vị vua và những người nắm quyền lực từng đối đầu nhau, như các nhà cai trị Tây Ban Nha, Đế quốc La Mã Thần thánh và nhiều tiểu quốc Ý, đã liên minh lại để đẩy lùi quân đội Pháp xâm lược Ý. Sự phẫn nộ nảy sinh từ những chiến thắng liên tiếp của Pháp đã thu hút sự chú ý của các vị vua ở tận nước Anh, khi Vua Henry VII tham gia ủng hộ Liên minh Venice."
 
- flavor_fra.2104.t: "Quản lý của [naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2104.t: "Quản trị [naples_country.GetNameWithNoTooltip]"
  flavor_fra.2104.entry: "$flavor_fra.2104.t$"
- flavor_fra.2104.desc: "Việc chinh phục  gần đây đã dẫn đến các cuộc thảo luận trong triều đình về việc quản lý khu vực này. Trước đây,  được cai trị trong một liên minh cá nhân bởi Nhà [ShowDynastyName('anjou_dynasty')], nhưng cuối cùng nó đã thoát khỏi sự kiểm soát của họ. Giờ đây, khi [ruler_fra.GetName] đã giành lại , không thể để nó bị mất một lần nữa. Những người trong triều đình đề xuất rằng một quý tộc [GetCountry('FRA').GetAdjectiveWithNoTooltip] nên được chỉ định để cai trị  thay cho , trong khi những người khác đề xuất rằng việc quản lý  nên được liên kết trực tiếp với hoạt động của hoàng gia. Hoặc, chúng ta có thể trao cho người dân  quyền tự trị và cho phép họ tự quản lý trong liên minh.[naples_country.GetName][naples_country.GetNameWithNoTooltip][naples_country.GetNameWithNoTooltip][naples_country.GetNameWithNoTooltip][ruler_fra.GetShortNameWithNoTooltip][naples_country.GetAdjectiveWithNoTooltip][naples_country.GetAdjectiveWithNoTooltip]"
- flavor_fra.2104.a: "Để lại một quý tộc [GetCountry('FRA').GetAdjectiveWithNoTooltip] làm Thống đốc của .[naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2104.desc: "Cuộc chinh phục [naples_country.GetName] vừa qua đã khiến triều đình bàn cách quản trị vùng đất này. Trước đây [naples_country.GetNameWithNoTooltip] được Nhà [ShowDynastyName('anjou_dynasty')] cai trị trong một liên hiệp cá nhân nhưng rồi tuột khỏi tay họ; nay [ruler_fra.GetName] đã giành lại [naples_country.GetNameWithNoTooltip] thì không thể để mất lần nữa. Có người trong triều đề nghị cử một quý tộc [GetCountry('FRA').GetAdjectiveWithNoTooltip] thay mặt [ruler_fra.GetShortNameWithNoTooltip] cai quản [naples_country.GetNameWithNoTooltip], người khác lại đề nghị gắn trực tiếp bộ máy hành chính [naples_country.GetAdjectiveWithNoTooltip] vào triều đình. Ngoài ra, ta cũng có thể ban quyền tự trị cho người [naples_country.GetAdjectiveWithNoTooltip] và để họ tự quản trong liên hiệp."
+ flavor_fra.2104.a: "Để một quý tộc [GetCountry('FRA').GetAdjectiveWithNoTooltip] làm Thống đốc [naples_country.GetNameWithNoTooltip]." 
  flavor_fra.2104.a.entry: "Để lại một quý tộc $FRA_ADJ$ làm Thống đốc của $NAP$."
- flavor_fra.2104.b: " sẽ trực tiếp báo cáo với triều đình![naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2104.b: "[naples_country.GetNameWithNoTooltip] sẽ chịu sự quản lý trực tiếp của triều đình!." 
  flavor_fra.2104.b.entry: "$NAP$ sẽ trực tiếp báo cáo với triều đình!"
- flavor_fra.2104.c: "Hãy để người dân  tự quản lý trong liên minh.[naples_country.GetAdjectiveWithNoTooltip]"
+ flavor_fra.2104.c: "Cho phép người [naples_country.GetAdjectiveWithNoTooltip] tự trị trong liên hiệp."
  flavor_fra.2104.c.entry: "Hãy để người dân $NAP_ADJ$ tự quản lý trong liên minh."
 
  flavor_fra.2105.t: "Chiến dịch cho [GetCountry('MLO').GetNameWithNoTooltip]"
  flavor_fra.2105.entry: "$flavor_fra.2105.t$"
- flavor_fra.2105.desc: "Mặc dù mối quan hệ giữa [GetCountry('FRA').GetName] và [GetCountry('MLO').GetName] ban đầu rất thân thiện, [ruler_mlo.GetName] đã phản bội [ruler_fra.GetName] một cách tàn nhẫn sau cuộc xâm lược  của chúng ta. Mặc dù đã tôn trọng lời kêu gọi của [ruler_mlo.GetShortNameWithNoTooltip] nhằm ngăn chặn việc  chiếm đoạt [GetCountry('MLO').GetNameWithNoTooltip], [ruler_mlo.GetShortNameWithNoTooltip] vẫn hy vọng chiếm lấy  cho riêng mình sau một chiến dịch thành công của [GetCountry('FRA').GetNameWithNoTooltip]. Vì đã chứng tỏ mình không đáng tin cậy, các cố vấn trong triều đình đã thỉnh cầu [ruler_fra.GetShortNameWithNoTooltip] tuyên bố [GetCountry('MLO').GetLongNameWithNoTooltip] với tư cách là người cai trị mới của  đồng thời lật đổ [ruler_mlo.GetShortNameWithNoTooltip] trong quá trình này. Điều này cũng sẽ đảm bảo rằng [GetCountry('MLO').GetNameWithNoTooltip] không thể thành lập một liên minh hiệu quả sau cuộc xâm lược  của chúng ta.[naples_country.GetName][naples_country.GetAdjectiveWithNoTooltip][naples_country.GetLongNameWithNoTooltip][ruler_fra.GetHisHer][naples_country.GetNameWithNoTooltip][naples_country.GetNameWithNoTooltip]"
- flavor_fra.2105.a: "[ruler_mlo.GetShortNameWithNoTooltip] sẽ phải trả giá cho sự phản bội của [ruler_mlo.GetHisHer]!"
- flavor_fra.2105.a.entry: "Kẻ cầm đầu sẽ phải trả giá cho sự phản bội của mình!"
- flavor_fra.2105.b: "Việc chinh phục  của chúng ta sẽ tạm thời là đủ.[naples_country.GetNameWithNoTooltip]"
+ flavor_fra.2105.desc: "Quan hệ giữa [GetCountry('FRA').GetName] và [GetCountry('MLO').GetName] tuy khởi đầu thân tình, nhưng [ruler_mlo.GetName] đã đâm sau lưng [ruler_fra.GetName] một cách hiểm độc sau khi ta xâm chiếm [naples_country.GetName]. Dù ta đã đáp lời kêu gọi của [ruler_mlo.GetShortNameWithNoTooltip] nhằm ngăn [naples_country.GetAdjectiveWithNoTooltip] chiếm [GetCountry('MLO').GetNameWithNoTooltip], [ruler_mlo.GetShortNameWithNoTooltip] lại mong tự mình đoạt [naples_country.GetLongNameWithNoTooltip] sau khi [GetCountry('FRA').GetNameWithNoTooltip] thắng trận. Vì họ đã tỏ ra không đáng tin, các cố vấn thỉnh cầu [ruler_fra.GetShortNameWithNoTooltip] đòi [GetCountry('MLO').GetLongNameWithNoTooltip] với tư cách người cai trị mới của [naples_country.GetNameWithNoTooltip], đồng thời lật đổ [ruler_mlo.GetShortNameWithNoTooltip]. Điều đó cũng bảo đảm [GetCountry('MLO').GetNameWithNoTooltip] không thể lập một liên quân hiệu quả sau khi ta xâm chiếm [naples_country.GetNameWithNoTooltip]."
+ flavor_fra.2105.a: "[ruler_mlo.GetShortNameWithNoTooltip] sẽ phải trả giá cho sự phản bội của [ruler_mlo.GetHisHer]!" 
+ flavor_fra.2105.a.entry: "Kẻ cầm đầu sẽ phải trả giá cho sự phản bội của mình!" 
+ flavor_fra.2105.b: "Chinh phục được [naples_country.GetNameWithNoTooltip] là đủ vào lúc này." 
  flavor_fra.2105.b.entry: "Việc chinh phục $NAP$ của chúng ta sẽ tạm thời là đủ."
 
  flavor_fra.2106.t: "Số phận của [GetCountry('MLO').GetLongNameWithNoTooltip]"
  flavor_fra.2106.entry: "$flavor_fra.2106.t$"
- flavor_fra.2106.desc: "Với [GetCountry('MLO').GetName] đang nằm trong tay [GetCountry('FRA').GetAdjective], giờ đây tòa án phải quyết định tương lai của nó. Trong khi [ruler_fra.GetName] cai trị với tư cách là cả [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [GetCountry('FRA').GetName] và [GetCountry('MLO').GetGovernment.GetRulerTitle] của [GetCountry('MLO').GetNameWithNoTooltip], việc tiếp quản  trước đây và giờ là [GetCountry('MLO').GetNameWithNoTooltip] đã làm xấu đi đáng kể mối quan hệ của chúng ta trong toàn khu vực, đến nỗi [target_hre_ruler.GetName] cũng bắt đầu quan tâm đến khu vực này hơn. Việc duy trì [GetCountry('MLO').GetNameWithNoTooltip] có thể là một nhiệm vụ khó khăn, nhưng các cố vấn trong triều đình đã đề xuất rằng chúng ta nên thiết lập một chính quyền trung thành bằng cách bổ nhiệm một quý tộc địa phương [GetCountry('MLO').GetAdjectiveWithNoTooltip] trung thành với chính nghĩa [GetCountry('FRA').GetAdjectiveWithNoTooltip]. Tuy nhiên, làm như vậy sẽ buộc [ruler_fra.GetShortNameWithNoTooltip] phải từ bỏ quyền cai trị [ruler_fra.GetHisHer].[naples_country.GetName]"
- flavor_fra.2106.a: "[ruler_fra.GetShortNameWithNoTooltip] sẽ tiếp tục cai trị với tư cách là [GetCountry('MLO').GetGovernment.GetRulerTitle] của [GetCountry('MLO').GetNameWithNoTooltip]."
+ flavor_fra.2106.desc: "Khi [GetCountry('MLO').GetName] đã nằm trong tay [GetCountry('FRA').GetAdjective], giờ triều đình phải định đoạt tương lai của nó. Tuy [ruler_fra.GetName] vừa là [ROOT.GetCountry.GetGovernment.GetRulerTitle] của [GetCountry('FRA').GetName] vừa là [GetCountry('MLO').GetGovernment.GetRulerTitle] của [GetCountry('MLO').GetNameWithNoTooltip], việc lần lượt thâu tóm [naples_country.GetName] rồi đến [GetCountry('MLO').GetNameWithNoTooltip] đã khiến quan hệ của ta khắp vùng xấu đi nghiêm trọng, đến mức cả [target_hre_ruler.GetName] cũng bắt đầu ngày càng để mắt tới. Giữ được [GetCountry('MLO').GetNameWithNoTooltip] có thể không dễ, nhưng các cố vấn đề nghị dựng một chính quyền trung thành bằng cách bổ nhiệm một quý tộc [GetCountry('MLO').GetAdjectiveWithNoTooltip] bản địa trung thành với phe [GetCountry('FRA').GetAdjectiveWithNoTooltip]. Tuy nhiên, làm vậy sẽ buộc [ruler_fra.GetShortNameWithNoTooltip] phải từ bỏ quyền cai trị của [ruler_fra.GetHisHer]."
+ flavor_fra.2106.a: "[ruler_fra.GetShortNameWithNoTooltip] sẽ tiếp tục cai trị với tư cách là [GetCountry('MLO').GetGovernment.GetRulerTitle] của [GetCountry('MLO').GetNameWithNoTooltip]." 
  flavor_fra.2106.a.entry: "Ông ta sẽ tiếp tục cai trị với tư cách là người cai trị của $MLO$."
- flavor_fra.2106.b: "Bổ nhiệm đồng minh [GetCountry('MLO').GetAdjectiveWithNoTooltip] làm Thống đốc."
+ flavor_fra.2106.b: "Bổ nhiệm đồng minh [GetCountry('MLO').GetAdjectiveWithNoTooltip] làm Thống đốc." 
  flavor_fra.2106.b.entry: "Bổ nhiệm đồng minh $MLO_ADJ$ làm Thống đốc."
  flavor_fra.2106.c: "Chúng tôi chỉ tìm cách lật đổ những kẻ đã phản bội chúng tôi, rút lui khỏi [GetCountry('MLO').GetNameWithNoTooltip]."
  flavor_fra.2106.c.entry: "Chúng tôi chỉ tìm cách lật đổ những kẻ đã phản bội chúng tôi, rút lui khỏi $MLO$."
@@ -814,24 +781,25 @@
  flavor_fra.2107.t: "[target_character.GetNameWithNoTooltip]"
  flavor_fra.2107.entry: "Étienne de Vesc"
  flavor_fra.2107.desc: "Xuất thân từ [ShowLocationName('aix_en_provence')], [target_character.GetName] vẫn luôn là một thành viên trung thành của hoàng gia, đã hỗ trợ việc giáo dục con cái của [GetCountry('FRA').GetGovernment.GetRuler.GetName] và đặc biệt là người thừa kế hiện tại [ROOT.GetCountry.GetGovernment.GetHeir.GetName]. Sau khi chứng tỏ được năng lực của mình, [ROOT.GetCountry.GetGovernment.GetHeir.GetShortNameWithNoTooltip] đã yêu cầu [target_character.GetShortNameWithNoTooltip] được thăng chức lên vị trí cao hơn trong triều đình, vì đã chứng tỏ mình là một thành viên có giá trị của triều đình."
- flavor_fra.2107.a: "Thăng chức cho [target_character.GetShortNameWithNoTooltip] lên vị trí cao hơn trong tòa án."
+ flavor_fra.2107.a: "Thăng chức cho [target_character.GetShortNameWithNoTooltip] lên vị trí cao hơn trong tòa án." 
  flavor_fra.2107.a.entry: "Thăng chức cho anh ta lên vị trí cao hơn trong tòa án."
- flavor_fra.2107.b: "[target_character.GetShortNameWithNoTooltip] sẽ giữ nguyên trạng thái hiện tại của mình."
- flavor_fra.2107.b.entry: "Nhân vật sẽ giữ nguyên trạng thái hiện tại."
+ flavor_fra.2107.b: "[target_character.GetShortNameWithNoTooltip] sẽ giữ nguyên trạng thái hiện tại của mình." 
+ flavor_fra.2107.b.entry: "Nhân vật sẽ giữ nguyên trạng thái hiện tại." 
  flavor_fra.2107.historical_info: "Là một cận thần được sủng ái trong triều đình của cả Louis XI và Charles VIII, Étienne de Vesc nắm giữ ảnh hưởng đáng kể. Đầu tiên, ông chiếm được cảm tình của Louis XI nhờ việc giáo dục Thái tử Charles, đồng thời chăm sóc Thái tử trong thời gian bị bệnh. Sau này, Étienne gia nhập triều đình của Charles khi ông lên ngôi vua Pháp và là một đồng minh quan trọng trong việc khuyến khích ông xâm lược Ý năm 1494 để chiếm Naples."
+ variable_france_italian_interests_tt: "France Holds Interests in Italy"
 
  flavor_fra.2108.t: "[target_character.GetNameWithNoTooltip]"
  flavor_fra.2108.entry: "Gian Giacomo Trivulzio"
  flavor_fra.2108.desc: "Những nỗ lực của chúng ta nhằm xây dựng quan hệ ở [ShowRegionName('italy_region')] đã thu hút sự chú ý của tên Condottiere khét tiếng [target_character.GetName]. Là một chỉ huy tài giỏi đã được chứng minh, [target_character.GetShortNameWithNoTooltip] đã giành được nhiều chiến thắng trong các cuộc xung đột ở [ShowRegionNameWithNoTooltip('italy_region')], và kiến thức của hắn chắc chắn sẽ rất có giá trị nếu chúng ta tham gia vào Bán đảo. Tuy nhiên, những người trong triều đình đã bày tỏ lo ngại về cái giá mà [target_character.GetShortNameWithNoTooltip] yêu cầu để chiêu mộ hắn."
- flavor_fra.2108.a: "Hãy thuê Condottiere nổi tiếng!"
- flavor_fra.2108.b: "Chúng ta không cần đến anh ta."
+ flavor_fra.2108.a: "Hãy thuê Condottiere nổi tiếng!" 
+ flavor_fra.2108.b: "Chúng ta không cần đến anh ta." 
 
  flavor_fra.2050.t: "Khủng hoảng kế vị ở [GetCountry('BRI').GetNameWithNoTooltip]"
  flavor_fra.2050.entry: "$flavor_fra.2050.t$"
  flavor_fra.2050.desc: "Một tình huống đáng lo ngại đã nảy sinh ở [GetCountry('BRI').GetName] khi [bri_ruler.GetName] thiếu người thừa kế nam hợp pháp và đã tuyên bố con gái của mình, [breton_heir_for_marriage.GetName] là người thừa kế được chỉ định [bri_ruler.GetHisHer]. Mặc dù triều đình thường tránh việc kế vị của thần dân, nhưng tình hình ở [GetCountry('BRI').GetNameWithNoTooltip] lại đáng lo ngại vì [breton_heir_for_marriage.GetShortNameWithNoTooltip] được đồn đại là đã đính hôn với một người họ hàng của [GetUniqueInternationalOrganization('hre').GetLeaderTitle] [target_hre_ruler.GetName]. Sự kiện như vậy sẽ dẫn đến việc tước hiệu của [GetCountry('BRI').GetNameWithNoTooltip] rơi vào tước hiệu của [GetUniqueInternationalOrganization('hre').GetName].\n\nDo đó, triều đình đã đề xuất rằng [breton_heir_for_marriage.GetShortNameWithNoTooltip] phải bị ép buộc kết hôn với [fra_ruler.GetDynasty.GetName] để tránh tình trạng kế vị rắc rối đang nảy sinh, tuy nhiên việc ép buộc thần dân của chúng ta đồng ý với cuộc hôn nhân như vậy có thể tạo ra những căng thẳng không cần thiết giữa vương quyền và [GetCountry('BRI').GetNameWithNoTooltip]."
- flavor_fra.2050.a: "[fra_ruler.GetNameWithNoTooltip] sẽ kết hôn với người thừa kế của [GetCountry('BRI').GetNameWithNoTooltip]."
+ flavor_fra.2050.a: "[fra_ruler.GetNameWithNoTooltip] sẽ kết hôn với người thừa kế của [GetCountry('BRI').GetNameWithNoTooltip]." 
  flavor_fra.2050.a.entry: "Vua sẽ kết hôn với người thừa kế của $BRI$."
- flavor_fra.2050.b: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] sẽ đóng vai trò là lễ đính ước cho [breton_heir_for_marriage.GetShortNameWithNoTooltip]."
+ flavor_fra.2050.b: "[ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip] sẽ đóng vai trò là lễ đính ước cho [breton_heir_for_marriage.GetShortNameWithNoTooltip]." 
  flavor_fra.2050.b.entry: "Người thừa kế sẽ đóng vai trò là người đính hôn với anh ta."
  flavor_fra.2050.c: "[random_male_dynasty_member.GetNameWithNoTooltip] sẽ là một người cầu hôn tuyệt vời."
  flavor_fra.2050.c.entry: "Anh ấy sẽ là một người cầu hôn tuyệt vời."
@@ -840,7 +808,7 @@
 
  flavor_fra.2060.title: "Một chuyến du hành [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
  flavor_fra.2060.entry: "$flavor_fra.2060.title$"
- flavor_fra.2060.desc: "So với nhiều người tiền nhiệm của [fra_ruler.GetHisHer], triều đại của [fra_ruler.GetName] được đánh dấu bằng nhiều chuyến  du ngoạn. Từ nhiều chuyến đi [fra_ruler.GetHisHer], [fra_ruler.GetNameWithNoTooltip] nổi tiếng là đến bất ngờ, khiến nhiều lãnh chúa địa phương ngạc nhiên. Mặc dù những chuyến thăm bất ngờ này thường làm gián đoạn các hoạt động hàng ngày, nhưng khi [fra_ruler.GetShortNameWithNoTooltip] rời đi, tỉnh đã được để lại trong tình trạng tốt hơn. \n\n Giờ đây, [ROOT.GetCountry.GetGovernment.GetAdjective] đang lên kế hoạch cho một chuyến [ROOT.GetCountry.GetGovernment.GetAdjective] du ngoạn khác, [fra_ruler.GetNameWithNoTooltip] đã vạch ra hai điểm đến, [target_province_1.GetName] và [target_province_2.GetName], và yêu cầu ý kiến đóng góp từ [ROOT.GetCountry.GetGovernment.GetCourtTitle] để quyết định trọng tâm của chuyến du ngoạn tiếp theo."
+ flavor_fra.2060.desc: "So với nhiều người tiền nhiệm của [fra_ruler.GetHisHer], triều đại của [fra_ruler.GetName] được đánh dấu bằng nhiều chuyến [ROOT.GetCountry.GetGovernment.GetAdjective] du ngoạn. Từ nhiều chuyến đi [fra_ruler.GetHisHer], [fra_ruler.GetNameWithNoTooltip] nổi tiếng là đến bất ngờ, khiến nhiều lãnh chúa địa phương ngạc nhiên. Mặc dù những chuyến thăm bất ngờ này thường làm gián đoạn các hoạt động hàng ngày, nhưng khi [fra_ruler.GetShortNameWithNoTooltip] rời đi, tỉnh đã được để lại trong tình trạng tốt hơn. \n\n Giờ đây, [ROOT.GetCountry.GetGovernment.GetAdjective] đang lên kế hoạch cho một chuyến [ROOT.GetCountry.GetGovernment.GetAdjective] du ngoạn khác, [fra_ruler.GetNameWithNoTooltip] đã vạch ra hai điểm đến, [target_province_1.GetName] và [target_province_2.GetName], và yêu cầu ý kiến đóng góp từ [ROOT.GetCountry.GetGovernment.GetCourtTitle] để quyết định trọng tâm của chuyến du ngoạn tiếp theo."
  flavor_fra.2060.a: "[target_province_1.GetNameWithNoTooltip] Các quan chức địa phương sẽ rất hoan nghênh."
  flavor_fra.2060.a.entry: "Các quan chức địa phương trong tỉnh sẽ rất hoan nghênh."
  flavor_fra.2060.b: "[target_province_2.GetNameWithNoTooltip] Các quan chức đã không hợp tác, một chuyến thăm sắp tới sẽ được tiến hành."
@@ -850,7 +818,7 @@
 
  flavor_fra.2061.title: "Người anh/chị em khôn ngoan"
  flavor_fra.2061.entry: "$flavor_fra.2061.title$"
- flavor_fra.2061.desc: "Trong khi [fra_ruler.GetName] vẫn là một người được kính trọng [ROOT.GetCountry.GetGovernment.GetRulerTitle], [fra_ruler.GetHisHer], em gái của [target_sibling.GetName], , đã trở thành một người ủng hộ có ảnh hưởng khá lớn trong [fra_ruler.GetHisHer] của [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Là một cá nhân tài năng và sắc sảo, [target_sibling.GetNameWithNoTooltip] đã sử dụng [target_sibling.GetHisHer] [target_sibling.GetDynasty.GetName] ảnh hưởng của mình để đảm bảo các chính sách của [fra_ruler.GetNameWithNoTooltip] được hội đồng thực hiện thành công. \n\n Một số người ủng hộ nhiệt thành nhất của [fra_ruler.GetNameWithNoTooltip] đã yêu cầu dành một vị trí trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] cho [target_sibling.GetShortNameWithNoTooltip], coi kỹ năng của [target_sibling.GetHisHer] là lãng phí vào những cuộc tranh cãi chính trị trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
+ flavor_fra.2061.desc: "Trong khi [fra_ruler.GetName] vẫn là một người được kính trọng [ROOT.GetCountry.GetGovernment.GetRulerTitle], [fra_ruler.GetHisHer], em gái của [target_sibling.GetName], [ROOT.GetCountry.GetGovernment.GetCourtTitle], đã trở thành một người ủng hộ có ảnh hưởng khá lớn trong [fra_ruler.GetHisHer] của [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Là một cá nhân tài năng và sắc sảo, [target_sibling.GetNameWithNoTooltip] đã sử dụng [target_sibling.GetHisHer] [target_sibling.GetDynasty.GetName] ảnh hưởng của mình để đảm bảo các chính sách của [fra_ruler.GetNameWithNoTooltip] được hội đồng thực hiện thành công. \n\n Một số người ủng hộ nhiệt thành nhất của [fra_ruler.GetNameWithNoTooltip] đã yêu cầu dành một vị trí trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle] cho [target_sibling.GetShortNameWithNoTooltip], coi kỹ năng của [target_sibling.GetHisHer] là lãng phí vào những cuộc tranh cãi chính trị trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_fra.2061.a: "Cho phép [target_sibling.GetShortNameWithNoTooltip] làm thành viên của [ROOT.GetCountry.GetGovernment.GetCabinetTitle]."
  flavor_fra.2061.a.entry: "Hãy cho phép ông ấy làm thành viên nội các của chúng ta."
  flavor_fra.2061.b: "Chúng ta cần [target_sibling.GetHimHer] làm người ủng hộ trong [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
@@ -902,8 +870,8 @@
  flavor_fra.303.a.entry: "Nhân vật này sẽ là một gia sư xuất sắc."
  flavor_fra.303.b: "Hệ thống giáo dục của [ROOT.GetCountry.GetGovernment.GetCourtTitle] không cần thay đổi."
  flavor_fra.303.b.entry: "Hệ thống giáo dục của tòa án không cần thay đổi."
- flavor_fra.303.historical_info: "François de Moulins de Rochefort, một người thầy quan trọng của Francis trẻ tuổi, người sau này trở thành Francis I của Pháp vào năm 1515, là một trong nhiều nhân vật đã ảnh hưởng đến Francis trẻ tuổi với những lý tưởng được đề cao trong thời kỳ Phục hưng. François tiếp tục là cố vấn quan trọng cho Francis I khi ông lên ngôi vào năm 1515, và được thăng chức lên Đại Giáo chủ của Pháp vào năm 1519, giữ chức vụ này cho đến khi qua đời vào năm 1526."
-
+ flavor_fra.303.historical_info: "François de Moulins de Rochefort, một người thầy quan trọng của Francis trẻ tuổi, người sau này trở thành Francis I của Pháp vào năm 1515, là một trong nhiều nhân vật đã ảnh hưởng đến Francis trẻ tuổi với những lý tưởng được đề cao trong thời kỳ Phục hưng. François tiếp tục là cố vấn quan trọng cho Francis I khi ông lên ngôi vào năm 1515, và được thăng chức lên Đại Giáo chủ của Pháp vào năm 1519, giữ chức vụ này cho đến khi qua đời vào năm 1526." 
+ 
  flavor_fra.304.title: "Lý tưởng nhân văn của [target_character.GetNameWithNoTooltip]"
  flavor_fra.304.entry: "Lý tưởng nhân văn của Christophe de Longueil"
  flavor_fra.304.desc: "Có tiếng tăm nhất định ở Bắc [ShowRegionName('france_region')] và Vùng đất thấp, nhà nhân văn [target_character.GetName] đã xuất hiện ở [ShowLocationName('paris')] và thu hút sự chú ý của các thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Một số người cho rằng ông có thể trở thành một gia sư quý giá cho những người trẻ [scope_heir_fra.GetName] nhờ các nguyên tắc nhân văn của mình, trong khi những người khác lại tỏ ra hoài nghi. Nếu [target_character.GetShortNameWithNoTooltip] được trao cơ hội dạy kèm cho [ROOT.GetCountry.GetGovernment.GetHeirTitle], rất có thể ông sẽ tận dụng cơ hội để truyền đạt quan điểm khoan dung của mình cho [scope_heir_fra.GetHimHer]."
@@ -911,7 +879,7 @@
  flavor_fra.304.a.entry: "Hãy cho nhân vật đó cơ hội dạy kèm cho người thừa kế."
  flavor_fra.304.b: "Những lý tưởng nhân văn của [target_character.GetShortNameWithNoTooltip] có thể gây nguy hiểm cho [scope_heir_fra.GetShortNameWithNoTooltip]."
  flavor_fra.304.b.entry: "Những lý tưởng nhân văn của nhân vật này có thể gây nguy hiểm cho người thừa kế."
-
+ 
  flavor_fra.305.title: "Cải tạo Lâu đài Louvre"
  flavor_fra.305.entry: "$flavor_fra.305.title$"
  flavor_fra.305.desc: "Được xây dựng chủ yếu để làm lâu đài phòng thủ trong thế kỷ 12 và 13, Lâu đài Louvre từ lâu đã mất đi mục đích ban đầu. Với mong muốn tái tạo lại lâu đài cũ và biến nó thành một cung điện tiềm năng cho gia đình [ROOT.GetCountry.GetGovernment.GetAdjective], các cố vấn thân cận nhất của [ruler_fra.GetName] và [ruler_fra.GetHisHer] đã soạn thảo các kế hoạch cải tạo để biến lâu đài cũ thành một cung điện tráng lệ. Tuy nhiên, những người khác trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] lại không đồng ý, cho rằng Louvre nên được hiện đại hóa để lâu đài có thể một lần nữa phục vụ mục đích phòng thủ ban đầu của nó."
@@ -969,7 +937,7 @@
  flavor_fra.312.a.entry: "Hãy giao phó công tác thăm dò cho anh ấy."
  flavor_fra.312.b: "Hãy tuyển dụng anh ta, nhưng giao cho anh ta một nhiệm vụ khác."
  flavor_fra.312.historical_info: "Jacques Cartier là một trong những nhà thám hiểm người Pháp đầu tiên đặt chân đến Tân Thế giới và lập bản đồ một phần Canada. Trong những nỗ lực thám hiểm ban đầu của Pháp, các nhà thám hiểm người Ý được ưu tiên vì chuyên môn của họ, nhưng sau khi được Jean Le Veneur giới thiệu với Vua Francis, Jacques được giao nhiệm vụ khám phá và tìm ra "tuyến đường phía tây" đến các thị trường châu Á, nhưng thay vào đó ông lại phát hiện ra Vịnh Saint Lawrence. Việc Cartier khám phá ra Canada đã dẫn đến việc Pháp thành lập khu định cư đầu tiên của mình ở Tân Thế giới, Charlesbourg-Royal, vào năm 1541. Charlesbourg-Royal sau đó bị bỏ hoang vào năm 1543 và Pháp không bao giờ thành lập một thuộc địa lâu dài nào khác ở Tân Thế giới cho đến năm 1605 với Port Royal ở Acadia."
-
+ 
  flavor_fra.313.title: "Sự trở lại của đoàn thám hiểm [target_character.GetShortNameWithNoTooltip]"
  flavor_fra.313.entry: "Trở lại hành trình của Jacques"
  flavor_fra.313.desc: "Thủy thủ [ShowCultureName('breton')] [target_character.GetName] đã trở về [GetCountry('FRA').GetName] với những vùng đất mới được lập bản đồ của thế giới mới! Trong chuyến thám hiểm của mình, [target_character.GetShortNameWithNoTooltip] đã gặp những người bộ lạc ở những vùng đất mới lạ này, và mặc dù họ không gây hại gì cho [target_character.GetShortNameWithNoTooltip] và nhóm thám hiểm của anh ta, nhưng thay vào đó họ đã cung cấp thông tin quý giá về khu vực xung quanh.\n\n Những khám phá này hiện đã được [ROOT.GetCountry.GetGovernment.GetCourtTitle] đề xuất khuyến khích một cuộc thám hiểm vào những vùng đất mới được lập bản đồ với hy vọng thiết lập một tiền đồn khu vực. Tuy nhiên, một cuộc thám hiểm như vậy cũng mang theo nguy cơ làm cạn kiệt ngân khố."
@@ -989,27 +957,21 @@
  flavor_fra.322.entry: "Sự lên án trên toàn thế giới Công giáo"
  flavor_fra.322.desc: "Việc chúng ta ký kết một liên minh bất chính với [GetCountry('TUR').GetName] giờ đây đã mang theo sự lên án trên khắp [ShowReligionAdjective('catholic')] thế giới. Mặc dù [ruler_PAP.GetName] chưa trực tiếp khai trừ [ruler_fra.GetName], nhưng sự lên án của ông ấy đối với [GetCountry('FRA').GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã khiến các nước láng giềng của chúng ta càng có xu hướng ủng hộ đối thủ của chúng ta vì hành động tàn ác của chúng ta."
  flavor_fra.322.a: "Những lời lên án này rốt cuộc sẽ chẳng có mấy tác dụng."
-
+ 
  flavor_fra.323.title: "Khôi phục thương mại với khu vực Levant"
  flavor_fra.323.entry: "$flavor_fra.323.title$"
  flavor_fra.323.desc: "Sau khi liên minh [GetCountry('FRA').GetAdjective]-[GetCountry('TUR').GetAdjective] được chính thức hóa, thương mại giữa hai quốc gia chúng ta đã chứng kiến sự bùng nổ kinh tế. Trong khi các thương nhân châu Âu từ lâu đã phải chịu lệnh cấm vận kể từ khi [GetCountry('TUR').GetAdjective] chinh phục [ShowRegionName('egypt_region')], thì lệnh cấm vận hiện đã được dỡ bỏ đối với các thương nhân [GetCountry('FRA').GetAdjectiveWithNoTooltip]. Sự gia tăng thương mại đã dẫn đến sự gia tăng mạnh mẽ nhu cầu hàng hóa từ cả thị trường [GetCountry('FRA').GetAdjectiveWithNoTooltip] và [GetCountry('TUR').GetAdjectiveWithNoTooltip]!"
  flavor_fra.323.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_fra.323.a.entry: "$common_string_brilliant$"
 
- flavor_fra.330.title: "Sắc lệnh Fontainebleau"
- flavor_fra.330.entry: "$flavor_fra.330.title$"
- flavor_fra.330.desc: "Sự lan rộng của cuộc Cải cách đã gây chấn động khắp [ShowContinentName('europe')], với nhiều người đã mất niềm tin vào giáo lý của Giáo hội [ShowReligionAdjective('catholic')] và nay đã tuyên xưng đức tin mới [ShowReligionAdjective('lutheran')]. Mặc dù đa số [GetCountry('FRA').GetName] vẫn trung thành với đức tin [ShowReligionAdjectiveWithNoTooltip('catholic')], nhưng ảnh hưởng ngày càng tăng của những người theo [ShowReligionAdjectiveWithNoTooltip('lutheran')] đã buộc [ROOT.GetCountry.GetGovernment.GetCourtTitle] phải hành động. \n\n[ruler_fra.GetName] đã được thỉnh cầu ban hành [ShowPolicyName('edict_of_fontainebleau')], một sắc lệnh nhằm mục đích dập tắt ảnh hưởng ngày càng tăng của [ShowReligionAdjectiveWithNoTooltip('lutheran')] trước khi nó có thể gây ra bất ổn lớn cho [GetCountry('FRA').GetNameWithNoTooltip]."
- flavor_fra.330.a: "Chúng ta buộc phải hành động để chống lại sự trỗi dậy của dị giáo."
- flavor_fra.330.b: "Chúng ta nên cố gắng duy trì quan điểm nhân văn với những người theo dõi [ShowReligionAdjectiveWithNoTooltip('lutheran')]."
-
  flavor_fra.331.title: "[ShowReligionAdjectiveWithNoTooltip('waldensian')] Vụ thảm sát Merindol"
  flavor_fra.331.entry: "Những người Waldensian ở Marindol"
  flavor_fra.331.desc: "Sự hỗn loạn ngày càng gia tăng do việc người dân ngày càng cải đạo sang đức tin [ShowReligionAdjective('lutheran')] đã khiến sự tức giận chuyển hướng sang những dị giáo cũ hơn của đức tin [ShowReligionAdjective('catholic')]. Người dân [ShowReligionAdjective('waldensian')] của Merindol, nằm ở [ShowLocationName('aix_en_provence')], đã chứng kiến mối quan hệ với dân chúng [ShowReligionAdjectiveWithNoTooltip('catholic')] của mình suy giảm mạnh kể từ khi cuộc Cải cách bùng nổ. \n\n Trong khi mối quan hệ vẫn căng thẳng, tin tức đến tai [ROOT.GetCountry.GetGovernment.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] rằng các quan chức địa phương đã ra lệnh tàn sát bất kỳ tín đồ [ShowReligionAdjectiveWithNoTooltip('waldensian')] nào, điều này hiện đã gây ra thêm bất ổn trên khắp [GetCountry('FRA').GetName], với nhiều tín đồ [ShowReligionAdjectiveWithNoTooltip('lutheran')] hiện tin rằng họ sẽ là mục tiêu tiếp theo."
  flavor_fra.331.a: "Vụ thảm sát này chỉ càng làm gia tăng căng thẳng."
-
+ 
  flavor_fra.332.title: "Sự trỗi dậy của người Huguenot"
  flavor_fra.332.entry: "$flavor_fra.332.title$"
- flavor_fra.332.desc: "Trong khi sự bùng nổ của cuộc Cải cách và sự xuất hiện không thể tránh khỏi của nó ở [GetCountry('FRA').GetName] đã khiến nhiều người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] lo sợ do sự hỗn loạn lan rộng [ShowReligionAdjective('lutheran')] mà các giáo lý đã mang lại cho các quốc gia khác ở [ShowContinentNameWithNoTooltip('europe')], thì sự xuất hiện của nó lại phần nào được kiềm chế. Tuy nhiên, sự ra đời của một tín ngưỡng khác của cuộc Cải cách, [ShowReligionName('calvinist')], đã thu hút được ngày càng nhiều tín đồ trong những năm gần đây, gây ra mối lo ngại mới trên khắp [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Những người #italic Huguenot #!, như kẻ thù của họ gọi, có tiềm năng mang đến chính sự hỗn loạn mà chúng ta từng lo sợ.[ShowReligionAdjective('catholic')]"
+ flavor_fra.332.desc: "Trong khi sự bùng nổ của cuộc Cải cách và sự xuất hiện không thể tránh khỏi của nó ở [GetCountry('FRA').GetName] đã khiến nhiều người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] lo sợ do sự hỗn loạn lan rộng [ShowReligionAdjective('lutheran')] mà các giáo lý đã mang lại cho các quốc gia khác ở [ShowContinentNameWithNoTooltip('europe')], thì sự xuất hiện của nó lại phần nào được kiềm chế. Tuy nhiên, sự ra đời của một tín ngưỡng khác của cuộc Cải cách, [ShowReligionName('calvinist')], đã thu hút được ngày càng nhiều tín đồ trong những năm gần đây, gây ra mối lo ngại mới trên khắp [ROOT.GetCountry.GetGovernment.GetCourtTitle]. Những người #italic Huguenot #!, như kẻ thù của họ gọi, có tiềm năng mang đến chính sự hỗn loạn mà chúng ta từng lo sợ."
  flavor_fra.332.a: "Những người Huguenot đặt ra mối đe dọa lớn và cần phải được xử lý."
  flavor_fra.332.b: "Hãy nỗ lực vì hòa bình với người Huguenot."
 
@@ -1031,7 +993,7 @@
 
  flavor_fra.341.title: "Quyền lực suy giảm của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]"
  flavor_fra.341.entry: "$flavor_fra.341.title$"
- flavor_fra.341.desc: "Sự trỗi dậy không ngừng của người Huguenot trên khắp [GetCountry('FRA').GetName] đã đặt ra câu hỏi về quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Bất chấp các sắc lệnh liên tục nhằm hạn chế việc thực hành các tín ngưỡng dị giáo của Cải cách, chúng vẫn tiếp tục phát triển và lan rộng ở [GetCountry('FRA').GetNameWithNoTooltip]. Các chính sách từng được coi là có thể thực thi giờ đây chỉ còn là một đề xuất đối với nhiều tín đồ Huguenot. Chỉ là vấn đề thời gian trước khi cuộc xung đột giữa những người theo dị giáo leo thang thành một cuộc nổi dậy toàn diện chống lại nhà nước."
+ flavor_fra.341.desc: "Sự trỗi dậy không ngừng của người Huguenot trên khắp [GetCountry('FRA').GetName] đã đặt ra câu hỏi về quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Bất chấp các sắc lệnh liên tục nhằm hạn chế việc thực hành các tín ngưỡng dị giáo của Cải cách, chúng vẫn tiếp tục phát triển và lan rộng ở [GetCountry('FRA').GetNameWithNoTooltip]. Các chính sách từng được coi là có thể thực thi giờ đây chỉ còn là một đề xuất đối với nhiều tín đồ Huguenot. Chỉ là vấn đề thời gian trước khi cuộc xung đột giữa những người theo dị giáo leo thang thành một cuộc nổi dậy toàn diện chống lại nhà nước." 
  flavor_fra.341.a: "Phải ngăn chặn ảnh hưởng ngày càng lớn mạnh của người Huguenot!"
  flavor_fra.341.b: "Chúng ta phải tiếp tục nhượng bộ để ngăn chặn tình trạng bất ổn."
 
@@ -1041,7 +1003,7 @@
  flavor_fra.342.a: "Chúng ta phải giải quyết vấn đề người Huguenot, ngay bây giờ hoặc không bao giờ."
  flavor_fra.342.b: "Có lẽ chính nghĩa của người Huguenot là chính đáng."
  amboise_revolt: "Cuộc nổi dậy của người Huguenot"
-
+ 
  flavor_fra.351.title: "[ruler_fra.GetShortNameWithNoTooltip] chuyển đổi thành [ShowReligionNameWithNoTooltip('calvinist')]"
  flavor_fra.351.entry: "Vị lãnh đạo cải đạo sang phái Calvin."
  flavor_fra.351.desc: "Trong khi [GetCountry('FRA').GetName] đã chứng kiến không ít nông dân và thợ thủ công đón nhận các tín ngưỡng dị giáo của Cải cách, thì những người ở [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] phần lớn vẫn giữ vững [ShowReligionName('catholic')]. Tuy nhiên, [ruler_fra.GetName] đã gây xôn xao dư luận hôm nay ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] khi [ruler_fra.GetSheHe] tuyên bố cải đạo sang [ShowReligionName('calvinist')].\n\nVới ý định cai trị với tư cách là một [ROOT.GetCountry.GetGovernment.GetRulerTitle] khoan dung, việc [ruler_fra.GetShortNameWithNoTooltip] cải đạo chắc chắn sẽ gây chấn động khắp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và Quốc hội Lập hiến. Hơn nữa, việc [ruler_fra.GetHisHer] cải đạo có thể mang lại lợi ích trong việc giải quyết sự chia rẽ tôn giáo đang diễn ra ở [GetCountry('FRA').GetNameWithNoTooltip]."
@@ -1080,15 +1042,9 @@
  flavor_fra.355.b: "Thu hẹp quy mô dự án để bảo toàn ngân sách nhà nước."
  flavor_fra.355.c: "Cơ sở hạ tầng hiện tại của chúng ta vẫn ổn."
 
- flavor_fra.370.title: "Hòa giải với các vấn đề thuộc địa"
- flavor_fra.370.entry: "$flavor_fra.370.title$"
- flavor_fra.370.desc: "Với sự hỗn loạn tôn giáo đã bao trùm [GetCountry('FRA').GetName] trong nhiều thập kỷ, [ROOT.GetCountry.GetGovernment.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã đề xuất một lần nữa theo đuổi tham vọng thuộc địa vào Tân Thế giới. Mặc dù các chuyến đi của những nhà thám hiểm trước đây đã mang lại [GetCountry('FRA').GetNameWithNoTooltip] nhiều thông tin quan trọng liên quan đến vùng đất mới, nhưng sự bùng phát tôn giáo của Cải cách đã buộc [ROOT.GetCountry.GetGovernment.GetCourtTitle] phải từ bỏ mọi tham vọng thuộc địa hơn nữa. Tuy nhiên, các cường quốc thuộc địa khác ở [ShowContinentName('europe')] đã thiết lập các khu định cư riêng của họ trên khắp Tân Thế giới, và [GetCountry('FRA').GetAdjectiveWithNoTooltip] các khu định cư có thể dẫn đến sự đổ vỡ ngoại giao với các cường quốc thuộc địa khác. \n\n Những người khác ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] cũng đề xuất rằng nhà nước nên theo đuổi tham vọng độc chiếm các tuyến đường thương mại mới của Ấn Độ, và thay vào đó thành lập một công ty thương mại ở [ShowContinentName('asia')]."
- flavor_fra.370.a: "Chúng ta nên tập trung vào các vùng đất thuộc Tân Thế giới."
- flavor_fra.370.b: "Thay vào đó, chúng ta nên tìm cách độc chiếm thị trường thương mại Ấn Độ."
-
  flavor_fra.371.title: "[target_character.GetNameWithNoTooltip]"
  flavor_fra.371.entry: "Samuel nổi lên như một nhà thám hiểm lỗi lạc"
- flavor_fra.371.desc: "Xuất thân từ một gia đình thủy thủ, [target_character.GetName] đã thu hút sự chú ý của một số cố vấn trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang tìm cách phát triển tham vọng thuộc địa mới của [GetCountry('FRA').GetName]. Những cố vấn này đã đề xuất với [fra_ruler.GetShortName] rằng [target_character.GetShortNameWithNoTooltip] sẽ là một nhà thám hiểm xuất sắc để tham gia một cuộc thám hiểm đến các vùng phía bắc của Tân Thế giới với hy vọng thiết lập các khu định cư mới ở đó. Mặc dù [target_character.GetShortNameWithNoTooltip] khá có năng lực, nhưng chuyên môn của anh ấy có thể được sử dụng tốt hơn trong các cuộc thám hiểm ở những nơi khác.[GetCountry('FRA').GetAdjectiveWithNoTooltip]"
+ flavor_fra.371.desc: "Xuất thân từ một gia đình thủy thủ, [target_character.GetName] đã thu hút sự chú ý của một số cố vấn trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đang tìm cách phát triển tham vọng thuộc địa mới của [GetCountry('FRA').GetName]. Những cố vấn này đã đề xuất với [fra_ruler.GetShortName] rằng [target_character.GetShortNameWithNoTooltip] sẽ là một nhà thám hiểm xuất sắc để tham gia một cuộc thám hiểm đến các vùng phía bắc của Tân Thế giới với hy vọng thiết lập các khu định cư mới ở đó. Mặc dù [target_character.GetShortNameWithNoTooltip] khá có năng lực, nhưng chuyên môn của anh ấy có thể được sử dụng tốt hơn trong các cuộc thám hiểm ở những nơi khác."
  flavor_fra.371.a: "Thuê [target_character.GetShortNameWithNoTooltip] để khám phá các vùng phía bắc của Tân Thế giới."
  flavor_fra.371.a.entry: "Hãy thuê anh ta để khám phá các vùng phía bắc của Tân Thế giới."
  flavor_fra.371.b: "Chúng tôi có những kế hoạch khác dành cho anh ta."
@@ -1098,7 +1054,7 @@
  flavor_fra.372.desc: "Một nhà thám hiểm và thủy thủ lỗi lạc, [target_character.GetName], đã trở về [ShowLocationName('paris')] hôm nay, khơi dậy nhiều sự tò mò. Là thành viên của một trong những con tàu #italic Croissant#!, một trong những con tàu ra khơi với ý định thiết lập giao thương với $india$, [target_character.GetShortNameWithNoTooltip] là một trong số ít người gốc [GetCountry('FRA').GetAdjective] đặt chân đến những vùng đất xa lạ đó. Trong khi hoàn thành mục tiêu của mình, #italic Croissant#! đã bị cướp biển phục kích và bắt giữ. Mặc dù [target_character.GetShortNameWithNoTooltip] hiện đã trở về [GetCountry('FRA').GetNameWithNoTooltip] an toàn, nhưng cuộc phiêu lưu của ông đến Viễn Đông đã tạo ra sự tò mò trên đường phố.\n\nNgay cả trong cung điện, [fra_ruler.GetShortName] cũng bày tỏ sự quan tâm muốn gặp [target_character.GetShortNameWithNoTooltip] trực tiếp với tư cách là một vị khách quý. Có những người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] cảm thấy rằng những câu chuyện của [target_character.GetShortNameWithNoTooltip] xứng đáng được ghi chép lại mãi mãi."
  flavor_fra.372.a: "Hãy giao cho anh ấy viết một bản tường thuật về những chuyến đi của mình!"
  flavor_fra.372.b: "Những câu chuyện về các chuyến đi của ông ấy thật hấp dẫn!"
-
+ 
  flavor_fra.373.title: "[fra_ruler.GetShortNameWithNoTooltip] Tham vọng trong $india$"
  flavor_fra.373.entry: "Vua và Công ty Đông Ấn"
  flavor_fra.373.desc: "Theo dõi những ghi chép về chuyến đi của [target_character.GetName], [fra_ruler.GetName] đã nảy sinh ý định thành lập một trạm giao dịch ở $india$. Mặc dù [fra_ruler.GetShortNameWithNoTooltip] đã đề xuất ý tưởng này với [ROOT.GetCountry.GetGovernment.GetCourtTitle], nhưng nó đã nhận được nhiều phản hồi trái chiều, với những lo ngại rằng nó sẽ làm xao nhãng những nỗ lực phát triển các khu định cư mới trên thế giới. Những người khác cũng đề cập rằng việc cố gắng thành lập một công ty thương mại ở $india$ ban đầu có thể tốn kém, nhưng cuối cùng sẽ mang lại nhiều lợi ích thương mại mà [GetCountry('FRA').GetName] có thể thu được về mặt tài chính."
@@ -1127,10 +1083,10 @@
  flavor_fra.401.a.entry: "Hãy để anh ấy tiếp tục nỗ lực."
  flavor_fra.401.b: "Hạn chế một số nỗ lực của [target_character.GetHisHer] để ngăn chặn việc làm [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] tức giận."
  flavor_fra.401.b.entry: "Hạn chế một số nỗ lực của anh ấy để ngăn chặn việc chọc giận $nobles_estate$."
-
+ 
  flavor_fra.402.title: "[target_character.GetNameWithNoTooltip] đàn áp [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
  flavor_fra.402.entry: "Sự đàn áp giới quý tộc của Richelieu"
- flavor_fra.402.desc: "Trong suốt nhiều thế kỷ, tầng lớp quý tộc phong kiến cũ vẫn là một trong những thể chế quyền lực và ăn sâu nhất trong xã hội. Mặc dù đã chuyển đổi từ quân đội dựa trên nghĩa vụ sang quân đội thường trực và chuyên nghiệp hơn, các gia tộc quý tộc phong kiến khác nhau của [ROOT.GetCountry.GetNameWithNoTooltip] vẫn giữ được quyền lực đáng kể của riêng mình, thậm chí còn duy trì các đội quân tư nhân phục vụ lợi ích của họ. Nhằm đặt nền móng cho việc phá vỡ mối đe dọa này và đảm bảo sự thống trị của [ROOT.GetCountry.GetGovernment.GetAdjective], [target_character.GetName] đã liên tục soạn thảo các chính sách nhắm vào các gia tộc này, cũng như giải tán các chức vụ phần lớn đã trở nên mang tính biểu tượng, chẳng hạn như chức vụ Quan trấn thủ của [ROOT.GetCountry.GetNameWithNoTooltip]. [target_character.GetShortNameWithNoTooltip] tiếp tục nỗ lực làm suy yếu [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và đã chứng kiến nhiều đại biểu từ các gia tộc khác nhau đưa ra khiếu nại về các chính sách của [target_character.GetHisHer], một số người cảnh báo rằng họ có thể bị buộc phải hành động.[ROOT.GetCountry.GetAdjective][ROOT.GetCountry.GetGovernment.GetAdjective]\n\n"
+ flavor_fra.402.desc: "Trong suốt nhiều thế kỷ, tầng lớp quý tộc phong kiến cũ vẫn là một trong những thể chế quyền lực và ăn sâu nhất trong xã hội. Mặc dù đã chuyển đổi từ quân đội dựa trên nghĩa vụ sang quân đội thường trực và chuyên nghiệp hơn, các gia tộc quý tộc phong kiến khác nhau của [ROOT.GetCountry.GetNameWithNoTooltip] vẫn giữ được quyền lực đáng kể của riêng mình, thậm chí còn duy trì các đội quân tư nhân phục vụ lợi ích của họ. Nhằm đặt nền móng cho việc phá vỡ mối đe dọa này và đảm bảo sự thống trị của [ROOT.GetCountry.GetGovernment.GetAdjective], [target_character.GetName] đã liên tục soạn thảo các chính sách nhắm vào các gia tộc này, cũng như giải tán các chức vụ phần lớn đã trở nên mang tính biểu tượng, chẳng hạn như chức vụ Quan trấn thủ của [ROOT.GetCountry.GetNameWithNoTooltip]. [target_character.GetShortNameWithNoTooltip] tiếp tục nỗ lực làm suy yếu [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và đã chứng kiến nhiều đại biểu từ các gia tộc khác nhau đưa ra khiếu nại về các chính sách của [target_character.GetHisHer], một số người cảnh báo rằng họ có thể bị buộc phải hành động."
  flavor_fra.402.a: "Bây giờ là lúc để đảm bảo quyền lực cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')]."
  flavor_fra.402.a.entry: "Bây giờ là lúc để đảm bảo quyền lực cho $crown_estate$."
  flavor_fra.402.b: "Yêu cầu [target_character.GetShortNameWithNoTooltip] hãy thận trọng với các chính sách [target_character.GetHisHer]."
@@ -1140,7 +1096,7 @@
 
  flavor_fra.403.title: "Ngày của những kẻ bị lừa"
  flavor_fra.403.entry: "$flavor_fra.403.title$"
- flavor_fra.403.desc: "Mặc dù [target_character.GetName] và [fra_queen_mother.GetName] chưa bao giờ đồng quan điểm trong chính trường của [ROOT.GetCountry.GetGovernment.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle], nhưng cả hai chưa từng dám công khai thách thức quyền lực của nhau. Tuy nhiên, hôm nay [fra_queen_mother.GetShortNameWithNoTooltip] cùng với các đồng minh thân cận nhất của mình đã đưa ra tối hậu thư cho [fra_ruler.GetName], yêu cầu sa thải [target_character.GetShortNameWithNoTooltip] và trục xuất [target_character.GetHisHer] khỏi [ROOT.GetCountry.GetGovernment.GetCourtTitle]. \n\n Quyền lực ngày càng tăng của [target_character.GetShortNameWithNoTooltip] trong các vấn đề nội bộ của [ROOT.GetCountry.GetAdjective] đã khiến [fra_queen_mother.GetShortNameWithNoTooltip] dần mất [fra_queen_mother.GetHisHer] ảnh hưởng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], dẫn đến sự rối loạn chức năng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] bởi các đồng minh thân cận. Nếu [fra_ruler.GetShortNameWithNoTooltip] từ chối tối hậu thư của [fra_queen_mother.GetShortNameWithNoTooltip], [fra_queen_mother.GetSheHe] sẽ rời [ROOT.GetCountry.GetGovernment.GetCourtTitle] và mang theo các đồng minh thân cận nhất của mình, tuy nhiên việc chấp nhận tối hậu thư sẽ dẫn đến việc tạm dừng các nỗ lực đang diễn ra của [target_character.GetShortNameWithNoTooltip].[fra_queen_mother.GetHimHer]"
+ flavor_fra.403.desc: "Mặc dù [target_character.GetName] và [fra_queen_mother.GetName] chưa bao giờ đồng quan điểm trong chính trường của [ROOT.GetCountry.GetGovernment.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle], nhưng cả hai chưa từng dám công khai thách thức quyền lực của nhau. Tuy nhiên, hôm nay [fra_queen_mother.GetShortNameWithNoTooltip] cùng với các đồng minh thân cận nhất của mình đã đưa ra tối hậu thư cho [fra_ruler.GetName], yêu cầu sa thải [target_character.GetShortNameWithNoTooltip] và trục xuất [target_character.GetHisHer] khỏi [ROOT.GetCountry.GetGovernment.GetCourtTitle]. \n\n Quyền lực ngày càng tăng của [target_character.GetShortNameWithNoTooltip] trong các vấn đề nội bộ của [ROOT.GetCountry.GetAdjective] đã khiến [fra_queen_mother.GetShortNameWithNoTooltip] dần mất [fra_queen_mother.GetHisHer] ảnh hưởng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], dẫn đến sự rối loạn chức năng trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] bởi các đồng minh thân cận. Nếu [fra_ruler.GetShortNameWithNoTooltip] từ chối tối hậu thư của [fra_queen_mother.GetShortNameWithNoTooltip], [fra_queen_mother.GetSheHe] sẽ rời [ROOT.GetCountry.GetGovernment.GetCourtTitle] và mang theo các đồng minh thân cận nhất của mình, tuy nhiên việc chấp nhận tối hậu thư sẽ dẫn đến việc tạm dừng các nỗ lực đang diễn ra của [target_character.GetShortNameWithNoTooltip]."
  flavor_fra.403.a: "[target_character.GetShortNameWithNoTooltip] là một mục sư đã được chứng minh, hãy bác bỏ những yêu cầu."
  flavor_fra.403.a.entry: "Nhân vật này là một vị bộ trưởng đã được chứng minh năng lực, hãy bác bỏ những yêu cầu đó."
  flavor_fra.403.b: "Hạ cấp [target_character.GetShortNameWithNoTooltip] để [fra_queen_mother.GetShortNameWithNoTooltip] có thể giữ lại quyền lực chính trị."
@@ -1184,7 +1140,7 @@
  flavor_fra.408.a.entry: "Nhân vật này đã để lại ấn tượng sâu sắc trong lòng chúng ta."
  flavor_fra.408.b: "Cuộc tranh cãi xung quanh [target_character.GetShortNameWithNoTooltip] sẽ không còn làm phiền chúng ta nữa."
  flavor_fra.408.b.entry: "Những tranh cãi xung quanh ông ấy sẽ không còn làm chúng ta phiền lòng nữa."
-
+ 
 
  flavor_fra.410.title: "Quyền cai trị thần thánh"
  flavor_fra.410.entry: "$flavor_fra.410.title$"
@@ -1193,10 +1149,10 @@
  flavor_fra.410.a.entry: "Triều đại của ông ấy sẽ là một triều đại đáng nhớ."
  flavor_fra.410.b: "Hy vọng rằng triều đại của [target_character.GetShortNameWithNoTooltip] sẽ là một kỷ nguyên ổn định và hòa bình."
  flavor_fra.410.b.entry: "Hy vọng rằng triều đại của ông sẽ là một kỷ nguyên ổn định và hòa bình."
- fra_sun_king_adm_prestige: "Việc chọn tùy chọn này sẽ dẫn đến sự gia tăng đáng kể hơn về kỹ năng #Gản trị#! so với kỹ năng #Tại giao#! trong các sự kiện tương lai."
+ fra_sun_king_adm_prestige: "Việc chọn tùy chọn này sẽ dẫn đến sự gia tăng đáng kể hơn về kỹ năng #GQuản trị#! so với kỹ năng #TNgoại giao#! trong các sự kiện tương lai."
  fra_sun_king_dip_stability: "Việc chọn tùy chọn này sẽ dẫn đến sự gia tăng đáng kể hơn về kỹ năng #G Ngoại giao#! so với kỹ năng #T Hành chính#! trong các sự kiện tương lai."
  if_fra_ruler_designate_dies: "Nếu [target_character.GetName] chết, mức tăng kỹ năng từ [ROOT.GetCountry.GetAdjective] [dynamic_historical_events|e] nhất định sẽ bị #R giảm một nửa#!."
-
+ 
  flavor_fra.411.title: "[scope_former_consort.GetNameWithNoTooltip]'s Regency"
  flavor_fra.411.entry: "Thời kỳ nhiếp chính của Nữ hoàng và Mazarin"
  flavor_fra.411.desc: "Trong trường hợp [scope_ruler_dead.GetHisHer] qua đời, [scope_ruler_dead.GetName] đã tuyên bố rằng [ROOT.GetCountry.GetGovernment.GetHeirTitle] trẻ tuổi sẽ có một hội đồng nhiếp chính do các cố vấn thân cận nhất của [scope_ruler_dead.GetShortNameWithNoTooltip] thành lập để chuẩn bị cho [scope_heir_fra.GetName] [scope_heir_fra.GetHisHer] lên ngôi. Tuy nhiên, đáng chú ý là [scope_former_consort.GetName], cùng với sự ủng hộ của các đồng minh nổi bật [ROOT.GetCountry.GetGovernment.GetCourtTitle] như [target_character.GetName], đã yêu cầu [scope_former_consort.GetHeShe] được bổ nhiệm làm nhiếp chính lâm thời, nhằm phá hoại nguyện vọng cuối cùng của [scope_ruler_dead.GetNameWithNoTooltip]. \n\nMặc dù [scope_ruler_dead.GetShortNameWithNoTooltip] mong muốn [scope_heir_fra.GetShortNameWithNoTooltip] được cai trị bởi hội đồng nhiếp chính, nhưng tham vọng của [scope_former_consort.GetShortNameWithNoTooltip] có thể gây bất ổn nếu bà ta không được bổ nhiệm làm nhiếp chính."
@@ -1209,8 +1165,8 @@
  flavor_fra.412.title: "Nghi ngờ tham nhũng của [target_character.GetNameWithNoTooltip]"
  flavor_fra.412.entry: "Nghi ngờ tham nhũng liên quan đến Nicolas Fouquet"
  flavor_fra.412.desc: "Một vị bộ trưởng chủ chốt trong lĩnh vực tài chính của tiểu bang, [target_character.GetName] đã giữ chức vụ này khá lâu. Tuy nhiên, trong những tháng gần đây, đã có những tin đồn lan truyền rằng [target_character.GetShortNameWithNoTooltip] có lối sống xa hoa hơn, với sự gia tăng đáng kể về tài sản cá nhân. Điều này đã dẫn đến suy đoán rằng [target_character.GetShortNameWithNoTooltip] có thể đang lợi dụng chức vụ bộ trưởng tài chính của mình để biển thủ tiền từ ngân khố [ROOT.GetCountry.GetGovernment.GetAdjective] nhằm làm giàu cho bản thân. Mặc dù nhiều người trong hội đồng đã kêu gọi điều tra vì nghi ngờ tham nhũng, nhưng số phận của vị bộ trưởng cuối cùng phụ thuộc vào [fra_ruler.GetName]."
- flavor_fra.412.a: "[target_character.GetLastNameWithNoTooltip] phải từ chức ngay lập tức!"
- flavor_fra.412.a.entry: "Nhân vật này phải từ chức ngay lập tức!"
+ flavor_fra.412.a: "[target_character.GetLastNameWithNoTooltip] phải từ chức ngay lập tức!" 
+ flavor_fra.412.a.entry: "Nhân vật này phải từ chức ngay lập tức!" 
  flavor_fra.412.b: "Hãy khiển trách anh ta, nhưng vẫn cho phép anh ta giữ nguyên chức vụ hiện tại."
  flavor_fra.412.c: "Những cáo buộc về việc ông ta tham nhũng chỉ là những tin đồn vô căn cứ."
  fouquet_will_resign_and_retire_from_life: "[target_character.GetName] sẽ rút lui khỏi các hoạt động chính trị và rời khỏi [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
@@ -1231,15 +1187,6 @@
  flavor_fra.414.a.entry: "Hãy để ông ấy mở đường cho cuộc cải cách!"
  flavor_fra.414.b: "Áp dụng hầu hết các cải cách, nhưng vẫn giữ nguyên các đặc quyền được cấp cho các nhà lãnh đạo [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  flavor_fra.414.b.entry: "Áp dụng hầu hết các cải cách, nhưng vẫn giữ nguyên các đặc quyền được cấp cho các nhà lãnh đạo $nobles_estate$."
-
- flavor_fra.415.title: "Bộ luật Louis"
- flavor_fra.415.entry: "$flavor_fra.415.title$"
- flavor_fra.415.desc: "Nhằm mục đích thống nhất luật pháp của đất nước, [fra_ruler.GetName] cùng với nhiều cố vấn thân cận nhất của [fra_ruler.GetHisHer] trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã hoàn tất việc tạo ra #italic Bộ luật Louis#!, nỗ lực đầu tiên nhằm thiết lập một bộ luật thống nhất trên toàn bộ [ROOT.GetCountry.GetName]. Trong nhiều thế kỷ, [ROOT.GetCountry.GetNameWithNoTooltip] đã tồn tại với hai hệ thống pháp luật song hành, các tỉnh phía bắc được cai trị bởi luật tục cũ, trong khi ở các tỉnh phía nam, luật dân sự La Mã đóng vai trò là bộ luật chính.\n\n Mặc dù Bộ luật Louis sẽ thống nhất [ROOT.GetCountry.GetNameWithNoTooltip] bộ luật, một số cố vấn đã kêu gọi thận trọng trong việc vội vàng thực hiện nó, vì một số tỉnh, đặc biệt là các tỉnh phía nam trước đây được cai trị bởi Luật La Mã, có thể gặp trở ngại trong việc áp dụng bộ luật mới."
- flavor_fra.415.a: "Đã đến lúc tất cả [ROOT.GetCountry.GetNameWithNoTooltip] phải tuân theo một luật lệ thống nhất."
- flavor_fra.415.a.entry: "Đã đến lúc tất cả $FRA$ phải tuân theo một luật lệ thống nhất."
- flavor_fra.415.b: "Hiện tại, chỉ áp dụng Bộ luật này ở các tỉnh phía Bắc của [ROOT.GetCountry.GetNameWithNoTooltip]."
- flavor_fra.415.b.entry: "Hiện tại, chỉ áp dụng Bộ luật này ở các tỉnh phía Bắc của $FRA$."
- flavor_fra.415.c: "Duy trì các quy định pháp luật hiện hành song song."
 
  flavor_fra.416.title: "Sắc lệnh của [fra_ruler.GetShortNameWithNoTooltip] về chế độ nô lệ"
  flavor_fra.416.entry: "Grande Ordonnance sur les Colonies năm 1685"
@@ -1269,22 +1216,6 @@
  flavor_fra.419.a: "Sức mạnh của [ROOT.GetCountry.GetNameWithNoTooltip] phải được thể hiện trên phạm vi toàn cầu."
  flavor_fra.419.a.entry: "Sức mạnh của chúng ta phải được thể hiện trên trường quốc tế."
  flavor_fra.419.b: "Chúng ta nên giảm bớt chính sách hiếu chiến để tránh những rủi ro của một liên minh."
-
- flavor_fra.421.title: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] và Versailles"
- flavor_fra.421.entry: "$flavor_fra.421.title$"
- flavor_fra.421.desc: "Kể từ khi được xây dựng, Versailles đã nhanh chóng trở thành một địa điểm tụ họp phổ biến cho [fra_ruler.GetName] và gia đình [ROOT.GetCountry.GetGovernment.GetAdjective] để tiếp đón các thành viên của nhiều gia đình chính trị nổi tiếng ở [ROOT.GetCountry.GetName]. Mặc dù cung điện được xây dựng để trở thành biểu tượng cho 'Quyền cai trị thần thánh' của [ROOT.GetCountry.GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetRulerTitle], nó cũng đã chứng minh trở thành biểu tượng của sự ưu ái chính trị và địa vị cho những người được phép cư trú trong đó một thời gian. \n\n Nhiều cố vấn thân cận của [fra_ruler.GetHerHis] đã thúc giục [fra_ruler.GetShortNameWithNoTooltip] gửi lời mời đến nhiều gia đình có ảnh hưởng vẫn còn bám rễ vào lối sống phong kiến cũ để [ROOT.GetCountry.GetGovernment.GetCourtTitle] họ đến cư trú tại Versailles. Việc ve vãn những gia đình lâu đời này sẽ cho phép quyền lực tập trung hơn nữa xung quanh [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]."
- flavor_fra.421.a: "Hãy gửi lời mời đến các gia đình danh giá ở Versailles."
- flavor_fra.421.b: "Cung điện được xây dựng để phục vụ niềm vui của gia đình, chúng ta hãy giữ nguyên như vậy."
- flavor_fra.421.b.entry: "Cung điện được xây dựng để phục vụ nhu cầu giải trí của hoàng gia, chúng ta hãy giữ nguyên như vậy."
- this_may_lead_to_permanent_weakening_of_the_nobility: "Việc cho phép các thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cư trú tại Versailles có thể khiến ảnh hưởng của họ bị suy yếu vĩnh viễn."
-
- flavor_fra.422.title: "Sự quyến rũ của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]"
- flavor_fra.422.entry: "$flavor_fra.422.title$"
- flavor_fra.422.desc: "Những nỗ lực nhằm đảm bảo lòng trung thành và ảnh hưởng chính trị của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] bằng cách cho phép họ cư trú tại Versailles đã chứng tỏ khá hiệu quả, với nhiều thành viên từ các gia đình chính trị khác nhau ngày càng chọn cư trú trong cung điện thay vì sống tại điền trang riêng của họ. Bất cứ khi nào các buổi dạ hội [ROOT.GetCountry.GetGovernment.GetAdjective] được tổ chức tại Versailles, những thành viên này dường như bị mê hoặc bởi sự xa hoa của cung điện, và nhanh chóng duy trì mối quan hệ mật thiết với [fra_ruler.GetName] để giữ được sự ưu ái của [fra_ruler.GetHisHer]. \n\nTừng là cái gai trong mắt [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetRulerTitle], Versailles đã dẫn đến sự cám dỗ gần như hoàn toàn đối với quyền lực mà nhiều người thuộc [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nắm giữ. Tuy nhiên, giờ đây [fra_ruler.GetShortNameWithNoTooltip] dường như đã thực sự nổi lên như một [ROOT.GetCountry.GetGovernment.GetRulerTitle] bất bình đẳng, không thể thách thức."
- flavor_fra.422.a: "Sự uy nghiêm của Versailles đã mãi mãi làm lu mờ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
- flavor_fra.422.a.entry: "Sự uy nghiêm của Versailles đã mãi mãi làm lu mờ $nobles_estate$."
- flavor_fra.422.b: "Sức mạnh lịch sử của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] vẫn cần được tôn trọng."
- flavor_fra.422.b.entry: "Sức mạnh lịch sử của $nobles_estate$ vẫn cần được tôn trọng."
 
  flavor_fra.423.title: "Thu hồi [ShowPolicyNameWithNoTooltip('edict_of_nantes')]"
  flavor_fra.423.entry: "Hủy bỏ Nantes"
@@ -1321,7 +1252,7 @@
 
  flavor_fra.428.title: "[ROOT.GetCountry.GetGovernment.GetAdjective|U] Học viện Khiêu vũ"
  flavor_fra.428.entry: "$flavor_fra.428.title$"
- flavor_fra.428.desc: "Một trong những sắc lệnh đầu tiên do [fra_ruler.GetName] ban hành là việc thành lập Học viện Khiêu vũ #italic [ROOT.GetCountry.GetGovernment.GetAdjective|U] #!, học viện đầu tiên thuộc loại này ở [ShowContinentName('europe')]. Từ thời trẻ, [fra_ruler.GetShortNameWithNoTooltip] đã gắn bó mật thiết với nghệ thuật này và coi [fra_ruler.GetHisHer] chuyên môn cá nhân của mình trong lĩnh vực này như một minh chứng cho [fra_ruler.GetHisHer] sức mạnh cá nhân. \n\n Một buổi biểu diễn ba lê riêng tư gần đây đã được tổ chức tại [ShowLocationName('paris')] với [fra_ruler.GetShortNameWithNoTooltip] thu hút sự chú ý của nhiều người thuộc tầng lớp thượng lưu, khi [fra_ruler.GetShortNameWithNoTooltip] cùng với một số thành viên ưu tú của học viện biểu diễn một vở ba lê, trong đó [ROOT.GetCountry.GetGovernment.GetRulerTitle] đóng vai Apollo, Vua Mặt Trời.[fra_ruler.GetHeShe]"
+ flavor_fra.428.desc: "Một trong những sắc lệnh đầu tiên do [fra_ruler.GetName] ban hành là việc thành lập Học viện Khiêu vũ #italic [ROOT.GetCountry.GetGovernment.GetAdjective|U] #!, học viện đầu tiên thuộc loại này ở [ShowContinentName('europe')]. Từ thời trẻ, [fra_ruler.GetShortNameWithNoTooltip] đã gắn bó mật thiết với nghệ thuật này và coi [fra_ruler.GetHisHer] chuyên môn cá nhân của mình trong lĩnh vực này như một minh chứng cho [fra_ruler.GetHisHer] sức mạnh cá nhân. \n\n Một buổi biểu diễn ba lê riêng tư gần đây đã được tổ chức tại [ShowLocationName('paris')] với [fra_ruler.GetShortNameWithNoTooltip] thu hút sự chú ý của nhiều người thuộc tầng lớp thượng lưu, khi [fra_ruler.GetShortNameWithNoTooltip] cùng với một số thành viên ưu tú của học viện biểu diễn một vở ba lê, trong đó [ROOT.GetCountry.GetGovernment.GetRulerTitle] đóng vai Apollo, Vua Mặt Trời."
  flavor_fra.428.a: "[fra_ruler.GetShortNameWithNoTooltip] có gu thẩm mỹ tinh tế về nghệ thuật!"
  flavor_fra.428.a.entry: "Vị vua này có gu thẩm mỹ tinh tế đối với nghệ thuật!"
  flavor_fra.428.b: "Những loại hình nghệ thuật như vậy chắc chắn sẽ biến mất theo thời gian."
@@ -1399,8 +1330,8 @@
  flavor_fra.501.entry: "Di sản của chế độ chuyên chế ở Pháp"
  flavor_fra.501.desc: "Mặc dù triều đại của [fra_ruler.GetName] đã kéo dài khá lâu, nhưng bóng dáng của người tiền nhiệm [fra_ruler.GetHisHer] là [previous_ruler.GetName] vẫn còn bao trùm lên [fra_ruler.GetHimHer]. Di sản lâu dài của những nỗ lực [previous_ruler.GetShortNameWithNoTooltip] nhằm thách thức quyền lực lâu đời của [ROOT.GetCountry.GetName] để củng cố quyền lực cho [previous_ruler.GetHerselfHimself] đã dẫn đến một khoảng trống quyền lực đáng kể sau khi [previous_ruler.GetHisHer] qua đời. Với triều đại của [fra_ruler.GetShortNameWithNoTooltip] hiện đã được củng cố phần lớn, một số cố vấn còn lại của [previous_ruler.GetShortNameWithNoTooltip] đang đề xuất [fra_ruler.GetShortNameWithNoTooltip] nên tiếp tục con đường của [previous_ruler.GetHisHer] để củng cố quyền lực hơn nữa cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. Tuy nhiên, nhiều vị bộ trưởng mới nổi lên trong triều đại của [fra_ruler.GetShortNameWithNoTooltip] đã kêu gọi thận trọng, cho rằng nên duy trì hiện trạng mới để ngăn chặn một thách thức đáng kể đối với sự cai trị của [fra_ruler.GetHisHer]."
  flavor_fra.501.a: "Cần duy trì hiện trạng mới."
- flavor_fra.501.b: "Hãy trả lại một phần quyền lực cho các điền trang."
- flavor_fra.501.c: "Củng cố các lý tưởng tuyệt đối của [previous_ruler.GetShortNameWithNoTooltip]."
+ flavor_fra.501.b: "Hãy trả lại một phần quyền lực cho các điền trang." 
+ flavor_fra.501.c: "Củng cố các lý tưởng tuyệt đối của [previous_ruler.GetShortNameWithNoTooltip]." 
  flavor_fra.501.c.entry: "Củng cố lý tưởng chuyên chế của người cai trị."
 
  flavor_fra.502.title: "Một chuyến thăm từ [GetCountry('RUS').GetAdjectiveWithNoTooltip] [GetCountry('RUS').GetGovernment.GetRulerTitle]"
@@ -1408,7 +1339,7 @@
  flavor_fra.502.desc: "[ROOT.GetCountry.GetGovernment.GetCourtTitle] của [ROOT.GetCountry.GetName] đang chuẩn bị một buổi lễ [ROOT.GetCountry.GetGovernment.GetAdjective] cho [GetCountry('RUS').GetAdjective] [rus_ruler.GetName] đến thăm, người hiện đang thực hiện một chuyến tham quan khắp [ShowContinentName('europe')]. Nhằm thể hiện vẻ đẹp của vùng đất [ROOT.GetCountry.GetNameWithNoTooltip], [fra_ruler.GetName] đã chuẩn bị một bộ sưu tập bản đồ được thực hiện cẩn thận để thu hút sự quan tâm của [GetCountry('RUS').GetAdjectiveWithNoTooltip] [GetCountry('RUS').GetGovernment.GetRulerTitle], người có niềm đam mê với bản đồ học. Cũng thông qua chuyến thăm này, [fra_ruler.GetShortNameWithNoTooltip] và một số cố vấn hy vọng sẽ lấy lòng và mở ra cánh cửa cho mối quan hệ gần gũi hơn với [GetCountry('RUS').GetName]."
  flavor_fra.502.a: "Hãy tổ chức một bữa tiệc thịnh soạn cho [GetCountry('RUS').GetGovernment.GetRulerTitle]!"
  flavor_fra.502.a.entry: "Hãy tổ chức một bữa tiệc thịnh soạn dành tặng anh ấy!"
- flavor_fra.502.b: "Hãy tìm cách duy trì mối quan hệ tốt đẹp với [GetCountry('RUS').GetNameWithNoTooltip] nhưng vẫn phải thận trọng."
+ flavor_fra.502.b: "Hãy tìm cách duy trì mối quan hệ tốt đẹp với [GetCountry('RUS').GetNameWithNoTooltip] nhưng vẫn phải thận trọng." 
  flavor_fra.502.b.entry: "Hãy tìm cách duy trì mối quan hệ tốt đẹp với $RUS$ nhưng vẫn phải thận trọng."
  flavor_fra.502.c: "Chuẩn bị [GetCountry('RUS').GetAdjectiveWithNoTooltip] [GetCountry('RUS').GetGovernment.GetRulerTitle] một lời nhắn chia tay 'được viết tốt'."
  flavor_fra.502.c.entry: "Hãy chuẩn bị cho người cai trị $RUS_ADJ$ một bức thư chia tay 'Viết hay'."
@@ -1425,14 +1356,14 @@
  flavor_fra.504.desc: "Xuất thân từ một gia đình có truyền thống khảo sát, [target_artist.GetName] đã thu hút sự chú ý của cả [ROOT.GetCountry.GetGovernment.GetCourtTitle] và [fra_ruler.GetName] với hy vọng được ủy thác thực hiện một bản đồ địa hình quy mô lớn cho toàn bộ [ROOT.GetCountry.GetName]. Trong khi [target_artist.GetShortNameWithNoTooltip] đã xây dựng được danh tiếng cá nhân đáng kể với các tác phẩm hiện có, tên gia đình ông cũng gắn liền với lịch sử các công trình địa hình trước đây. Nếu được ủy thác ghi chép địa hình của [ROOT.GetCountry.GetNameWithNoTooltip], điều đó chắc chắn sẽ là một tài sản quý giá, góp phần củng cố uy tín của [ROOT.GetCountry.GetNameWithNoTooltip] trên trường quốc tế, đồng thời tạo ra một bản đồ chi tiết hơn để xác định rõ hơn các vị trí chiến lược quan trọng trên khắp đất nước."
  flavor_fra.504.a: "Ủy ban [target_artist.GetShortNameWithNoTooltip] tạo ra bản đồ lớn!"
  flavor_fra.504.a.entry: "Hãy giao nhiệm vụ cho anh ấy tạo ra tấm bản đồ vĩ đại!"
- flavor_fra.504.b: "Việc chi trả một khoản phí như vậy chắc chắn sẽ là quá lớn."
+ flavor_fra.504.b: "Việc chi trả một khoản phí như vậy chắc chắn sẽ là quá lớn." 
 
  flavor_fra.505.title: "Mở rộng Collège de [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_fra.505.entry: "$flavor_fra.505.title$"
  flavor_fra.505.desc: "Với niềm đam mê khoa học suốt cuộc đời, [fra_ruler.GetHisHer] [fra_ruler.GetName] đã yêu cầu [ROOT.GetCountry.GetGovernment.GetCourtTitle] tài trợ cho việc thành lập các khoa mới tại #italic Collège de [ROOT.GetCountry.GetNameWithNoTooltip]#!. Mặc dù trường đại học này vẫn luôn là một trong những trường đại học danh tiếng nhất không chỉ trong suốt [ROOT.GetCountry.GetName] mà còn [ShowContinentName('europe')], nhưng gần đây trường đã rơi vào tình trạng trì trệ về tài chính. \n\n Nhằm mục đích phục hồi trường đại học, sự tài trợ của [fra_ruler.GetNameWithNoTooltip] sẽ dẫn đến mối quan hệ gần gũi hơn giữa trường và nhà nước."
  flavor_fra.505.a: "Hãy tài trợ cho Collège de [ROOT.GetCountry.GetNameWithNoTooltip]!"
  flavor_fra.505.a.entry: "Hãy tài trợ cho Collège de $FRA$!"
- flavor_fra.505.b: "Chuyển số tiền đề xuất sang kho bạc [ROOT.GetCountry.GetGovernment.GetAdjective|U]."
+ flavor_fra.505.b: "Chuyển số tiền đề xuất sang kho bạc [ROOT.GetCountry.GetGovernment.GetAdjective|U]." 
  flavor_fra.505.b.entry: "Chuyển số tiền đề xuất sang ngân khố hoàng gia."
  college_may_request_more_funds: "Khoa Vật lý sẽ được thành lập, cấp thêm tiền thưởng cho nghiên cứu. Trường Cao đẳng [ROOT.GetCountry.GetNameWithNoTooltip] có thể yêu cầu thêm kinh phí trong tương lai."
 
@@ -1441,14 +1372,14 @@
  flavor_fra.506.desc: "Sau sự tài trợ của [fra_ruler.GetName], Collège de [ROOT.GetCountry.GetNameWithNoTooltip] đã mở rộng đáng kể, thành lập một số khoa giáo dục mới. Tuy nhiên, các lãnh đạo của trường hiện đang yêu cầu [fra_ruler.GetShortNameWithNoTooltip] cung cấp thêm một đợt tài trợ nữa. Trong số các đề xuất, một khoa về cơ học cổ điển sẽ được thành lập trong trường, một lĩnh vực khoa học mà [fra_ruler.GetShortNameWithNoTooltip] đặc biệt yêu thích."
  flavor_fra.506.a: "Cung cấp thêm tài trợ cho Collège de [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_fra.506.a.entry: "Cung cấp thêm tài trợ cho Collège de $FRA$."
- flavor_fra.506.b: "Chúng tôi đã cung cấp tất cả những gì có thể."
-
+ flavor_fra.506.b: "Chúng tôi đã cung cấp tất cả những gì có thể." 
+ 
  flavor_fra.507.title: "Sự kích thích của [target_artist.GetNameWithNoTooltip]"
  flavor_fra.507.entry: "Sự kích thích của John Law"
  flavor_fra.507.desc: "Nhận thấy tình hình tài chính nhà nước đang trong tình trạng bấp bênh, một số thành viên của [ROOT.GetCountry.GetGovernment.GetCabinetTitle] đã gửi yêu cầu đến một số nhà kinh tế nổi tiếng trên khắp [ShowContinentName('europe')] với hy vọng giải quyết cuộc khủng hoảng tài chính sắp xảy ra. Trong số các nhà kinh tế này, [target_artist.GetName] nổi lên là người được ưa chuộng nhất trên khắp [ROOT.GetCountry.GetGovernment.GetCabinetTitle].\n\nVới mong muốn định nghĩa lại khái niệm tiền tệ của nhà nước, các chính sách của [target_artist.GetLastNameWithNoTooltip] có tiềm năng định hình lại tình hình tài chính của [ROOT.GetCountry.GetName] theo hướng tốt hơn, mặc dù những chính sách cấp tiến như vậy cũng có thể gây bất lợi về lâu dài."
  flavor_fra.507.a: "Hãy để [target_artist.GetLastNameWithNoTooltip] nắm quyền điều khiển!"
  flavor_fra.507.a.entry: "Hãy để anh ấy nắm quyền điều hành!"
- flavor_fra.507.b: "Những ý tưởng của ông ta chỉ mang lại thêm nhiều tai họa!"
+ flavor_fra.507.b: "Những ý tưởng của ông ta chỉ mang lại thêm nhiều tai họa!" 
  john_law_dhe_events: "Cho phép [target_artist.GetNameWithNoTooltip] liên quan đến [dynamic_historical_events|e]."
  john_law_joins_france_and_bank: "[target_artist.GetNameWithNoTooltip] sẽ bắt đầu định hình lại tình hình tài chính của [ROOT.GetCountry.GetNameWithNoTooltip] với tư cách là Tổng Kiểm toán Tài chính."
 
@@ -1456,7 +1387,7 @@
  flavor_fra.508.entry: "$flavor_fra.508.title$"
  flavor_fra.508.desc: "Nhằm mục đích cải tổ nền tài chính của nhà nước, [target_artist.GetName] đã thành lập #italic Ngân hàng Tổng hợp#!, một ngân hàng tư nhân mới được tài trợ bởi chính [target_artist.GetLastNameWithNoTooltip] và [fra_ruler.GetName]. Tuy nhiên, so với các ngân hàng khác, Ngân hàng Tổng hợp sẽ phát hành #italic tiền giấy#! để giao dịch thay vì hàng thế kỷ tiền xu kim loại.\n\nMặc dù có một số hoài nghi từ những người trong [ROOT.GetCountry.GetGovernment.GetCourtTitle], Ngân hàng Tổng hợp cho đến nay đã chứng tỏ khá thành công trong việc thu hút các nhà đầu tư, những người theo chính sách của [target_artist.GetLastNameWithNoTooltip], đã có thể đổi vàng lấy loại tiền mới. Mặc dù điều này đã giúp giải quyết những khó khăn kinh tế của [ROOT.GetCountry.GetName] hiện tại, một số cố vấn đang yêu cầu [ROOT.GetCountry.GetGovernment.GetRulerTitle] thận trọng hơn với ngân hàng này."
  flavor_fra.508.a: "Giành lại phần thưởng của Banque Générale."
- flavor_fra.508.b: "Hãy chú ý đến lời cảnh báo của các cố vấn và tránh đặt cọc quá mức vào Ngân hàng của [target_artist.GetLastNameWithNoTooltip]."
+ flavor_fra.508.b: "Hãy chú ý đến lời cảnh báo của các cố vấn và tránh đặt cọc quá mức vào Ngân hàng của [target_artist.GetLastNameWithNoTooltip]." 
  flavor_fra.508.b.entry: "Hãy lưu tâm đến lời khuyên của các cố vấn và tránh đặt cược quá mức vào ngân hàng của họ."
  john_law_bank_risk: "Đầu tư quá mức vào ngân hàng làm tăng nguy cơ ngân hàng có thể phá sản. Nếu điều này xảy ra, nó sẽ làm tê liệt quá trình phục hồi tài chính của [ROOT.GetCountry.GetNameWithNoTooltip]."
  john_law_bank_more_direct: "Việc giảm bớt sự phụ thuộc quá mức vào ngân hàng sẽ giúp giảm thiểu thiệt hại nếu ngân hàng sụp đổ."
@@ -1481,7 +1412,7 @@
  flavor_fra.511.desc: "Trong khi những dấu hiệu của một nền kinh tế mạnh mẽ đang xuất hiện với các chính sách của [target_artist.GetName], vài tuần gần đây đối với [ROOT.GetCountry.GetName] đã chứng kiến nền kinh tế rơi vào tình trạng hỗn loạn hoàn toàn với sự sụp đổ đột ngột của Ngân hàng Trung ương. Mặc dù những năm gần đây ngân hàng đã phát triển mạnh mẽ, với các khoản đầu tư vào thuộc địa và việc giới thiệu tiền giấy, nhưng thời kỳ thịnh vượng này không kéo dài, vì sự gia tăng đột ngột nhu cầu về giấy đã khiến việc mua hàng hóa này của chính phủ trở nên tốn kém. Với việc tiền giấy khiến việc duy trì tiền tệ ngày càng khó khăn hơn trong giao dịch, giá trị cổ phần trong ngân hàng đã giảm đều đặn, dẫn đến việc nó tự sụp đổ. Sự sụp đổ này đã gây ra những ảnh hưởng lan rộng khắp các thuộc địa, nơi nhiều công ty thương mại mới phụ thuộc rất nhiều vào các nhà đầu tư có liên hệ với ngân hàng. \n\n Nhiều bộ trưởng của [ROOT.GetCountry.GetNameWithNoTooltip] hiện đang cố gắng ổn định tình hình, mặc dù [target_artist.GetNameWithNoTooltip], kiến trúc sư của những chính sách này, lại không thấy đâu."
  flavor_fra.511.a: "Chính sách của [target_artist.GetLastNameWithNoTooltip] là một thảm họa hoàn toàn!"
  flavor_fra.511.a.entry: "Các chính sách của ông ta hoàn toàn là một thảm họa!"
- flavor_fra.511.b: "Sự thận trọng của chúng tôi đối với các chính sách của [target_artist.GetLastNameWithNoTooltip] sẽ giúp ổn định tình hình."
+ flavor_fra.511.b: "Sự thận trọng của chúng tôi đối với các chính sách của [target_artist.GetLastNameWithNoTooltip] sẽ giúp ổn định tình hình." 
  flavor_fra.511.b.entry: "Việc chúng ta thận trọng với các chính sách của ông ấy sẽ giúp ổn định tình hình."
 
  flavor_fra.512.title: "Hậu quả của [target_character.GetNameWithNoTooltip]"
@@ -1501,29 +1432,29 @@
  flavor_fra.521.entry: "$flavor_fra.521.title$"
  flavor_fra.521.desc: "Kể từ khi cho phép tranh luận về việc thiết lập sắc lệnh Unigenitus của Giáo hoàng như luật pháp của [ROOT.GetCountry.GetName], nhiều cố vấn chống phái Jansenist trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã công khai lên án thực tiễn này. Điều này đã dẫn đến làn sóng phản đối mạnh mẽ từ những người theo phái Jansenist, nhiều người trong số họ có ảnh hưởng lớn đến [ROOT.GetCountry.GetGovernment.GetParliament.GetName]. Với việc [pap_ruler.GetName] theo dõi sát sao tình hình ở [ROOT.GetCountry.GetNameWithNoTooltip], việc trấn áp những người ủng hộ Unigenitus có thể sẽ khiến Giáo hoàng nổi giận. Tuy nhiên, việc không hành động để hạn chế những cố vấn gây kích động này cũng sẽ dẫn đến một số bất mãn trong số những người trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] là những người kiên định ủng hộ học thuyết Jansenism."
  flavor_fra.521.a: "Hãy đứng về phía những người ủng hộ thuyết Unigenitus."
- flavor_fra.521.b: "Hãy khinh miệt những người ủng hộ thuyết Unigenitus để xoa dịu những người theo phái Jansenist."
+ flavor_fra.521.b: "Hãy khinh miệt những người ủng hộ thuyết Unigenitus để xoa dịu những người theo phái Jansenist." 
 
  flavor_fra.522.title: "Thuế Cinquantième"
  flavor_fra.522.entry: "$flavor_fra.522.title$"
- flavor_fra.522.desc: "Nhằm thực hiện thêm các biện pháp chống lại những người theo phái Jansen, những người ủng hộ Unigenitus đã soạn thảo kế hoạch đánh thuế nếu Unigenitus trở thành luật cuối cùng của [ROOT.GetCountry.GetName]. Theo thuế Cinquantième này #italic, bất kỳ ai bị phát hiện đọc #italic Nouvelles Ecclésiastiques #! (Văn bản của phái Jansen) sẽ bị buộc phải trả một khoản thuế lớn cho nhà nước. Hơn nữa, bất kỳ nhân vật tôn giáo nào trước đây được miễn nhưng có liên hệ với phái Jansen cũng sẽ bị buộc phải đóng thuế. \n\n Một loại thuế như vậy có thể sẽ bị coi là cực kỳ bất lợi nếu sắc lệnh Unigenitus được thông qua, vì những người theo phái Jansen sẽ vẫn rất khinh miệt [ROOT.GetCountry.GetFlavorRank].#!"
+ flavor_fra.522.desc: "Muốn ra tay mạnh hơn với các tín đồ Jansen, những người ủng hộ Unigenitus đã soạn kế hoạch đánh một loại thuế nếu sắc chỉ Unigenitus trở thành luật của [ROOT.GetCountry.GetName]. Theo #italic thuế Cinquantième#! này, bất cứ ai bị phát hiện đọc #italic Nouvelles Ecclésiastiques#! (ấn phẩm của phái Jansen) sẽ phải nộp cho nhà nước một khoản thuế lớn. Ngoài ra, những chức sắc tôn giáo trước đây được miễn nhưng có liên hệ với phái Jansen cũng phải chịu thuế.\n\nLoại thuế này hẳn sẽ bị xem là cực kỳ tai hại nếu sắc chỉ Unigenitus thành luật, vì các tín đồ Jansen sẽ ôm mối oán hận sâu sắc với [ROOT.GetCountry.GetFlavorRank]."
  flavor_fra.522.a: "Đồng ý thiết lập mức thuế với Unigenitus."
- flavor_fra.522.b: "Công khai phản đối thuế này."
+ flavor_fra.522.b: "Công khai phản đối thuế này." 
  cheapter_to_enact_unigenitus: "Nếu luật Unigenitus được thông qua, thuế Cinquantième sẽ được phản ánh trong đó."
  period_of_stability_when_declining_unigenitus: "Việc không ban hành sắc lệnh Unigenitus sẽ dẫn đến sự ổn định gia tăng đáng kể."
-
+ 
  flavor_fra.523.title: "Sự bất đồng giữa những người ủng hộ Gallican"
  flavor_fra.523.entry: "$flavor_fra.523.title$"
  flavor_fra.523.desc: "Là những người ủng hộ mạnh mẽ một Giáo hội độc lập [ROOT.GetCountry.GetAdjective] [ShowReligionAdjective('catholic')], phần lớn độc lập khỏi [ShowGovernmentReformName('papacy_reform')], nhiều tiếng nói mạnh mẽ của người Gallican trong chính phủ đã lên án việc ủng hộ Unigenitus đồng thời cũng bày tỏ sự ủng hộ đối với nhiều tín đồ Jansenist. Nhận thấy việc thực thi Unigenitus là một phương tiện để củng cố ảnh hưởng của Giáo hoàng đối với [ROOT.GetCountry.GetFlavorRank], nhiều thành viên Gallican của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã báo hiệu rằng họ sẽ phản đối mạnh mẽ [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] trong các nỗ lực tương lai nếu Unigenitus cuối cùng trở thành luật của [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_fra.523.a: "Chúng ta phải cảnh giác với người Gallican."
- flavor_fra.523.b: "Tạm thời hãy xoa dịu họ, để ngỏ khả năng thành công của con bò tót Unigenitus."
+ flavor_fra.523.b: "Tạm thời hãy xoa dịu họ, để ngỏ khả năng thành công của con bò tót Unigenitus." 
  gallicans_in_clergy_will_oppose_crown: "Giáo phái Gallican của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] sẽ trở nên đối lập với [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')], nhưng ảnh hưởng của họ sẽ bị suy giảm."
  avoids_gallican_ire_unless_unigenitus_implemented: "Người Gallican sẽ không phản đối [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('crown_estate')], tuy nhiên, nếu Unigenitus được ban hành thành luật, nó sẽ gây ra sự phẫn nộ của những người theo Gallican."
-
+ 
  flavor_fra.524.title: "Sắc lệnh Unigenitus"
  flavor_fra.524.entry: "$flavor_fra.524.title$"
  flavor_fra.524.desc: "Sau khi gặp phải nhiều trở ngại và sự phản đối từ những người theo phái Jansenist trong Quốc hội, những người ủng hộ sắc lệnh Unigenitus đã soạn thảo một sắc lệnh để [fra_ruler.GetName] ban hành. Phản ánh các chính sách do [pap_ruler.GetName] đề xuất, sắc lệnh này không chỉ cấm thực hành phái Jansenist trên toàn [ROOT.GetCountry.GetName], mà còn có hành động đối với những người theo phái này, đe dọa hành động cũng như thiết lập thuế đối với tài sản liên quan đến học thuyết này.\n\n Nếu [fra_ruler.GetShortNameWithNoTooltip] ký sắc lệnh, điều đó chắc chắn sẽ gây bất bình trong số những người theo phái Jansenist còn lại ở [ROOT.GetCountry.GetNameWithNoTooltip], nhưng nó sẽ là một phương tiện khác để củng cố thêm quyền lực của [fra_ruler.GetShortNameWithNoTooltip]."
  flavor_fra.524.a: "Hãy ban hành Sắc lệnh Unigenitus!"
- flavor_fra.524.b: "Hãy bác bỏ sắc lệnh, chúng ta không được phép gây ra xung đột và làm mất ổn định [ROOT.GetCountry.GetNameWithNoTooltip]!"
+ flavor_fra.524.b: "Hãy bác bỏ sắc lệnh, chúng ta không được phép gây ra xung đột và làm mất ổn định [ROOT.GetCountry.GetNameWithNoTooltip]!" 
  flavor_fra.524.b.entry: "Hãy bác bỏ sắc lệnh đó, chúng ta không được phép gây thêm xung đột và làm mất ổn định tình hình!"
 
  flavor_fra.530.title: "Việc cắt giảm [ROOT.GetCountry.GetAdjectiveWithNoTooltip] Hải quân"
@@ -1531,21 +1462,22 @@
  flavor_fra.530.desc: "Trong khi [ROOT.GetCountry.GetName] duy trì một lực lượng hải quân hùng mạnh để cạnh tranh với các cường quốc hải quân đối thủ, thì trong những thập kỷ gần đây, nó đã trở thành điểm yếu của quân đội chúng ta. Nhận thấy hải quân là điểm yếu của [ROOT.GetCountry.GetNameWithNoTooltip], với ít khả năng cải thiện, [target_character.GetName] đã đề xuất cắt giảm chi tiêu cho Hải quân trong tương lai để phân bổ lại kinh phí cho một dự án thương mại, thậm chí còn gợi ý rằng các dự án hiện tại liên quan đến các vấn đề hải quân có thể được phân bổ lại để tập trung vào thương mại hàng hải.\n\nMặc dù những bình luận của [target_character.GetLastNameWithNoTooltip] chắc chắn đã vấp phải sự phản đối, nhưng việc phân bổ lại kinh phí từ hải quân cũng có thể cho phép [ROOT.GetCountry.GetNameWithNoTooltip] tập trung hơn vào lực lượng lục quân của mình."
  flavor_fra.530.a: "[target_character.GetLastNameWithNoTooltip] nói đúng, hãy cắt giảm quy mô hải quân!"
  flavor_fra.530.a.entry: "Nhân vật đó nói đúng, hãy giảm quy mô hải quân đi!"
- flavor_fra.530.b: "Hãy bác bỏ ý tưởng của [target_character.GetLastNameWithNoTooltip], thay vào đó chúng ta nên tìm cách mở rộng hải quân!"
+ flavor_fra.530.b: "Hãy bác bỏ ý tưởng của [target_character.GetLastNameWithNoTooltip], thay vào đó chúng ta nên tìm cách mở rộng hải quân!" 
  flavor_fra.530.b.entry: "Hãy bác bỏ ý tưởng của ông ta, thay vào đó chúng ta nên tìm cách mở rộng hải quân!"
 
  flavor_fra.531.title: "[philip_orry.GetNameWithNoTooltip] Cân bằng ngân sách"
  flavor_fra.531.entry: "Cân bằng ngân sách của Philibert Orry"
- flavor_fra.531.desc: "Sau những khó khăn kinh tế do chính sách của [john_law.GetName] gây ra, và nạn tham nhũng kéo dài của người kế nhiệm ông tại Bộ Tài chính, [philip_orry.GetName] phải gánh vác nhiệm vụ nặng nề là ổn định nền kinh tế. Mặc dù vậy, người kế nhiệm do [target_character.GetName] lựa chọn cho Bộ Tài chính đã chứng tỏ khá năng lực, khi đã cân bằng ngân sách cho [ROOT.GetCountry.GetName] lần đầu tiên sau nhiều năm. Trong khi các cải cách của [philip_orry.GetLastNameWithNoTooltip] cũng đã giúp luật thuế của [ROOT.GetCountry.GetNameWithNoTooltip] trở nên công bằng hơn, thì cái giá phải trả lại là thuế Dixieme #italic lại phải được áp dụng, gây ra một số cuộc bạo loạn trên đường phố của [ShowLocationName('paris')]. \n\n Để dập tắt tình trạng bất ổn, một số cố vấn đã đề xuất sửa đổi mức thuế hiện hành thành một mức thấp hơn, mặc dù việc làm như vậy có khả năng ảnh hưởng đến triển vọng kinh tế trong những năm tiếp theo, đặc biệt là khi các cải cách của [philip_orry.GetLastNameWithNoTooltip] phụ thuộc rất nhiều vào thuế Dixieme hiện hành.#!"
- flavor_fra.531.a: "Việc trấn áp bạo loạn ở miền Nam là cần thiết, những cuộc bạo loạn này sẽ lắng xuống.[philip_orry.GetLastNameWithNoTooltip]"
- flavor_fra.531.b: "Việc điều chỉnh thuế không thể khiến các cuộc bạo loạn leo thang."
+ flavor_fra.531.desc: "Sau những khó khăn kinh tế do chính sách của [john_law.GetName] gây ra và nạn tham nhũng kéo dài dưới người kế nhiệm ông ở chức Tổng quản Tài chính, [philip_orry.GetName] phải gánh nhiệm vụ nặng nề là ổn định nền kinh tế. Dẫu vậy, người kế nhiệm do đích thân [target_character.GetName] chọn cho chức Tổng quản Tài chính đã tỏ ra khá tài giỏi, lần đầu tiên sau nhiều năm cân bằng được ngân sách cho [ROOT.GetCountry.GetName]. Các cải cách của [philip_orry.GetLastNameWithNoTooltip] cũng khiến luật thuế của [ROOT.GetCountry.GetNameWithNoTooltip] công bằng hơn, nhưng cái giá là phải đánh lại #italic thuế Dixieme#!, gây ra vài cuộc bạo loạn trên đường phố [ShowLocationName('paris')].\n\nĐể dẹp yên bất ổn, một số cố vấn đề nghị giảm mức thuế hiện hành, dù làm vậy có thể ảnh hưởng đến triển vọng kinh tế những năm tới, nhất là khi các cải cách của [philip_orry.GetLastNameWithNoTooltip] phụ thuộc nhiều vào thuế Dixieme hiện nay."
+ flavor_fra.531.a: "Việc trấn áp bạo loạn ở miền Nam là cần thiết, những cuộc bạo loạn này sẽ lắng xuống."
+ flavor_fra.531.a.entry: "$orry$ levying of the Dixieme is needed, these riots will fade."
+ flavor_fra.531.b: "Việc điều chỉnh thuế không thể khiến các cuộc bạo loạn leo thang." 
 
  flavor_fra.532.title: "Mạng lưới đường bộ quốc gia của [target_character.GetLastNameWithNoTooltip]"
  flavor_fra.532.entry: "Mạng lưới đường bộ quốc gia"
  flavor_fra.532.desc: "Nhằm mục đích nâng cấp cơ sở hạ tầng bằng nguồn thặng dư mới của nhà nước, [target_character.GetName] đã đưa ra một dự án đầy tham vọng nhằm hiện đại hóa và cải thiện đường sá của [ROOT.GetCountry.GetName] cùng với các biện pháp để thiết lập một mạng lưới đường bộ quốc gia. Tuy nhiên, để đạt được đề xuất đầy tham vọng này, [target_character.GetLastNameWithNoTooltip] đã thỉnh cầu sử dụng lao động cưỡng bức, hy vọng sẽ sử dụng nông dân của [ROOT.GetCountry.GetNameWithNoTooltip] để thực hiện việc xây dựng đường sá một cách kịp thời. Xét đến những khó khăn mà nhiều thành viên của tầng lớp thứ ba đã phải chịu đựng trong những thập kỷ gần đây, việc cưỡng bức họ tham gia vào một dự án như vậy chắc chắn sẽ làm xấu đi mối quan hệ giữa nhà nước và [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Tuy nhiên, một số người trong hội đồng lại thấy đề xuất của [target_character.GetLastNameWithNoTooltip] đầy hứa hẹn và việc sử dụng lao động cưỡng bức này sẽ giúp đạt được mục tiêu của dự án."
  flavor_fra.532.a: "Đồng ý với đề xuất của [target_character.GetLastNameWithNoTooltip] về mạng lưới đường bộ."
  flavor_fra.532.a.entry: "Tôi đồng ý với đề xuất của ông ấy về mạng lưới đường bộ."
- flavor_fra.532.b: "Dự án này là một gánh nặng quá lớn để giao phó cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]."
+ flavor_fra.532.b: "Dự án này là một gánh nặng quá lớn để giao phó cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]." 
  flavor_fra.532.b.entry: "Dự án này là một gánh nặng quá lớn để giao phó cho $peasants_estate$."
  if_fleury_dies_road_network_change: "Trong trường hợp [target_character.GetLastNameWithNoTooltip] chết, [ShowModifier('fra_fleury_national_road_project')] sẽ được thay thế bằng [ShowModifier('fra_fleury_national_road_project_legacy')]."
 
@@ -1554,7 +1486,7 @@
  flavor_fra.533.desc: "Trong suốt nhiệm kỳ của mình, [target_character.GetName] đã nỗ lực rất nhiều để cải thiện thương mại của [ROOT.GetCountry.GetName], và cho đến nay họ đã khá thành công. Từ việc chuyển hướng nguồn vốn từ hải quân quân sự hóa sang tập trung hơn vào thương mại hàng hải, thương mại giữa [ROOT.GetCountry.GetNameWithNoTooltip] và phần còn lại của thế giới đã tăng lên đáng kể. Cùng với việc thành lập dự án đường bộ quốc gia, không chỉ thương mại hàng hải của chúng ta được hưởng lợi mà thương mại liên lục địa với các nước láng giềng cũng được hưởng lợi, với các tuyến đường bộ hiện đại và hiệu quả hơn."
  flavor_fra.533.a: "Thành công về mặt thương mại của [ROOT.GetCountry.GetNameWithNoTooltip] thuộc về [target_character.GetLastNameWithNoTooltip]!"
  flavor_fra.533.a.entry: "Thành công về mặt thương mại của $FRA$ là nhờ anh ấy!"
- flavor_fra.533.b: "[ROOT.GetCountry.GetNameWithNoTooltip] nên chào đón thời kỳ thịnh vượng này."
+ flavor_fra.533.b: "[ROOT.GetCountry.GetNameWithNoTooltip] nên chào đón thời kỳ thịnh vượng này." 
  flavor_fra.533.b.entry: "Chúng ta nên hoan nghênh thời kỳ thịnh vượng này."
 
  flavor_fra.534.title: "Vượt qua [target_character.GetLastNameWithNoTooltip]"
@@ -1571,25 +1503,25 @@
  flavor_fra.540.a: "Ngôi trường này sẽ đào tạo một thế hệ kỹ sư tài năng mới!"
  flavor_fra.540.b: "Thành lập trường học và quảng bá [target_character.GetLastNameWithNoTooltip]!"
  flavor_fra.540.b.entry: "Hãy thành lập trường học và quảng bá cho anh ấy!"
- flavor_fra.540.c: "Ngôi trường này sẽ tốn quá nhiều chi phí."
+ flavor_fra.540.c: "Ngôi trường này sẽ tốn quá nhiều chi phí." 
 
  flavor_fra.541.title: "Trường Quân sự"
  flavor_fra.541.entry: "$flavor_fra.541.title$"
  flavor_fra.541.desc: "Nhằm hiện đại hóa hơn nữa quân đội, [fra_ruler.GetName] đã đệ đơn xin thành lập một học viện mới tại quận École ở [ShowLocationName('paris')]. Với mong muốn áp dụng các yếu tố chiến thuật của [ShowCultureName('prussian')] vào quân đội [ROOT.GetCountry.GetAdjective], học viện được đề xuất sẽ đào tạo một thế hệ binh sĩ mới theo mô hình mới. Thông qua học viện này, [fra_ruler.GetShortNameWithNoTooltip] hy vọng rằng vị thế quân sự của [ROOT.GetCountry.GetNameWithNoTooltip] trên trường [ShowContinentName('europe')] sẽ được cải thiện đáng kể."
  flavor_fra.541.a: "Thành lập Học viện!"
- flavor_fra.541.b: "Mô hình quân đội hiện tại của chúng ta vẫn ổn, chỉ cần tăng gấp đôi nỗ lực bảo trì!"
+ flavor_fra.541.b: "Mô hình quân đội hiện tại của chúng ta vẫn ổn, chỉ cần tăng gấp đôi nỗ lực bảo trì!" 
 
  flavor_fra.542.title: "Nghị viện địa phương phản ứng với [ShowLawNameWithNoTooltip('fra_5_percent_tax')]"
  flavor_fra.542.entry: "Các nghị viện địa phương phản ứng với thuế 5 phần trăm."
  flavor_fra.542.desc: "Sau khi [target_character.GetName] thực hiện [ShowLawName('fra_5_percent_tax')], nhiều nghị viện địa phương đã phản đối thuế mới và từ chối thi hành sắc lệnh ở các tỉnh. Mặc dù [ROOT.GetCountry.GetGovernment.GetParliament.GetName] ban đầu phản đối luật này, nhưng sau khi [ROOT.GetCountry.GetGovernment.GetRulerTitle] can thiệp vào quá trình này, nhiều thành viên đã chấp nhận thuế của [target_character.GetLastNameWithNoTooltip]. \n\nTrong khi [ROOT.GetCountry.GetGovernment.GetRulerTitle] có thể hành động trực tiếp bằng cách đóng cửa các nghị viện địa phương, buộc các quan chức địa phương phải chịu trách nhiệm trực tiếp trước nhà nước, điều này cũng sẽ làm suy yếu đáng kể mối quan hệ với [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')], những người đã lên tiếng chỉ trích luật mới."
  flavor_fra.542.a: "Giải tán quốc hội!"
- flavor_fra.542.b: "Hãy bãi bỏ đạo luật đó."
+ flavor_fra.542.b: "Hãy bãi bỏ đạo luật đó." 
 
  flavor_fra.543.title: "Giải tán dòng Tên"
  flavor_fra.543.entry: "$flavor_fra.543.title$"
  flavor_fra.543.desc: "Mặc dù dòng Tên ở [ROOT.GetCountry.GetName] đã tồn tại vững mạnh trong nhiều thế kỷ, nhưng trong những năm gần đây, họ đã gây ra sự phẫn nộ của [ROOT.GetCountry.GetGovernment.GetParliament.GetName], cũng như sự thất vọng của [fra_ruler.GetName]. Trong khi dòng Tên lãnh đạo một số trường đại học nổi bật và thành công nhất ở [ROOT.GetCountry.GetNameWithNoTooltip], ảnh hưởng đáng kể của họ đã trở thành mối lo ngại ngày càng tăng đối với [fra_ruler.GetShortNameWithNoTooltip], coi họ là mối đe dọa do tính độc lập của họ khỏi quyền lực của [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')]. \n\n Các đồng minh trong Quốc hội Lập hiến đã đưa ra ý tưởng trục xuất dòng Tên vĩnh viễn khỏi [ROOT.GetCountry.GetNameWithNoTooltip], và biện pháp như vậy có thể sẽ được thông qua. Tuy nhiên, biện pháp như vậy cũng sẽ gây ra sự bất bình trong gia đình [ROOT.GetCountry.GetGovernment.GetAdjective], vì một số thành viên, bao gồm cả [scope_heir_fra.GetName], là những người ủng hộ mạnh mẽ dòng tu này."
  flavor_fra.543.a: "Dòng Tên đã trở nên quá có ảnh hưởng, hãy kiềm chế họ lại!"
- flavor_fra.543.b: "Dòng Tên vẫn còn mang lại quá nhiều giá trị cho [ROOT.GetCountry.GetNameWithNoTooltip], ngăn cản biện pháp này!"
+ flavor_fra.543.b: "Dòng Tên vẫn còn mang lại quá nhiều giá trị cho [ROOT.GetCountry.GetNameWithNoTooltip], ngăn cản biện pháp này!" 
  flavor_fra.543.b.entry: "Dòng Tên vẫn còn mang lại quá nhiều giá trị cho chúng ta, hãy ngăn chặn biện pháp này!"
  some_in_royal_household_will_oppose: "Một số thành viên trong gia đình [ROOT.GetCountry.GetGovernment.GetAdjective] sẽ phản đối việc đàn áp Dòng Tên."
 
@@ -1597,7 +1529,7 @@
  flavor_fra.544.entry: "$flavor_fra.544.title$"
  flavor_fra.544.desc: "Một đồng minh trung thành của dòng Tên, [scope_heir_fra.GetName] đã bày tỏ sự thất vọng sâu sắc đối với [fra_ruler.GetName] về việc trục xuất dòng Tên gần đây. Trong khi [scope_heir_fra.GetShortNameWithNoTooltip] tuyên bố [scope_heir_fra.GetHisHer] không đồng ý, [consort_fra.GetName] cũng đang tập hợp sự ủng hộ trên khắp hội đồng với hy vọng lật ngược luật này. Mặc dù vấn đề này sẽ chia rẽ gia đình [ROOT.GetCountry.GetGovernment.GetAdjective] trong tương lai gần, nhưng ảnh hưởng của dòng Tên trong [ROOT.GetCountry.GetNameWithNoTooltip] đã bắt đầu giảm sút, với nhiều tu sĩ dòng Tên đã bỏ trốn."
  flavor_fra.544.a: "Vấn đề này rồi cũng sẽ qua thôi."
- flavor_fra.544.b: "Hãy thỏa hiệp và đồng ý nhường một phần quyền lực cho các tu sĩ Dòng Tên còn lại."
+ flavor_fra.544.b: "Hãy thỏa hiệp và đồng ý nhường một phần quyền lực cho các tu sĩ Dòng Tên còn lại." 
 
  flavor_fra.550.title: "Lễ khai trương Cung điện Louvre"
  flavor_fra.550.entry: "$flavor_fra.550.title$"
@@ -1612,7 +1544,7 @@
  marcel_loses_support_for_murder: "Vụ ám sát những nhân vật thuộc dòng dõi quý tộc đã khiến Marcel mất dần sự ủng hộ từ giới giáo sĩ và quý tộc, làm suy yếu nghiêm trọng vị thế chính trị của ông."
  routiers_can_raid_nearby_locations: "Bọn cướp có thể mở rộng các cuộc đột kích sang các tỉnh lân cận!"
  fra_annexing_appanages_moves_towards_centralize: "Mỗi Phụ lục [subject|e] được sáp nhập sẽ đưa chúng ta tiến gần hơn đến Tập trung hóa [societal_values|E] thêm 5 với cái giá là giảm [opinion|e] số Phụ lục còn lại đi -25."
- fra_how_to_remove_feudal_nobility_info: "Tầng lớp quý tộc phong kiến Pháp [government_reform|E] sẽ trở nên lỗi thời nếu không còn lãnh địa [subjects|e] nào và sẽ bị xóa bỏ."
+ fra_how_to_remove_feudal_nobility_info: "Tầng lớp quý tộc phong kiến Pháp [government_reform|E] sẽ trở nên lỗi thời nếu không còn lãnh địa [subjects|e] nào và sẽ bị xóa bỏ." 
  fra_aggression_towards_burgundy: "Mặc dù các Lãnh chúa của [GetCountry('BUR').GetNameWithNoTooltip] đã giành được đủ lãnh thổ và quyền lực để được coi là độc lập về chính trị, nhưng họ vẫn được thần dân của chúng ta coi là chư hầu. Theo đuổi lập trường hung hăng sẽ làm giảm quan hệ với tất cả thần dân của [GetCountry('FRA').GetNameWithNoTooltip] xuống -33."
  fra_neutrality_towards_burgundy: "Các Lãnh chúa của [GetCountry('BUR').GetNameWithNoTooltip] đã giành được đủ lãnh thổ và quyền lực, đến mức họ hiện được coi là độc lập về chính trị khỏi [GetCountry('FRA').GetLongNameWithNoTooltip]."
  appanages_can_now_take_public_weal_reform: "Các chư hầu giờ đây có thể áp dụng cải cách 'Thành viên của Liên minh vì Lợi ích Công cộng'. Các chư hầu bất trung sẽ có xu hướng gia nhập Liên minh hơn."
@@ -1631,13 +1563,13 @@
  english_appeasement_reduced_reward_tt: "Tiền thưởng bị giảm do phải nhượng bộ các yêu cầu [GetCountry('ENG').GetAdjective] đối với [GetCountry('FRA').GetNameWithNoTooltip]."
  fra_may_enact_bourges_sanctions: "Các biện pháp trừng phạt thực dụng sẽ bị bãi bỏ, nhưng có thể được áp dụng lại nếu quan hệ với Giáo hoàng xấu đi."
  unlocks_formalize_relations_action: "Mở khóa [ShowCountryInteractionName('formalize_relations')] [diplomatic_action|e] chống lại các quốc gia [ShowCultureGroupName('italian_group')]."
- has_unlocks_formalize_relations_action: "Đã mở khóa [ShowCountryInteractionName('formalize_relations')] [diplomatic_action|e] từ  .[decision|e]$fra_formalized_relations_decision.title$"
+ has_unlocks_formalize_relations_action: "Đã mở khóa [diplomatic_action|e] [ShowCountryInteractionName('formalize_relations')] từ [decision|e] $fra_formalized_relations_decision.title$." 
  every_independent_italian_state_loses_opinion: "Quan hệ của chúng ta với tất cả các quốc gia [ShowCultureGroupName('italian_group')] sẽ xấu đi đáng kể. Các quốc gia đồng minh sẽ chịu thiệt hại ít hơn về quan hệ."
  formalize_disabled_tt: "[ShowCountryInteractionName('formalize_relations')] [diplomatic_action|e] sẽ trở nên #R không khả dụng#!."
  withdraw_opinion_penalty_increase: "Quan hệ của chúng ta với tất cả các quốc gia [ShowCultureGroupName('italian_group')] sẽ vẫn xấu đi, nhưng việc rút quân một cách hòa bình sẽ làm giảm hình phạt."
  bonuses_will_be_lost_if_broken: "Nếu Liên minh giữa [GetCountry('FRA').GetName] và [GetCountry('NAP').GetName] bị phá vỡ, những khoản tiền thưởng này sẽ bị mất."
  league_of_weal_joiners: "[league_member_ruler.GetCountry.GetName] sẽ tham gia chiến tranh về phía [league_leader_ruler.GetCountry.GetName]"
- lower_cooldown_campaign_in_italy_tt: "Khoảng thời gian giữa các hành động của [ShowGenericActionName('plan_campaign_in_italy')] [ShowSituationName('italian_wars')] [situation|e] sẽ giảm đi #G -1#! năm[action|e]"
+ lower_cooldown_campaign_in_italy_tt: "Khoảng thời gian giữa các hành động của [ShowGenericActionName('plan_campaign_in_italy')] [ShowSituationName('italian_wars')] [situation|e] sẽ giảm đi #G -1#! năm"
  fra_may_attract_prominent_painters_tt: "Một nghệ sĩ #G nổi bật#! [ShowCultureGroupNameWithNoTooltip('italian_group')] có thể tham gia [GetCountry('FRA').GetAdjectiveWithNoTooltip] [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
  da_vinci_brings_mona_lisa: "[target_character.GetName] sẽ tham gia cùng [ROOT.GetCountry.GetGovernment.GetCourtTitle] và mang theo #italic $mona_lisa$#!"
  fra_colonial_power_risk: "Việc thiết lập một căn cứ quyền lực thuộc địa có thể là một thách thức đối với [ROOT.GetCountry.GetNameWithNoTooltip] và khiến nước này xung đột với các cường quốc thuộc địa châu Âu khác."
@@ -1645,10 +1577,10 @@
  devoting_crown_resources_is_costly: "Mặc dù việc thiết lập biên giới thuộc địa có thể mang lại lợi ích cho các nỗ lực thuộc địa trong tương lai, nhưng nó có thể là một nhiệm vụ khó khăn với những vùng đất mới được phát hiện nằm cách xa [ROOT.GetCountry.GetNameWithNoTooltip]."
  may_suffer_widespread_condemnation: "[ROOT.GetCountry.GetNameWithNoTooltip] sẽ #R chịu sự lên án#! từ [ShowReligionGroupAdjective('christian')] hàng xóm vì liên minh với [GetCountry('TUR').GetLongNameWithNoTooltip]"
  fra_may_recieve_benefit_from_alliance: "Một liên minh với [GetCountry('TUR').GetLongNameWithNoTooltip] có thể mang lại #G mối quan hệ thương mại có lợi#!"
- fra_hostilities_with_lutheran_nations: "Tất cả [ShowReligionAdjective('lutheran')] quốc gia không phải là thần dân của chúng ta sẽ mất  [opinion|e] [ROOT.GetCountry.GetName][ShowBiasValue('opinion_protestant_persecution')|+=0]"
- fra_hostilities_with_catholic_nations: "Tất cả [ShowReligionAdjective('catholic')] quốc gia không phải là thần dân của chúng ta sẽ mất  [opinion|e] [ROOT.GetCountry.GetName][ShowBiasValue('opinion_tolerance_to_protestants')|+=0]"
- hostilities_will_expand_with_calvinists_nations: "[ShowPolicyName('edict_of_fontainebleau')] sẽ được mở rộng để bao gồm các chính sách nhắm vào [ShowReligionAdjectiveWithNoTooltip('calvinist')] người theo dõi.\nTất cả [ShowReligionAdjective('calvinist')] quốc gia không phải là thần dân của chúng ta sẽ mất  [opinion|e] [ROOT.GetCountry.GetName][ShowBiasValue('opinion_fra_persecute_calvinists')|+=0]"
- further_hostilities_with_catholic_nations: "Tất cả [ShowReligionAdjective('catholic')] quốc gia không phải là thần dân của chúng ta sẽ mất thêm  [opinion|e] [ROOT.GetCountry.GetName][ShowBiasValue('opinion_fra_calvinist_granted_tolerance')|+=0]"
+ fra_hostilities_with_lutheran_nations: "Tất cả [ShowReligionAdjective('lutheran')] quốc gia không phải là thần dân của chúng ta sẽ mất [ShowBiasValue('opinion_protestant_persecution')|-=0] [opinion|e] [ROOT.GetCountry.GetName]"
+ fra_hostilities_with_catholic_nations: "Tất cả [ShowReligionAdjective('catholic')] quốc gia không phải là thần dân của chúng ta sẽ mất [ShowBiasValue('opinion_tolerance_to_protestants')|-=0] [opinion|e] [ROOT.GetCountry.GetName]"
+ hostilities_will_expand_with_calvinists_nations: "[ShowPolicyName('edict_of_fontainebleau')] sẽ được mở rộng để bao gồm các chính sách nhắm vào [ShowReligionAdjectiveWithNoTooltip('calvinist')] người theo dõi.\nTất cả [ShowReligionAdjective('calvinist')] quốc gia không phải là thần dân của chúng ta sẽ mất [ShowBiasValue('opinion_fra_persecute_calvinists')|-=0] [opinion|e] [ROOT.GetCountry.GetName]"
+ further_hostilities_with_catholic_nations: "Tất cả [ShowReligionAdjective('catholic')] quốc gia không phải là thần dân của chúng ta sẽ mất thêm [ShowBiasValue('opinion_fra_calvinist_granted_tolerance')|-=0] [opinion|e] [ROOT.GetCountry.GetName]"
  fra_high_negative_tolerance_warning: "Sự bất dung thứ cao #R #! đi kèm với nguy cơ gia tăng các cuộc nổi loạn"
  council_will_condemn_but_continue_rule: "[ruler_fra.GetShortName] sẽ tiếp tục cai trị, mặc dù hội đồng có thể #R gây áp lực [ruler_fra.GetHimHer]#! để chuyển đổi nếu họ cảm thấy được khuyến khích."
  ruler_may_improve_relations_with_calvinist_nations: "[ruler_fra.GetShortName] Việc chuyển đổi có thể dẫn đến #G cải thiện quan hệ#! với các quốc gia láng giềng [ShowReligionName('calvinist')]."
@@ -1668,7 +1600,6 @@
  # has_variable custom tooltips
  variable_tt_nantes_revoked_by_sun_king: "Sắc lệnh Nantes bị Vua Mặt Trời bãi bỏ."
  variable_tt_last_rites_of_charles_v: "Bãi bỏ Fouage"
- variable_tt_enabled_fouage_tax: "Đã bật sương mù"
  variable_tt_marcel_embargo_tax_collection: "Lệnh cấm thu thuế hoàng gia của Étienne Marcel"
  variable_tt_fra_marcel_opposes_the_crown: "Étienne Marcel trong cuộc nổi dậy công khai chống lại Hoàng gia"
  variable_tt_fra_allowed_routiers_to_roam: "Routier được phép tàn phá vùng nông thôn."
@@ -1700,4 +1631,4 @@
  variable_tt_enable_general_private_bank_collapsed: "Sự sụp đổ của Ngân hàng tư nhân General"
  variable_tt_janseism_conflict_events: "Tranh cãi về phái Jansenist đang nổ ra."
 
-
+ 

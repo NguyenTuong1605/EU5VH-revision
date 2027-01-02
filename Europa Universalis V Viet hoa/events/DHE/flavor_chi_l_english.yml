@@ -21,7 +21,7 @@
  flavor_chi.1.a: "Sự hoàn thiện nội tâm."
  flavor_chi.1.b: "Vị thế cân bằng."
  flavor_chi.1.c: "Mở rộng ra bên ngoài."
-
+ 
  flavor_chi.2.title: "Sửa chữa [ShowBuildingTypeNameWithNoTooltip('ruined_great_wall_of_china')]"
  flavor_chi.2.desc: "Từ thời xa xưa, an ninh ở biên giới phía bắc luôn là một vấn đề quan trọng. Một vấn đề là tình trạng tồi tệ của [ShowBuildingTypeName('ruined_great_wall_of_china')], được xây dựng từ thời cổ đại nhưng lại bị bỏ mặc cho xuống cấp trong những thế kỷ gần đây. Chúng ta có thể sửa chữa nó, nhưng sẽ rất tốn kém và nỗ lực, cả về thể chất lẫn tài chính, có thể gây ra bất ổn trong dân chúng. Tuy nhiên, với hệ thống phòng thủ được cải thiện, các tỉnh trong khu vực có thể trở nên năng suất và an toàn hơn, trong khi nếu không có chúng, người dân có thể sẽ di cư đến những nơi an toàn hơn. Chúng ta nên làm gì?"
  flavor_chi.2.a: "Hãy duy trì [ShowBuildingTypeNameWithNoTooltip('ruined_great_wall_of_china')] tốt hơn."
@@ -32,13 +32,13 @@
  flavor_chi.2.d: "Chúng ta hãy xây lại phần tường của [target_province3.GetNameWithNoTooltip]."
  flavor_chi.2.d.entry: "Chúng ta hãy xây dựng lại phần tường thành thuộc tỉnh này."
  flavor_chi.2.e: "Hãy cứ để nó tiếp tục sụp đổ."
-
+ 
  flavor_chi.4.title: "Cải cách quân đội của [target_character.GetNameWithNoTooltip]"
  flavor_chi.4.entry: "Cải cách quân đội của một vị tướng"
  flavor_chi.4.desc: "Người được đề cập [target_character.GetName] đã đề xuất một loạt cải cách quân sự mà nếu được thực hiện, sẽ làm cho quân đội của chúng ta mạnh hơn và binh lính của chúng ta chiến đấu hiệu quả hơn. Thật không may, việc đại tu toàn diện quân đội là một nhiệm vụ khá khó khăn. Nó sẽ tốn khá nhiều tiền và công sức, và ngay cả khi đó, lực lượng vũ trang có thể không đánh giá cao những thay đổi, dẫn đến sự bất ổn và đào ngũ."
  flavor_chi.4.a: "Hãy tiến hành cải cách!"
  flavor_chi.4.b: "Không, những cải cách như vậy quá tốn kém."
-
+ 
  flavor_chi.5.title: "Sự xuất hiện của dòng Tên"
  flavor_chi.5.entry: "$flavor_chi.5.title$"
  flavor_chi.5.desc: "Những người nước ngoài của [target_country.GetName] đã hiện diện trên vùng đất của chúng ta một thời gian. Mặc dù những tín ngưỡng kỳ lạ của họ, mà họ gọi là [target_country.GetReligion.GetName], có thể làm suy yếu những giáo lý [ROOT.GetCountry.GetReligion.GetAdjective] của chúng ta nếu được phép lan rộng khắp vùng đất của chúng ta, nhưng không thể phủ nhận rằng kiến thức mà họ mang đến có thể rất có lợi cho chúng ta. \n\n Một số người trong số [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta lập luận rằng chúng ta nên tận dụng bất kỳ lợi thế nào mà chúng ta có thể có được từ họ, ngay cả khi phải trả giá bằng việc một số người bị lừa dối bởi tôn giáo ngoại lai này. Tuy nhiên, những người khác lo sợ cho sự toàn vẹn của các thể chế của chúng ta nếu chúng ta cho phép những ý tưởng man rợ như vậy thấm nhuần vào xã hội của chúng ta."
@@ -46,26 +46,27 @@
  flavor_chi.5.a: "Chúng ta có thể hưởng lợi từ những kiến thức họ học được."
  flavor_chi.5.a.tt: "Nhiều người trong số chúng ta [pops|e] sẽ [convert|e] đến [ShowReligionName('catholic')]"
  flavor_chi.5.b: "Những tư tưởng ngoại lai của họ không được chấp nhận trong xã hội chúng ta."
-
+ 
  flavor_chi.6.title: "Cuộc khủng hoảng tài chính"
  flavor_chi.6.entry: "$flavor_chi.6.title$"
  flavor_chi.6.desc: "Do nhiều thập kỷ nổi loạn, bất ổn và tham nhũng, tình hình tài chính của chúng ta đang rất khó khăn. Chúng ta cần một nguồn thu mới, nhưng cách duy nhất để làm được điều đó là áp đặt các loại thuế mới không được lòng dân. Bằng cách này, chúng ta có thể tạm thời giải quyết được một số vấn đề về dòng tiền, nhưng tình hình vốn đã bất ổn có thể trở nên tồi tệ hơn. Nhưng nếu không làm vậy, chúng ta có thể mất khả năng thu thuế hiệu quả ở một số tỉnh do tình trạng bất ổn."
  flavor_chi.6.a: "Chúng ta hãy tăng thuế."
  flavor_chi.6.b: "Thần dân của chúng ta đã đủ tức giận rồi!"
-
+  
  flavor_chi.7.title: "Việc trục xuất dòng Tên"
  flavor_chi.7.entry: "$flavor_chi.7.title$"
  flavor_chi.7.desc: "Do những sự kiện gần đây, giờ đây dường như Dòng Tên đã hết giá trị sử dụng. Mặc dù kiến thức của họ rất uyên bác, nhưng nó xa lạ với chúng ta và đôi khi gây ra nhiều xáo trộn trong giới học giả và dân chúng, làm xáo trộn sự ổn định của vương quốc. Họ đã can thiệp vào công việc nội bộ của quốc gia chúng ta trong nhiều thập kỷ, thậm chí còn cố gắng can thiệp vào vấn đề kế vị [ROOT.GetCountry.GetGovernment.GetAdjective]. Có lẽ đã đến lúc họ phải ra đi."
  flavor_chi.7.a: "Hãy đuổi chúng đi!"
  flavor_chi.7.b: "Chúng quá quý giá!"
-
+ variable_mng_accepted_jesuits_tt: "The Jesuits have been Accepted at Court"
+ 
  flavor_chi.8.title: "Nhiệm vụ của [target_character.GetNameWithNoTooltip]"
  flavor_chi.8.entry: "Phái đoàn ngoại giao Anh"
  flavor_chi.8.desc: "Chúng tôi nhận được báo cáo rằng một phái đoàn ngoại giao đã đến bờ biển của chúng ta từ quốc gia man rợ phía tây xa xôi [target_country.GetName], do một người tên là [target_character.GetName] dẫn đầu. [target_character.GetSheHe|U] được cho là mang theo [target_character.GetHerHim] lời chào thân thiện của [target_character.GetHerHis] [target_country.GetGovernment.GetRulerTitle], những ý tưởng để tạo điều kiện thuận lợi cho thương mại giữa các quốc gia của chúng ta, và nhiều kỳ quan cơ khí khác nhau."
  flavor_chi.8.a: "Hãy từ chối những lời tán tỉnh thô lỗ của lũ quỷ phương Tây đó!"
  flavor_chi.8.b: "Chúng tôi rất muốn lắng nghe ý kiến của họ."
  opinion_ideas: "Bạn quan tâm đến ý tưởng của chúng tôi?"
-
+ 
 
  flavor_chi.9.title: "[target_character.GetNameWithNoTooltip]"
  flavor_chi.9.entry: "Matteo Ricci, học giả dòng Tên"
@@ -73,21 +74,21 @@
  flavor_chi.9.a: "Chào mừng [target_character.GetNameWithNoTooltip] đến với [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi."
  flavor_chi.9.a.entry: "Chào mừng anh ấy đến với triều đình của chúng tôi."
  flavor_chi.9.b: "Quay lại [ShowContinentNameWithNoTooltip('europe')]!"
-
+ 
  flavor_chi.10.title: "Kūnyú Wànguó quántú"
  flavor_chi.10.entry: "$flavor_chi.10.title$"
  flavor_chi.10.desc: "Sau một quá trình làm việc lâu dài và gian khổ kết hợp các bản đồ của toàn thế giới đến từ [ShowContinentName('europe')] và $china$, các cộng tác viên [target_character.GetName] và [target_character.GetHerHis] [ShowCultureGroupName('chinese_group')] đã trình bày cho chúng ta #italic Kūnyú Wànguó Quántú#!, hay 'bản đồ vô số quốc gia trên thế giới'. Bản đồ này tự nó là một kho tàng thông tin đối với chúng ta và đã cung cấp cho chúng ta kiến thức chi tiết hơn nhiều về các vương quốc và dân tộc ở xa biên giới của chúng ta."
  flavor_chi.10.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
  flavor_chi.10.a.entry: "$common_string_alright$"
  flavor_chi.10.a.tt: "Chúng ta sẽ có một bản đồ lớn của [ShowContinentName('europe')]"
-
-
+ 
+ 
  flavor_chi.11.title: "Trường Cao đẳng St Paul"
  flavor_chi.11.entry: "$flavor_chi.11.title$"
  flavor_chi.11.desc: "Một nhà truyền giáo Dòng Tên đã thành lập một trường cao đẳng trong khu vực của họ ở [target_location.GetName] để, trong số những việc khác, giáo dục các anh em của mình về ngôn ngữ và phong tục [ShowCultureGroupName('chinese_group')]. Các tu sĩ Dòng Tên đã tin chắc rằng cách tiếp cận người dân [ShowCultureGroupNameWithNoTooltip('chinese_group')] là học cách hành động và hòa nhập với họ. \n\nChúng tôi không ngạc nhiên khi những người nước ngoài này muốn noi gương chúng tôi, nhưng có thể điều này sẽ giúp lời rao giảng của họ tiếp cận được nhiều người hơn trong dân số của chúng tôi."
  flavor_chi.11.a: "Chúng tôi rất thích điều này."
  flavor_chi.11.b: "Hãy gây áp lực để trường đại học này đóng cửa."
-
+ 
  flavor_chi.12.title: "Sự lan rộng của [ShowReligionGroupNameWithNoTooltip('christian')]"
  flavor_chi.12.desc: "Sự hiện diện liên tục của các nhà truyền giáo [ShowReligionGroupAdjective('christian')] ở [ROOT.GetCountry.GetName] đã gây ra không ít ảnh hưởng. Một số cư dân ở một trong các tỉnh của chúng tôi ngày càng chịu ảnh hưởng của các nhà truyền giáo [ShowReligionGroupAdjectiveWithNoTooltip('christian')] và đến nay [ShowReligionGroupNameWithNoTooltip('christian')] đã trở thành tôn giáo chiếm ưu thế trong khu vực."
  flavor_chi.12.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
@@ -130,12 +131,12 @@
 
  flavor_chi.18.title: "Xa nhà"
  flavor_chi.18.desc: "Cuộc sống tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] thường rất bận rộn. Các cận thần chuẩn bị bữa tiệc tiếp theo, các bộ trưởng soạn thảo sắc lệnh mới trong khi toàn bộ cung điện rộn ràng theo một giai điệu bận rộn. Mặc dù kiểu cuộc sống gắn liền với vị trí tại [ROOT.GetCountry.GetGovernment.GetCabinetTitle] của chúng ta được nhiều người thèm muốn, nhưng chúng tôi nhận thấy rằng [target_character2.GetShortName] đã trở nên rất u sầu.\n\nKhi được hỏi, [target_character2.GetSheHe] đã nói về [target_location.GetName], nơi [target_character2.GetSheHe] được sinh ra, cách đây vài [ROOT.GetVariable('character_age_display_variable').GetValue] năm. [target_character2.GetHerHis|U] mong muốn trở về, dành thời gian để kết nối lại với gia đình [target_character2.GetHerHis] và tận hưởng cuộc sống yên tĩnh tránh xa [ROOT.GetCountry.GetCapital.GetName], đồng thời giải quyết các vấn đề hành chính địa phương ở [target_location.GetNameWithNoTooltip]..."
- flavor_chi.18.a: "Gia đình rất quan trọng, hãy buông bỏ đi.[target_character2.GetHerHim]"
+ flavor_chi.18.a: "Gia đình rất quan trọng, hãy buông bỏ đi."
  flavor_chi.18.a.entry: "Gia đình là quan trọng, hãy để anh ấy đi."
  flavor_chi.18.b: "Vậy ai sẽ lo việc hành chính cho chúng ta?"
  target_province_gets_pop_sat_and_prosperity_tt: "[locations|e] của chúng ta ở [target_province.GetName] sẽ nhận được #G +[ROOT.GetVariable('character_prosperity_gain_variable_display').GetValue]%#! [prosperity|e] và [pops|e] của họ sẽ nhận được #G +[ROOT.GetVariable('character_pop_satisfaction_gain_variable_display').GetValue]%#! [pop_satisfaction|e] theo kỹ năng của [target_character2.GetShortNameWithNoTooltip]"
  based_on_the_abilities_of_cabinet_tt: "Dựa trên sự kết hợp các kỹ năng của [target_character.GetShortNameWithNoTooltip] và [target_character2.GetShortNameWithNoTooltip]:"
-
+ 
  flavor_chi.19.title: "Tình bạn ở những vị trí cao"
  flavor_chi.19.desc: "Tình bạn là một điều thiêng liêng. Điều này đúng với [target_character.GetName] và [target_character2.GetName]. Cùng nhau, hai tâm hồn đồng điệu này đã viết nên một bài ca ngợi những sở thích và thời gian chung của họ trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle].\n\nTheo những gì họ viết, tình bạn là một món quà vô giá không thể mua bán, nhưng giá trị của nó còn lớn hơn cả một ngọn núi vàng. Bởi vì vàng lạnh lẽo và vô tri vô giác. Nó không thể nhìn, không thể nghe. Trong lúc khó khăn, nó không thể an ủi. Nó không có tai để lắng nghe, không có trái tim để thấu hiểu. Nó không thể mang lại cho bạn sự an ủi hay giúp đỡ. Vì vậy, khi bạn cầu xin trời ban cho một món quà, hãy biết ơn nếu họ không gửi đến kim cương, ngọc trai hay của cải mà là tình yêu thương của những người bạn chân thành!"
  flavor_chi.19.a: "Họ đã thiết lập một tiêu chuẩn mẫu mực."
@@ -234,7 +235,7 @@
  NORTHERN_YUA: "Miền Bắc $YUA$"
 
  flavor_chi.34.title: "Sự trỗi dậy của Liên minh [ShowCultureNameWithNoTooltip('oirat_culture')]"
- flavor_chi.34.entry: "Sự trỗi dậy của Liên minh Văn hóa $flavor_chi.34.title$"
+ flavor_chi.34.entry: "Sự trỗi dậy của Liên minh Văn hóa $oirat_culture$"
  flavor_chi.34.desc: "Một liên minh hùng mạnh do người [ShowCultureName('oirat_culture')] lãnh đạo đã giành được nhiều ảnh hưởng ở các khu vực phía tây của đất nước chúng ta và đặc biệt là xung quanh thủ phủ địa phương của họ là [target_location.GetName]. Trên thực tế, quyền kiểm soát của chúng ta đã suy yếu đến mức họ và các đồng minh bộ lạc của họ đã chính thức tuyên bố độc lập. Điều này đe dọa đến sự toàn vẹn của [ROOT.GetCountry.GetFlavorRank] chúng ta."
  flavor_chi.34.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_chi.34.a.entry: "$common_string_curses$"
@@ -266,7 +267,7 @@
  flavor_chi.39.a: "Chuyển nó cho [target_country.GetLongNameWithNoTooltip]."
  flavor_chi.39.a.entry: "Đưa nó cho họ."
  flavor_chi.39.b: "Chúng ta sẽ giữ vững nó, bất chấp mọi khó khăn."
-
+ 
  flavor_chi.40.title: "[chain_initiator.GetNameWithNoTooltip] Mang lại [subject_country.GetNameWithNoTooltip]"
  flavor_chi.40.entry: "$china$ Năng suất Quốc gia chủ đề"
  flavor_chi.40.desc: "[chain_initiator.GetLongName] đang suy giảm, điều này khiến việc quản lý chung của chúng ta đối với [subject_country.GetName] bị đặt dấu hỏi.\n\nThật phù hợp, tình trạng bất ổn gần đây trên đảo cuối cùng đã thuyết phục họ chấp nhận thua lỗ và chuyển giao quyền sở hữu hòn đảo cho chúng ta - những chủ sở hữu hợp pháp!"
@@ -412,7 +413,7 @@
  flavor_chi.61.title: "Người gác cổng"
  flavor_chi.61.desc: "Kể từ khi các thái giám được trao quyền, phe phái hùng mạnh này trong [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã giành được ảnh hưởng đáng kể trong chính phủ. Bất cứ khi nào có lời thỉnh cầu gửi đến [ROOT.GetCountry.GetGovernment.GetRulerTitle], nó đều phải thông qua các thái giám, những người chắc chắn sẽ ngăn cản bất cứ ai dù chỉ hơi chống đối họ tiếp cận [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Trong tất cả những điều này, Hoàng đế Thần thánh hoàn toàn không hay biết gì."
  flavor_chi.61.a: "Hi vọng điều này sẽ không dẫn đến thêm những hành động thái quá."
-
+ 
 
  flavor_chi.62.title: "Được nuôi dưỡng bởi thái giám"
  flavor_chi.62.desc: "[ROOT.GetCountry.GetGovernment.GetRulerTitle], [target_character.GetName] trẻ tuổi, không may lên ngôi [ROOT.GetCountry.GetName] sớm hơn nhiều so với dự định. Vì [target_regent.GetName] không thể kiềm chế quyền lực của các thái giám trong cung điện, [target_character.GetNameWithNoTooltip] đã rơi vào tầm ảnh hưởng của họ, và trở thành con rối của phe phái hùng mạnh này."
@@ -454,7 +455,7 @@
  flavor_chi.69.title: "Hoạn quan không giới hạn"
  flavor_chi.69.desc: "Rõ ràng là [ROOT.GetCountry.GetGovernment.GetRulerTitle] hầu như không làm gì để thực sự cai trị đất nước. Không phải là [ROOT.GetCountry.GetGovernment.GetRuler.GetSheHe] có thể làm được điều đó, vì hầu hết mọi quyền lực đều tập trung dưới sự kiểm soát chặt chẽ của hội đồng thái giám, hoàn toàn do một nhà lãnh đạo quyền lực duy nhất điều khiển. Điều này rất có thể là công thức dẫn đến thảm họa."
  flavor_chi.69.a: "Không đáng lo ngại, hoàn toàn không..."
-
+ 
  flavor_chi.70.title: "Âm mưu giết người"
  flavor_chi.70.desc: "Chúng tôi đã biết được một âm mưu của một liên minh các thái giám nổi tiếng, đứng đầu là [eunuch.GetName], một nhân vật hàng đầu trong chính phủ. Họ đang âm mưu ám sát một nhà phê bình thẳng thắn. Việc bắt giữ và bỏ tù họ là điều thích hợp nhất, nhưng điều đó cũng có thể gây ra sự phẫn nộ trong giới thái giám ưu tú. Cần phải làm gì để cứu mạng [murder_target.GetName]?"
  flavor_chi.70.a: "Hãy làm ngơ."
@@ -471,15 +472,7 @@
  flavor_chi.72.desc: "Quân đội của chúng ta giống hệt với quân đội mà chúng ta đã đánh bại nhiều lần ở [ShowSituationName('red_turban_rebellions')]. Do đó, chúng ta đã thừa hưởng nhiều thể chế không cần thiết bắt nguồn từ nguồn gốc du mục của [GetCountry('YUA').GetName]. Vì vậy, việc cải cách quân đội thành một hệ thống phù hợp hơn với nhu cầu hiện đại của chúng ta là điều đáng làm. Lực lượng của chúng ta sẽ được chia thành các đội cận vệ và tiểu đoàn, mỗi đội lần lượt gồm 5600 và 1120 người. Binh lính của chúng ta cũng sẽ bị buộc phải tự quản lý trang trại của mình để giảm bớt gánh nặng cho hậu cần trong thời bình."
  flavor_chi.72.a: "Hãy tiếp tục tiến hành cải cách."
  flavor_chi.72.b: "Chúng ta không đủ khả năng để thực hiện bất kỳ thay đổi nào vào lúc này."
-
- flavor_chi.73.title: "Những tuyên bố trọng đại"
- flavor_chi.73.entry: "$flavor_chi.73.title$"
- flavor_chi.73.desc: "[target_character.GetName|U] quy định rằng sự sụp đổ của triều đại trước hoàn toàn là do tham nhũng và lạm quyền của các bộ trưởng chính phủ. Theo hướng này, [target_character.GetHeShe] lập luận rằng cần phải ban hành một bộ luật nghiêm khắc và mang tính pháp lý hơn để ngăn chặn [ROOT.GetCountry.GetName] khỏi phải chịu chung số phận."
- flavor_chi.73.a: "Hãy dẹp bỏ nạn tham nhũng."
- flavor_chi.73.b: "Tham nhũng ư? Trong chính phủ của chúng ta ư? Không thể nào."
- chi_ming_dynasty_code_will_be_changed: "[ShowPolicyName('chi_ming_dynasty_code_policy')] sẽ được thay đổi để bao gồm các bổ ngữ của [ShowModifier('chi_grand_pronouncements')]."
- integrated_grand_prounouncements: "Đã tích hợp [ShowModifier('chi_grand_pronouncements')] vào [ShowPolicyName('chi_ming_dynasty_code_policy')]."
-
+ 
  flavor_chi.74.title: "Soạn thảo bộ luật mới"
  flavor_chi.74.entry: "$flavor_chi.74.title$"
  flavor_chi.74.desc: "Trong vài năm qua, các quan chức của chúng ta đã làm việc không ngừng nghỉ để tạo ra một bộ luật và quy định mới. Nó đã được sửa đổi nhiều lần, nhưng bản cập nhật gần đây đã mang đến một lượng thay đổi chưa từng có. Có lẽ đã đến lúc hoàn thiện [ShowPolicyName('chi_ming_dynasty_code_policy')] và thông qua nó như [ShowLawName('legal_code_law')] của chúng ta."
@@ -550,7 +543,7 @@
  flavor_chi.84.a.entry: "Hãy chấm dứt hành vi bất chính của các ngươi, nhân danh người cai trị!"
  flavor_chi.84.b: "Hãy cho họ quyền tự chủ mà họ yêu cầu."
  flavor_chi.84.historical_info: "Trong thời nhà Minh, đặc biệt là dưới thời Hoàng đế Trương Đức, một nhóm thái giám có ảnh hưởng lớn, được gọi là Bát Hổ, đã giành được quyền lực to lớn tại triều đình. Đứng đầu là Lưu Kiên, họ kiểm soát việc tiếp cận hoàng gia, thao túng chính quyền và làm giàu cho bản thân thông qua tham nhũng và hăm dọa. Sự thống trị của họ đã gây ra sự bất mãn sâu sắc trong giới quan lại học giả và góp phần gây bất ổn trong chính phủ. Năm 1510, Lưu Kiên bị buộc tội phản quốc và bị xử tử, dẫn đến sự sụp đổ của nhóm này. Bát Hổ trở thành biểu tượng cho sự nguy hiểm của quyền lực thái giám không được kiểm soát trong chính trường cuối thời Minh."
-
+ 
  flavor_chi.85.title: "[ShowGoodsNameWithNoTooltip('salt')|U] Những kẻ buôn lậu"
  flavor_chi.85.desc: "Một phe phái mới của những kẻ buôn lậu [ShowGoodsName('salt')] đã nổi lên ở [target_province.GetName]. Mặc dù điều này có vẻ như là một vấn đề nhỏ nhặt đối với nhiều người, nhưng tình trạng của ngành công nghiệp [ShowGoodsNameWithNoTooltip('salt')] là một vấn đề vô cùng quan trọng đối với chúng tôi và nó tạo thành một trong 'bảy nhu yếu phẩm của cuộc sống' theo một câu tục ngữ của chúng tôi. Việc bọn tội phạm lách luật chính thức và chế độ [ROOT.GetCountry.GetGovernment.GetAdjective] [ShowGoodsNameWithNoTooltip('salt')] của chúng tôi không chỉ là một sự xúc phạm mà còn là một mối đe dọa thực sự đối với lợi ích và thu nhập của chúng tôi."
  flavor_chi.85.a: "Hãy giải quyết vấn đề này một cách dứt khoát!"
@@ -579,6 +572,7 @@
  flavor_chi.89.historical_info: "Vào đầu thế kỷ 15, Hoàng đế $MNG$ đã cho đóng một hạm đội lớn phục vụ cho các chuyến thám hiểm kho báu. Lệnh đầu tiên được ban hành vào năm 1403 và nhiều tàu đã được cải tạo hoặc đóng mới để thực hiện mục tiêu đó."
  flavor_chi.89.a: "Hãy tiếp tục công trình xây dựng này."
  flavor_chi.89.b: "Đây chỉ là một đề xuất hão huyền."
+ variable_enabled_treasure_voyages_tt: "The Treasure Voyages have been Authorized"
 
  flavor_chi.90.title: "Chuyến bay từ [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_chi.90.entry: "$flavor_chi.90.title$"
@@ -589,7 +583,7 @@
  flavor_chi.91.desc: "Việc thực hiện [ShowPolicyName('haijin_policy')] ở [from.GetName] đã khiến nhiều thương nhân bỏ chạy khỏi $china$, chuyển sang cướp biển và các phương pháp bí mật khác để kiếm sống. Một trong những quan chức đó là [target_character.GetName], một gương mặt quen thuộc ở những vùng này, người có quyền lực chính trị đáng kể ở [ROOT.GetCountry.GetName], và muốn sử dụng quyền lực đó để làm thủ lĩnh cướp biển."
  flavor_chi.91.a: "Chúng ta có thể đang cần đến kiểu lãnh đạo như vậy."
  flavor_chi.91.b: "Hãy đập tan tên tân binh đó đi."
-
+ 
  flavor_chi.92.title: "[ShowWorkOfArtNameWithNoTooltip('hong_lu_meng')]"
  flavor_chi.92.entry: "$hong_lu_meng$"
  flavor_chi.92.desc: "Do niềm đam mê sưu tầm sách của [target_character2.GetName], ngày càng có nhiều người [ROOT.GetCountry.GetAdjective] [ROOT.GetCountry.GetGovernment.GetCourtTitle] quan tâm đến việc sưu tầm những tác phẩm văn học hay nhất và những nhà văn vĩ đại nhất trong [ROOT.GetCountry.GetFlavorRank]. May mắn thay, một nghệ sĩ tài năng tên là [target_character.GetName] đã xuất hiện. Đến từ một gia đình [ROOT.GetCountry.GetAdjectiveWithNoTooltip] từng lừng lẫy nay đang suy tàn, anh đã trải qua nhiều đau buồn, nhưng dự định sẽ sử dụng những ký ức này làm nguồn cảm hứng cho tác phẩm mới của mình, có tựa đề [ShowWorkOfArtName('hong_lu_meng')]. Anh muốn kể câu chuyện về một gia đình giàu có và quyền lực cuối cùng sa sút do biến động chính trị. Mặc dù cuốn tiểu thuyết chắc chắn sẽ mang lại danh tiếng cho chúng ta, nhưng cách duy nhất để đảm bảo nó được hoàn thành là ủng hộ tác giả của nó."
@@ -770,7 +764,7 @@
  flavor_chi.115.title: "Tuyên bố gia nhập"
  flavor_chi.115.desc: "Sau nhiều thập kỷ đấu tranh đẫm máu để giành quyền kiểm soát [GetInternationalOrganizationType('middle_kingdom').GetName], [ROOT.GetCountry.GetLongName] cuối cùng đã đứng lên chiến thắng, vượt lên trên tất cả những kẻ giả mạo khác. Sau khi hoàn tất mọi thủ tục cần thiết, đã đến lúc phái sứ giả đến tất cả thần dân dưới Thiên Mệnh. Chúng ta sẽ được chấp nhận là con của Trời."
  flavor_chi.115.a: "Một kỷ nguyên mới sẽ bắt đầu vào $china$."
-
+ 
  flavor_chi.116.title: "$flavor_chi.115.title$"
  flavor_chi.116.entry: "$flavor_chi.116.title$"
  flavor_chi.116.desc: "Chúng tôi đã nhận được một sứ giả từ [target_country.GetLongName]. Sau vài thập kỷ hỗn loạn, họ đã giành được quyền kiểm soát [GetInternationalOrganizationType('middle_kingdom').GetName] và đã thực hiện các nghi lễ cần thiết để hợp thức hóa họ trở thành những Người Con của Thiên Đường tiếp theo. Tuy nhiên, việc ủng hộ họ chắc chắn không phải là điều chúng tôi muốn."
@@ -784,7 +778,7 @@
  flavor_chi.117.a: "Chúng ta sẽ tiêu diệt tên quỷ hèn hạ này!"
  flavor_chi.117.b: "Anh ấy có vẻ khá cuốn hút."
 
- chi_we_will_continue_playing_as_target_country: "Chúng tôi sẽ tiếp tục thi đấu với tư cách là .[ShowFormableCountryName('CSH_f')]"
+ chi_we_will_continue_playing_as_target_country: "Chúng ta sẽ tiếp tục chơi với tư cách phe nổi dậy, phe này sẽ trở thành [ShowFormableCountryName('CSH_f')]"
 
  flavor_chi.118.title: "$CSH_ADJ$ Cuộc nổi loạn"
  flavor_chi.118.entry: "$flavor_chi.118.title$"
@@ -798,6 +792,7 @@
  flavor_chi.119.a: "Hãy nắm lấy Thiên mệnh."
  flavor_chi.119.b: "Chúng tôi không có tham vọng lật đổ [target_country.GetLongNameWithNoTooltip]."
  flavor_chi.119.b.entry: "Chúng tôi không có tham vọng lật đổ họ."
+ variable_li_zicheng_rebellion_var_tt: "Lǐ Zìchéng's Rebellion Rages"
 
  flavor_chi.120.title: "Di sản nông dân"
  flavor_chi.120.entry: "$flavor_chi.120.title$"
@@ -889,12 +884,12 @@
  mng_chinese_rites_denounced: "$flavor_chi.1100.title$"
 
  flavor_chi.1101_1102_common: "Đã có nhiều cuộc tranh luận trong cộng đồng [target_papal_country.GetReligion.GetAdjective] ở nước ta về việc liệu các nghi lễ truyền thống [ShowCultureGroupName('chinese_group')] có được coi là phù hợp với tôn giáo của họ hay không. Nhiều người từ [ShowContinentName('europe')], đặc biệt là những người mới đến, dường như cảm thấy những nghi lễ này khó chịu."
-
+ 
  flavor_chi.1101.title: "[ShowCultureGroupNameWithNoTooltip('chinese_group')] Các nghi lễ bị lên án"
  flavor_chi.1101.desc: "$flavor_chi.1101_1102_common$ Hôm nay chúng tôi nhận được tin rằng [target_character.GetName], người lãnh đạo của họ ở [target_country.GetCapital.GetName], đã cấm tất cả [ShowCultureGroupNameWithNoTooltip('chinese_group')] [target_papal_country.GetReligion.GetAdjectiveWithNoTooltip] người dân thực hiện các nghi lễ truyền thống này."
  flavor_chi.1101.a: "Những nhà truyền giáo nào không tôn trọng truyền thống của chúng ta sẽ bị trục xuất!"
  flavor_chi.1101.b: "Chúng ta cần những nhà truyền giáo này."
-
+ 
  flavor_chi.1102.title: "Người phương Tây cãi nhau về [ShowCultureGroupNameWithNoTooltip('chinese_group')] truyền thống"
  flavor_chi.1102.desc: "$flavor_chi.1101_1102_common$ Đây quả là điều khó chấp nhận đối với những kẻ man rợ như vậy, ngay cả khi giờ đây chúng dường như đã quyết định 'khoan dung' những [ShowCultureGroupNameWithNoTooltip('chinese_group')] phong tục này."
  flavor_chi.1102.a: "$flavor_chi.1101.a$"
@@ -911,12 +906,13 @@
  flavor_chi_pap.2.desc: "Nhiều năm trước, [target_country.GetName] đã cử một sứ giả đến [papal_state.GetLongName], yêu cầu cử các linh mục đến thay mặt cho cộng đồng [target_pop_cath.GetName]. Hôm nay, sứ giả này đã trở về mang theo tin tức tuyệt vời nhất. \n\nLời thỉnh cầu của chúng tôi đã được đón nhận nồng nhiệt và [papal_state.GetGovernment.GetRulerTitle] đã đáp lại một cách tích cực, cử trở lại hàng chục linh mục do [target_character.GetName] đứng đầu. Tương lai của [target_building.GetName] ở [target_location.GetName] tươi sáng."
  flavor_chi_pap.2.a: "Hãy đón tiếp họ một cách trân trọng!"
  flavor_chi_pap.2.b: "Thời thế đã thực sự thay đổi kể từ đó."
-
+ 
  flavor_chi_por.1.title: "Hợp đồng thuê cảng tại $china$"
  flavor_chi_por.1.entry: "$flavor_chi_por.1.title$"
  flavor_chi_por.1.desc: "Sự giàu có và thịnh vượng của $china$ được biết đến rộng rãi khắp [ShowContinentName('europe')] và việc giành được dù chỉ một phần nhỏ trong số đó cũng sẽ là một chiến thắng to lớn đối với chúng ta. Mặc dù có nhiều cách để đạt được điều đó, nhưng có lẽ cách tốt nhất là giành lấy một phần lãnh thổ để tiến hành giao thương. Vì lý do đó, chúng ta hãy đề nghị [target_country.GetAdjective] cho thuê một phần lãnh thổ của họ ở [target_location.GetName]."
  flavor_chi_por.1.a: "Đề nghị cho thuê."
  flavor_chi_por.1.b: "Chúng ta không cần nó."
+ flavor_chi_por.1.requirement_tt: "[ShowFormableCountryName('CHI_f')] owns [ShowLocationName('xiangshan_xinhui')]"
 
  flavor_chi_por.2.title: "Cho thuê tại [target_location.GetNameWithNoTooltip]"
  flavor_chi_por.2.desc: "Chúng tôi đã nhận được một phái viên từ [offering_country.GetName] đề xuất thuê [target_location.GetName]. Theo thỏa thuận, [offering_country.GetNameWithNoTooltip] sẽ nhận được một phần lãnh thổ và được phép thành lập [target_building_type.GetName] để tiến hành giao thương với [target_country.GetName]. Việc giao thương với [ShowContinentName('europe')] ở xa xôi chắc chắn sẽ thúc đẩy chúng ta theo hướng [ShowSocietyDirectionName('outward')] hơn và cho phép chúng ta nhập khẩu nhiều mặt hàng hiện chưa từng có ở $china$."
@@ -941,252 +937,6 @@
  expedition_leader_name_herselfhimself: "[character_expedition_leader_target.GetHerselfHimself]"
  expedition_location_name: "[expedition_initiator.GetExpeditionOfType('treasure_fleet_expedition').GetCurrentLocation.GetName]"
  expedition_location_name_tooltipless: "[expedition_initiator.GetExpeditionOfType('treasure_fleet_expedition').GetCurrentLocation.GetNameWithNoTooltip]"
-
- flavor_chi.2000.title: "Kỷ nguyên của những chuyến du hành tìm kho báu"
- flavor_chi.2000.entry: "$flavor_chi.2000.title$"
- flavor_chi.2000.desc: "Những thập kỷ thịnh vượng vừa qua đã giúp chúng ta có nhiều vàng và tài nguyên để chi tiêu cho các nỗ lực ngoại giao. Chúng ta có thể, và chắc chắn nên, sử dụng những khoản tiền đó để củng cố hơn nữa vị thế vốn đã mạnh mẽ của [GetInternationalOrganization('middle_kingdom').GetName] trong mắt thế giới. Để làm được điều đó, chúng ta sẽ cử đi nhiều cuộc thám hiểm hàng hải mang theo những món quà quý giá nhất mà [ROOT.GetCountry.GetName] có thể cung cấp, nhằm thuyết phục thêm nhiều quốc gia tham gia vào mạng lưới [ShowSubjectTypeName('tributary')] của chúng ta."
- flavor_chi.2000.a: "Vậy thì chúng ta sẽ làm thôi!"
- chi_able_to_send_treasure_voyages: "[ROOT.GetCountry.GetName] sẽ có thể sử dụng [ShowGenericActionName('start_a_treasure_voyage')] [action|e] để mở rộng [gold|e] của họ nhằm thu hút thêm nhiều quốc gia tham gia mạng lưới [ShowSubjectTypeName('tributary')] của họ. Điều này chỉ có thể thực hiện được miễn là họ là [international_organization_leader_short|e] của [GetInternationalOrganizationType('middle_kingdom').GetName]."
-
- flavor_chi.2001.title: "Sự kết thúc của một kỷ nguyên"
- flavor_chi.2001.desc: "Ngày nay, nhà nước [ROOT.GetCountry.GetName] nhìn lại những thành tựu của các Chuyến đi tìm kho báu và chỉ thấy đó là sự lãng phí tiền bạc vô ích, chỉ để đổi lấy một chút danh vọng. Tốt nhất là các nhà sử học nên bỏ qua sự tồn tại của những chiến công đó."
- flavor_chi.2001.a: "Mọi chuyện là như vậy thôi."
- chi_unable_to_send_treasure_voyages: "[ROOT.GetCountry.GetName] sẽ không còn có thể sử dụng [ShowGenericActionName('start_a_treasure_voyage')] nữa."
-
- flavor_chi.2002.title: "Khởi đầu một cuộc thám hiểm"
- flavor_chi.2002.desc: "Sau nhiều tuần chuẩn bị, hạm đội hùng mạnh của chúng ta cuối cùng đã sẵn sàng ra khơi đến [target_area.GetName]. Không ai biết thủy thủ đoàn $expedition_leader_name$ và $expedition_leader_name_herhis$ sẽ gặp phải những cuộc phiêu lưu hay rủi ro nào trên đường đi, nhưng, xét thấy [ROOT.GetCountry.GetGovernment.GetRulerOrRegent.GetName] đã giao phó cho họ trách nhiệm lớn lao như vậy, chúng ta chắc chắn rằng họ sẽ không làm chúng ta thất vọng.\n\nTheo kế hoạch, hạm đội sẽ ra khơi lúc bình minh từ cảng [start_location.GetName] và có thể mất nhiều năm họ mới quay trở lại bờ biển của chúng ta. Chúng ta tạm biệt họ!"
- flavor_chi.2002.a: "Chúc may mắn!"
-
- chinese_treasure_expeditions_send_tooltip: "$expedition_name_treasure_voyage$ được gửi tới [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] dưới sự lãnh đạo của [target_character.GetName].\n Hạm đội chở #g [ROOT.GetVariable('chinese_treasure_voyage_cargo').GetValue|2]#! [gold|e] hàng hóa trị giá dự định làm quà tặng cho [countries|e] mà họ sẽ đến thăm."
-
- flavor_chi.2003.title: "Sự kiện ẩn"
- flavor_chi.2003.desc: "Sự kiện ẩn"
- flavor_chi.2003.a: "Sự kiện ẩn"
-
- flavor_chi.2004.title: "Sự xuất hiện của [expedition_initiator.GetAdjectiveWithNoTooltip] $expedition_name_treasure_voyage$"
- flavor_chi.2004.desc: "Khi bình minh ló dạng, cư dân [target_stop.GetRank.GetName] của [target_stop.GetName] được chào đón bằng một cảnh tượng vừa kinh hoàng vừa đáng kinh ngạc. Toàn bộ đường chân trời phía trên [coastal_sea_tile.GetName] bị bao phủ bởi những con tàu không ai khác ngoài [GetInternationalOrganization('middle_kingdom').GetName], [expedition_initiator.GetLongName]. Người chỉ huy hạm đội, $expedition_leader_name$, ngay lập tức cập bến cảng của chúng tôi và được phép tiếp tế tại [target_stop.GetNameWithNoTooltip]. Điều xảy ra tiếp theo thực sự kỳ lạ, khi các thủy thủ [expedition_initiator.GetAdjectiveWithNoTooltip] liên lạc với các viên chức địa phương, tặng họ rất nhiều quà và yêu cầu được diện kiến [ROOT.GetCountry.GetGovernment.GetRulerTitle]."
- flavor_chi.2004.a: "Chào mừng họ đến với [ROOT.GetCountry.GetGovernment.GetCourtTitle]!"
- flavor_chi.2004.a.entry: "Chào mừng họ đến với tòa án!"
-
- flavor_chi.2005.title: "Khán giả của [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
- flavor_chi.2005.desc: "Đoàn tùy tùng $expedition_leader_name$ và $expedition_leader_name_herhis$ cuối cùng cũng đã liên lạc được với [ROOT.GetCountry.GetGovernment.GetRulerTitle] nhân từ của chúng ta. Hạm đội hùng mạnh và vô số quà tặng của họ đã gây ấn tượng sâu sắc với tất cả chúng ta, vì vậy chúng ta vô cùng kinh ngạc khi họ đề nghị với chúng ta một mối quan hệ [ShowSubjectTypeName('tributary')] dưới sự cai trị của [expedition_initiator.GetAdjective]. Có lẽ, việc lệ thuộc vào một quốc gia hùng mạnh như vậy sẽ mang lại cho chúng ta nhiều lợi ích hơn vẻ bề ngoài."
- flavor_chi.2005.a: "Tình bạn có cái giá của nó."
- flavor_chi.2005.b: "Chúng tôi hoàn toàn không chấp nhận điều đó!"
-
-
-
- chinese_expedition_resolution_tt: "Trong những tháng tới, người Trung Quốc $expedition_name_treasure_voyage$ sẽ ở lại cảng [target_stop.GetName] của chúng tôi. Chúng tôi sẽ tiếp đón [events|e], cho phép chúng tôi tương tác với họ và điều đó sẽ thay đổi quan điểm của họ về chúng tôi. Tùy thuộc vào ý kiến vào cuối kỳ nghỉ, chúng ta sẽ nhận được các kết quả khác nhau:\n\nTuân thủ (#y 67#! - #y 100#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_positive', ROOT.GetCountry.MakeScope.Self)]\nThuận lợi (#y 33#! - #y 66#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_positive', ROOT.GetCountry.MakeScope.Self)]\nLạnh nhạt (#y -32#! - #y 32#!):\n$NOTHING_HAPPENS_EFFECT$\nThiếu tôn trọng (#y -66#! - #y -33#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_negative', ROOT.GetCountry.MakeScope.Self)]\nKiêu ngạo (#y -100#! - #y -67#!):\n[ShowScriptedEffectForScope('chi_expedition_resolution_very_negative', ROOT.GetCountry.MakeScope.Self)]"
-
- flavor_chi.2006.title: "Quà tặng phù hợp"
- flavor_chi.2006.desc: "Sau khi hoàn thành nhiệm vụ tại [ROOT.GetCountry.GetName], hạm đội kho báu của [expedition_initiator.GetName] hiện đang bổ sung nguồn cung cấp, dự kiến sẽ khởi hành trong vòng vài tháng tới. Theo thông lệ, chúng ta nên cung cấp cho họ những gì tốt nhất mà [ROOT.GetCountry.GetFlavorRank] có thể mang đến như một lời cảm ơn và để khẳng định mối quan hệ [ShowSubjectTypeName('tributary')] của chúng ta."
- flavor_chi.2006.a: "Hãy thể hiện lòng hào phóng của chúng ta với họ."
- flavor_chi.2006.gift: "Hãy cho họ thấy thế mạnh của chúng ta."
- flavor_chi.2006.b: "Chúng ta không đủ khả năng chi trả..."
-
- flavor_chi.2007.title: "Đoàn thám hiểm khởi hành"
- flavor_chi.2007.desc: "Cuối cùng, đoàn tàu chở kho báu [expedition_initiator.GetAdjective] đã chính thức khởi hành [target_stop.GetName]. Chúng tôi đã dành cho họ sự hiếu khách tuyệt vời và hy vọng chuyến đi của họ sẽ tràn đầy may mắn."
- flavor_chi.2007.a: "Tạm biệt!"
- chi_fleet_will_depart: "[expedition_initiator.GetAdjective] đoàn thám hiểm sẽ khởi hành từ [ROOT.GetCountry.GetName]."
-
- chinese_expedition_opinion: "Quỹ Thám hiểm Kho báu"
- based_on_expedition_opinion: "Dựa trên $chinese_expedition_opinion$ (Hiện tại: [ROOT.GetVariable('chinese_expedition_opinion').GetValue]), những điều sau đây sẽ xảy ra:"
-
- flavor_chi.2008.title: "Sự trở lại của $expedition_name_treasure_voyage$"
- flavor_chi.2008.desc: "Hạm đội mà chúng ta đã phái đi nhiều năm trước đến [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] cuối cùng đã trở về, mang theo nhiều sứ giả và quà tặng mà họ nhận được trong chuyến đi dài. $expedition_leader_name$ hiện đang hướng về kinh đô của chúng ta cùng với của cải và các đại diện nước ngoài."
- flavor_chi.2008.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
- flavor_chi.2008.a.entry: "$common_string_brilliant$"
-
- flavor_chi.2009.title: "Buổi gặp gỡ với [ROOT.GetCountry.GetGovernment.GetRulerTitle]"
- flavor_chi.2009.desc: "$expedition_leader_name$ cuối cùng đã trở lại [ROOT.GetCountry.GetCapital.GetName] trong sự chào đón nồng nhiệt và hân hoan. Trong đoàn của họ có nhiều phái viên từ các quốc gia họ đã đến thăm, những người sẵn sàng tuyên thệ trung thành với [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Chúng tôi rất vui mừng với quyết định đến đây của họ."
- flavor_chi.2009.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
- flavor_chi.2009.a.entry: "$common_string_brilliant$"
-
- flavor_chi.2010.title: "Kết thúc chuyến thám hiểm"
- flavor_chi.2010.desc: "$expedition_name_treasure_voyage$ cuối cùng cũng đã kết thúc. Chúng ta hãy cùng xem xét liệu khoản đầu tư của mình có đáng giá hay không và cân nhắc xem có nên gửi thêm một cái nữa trong tương lai hay không vì đây là một việc tốn kém."
- flavor_chi.2010.a: "Chúng ta cần nhiều nhiệm vụ như vậy hơn nữa."
-
- flavor_chi.2011.title: "Các tuyến đường đã được khám phá"
- flavor_chi.2011.desc: "Mặc dù chuyến thám hiểm của chúng tôi đến [ROOT.GetVariable('chinese_treasure_target_location').GetLocation.GetName] không mang tính chất khám phá, nhưng việc liên lạc với các nhà cai trị địa phương dọc đường đã cho phép các nhà thám hiểm của chúng tôi khám phá ra những tuyến đường mới. Khi họ trở về, chúng ta có thể sử dụng chuyên môn này để lập bản đồ tốt hơn về các vùng đất nằm ngoài [GetInternationalOrganization('middle_kingdom').GetName]."
- flavor_chi.2011.a: "Thế giới này còn nhiều điều hơn là chỉ [GetInternationalOrganization('middle_kingdom').GetNameWithNoTooltip]?"
- flavor_chi.2011.a.entry: "Thế giới này còn nhiều điều hơn là chỉ $middle_kingdom$?"
-
- chi_we_will_gift_cloves: "Chúng tôi sẽ tặng [expedition_initiator.GetName] một món quà trị giá [ShowGoodsName('cloves')]."
- chi_we_will_gift_giraffe: "Chúng tôi sẽ tặng [expedition_initiator.GetName] một con hươu cao cổ."
- chi_we_will_gift_persian_blue: "Chúng tôi sẽ tặng [expedition_initiator.GetName] một món quà từ địa phương [ShowGoodsName('dyes')] của chúng tôi."
-
- flavor_chi.2012.title: "Một loài thú kỳ lạ"
- flavor_chi.2012.desc: "$expedition_name_treasure_voyage$ của chúng ta đã mang về một sinh vật thực sự đặc biệt và nổi bật cho [ROOT.GetCountry.GetGovernment.GetCourtTitle] của [ROOT.GetCountry.GetGovernment.GetRulerTitle]! Đó là một con thú khổng lồ với cái cổ dài và được bao phủ bởi những đốm sẫm màu, và nó đã được gọi là hươu cao cổ ở nước ngoài. Tuy nhiên, các cận thần của chúng ta đã xác định sinh vật này với [ShowCultureGroupName('chinese_group')] #italic qílín#! huyền thoại, biểu thị một kỷ nguyên vàng sắp tới dưới sự cai trị của một vị vua lừng lẫy. Chúng ta có thể chấp nhận lý thuyết này, củng cố uy tín của mình, nhưng đồng thời cũng đặt ra những kỳ vọng cao hơn cho hành động của chúng ta."
- flavor_chi.2012.a: "Đó là qílín #italic huyền thoại#!!"
- flavor_chi.2012.b: "Quả là một sinh vật tuyệt vời."
-
- flavor_chi.2013.title: "Màu sắc của những điều kỳ diệu"
- flavor_chi.2013.desc: "Cuộc thám hiểm vĩ đại của chúng tôi đã mang về một loại thuốc nhuộm kỳ lạ từ [ShowSubContinentName('middle_east')]. Một màu xanh đậm, nó đã được xác định là một nguồn tài nguyên hoàn hảo có thể được sử dụng để sản xuất [ShowGoodsName('pottery')] nổi tiếng của chúng tôi. Đủ [ShowGoodsName('dyes')] đã được mang về để chúng tôi sử dụng trong sản xuất của mình."
- flavor_chi.2013.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
- flavor_chi.2013.a.entry: "$common_string_brilliant$"
-
- flavor_chi.2014.title: "Một hương vị khó quên"
- flavor_chi.2014.desc: "Trong khi [ShowRegionName('indonesia_region')] chắc chắn nổi tiếng với các loại gia vị, $expedition_name_treasure_voyage$ của chúng tôi đã đến thăm một khu vực nơi trồng rất nhiều loại [ShowGoodsName('cloves')] đặc biệt - [ShowAreaName('moluccas_area')]. Người dân địa phương ở đó đã chào đón đoàn thám hiểm của chúng tôi một cách nồng hậu và đã tặng chúng tôi rất nhiều loại gia vị tuyệt vời đó như một món quà. [ROOT.GetCountry.GetGovernment.GetCourtTitle] và [ROOT.GetCountry.GetGovernment.GetRulerTitle] sẽ thưởng thức chúng trong những tháng tới."
- flavor_chi.2014.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
- flavor_chi.2014.a.entry: "$common_string_brilliant$"
-
- flavor_chi.2015.title: "Kẻ hèn nhát đã bị phát hiện"
- flavor_chi.2015.desc: "Trong suốt $expedition_name_treasure_voyage$, $expedition_leader_name$ và $expedition_leader_name_herhis$, các thủy thủ trung thành đã tìm ra một kẻ bất đồng chính kiến cấp cao tên là [extradited_character.GetName]. [extradited_character.GetShortNameWithNoTooltip] đã trốn thoát khỏi [ROOT.GetCountry.GetName] từ lâu, chạy trốn khỏi công lý. Tuy nhiên, đoàn thám hiểm của chúng tôi không chỉ tìm thấy [extradited_character.GetHerHim] mà còn giải cứu [extradited_character.GetHerHim] khỏi những người canh giữ trại tị nạn [extradited_character.GetHerHis] ở [asylum_country.GetName] và họ đã đưa [extradited_character.GetHerHim] trở lại $china$ để công lý được thi hành."
- flavor_chi.2015.a: "Hãy bóp cổ tên tội phạm vặt vãnh này!"
- flavor_chi.2015.b: "Hãy chặt đầu [extradited_character.GetHerHim]."
- flavor_chi.2015.b.entry: "Hãy chặt đầu hắn."
- flavor_chi.2015.c: "Phát hành #italic língchí,#! cắt chậm."
- flavor_chi.2015.d: "Xin thứ lỗi cho người bất đồng chính kiến, [extradited_character.GetHerHis] kỹ năng có thể hữu ích."
- flavor_chi.2015.d.entry: "Xin thứ lỗi cho người bất đồng chính kiến, kỹ năng của anh ta có thể hữu ích."
-
- flavor_chi.2016.title: "Thực thi [executed_character.GetNameWithNoTooltip]"
- flavor_chi.2016.desc: "[executed_character.GetName] là một kẻ bỏ trốn khỏi [executed_character.GetBirthLocation.GetArea.GetName], gia đình hắn đã trở thành cướp biển sau khi [ShowPolicyName('haijin_policy')] được thực thi. Sau khi [executed_character.GetHerHis] bỏ trốn, [executed_character.GetShortNameWithNoTooltip] trở thành thủ lĩnh cướp biển ở [loser_country.GetName] và sau đó tiến hành các trận chiến chống lại $expedition_leader_name$ ngoài khơi bờ biển của [loser_country.GetFlavorRank]. Giờ đây, đã đến lúc phải trừng trị [executed_character.GetNameWithNoTooltip] để làm gương."
- flavor_chi.2016.a: "Công lý đã được thực thi."
-
- flavor_chi.2017.title: "Một vị vua ngang ngược"
- flavor_chi.2017.desc: "Trong $expedition_name_treasure_voyage$, $expedition_leader_name$ và $expedition_leader_name_herhis$ hạm đội lớn của chúng tôi đã bắt được một tù nhân cấp cao - [loser_character.GetName], trước đây là [loser_country.GetGovernment.GetRulerTitle] của [loser_country.GetLongName]. Tuy nhiên, sự phản bội và thiếu tôn trọng của [loser_country.GetNameWithNoTooltip] đã dẫn đến [loser_character.GetHerHim] một thất bại nhanh chóng, nơi [loser_character.GetSheHe] bị bắt làm tù binh."
- flavor_chi.2017.a: "Lấy [loser_character.GetHerHim] làm ví dụ."
- flavor_chi.2017.a.entry: "Hãy lấy hắn làm gương."
- flavor_chi.2017.b: "Hãy thể hiện thái độ nhân ái."
-
- flavor_chi.2018.title: "Số phận của [loser_country.GetNameWithNoTooltip]"
- flavor_chi.2018.desc: "Vị vua ngu ngốc của [loser_country.GetName] đã từng bất chấp ý muốn của [GetInternationalOrganization('middle_kingdom').GetName] do $expedition_leader_name$ và đoàn thám hiểm $expedition_leader_name_herhis$ đại diện. Sau một cuộc xung đột dữ dội, [loser_country.GetLongNameWithNoTooltip] đã bị đánh bại và một [loser_country.GetGovernment.GetRulerTitle] tạm thời được thiết lập trong khi chúng ta quyết định phải làm gì với họ."
- flavor_chi.2018.a: "Hãy cử [target_character_for_viceroyalty.GetNameWithNoTooltip] đến cai trị với tư cách là phó vương của chúng ta."
- flavor_chi.2018.a.entry: "Hãy cử ông ta đến cai trị với tư cách là phó vương của chúng ta."
- flavor_chi.2018.b: "Người đứng đầu địa phương có thể ở lại."
-
- flavor_chi.2019.title: "Phó vương từ [expedition_initiator.GetNameWithNoTooltip]"
- flavor_chi.2019.desc: "Chúng tôi đã nhận được tin từ [GetInternationalOrganization('middle_kingdom').GetName]. Họ đã sắp xếp để tiểu bang của chúng tôi được cai trị bởi phó vương của họ, [target_character_for_viceroyalty.GetName], người sẽ tiếp tục cai trị chúng tôi theo mối quan hệ [ShowSubjectTypeName('tributary')] trong tương lai gần. Số phận của chúng tôi thật đáng buồn, bị thống trị bởi những kẻ chiến thắng trong chiến tranh."
- flavor_chi.2019.a: "Chúng ta sẽ rũ bỏ ách nô lệ này vào thời điểm thích hợp."
-
- flavor_chi.2020.title: "Quà tặng từ phương xa"
- flavor_chi.2020.desc: "Trong suốt cuộc thám hiểm, các thủy thủ của chúng tôi đã được tặng nhiều hàng hóa và vật phẩm địa phương, nay đã được mang đến $china$. Những thứ đó ít có giá trị tiền tệ đối với chúng tôi, nhưng chúng lại làm cho [GetInternationalOrganization('middle_kingdom').GetName] được nhìn nhận một cách tích cực và chắc chắn sẽ nâng cao uy tín của chúng tôi trong nhiều năm tới."
- flavor_chi.2020.a: "Chúng tôi không mong đợi điều gì khác hơn."
-
- flavor_chi.2021.title: "Cái chết của [target.GetNameWithNoTooltip]"
- flavor_chi.2021.desc: "Chúng tôi nhận được tin rằng người lãnh đạo $expedition_name_treasure_voyage$ của chúng tôi, $expedition_leader_name$, đã qua đời trong chuyến hành trình $expedition_leader_name_herhis$. Người chỉ huy thứ hai, [new_leader.GetName], đã tiếp quản quyền chỉ huy và sẽ phải dẫn dắt cuộc hành trình một mình."
- flavor_chi.2021.a: "Đừng để điều này trở thành điềm báo về những điều tồi tệ sắp xảy ra."
- chi_new_expedition_leader: "[new_leader.GetName] hiện là người lãnh đạo của $expedition_name_treasure_voyage$ chúng ta."
-
- flavor_chi.2022.title: "Thiếu tiền"
- flavor_chi.2022.desc: "Chúng tôi đã nhận được thông tin rằng $expedition_name_treasure_voyage$ đang trên đường trở về [ROOT.GetCountry.GetName] do thiếu quà tặng để tiến hành ngoại giao. Có lẽ lần sau chúng ta nên cấp kinh phí phù hợp hơn cho các chuyến thám hiểm của mình."
- flavor_chi.2022.a: "Điều này thật đáng xấu hổ."
- chi_expedition_is_returning_to_china: "$expedition_name_treasure_voyage$ hiện đang trên đường trở về [ROOT.GetCountry.GetName]."
-
- show_current_chinese_expedition_amount: "[COUNTRY.MakeScope.GetVariable('chinese_expedition_opinion').GetValue]"
- change_amount_of_treasure_voyage_tt: "Lượng hàng hóa được vận chuyển bởi $expedition_name_treasure_voyage$ tăng thêm $VALUE|+$."
- change_amount_of_treasure_voyage_tt_neg: "Lượng hàng hóa được vận chuyển bởi $expedition_name_treasure_voyage$ giảm đi $VALUE|-$."
- change_opinion_of_expedition: "$chinese_expedition_opinion$ hướng về phía chúng ta được tăng thêm $VALUE|0Y$. (Hiện tại: $show_current_chinese_expedition_amount$)"
- change_opinion_of_expedition_neg: "Lượng $chinese_expedition_opinion$ hướng về phía chúng ta giảm đi $VALUE|0Y$. (Hiện tại: $show_current_chinese_expedition_amount$)"
- give_gold_to_expedition: "$VALUE|2Y$ sẽ được tặng cho $expedition_name_treasure_voyage$."
- chi_gift_received_count: "Chúng tôi đã nhận được [ROOT.GetVariable('gifts_received').GetValue|2+=] trong [gold|e] được chuyển đổi thành:"
-
- flavor_chi.2100.title: "Hạm đội Kho báu mắc kẹt trong cơn bão"
- flavor_chi.2100.desc: "Trong suốt hành trình, hạm đội kho báu vĩ đại nhất của chúng ta đã gặp phải một kẻ thù vô cùng nguy hiểm: không ai khác ngoài sức mạnh khủng khiếp của thiên nhiên dưới hình dạng một cơn bão lớn đã bất ngờ ập đến, khiến ngay cả những thủy thủ giàu kinh nghiệm nhất cũng phải choáng váng. Nhiều tàu thuyền đã bị chìm trong thảm họa này, và chúng ta cũng mất đi rất nhiều quà tặng và hàng hóa quý giá."
- flavor_chi.2100.a: "[ROOT.GetCountry.Custom('common_string_nothing_we_can_do')]"
- flavor_chi.2100.a.entry: "$common_string_nothing_we_can_do_about_it$"
-
- flavor_chi.2101.title: "Đụng độ với hạm đội cướp biển"
- flavor_chi.2101.desc: "Trong khi đang đi thuyền qua [target_location.GetTopography.GetName] của [target_location.GetName], Hạm đội Kho báu huy hoàng của chúng ta dưới sự giám sát của $expedition_leader_name$ đã chạm trán với một hạm đội cướp biển hung hãn. Tất nhiên, những người lính dũng cảm của chúng ta sẽ không run sợ, và ngay lập tức giao chiến với kẻ thù trong một trận đánh quyết định, nơi bọn côn đồ của kẻ thù đã bị đánh bại hoàn toàn và các thủ lĩnh của chúng bị bắt giữ. Tuy nhiên, cuộc giao chiến như vậy không tránh khỏi tổn thất về nhân lực và tàu thuyền, tước đoạt nhiều nguồn lực của hạm đội hùng mạnh của chúng ta."
- flavor_chi.2101.a: "Điều này sẽ giúp chúng ta nhận được sự đánh giá cao."
-
- flavor_chi.2200.title: "Tìm kiếm người phiên dịch"
- flavor_chi.2200.desc: "Xa nhà như vậy, các đại diện của Đoàn Thám hiểm Kho báu [ShowCultureGroupName('chinese_group')] đang gặp khá nhiều khó khăn trong việc giao tiếp hiệu quả với chúng tôi, nhưng họ vẫn đặt mục tiêu tiếp tục hành trình, sớm gặp gỡ những người thuộc nhiều nền văn hóa mà họ chưa từng tiếp xúc trước đây. Để tiếp tục chuyến đi, họ đã yêu cầu chúng tôi cung cấp một thông dịch viên địa phương để phiên dịch cho họ."
- flavor_chi.2200.a: "Tìm phiên dịch viên ngay bây giờ!"
- flavor_chi.2200.b: "Đó là vấn đề của họ, không phải của chúng ta."
-
- flavor_chi.2201.title: "Chia sẻ bản đồ"
- flavor_chi.2201.desc: "$expedition_name_treasure_voyage$ đã yêu cầu chúng tôi chia sẻ bản đồ các tuyến đường thủy địa phương với họ. Chúng tôi không có nghĩa vụ phải làm vậy, nhưng việc đáp ứng yêu cầu của họ sẽ được xem là một cử chỉ thiện chí và sẽ được $expedition_leader_name$ và các nhân vật ưu tú khác [ShowCultureGroupName('chinese_group')] hiện đang đóng quân tại $expedition_location_name$ đánh giá cao."
- flavor_chi.2201.a: "Hãy chia sẻ những gì chúng ta có."
- flavor_chi.2201.b: "Chúng tôi không có bản đồ nào như vậy để chia sẻ."
-
- flavor_chi.2202.title: "Chi phí bóc lột"
- flavor_chi.2202.desc: "Do các thủy thủ của $expedition_name_treasure_voyage$ không quen thuộc với khu vực này, người dân địa phương [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã lập các chợ ở vùng lân cận bến cảng $expedition_location_name$. Những chợ này cung cấp cho du khách các mặt hàng địa phương với một mức giá nhất định, và đó chính là vấn đề, vì những thương nhân tham lam hơn đã quyết định lợi dụng sự tuyệt vọng của các thủy thủ để nâng giá lên mức cắt cổ. Giá cả đã tăng cao đến mức ở một số nơi, một cuộc ẩu đả có vũ trang đã nổ ra trên đường phố, gây ra tình trạng bất ổn ở [fleet_loc.GetRank.GetName]."
- flavor_chi.2202.a: "Hãy trừng phạt [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('burghers_estate')]!"
- flavor_chi.2202.a.entry: "Hãy trừng phạt $burghers_estate$!"
- flavor_chi.2202.b: "Hãy bắt các thủy thủ chịu trách nhiệm."
-
- flavor_chi.2203.title: "Cảm giác bị sỉ nhục"
- flavor_chi.2203.desc: "[ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng tôi vô cùng khó chịu với sự quan tâm mà chúng tôi dành cho $expedition_name_treasure_voyage$. Họ coi [ShowCultureGroupName('chinese_group')] là những kẻ xâm lược kiêu ngạo, không xứng đáng nhận được sự hiếu khách hay đặc quyền nào mà chúng tôi đã dành cho họ trong thời gian họ lưu trú. Do đó, [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] yêu cầu chúng tôi thu hồi một số đặc quyền và cho họ thấy rằng họ không ở trên đất của họ."
- flavor_chi.2203.a: "Hãy làm theo yêu cầu của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
- flavor_chi.2203.a.entry: "Hãy làm theo yêu cầu của $nobles_estate$."
- flavor_chi.2203.b: "Chúng ta không thể mạo hiểm làm mất lòng [ShowCultureGroupNameWithNoTooltip('chinese_group')]."
-
- flavor_chi.2204.title: "Một sai lầm tôn giáo"
- flavor_chi.2204.desc: "Các thủy thủ của Đoàn Thám hiểm Kho báu [ShowCultureGroupName('chinese_group')], vốn không quen với phong tục [ROOT.GetCountry.GetReligion.GetAdjective] của chúng tôi, đã phạm một hành vi phạm thánh đối với đức tin của chúng tôi. Điều này đã gây ra sự phẫn nộ trong số [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], những người đang kêu gọi người lãnh đạo đoàn thám hiểm, $expedition_leader_name$, phải đứng ra xin lỗi vì sự thiếu lịch sự này."
- flavor_chi.2204.a: "Yêu cầu lời xin lỗi từ $expedition_leader_name_tooltipless$."
- flavor_chi.2204.b: "Hãy bỏ qua lỗi lầm nhỏ này."
-
- flavor_chi.2205.title: "Yêu cầu dẫn độ"
- flavor_chi.2205.desc: "$expedition_name_treasure_voyage$ đã xác định một trong những cận thần của chúng ta, [target_escapee.GetName], là kẻ đào tẩu khỏi [expedition_initiator.GetName]. Giới tinh hoa của chuyến đi [ShowCultureGroupName('chinese_group')], đứng đầu là $expedition_leader_name$, yêu cầu [target_escapee.GetShortNameWithNoTooltip] phải được giao nộp cho họ và dẫn độ trở lại [GetInternationalOrganization('middle_kingdom').GetName], nơi anh ta có thể bị xét xử."
- flavor_chi.2205.a: "Hãy đáp ứng yêu cầu của họ."
- flavor_chi.2205.b: "Yêu cầu vô lý!"
-
- flavor_chi.2206.title: "Diễn tập chung của quân đội"
- flavor_chi.2206.desc: "Trong thời gian lưu trú kéo dài, $expedition_leader_name$, người lãnh đạo của $expedition_name_chinese_expedition$, đã đề nghị lực lượng của họ và của chúng ta tham gia các cuộc tập trận quân sự chung. Những cuộc tập trận như vậy có thể mang lại lợi ích cho cả hai bên và thể hiện sự tin tưởng sâu sắc giữa hai bên. Tuy nhiên, vẫn có một số rủi ro tiềm ẩn khi tập trận với binh lính nước ngoài và chúng ta vẫn phải thận trọng. Quân đội đóng quân gần nhất với $expedition_location_name$ là [target_unit.GetName] sẽ là lực lượng cùng huấn luyện với Trung Quốc."
- flavor_chi.2206.a: "Hãy chấp nhận đề xuất này."
- flavor_chi.2206.b: "Chúng ta luôn có quyền từ chối."
-
- flavor_chi.2207.title: "Đề nghị [ShowCultureGroupNameWithNoTooltip('chinese_group')] Trợ giúp"
- flavor_chi.2207.desc: "Khi [ShowCultureGroupNameWithNoTooltip('chinese_group')] $expedition_name_treasure_voyage$ đến $expedition_location_name$, họ không ngờ lại thấy [ROOT.GetCountry.GetLongName] đang trong một cuộc chiến đẫm máu, vậy mà họ lại ở đây. Tuy nhiên, [expedition_initiator.GetLongName] không coi trọng kẻ thù của chúng ta trong chiến tranh và do đó, sẵn sàng giúp đỡ chúng ta trong cuộc xung đột này."
- flavor_chi.2207.a: "Chúng tôi sẽ chấp nhận bất kỳ sự giúp đỡ nào mà chúng tôi có thể nhận được."
- flavor_chi.2207.b: "Đây là cuộc chiến của chúng ta, không phải của họ."
-
- flavor_chi.2208.title: "[ShowCultureGroupNameWithNoTooltip('chinese_group')] Hỗ trợ những người đi tìm kho báu [from.GetNameWithNoTooltip]"
- flavor_chi.2208.desc: "Các điệp viên của chúng ta thông báo cho chúng ta về một lực lượng $expedition_name_treasure_voyage$ khá lớn do $expedition_leader_name$ lãnh đạo, được khởi xướng bởi [expedition_initiator.GetLongName]. Sau khi đến cảng $expedition_location_name$ của kẻ thù, chúng đã quyết định nhúng tay vào cuộc chiến và hỗ trợ kẻ thù [from.GetName] của chúng ta trong cuộc chiến chống lại chúng ta!"
- flavor_chi.2208.a: "Chúng ta sẽ không bao giờ tha thứ cho [ShowCultureGroupNameWithNoTooltip('chinese_group')]!"
-
- flavor_chi.2209.title: "Yêu cầu xây dựng nhà thờ Hồi giáo"
- flavor_chi.2209.desc: "Người lãnh đạo của $expedition_name_chinese_expedition$, một thủy thủ tên là $expedition_leader_name$, cũng là một tín đồ sùng đạo của [target_religion.GetName]. Vì nhiều thành viên trong hạm đội $expedition_leader_name_herhis$ theo cùng một tín ngưỡng, họ đã yêu cầu được phép xây dựng một nhà thờ Hồi giáo để hỗ trợ cộng đồng [target_religion.GetAdjectiveWithNoTooltip] địa phương."
- flavor_chi.2209.a: "Cấp phép xây dựng."
- flavor_chi.2209.b: "Hãy cảnh báo họ về những hành vi xâm phạm đó."
-
- flavor_chi.2210.title: "[ShowCultureGroupNameWithNoTooltip('chinese_group')] Cộng đồng người di cư ở $expedition_location_name_tooltipless$"
- flavor_chi.2210.desc: "Nơi đây là quê hương của $expedition_location_name$ có một cộng đồng người [ShowCultureGroupName('chinese_group')] di cư đáng kể đã phát triển ở đây trong nhiều thập kỷ. Ban đầu đến đây với tư cách là thương nhân, các thương nhân [ShowCultureGroupNameWithNoTooltip('chinese_group')] đã lấy vợ từ phụ nữ địa phương và định cư ở đây, thích nghi với môi trường mới và đóng một vai trò quan trọng trong xã hội của chúng ta. Giờ đây, với sự xuất hiện của $expedition_name_treasure_voyage$ từ [expedition_initiator.GetName], $expedition_leader_name$ đã quyết định hỗ trợ cộng đồng người di cư đó."
- flavor_chi.2210.a: "Hãy khuyến khích điều này."
- flavor_chi.2210.b: "Hãy ngăn chặn chúng!"
-
- flavor_chi.2211.title: "Binh lính ổn định chỗ ở"
- flavor_chi.2211.desc: "Một số ít binh lính từ $expedition_name_chinese_expedition$ đã được xuất ngũ và được phép định cư ở $expedition_location_name$. Họ đã lấy vợ người bản địa và các mối quan hệ của họ có thể hữu ích cho chúng ta về lâu dài."
- flavor_chi.2211.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
- flavor_chi.2211.a.entry: "$common_string_alright$"
-
- flavor_chi.2212.title: "Sự can thiệp từ $expedition_name_treasure_voyage$"
- flavor_chi.2212.desc: "Khi $expedition_name_chinese_expedition$ đến $expedition_location_name$, họ thấy [ROOT.GetCountry.GetFlavorRank] của chúng tôi đang vướng vào một cuộc nội chiến đẫm máu. Mặc dù hoàn cảnh như vậy thường sẽ khiến nhiều du khách e ngại, $expedition_leader_name$ và $expedition_leader_name_herhis$ $expedition_name_treasure_voyage$ lại thích chính nghĩa của [ROOT.GetCountry.GetAdjective] và đang đề nghị hỗ trợ quân sự cho chúng tôi nhân danh [GetInternationalOrganization('middle_kingdom').GetName]."
- flavor_chi.2212.a: "Chúng tôi sẽ chấp nhận mọi sự giúp đỡ mà chúng tôi có thể nhận được."
- flavor_chi.2212.b: "Chúng ta không cần sự giúp đỡ của họ."
-
- flavor_chi.2213.title: "$flavor_chi.2212.title$"
- flavor_chi.2213.desc: "Bọn $expedition_name_chinese_expedition$ đê tiện đã quyết định chọn phe trong [target_war.GetName] của chúng ta. Và bất chấp sự khôn ngoan của $expedition_leader_name$, thủ lĩnh của chúng, chúng đã đưa ra lựa chọn sai lầm, chọn ủng hộ [country_at_war_with.GetName] thay vì giúp đỡ [ROOT.GetCountry.GetName]. Chúng ta sẽ nghiền nát chúng trên chiến trường."
- flavor_chi.2213.a: "Chúng ta sẽ không quên điều này!"
-
- flavor_chi.2214.title: "[ShowCultureGroupNameWithNoTooltip('chinese_group')] Khinh miệt"
- flavor_chi.2214.desc: "Quan điểm giữa [ROOT.GetCountry.GetName] và những vị khách của chúng ta, $expedition_name_treasure_voyage$, đã xuống mức chưa từng có. Trong những ngày gần đây, đã có nhiều cuộc đụng độ giữa quân đồn trú của chúng ta và các thủy thủ nước ngoài, nhưng trên danh nghĩa, các vị khách của chúng ta vẫn duy trì quan hệ, dù có phần hời hợt. Tuy nhiên, những sự kiện gần đây đã làm xấu thêm mối quan hệ đó và $expedition_leader_name$ vừa lên án [ROOT.GetCountry.GetLongNameWithNoTooltip] và các giá trị của nó, còn $expedition_name_chinese_expedition$ đang chuẩn bị rời khỏi $expedition_location_name$ trước khi căng thẳng leo thang hơn nữa."
- flavor_chi.2214.a: "Chúng ta phải hàn gắn lại mối quan hệ."
- flavor_chi.2214.b: "Thật đáng mừng khi nó đã đi!"
-
- chinese_interregnum: "[THIS.GetCountry.GetName] sẽ được đặt trong thời kỳ [ShowCultureGroupName('chinese_group')] chuyển tiếp."
-
- flavor_chi.2215.title: "Một yêu cầu hiếu chiến"
- flavor_chi.2215.desc: "Lãnh đạo của $expedition_name_treasure_voyage$ $expedition_leader_name_herselfhimself$, $expedition_leader_name$ đã gửi một lời thỉnh cầu nghiêm túc tới chúng tôi, yêu cầu can thiệp quân sự chống lại [target_country.GetName]. Theo những gì chúng tôi biết, vì lý do này hay lý do khác, [target_country.GetAdjectiveWithNoTooltip] [target_country.GetFlavorRank] đã trở thành mục tiêu của [ShowCultureGroupName('chinese_group')], và các thủ lĩnh đoàn thám hiểm đang kêu gọi chúng tôi thi hành hình phạt của Trời đối với [target_country.GetGovernment.GetRulerTitle] bất phục tùng."
- flavor_chi.2215.a: "Chúng tôi sẽ làm theo khuyến nghị của họ."
- flavor_chi.2215.b: "Họ không thể mong đợi chúng ta làm điều đó."
-
- flavor_chi.2216.title: "Chất lượng tưởng niệm không mấy ấn tượng"
- flavor_chi.2216.desc: "Mặc dù họ chưa công khai điều này, nhưng chúng ta có thể biết rằng giới tinh hoa của $expedition_name_treasure_voyage$ không hài lòng với chất lượng quà tặng của chúng ta. Chúng ta đã nghi ngờ điều này từ khi họ tiếp kiến [ROOT.GetCountry.GetGovernment.GetRulerTitle], nhưng báo cáo của các gián điệp của chúng ta, những người đã nghe lén các cuộc trò chuyện của họ, đã xác nhận điều đó."
- flavor_chi.2216.a: "Hãy bồi thường cho họ."
- flavor_chi.2216.b: "Chúng tôi sẽ không làm gì trừ khi họ chủ động liên hệ với chúng tôi về vấn đề này."
-
- flavor_chi.2217.title: "Vụ bê bối tại [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
- flavor_chi.2217.desc: "Trong buổi tiếp kiến với [ROOT.GetCountry.GetGovernment.GetRulerTitle], một thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] đã thốt ra những lời lẽ hết sức đáng khinh về những vị khách [ShowCultureGroupName('chinese_group')] của chúng ta, gây ra cho họ sự xúc phạm lớn. Nếu không có biện pháp gì được thực hiện, $expedition_name_treasure_voyage$ có thể báo cáo vụ việc này cho [expedition_initiator.GetGovernment.GetRulerTitle]."
- flavor_chi.2217.a: "Hãy đưa ra lời xin lỗi chân thành."
- flavor_chi.2217.b: "Hãy tặng họ những món quà thể hiện lời xin lỗi."
- flavor_chi.2217.c: "Chúng ta là ai mà lại có quyền trừng phạt chính người của mình?"
-
- flavor_chi.2218.title: "Xử lý tinh tế"
- flavor_chi.2218.desc: "Giới tinh hoa lãnh đạo $expedition_name_treasure_voyage$ rất hài lòng với lòng hiếu khách và các đặc ân mà chúng tôi đã ban cho họ. Bên cạnh việc trao đổi cống phẩm hiển nhiên, chúng tôi đã cho phép và hỗ trợ họ sửa chữa tàu thuyền. Có thể họ không thể hiện điều đó trực tiếp, nhưng chúng tôi biết rằng họ rất hài lòng với sự đối đãi này."
- flavor_chi.2218.a: "Lòng hiếu khách là chìa khóa!"
- flavor_chi.2218.b: "Đừng để họ hiểu lầm."
-
 
  chi_neighboring_nations_might_get_cb_on_us: "Các khu vực lân cận [nations|e] được $expedition_name_treasure_voyage$ ghé thăm sẽ có cơ hội tuyên bố [war|e] về [ROOT.GetCountry.GetName] với sự ủng hộ của họ."
  not_is_treasure_voyage_active: "Hiện không có $expedition_name_treasure_voyage$ nào đang hoạt động."

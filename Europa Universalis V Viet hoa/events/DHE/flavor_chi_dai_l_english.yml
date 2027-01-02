@@ -16,7 +16,7 @@
  flavor_chi_dai.2.b: "Chúng ta phải đảm bảo [ousted_character.GetNameWithNoTooltip] thoát khỏi bị bắt."
  flavor_chi_dai.2.b.entry: "Chúng ta phải đảm bảo hắn ta trốn thoát khỏi sự bắt giữ."
 
- flavor_chi_dai.3.title: "Cuộc đảo chính ở [ShowAreaNameWithNoTooltip('red_river_delta_area')]"
+ flavor_chi_dai.3.title: "Đảo chính tại [ShowAreaNameWithNoTooltip('red_river_delta_area')]"
  flavor_chi_dai.3.desc: "Một trong những nước chư hầu của chúng ta, [target_country.GetLongName], gần đây đã phải chịu một cuộc đảo chính bất ngờ và thảm khốc. Một trong những cận thần của họ, [target_character.GetName], đã chiếm lấy [target_country.GetFlavorRank] và thiết lập một triều đại mới. Chúng ta khá thờ ơ với sự việc này cho đến khi một trong những người претендент lên ngôi từ triều đại cũ, [claimant_character.GetName], đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta để tìm kiếm sự hỗ trợ nhằm khôi phục lại trật tự cũ."
  flavor_chi_dai.3.a: "Hãy yêu cầu khôi phục lại hiện trạng."
  flavor_chi_dai.3.b: "Đó không phải là vấn đề của chúng ta."
@@ -44,6 +44,7 @@
  flavor_chi_dai.7.desc: "Sự phản kháng ở $jiaozhi_province$ rất đáng kể, khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] ở [ROOT.GetCountry.GetCapital.GetName] vô cùng tức giận. Để thúc đẩy sự hội nhập của tỉnh, các bộ trưởng muốn ban hành các chính sách hỗ trợ sự đồng hóa và Hán hóa người dân [ShowCultureName('vietnamese_culture')] đồng thời thu hút nhiều lao động tài năng đến thủ đô."
  flavor_chi_dai.7.a: "Ban hành các chính sách."
  flavor_chi_dai.7.b: "Chúng sẽ được tích hợp vào thời điểm thích hợp."
+ variable_has_province_of_jiaozhi_tt: "We Hold $jiaozhi_province$"
 
  flavor_chi_dai.8.title: "Cuộc nổi dậy của [target_character.GetNameWithNoTooltip]"
  flavor_chi_dai.8.entry: "Cuộc nổi dậy của Lê Lợi"
@@ -52,7 +53,7 @@
  flavor_chi_dai.8.b: "Hãy đánh bại tên tân binh này!"
 
  flavor_chi_dai.9.title: "[ShowDynastyNameWithNoTooltip('tran_dynasty')] Các cuộc nổi dậy của phe trung thành"
- flavor_chi_dai.9.entry: "Các cuộc nổi dậy của những người trung thành với triều đại Trần$flavor_chi_dai.9.title$"
+ flavor_chi_dai.9.entry: "Các cuộc nổi dậy của những người trung thành với triều đại Trần"
  flavor_chi_dai.9.desc: "Sự cai trị của chúng tôi ở tỉnh $jiaozhi_province$ không được người dân địa phương đánh giá cao, họ thích chế độ tự trị hơn dưới triều đại [ShowDynastyName('tran_dynasty')]. Do đó, nhiều người trong số họ đã tập hợp dưới ngọn cờ của [target_character.GetName], người hứa hẹn sẽ đưa họ trở lại chế độ cai trị truyền thống $DAI_ADJ$."
  flavor_chi_dai.9.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  flavor_chi_dai.9.a.entry: "$common_string_curses$"
@@ -63,7 +64,7 @@
  flavor_chi_dai.10.b: "Chúng ta đã có đủ vấn đề rồi."
 
  flavor_chi_dai.11.title: "Phá vỡ ý chí [ShowCultureNameWithNoTooltip('vietnamese_culture')]"
- flavor_chi_dai.11.entry: "Phá vỡ văn hóa Việt Nam sẽ$flavor_chi_dai.11.title$"
+ flavor_chi_dai.11.entry: "Phá vỡ văn hóa Việt Nam sẽ"
  flavor_chi_dai.11.desc: "Một sắc lệnh đã đến tay quân đội của chúng ta ở [ShowAreaName('red_river_delta_area')]. [target_character.GetName] ra lệnh cho binh lính của chúng ta phải tìm kiếm [ShowCultureName('vietnamese_culture')] kinh sách để đốt chúng, ngoại trừ [ShowReligionGroupAdjective('buddhist')] và sách Đạo giáo. Mặc dù vậy, nhiều binh lính vẫn do dự và có xu hướng đọc chúng trước khi cuối cùng để ngọn lửa thiêu rụi các văn bản."
  flavor_chi_dai.11.a: "Chúng ta phải tăng cường kỷ luật!"
  flavor_chi_dai.11.b: "Hãy hủy bỏ sắc lệnh!"
