@@ -58,7 +58,7 @@
  free_cities.15.title: "Các thành viên của Liên đoàn Thành phố"
  free_cities.15.desc: "[SCOPE.sCountry('fc_league_invitation_target').GetGovernment.GetRuler.GetName] của [SCOPE.sCountry('fc_league_invitation_target').GetName] đã đồng ý hợp tác với chúng ta trong một số vấn đề, chẳng hạn như thương mại, giữ gìn hòa bình hoàng gia và hỗ trợ các tòa án."
  free_cities.15.a: "Chào mừng đến với giải đấu!"
- free_cities.16.title: "[SCOPE.sCountry('fc_league_invitation_target').GetName] Từ chối Liên đoàn Thành phố"
+ free_cities.16.title: "[SCOPE.sCountry('fc_league_invitation_target').GetNameWithNoTooltip] đã Từ chối Liên minh Thành thị"
  free_cities.16.desc: "[SCOPE.sCountry('fc_league_invitation_target').GetGovernment.GetRuler.GetName] của [SCOPE.sCountry('fc_league_invitation_target').GetName] vô cùng tiếc nuối khi phải từ chối hợp tác với [ROOT.GetCountry.GetGovernment.GetRuler.GetName] của [ROOT.GetCountry.GetName]..."
  free_cities.16.a: "Họ sẽ sớm được chứng kiến sự huy hoàng của nền kinh tế hợp nhất của chúng ta và sẽ hối tiếc vì đã không tham gia cùng chúng ta!"
  free_cities.17.title: "Tư cách thành viên Liên đoàn Thành phố"

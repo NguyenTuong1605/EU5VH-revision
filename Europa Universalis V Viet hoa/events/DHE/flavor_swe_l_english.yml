@@ -359,7 +359,7 @@
  flavor_swe.49.historical_info: "Loại đàn vĩ cầm có phím này được cho là đã được phát minh vào đầu thế kỷ 14 ở Uppland, và từ đó đến nay đã trở thành một phần quan trọng của âm nhạc truyền thống của đất nước."
  flavor_swe.49.a: "Đây là thứ âm nhạc dành cho tâm hồn!"
   
- flavor_swe.50.title: "[ShowLocationNameNoTooltip('uppsala')] Đại học"
+ flavor_swe.50.title: "Đại học [ShowLocationNameWithNoTooltip('uppsala')]"
  flavor_swe.50.entry: "Đại học Uppsala"
  flavor_swe.50.desc: "Với việc thành lập Đại học [ShowLocationName('uppsala')], quốc gia chúng ta đã có một bước tiến táo bạo hướng tới vị thế trí tuệ và văn hóa cao hơn. Những giảng đường đại học này sẽ đào tạo ra các học giả, nhà quản lý và nhà thần học, những người sẽ định hình tương lai của [ROOT.GetCountry.GetFlavorRank] chúng ta cho các thế hệ mai sau."
  flavor_swe.50.historical_info: "Đại học Uppsala được thành lập vào năm 1477, với sự chấp thuận của Giáo hoàng Sixtus IV, trở thành cơ sở giáo dục đại học đầu tiên ở Scandinavia. Được thành lập dưới sự hướng dẫn của Tổng giám mục Jakob Ulfsson, trường đại học đã đào tạo các học giả về thần học, luật học và triết học, góp phần củng cố cả Giáo hội Công giáo và năng lực hành chính của Vương quốc Thụy Điển."
@@ -406,9 +406,9 @@
  swe_allows_hsa: "Đặc quyền Hanseatic ở Thụy Điển"
  swe_denies_hsa: "Công ty Hansa Limited tại Thụy Điển"
 
- flavor_swe.56.title: "[ShowGoodsNameNoTooltip('copper')] Tiền đĩa"
+ flavor_swe.56.title: "Tiền Tấm [ShowGoodsNameWithNoTooltip('copper')]"
  flavor_swe.56.entry: "Tiền mạ đồng"
- flavor_swe.56.desc: "Trong nỗ lực tận dụng nguồn dự trữ dồi dào của [ROOT.GetCountry.GetName], chính phủ đã phát hành các đồng xu lớn [ShowGoodsNameNoTooltip('copper')] để bổ sung cho tiền tệ [ShowGoodsName('silver')]. Những đồng xu khổng lồ này, dù mang tính đột phá, nhưng lại cồng kềnh và không thực tế cho việc sử dụng hàng ngày. Chúng đã gây ra sự thất vọng lớn trong [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cũng như các thương nhân nước ngoài. Chúng ta nên tiếp tục dựa vào tiền tệ được bảo đảm bằng [ShowGoodsNameNoTooltip('copper')] hay quay trở lại các phương pháp đúc tiền truyền thống hơn?"
+ flavor_swe.56.desc: "Nhằm tận dụng trữ lượng [ShowGoodsName('copper')] dồi dào của [ROOT.GetCountry.GetName], chính quyền đã phát hành những đồng tiền tấm [ShowGoodsNameWithNoTooltip('copper')] cỡ lớn để bổ sung cho tiền [ShowGoodsName('silver')]. Những đồng tiền khổng lồ này tuy sáng tạo nhưng cồng kềnh, bất tiện khi dùng hằng ngày. Chúng đã khiến [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] cũng như thương nhân nước ngoài hết sức bực bội. Ta nên tiếp tục dồn sức vào đồng tiền bảo chứng bằng [ShowGoodsNameWithNoTooltip('copper')], hay quay về cách đúc tiền truyền thống hơn?"
  flavor_swe.56.historical_info: "Vào giữa thế kỷ 17, Thụy Điển đã giới thiệu những đồng tiền bằng đồng tấm lớn, một số nặng tới 20 kg, như một cách để tận dụng nguồn tài nguyên đồng dồi dào và bù đắp cho sự thiếu hụt bạc. Về mặt kỹ thuật, những đồng tiền này là tiền tệ hợp lệ, nhưng lại tỏ ra rất bất tiện cho việc sử dụng hàng ngày do kích thước và trọng lượng của chúng. Mặc dù mang tính đột phá, chúng đã làm nổi bật những thách thức của việc xây dựng một hệ thống tiền tệ dựa trên các kim loại không quý."
  flavor_swe.56.a: "Đây là một ý tưởng tồi..."
  flavor_swe.56.b: "Thời gian sẽ chứng minh điều này là đúng đắn!"

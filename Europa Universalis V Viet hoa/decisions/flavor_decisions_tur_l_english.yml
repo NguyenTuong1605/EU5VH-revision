@@ -54,7 +54,7 @@
  tur_autonomous_kadiluks_decision.desc: "The #italic Qāḍī#!, the judges in all things important to [ShowReligionGroupAdjective('muslim')] people, have long been a pillar of the state, and the office of Qāḍī a dream for many scholars. But with recent advances in governance and tax farming, the Qāḍī now seek greater autonomy over the #italic Kadiluk#! land grants that they are responsible for. Granting them this, they suggest, would benefit our claim to primacy over all of [ShowReligionGroupNameWithNoTooltip('muslim')], and forever increase the trust between them and the Sublime Porte."
  tur_autonomous_kadiluks_decision.a: "They deserve our trust."
  tur_autonomous_kadiluks_decision.b: "They are powerful enough already."
- has_enabled_kadiluks_privilege: "Đã kích hoạt điều này [estate_privilege|e] thông qua '$flavor_tur.137.title$' [event|e]"
+ has_enabled_kadiluks_privilege: "Đã kích hoạt [estate_privilege|e] này thông qua [decision|e] '$tur_autonomous_kadiluks_decision.title$'"
  tur_autonomous_kadiluks_decision.historical_info: "The Ottoman Empire of the 17th saw a gradual weakening of the sultan's power, with more and more influence being vested into institutions such as the janissaries and the Qāḍī. A Kadiluk was the jurisdiction given to a Qāḍī, and within it, he would oversee both taxation and military conscription. Through the Kadiluks, the Qāḍī could wield significantly influence, especially in the provinces outside immediate centers of royal power, and their status reached a new height after the Edirne Incident in 1703, when sultan Mustafa II was overthrown."
 
  tur_malikane_decision.title: "The $ottoman_tax_farming$ Reform"

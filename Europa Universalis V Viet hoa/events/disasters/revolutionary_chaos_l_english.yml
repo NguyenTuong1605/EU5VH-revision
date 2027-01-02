@@ -83,7 +83,7 @@
  revolutionary_chaos.201.desc: "Những quan điểm bảo thủ của [target_character.GetName] có thể đã nhận được sự đánh giá cao của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] và [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')], nhưng lại mang đến sự thất vọng lớn cho các thành viên của Đệ Tam giai cấp trước đây. Nhiều người đặt câu hỏi liệu tiểu bang của chúng ta có thực sự là một [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] nữa hay không."
  revolutionary_chaos.201.a: "Nhưng tất nhiên là chúng ta có rồi!"
 
- revolutionary_chaos.202.title: "Những nhà cách mạng của [target_province.GetName]"
+ revolutionary_chaos.202.title: "Những Nhà Cách mạng xứ [target_province.GetNameWithNoTooltip]"
  revolutionary_chaos.202.title.fallback: "Những nhà cách mạng của tỉnh"
  revolutionary_chaos.202.desc: "Những kẻ cách mạng đã tập hợp tại [target_province.GetName] để làm suy yếu quyền lực của chúng ta. Chúng yêu cầu điều chỉnh lại hướng đi, hoặc đe dọa chiếm lấy [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName] và chặt đầu chúng ta."
  revolutionary_chaos.202.a: "Hãy tìm cách thỏa hiệp với họ."

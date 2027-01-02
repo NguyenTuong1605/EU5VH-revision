@@ -62,7 +62,7 @@
  nov_ivan_hundred_strong_decision.desc.entry: "The [ShowEstatePrivilegeName('novgorod_ivans_hundred')] already controls the [ShowGoodsName('beeswax')] trade more thoroughly than any single guild ought to, and its officials want more support still. The $nobles_estate$ are quietly asking us to refuse them, fearing a merchant body too powerful to answer to the Veche at all."
  nov_ivan_hundred_strong_decision.a: "Grant them empowered support from the Veche."
  empower_ivan_hundred_privilege: "[ShowEstatePrivilegeName('novgorod_ivans_hundred')] sẽ nhận được những điều sau trong 25 năm:\n#R -5.00%#! [ShowModifierTypeName('global_crown_estate_power')] và #G +20.00%#! [ShowModifierTypeName('global_merchant_capacity_modifier')]"
- ivan_hundred_strengthened_requirement: "Bạn có thể nhận được phần thưởng sau từ $flavor_nov.100.title$ [dynamic_historical_event|e]:"
+ ivan_hundred_strengthened_requirement: "Có thể nhận phần thưởng sau từ [decision|e] $nov_ivan_hundred_strong_decision.title$:"
  variable_ivan_hundred_strengthened_tt: "The [ShowEstatePrivilegeName('novgorod_ivans_hundred')] has been Strengthened"
  ivan_hundred_strengthened: "Củng cố quân Ivan's Hundred"
 
@@ -71,7 +71,7 @@
  nov_ivan_hundred_beeswax_decision.a: "Grant the request for greater influence over the [ShowGoodsNameWithNoTooltip('beeswax')] trade."
  nov_ivan_hundred_beeswax_decision.b: "Prevent the [ShowEstatePrivilegeNameWithNoTooltip('novgorod_ivans_hundred')] from growing stronger."
  ivan_hundred_beeswax_increase: "[ShowEstatePrivilegeName('novgorod_ivans_hundred')] sẽ nhận được những điều sau trong 25 năm:\n#G +10.00%#! [ShowModifierTypeName('selling_efficiency')] và #G +25.00%#! [ShowModifierTypeName('global_beeswax_output_modifier')]"
- ivan_hundred_beeswax_increase_requirement: "Bạn có thể nhận được phần thưởng sau từ $flavor_nov.101.title$ [dynamic_historical_event|e]:"
+ ivan_hundred_beeswax_increase_requirement: "Có thể nhận phần thưởng sau từ [decision|e] $nov_ivan_hundred_beeswax_decision.title$:"
  ivan_hundred_beeswax: "Tăng cường ảnh hưởng đối với hoạt động buôn bán sáp ong"
 
  kbo_serfdom_reform_decision.title: "Continuation of Slave Raids"
@@ -96,8 +96,8 @@
  teu_kulm_law_revised_decision.b: "We will need to cope with this."
  teu_impact_on_kulm_law: "[ShowEstatePrivilegeName('kulm_law')] sẽ được sửa đổi bởi:\n#g +10.0%#! [ShowModifierTypeName('rural_migration_attraction')]\n#r -10.0%#! [ShowModifierTypeName('burghers_estate_max_tax')]"
  teu_impact_on_kulm_law_not_revised: "[ShowEstatePrivilegeName('kulm_law')] sẽ được sửa đổi bởi:\n#r -50.0%#! [ShowModifierTypeName('german_migration_attraction_modifier')]"
- kulm_law_revised_tooltip: "Đã sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua $flavor_teu.11.title$ [event|e]."
- kulm_law_not_revised_tooltip: "Đã chọn không sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua $flavor_teu.11.title$ [event|e]."
+ kulm_law_revised_tooltip: "Đã sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua [decision|e] $teu_kulm_law_revised_decision.title$."
+ kulm_law_not_revised_tooltip: "Đã chọn không sửa đổi [ShowEstatePrivilegeName('kulm_law')] thông qua [decision|e] $teu_kulm_law_revised_decision.title$."
 
  bra_kreditwerk_reformed_decision.title: "Reform the $bra_kreditwerk$"
  bra_kreditwerk_reformed_decision.desc: "Despite the Powers granted to the Kreditwerk, the Institution managed to go into heavy debt, mismanaging our finances to a large degree. Since we are now faced with the immediate bankruptcy of the Kreditwerk, we will have to make a decision regarding its future. There are multiple factions forming within the ranks of our advisors, some advising it to reform the Kreditwerk and put it under the direct administration of the crown, while others recommend the total abolishment of the Institution."
@@ -132,8 +132,8 @@
  nov_tysiatskii_influence_event_happened: "Tysiatskii đã giành được nhiều ảnh hưởng hơn!"
  nov_tysiatskii_influence_event_happened_possible_event: "Tysiatskii có thể sẽ cố gắng khẳng định quyền lực của mình đối với [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] trong tương lai!"
  nov_influential_tysiatskii_benefits: "[ShowEstatePrivilegeName('tysiatskii_privilege')] sẽ nhận được những điều sau trong 30 năm:\n#G +25.00%#! [ShowModifierTypeName('global_nobles_estate_power')] và #G +15.00%#! [ShowModifierTypeName('army_heavy_infantry_power')]"
- nov_influential_tysiatskii_requirement: "Bạn có thể nhận được phần thưởng sau từ $flavor_nov.109.title$ [dynamic_historical_event|e]:"
- nov_tysiatskii_influence_weakened_requirement: "Bạn có thể nhận được phần thưởng sau từ $flavor_nov.109.title$ [dynamic_historical_event|e]:"
+ nov_influential_tysiatskii_requirement: "Có thể nhận phần thưởng sau từ [decision|e] $nov_tysiatskii_influential_decision.title$:"
+ nov_tysiatskii_influence_weakened_requirement: "Có thể nhận phần thưởng sau từ [decision|e] $nov_tysiatskii_influential_decision.title$:"
 
  boh_district_paving_decision.title: "Taxation Rights of the [ShowLocationNameWithNoTooltip('prague')] Districts"
  boh_district_paving_decision.desc: "As the urban borders of [ShowLocationName('prague')] grow, many prominent figures that serve as heads of the various districts of the city, such as the Malá Strana, have come forth demanding the right to tax the citizens that live within their boundaries.\n\nThis move would certainly transfer a lot of influence from the hands of our treasury to that of the [ShowEstateTypeName('nobles_estate')] and must therefore be examined with utmost caution."
@@ -207,7 +207,7 @@
  mam_ablaq_palace_decision.desc.entry: "A citadel that has hosted generations of rulers can still be made to look as though it hosts only the greatest of them. Expanding it with a new mosque-madrasa, a grander audience hall and a Kiswa workshop would say as much about our reign as any campaign, for considerably less blood."
  mam_ablaq_palace_decision.a: "Very well."
  mam_ablaq_palace_decision.b: "We will be frugal, instead."
- unlocked_ablaq_palace_tt: "Chúng tôi đã mở khóa [building|e] này thông qua '$flavor_mam.26.title_fallback$' [event|e]"
+ unlocked_ablaq_palace_tt: "Chúng ta đã mở khóa [building|e] này thông qua [decision|e] '$mam_ablaq_palace_decision.title$'"
 
  son_trans_saharan_decision.title: "Flourishment of the Trans-Saharan Trade"
  son_trans_saharan_decision.desc: "The Trans-Saharan Trade has reached new levels since we dominated the routes. Instead of sitting idly, we can try to expand our outposts in the destinations where our caravans arrive. [ShowLocationName('alexandria')], [ShowLocationName('tunis')], and [ShowLocationName('fez')] specifically, they are the main destinations that should be aided."

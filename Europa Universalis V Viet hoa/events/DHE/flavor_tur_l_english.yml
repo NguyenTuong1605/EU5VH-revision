@@ -95,7 +95,7 @@
  flavor_tur.16.a: "Hãy tiêu diệt những kẻ phản bội này."
  flavor_tur.16.b: "Hãy chấp nhận yêu cầu của họ."
  celali_uprising: "Cuộc nổi dậy Celali"
- celali_uprising_joining: "Tất cả [ShowReligionName('shia')] [pops|e] trong [ShowRegionName('anatolia_region')] sẽ tham gia [celali_uprising.GetName]"
+ celali_uprising_joining: "Tất cả [pops|e] [ShowReligionAdjective('shia')] tại [ShowRegionName('anatolia_region')] sẽ gia nhập [celali_uprising.GetName]"
  celal_available.tt: "[sheikh_celal.GetName] sẵn sàng phục vụ trong [cabinet|e]."
 
 
@@ -367,7 +367,7 @@
 
  flavor_tur.53.title: "Những con sói của [ShowProvinceDefinitionNameWithNoTooltip('aegean_sea_province')]"
  flavor_tur.53.entry: "Những con sói vùng Aegean"
- flavor_tur.53.desc: "Kể từ khi [ROOT.GetCountry.GetFlavorRank] chúng ta lần đầu tiên chiếm được vùng đất ven biển, những kẻ cướp biển [ShowCultureName('turkish_culture')] gan dạ đã bỏ lại ngựa và ra khơi, cướp bóc các khu định cư và tàu thuyền ở [ShowProvinceDefinitionName('aegean_sea_province')], [ShowAreaName('aegean_sea_area')] và [ShowAreaName('black_sea_area')], mang về nô lệ và chiến lợi phẩm. Nhưng chúng ta có thể tổ chức điều này thành một thứ gì đó lớn hơn, có lợi cho chúng ta và gây nguy hiểm cho các đối thủ hải quân của chúng ta — chúng ta có thể tài trợ cho những tên cướp biển này, tất nhiên là một cách bí mật." 
+ flavor_tur.53.desc: "Từ khi [ROOT.GetCountry.GetFlavorRank] của ta giành được những vùng đất ven biển đầu tiên, các toán cướp [ShowCultureName('turkish_culture')] dám nghĩ dám làm đã rời lưng ngựa ra khơi, cướp phá làng mạc và tàu bè ở [ShowAreaName('aegean_sea_area')] và [ShowAreaName('black_sea_area')], mang về nô lệ và chiến lợi phẩm. Nhưng ta có thể tổ chức việc này thành thứ gì đó lớn hơn, lợi cho ta và nguy cho các kình địch trên biển — ta có thể bảo trợ bọn hải tặc này, tất nhiên là một cách lén lút." 
  flavor_tur.53.a: "Mọi người đều phải khiếp sợ chúng ta!"
  flavor_tur.53.b: "Chúng ta nên tập trung vào việc xây dựng một hạm đội đúng chuẩn."
  flavor_tur.53.c: "Chúng ta không nên làm tổn hại đến quan hệ thương mại của mình."

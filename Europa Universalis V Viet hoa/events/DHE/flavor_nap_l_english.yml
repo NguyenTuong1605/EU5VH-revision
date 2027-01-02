@@ -103,7 +103,7 @@
  flavor_nap.221.b.entry: "Đó là quyền cai trị do Chúa ban cho cô ấy $NAP$."
 
  flavor_nap.222.title: "Điều sai trái được sửa chữa"
- flavor_nap.222.desc: "[pope_scope.GetRuler.GetName] đã thấy sự chính đáng trong lời cầu xin của chúng ta và đã thương xót chấp thuận. [ROOT.GetCountry.GetGovernment.GetRuler.GetFirstSpouse.GetName] sẽ được khôi phục hoàn toàn quyền lợi và được phong làm Vua của [ROOT.GetCountry.GetName]."
+ flavor_nap.222.desc: "[pope_scope.GetRuler.GetName] đã thấy lời khẩn cầu của ta là chính đáng và rộng lòng chấp thuận. [ROOT.GetCountry.GetGovernment.GetConsort.GetName] sẽ được phục hồi trọn vẹn quyền lợi và được đăng quang làm Vua của [ROOT.GetCountry.GetName]."
  flavor_nap.222.a: "Đức vua muôn năm!"
 
  flavor_nap.223.title: "[GetCountry('PAP').GetGovernment.GetRulerTitle] Từ chối yêu cầu của chúng tôi"
@@ -192,7 +192,7 @@
  flavor_nap.270.b: "Chúng ta sẽ không lãng phí thời gian với những câu chuyện này."
 
  flavor_nap.280.title: "Hai vùng Sicilia tái hợp!"
- flavor_nap.280.desc: "Người dân hân hoan! Cả hai Sicilia lại được thống nhất dưới sự cai trị của [GetCountry('TWS').GetGovernment.GetRulerOrRegent.GetName] vĩ đại của chúng ta. \n\nKể từ Chiến tranh Chiều tối Sicilia, vương quốc mà Roger II tạo ra đã bị chia cắt, và những người từng là anh em đã biến thành người xa lạ, đối thủ và kẻ thù. Nhờ [GetCountry('TWS').GetGovernment.GetRulerOrRegentTitle] của chúng ta, thời kỳ đen tối đó đã kết thúc và chúng ta có thể lại đoàn tụ với những người thân đã mất từ lâu như một dân tộc thống nhất."
+ flavor_nap.280.desc: "Muôn dân hân hoan! Cả hai xứ Sicily lại được hợp nhất dưới quyền [GetCountry('TWS').GetGovernment.GetRulerOrRegent.GetName] vĩ đại của chúng ta.\n\nKể từ Chiến tranh Kinh chiều Sicily, vương quốc do Roger II dựng nên đã bị chia cắt, và những người từng là anh em theo thời gian hóa thành người dưng, kình địch rồi thù địch. Nhờ có [GetCountry('TWS').Custom('GetRulerOrRegentTitle')] của ta, thời đen tối ấy đã chấm dứt và ta lại được đoàn tụ với anh em xa cách bấy lâu thành một dân tộc thống nhất."
  flavor_nap.280.a: "Chúng ta hãy khôi phục lại kinh đô cổ xưa của Vương quốc!"
  flavor_nap.280.b: "Kỷ nguyên mới đòi hỏi một nguồn vốn mới!"
  flavor_nap.280.c: "Sự đoàn kết của nhân dân ta sẽ tạo nên những ảnh hưởng sâu rộng trong lịch sử."

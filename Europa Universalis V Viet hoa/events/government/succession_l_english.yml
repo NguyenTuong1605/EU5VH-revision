@@ -37,7 +37,7 @@
  succession.5.title.new_ruler_son: "Sự Thăng Thiên của [new_ruler_son.GetNameWithNoTooltip]"
  succession.5.title.new_ruler_regent: "[new_ruler_regent.GetNameWithNoTooltip] chiếm đoạt Ngai vàng"
  succession.5.title.no_ruler: "Sự kế vị của [ROOT.GetCountry.GetNameWithNoTooltip]"
- succession.5.desc.new_ruler_son: "Cuối cùng, [new_ruler_son.GetName], [new_ruler_son.GetDaugtherSon] của [old_ruler.GetName], đã đến tuổi trưởng thành và đủ điều kiện lên ngôi [ROOT.GetCountry.GetName]. Là hành động đầu tiên của [new_ruler_son.GetHerHis], các mối đe dọa đối với việc [new_ruler_son.GetHerHis] lên ngôi sẽ bị chấm dứt trong khi [new_ruler_son.GetHerHis] củng cố quyền lực ở [ROOT.GetCountry.GetCapital.GetName]."
+ succession.5.desc.new_ruler_son: "Sau bao ngày, [new_ruler_son.GetName], [new_ruler_son.GetDaughterSon] của [old_ruler.GetName], đã đến tuổi trưởng thành và đủ tư cách lên ngai [ROOT.GetCountry.GetName]. Việc làm đầu tiên của [new_ruler_son.GetHerHis] là trừ bỏ mọi mối đe dọa đối với việc đăng cơ của [new_ruler_son.GetHerHis], đồng thời củng cố quyền lực của [new_ruler_son.GetHerHis] tại [ROOT.GetCountry.GetCapital.GetName]."
  succession.5.desc.new_ruler_regent: "$succession.4.desc.default$\n\n[new_ruler_regent.GetName] từ triều đại [new_ruler_regent.GetDynasty.GetName] đã vươn lên từ [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] với tư cách là người có ảnh hưởng và quyền lực nhất trong số họ, kiềm chế mọi phe phái bất mãn và tránh cho đất nước rơi vào hỗn loạn."
  succession.5.desc.no_ruler: "$succession.4.desc.default$"
  succession.5.a: "[new_ruler_son.GetDynasty.GetNameWithNoTooltip] sẽ thắng!"

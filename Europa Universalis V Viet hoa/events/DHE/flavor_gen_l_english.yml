@@ -71,7 +71,7 @@
  flavor_gen.10.a: "Ông ấy sẽ lãnh đạo hải quân của chúng ta!"
  flavor_gen.10.b: "Chúng tôi không cần đến dịch vụ của anh ta."
  
- flavor_gen.11.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] Andrea Doria"
+ flavor_gen.11.title: "[target_char.GetNameWithNoTooltip]"
  flavor_gen.11.entry: "$flavor_gen.11.title$"
  flavor_gen.11.desc: "Andrea Doria đã từ chối nhiều lời mời trở thành Doge của Genoa, nhưng cuối cùng chấp nhận vị trí kiểm duyệt viên thường trực và có ảnh hưởng đáng kể trong các hội đồng của nước cộng hòa. Ông được ban tặng nhiều cung điện và nhiều đặc quyền khác vì những đóng góp cho nền cộng hòa, thậm chí còn được phong tặng danh hiệu Liberator et Pater Patriae (Người giải phóng và là cha của Tổ quốc)."
  flavor_gen.11.a: "Anh ấy sẽ trở thành một [ROOT.GetCountry.GetGovernment.GetRulerTitle] tốt!"
@@ -85,7 +85,7 @@
  gen_andrea_doria_reform: "Di sản của Andrea Doria"
  flavor_gen.12.b: "Hãy đứng về phía Tây Ban Nha."
  
- flavor_gen.13.title: "Thời đại hoàng kim của các ngân hàng [ROOT.GetCountry.GetAdjective]"
+ flavor_gen.13.title: "Thời Hoàng kim của Giới Ngân hàng [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_gen.13.entry: "$flavor_gen.13.title$"
  flavor_gen.13.desc: "Các chủ ngân hàng [ROOT.GetCountry.GetAdjective] đã tài trợ cho nhiều hoạt động ngoại giao của vương triều Tây Ban Nha. Một số nhà sử học thậm chí còn gọi thời kỳ này là Thời đại của [ROOT.GetCountry.GetAdjectiveWithNoTooltip]. Một số cung điện tráng lệ đã được xây dựng trong thời kỳ này dọc theo Strada Nuova, nhưng nó không kéo dài mãi mãi, vì khi người Thổ Nhĩ Kỳ chiếm Chios, đế chế thương mại [ROOT.GetCountry.GetAdjective] ở phía đông Địa Trung Hải đã sụp đổ."
  flavor_gen.13.a: "Điều này sẽ tồn tại mãi mãi!"
@@ -148,7 +148,7 @@
  flavor_gen.21.b: "Các cung thủ mang lại vinh quang cho [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_gen.21.b.entry: "Những cung thủ mang lại vinh quang cho chúng ta."
  
- flavor_gen.22.title: "[ROOT.GetCountry.GetAdjective] Cơ hội kinh doanh"
+ flavor_gen.22.title: "Cơ hội Làm ăn [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_gen.22.entry: "$flavor_gen.22.title$"
  flavor_gen.22.desc: "Với sự bùng nổ của cuộc đại chiến giữa [target_country.GetLongName] và [target_country2.GetLongName], một cơ hội tuyệt vời cho túi tiền của chúng ta đã xuất hiện. Khi cả hai bên cố gắng đánh bại kẻ thù trên chiến trường, họ sẽ cần mọi loại nhân lực bổ sung mà họ có thể có được.\n\nMay mắn thay, chúng ta đang sở hữu [ShowUnitDefinitionName('a_genoese_crossbowmen')] lực lượng tinh nhuệ. Chúng ta có thể xoay chuyển cán cân chiến tranh theo hướng có lợi cho bất cứ ai sẵn sàng trả giá cao hơn cho những người lính chất lượng của chúng ta."
  flavor_gen.22.a: "Hãy ủng hộ [target_country.GetNameWithNoTooltip]."
@@ -167,7 +167,7 @@
  gain_10_a_genoese_crossbowmen: "Nhận được 2000 [ShowUnitDefinitionName('a_genoese_crossbowmen')] trong [genoese_crossbowmen_buyer.Capital.GetName]."
  flavor_gen.23.b: "Chúng ta không đủ khả năng chi trả."
  
- flavor_gen.24.title: "Câu trả lời [genoese_crossbowmen_buyer.GetAdjective]"
+ flavor_gen.24.title: "Lời hồi đáp [genoese_crossbowmen_buyer.GetAdjectiveWithNoTooltip]"
  flavor_gen.24.desc.a: "Tin tức từ [genoese_crossbowmen_buyer.GetName] đã đến triều đình chúng ta! Với niềm vui lớn lao, chúng tôi được thông báo rằng [genoese_crossbowmen_buyer.GetAdjective] đã đưa ra quyết định sáng suốt là chấp nhận lời đề nghị hào phóng của chúng tôi. \n\n [ShowUnitDefinitionName('a_genoese_crossbowmen')] sẽ chiến đấu dưới ngọn cờ [genoese_crossbowmen_buyer.GetAdjective]."
  flavor_gen.24.desc.b: "Tin tức từ [genoese_crossbowmen_buyer.GetName] đã đến triều đình chúng ta! Thật đáng tiếc, chúng tôi được thông báo rằng [genoese_crossbowmen_buyer.GetAdjective] hoặc là quá khó khăn về kinh tế hoặc là quá thờ ơ để chấp nhận lời đề nghị của chúng tôi.\n\n Việc họ từ chối làm ảnh hưởng xấu đến các cung thủ của chúng ta."
  flavor_gen.24.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
@@ -300,7 +300,7 @@
  flavor_gen.44.a: "$common_string_the_end_is_nigh$"
  variable_genoese_plague_bringer_tt: "Genoese Ships are Spreading the Plague"
  
- flavor_gen.45.title: "[sampieru_corso.GetName] phản công!"
+ flavor_gen.45.title: "[sampieru_corso.GetNameWithNoTooltip] phản công!"
  flavor_gen.45.entry: "Sampieru Corso phản công!"
  flavor_gen.45.desc: "[sampieru_corso.GetName] đã ngày càng mạnh lên khi sống lưu vong với sự hỗ trợ từ nước ngoài. Giờ đây, hắn đã quyết định rằng thời điểm cho một cuộc nổi dậy trên toàn đảo để giải phóng Corsica khỏi ách thống trị của chúng ta đã đến."
  flavor_gen.45.a: "Người dân Corsica lại một lần nữa trỗi dậy!"
@@ -334,7 +334,7 @@
  flavor_gen.50.a: "$flavor_gen.48.a$"
  flavor_gen.50.b: "$flavor_gen.48.b$"
 
- flavor_gen.51.title: "Người Genoa đã chiếm [ShowLocationName('chios')]"
+ flavor_gen.51.title: "Người Genova đã Chiếm [ShowLocationNameWithNoTooltip('chios')]"
  flavor_gen.51.desc: "Lợi dụng sự hỗn loạn do cuộc khủng hoảng kế vị của chúng ta gây ra, [GetCountry('GEN').GetLongName] đã chiếm giữ hòn đảo [ShowLocationName('chios')]. Maona của Chios và Phocaea đã đòi lại những gì họ coi là của mình, và [ShowLocationName('chios')] một lần nữa nằm dưới sự kiểm soát của [GetCountry('GEN').GetAdjectiveWithNoTooltip]."
  flavor_gen.51.desc_aegean: "Lợi dụng sự hỗn loạn do cuộc khủng hoảng kế vị của chúng ta gây ra, [GetCountry('GEN').GetLongName] đã chiếm giữ [ShowLocationName('chios')] cùng với các hòn đảo lân cận. Người Maona của Chios và Phocaea đã đòi lại những gì họ cho là thuộc về mình, và vùng biển Aegean phía đông một lần nữa nằm dưới sự kiểm soát của [GetCountry('GEN').GetAdjectiveWithNoTooltip]."
  flavor_gen.51.a: "Đây là một mất mát lớn."

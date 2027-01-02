@@ -5,7 +5,7 @@
  subject_interaction_events.ask_overlord_for_help: "Chúng ta sẽ cử một sứ giả đến gặp lãnh chúa để cầu xin sự giúp đỡ!"
  subject_interaction_events.1.b: "Chúng ta tự giải quyết thôi."
 
- subject_interaction_events.2.title: "[subject_in_need.GetName] yêu cầu giúp đỡ"
+ subject_interaction_events.2.title: "[subject_in_need.GetNameWithNoTooltip] xin giúp đỡ"
  subject_interaction_events.2.desc: "Một đội quân nổi dậy do một kẻ tiếm quyền dẫn đầu đang tiến về thủ đô [subject_in_need.GetCapital.GetName] của [subject_in_need.GetName]! Các thành viên gia đình của vị vua bị phế truất của [subject_in_need.GetName] đã tập hợp được một lực lượng khá lớn và hiện đang cố gắng lật đổ [subject_in_need.GetGovernment.GetFullRulerName]."
  subject_interaction_events.2.a: "Hãy gửi cho họ vàng và binh lính."
  opinion_sent_help: "Đã gửi trợ giúp"
@@ -44,7 +44,7 @@
  opinion_purged_manpower: "Thanh trừng những binh lính hữu dụng nhưng thiếu kỷ luật."
  subject_interaction_events.9.b: "Hãy cố gắng dạy cho chúng cư xử đúng mực."
 
- subject_interaction_events.10.title: "Những người lính gây rối trong [subject_target.GetName]"
+ subject_interaction_events.10.title: "Binh lính Gây rối tại [subject_target.GetNameWithNoTooltip]"
  subject_interaction_events.10.desc: "Luôn có rắc rối khi những người đến từ các nền văn hóa khác nhau, với ngôn ngữ, truyền thống và đôi khi cả tôn giáo khác nhau cùng nhau làm việc và phải hợp tác với nhau, ngay cả khi có rất nhiều điểm khác biệt. Lực lượng lao động mà chúng tôi gửi đến [subject_target.GetName] đã gây ra nhiều rắc rối hơn mức [subject_target.GetGovernment.GetFullRulerName] sẵn sàng giải quyết, vì vậy một số người đã được gửi trả lại cho chúng tôi."
  subject_interaction_events.10.a: "Người của chúng ta có thể nhận lệnh, nhưng họ đã không cố gắng hết sức!"
 

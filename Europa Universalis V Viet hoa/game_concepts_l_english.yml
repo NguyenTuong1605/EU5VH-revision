@@ -1134,7 +1134,7 @@
  game_concept_unit_ability_desc: "Đây là tên gọi cho các lệnh như [ShowUnitAbilityName('drill_army')] hoặc [ShowUnitAbilityName('march_to_sound_of_guns')], có thể được đưa ra cho [units|e]. Một số lệnh này là hành động tức thời, số khác là trạng thái có thể bật hoặc tắt."
  game_concept_character_interaction: "Tương tác nhân vật" 
  game_concept_character_interactions: "Tương tác giữa các nhân vật"
- game_concept_character_interaction_desc: "Đây là những [actions|e] mà chúng ta có thể làm với [character|e]. Ví dụ bao gồm [ShowCharacterInteractionName('marry_noble')], [ShowCharacterInteractionName('seppuku')] hoặc [ShowCharacterInteractionName('resign_as_grand_master')]"
+ game_concept_character_interaction_desc: "Đây là các [actions|e] ta có thể thực hiện với một [character|e]. Ví dụ gồm $marry_noble$, [ShowCharacterInteractionName('seppuku')] hoặc [ShowCharacterInteractionName('resign_as_grand_master')]"
 
  game_concept_integration_status: "Trạng thái hợp nhất"
  game_concept_integration_status_desc: "Thể hiện mức độ một [location|e] được đưa vào bộ máy hành chính của [owner|e]. Mỗi [location] [owned] thuộc một trong bốn trạng thái:\n\n$BULLET$[colonized|e]\n$BULLET$[conquered|e]\n$BULLET$[integrated|e]\n$BULLET$[core|e]\n\nMọi [location] [conquered] đều có thể được [integrate] bằng một [cabinet_action|e], nhưng để đạt trạng thái [core] thì cần một tỷ lệ lớn [pops|e] thuộc [primary_culture|e] hoặc một trong các [accepted_cultures|e]."
@@ -1384,7 +1384,7 @@
  game_concept_white_peace_desc: "Đây là một [peace_treaty|e] quay trở lại tình trạng trước chiến tranh."
  game_concept_peace_treaty: "Hiệp ước hòa bình"
  game_concept_peace_treaties: "Hiệp ước hòa bình"
- game_concept_peace_treaty_desc: "Đây sẽ là các điều kiện của một [peace_offer|e], bao gồm việc chuyển giao một [location|e] giữa hai [countries|e], hoặc cống nạp trong [gold|e] giữa chúng, hoặc thậm chí một số hiệp ước đặc biệt như [ShowPeaceTreatyTypeName('abandon_colonial_claim')], [ShowPeaceTreatyTypeName('peace_take_over_market_center')] hoặc [ShowPeaceTreatyTypeName('peace_humiliate')]."
+ game_concept_peace_treaty_desc: "Đây là các điều kiện của một [peace_offer|e], gồm việc chuyển giao [location|e] giữa hai [countries|e], hoặc cống nạp [gold|e] giữa họ, hay thậm chí một số điều ước đặc biệt như [ShowPeaceTreatyTypeName('abandon_colonial_claim')], [ShowPeaceTreatyTypeName('execute_ruler')] hoặc [ShowPeaceTreatyTypeName('peace_humiliate')]."
  game_concept_peace_offer: "Lời đề nghị hòa bình"
  game_concept_peace_offer_desc: "Đó là một hành động ngoại giao nhằm chấm dứt một cuộc xung đột đang diễn ra giữa hai hoặc nhiều bên. Trong đó, một bên sẽ có thể nêu các điều kiện của mình cho bên kia. Một khi bên kia chấp nhận, hiệp ước hòa bình sẽ được ký kết và cuộc xung đột sẽ kết thúc. Mức độ một bên có thể nhận được từ một hiệp ước hòa bình sẽ phụ thuộc vào các điều kiện của bên đó."
  game_concept_casus_belli: "Nguyên nhân gây chiến" 
@@ -1873,7 +1873,7 @@
  game_concept_fortifications: "Công sự"
  game_concept_fort: "Pháo đài"
  game_concept_forts: "Pháo đài"
- game_concept_fortification_desc: "Đây là những công trình phòng thủ [buildings|e] được thiết kế để bảo vệ [country|e] [locations|e] của [enemy|e] khỏi [armies|e] [#6 ..."
+ game_concept_fortification_desc: "Đây là các [buildings|e] phòng thủ được thiết kế để bảo vệ [locations|e] của chính [country|e] trước [armies|e] [enemy|e]. Một [location] có pháo đài không thể bị [sieged|e] ngay lập tức mà cần một cuộc [siege] kéo dài. Một số [advances|e] sẽ cho phép xây pháo đài hiệu quả hơn, mỗi cấp làm tăng độ khó của cuộc [siege] cần để [occupy|e] chúng.\n\nPháo đài có [zone_of_control|e] đối với các [locations] liền kề.\n\nPháo đài tốn chi phí [fort_maintenance_with_icon|e] trừ thẳng vào [treasury] của Quốc gia, và phụ thuộc vào giá [goods] trong [market|e] của chúng. Mọi [countries] đều có [fort_limit] cho số pháo đài có thể duy trì hiệu quả, vượt quá mức này sẽ làm [fort_maintenance] tăng đáng kể."
 
  game_concept_fort_limit: "Giới hạn pháo đài"
  game_concept_fort_limit_desc: "$game_concept_fort_limit$ của một [country_with_icon|e] thể hiện khả năng duy trì [fortifications_with_icon|e] của nó mà không gây quá tải cho việc quản lý. Một [country] có thể vượt quá Giới hạn Pháo đài của nó, nhưng làm như vậy sẽ phải chịu chi phí [fort_maintenance_with_icon|e] ngày càng cao. \n\n $game_concept_fort_limit$ tăng chủ yếu theo số lượng [locations_with_icon|e] được sở hữu, nhưng cũng theo [country_rank_with_icon|e] và số lượng [locations] với [ShowLocationRankName('city')] [location_rank|e]. [ShowSocietyDirectionName('defensive')] [societal_value_with_icon|e] và một số [advances_with_icon|e] cũng có thể làm tăng nó."
@@ -2027,9 +2027,9 @@
  game_concept_location_rank: "Cấp bậc địa điểm"
  game_concept_location_rank_upper_desc: "Mỗi [location|e] có một cấp bậc, thuộc loại [urban_location|e] hoặc [rural_location|e].\n\nMàu của biểu tượng cấp bậc cho biết [location] đó có phải thủ đô hay không."
  game_concept_location_rank_list_title: "Địa điểm thường"
- game_concept_location_rank_province_capital_list_title: "[Concept('province_capital', 'Thủ phủ tỉnh')|e]"
+ game_concept_location_rank_province_capital_list_title: "[Concept('province_capital', 'Tỉnh lỵ')|e]"
  game_concept_location_rank_province_capital_list: "$BULLET_WITH_TAB$@megalopolis_province_capital! [ShowLocationRankName('megalopolis')]\n$BULLET_WITH_TAB$@city_province_capital! [ShowLocationRankName('city')]\n$BULLET_WITH_TAB$@town_province_capital! [ShowLocationRankName('town')]\n$BULLET_WITH_TAB$@rural_settlement_province_capital! [ShowLocationRankName('rural_settlement')]"
- game_concept_location_rank_capital_list_title: "[Concept('capital', 'Thủ đô quốc gia')|e]"
+ game_concept_location_rank_capital_list_title: "[Concept('capital', 'Thủ đô Quốc gia')|e]"
  game_concept_location_rank_capital_list: "$BULLET_WITH_TAB$@megalopolis_capital! [ShowLocationRankName('megalopolis')]\n$BULLET_WITH_TAB$@city_capital! [ShowLocationRankName('city')]\n$BULLET_WITH_TAB$@town_capital! [ShowLocationRankName('town')]\n$BULLET_WITH_TAB$@rural_settlement_capital! [ShowLocationRankName('rural_settlement')]"
  game_concept_location_rank_desc: "$game_concept_location_rank_upper_desc$\n[ShowDatabaseWithIcon('location_rank')]\n\n#T $game_concept_location_rank_province_capital_list_title$#!\n$game_concept_location_rank_province_capital_list$\n\n#T $game_concept_location_rank_capital_list_title$#!\n$game_concept_location_rank_capital_list$"
  
@@ -2176,20 +2176,20 @@
 
  game_concept_phase: "Giai đoạn"
  game_concept_phases: "Giai đoạn"
- game_concept_phase_desc: "Có hai giai đoạn của [combat|e], bắt đầu với [GetDefine('NCombat','BOMBARD_HOURS')|W] giờ đầu tiên [bombard_phase|e] (nếu bất kỳ [regiments|e] nào có thể [bombard|e]), tiếp theo là [combat_phase|e]."
+ game_concept_phase_desc: "[combat|e] có hai Pha, mở đầu bằng [bombard_phase|e] kéo dài [GetDefine('NCombat','BOMBARD_DURATION_DAILY')|W] ngày (nếu có [regiments|e] nào có thể [bombard|e]), tiếp theo là [combat_phase|e]."
 
  game_concept_combat_phase: "Giai đoạn chiến đấu"
  game_concept_combat_phase_desc: "Giai đoạn Chiến đấu là [phase|e] chính của [combat|e] diễn ra sau [bombard_phase|e] ban đầu. [regiments|e] hoặc [ships|e] sẽ cố gắng [engage|e] đối thủ [enemy|e] của họ."
 
  game_concept_bombard_phase: "Giai đoạn bắn phá"
- game_concept_bombard_phase_desc: "Giai đoạn Pháo kích là phần mở đầu [phase|e] của [combat|e] diễn ra trước [combat_phase|e] chính. Nó kéo dài [GetDefine('NCombat','BOMBARD_HOURS')|W] giờ và chỉ được sử dụng bởi [regiments|e] có thể [bombard|e], chẳng hạn như [ShowUnitCategoryName('army_artillery')].\n\nMỗi giờ của Giai đoạn Pháo kích, [regiments] hợp lệ có cơ hội [bombard], sẽ gây [combat_power|e] sát thương cho kẻ địch [regiment] trên cùng [section|e]."
+ game_concept_bombard_phase_desc: "Pha Pháo kích là [phase|e] mở màn của [combat|e], diễn ra trước [combat_phase|e] chính. Pha này kéo dài [GetDefine('NCombat','BOMBARD_DURATION_DAILY')|W] ngày và chỉ dành cho các [regiments|e] có thể [bombard|e], chẳng hạn [ShowUnitCategoryName('army_artillery')].\n\nMỗi ngày trong Pha Pháo kích, các [regiments] hợp lệ có cơ hội [bombard], gây sát thương bằng [combat_power|e] của mình lên một [regiment] địch trong cùng [section|e]."
 
  game_concept_bombard: "Pháo binh"
  game_concept_bombarding: "Ném bom"
  game_concept_bombard_desc: "[regiments|e] có thể bắn phá sẽ gây [combat_power|e] sát thương trong phần mở đầu [bombard_phase|e] của [combat|e]."
 
  game_concept_initiative: "Sáng kiến"
- game_concept_initiative_desc: "Sáng kiến là cơ hội để một [regiment|e] sẽ [engage|e] trong [combat_phase|e] của [combat|e].\n\nMỗi giờ, giả sử có đủ [frontage|e] khả dụng, tất cả [regiments] hiện không [engaged] sẽ cố gắng tham gia trận chiến.\n\nCơ hội được tính bằng (Sáng kiến * [GetDefine('NCombat','INITIATIVE_CHANCE_EACH')]) + ([GetDefine('NCombat','INITIATIVE_CHANCE_EACH')] * số giờ chiến đấu); nếu cơ hội cao hơn một [d100|e], thì [regiment] sẽ trở thành [engaged] trong trận chiến.\n\nNói chung, [regiments|e] hạng nhẹ và tầm xa có Sáng kiến cao nhất."
+ game_concept_initiative_desc: "Chủ động là khả năng một [regiment|e] sẽ [engage|e] trong [combat_phase|e] của [combat|e].\n\nMỗi ngày, nếu còn đủ [frontage|e], mọi [regiments] chưa [engaged] sẽ cố gắng nhập trận.\n\nXác suất được tính bằng (Chủ động * [GetDefine('NCombat','INITIATIVE_CHANCE_EACH_DAILY')]) + ([GetDefine('NCombat','INITIATIVE_CHANCE_DURATION_DAILY')] * số ngày giao chiến); nếu xác suất cao hơn một lần gieo [d100|e] thì [regiment] sẽ [engaged] trong trận đánh.\n\nNhìn chung, các [regiments|e] nhẹ và đánh xa có Chủ động cao nhất."
 
  game_concept_engagement: "Hôn ước"
  game_concept_engage: "Đính hôn"

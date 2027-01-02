@@ -318,7 +318,7 @@
  flavor_kor.200.desc: "Có tin đồn lan truyền trong triều đình về một chàng trai trẻ tài giỏi đến từ [ShowLocationName('gongju')]. Các kỹ nữ nói rằng anh ta là một vị tướng tài ba và một nhà thơ xuất chúng, nhưng tài năng của anh ta đang bị lãng phí trong một vị trí quan lại không quan trọng ở tỉnh lẻ.\n\n Chúng ta có nên mời anh ta trực tiếp phục vụ [ROOT.GetCountry.GetGovernment.GetRulerTitle] không?"
  flavor_kor.200.a: "Mời anh ta tham gia tòa án."
  flavor_kor.200.b: "Chúng ta không cần thêm những kẻ mới nổi trẻ tuổi."
- flavor_kor.201.title: "Lịch sử của [ROOT.GetCountry.GetName]"
+ flavor_kor.201.title: "Lịch sử [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_kor.201.entry: "$flavor_kor.201.title$"
  flavor_kor.201.desc: "[jong_seo.GetName] đã đến gặp ngai vàng với một đề xuất. Ông ấy muốn thuê một nhóm học giả để giúp ông ấy biên soạn lịch sử của [ROOT.GetCountry.GetLongName] vĩ đại của chúng ta. Lời nói của ông ấy đầy nhiệt huyết học thuật và khẳng định rằng một hiệp ước như vậy không chỉ là lợi ích cho các thế hệ tương lai mà còn là cơ hội để nâng cao uy tín của chúng ta."
  flavor_kor.201.a: "Hãy tài trợ cho nghiên cứu của anh ấy."

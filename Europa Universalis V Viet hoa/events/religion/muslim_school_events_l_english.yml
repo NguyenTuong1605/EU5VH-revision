@@ -14,7 +14,7 @@
  muslim_school_events.4.title: "Ġuzāt"
  muslim_school_events.4.desc: "Trong nhiều thế kỷ, các cuộc chiến tranh nhằm mở rộng đức tin đã chứng kiến các nhóm 'Ġuzāt', hay các chiến binh thánh chiến ở biên giới Hồi giáo, tấn công vùng đất của kẻ thù và củng cố hàng ngũ của những người trung thành. Cuộc chiến của chúng ta chống lại những kẻ ngoại đạo [SCOPE.sCountry('infidel').GetAdjective] đã thu hút sự chú ý của những chiến binh như vậy. Họ đã đến gia nhập hàng ngũ của chúng ta để chứng minh giá trị của mình như những chiến binh thánh chiến, và có lẽ cũng vì lời hứa về chiến lợi phẩm."
  muslim_school_events.4.a: "Họ được chào đón."
- muslim_school_events.5.title: "Quyền giám hộ của [SCOPE.sLocation('holy_city').GetName]"
+ muslim_school_events.5.title: "Quyền Trông giữ [SCOPE.sLocation('holy_city').GetNameWithNoTooltip]"
  muslim_school_events.5.desc: "Mỗi năm, thành phố linh thiêng [SCOPE.sLocation('holy_city').GetName] lại chứng kiến sự gia tăng về số lượng người hành hương tìm đến các thánh địa ở đó. Những người tín ngưỡng đến từ khắp mọi nơi trên thế giới Hồi giáo, mang theo thương mại, hàng hóa, vốn, tin tức và ý tưởng từ những nơi xa xôi đến các cảng của chúng ta."
  muslim_school_events.5.a: "Chúa rất tốt lành."
  muslim_school_events.6.title: "Cuộc di cư của người Shia"

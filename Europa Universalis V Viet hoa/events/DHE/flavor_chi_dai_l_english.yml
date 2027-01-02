@@ -16,7 +16,7 @@
  flavor_chi_dai.2.b: "Chúng ta phải đảm bảo [ousted_character.GetNameWithNoTooltip] thoát khỏi bị bắt."
  flavor_chi_dai.2.b.entry: "Chúng ta phải đảm bảo hắn ta trốn thoát khỏi sự bắt giữ."
 
- flavor_chi_dai.3.title: "Cuộc đảo chính ở [target_country.GetNameWithNoTooltip]"
+ flavor_chi_dai.3.title: "Đảo chính tại [ShowAreaNameWithNoTooltip('red_river_delta_area')]"
  flavor_chi_dai.3.desc: "Một trong những nước chư hầu của chúng ta, [target_country.GetLongName], gần đây đã phải chịu một cuộc đảo chính bất ngờ và thảm khốc. Một trong những cận thần của họ, [target_character.GetName], đã chiếm lấy [target_country.GetFlavorRank] và thiết lập một triều đại mới. Chúng ta khá thờ ơ với sự việc này cho đến khi một trong những người претендент lên ngôi từ triều đại cũ, [claimant_character.GetName], đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta để tìm kiếm sự hỗ trợ nhằm khôi phục lại trật tự cũ."
  flavor_chi_dai.3.a: "Hãy yêu cầu khôi phục lại hiện trạng."
  flavor_chi_dai.3.b: "Đó không phải là vấn đề của chúng ta."

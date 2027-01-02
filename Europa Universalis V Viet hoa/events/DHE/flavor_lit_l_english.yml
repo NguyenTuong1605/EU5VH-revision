@@ -51,7 +51,7 @@
  flavor_lit.6.b: "Một sự chuyển đổi thực sự để bảo vệ tương lai của chúng ta!"
  flavor_lit.6.c: "[ROOT.GetCountry.GetLongNameWithNoTooltip] sẽ vẫn là [ROOT.GetCountry.GetReligion.GetAdjectiveWithNoTooltip]!"
  flavor_lit.6.c.entry: "Chúng ta sẽ giữ vững lòng trung thành!"
- neighbor_catholics_lose_opinion_tt: "Tất cả các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')] sẽ mất [ShowBiasValue('religious_friction_modifier')|-=0] [opinion|e] về phía chúng ta và có thể tuyên chiến #R với chúng ta"
+ neighbor_catholics_lose_opinion_tt: "Tất cả các nước láng giềng [ShowReligionAdjectiveWithNoTooltip('catholic')] sẽ mất [ShowBiasValue('religious_friction_modifier')|-=0] [opinion|e] đối với chúng ta và có thể tuyên #R chiến#! với ta"
  flavor_lit.6.historical_info: "Quá trình Kitô hóa Litva, thành trì cuối cùng của tín ngưỡng đa thần, là một quá trình vô cùng hỗn loạn. Suốt thế kỷ 14, đã có nhiều nỗ lực để cải đạo sang Công giáo và được rửa tội theo yêu cầu của các Đại công tước Litva. Tuy nhiên, những nỗ lực này đều không thành công, vì nhiều nỗ lực đã bị Hiệp sĩ Teuton phản đối hoặc kết thúc bất thành do xung đột. Mãi đến triều đại của Jogaila và người anh em họ Vytautas "Đại đế", Litva mới chính thức chấp nhận đức tin Công giáo."
 
  flavor_lit.7.title: "Thư từ [target_character1.GetShortNameWithNoTooltip]"

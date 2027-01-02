@@ -150,7 +150,7 @@
  
  flavor_ned.23.title: "Tự do trên biển"
  flavor_ned.23.entry: "$flavor_ned.23.title$"
- flavor_ned.23.desc: "Mặc dù ý tưởng về [ShowSocietyDirectionName('free_trade')] không còn xa lạ ở [ROOT.GetCountry.GetName], nhưng các cuộc tranh luận giữa chủ nghĩa bảo hộ và [ShowSocietyDirectionNameWithNoTooltip('free_trade')] ngày càng trở nên gay gắt. Một trong những triết gia tham gia vào các cuộc thảo luận này là [target_character.GetName], người từng là thương nhân nước ngoài cho [ROOT.GetCountry.GetFlavorRank]. Vì đã bắt đầu viết luận văn mới của mình, ông ấy có thể nghiêng cán cân về phía [ShowSocietyDirectionNameWithNoTooltip('free_trade')]."
+ flavor_ned.23.desc: "Tuy ý tưởng [ShowSocietyDirectionName('free_trade')] chẳng xa lạ gì ở [ROOT.GetCountry.GetName], cuộc tranh luận giữa chủ nghĩa bảo hộ và [ShowSocietyDirectionNameWithNoTooltip('free_trade')] ngày càng gay gắt. Một trong những triết gia tham gia là [target_character2.GetName], từng làm thương nhân hải ngoại cho [ROOT.GetCountry.GetFlavorRank]. Đã bắt tay viết luận thuyết mới, ông có thể làm cán cân nghiêng về phía [ShowSocietyDirectionNameWithNoTooltip('free_trade')]."
  flavor_ned.23.a: "Hãy để anh ta hoàn thành việc đó, tự do thương mại được hoan nghênh ở đây."
  flavor_ned.23.b: "Anh ta không được phép vào [ROOT.GetCountry.GetNameWithNoTooltip]."
  flavor_ned.23.b.entry: "Ông ta không được phép vào nước chúng tôi."

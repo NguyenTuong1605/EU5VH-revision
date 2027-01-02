@@ -47,7 +47,7 @@
 
  flavor_flo.27.title: "Tháp đồng hồ của Palazzo della Signoria"
  flavor_flo.27.entry: "$flavor_flo.27.title$"
- flavor_flo.27.desc: "Trong nhiều năm qua, Palazzo della Signoria#! đã sừng sững, tự hào thể hiện những phẩm chất tốt nhất và sự chú trọng đến từng chi tiết của chúng ta như một biểu tượng của đất nước. Gần đây, chúng tôi được biết rằng một số kiến trúc sư ít tên tuổi từ [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã bày tỏ mong muốn thiết kế một tháp đồng hồ mới cho cung điện của chúng tôi. Mặc dù chi phí của dự án chắc chắn không hề rẻ, nhưng nó sẽ mở rộng đáng kể uy tín và độ tin cậy của chúng tôi với tư cách là cơ quan quyền lực thực sự ở [target_location.GetName]."
+ flavor_flo.27.desc: "Bao năm nay #italic Palazzo della Signoria#! đã sừng sững, kiêu hãnh phô bày những phẩm chất tốt đẹp nhất và sự chăm chút tỉ mỉ của ta như biểu tượng của đất nước. Gần đây, ta được biết vài kiến trúc sư nhỏ thuộc [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] sẵn lòng thiết kế một tháp đồng hồ mới cho cung điện. Dù dự án chắc chắn không rẻ, nó sẽ nâng cao đáng kể uy tín và tư thế chính danh của ta với tư cách quyền uy thực sự tại [target_location.GetName]."
  flavor_flo.27.a: "Hãy gây quỹ xây dựng tháp đồng hồ."
  flavor_flo.27.b: "Số tiền đó nên được dùng cho mục đích từ thiện."
  flavor_flo.27.c: "Chúng tôi không đủ khả năng chi trả cho việc này..."
@@ -136,7 +136,7 @@
 
  flavor_flo.42.title: "Công ty Nhôm"
  flavor_flo.42.entry: "$flavor_flo.42.title$"
- flavor_flo.42.desc: "Phèn chua là một nguyên liệu được sử dụng trong nhiều ngành công nghiệp, khiến nó trở thành một mặt hàng thiết yếu. Nó rất quan trọng trong sản xuất vải từ len để làm sạch dầu mỡ, trong quá trình nhuộm để giúp cố định thuốc nhuộm, và trong nhiều ngành công nghiệp khác như sản xuất thủy tinh và thuộc da. Nhu cầu cao và sự khan hiếm tương đối khiến nó trở thành một mặt hàng được săn đón, dẫn đến giá cả cao và lợi nhuận từ việc buôn bán nó. Giới thượng lưu của [ROOT.GetCountry.GetName] luôn tìm kiếm các nguồn phèn chua thay thế để khai thác và thu lợi. Một cơ hội như vậy đã xuất hiện gần đây, với việc phát hiện ra một mỏ phèn chua chưa được khai thác ở vùng đất [target_country.GetAdjective] của [target_location.GetName]. Nếu chúng ta có thể đàm phán để mua lại quyền khai thác độc quyền tại địa điểm này và thành lập một tổ chức để giám sát việc khai thác, chúng ta có thể tăng cường quyền kiểm soát của mình đối với việc buôn bán phèn chua, và do đó, lợi ích của chúng ta từ nó."
+ flavor_flo.42.desc: "[ShowGoodsName('alum')] là nguyên liệu dùng trong nhiều ngành, nên là một mặt hàng thiết yếu. Nó rất quan trọng trong sản xuất vải len để tẩy sạch mỡ, trong khâu nhuộm để giúp giữ màu, và trong nhiều ngành khác như làm thủy tinh và thuộc da. Nhu cầu cao và nguồn cung tương đối khan hiếm khiến nó rất được săn đón, kéo theo giá cao và lợi nhuận lớn từ buôn bán. Thợ thủ công và thương nhân của ta luôn tìm kiếm các nguồn [ShowGoodsNameWithNoTooltip('alum')] khác để khai thác và hưởng lợi. Một cơ hội như thế vừa xuất hiện, khi người ta phát hiện một mỏ chưa khai thác trên đất [target_country.GetAdjective] tại [target_location.GetName]. Nếu đàm phán giành được độc quyền khai mỏ tại đó và lập một tổ chức giám sát việc khai thác, ta có thể tăng quyền kiểm soát ngành buôn [ShowGoodsNameWithNoTooltip('alum')], và nhờ đó tăng lợi nhuận."
  flavor_flo.42.a: "Mua quyền khai thác mỏ."
  flavor_flo.42.b: "Chúng ta nên dùng tiền vào những việc khác thì tốt hơn."
 
