@@ -824,7 +824,7 @@
  lat_restored_rule_of_the_latins_desc: "Từng được cho là đã mất vĩnh viễn vào tay [GetCountry('BYZ').GetName] đang trỗi dậy, [GetCountry('LAT').GetLongNameWithNoTooltip] cuối cùng đã được khôi phục ở [ShowLocationName('constantinople')] và một lần nữa đóng vai trò là thành trì của sự cai trị [ShowReligionAdjective('catholic')] trên khắp [ShowScriptedGeographyName('greece_geography')]."
 
  #Societal Value Balance Reforms
- mass_levy_system: "Hệ thống thuế đại chúng"
+ mass_levy_system: "Chế độ tổng động viên"
  mass_levy_system_desc: "Bằng cách thiết lập hệ thống nghĩa vụ quân sự quy mô lớn, chúng ta có thể huy động toàn bộ dân số trong vương quốc tham gia nghĩa vụ quân sự. Việc huy động rộng rãi này sẽ bổ sung thêm binh lính cho quân đội, thể hiện triết lý rằng chiến thắng đến từ số đông chứ không phải từ kỹ năng cá nhân."
 
  free_market_charters: "Hiến chương thị trường tự do"

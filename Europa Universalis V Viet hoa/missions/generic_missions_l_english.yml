@@ -52,7 +52,7 @@
  mission_army_infantry_desc: "Bộ binh chính là xương sống của bất kỳ đội quân hùng mạnh nào. Một lực lượng tinh nhuệ gồm những người lính được huấn luyện bài bản, sẵn sàng bảo vệ nhân dân và tiêu diệt kẻ thù!"
  mission_army_cavalry: "Hãy triệu tập kỵ binh!"
  mission_army_cavalry_desc: "Một cuộc tấn công chớp nhoáng và một đợt sóng thần chết chóc, kỵ binh của chúng ta sẽ gieo rắc nỗi kinh hoàng vào tim kẻ thù. Chúng ta sẽ tập hợp một lực lượng bất khả chiến bại để nghiền nát bất cứ ai cản đường chúng ta!"
- mission_army_levies: "Tăng thuế"
+ mission_army_levies: "Trưng tập quân"
  mission_army_levies_desc: "Mỗi người đàn ông khỏe mạnh đều có nghĩa vụ cầm vũ khí bảo vệ nhân dân và lợi ích của chúng ta."
  mission_army_mercenaries: "Một đội quân đánh thuê"
  mission_army_mercenaries_desc: "Những người đàn ông nước ngoài được huấn luyện bài bản về nghệ thuật chiến tranh sẽ tạo nên nòng cốt vững chắc cho chiến dịch quân sự tiếp theo của chúng ta."
@@ -345,13 +345,13 @@
 
 #capable_cabinet
 
- capable_cabinet: "Một tủ đựng đồ có năng lực"
+ capable_cabinet: "Một Nội các có năng lực"
  capable_cabinet_DESCRIPTION: "Một hội đồng cố vấn tài năng sẽ giúp chúng ta thúc đẩy sự thịnh vượng và hiệu quả."
  capable_cabinet_CRITERIA_DESCRIPTION: "Văn phòng của chúng tôi hoạt động hiệu quả và được điều hành bởi những cá nhân có năng lực."
  capable_cabinet_BUTTON_TOOLTIP: "Việc phân công các ghế cố vấn là vô cùng quan trọng đối với việc quản lý đất đai một cách hiệu quả."
  capable_cabinet_BUTTON_DETAILS: "$capable_cabinet_BUTTON_TOOLTIP$"
 
- mission_create_cabinet: "Tạo một tủ"
+ mission_create_cabinet: "Lập Nội các"
  mission_create_cabinet_desc: "Phạm vi hoạt động của chúng tôi quá rộng lớn để có thể quản lý hiệu quả nếu không có sự hỗ trợ của một ban quản trị đáng tin cậy. Chúng tôi cần sự trợ giúp của các cố vấn có năng lực và giàu kinh nghiệm!"
  mission_create_cabinet_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government > Cabinet')] hoặc nhấp vào [cabinet_actions_icon] #W Cảnh báo#! để xem [cabinet_actions|e] của bạn.\n\n@arrow_bonus_tier_2! Bổ nhiệm [character|e] người có [ability|e] liên quan cao nhất đến vị trí [cabinet_seat|e] còn trống.\n\n@arrow_bonus_tier_1! Thuê một [courtier|e] mới nếu chúng ta không có [characters] người phù hợp. \n\n #italic Để tìm hiểu thêm, bạn có thể kiểm tra [Link('hints', 'selected_hint = hint_has_possible_cabinet_action', '$hint_has_possible_cabinet_action$ Hint')] và [Link('hints', 'selected_hint = hint_lack_cabinet_for_cabinet_action', '$hint_lack_cabinet_for_cabinet_action$ Hint')].#!"
 
@@ -363,7 +363,7 @@
  mission_enact_government_reforms_desc: "Nhu cầu xác định rõ hơn vai trò lãnh đạo của chúng ta đã trở nên rõ ràng. Nếu muốn thiết lập sự ổn định và tăng cường quyền lực trung ương, chúng ta phải tiến hành những cải cách cần thiết."
  mission_enact_government_reforms_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = estates', '@government_panel! Government > Estates')].\n\n@arrow_bonus_tier_2! Nhấp vào #V nút Cộng #! ở góc dưới bên phải của [ShowEstateTypeName('crown_estate')] thẻ để chọn một trong các tùy chọn có sẵn [reforms_with_icon|e].\n\n@arrow_bonus_tier_1! [government_reforms] có chi phí [stability_with_icon|e] để hủy bỏ và mất nhiều thời gian để thực hiện. Hãy lựa chọn cẩn thận. \n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_has_possible_reform', '$hint_has_possible_reform$ Hint')] và [Link('hints', 'selected_hint = hint_crown_power', '$hint_crown_power$ Hint')].#!"
 
- mission_increase_cabinet_efficiency: "Tăng hiệu quả hoạt động của tủ"
+ mission_increase_cabinet_efficiency: "Tăng hiệu quả hoạt động của Nội các"
  mission_increase_cabinet_efficiency_desc: "Bằng cách tinh giản hoạt động và cải thiện sự phối hợp trong nội các, chúng ta sẽ cung cấp sự hướng dẫn tốt hơn cho người dân và đảm bảo một tương lai tốt đẹp hơn."
  mission_increase_cabinet_efficiency_tip: "@arrow_bonus_tier_3! Truy cập [Link('government', 'tabcontent = cabinet', '@government_panel! Government > Cabinet')].\n\n@arrow_bonus_tier_2! Kiểm tra [cabinet_efficiency_with_icon|e].\n\n@arrow_bonus_tier_1! hiện tại của bạn. [mission_task_with_icon|e] Quá trình này sẽ mất #V 180 ngày#! và có thể bắt đầu bất cứ lúc nào. \n\n #italic Để tìm hiểu thêm, bạn có thể xem [Link('hints', 'selected_hint = hint_has_possible_cabinet_action', '$hint_has_possible_cabinet_action$ Hint')] và [Link('hints', 'selected_hint = hint_lack_cabinet_for_cabinet_action', '$hint_lack_cabinet_for_cabinet_action$ Hint')].#!"
 
@@ -439,7 +439,7 @@
  mission_ensure_book_production: "Đảm bảo sản xuất sách"
  mission_ensure_book_production_desc: "Nỗ lực cung cấp kiến thức và nâng cao trình độ đọc viết của chúng tôi bắt đầu từ việc cung cấp sách. Việc tài trợ cho mỗi trung tâm in ấn mới sẽ thúc đẩy việc sản xuất sách, góp phần lan tỏa kiến thức và nâng cao trình độ đọc viết khắp đất nước."
  mission_ensure_book_production_tip: "@arrow_bonus_tier_3! Đi đến [Link('goods_production', '', '@production_panel! Production Panel > Goods')] và tìm @books! [ShowGoodsName('books')] [good|e].\n\n@arrow_bonus_tier_2! Nhấp vào nút [building_icon] #V Tòa nhà#! để lọc tất cả [buildings|e] sản xuất [ShowGoodsName('books')] có thể được xây dựng trong [country] của bạn.\n\n@arrow_bonus_tier_1! Xây dựng #V 3#! trong bất kỳ [location|e] nào."
- mission_new_institutions: "Các tổ chức mới"
+ mission_new_institutions: "Các thể chế mới"
  mission_new_institutions_desc: "Việc theo đuổi tri thức nước ngoài chỉ giúp chúng ta có được công nghệ mới và nhiều lợi thế khác nhau."
  mission_found_libraries: "Thư viện tìm thấy"
  mission_found_libraries_desc: "Chúng ta cần xây dựng thư viện để bảo tồn tri thức và làm trung tâm giáo dục."
@@ -470,7 +470,7 @@
  monthly_events_about_research_and_thought_tt: "Thông tin hàng tháng [events|e] về những nỗ lực của chúng tôi nhằm lan tỏa sự đổi mới và tiến bộ có thể được đăng tải trong khi [mission_task|e] này đang được tiến hành tích cực."
 
 #estate_cooperation
- estate_cooperation: "Hợp tác xã bất động sản"
+ estate_cooperation: "Hợp tác giữa các đẳng cấp"
  estate_cooperation_DESCRIPTION: "Chúng ta nên tìm cách duy trì quan hệ tốt với các lãnh địa có ảnh hưởng trong lãnh thổ của mình."
  estate_cooperation_CRITERIA_DESCRIPTION: "Chúng tôi đã xây dựng được mối quan hệ tốt hơn với một trong những điền trang của mình."
  estate_cooperation_BUTTON_TOOLTIP: "Chúng ta sẽ tận dụng tầm ảnh hưởng của một tầng lớp quý tộc hùng mạnh để thúc đẩy các mục tiêu của mình và thiết lập một xã hội thịnh vượng."

@@ -181,7 +181,7 @@
  setting_black_death_origin_random: "Ngẫu nhiên"
  setting_black_death_origin_random_desc: "[ShowDiseaseName('bubonic_plague')] [disease|e] và [ShowSituationName('black_death')] [situation|e] sẽ xuất hiện từ một [location|e] ngẫu nhiên ở bất kỳ đâu trong [ShowContinentName('asia')], [ShowContinentName('europe')] hoặc [ShowSubContinentName('north_africa')]."
  
- rule_institution_spawn_rule: "Sự xuất hiện của tổ chức"
+ rule_institution_spawn_rule: "Sự xuất hiện của thể chế"
  setting_institution_spawn_plausible: "Năng động"
  setting_institution_spawn_plausible_desc: "[institutions|e] sẽ xuất hiện trong [locations|e] một cách động tùy thuộc vào những trường hợp nào đã từng khiến chúng xuất hiện trong quá khứ."
  setting_institution_spawn_fixed_historical: "Lịch sử"

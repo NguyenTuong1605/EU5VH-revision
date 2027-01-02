@@ -237,7 +237,7 @@
  peasants_free_peasantry_desc: "Con người là tài sản quý giá nhất của bất kỳ quốc gia nào. Nạn đói và bất hòa sẽ là chuyện thường tình nếu không có họ. Thế nhưng, giới tinh hoa chỉ coi họ như tài sản — như những thứ để tích trữ trên những vùng đất bất chính của họ!\nBằng cách trao quyền tự do di chuyển cho quần chúng, số phận của họ sẽ một lần nữa nằm trong tay chính họ, cho phép họ rời bỏ vùng đất của những kẻ thống trị cũ và chuyển đến những vùng đất mới, màu mỡ hơn."
  peasant_owns_their_food: "Phương tiện sản xuất"
  peasant_owns_their_food_desc: "Tầng lớp thượng lưu là những con kền kền, ngấu nghiến thành quả lao động vất vả của nông dân mà không đóng góp gì. Bằng cách giành lấy tư liệu sản xuất, chúng ta sẽ đặt tương lai của quốc gia và nhân dân vào tay mình!"
- peasants_fewer_levies: "Giảm thuế"
+ peasants_fewer_levies: "Giảm quân trưng tập"
  peasants_fewer_levies_desc: "[ShowEstateTypeName('peasants_estate')] là huyết mạch của tiểu bang chúng ta. Họ nuôi sống dân số, chế tạo vật liệu cho các công trình xây dựng và sản xuất hàng hóa mà [ShowEstateTypeName('burghers_estate')] chúng ta buôn bán. \nMặc dù chiến tranh là thời kỳ khó khăn lớn đối với tiểu bang chúng ta, nhưng chúng ta phải nỗ lực để giữ [ShowEstateTypeName('peasants_estate')] tránh xa xung đột nếu muốn tránh nạn đói và sự sụp đổ kinh tế sau chiến tranh."
  peasants_yeomanry: "Yeomanry"
  peasants_yeomanry_desc: "Những người sở hữu đất đai nhỏ sẽ nhận được quyền lợi cao hơn để đổi lấy việc đảm nhận một số trách nhiệm của các quý tộc nhỏ, bao gồm cả việc phải đáp ứng những kỳ vọng cao hơn về việc bảo vệ vương quốc."
@@ -443,7 +443,7 @@
  tribes_pasture_access: "Lối vào đồng cỏ"
  tribes_pasture_access_desc: "Bằng cách cho phép các cộng đồng bộ lạc của chúng ta tiếp cận đồng cỏ, chúng ta có thể tận dụng kiến thức tiên tiến của họ về trồng trọt và chăn nuôi [ShowGoodsName('livestock')]."
 
- tribes_tribal_levies: "Cho phép thu thuế của bộ lạc"
+ tribes_tribal_levies: "Cho phép trưng tập quân bộ lạc"
  tribes_tribal_levies_desc: "Các chiến binh bộ lạc của chúng ta nổi tiếng với kinh nghiệm chiến đấu dày dặn. Việc sử dụng những người đàn ông gan dạ này trong quân đội sẽ chỉ giúp tăng cường sức mạnh và củng cố lãnh thổ của chúng ta hơn nữa."
 
  tribes_tribal_registry: "Đăng ký mở rộng"

@@ -66,7 +66,7 @@
  request_more_taxes: "Yêu cầu bổ sung thuế"
  request_more_taxes_desc: "Yêu cầu [Player.GetGovernment.GetParliament.GetName] cho phép chúng tôi thu thập thêm [tax|e] từ [estates|e]."
  
- ask_for_larger_levies: "Yêu cầu mức thuế cao hơn"
+ ask_for_larger_levies: "Yêu cầu thêm quân trưng tập"
  ask_for_larger_levies_desc: "Yêu cầu [estates|e] của [Player.GetGovernment.GetParliament.GetName] chúng tôi cung cấp [army_levies|e] và [navy_levies|e] lớn hơn khi được yêu cầu."
  
  ask_for_law_changes: "Yêu cầu thay đổi luật"
@@ -632,7 +632,7 @@
  pa_lessen_tax_burden_for_peasants_desc: "$lessen_tax_burden_desc$"
 
  #Less Levies for Estate
- lessen_levy_obligations: "Giảm nghĩa vụ đóng thuế"
+ lessen_levy_obligations: "Giảm nghĩa vụ quân dịch"
  lessen_levy_obligations_simple: "$lessen_levy_obligations$"
  lessen_levy_obligations_desc: "Chúng tôi hứa sẽ giảm bớt [levy|e] nghĩa vụ mà họ phải thực hiện để hỗ trợ."
  pa_lessen_levy_obligations_for_nobles: "$lessen_levy_obligations$"
@@ -835,14 +835,14 @@
  issue_royal_censure: "Phát hành lệnh khiển trách của Hoàng gia"
  issue_royal_censure_desc: "Các đối thủ của chúng ta đã có những hành động không thể không bị khiển trách chính thức. Một lời lên án của hoàng gia, được sự ủng hộ của quốc hội này, sẽ cho tất cả mọi người thấy rõ rằng chúng ta sẽ không dung thứ cho những hành vi như vậy mà không có phản ứng."
 
- mandate_emergency_levies: "Thuế khẩn cấp bắt buộc"
+ mandate_emergency_levies: "Ra lệnh trưng tập khẩn cấp"
  mandate_emergency_levies_desc: "Nỗ lực chiến tranh của chúng ta cần sự hỗ trợ lớn hơn từ mọi miền trong vương quốc. Hoàng gia phải kêu gọi tất cả các tầng lớp và thần dân đóng góp những gì họ có thể để giúp chúng ta vượt qua thử thách này."
 
  fund_royal_art_patronage: "Quỹ bảo trợ nghệ thuật Hoàng gia"
  fund_royal_art_patronage_desc: "Sự vĩ đại của một vương quốc không chỉ được đo bằng quân đội và vàng bạc, mà còn bằng những tác phẩm nghệ thuật và văn hóa mà nó tạo ra. Chúng ta nên đầu tư vào việc bảo trợ các nghệ sĩ và thợ thủ công, những người sẽ làm cho vinh quang của triều đại ta trường tồn mãi mãi."
 
  ## Nobles
- institute_feudal_levies: "Viện Thuế Phong kiến"
+ institute_feudal_levies: "Lập chế độ trưng tập phong kiến"
  institute_feudal_levies_desc: "Xương sống của bất kỳ đội quân hùng mạnh nào chính là giới quý tộc cưỡi ngựa. Bằng cách chính thức hóa các nghĩa vụ quân sự của các gia tộc quý tộc – đặc biệt là nghĩa vụ cung cấp kỵ binh hạng nặng – chúng ta sẽ tăng cường sức mạnh trên chiến trường."
 
  establish_military_exercises: "Thiết lập các cuộc tập trận quân sự"
@@ -1006,9 +1006,9 @@
  STATIC_MODIFIER_NAME_parl_colonial_admin_mod: "Chính quyền thuộc địa"
  STATIC_MODIFIER_NAME_parl_royal_treasury_mod: "Cải cách Kho bạc"
  STATIC_MODIFIER_NAME_parl_royal_censure_mod: "Sự khiển trách của Hoàng gia"
- STATIC_MODIFIER_NAME_parl_emergency_levies_mod: "Thuế khẩn cấp"
+ STATIC_MODIFIER_NAME_parl_emergency_levies_mod: "Trưng tập khẩn cấp"
  STATIC_MODIFIER_NAME_parl_royal_art_patronage_mod: "Sự bảo trợ nghệ thuật của hoàng gia"
- STATIC_MODIFIER_NAME_parl_feudal_levies_mod: "Nghĩa vụ thu thuế phong kiến"
+ STATIC_MODIFIER_NAME_parl_feudal_levies_mod: "Nghĩa vụ quân dịch phong kiến"
  STATIC_MODIFIER_NAME_parl_military_exercises_mod: "Diễn tập quân sự"
  STATIC_MODIFIER_NAME_parl_heralds_college_mod: "Trường Cao đẳng Heralds"
  STATIC_MODIFIER_NAME_parl_chivalric_orders_mod: "Sự công nhận của các hiệp sĩ"
