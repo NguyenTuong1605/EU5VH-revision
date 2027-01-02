@@ -2566,7 +2566,7 @@
  REFILL_GARRISON_FORT_FULLY_STAFFED: "@trigger_no! Cái [fort|e] trong [location|e] này có đầy đủ [garrison|e]."
  REFILL_GARRISON_FORT_MAX_ZERO: "@trigger_no! [fort|e] trong [location|e] này có giá trị tối đa [garrison|e] bằng không."
  REFILL_GARRISON_FORT_NOT_YOURS: "@trigger_no! Chúng tôi không phải là chủ sở hữu hoặc có liên quan đến chủ sở hữu của [fort|e] trong [location|e] này."
- REFILL_GARRISON_FORT_NOT_CONTROLLED: "@trigger_no! Chúng tôi không phải là người điều khiển hoặc có liên quan đến người điều khiển của [fort|e] trong [location|e] này."
+ REFILL_GARRISON_FORT_NOT_CONTROLLED: "@trigger_no! Chúng tôi không phải là bên kiểm soát hoặc có liên quan đến bên kiểm soát của [fort|e] trong [location|e] này."
  #
  # Unsorted
  CHARACTER_NO_BONUS_UNTIL: "@trigger_no!Đang trong quá trình tiếp quản [Character.GetUnitPointer.GetName] và sẽ có hiệu lực vào [Character.GetWhenGivingUnitBonus|T]."

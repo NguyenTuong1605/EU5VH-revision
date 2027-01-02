@@ -23,7 +23,7 @@
  
  flavor_cro.1101.title: "[GetCountry('CRO').GetNameWithNoTooltip] Tìm kiếm sự thỏa hiệp"
  flavor_cro.1101.desc: "Kể từ chiến thắng của [ShowCultureNameWithNoTooltip('dalmatian')|U] [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] trong Trận Bliska năm 1322, [GetCountry('CRO').GetName] đã bị chi phối bởi lãnh chúa quyền lực [target_character.GetName], người đã liên tục làm suy yếu quyền lực của [GetCountry('HUN').GetAdjective] [GetCountry('HUN').GetGovernment.GetEstateNameWithNoTooltip('crown_estate')] ở đó. Thật đáng ngạc nhiên, [target_character.GetLastNameWithNoTooltip] đã cử một sứ giả đến [ROOT.GetCountry.GetGovernment.GetCourtTitle] với một lời đề nghị thỏa hiệp. [target_character.GetSheHe|U] sẵn sàng chính thức thừa nhận quyền lực của [GetCountry('HUN').GetAdjective] [GetCountry('HUN').GetGovernment.GetEstateNameWithNoTooltip('crown_estate')] và cam kết trung thành với ngai vàng. Đổi lại, [target_character.GetSheHe] yêu cầu chúng ta công nhận [target_character.GetHerHim] là người cai trị hợp pháp của [GetCountry('CRO').GetNameWithNoTooltip]." 
- flavor_cro.1101.a: "Công đoàn sẽ vẫn giữ nguyên vẹn."
+ flavor_cro.1101.a: "Liên hiệp sẽ vẫn giữ nguyên vẹn."
  flavor_cro.1101.b: "Hợp pháp hóa [target_character.GetHerHim]."
  flavor_cro.1101.b.entry: "Hãy hợp thức hóa ông ta."
  

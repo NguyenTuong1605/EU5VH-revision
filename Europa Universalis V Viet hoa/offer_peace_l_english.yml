@@ -395,11 +395,11 @@
  force_tributary_desc: "$cb_make_tributary_desc$"
 
  #PU
- break_from_union: "Tách khỏi Liên minh"
+ break_from_union: "Tách khỏi Liên hiệp"
  break_from_union_entry: "Thoát khỏi [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]"
  break_from_union_entry_short: "$break_from_union$"
  break_from_union_desc: "[TARGET_COUNTRY.GetName] đã giành được quá nhiều ảnh hưởng trong triều đình của chúng ta. Họ sẽ bị loại khỏi chính phủ, và [GetInternationalOrganizationType('union').GetName] sẽ không còn chi phối vận mệnh của chúng ta nữa."
- assume_union_senority: "Giả định thâm niên công đoàn"
+ assume_union_senority: "Giả định thâm niên liên hiệp"
  assume_union_senority_entry: "Giả sử thâm niên hơn [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]"
  assume_union_senority_entry_short: "$assume_union_senority$"
  assume_union_senority_desc: "[TARGET_COUNTRY.GetName] không đủ tư cách để cai trị [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]! Chúng ta sẽ gánh vác trách nhiệm lãnh đạo và nắm giữ vị trí cao hơn [GetInternationalOrganizationType('union').GetName]."

@@ -59,7 +59,7 @@
  flavor_nap.12.title: "#italic Stato dei Presidi#!"
  flavor_nap.12.entry: "$flavor_nap.12.title$"
  flavor_nap.12.desc: "Các dải đất ven biển dọc theo bờ biển của [target_location.GetName] và [target_location2.GetName] tạo thành một phần nhỏ nhưng cần thiết cho quyền bá chủ của chúng ta ở [ShowRegionName('italy_region')]. Các thị trấn cảng và đảo Elba đóng vai trò là những bến cảng tốt, cho phép chúng ta kiểm soát quyền lực của các tiểu bang phía bắc và cho phép các thương nhân của chúng ta tiến hành thương mại xa hơn khỏi quê hương."
- flavor_nap.12.historical_info: "Theo Hiệp ước Cá nhân với Tây Ban Nha, Naples sở hữu một dải đất hẹp dọc theo bờ biển còn lại của Cộng hòa Siena, sau này được gọi là $flavor_nap.12.title$, có nghĩa là 'Tiểu bang của các Đồn trú'. Nó nằm dưới sự cai trị của người Naples từ năm 1557 cho đến năm 1801, khi nó được nhượng lại cho nước Pháp Cách mạng."
+ flavor_nap.12.historical_info: "Theo Liên hiệp cá nhân với Tây Ban Nha, Naples sở hữu một dải đất hẹp dọc theo bờ biển còn lại của Cộng hòa Siena, sau này được gọi là $flavor_nap.12.title$, có nghĩa là 'Tiểu bang của các Đồn trú'. Nó nằm dưới sự cai trị của người Naples từ năm 1557 cho đến năm 1801, khi nó được nhượng lại cho nước Pháp Cách mạng."
  flavor_nap.12.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_nap.12.a.entry: "$common_string_brilliant$"
  STATIC_MODIFIER_NAME_nap_state_of_the_presidi: "Tình trạng của Tổng thống"
@@ -216,7 +216,7 @@
  flavor_nap.300.d.entry: "Người cai trị $FRA$ sẽ cai trị $NAP$."
 
  flavor_nap.301.title: "[GetCountry('NAP').GetAdjectiveWithNoTooltip] Quyết định"
- flavor_nap.301.desc: "[GetCountry('NAP').GetLongName] có người cai trị mới, và vì trước đây chúng ta từng liên kết với nhau bằng một liên minh cá nhân, nên nếu muốn duy trì liên minh này, chúng ta cần mời [naples_ruler.GetName] cùng cai trị [ROOT.GetCountry.GetName]. Làm như vậy có thể đảm bảo liên minh nhưng cũng có thể khiến chúng ta trông giống như đối tác nhỏ hơn."
+ flavor_nap.301.desc: "[GetCountry('NAP').GetLongName] có người cai trị mới, và vì trước đây chúng ta từng liên kết với nhau bằng một liên hiệp cá nhân, nên nếu muốn duy trì liên hiệp này, chúng ta cần mời [naples_ruler.GetName] cùng cai trị [ROOT.GetCountry.GetName]. Làm như vậy có thể đảm bảo liên hiệp nhưng cũng có thể khiến chúng ta trông giống như đối tác nhỏ hơn."
  flavor_nap.301.a: "Chúng ta sẽ tiếp tục chia sẻ vận mệnh."
  flavor_nap.301.b: "Đã đến lúc chúng ta bước đi trên con đường của mình."
 

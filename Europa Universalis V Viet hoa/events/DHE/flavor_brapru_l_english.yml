@@ -440,13 +440,13 @@
  variable_insanity_cooldown_tt: "Mental Illness has Recently Afflicted the Dynasty"
 
  flavor_brapru.1803.title: "$flavor_brapru.1802.title$"
- flavor_brapru.1803.desc: "Chúng tôi đã nhận được tin từ thần dân của mình ở [pru_from.GetName] về những rắc rối chính trị của họ. Chính phủ của họ đã bị bỏ rơi không có người cai trị do sự suy giảm tinh thần của [insane_individual.GetName]. Trong những thời điểm đen tối đó, họ đã tìm đến người thân của mình, [proposed_regent.GetName]. Nếu [proposed_regent.GetNameWithNoTooltip] trở thành nhiếp chính, một liên minh cá nhân sẽ được hình thành, dẫn đến những rắc rối trong tương lai gần đối với chúng ta. Chúng ta có thể áp đặt nhiếp chính của riêng mình, nhưng điều đó sẽ vấp phải sự phẫn nộ ở [pru_from.GetNameWithNoTooltip]."
+ flavor_brapru.1803.desc: "Chúng tôi đã nhận được tin từ thần dân của mình ở [pru_from.GetName] về những rắc rối chính trị của họ. Chính phủ của họ đã bị bỏ rơi không có người cai trị do sự suy giảm tinh thần của [insane_individual.GetName]. Trong những thời điểm đen tối đó, họ đã tìm đến người thân của mình, [proposed_regent.GetName]. Nếu [proposed_regent.GetNameWithNoTooltip] trở thành nhiếp chính, một liên hiệp cá nhân sẽ được hình thành, dẫn đến những rắc rối trong tương lai gần đối với chúng ta. Chúng ta có thể áp đặt nhiếp chính của riêng mình, nhưng điều đó sẽ vấp phải sự phẫn nộ ở [pru_from.GetNameWithNoTooltip]."
  flavor_brapru.1803.a: "Chúng ta đừng để tâm đến điều đó."
  flavor_brapru.1803.b: "[proposed_regent_of_poland.GetNameWithNoTooltip] sẽ làm tốt hơn nhiều."
  flavor_brapru.1803.b.entry: "Nhiếp chính sẽ làm tốt hơn nhiều."
 
  flavor_brapru.1804.title: "Quy tắc trong [pru_from.GetNameWithNoTooltip]"
- flavor_brapru.1804.desc: "[proposed_regent.GetName] đã đến [pru_from.GetCapital.GetName], thủ đô của [pru_from.GetName], an toàn và một buổi lễ đã được tổ chức, đưa [proposed_regent.GetHimHer] trở thành nhiếp chính của nhà nước và trên thực tế, hình thành một Liên minh Cá nhân giữa [ROOT.GetCountry.GetName] và [pru_from.GetNameWithNoTooltip]. Tuy nhiên, điều này có nghĩa là [proposed_regent.GetNameWithNoTooltip] giờ đây phải thề trung thành với [pru_from.GetDiplomacy.GetOverlord.GetLongName] đối với các vùng lãnh thổ mới được [proposed_regent.GetHisHer] giành được."
+ flavor_brapru.1804.desc: "[proposed_regent.GetName] đã đến [pru_from.GetCapital.GetName], thủ đô của [pru_from.GetName], an toàn và một buổi lễ đã được tổ chức, đưa [proposed_regent.GetHimHer] trở thành nhiếp chính của nhà nước và trên thực tế, hình thành một Liên hiệp cá nhân giữa [ROOT.GetCountry.GetName] và [pru_from.GetNameWithNoTooltip]. Tuy nhiên, điều này có nghĩa là [proposed_regent.GetNameWithNoTooltip] giờ đây phải thề trung thành với [pru_from.GetDiplomacy.GetOverlord.GetLongName] đối với các vùng lãnh thổ mới được [proposed_regent.GetHisHer] giành được."
  flavor_brapru.1804.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_brapru.1804.a.entry: "$common_string_brilliant$"
  PRU_we_have_formed_personal_union_with_PRU_subject: "Chúng tôi đã thành lập một [union|e] với [pru_from.GetName]."
@@ -472,7 +472,7 @@
  PRU_if_poland_refuses: "Nếu [GetCountry('PRU').GetDiplomacy.GetOverlord.GetName] từ chối:"
 
  flavor_brapru.1808.title: "$flavor_brapru.1807.title$"
- flavor_brapru.1808.desc: "Người hàng xóm đang trỗi dậy của chúng ta ở [bra_from.GetName] đang trở nên mạnh mẽ một cách đáng ngạc nhiên so với chúng ta, và liên minh cá nhân của họ ở [GetCountry('PRU').GetName] khiến họ trở thành mối nguy hiểm cho quốc gia của chúng ta ở sườn phía tây. Trên thực tế, nếu họ tấn công chúng ta hôm nay, chúng ta cho rằng thất bại là điều chắc chắn. Để đảm bảo hòa bình giữa hai quốc gia, họ yêu cầu chúng ta từ bỏ Công quốc [GetCountry('PRU').GetNameWithNoTooltip] với tư cách là thần dân của chúng ta. Nếu chúng ta không làm vậy, họ sẽ cho chúng ta thấy sức mạnh của thép của họ."
+ flavor_brapru.1808.desc: "Người hàng xóm đang trỗi dậy của chúng ta ở [bra_from.GetName] đang trở nên mạnh mẽ một cách đáng ngạc nhiên so với chúng ta, và liên hiệp cá nhân của họ ở [GetCountry('PRU').GetName] khiến họ trở thành mối nguy hiểm cho quốc gia của chúng ta ở sườn phía tây. Trên thực tế, nếu họ tấn công chúng ta hôm nay, chúng ta cho rằng thất bại là điều chắc chắn. Để đảm bảo hòa bình giữa hai quốc gia, họ yêu cầu chúng ta từ bỏ Công quốc [GetCountry('PRU').GetNameWithNoTooltip] với tư cách là thần dân của chúng ta. Nếu chúng ta không làm vậy, họ sẽ cho chúng ta thấy sức mạnh của thép của họ."
  flavor_brapru.1808.historical_info: "$flavor_brapru.1807.historical_info$"
  flavor_brapru.1808.a: "Có lẽ chúng ta không có sự lựa chọn nào khác."
  flavor_brapru.1808.b: "Đề xuất vô lý! Chúng ta sẽ không bị làm nhục."

@@ -151,7 +151,7 @@
  lesson_location_3_recap: "@caesar! Hãy cùng tóm tắt lại!"
  lesson_location_3_recap_desc: "[buildings_with_icon|e] và [rgo_with_icon|e] trong [locations_with_icon|e] của bạn sử dụng [pops_with_icon|e] để tạo ra [wealth_with_icon|e]. [wealth] được chia cho [estates_with_icon|e] của bạn, những người lần lượt cung cấp cho bạn [taxes_with_icon|e] và [levies_with_icon|e]."
 
- lesson_location_4: "[control_icon] Điều khiển"
+ lesson_location_4: "[control_icon] Kiểm soát"
  lesson_location_4_desc: "Tuy nhiên, không phải tất cả [locations_with_icon|e] đều bình đẳng dưới ánh mặt trời. Hãy cùng thảo luận về một trong những chỉ số quan trọng nhất của [location]: [control_with_icon|e].\n\n[control] thể hiện phạm vi ảnh hưởng của chính phủ trung ương trong [location]. Trong số những thứ khác, Quyền Kiểm soát xác định [tax_base_with_icon|e] của Vị trí, tức là phần [wealth_with_icon|e] của nó có thể bị ảnh hưởng bởi [taxes_with_icon|e] của bạn. Bất kỳ Tài sản nào nằm ngoài phạm vi Kiểm soát của bạn sẽ trực tiếp vào túi của [estates_with_icon|e], hoàn toàn miễn phí [taxes].\n\n#weak Do có #W 100%#! [control] trong [capital] của bạn, #W 100%#! của [wealth] được tính là Cơ sở Thuế, vì vậy không có thuế nào bị mất.#!"
 
  lesson_location_5: "[proximity_icon] Sự gần gũi"
@@ -160,8 +160,8 @@
 
  lesson_mapmodes_1: "@mapmode! Chế độ bản đồ"
  lesson_mapmodes_1_desc: "Hãy dành chút thời gian để xem #high Chế độ Bản đồ#!. Chúng là những góc nhìn khác nhau giúp bạn quan sát các khía cạnh khác nhau của thế giới được thể hiện trên bản đồ.\n\n Nếu bạn di chuột qua [control_with_icon|e] chú thích trong Bảng Vị trí, bạn sẽ thấy nút Chế độ Bản đồ ở góc trên bên phải của chú thích. Khi bạn @leftclick!#high Nhấp#! vào đó, Chế độ Bản đồ sẽ thay đổi để hiển thị [control] ở tất cả các [locations_with_icon|e]"
- lesson_basics_control_mapmode: "Di chuột qua chú giải công cụ điều khiển"
- lesson_basics_control_mapmode_2: "@leftclick!#high Nhấp#! vào nút Chế độ Bản đồ trên tiêu đề chú thích để kích hoạt Chế độ Điều khiển Bản đồ"
+ lesson_basics_control_mapmode: "Di chuột qua chú giải công cụ Kiểm soát"
+ lesson_basics_control_mapmode_2: "@leftclick!#high Nhấp#! vào nút Chế độ Bản đồ trên tiêu đề chú thích để kích hoạt Chế độ Bản đồ Kiểm soát"
 
  lesson_mapmodes_1b: "@mapmode! Chế độ bản đồ"
  lesson_mapmodes_1c: "@mapmode! Chế độ bản đồ"

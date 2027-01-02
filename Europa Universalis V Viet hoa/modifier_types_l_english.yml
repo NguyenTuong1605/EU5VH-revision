@@ -4286,7 +4286,7 @@
  MODIFIER_TYPE_NAME_enforced_internal_peace: "Duy trì hòa bình nội bộ"
  MODIFIER_TYPE_DESC_enforced_internal_peace: "Điều này cấm tất cả [members|e] của [international_organization|e] tuyên bố bất kỳ loại [war|e] nào chống lại nhau."
 
- MODIFIER_TYPE_NAME_union_integration_level: "Mức độ hội nhập công đoàn"
+ MODIFIER_TYPE_NAME_union_integration_level: "Mức độ hợp nhất liên hiệp"
  MODIFIER_TYPE_DESC_union_integration_level: "Hiện tại [union_integration_level|e] của [GetInternationalOrganizationType('union').GetName]. Điều này thể hiện mức độ tập trung của [international_organization|e]."
 
  MODIFIER_TYPE_NAME_emperor_can_participate_in_parliament: "$emperor$ trong Quốc hội"
@@ -4785,7 +4785,7 @@
  MODIFIER_TYPE_NAME_enabled_negotiate_succession_law: "Đã bật $negotiate_succession_law$"
  MODIFIER_TYPE_DESC_enabled_negotiate_succession_law: "Điều này cho phép [ShowSpecialStatusName('senior_partner')] của [union|e] sử dụng [ShowCountryInteractionName('negotiate_succession_law')] [country_interaction|e]."
 
- MODIFIER_TYPE_NAME_enabled_union_enforcement_actions: "Các hành động thực thi công đoàn được cho phép"
+ MODIFIER_TYPE_NAME_enabled_union_enforcement_actions: "Các hành động thực thi liên hiệp được cho phép"
  MODIFIER_TYPE_DESC_enabled_union_enforcement_actions: "Điều này cho phép [ShowSpecialStatusName('senior_partner')] của [union|e] sử dụng [ShowCountryInteractionName('union_enforce_religion')] và [ShowCountryInteractionName('union_enforce_culture')] [country_interactions|e]."
 
  MODIFIER_TYPE_NAME_country_bans_saffron_shirts: "Áo sơ mi màu nghệ tây bị cấm"

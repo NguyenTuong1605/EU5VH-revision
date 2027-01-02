@@ -294,7 +294,7 @@
  flavor_pol.45.title: "Một triều đại mới"
  flavor_pol.45.entry: "$flavor_pol.45.title$"
  flavor_pol.45.desc: "Sự thống nhất của [pol_country.GetLongName] và [lit_country.GetLongName] dưới một người cai trị duy nhất đã dẫn đến sự trỗi dậy của một cường quốc mới ở [ShowContinentName('europe')]. [pol_dynasty_founder.GetName] được công nhận rộng rãi là một người cai trị đáng gờm, và chắc chắn rằng con cháu của [pol_dynasty_founder.GetHisHer] sẽ được tôn trọng trong nhiều thế kỷ tới. Điều này đã mang lại cho [pol_dynasty_founder.GetShortNameWithNoTooltip] sự kính trọng và nhiều người coi [pol_dynasty_founder.GetHimHer] là người sáng lập ra một triều đại mới."
- flavor_pol.45.historical_info: "Triều đại Jagiellonian được thành lập vào năm 1386 bởi Władysław II Jagiełło với cuộc hôn nhân của ông với Nữ hoàng Jadwiga của Ba Lan, thống nhất hai vương quốc Ba Lan và Litva trong một liên minh cá nhân. Triều đại này cai trị hai quốc gia cho đến năm 1572, khi dòng dõi này tuyệt diệt và liên minh Ba Lan-Litva được cai trị bởi các vị vua được bầu chọn thông qua chế độ quân chủ tuyển cử."
+ flavor_pol.45.historical_info: "Triều đại Jagiellonian được thành lập vào năm 1386 bởi Władysław II Jagiełło với cuộc hôn nhân của ông với Nữ hoàng Jadwiga của Ba Lan, thống nhất hai vương quốc Ba Lan và Litva trong một liên hiệp cá nhân. Triều đại này cai trị hai quốc gia cho đến năm 1572, khi dòng dõi này tuyệt diệt và liên hiệp Ba Lan-Litva được cai trị bởi các vị vua được bầu chọn thông qua chế độ quân chủ tuyển cử."
  flavor_pol.45.a: "Đây là sự khởi đầu của một kỷ nguyên mới."
  flavor_pol.45.b: "The glory of the [pol_dynasty_founder.GetDynasty.GetNameWithNoTooltip] dynasty is already well known."
 
@@ -362,8 +362,8 @@
  flavor_pol.55.a: "Tất nhiên rồi!"
  flavor_pol.55.b: "Đây chỉ là biện pháp tạm thời."
  STATIC_MODIFIER_NAME_pol_blocked_from_marriage_betrothal: "Đính hôn"
- POL_accept_marriage: "Chúng tôi sẽ chấp nhận lời cầu hôn, dẫn đến sự kết hợp cá nhân giữa hai quốc gia."
- POL_accept_betrothal: "Chúng tôi sẽ chấp nhận lời cầu hôn, dẫn đến một sự kết hợp cá nhân giữa hai quốc gia khi hai nhân vật có thể kết hôn."
+ POL_accept_marriage: "Chúng tôi sẽ chấp nhận lời cầu hôn, dẫn đến một liên hiệp cá nhân giữa hai quốc gia."
+ POL_accept_betrothal: "Chúng tôi sẽ chấp nhận lời cầu hôn, dẫn đến một liên hiệp cá nhân giữa hai quốc gia khi hai nhân vật có thể kết hôn."
 
  flavor_pol.56.title: "Mối đe dọa ở miền Nam"
  flavor_pol.56.entry: "$flavor_pol.56.title$"
