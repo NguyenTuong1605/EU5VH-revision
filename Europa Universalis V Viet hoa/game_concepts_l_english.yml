@@ -514,39 +514,39 @@
  game_concept_trade_expense: "Chi phí thương mại"
  game_concept_trade_expense_desc: "Đây là số tiền đã chi cho [trades|e], mua [goods|e] từ [markets|e] và chi phí của [merchant_maintenance|e]."
 
- game_concept_import_tariff: "Import Tariff"
- game_concept_import_tariffs: "Import Tariffs"
- game_concept_import_tariff_desc: "An import tariff is a fee charged on [imports|e] entering your [markets|e] for a specific [good|e]. It increases the [trade_expense|e] for foreign merchants bringing that good in, making those routes less profitable, while generating extra [gold|e] for your treasury each month.\n\nImport tariff rates are set per [good|e] in the Trade Policies view."
+ game_concept_import_tariff: "Thuế quan nhập khẩu"
+ game_concept_import_tariffs: "Các thuế quan nhập khẩu"
+ game_concept_import_tariff_desc: "Thuế quan nhập khẩu là khoản phí áp trên [imports|e] đi vào [markets|e] của bạn đối với một [good|e] cụ thể. Thuế làm tăng [trade_expense|e] cho thương nhân nước ngoài khi mang hàng hóa đó đến, khiến tuyến thương mại kém sinh lời hơn nhưng tạo thêm [gold|e] cho ngân khố mỗi tháng.\n\nMức thuế nhập khẩu được đặt theo từng [good|e] trong giao diện Chính sách thương mại."
 
- game_concept_tariffs: "Tariffs"
- game_concept_tariff: "Tariff"
- game_concept_tariffs_desc: "A Tariff is a fee charged by the [market_owner|e] on [goods|e] trade into or out of a [market|e] by foreign [merchants|e]. It makes affected routes less profitable and generates monthly [income|e] for the [market_owner].\n\nA negative tariff is a [subvention|e]: instead of charging a fee, the [market_owner|e] pays to make those routes more attractive, drawing trade in at a monthly [gold|e] cost.\n\nTariff and subvention rates are set per [good|e] in the Trade Policies view, can be automated, and may be waived for specific countries via [tariff_exemption|e]s."
+ game_concept_tariffs: "Các thuế quan"
+ game_concept_tariff: "Thuế quan"
+ game_concept_tariffs_desc: "Thuế quan là khoản phí [market_owner|e] áp lên thương mại [goods|e] ra vào [market|e] của thương nhân nước ngoài [merchants|e]. Thuế làm giảm sinh lời của tuyến bị ảnh hưởng và tạo [income|e] hàng tháng cho [market_owner].\n\nThuế quan âm là [subvention|e]: thay vì thu phí, [market_owner|e] chi trả để các tuyến đó hấp dẫn hơn, thu hút thương mại với chi phí [gold|e] hàng tháng.\n\nMức thuế và trợ giá được đặt theo từng [good|e] trong giao diện Chính sách thương mại, có thể tự động hóa, và có thể được miễn cho từng quốc gia thông qua [tariff_exemption|e]."
 
- game_concept_subvention: "Subvention"
- game_concept_subventions: "Subventions"
- game_concept_subvention_desc: "A subvention is a negative [tariff|e]: instead of charging foreign [merchants|e] a fee, the [market_owner|e] pays to make a [good|e]'s trade routes into or out of the [market|e] more attractive, drawing more [trade|e] at a monthly [gold|e] cost to the treasury.\n\nSubvention rates are set per [good|e] in the Trade Policies view, alongside [tariffs|e]. This is unrelated to a building [subsidy|e]."
+ game_concept_subvention: "Trợ giá"
+ game_concept_subventions: "Các trợ giá"
+ game_concept_subvention_desc: "Trợ giá là [tariff|e] âm: thay vì thu phí [merchants|e] nước ngoài, [market_owner|e] chi trả để tuyến thương mại của một [good|e] ra vào hoặc ra khỏi [market|e] hấp dẫn hơn, thu hút thêm [trade|e] với chi phí [gold|e] hàng tháng cho ngân khố.\n\nMức trợ giá được đặt theo từng [good|e] trong giao diện Chính sách thương mại, cùng với [tariffs|e]. Thuật ngữ này không liên quan đến [subsidy|e] công trình."
 
- game_concept_import_subvention: "Import Subvention"
- game_concept_import_subventions: "Import Subventions"
- game_concept_import_subvention_desc: "An import subvention reduces the [trade_expense|e] on [imports|e] entering your [markets|e] for a specific [good|e]. This makes those routes more attractive for foreign merchants, drawing more [trade|e] into your [market|e] at a monthly [gold|e] cost to your treasury.\n\nImport subvention rates are set per [good|e] in the Trade Policies view."
+ game_concept_import_subvention: "Trợ giá nhập khẩu"
+ game_concept_import_subventions: "Các trợ giá nhập khẩu"
+ game_concept_import_subvention_desc: "Trợ giá nhập khẩu làm giảm [trade_expense|e] trên [imports|e] đi vào [markets|e] của bạn đối với một [good|e] cụ thể. Điều này làm tuyến trở nên hấp dẫn hơn với thương nhân nước ngoài, thu hút thêm [trade|e] vào [market|e] của bạn với chi phí [gold|e] hàng tháng cho ngân khố.\n\nMức trợ giá nhập khẩu được đặt theo từng [good|e] trong giao diện Chính sách thương mại."
 
- game_concept_export_tariff: "Export Tariff"
- game_concept_export_tariffs: "Export Tariffs"
- game_concept_export_tariff_desc: "An export tariff is a fee you charge on [goods|e] leaving your [markets|e] for foreign destinations. It increases the [trade_expense|e] for your own merchants on those routes, reducing outbound trade but generating [gold|e] income each month. Destination countries will resent being charged export tariffs.\n\nExport tariff rates are set per [good|e] in the Trade Policies view."
+ game_concept_export_tariff: "Thuế quan xuất khẩu"
+ game_concept_export_tariffs: "Các thuế quan xuất khẩu"
+ game_concept_export_tariff_desc: "Thuế quan xuất khẩu là khoản phí bạn áp lên [goods|e] rời [markets|e] của mình đến các điểm đến nước ngoài. Thuế làm tăng [trade_expense|e] cho thương nhân của bạn trên tuyến đó, giảm thương mại xuất khẩu nhưng tạo thu nhập [gold|e] mỗi tháng. Các quốc gia nhận hàng sẽ bất bình khi bị áp thuế xuất khẩu.\n\nMức thuế xuất khẩu được đặt theo từng [good|e] trong giao diện Chính sách thương mại."
 
- game_concept_export_subvention: "Export Subvention"
- game_concept_export_subventions: "Export Subventions"
- game_concept_export_subvention_desc: "An export subvention reduces the [trade_expense|e] on [goods|e] leaving your [markets|e] for foreign destinations. This makes outbound trade more profitable for your merchants, at a monthly [gold|e] cost to your treasury. Destination countries will appreciate the cheaper goods.\n\nExport subvention rates are set per [good|e] in the Trade Policies view."
+ game_concept_export_subvention: "Trợ giá xuất khẩu"
+ game_concept_export_subventions: "Các trợ giá xuất khẩu"
+ game_concept_export_subvention_desc: "Trợ giá xuất khẩu làm giảm [trade_expense|e] trên [goods|e] rời [markets|e] của bạn đến các điểm đến nước ngoài. Điều này làm thương mại xuất khẩu sinh lời hơn cho thương nhân, nhưng với chi phí [gold|e] hàng tháng cho ngân khố. Các quốc gia nhận hàng sẽ đánh giá cao hàng hóa rẻ hơn.\n\nMức trợ giá xuất khẩu được đặt theo từng [good|e] trong giao diện Chính sách thương mại."
 
- game_concept_tariff_exemption: "Tariff Exemption"
- game_concept_tariff_exemptions: "Tariff Exemptions"
- game_concept_tariff_exemption_desc: "A tariff exemption is a diplomatic agreement where one [country|e] waives its [tariffs|e] for another country's merchants. Merchants from the exempt country trade through the granting country's [markets|e] without paying the usual import or export fees.\n\nTariff exemptions can be granted or requested through the [diplomacy|e] screen, or conferred by certain [subject_type|e] arrangements."
+ game_concept_tariff_exemption: "Miễn trừ thuế quan"
+ game_concept_tariff_exemptions: "Các miễn trừ thuế quan"
+ game_concept_tariff_exemption_desc: "Miễn trừ thuế quan là thỏa thuận ngoại giao mà một [country|e] miễn [tariffs|e] cho thương nhân của quốc gia khác. Thương nhân của quốc gia được miễn giao dịch qua [markets|e] của quốc gia cấp miễn mà không phải trả phí nhập khẩu hay xuất khẩu thông thường.\n\nMiễn trừ thuế quan có thể được cấp hoặc yêu cầu qua màn hình [diplomacy|e], hoặc do một số sắp xếp [subject_type|e] cấp."
 
- game_concept_embargo: "Embargo"
- game_concept_embargoes: "Embargoes"
- game_concept_embargoed: "Embargoed"
- game_concept_embargoing: "Embargoing"
- game_concept_embargo_desc: "An embargo prevents a [country|e] from trading in your [markets|e]. Embargoed nations cannot send merchants to buy or sell [goods|e] in your market network, cutting off their access to your trade routes.\n\nEmbargoes can be granted or removed through diplomacy."
+ game_concept_embargo: "Cấm vận"
+ game_concept_embargoes: "Các lệnh cấm vận"
+ game_concept_embargoed: "Bị cấm vận"
+ game_concept_embargoing: "Đang cấm vận"
+ game_concept_embargo_desc: "Cấm vận ngăn một [country|e] giao thương trong [markets|e] của bạn. Các quốc gia bị cấm vận không thể gửi thương nhân mua hoặc bán [goods|e] trong mạng lưới thị trường của bạn, làm mất quyền tiếp cận tuyến thương mại.\n\nCấm vận có thể được cấp hoặc gỡ bỏ qua ngoại giao."
 
  game_concept_burgher_trade: "$burghers$ Giao dịch"
  game_concept_burgher_trades: "$burghers$ Giao dịch"
@@ -819,7 +819,7 @@
 
 
  game_concept_population_growth: "Tăng trưởng dân số"
- game_concept_population_growth_desc: "Tăng trưởng dân số của [pops|e] ở [location|e] có liên quan đến số người sinh ra trong một tháng so với số người chết. Thiếu [food|e], sự lây lan của dịch bệnh, [siege|e] hoặc các thảm họa khác có thể làm tăng số người chết."
+ game_concept_population_growth_desc: "Tăng trưởng dân số của [pops|e] tại một [location|e] phụ thuộc vào số người sinh ra trong tháng so với số người chết. Thiếu [food|e], dịch bệnh lan rộng, [siege|e] hoặc tai họa khác có thể làm tăng số người chết."
 
 
  game_concept_pop: "Nhóm dân cư"
@@ -1700,8 +1700,8 @@
  game_concept_production_efficiency: "Hiệu quả sản xuất"
  game_concept_production_efficiency_desc: "Điều này ảnh hưởng đến [output|e] của [buildings|e]. Hiệu quả sản xuất tích cực làm tăng lợi nhuận, trong khi hiệu quả tiêu cực có thể khiến việc duy trì hoạt động kinh doanh trở nên không đáng."
 
- game_concept_establishment: "Establishment"
- game_concept_establishment_desc: "Newly constructed [buildings|e] start unestablished. Below the establishment threshold, they operate at reduced throughput, both consuming fewer inputs and producing less output. Once the threshold is reached, the building operates at full capacity and begins earning a bonus to [production_efficiency|e] proportional to how established it is, growing up to +[GetDefine('NEconomy','STARTUP_MAX_PE_BONUS')|+=2%] at full establishment. [establishment|e] is gained each month and is lost if the building closes."
+ game_concept_establishment: "Mức độ thiết lập"
+ game_concept_establishment_desc: "[buildings|e] mới xây ban đầu chưa được thiết lập. Khi chưa đạt ngưỡng thiết lập, chúng hoạt động với công suất giảm, vừa tiêu thụ ít đầu vào hơn vừa tạo ra ít đầu ra hơn. Khi đạt ngưỡng, công trình hoạt động ở công suất tối đa và bắt đầu nhận thưởng cho [production_efficiency|e] tỷ lệ thuận với mức độ thiết lập, tăng lên tới +[GetDefine('NEconomy','STARTUP_MAX_PE_BONUS')|+=2%] ở mức thiết lập tối đa. [establishment|e] tăng mỗi tháng và mất đi nếu công trình đóng cửa."
 
 
  game_concept_economical_base: "Cơ sở kinh tế"
@@ -1731,8 +1731,8 @@
  game_concept_tax_base: "Cơ sở thuế"
  game_concept_tax_base_desc: "Cơ sở thuế là tổng số tiền [wealth|e] có thể bị ảnh hưởng bởi [taxes|e] trong [location], phụ thuộc trực tiếp vào [control|e] của nó. Tài sản không có [control] sẽ trực tiếp chuyển đến [estates] và không thể bị đánh thuế. \n\n[wealth] được chia cho [estates] theo [wealth_share|e] của họ trong [location]. Mỗi [estate] sau đó sẽ trả một phần Cơ sở thuế đó cho [treasury|e] theo [tax_rate|e] được áp đặt lên họ."
 
- game_concept_tax_base_ratio: "Tax Ratio"
- game_concept_tax_base_ratio_desc: "Every [location|e] adds its full [wealth] to your [economical_base|e]. [gold|E], however, come only from the [tax_base] you collect, so a low ratio is the mark of a country that looks powerful but funds little, its economy never reaching the treasury.\n\nThe gap is [control|e]. A [location] loses [tax_base] in proportion to its [wealth], so the biggest gains come from raising control on rich [locations] wherever control is low. It needs no new buildings or [pops|e], only a firmer grip on wealth you already produce."
+ game_concept_tax_base_ratio: "Tỷ lệ thuế"
+ game_concept_tax_base_ratio_desc: "Mỗi [location|e] đều cộng toàn bộ [wealth] của nó vào [economical_base|e] của bạn. Tuy nhiên, [gold|E] chỉ đến từ [tax_base] mà bạn thu, nên tỷ lệ thấp là dấu hiệu của một quốc gia trông hùng mạnh nhưng ít tài trợ, khiến nền kinh tế không thể nuôi ngân khố.\n\nChênh lệch nằm ở [control|e]. Một [location] mất [tax_base] tỷ lệ thuận với [wealth] của nó, nên những khoản tăng lớn nhất đến từ việc nâng kiểm soát ở các [locations] giàu có nơi kiểm soát còn thấp. Điều này không cần công trình mới hoặc [pops|e], mà chỉ cần nắm chắc tài sản mà bạn đã tạo ra."
  
  game_concept_wealth: "Sự giàu có"
  game_concept_wealth_desc: "Tài sản của một [location|e] là tổng lợi nhuận của [rgo|e] và [buildings|e] từ việc bán [goods|e] của họ cho [market|e]. Nếu có [ShowPopTypeName('burghers')] hiện diện trong [location], [burgher_trade|e] cũng có thể làm tăng Tài sản của Địa điểm.\n\nTài sản của một [location] được chia cho [estates|e] theo [wealth_share] của họ trong [location]. Tài sản của Địa điểm nhân với [control|e] tạo thành [tax_base|e] của một [location], đó là [gold|e] có thể bị chính phủ đánh thuế. Tài sản không có [control] sẽ trực tiếp thuộc về [estates] và không thể bị đánh thuế."
@@ -1784,8 +1784,8 @@
 
  game_concept_slave_rebels: "Những nô lệ nổi dậy"
  game_concept_slave_rebels_desc: "Quân nổi dậy là một phe phái hoặc là [pops|e] của một [culture|e] khác hoặc [religion|e] đang cố gắng [revolt|e] hoặc một [estate|e] không hài lòng đang cố gắng ép buộc [civil_war|e]."
- game_concept_slavery: "Slavery"
- game_concept_slavery_desc: "[ShowPopTypeName('slaves')] are traded on the market as the slaves good, but a market can only ship as many as there are slave pops backing it. Buildings that employ [ShowPopTypeName('slaves')] draw on this supply, and slaves are freed over time unless held by a slavery building."
+ game_concept_slavery: "Chế độ nô lệ"
+ game_concept_slavery_desc: "[ShowPopTypeName('slaves')] được giao dịch trên thị trường như hàng hóa nô lệ, nhưng một thị trường chỉ có thể vận chuyển nhiều nhất theo số nô dân hiện có. Các công trình sử dụng [ShowPopTypeName('slaves')] rút từ nguồn cung này, và nô lệ được giải phóng theo thời gian trừ khi họ bị giữ trong công trình chế độ nô lệ."
 
  game_concept_disloyal_subjects: "Thuộc quốc bất trung"
  game_concept_disloyal_subject: "Thuộc quốc bất trung"
@@ -1809,7 +1809,7 @@
  game_concept_port_desc: "Cảng là một vùng đất [location|e] nằm cạnh biển có tiềm năng xây dựng và neo đậu [ships|e]."
 
  game_concept_colonial_migration: "Di cư thuộc địa"
- game_concept_colonial_migration_desc: "[colonial_migration|e] là khi [pops|e] [migrate|e] từ [core|e] [locations|e] đến [colonial_charter|e]."
+ game_concept_colonial_migration_desc: "[colonial_migration|e] xảy ra khi [pops|e] [migrate|e] từ [core|e] [locations|e] đến một [colonial_charter|e]."
 
 
  game_concept_disease_resistance: "Khả năng kháng bệnh"
@@ -1817,15 +1817,15 @@
 
 
  
- game_concept_migration_attraction: "Sự thu hút di cư"
- game_concept_migration_attraction_desc: "Khi [pops|e] sống trong [location|e] có Sức hút Di cư tiêu cực, họ sẽ muốn chuyển đến [location] có Sức hút Di cư cao nhất trong cùng [market|e]. Một số loại [pops|e] như [ShowPopTypeName('slaves')] bị hạn chế di cư vĩnh viễn, trong khi những loại khác như [ShowPopTypeName('peasants')] chỉ có thể di chuyển nếu được [estate_privileges|e] cho phép."
+ game_concept_migration_attraction: "Sức hút di cư"
+ game_concept_migration_attraction_desc: "Khi [pops|e] sống trong một [location|e] có Sức hút di cư âm, họ sẽ muốn chuyển tới [location] có Sức hút di cư cao nhất trong cùng [market|e]. Một số loại [pops|e] như [ShowPopTypeName('slaves')] bị hạn chế di cư vĩnh viễn, trong khi loại khác như [ShowPopTypeName('peasants')] chỉ có thể di chuyển nếu được [estate_privileges|e] cho phép."
  game_concept_migration: "Di cư"
  game_concept_migrate: "Di cư"
  game_concept_migrates: "Di cư"
  game_concept_migrated: "Đã di cư"
- game_concept_emigrated: "Emigrated"
- game_concept_immigrated: "Immigrated"
- game_concept_migration_desc: "[pops|e] sẽ di cư từ [location|e] này sang [location|e] khác nếu họ cảm thấy sẽ có được cuộc sống tốt hơn. Dân cư từ một số [estates|e] có thể không được phép di cư tự do, tùy thuộc vào [estate_privileges|e] mà [country|e] đó đã ban hành. Dân cư thường chỉ di cư trong cùng một [market|e], trừ khi họ di cư đến một [colonial_charter|e] hoặc di cư do một [event|e]." 
+ game_concept_emigrated: "Di cư đi"
+ game_concept_immigrated: "Nhập cư đến"
+ game_concept_migration_desc: "[pops|e] di cư từ [location|e] này sang nơi khác nếu họ cảm thấy cuộc sống sẽ tốt hơn. Một số [estates|e] có thể không được di cư tự do, tùy theo [estate_privileges|e] mà [country|e] ban hành. Việc di cư thường chỉ xảy ra trong cùng [market|e], trừ khi di cư đến [colonial_charter|e] hoặc do [event|e]"
  game_concept_unrest: "Bất ổn"
  game_concept_unrest_desc: "Đó là một giá trị tác động tiêu cực đến [pop_satisfaction|e] của [pops|e] trong một [location|e] nhất định."
  game_concept_truce: "Đình chiến"
@@ -1913,9 +1913,9 @@
  game_concept_merchant_capacity: "Năng lực thương mại"
  game_concept_merchant_capacity_desc: "Điều này thể hiện lượng [country|e] mà [export|e] và /or [import|e] có thể lấy từ [market|e].\n\nMỗi [trade|e] được tạo ra từ [market] này sử dụng [merchant_capacity] tùy thuộc vào khoảng cách đến [market] khác và khối lượng [goods|e] mà [trade] đang thực hiện."
 
- game_concept_merchant_fraction: "Merchant Transfer"
- game_concept_merchant_fractions: "Merchant Transfers"
- game_concept_merchant_fraction_desc: "A merchant transfer is a diplomatic agreement where one [country|e] diverts a portion of its [merchant_capacity|e] to benefit another country's [market|e]. This compels some of the granting country's [merchants|e] to trade through the recipient's market, boosting the recipient's trade volume.\n\nMerchant transfers are established between [overlords|e] and their [subjects|e] through subject interactions."
+ game_concept_merchant_fraction: "Chuyển nhượng thương nhân"
+ game_concept_merchant_fractions: "Các chuyển nhượng thương nhân"
+ game_concept_merchant_fraction_desc: "Chuyển nhượng thương nhân là thỏa thuận ngoại giao mà một [country|e] chuyển một phần [merchant_capacity|e] để có lợi cho [market|e] của quốc gia khác. Điều này buộc một số [merchants|e] của quốc gia chuyển nhượng giao dịch qua thị trường của bên nhận, tăng khối lượng thương mại của bên nhận.\n\nChuyển nhượng thương nhân được thiết lập giữa [overlords|e] và [subjects|e] thông qua tương tác thuộc quốc."
 
  game_concept_merchant_maintenance: "Bảo trì tuyến đường thương mại"
  game_concept_merchant_maintenance_desc: "Điều này thể hiện chi phí thiết lập [trades|e] giữa [markets|e]. Giao dịch không miễn phí, vì tàu thuyền, xe ngựa và đoàn lữ hành cần được bảo trì, và bản thân các thương nhân cần được trả tiền.\n\nChi phí bảo trì thương mại tăng theo khoảng cách và bị ảnh hưởng bởi sự tồn tại của [sound_tolls|e]."
@@ -2245,7 +2245,7 @@
  game_concept_supply_weight_desc: "$game_concept_unit_weight_desc$"
 
  game_concept_unit_weight: "Trọng lượng đơn vị"
- game_concept_unit_weight_desc: "Đây là giá trị tích lũy phụ thuộc vào [strength|e] hiện tại của [regiment|e] và [unit_type|e] nó là gì.\nGiá trị này được so sánh trực tiếp với [supply_limit|e] trong [location|e] hiện tại khi tính toán [attrition|e]."
+ game_concept_unit_weight_desc: "Đây là giá trị tích lũy phụ thuộc vào [strength|e] hiện tại của [regiment|e] và loại [unit_type|e].\nGiá trị này được so sánh trực tiếp với [supply_limit|e] tại [location|e] hiện tại khi tính [attrition|e]."
  
 
  game_concept_loot: "Chiến lợi phẩm"
@@ -2343,8 +2343,8 @@
  game_concept_balance: "Sự cân bằng"
  game_concept_finances: "Tài chính"
  game_concept_budget_desc: "Số dư hàng tháng dựa trên tổng số tiền của [incomes|e] và [expenses|e] mà một [country|e] có. Kết quả ảnh hưởng đến [treasury|e] của quốc gia."
- game_concept_gdp_per_capita: "GDP per capita"
- game_concept_gdp_per_capita_desc: "The Gross Domestic Product per capita is the total [income|e] of a [country|e] divied by its total [population|e]."
+ game_concept_gdp_per_capita: "GDP bình quân đầu người"
+ game_concept_gdp_per_capita_desc: "Tổng sản phẩm nội địa bình quân đầu người là tổng [income|e] của một [country|e] chia cho tổng [population|e] của quốc gia đó."
  game_concept_income: "Thu nhập"
  game_concept_incomes: "Thu nhập"
  game_concept_income_desc: "Đây là [gold|e] mà một [country|e] nhận được mỗi tháng. Nó bao gồm [taxes|e] từ mỗi [estate|e] và thu nhập từ [trades|e]."
