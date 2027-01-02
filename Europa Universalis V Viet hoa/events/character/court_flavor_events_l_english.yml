@@ -65,11 +65,11 @@
  court_flavor_events.16.b: "Chúng ta không được hành động trái với công lý."
  opinion_court_events_held_compatriot: "Giam giữ đồng hương làm tù binh"
  
- court_flavor_events.17.title: "Phản hồi [from.GetAdjective]"
+ court_flavor_events.17.title: "Lời đáp trả [from.GetAdjectiveWithNoTooltip]"
  court_flavor_events.17.desc: "[from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] đã đáp lại yêu cầu của chúng tôi: 'Để thể hiện thiện chí, bất chấp những bằng chứng buộc tội đáng kể chống lại họ, chúng tôi đã thả [advisor.GetName]. Chúng tôi hy vọng rằng các bạn sẽ nhìn nhận chúng tôi một cách thiện chí vì hành động này.'"
  court_flavor_events.17.a: "Vừa kịp lúc."
  
- court_flavor_events.18.title: "Phản hồi [from.GetAdjective]"
+ court_flavor_events.18.title: "Lời đáp trả [from.GetAdjectiveWithNoTooltip]"
  court_flavor_events.18.desc: "[from.GetAdjectiveWithNoTooltip] [from.GetGovernment.GetRulerTitle] đã đáp lại yêu cầu của chúng tôi: 'Chúng tôi không thả những kẻ phạm tội phản quốc. [advisor.GetName] sẽ tiếp tục bị giam giữ.'"
  court_flavor_events.18.a: "Bạn sẽ hối hận đấy."
  

@@ -1460,12 +1460,12 @@
  CURRENT_MORALE_IN_TT: "Tinh thần hiện tại"
  MONTHLY_MORALE_IN_TT: "Thay đổi hàng ngày"
  MAX_MORALE_IN_TT: "Tinh thần tối đa"
- MORALE_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [Unit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: [Unit.GetMoraleRecovery|+=2]\n$MAX_MORALE_IN_TT$: [Unit.GetMaxMorale|2G]"
- MORALE_SHOWCASE: "[Unit.GetMorale|2V] trong số [Unit.GetMaxMorale|2V] [morale|e]. Thay đổi bởi [Unit.GetMoraleRecovery|+=2]."
+ MORALE_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [Unit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: [Unit.GetNetMoraleChange|+=2]\n$MAX_MORALE_IN_TT$: [Unit.GetMaxMorale|2G]"
+ MORALE_SHOWCASE: "[morale|e] [Unit.GetMorale|2V] trên [Unit.GetMaxMorale|2V]. Thay đổi [Unit.GetNetMoraleChange|+=2]."
  UNIT_TOOLTIP_OBJECTIVE_TEXT: "[military_objective_with_icon|e]: [Unit.GetObjectiveGroup.GetObjective.GetName|W]"
  
  
- MORALE_SUB_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [SubUnit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: [SubUnit.GetUnit.GetMoraleRecovery|+=2]\n$MAX_MORALE_IN_TT$: [SubUnit.GetUnit.GetMaxMorale|2G]"
+ MORALE_SUB_SHOWCASE_TABLE: "$CURRENT_MORALE_IN_TT$: [SubUnit.GetMorale|2]\n$MONTHLY_MORALE_IN_TT$: [SubUnit.GetUnit.GetNetMoraleChange|+=2]\n$MAX_MORALE_IN_TT$: [SubUnit.GetUnit.GetMaxMorale|2G]"
  
  
  MAX_MORALE_DUE_TO: "Tinh thần làm việc cao nhất là nhờ"
@@ -1473,12 +1473,12 @@
  MAX_S_RECOVERY_DUE_TO: "Phục hồi hàng ngày là [SubUnit.GetMoraleRecoveryPercent|%G2] Tinh thần tối đa do"
  
  MORALE_MOVEMENT_DUE_TO: "Giảm giờ làm là do [Unit.GetMovementMoraleCost|+=2] chuyển nhà"
- MORALE_ATTRITION_DUE_TO: "Việc giảm hàng ngày là do [Unit.GetMovementMoraleCost|+=2] [attrition|e]"
+ MORALE_ATTRITION_DUE_TO: "Mức giảm hằng ngày là [Unit.GetAttritionMoraleCost|+=2] do [attrition|e]"
  MORALE_MOVEMENT_DUE_TO_DET: "Daily reduction is $VAL|+=2$ due to moving"
  MORALE_ATTRITION_DUE_TO_DET: "Daily reduction is $VAL|+=2$ due to [attrition|e]"
  MORALE_ATTRITION_SCALING: "Multiplied by current [attrition|e]: $VAL|%R2$"
 
- S_EXPERIENCE_TITLE: "Trải nghiệm hiện tại của [SUBUNIT.GetNameWithNoTooltip] là $VALY|%/2$"
+ S_EXPERIENCE_TITLE: "Kinh nghiệm Hiện tại của [SUBUNIT.GetNameWithNoTooltip] là $VAL|Y%/2$"
  S_EXPERIENCE_IMP: "Giảm sát thương trong chiến đấu bằng #G $IMPACT|2%$#!"
  S_EXPERIENCE_CHANGE: "Trải nghiệm thay đổi bởi $CHANGE|+=/%$ mỗi tháng do:\n$WHY$"
  
@@ -1561,7 +1561,7 @@
  COMBAT_MEDIUM_MALUS: "@arrow_malus_tier_2!"
  COMBAT_SMALL_MALUS: "@arrow_malus_tier_1!"
 
- COMBAT_IMMINENT_STARTDATE: "$DAY$ tại $HOUR$:00"
+ COMBAT_IMMINENT_STARTDATE: "$DAY$"
  COMBAT_IMMINENT_TITLE: "#T Trận chiến sắp xảy ra ở [CombatImminentMarker.GetLocation.GetNameWithNoTooltip]#!"
  COMBAT_IMMINENT_HEADER: "Một trận chiến sẽ bắt đầu ở đây giữa [COUNTRY.GetLongName|Y] và [TARGET_COUNTRY.GetLongName|Y] trên $DATE|Y$."
  COMBAT_IMMINENT_OUTCOME_TITLE: "Kết quả dự đoán như sau:"
@@ -1617,7 +1617,7 @@
  COMBAT_IMMINENT_STACKWIPE_WE_NAVY: "@arrow_bonus_tier_3! Chúng ta có đủ [navy|e] để ngay lập tức loại bỏ [navy|e] của họ."
  #
  # Combat
- RETREAT_BLOCK_TT: "#T Cấm rút lui#!\nKhông thể rút lui khỏi trận chiến cho đến khi $NEED|Y$ giờ trôi qua, nhưng trận chiến này mới chỉ kéo dài $HOURS|Y$ giờ."
+ RETREAT_BLOCK_TT: "#T Cấm Rút lui#!\nKhông thể rút khỏi trận đánh cho đến khi đã qua $NEED|Y$ ngày, mà trận này mới kéo dài $DAYS|Y$ ngày."
  FIGHTING_REGIMENTS: "$NUM|G$ [regiments|e] Chiến đấu: $MEN|G$\n"
  RESERVE_REGIMENTS: "$NUM|Y$ [regiments|e] trong kho dự trữ: $MEN|Y$\n"
  BROKEN_REGIMENTS: "$NUM|R$ [regiments|e] đã bỏ trốn: $MEN|R$\n"
@@ -1786,8 +1786,8 @@
  CT_IMPACT_ON_RELATIVE_STRENGTH: "$VAL|+=%$ từ [SUBUNIT.GetCurrentStrengthPercentage|2%] của [max_strength|e]: $DAMAGE$"
  CT_IMPACT_ON_REGIMENT_SIZE: "$VAL|+=%$ from our [max_strength|e] against that of [TARGET_SUBUNIT.GetName]: $DAMAGE$"
 
- TARGET_SUB_UNIT_LEVY: "#L Thuế@[TARGET_SUBUNIT.GetController.GetFlag]!#!"
- SUB_UNIT_LEVY: "#L Thuế@[SUBUNIT.GetController.GetFlag]!#!"
+ TARGET_SUB_UNIT_LEVY: "#L Quân Trưng tập[TARGET_SUBUNIT.GetController.GetFlagIconWithNoTooltip]#!"
+ SUB_UNIT_LEVY: "#L Quân Trưng tập[SUBUNIT.GetController.GetFlagIconWithNoTooltip]#!"
  REGULAR_VS_LEVY_BREAKDOWN_HEADER: "#T Thông thường so với Thuế#!\n$VAL|+=%$ được tính bằng một chia cho hệ số $FACTOR|V$.\nHệ số $FACTOR|V$ được tính từ [TARGET_SUBUNIT.GetController.GetName] [levy_combat_efficiency|e].\nCơ số: 100%\n$LEV_EFF$"
  LAND_LEVY_COMBAT_IMPACT: "Tác động chiến đấu của lực lượng dân quân trên bộ: x$FACTOR$"
 
@@ -2566,7 +2566,7 @@
  REFILL_GARRISON_FORT_FULLY_STAFFED: "@trigger_no! Cái [fort|e] trong [location|e] này có đầy đủ [garrison|e]."
  REFILL_GARRISON_FORT_MAX_ZERO: "@trigger_no! [fort|e] trong [location|e] này có giá trị tối đa [garrison|e] bằng không."
  REFILL_GARRISON_FORT_NOT_YOURS: "@trigger_no! Chúng tôi không phải là chủ sở hữu hoặc có liên quan đến chủ sở hữu của [fort|e] trong [location|e] này."
- REFILL_GARRISON_FORT_NOT_CONTROLLED: "@trigger_no! Chúng tôi không phải là người điều khiển hoặc có liên quan đến người điều khiển của [fort|e] trong [location|e] này."
+ REFILL_GARRISON_FORT_NOT_CONTROLLED: "@trigger_no! Chúng tôi không phải là bên kiểm soát hoặc có liên quan đến bên kiểm soát của [fort|e] trong [location|e] này."
  #
  # Unsorted
  CHARACTER_NO_BONUS_UNTIL: "@trigger_no!Đang trong quá trình tiếp quản [Character.GetUnitPointer.GetName] và sẽ có hiệu lực vào [Character.GetWhenGivingUnitBonus|T]."

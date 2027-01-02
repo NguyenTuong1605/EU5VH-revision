@@ -1950,8 +1950,8 @@
 
  #Rise of Timur
  STATIC_MODIFIER_NAME_timmy_wants_to_play: "Tai họa từ $central_asia$"
- STATIC_MODIFIER_DESC_timmy_wants_to_play: "Vị vua này được trời phú cho một trí tuệ uyên bác và tinh tế, đã chứng minh khả năng của mình trên chiến trường nhiều lần. Hành động của họ sẽ nhuộm đỏ đất đai của kẻ thù trong khi đế chế của họ trỗi dậy trở thành một trong những mối đe dọa lớn nhất ở [ShowSubContinentName('central_asia')], [ShowSubContinentName('middle_east')] và $india$.\n\n#Y Trong khi [modifier|e] này đang hoạt động, [locations|e] trong Vùng Cốt lõi được chỉ định sẽ nhận được phần thưởng [ShowModifier('rot_timurs_core_region')].#!"
- STATIC_MODIFIER_NAME_rot_timurs_core_region: "Vùng trung tâm"
+ STATIC_MODIFIER_DESC_timmy_wants_to_play: "Vị vua này được trời phú cho một trí tuệ uyên bác và tinh tế, đã chứng minh khả năng của mình trên chiến trường nhiều lần. Hành động của họ sẽ nhuộm đỏ đất đai của kẻ thù trong khi đế chế của họ trỗi dậy trở thành một trong những mối đe dọa lớn nhất ở [ShowSubContinentName('central_asia')], [ShowSubContinentName('middle_east')] và $india$.\n\n#Y Trong khi [modifier|e] này đang hoạt động, [locations|e] trong Vùng lõi được chỉ định sẽ nhận được phần thưởng [ShowModifier('rot_timurs_core_region')].#!"
+ STATIC_MODIFIER_NAME_rot_timurs_core_region: "Vùng lõi"
  STATIC_MODIFIER_NAME_rot_timur_scare: "Timur Scare"
  STATIC_MODIFIER_DESC_rot_timur_scare: "Địa điểm này đang bị bao trùm bởi nỗi kinh hoàng tột độ khi [ShowModifier('timmy_wants_to_play')] có ý định chinh phục vùng đất này và tiêu diệt bất cứ ai cản đường chúng."
  STATIC_MODIFIER_NAME_rot_legacy_islam: "Thanh kiếm của Hồi giáo"
@@ -2392,8 +2392,8 @@
  STATIC_MODIFIER_NAME_in_defense_of_hussitism_modifier: "Để bảo vệ $hussite$"
  
 #Union-Republic
- STATIC_MODIFIER_NAME_forbidden_from_joining_unions: "Bị cấm bầu chọn lãnh đạo công đoàn"
- STATIC_MODIFIER_DESC_forbidden_from_joining_unions: "Do sự can thiệp vào công việc của các công đoàn trong quá khứ và mối quan tâm của người dân đối với [ShowGovernmentTypeName('republic')], nhà nước không còn được phép bầu bất kỳ vị vua nào cai trị một [GetInternationalOrganizationType('union').GetName].\n\n#Y Chừng nào [modifier] còn hiệu lực, các hành động như [ShowCountryInteractionName('invite_prince')] không còn có thể nhắm mục tiêu vào các nhà lãnh đạo của một [union|e].#!"
+ STATIC_MODIFIER_NAME_forbidden_from_joining_unions: "Bị cấm bầu chọn lãnh đạo liên hiệp"
+ STATIC_MODIFIER_DESC_forbidden_from_joining_unions: "Do sự can thiệp vào công việc của các liên hiệp trong quá khứ và mối quan tâm của người dân đối với [ShowGovernmentTypeName('republic')], nhà nước không còn được phép bầu bất kỳ vị vua nào cai trị một [GetInternationalOrganizationType('union').GetName].\n\n#Y Chừng nào [modifier] còn hiệu lực, các hành động như [ShowCountryInteractionName('invite_prince')] không còn có thể nhắm mục tiêu vào các nhà lãnh đạo của một [union|e].#!"
 
 #Industrialization Events
  STATIC_MODIFIER_NAME_introduction_of_newcommen_engine: "Giới thiệu về Động cơ Khí quyển"
@@ -2446,7 +2446,7 @@
  STATIC_MODIFIER_NAME_reduced_payment_obligations: "Giảm nghĩa vụ thanh toán"
  STATIC_MODIFIER_NAME_victory_in_the_hyw_modifier: "Chiến thắng trong $hundred_years_war$"
  STATIC_MODIFIER_NAME_diplomatic_betrayal_modifier: "Sự phản bội ngoại giao"
- STATIC_MODIFIER_DESC_diplomatic_betrayal_modifier: "$STATIC_MODIFIER_DESC_appanage_diplomatic_betrayal_modifier$"
+ STATIC_MODIFIER_DESC_diplomatic_betrayal_modifier: "Chúng ta đã quyết định đổi việc đứng ngoài tình hình chính trị giữa tông chủ của mình và [GetCountry('ENG').GetLongName] lấy một khoản vàng hậu hĩnh."
 #Western Schism
  STATIC_MODIFIER_NAME_ws_show_unity_of_faith: "Thể hiện sự thống nhất niềm tin"
 

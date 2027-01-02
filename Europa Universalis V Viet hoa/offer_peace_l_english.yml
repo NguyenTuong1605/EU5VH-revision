@@ -106,7 +106,7 @@
 
  dismantle_fortifications: "Phá dỡ pháo đài"
  dismantle_fortifications_entry: "[target.GetOwner.GetFlagIcon] Phá hủy pháo đài trong [target.GetName]"
- dismantle_fortifications_entry_short: "@[target.GetOwner.GetFlag]! Phá hủy pháo đài trong [target.GetNameWithNoTooltip]"
+ dismantle_fortifications_entry_short: "[target.GetOwner.GetFlagIconWithNoTooltip] Phá dỡ Pháo đài tại [target.GetNameWithNoTooltip]"
  
  block_foreign_building_treaty: "Chặn các tòa nhà nước ngoài"
  block_foreign_building_treaty_entry: "Chặn [TARGET_COUNTRY.GetNameWithFlag] khỏi việc xây dựng trong lãnh thổ của chúng tôi"
@@ -221,7 +221,7 @@
  peace_take_over_market_center_group: "Take Over [target_market.GetName] from [TARGET_COUNTRY.GetNameWithFlag]"
  peace_take_over_market_center_group_short: "Take Over [target_market.GetName] from [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
  peace_take_over_market_center_entry: "Chiếm lấy Trung tâm Thương mại từ [TARGET_COUNTRY.GetNameWithFlag]"
- peace_take_over_market_center_entry_short: "Chiếm lấy Trung tâm Thương mại từ [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ peace_take_over_market_center_entry_short: "Chuyển [target_market.GetName] đến [target_location.GetNameWithNoTooltip]"
  peace_take_over_market_center_select_location: "Select [location|e] to move the [market|e] to:"
  peace_take_over_market_center_no_locations: "$no_valid_locations$"
  
@@ -358,7 +358,7 @@
  rtr_demand_all_chinese_territories_entry: "$rtr_demand_all_chinese_territories$"
  rtr_demand_all_chinese_territories_entry_short: "$rtr_demand_all_chinese_territories$"
  rtr_demand_all_chinese_territories_desc: "Yêu cầu mọi [location|e] thuộc sở hữu của [country|e] mục tiêu và [subjects|e] của họ, bao gồm cả các vùng lãnh thổ chưa bị chiếm đóng."
- rtr_demand_all_chinese_territories_tt: "Mọi [loser.GetAdjective] [location|e] và mọi [location|e] thuộc sở hữu của [loser.GetName] [subjects|e], đều bị [winner.GetNameWithNoTooltip] tịch thu"
+ rtr_demand_all_chinese_territories_tt: "Mọi [location|e] thuộc [GetInternationalOrganizationType('middle_kingdom').GetName], dù do [loser.GetName], các [subjects|e] của họ hay các nước Chiến Quốc trung thành với [loser.GetName] sở hữu, đều bị [winner.GetNameWithNoTooltip] chiếm lấy"
  rtr_demand_complete_annexation: "Yêu cầu sáp nhập hoàn toàn"
  rtr_demand_complete_annexation_entry: "$rtr_demand_complete_annexation$"
  rtr_demand_complete_annexation_entry_short: "$rtr_demand_complete_annexation$"
@@ -395,11 +395,11 @@
  force_tributary_desc: "$cb_make_tributary_desc$"
 
  #PU
- break_from_union: "Tách khỏi Liên minh"
+ break_from_union: "Tách khỏi Liên hiệp"
  break_from_union_entry: "Thoát khỏi [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]"
  break_from_union_entry_short: "$break_from_union$"
  break_from_union_desc: "[TARGET_COUNTRY.GetName] đã giành được quá nhiều ảnh hưởng trong triều đình của chúng ta. Họ sẽ bị loại khỏi chính phủ, và [GetInternationalOrganizationType('union').GetName] sẽ không còn chi phối vận mệnh của chúng ta nữa."
- assume_union_senority: "Giả định thâm niên công đoàn"
+ assume_union_senority: "Giả định thâm niên liên hiệp"
  assume_union_senority_entry: "Giả sử thâm niên hơn [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]"
  assume_union_senority_entry_short: "$assume_union_senority$"
  assume_union_senority_desc: "[TARGET_COUNTRY.GetName] không đủ tư cách để cai trị [TARGET_COUNTRY.GetDiplomacy.GetUnion.GetName]! Chúng ta sẽ gánh vác trách nhiệm lãnh đạo và nắm giữ vị trí cao hơn [GetInternationalOrganizationType('union').GetName]."

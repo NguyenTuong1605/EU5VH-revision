@@ -14,7 +14,7 @@
  REBEL_PROGRESS_MODIFIER: "$REBEL$ Bộ điều chỉnh tiến trình nổi loạn"
  RELATIVE_REBEL_SIZE: "Size of the revolt, relative to population"
  REBEL_HOUSE_SUPPORT: "Được hỗ trợ bởi [DYNASTY.GetName]: $VAL|2-=%$"
- REBEL_POWER_OF_SUPPORT: "Cơ sở Nổi dậy [political_power|e]: $VAL|-2V$\nTổng [political_power|e] của [primary_culture|e]: #G -#!$SIZE|V2+$\n[political_power|e] của [primary_culture|e] yếu tố: $SIZE_FACTOR|V2+%$\nQuy mô: $SCALE|V2%$\nNếu sức mạnh của phe nổi dậy vượt quá $PERC|%2V$ sức mạnh của nền văn hóa chính, họ sẽ đạt được tiến bộ."
+ REBEL_POWER_OF_SUPPORT: "[political_power|e] của quân nổi dậy: $VAL|V2$\n[political_power] Yêu cầu: $REQUIRED_POWER|V2$\nQuyền lực Chính trị Còn thiếu: $SHORTFALL|V2$\nTiến độ Hằng tháng: $PROGRESS|+=2%$"
  REBEL_STALLED_CIVIL_WAR: "Bị đóng băng do [civil_war|e]."
  REBEL_STALLED_NOT_ENOUGH: "Bị đóng băng do không có đủ người ủng hộ: #V +/-0.0%#!"
  REBEL_PROGRESS_ESTATE: "[estate_power|e]: $VAL|2-=%$"

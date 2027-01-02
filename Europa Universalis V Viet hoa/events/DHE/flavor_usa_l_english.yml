@@ -87,7 +87,7 @@
  flavor_usa.17.desc: "Sự bành trướng chậm rãi và ổn định của những người định cư [ROOT.GetCountry.GetAdjective] ở [ShowContinentName('america')] đã gây ra những xung đột mới với người bản địa. Sự hiện diện của chúng ta trên vùng đất mà họ coi là nhà đã khiến nhiều người đoàn kết và tổ chức kháng chiến chống lại chúng ta."
  flavor_usa.17.a: "Chúng ta phải thắng!"
 
- flavor_usa.18.title: "[target_shays_rebellion.GetName]."
+ flavor_usa.18.title: "[target_shays_rebellion.GetNameWithNoTooltip]."
  flavor_usa.18.desc: "Mức thuế cao và tình trạng tài chính yếu kém của chúng ta đã gây ra sự phẫn nộ trong [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]. Một nông dân đầy sức thuyết phục, [target_character.GetName], đã tập hợp lại để phản đối việc chính phủ trung ương đánh thuế và muốn bảo vệ quyền tự trị của [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')]. Nếu chúng ta không xử lý tình huống này một cách cẩn thận, ảnh hưởng của ông ta có thể lan rộng và gây ra tình trạng bất ổn trên diện rộng."
  flavor_usa.18.a: "Chúng ta sẽ xoay sở được."
  shays_rebellion: "Cuộc nổi loạn của Shays"

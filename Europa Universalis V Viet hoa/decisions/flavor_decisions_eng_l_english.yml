@@ -99,7 +99,7 @@
  eng_coke_smelting_decision.a: "Make it an industry norm."
  eng_coke_smelting_decision.tt2: "The new source of processed fuel requires larger quantities of [ShowGoodsName('coal')]"
  enable_coke_smelting_advance: "Cấp quyền truy cập vào [ShowAdvanceName('coke_smelting')] [advance|e]"
- unlocked_advance_coke_smelting_tt: "Đã có $flavor_eng.232.title$ [dynamic_historical_event|e]"
+ unlocked_advance_coke_smelting_tt: "Đã thực hiện [decision|e] $eng_coke_smelting_decision.title$"
  eng_coke_smelting_decision.historical_info: "The coke smelting process invented by Abraham Darby I is regarded as a major catalyst that significantly advanced the Industrial Revolution. Its immediate effects were a fundamental transformation in iron production techniques, which would allow for the widespread adoption of iron and steel across a variety of industries. It also laid the foundation for the mass production of cast iron, which was crucial to the Industrial Revolution."
 
  eng_royal_society_decision.title: "The Royal Society"

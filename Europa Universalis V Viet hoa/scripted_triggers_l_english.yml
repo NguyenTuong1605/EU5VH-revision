@@ -1,5 +1,5 @@
 ﻿l_english:
- reformation_is_enabled_tt: "Cuộc Cải cách #Y đã bắt đầu"
+ reformation_is_enabled_tt: "Cuộc #Y Cải cách Tôn giáo#! đã bắt đầu"
  casus_belli_forbids_non_french_location_conquest_tt: "Chiến tranh Trăm Năm' [war_goal|e] chỉ cho phép chiếm đất trong [ShowRegionName('france_region')] [region|e] hoặc đất thuộc sở hữu của một trong hai [subject|e] hoặc [GetCountry('FRA').GetNameWithNoTooltip] hoặc [GetCountry('ENG').GetNameWithNoTooltip]"
  superiority_lat_reconquest_reconquest_valid_locations: "Chỉ có thể lấy đất trong phạm vi [ShowScriptedGeographyName('frankokratia_geography')] với [ShowCasusBelliName('cb_lat_reconquest')]"
  casus_belli_forbids_location_conquest_tt: "Cuộc chiến này cấm chúng ta chinh phục bất kỳ [location|e] nào trực tiếp"

@@ -7,7 +7,7 @@
  country_name_construction_prefix_name_rank: "$PREFIX$ $NAME$ $RANK$"
  country_name_construction_prefix_name_rank_map: "$PREFIX$ $NAME$ $RANK$"
  country_name_construction_prefix_adjective_rank: "$PREFIX$ $ADJ$ $RANK$"
- country_name_construction_prefix_adjective_rank_map: "$PREFIX$ $ADJ$ $RANK$"
+ country_name_construction_prefix_adjective_rank_map: "$NAME$"
  country_name_construction_prefix_rank_of_name: "$PREFIX$ $RANK$ của $ARTICLE$ $NAME$"
  country_name_construction_prefix_rank_of_name_map: "$NAME$"
  country_name_construction_prefix_name: "$PREFIX$ $NAME$"
@@ -145,7 +145,7 @@
  rank_empire_timurid_successor_ruler_male: "Pādšāh"
  rank_empire_timurid_successor_ruler_female: "Pādšāh"
  #
- rank_empire_union: "Công đoàn" 
+ rank_empire_union: "Liên hiệp" 
  rank_empire_union_ruler_male: "Chủ tịch" 
  rank_empire_union_ruler_female: "Chủ tịch" 
  #
@@ -653,8 +653,8 @@
  rank_duchy_pirate_republic: "$rank_duchy_republic$"
  rank_duchy_pirate_republic_prefix: "$pirate_prefix$"
  rank_duchy_pirate_republic_ADJ: "$pirate_ADJ$"
- rank_duchy_pirate_republic_ruler_male: "Grand [ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain_female')]"
- rank_duchy_pirate_republic_ruler_female: "Grand [ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain_female')]"
+ rank_duchy_pirate_republic_ruler_male: "Đại [ROOT.GetCountry.GetCulture.Custom('character_title_prefix_captain_female')]"
+ rank_duchy_pirate_republic_ruler_female: "Đại [ROOT.GetCountry.GetCulture.Custom('character_title_prefix_captain_female')]"
  #
  rank_duchy_bank: "Ngân hàng"
  rank_duchy_bank_ruler_male: "Chủ tịch"
@@ -892,8 +892,8 @@
  rank_county_pirate_republic: "$rank_county_republic$"
  rank_county_pirate_republic_prefix: "$pirate_prefix$"
  rank_county_pirate_republic_ADJ: "$pirate_ADJ$"
- rank_county_pirate_republic_ruler_male: "[ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain')]"
- rank_county_pirate_republic_ruler_female: "[ROOT.GetCountry.GetGovernment.GetRuler.GetCulture.Custom('character_title_prefix_captain_female')]"
+ rank_county_pirate_republic_ruler_male: "[ROOT.GetCountry.GetCulture.Custom('character_title_prefix_captain')]"
+ rank_county_pirate_republic_ruler_female: "[ROOT.GetCountry.GetCulture.Custom('character_title_prefix_captain_female')]"
  #
  rank_county_republic_revolutionary: "$rank_county_republic$"
  rank_county_republic_revolutionary_prefix: "$revolutionary_prefix$"

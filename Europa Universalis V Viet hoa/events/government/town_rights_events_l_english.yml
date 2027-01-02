@@ -74,7 +74,7 @@
  town_rights_events.10.b: "Bù đắp những tổn thất và duy trì sản xuất."
  town_rights_events.10.c: "Người dân địa phương phải gánh chịu gánh nặng này."
  cooldown_10_years: "[town_rights|e] Không thể thu hồi lại một cách cưỡng chế trong #v 10 năm#!"
- laborers_and_peasants_happy_tt: "[Laborers|E] và [peasants|e] trong [target_location.GetName] đạt được [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"
+ laborers_and_peasants_happy_tt: "$laborers$ và $peasants$ tại [target_location.GetName] nhận [ShowNamedValue('pop_satisfaction_weak_bonus')|+=2%] [pop_satisfaction|e]"
 
  town_rights_events.11.title: "Thời trang của [target_location.GetNameWithNoTooltip]"
  town_rights_events.11.desc: "Các thợ may, thợ nhuộm và thương gia vải ở [target_location.GetName] đã thiết lập những tiêu chuẩn mới về trang phục! Những bộ trang phục được may đo tỉ mỉ của nhiều cư dân đã trở thành chủ đề bàn tán vô cùng thú vị! Mỗi bộ sưu tập mới đều trở thành biểu tượng của phong cách và thời trang trên khắp [ROOT.GetCountry.GetFlavorRank]. Thật vậy, chất liệu vải và kiểu dáng của họ giờ đây được bắt chước không chỉ ở [target_province.GetName] mà còn ở nhiều nơi khác, và tên tuổi của [target_location.GetRank.GetName] ngày càng được nhắc đến với sự ngưỡng mộ trong giới thượng lưu. Rốt cuộc thì, mọi người sẽ nhìn chằm chằm. Hãy làm cho họ thấy điều đó xứng đáng!"

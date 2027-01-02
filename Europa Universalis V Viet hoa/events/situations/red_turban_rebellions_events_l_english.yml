@@ -118,7 +118,7 @@
  red_turban_rebellions.43.title: "Triệu hồi các tướng lĩnh [ShowCultureNameWithNoTooltip('mongolian_culture')]"
  red_turban_rebellions.43.desc: "Khi quân nổi dậy tiếp tục đe dọa chia rẽ nhà nước chúng ta, nhu cầu về nhân sự có năng lực ngày càng trở nên rõ ràng hơn. May mắn thay, nhiều sĩ quan trung thành [ShowCultureName('mongolian_culture')] vẫn còn hiện diện ở [target_country.GetName]. Chúng ta có thể triệu hồi họ về để tăng cường quân đội với cái giá là nguy cơ người dân [ShowCultureName('korean_culture')] ly khai khỏi chúng ta trong tương lai sẽ tăng lên."
  red_turban_rebellions.43.a: "Họ không được rời khỏi vị trí của mình tại [target_country.GetNameWithNoTooltip]."
- red_turban_rebellions.43.b: "@[GetCountry('CHI').GetFlag]! Chúng ta cần những sĩ quan này ngay lập tức!"
+ red_turban_rebellions.43.b: "[GetCountry('CHI').GetFlagIconWithNoTooltip] Chúng ta cần những quan viên này ngay lập tức!"
  red_turban_rebellions.43.b.at: "Một nửa số [ShowCultureName('mongolian_culture')] [characters|e] trong [target_country.GetName] di chuyển đến [ROOT.GetCountry.GetName], cho #G 1#! [army_tradition|e] và #G 1#! [stability|e] mỗi ký tự"
  red_turban_rebellions.43.b.bt: "#R [target_country.GetName] có nhiều khả năng rời xa chúng ta hơn#!"
 
@@ -150,7 +150,7 @@
  red_turban_rebellions.1000.a: "Cuối cùng chúng ta cũng giành được độc lập!"
  red_turban_rebellions.1000.a.at: "Chúng tôi sẽ tuyên bố độc lập khỏi [target_country.GetName]"
  red_turban_rebellions.1000.a.bt: "#R [target_country.GetName] có thể coi đây là một [ShowCasusBelliName('cb_independence_war')] cuộc chiến chống lại họ!#!"
- red_turban_rebellions.1000.b: "@[GetCountry('CHI').GetFlag]! Bây giờ không phải là thời điểm thích hợp để mạo hiểm như vậy."
+ red_turban_rebellions.1000.b: "[GetCountry('CHI').GetFlagIconWithNoTooltip] Lúc này không phải thời điểm thích hợp để mạo hiểm như vậy."
 
  red_turban_rebellions.1001.desc: "Những kẻ phản bội thuộc [target_region.GetName] đã nhận ra điểm yếu tạm thời của chúng ta và thấy mình đang ở trong một vị thế đầy cơ hội. Ảnh hưởng mạnh mẽ một thời của chúng ta đối với vùng đất của chúng giờ chỉ còn là cái bóng của vinh quang xưa, và người dân [root_country.GetCulture.GetName] đã tuyên bố độc lập trên thực tế khỏi [target_country.GetName]."
  red_turban_rebellions.1001.a: "Chúng ta không thể gánh thêm một cuộc chiến tranh nào nữa vào lúc này."
@@ -181,8 +181,8 @@
  third_past_neg_rtr_change_allegiance_points: "[COUNTRY.GetName] đã giảm #Y $rtr_yuan_allegiance$#! của nó đi $VALUE|R$ (hiện tại: #Y [COUNTRY.MakeScope.GetVariable('rtr_yuan_allegiance').GetValue]#!)"
  end_situation_red_turban_rebellions_tt: "[ShowSituationName('red_turban_rebellions')] [situation|e] kết thúc"
  rtr_join_china_in_wars_tt: "Sẽ tham gia tất cả các cuộc chiến ở [ShowSituationName('red_turban_rebellions')] về phía [GetCountry('CHI').GetName]"
- rtr_annex_all_loyalists_at: "Tất cả các quốc gia có [ShowGovernmentReformName('warring_state')] [government_reform|e] trung thành #G (bằng hoặc hơn [ShowNamedValue('RTR_IS_LOYAL_VALUE')|+=2] $rtr_yuan_allegiance$) với [target_country.GetName] sẽ bị sáp nhập bởi [target_country.GetNameWithNoTooltip]"
- rtr_annex_all_loyalists_bt: "Tất cả các quốc gia có [ShowGovernmentReformName('warring_state')] [government_reform|e] trung thành #G (bằng hoặc hơn [ShowNamedValue('RTR_IS_LOYAL_VALUE')|+=2] $rtr_yuan_allegiance$) với cường quốc thống trị của $china$ sẽ bị [target_country.GetNameWithNoTooltip] sáp nhập"
+ rtr_annex_all_loyalists_at: "Mọi quốc gia có [government_reform|e] [ShowGovernmentReformName('warring_state')] đang #G trung thành#! (bằng hoặc hơn [ShowNamedValue('RTR_IS_LOYAL_VALUE')|+=2] $rtr_yuan_allegiance$) với [target_country.GetName] sẽ bị [target_country.GetNameWithNoTooltip] sáp nhập"
+ rtr_annex_all_loyalists_bt: "Mọi quốc gia có [government_reform|e] [ShowGovernmentReformName('warring_state')] đang #G trung thành#! (bằng hoặc hơn [ShowNamedValue('RTR_IS_LOYAL_VALUE')|+=2] $rtr_yuan_allegiance$) với thế lực thống trị $china$ sẽ bị [target_country.GetNameWithNoTooltip] sáp nhập"
  rtr_get_annexed_tt: "[target_country.GetName] phụ lục [ROOT.GetCountry.GetName]"
  rtr_annex_tt: "[ROOT.GetCountry.GetName] phụ lục [annex_target_country.GetName]"
  rtr_become_china_effect_tt: "[target_country.GetName] sẽ trở thành lãnh đạo mới của [GetInternationalOrganizationType('middle_kingdom').GetName]"

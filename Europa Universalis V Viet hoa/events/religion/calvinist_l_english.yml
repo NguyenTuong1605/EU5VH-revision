@@ -27,7 +27,7 @@
  sent_reformed_ministers: "Đã phái các nhà thuyết giáo theo phái Calvin"
  calvinist.5.b: "Hãy giữ nó trong phạm vi biên giới của chúng ta."
 
- calvinist.6.title: "Các Bộ trưởng Ngoại giao tại [ROOT.GetCountry.GetName]"
+ calvinist.6.title: "Các Quan đại thần Ngoại quốc tại [ROOT.GetCountry.GetNameWithNoTooltip]"
  calvinist.6.desc: "Có thông tin cho rằng các mục sư rao giảng đức tin Calvin đã xuất hiện ở [ROOT.GetCountry.GetName]. Họ dường như đến từ [from.GetLongName] để khuyến khích người dân địa phương chống lại và phản kháng lại những nỗ lực của chúng ta nhằm loại bỏ tà giáo này."
  calvinist.6.a: "Thật là quá đáng!"
 

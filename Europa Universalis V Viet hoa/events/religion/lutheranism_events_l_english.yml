@@ -57,7 +57,7 @@
  lutheranism_events.13.a: "Hãy bác bỏ những tin đồn này vì chúng là chuyện vớ vẩn."
  lutheranism_events.13.b: "Hãy công khai giữ khoảng cách với [minister.GetNameWithNoTooltip]"
  
- lutheranism_events.14.title: "Giáo dục của [ROOT.GetCountry.GetGovernment.GetHeir.GetName]"
+ lutheranism_events.14.title: "Việc Giáo dục [ROOT.GetCountry.GetGovernment.GetHeir.GetNameWithNoTooltip]"
  lutheranism_events.14.desc: "Các giáo viên của [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đều nhận thấy [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] là một người cai trị tương lai vô cùng triển vọng. Trong mọi việc liên quan đến chính trị, [ROOT.GetCountry.GetGovernment.GetHeir.GetName] đã thể hiện [ROOT.GetCountry.GetGovernment.GetHeir.GetHerselfHimself] là người vừa quan tâm vừa có tài năng. Tuy nhiên, các nhà chức trách tôn giáo đã bắt đầu lo ngại rằng [ROOT.GetCountry.GetGovernment.GetHeir.GetSheHe] đã quá quan tâm đến đức tin Công giáo mà chúng ta đã bỏ lại phía sau."
  lutheranism_events.14.a: "Điều đó sẽ giúp [ROOT.GetCountry.GetGovernment.GetHeir.GetHerHim] trở thành một người cai trị tốt hơn."
  lutheranism_events.14.b: "Cấm mọi hoạt động nghiên cứu giáo lý Công giáo La Mã."
@@ -143,7 +143,7 @@
  lutheranism_events.33.b: "Chúng ta hãy tiếp cận phái Pietism với sự quan tâm."
 
  lutheranism_events.34.title: "Các cuộc bạo loạn bài trừ hình tượng ở [target_province.GetNameWithNoTooltip]"
- lutheranism_events.34.desc: "Sự căm ghét đối với các biểu tượng và hình ảnh của Giáo hội Công giáo cũ là điều mà nhiều người theo đạo Luther có chung và do đó, chính sách cho phép những hình ảnh này trong Giáo hội của [ROOT.GetOwner.GetLongName] chưa bao giờ hoàn toàn không có vấn đề gì.\n\n Tức giận trước những gì họ coi là thờ cúng thần tượng, người dân của [target_province.GetName] đã xông vào nhiều nhà thờ trong tỉnh, đập vỡ cửa sổ được sơn và phá hủy các biểu tượng và bàn thờ."
+ lutheranism_events.34.desc: "Căm ghét các thánh tượng và hình ảnh của Giáo hội Công giáo cũ là điểm chung của nhiều người theo phái Luther, nên chính sách cho phép những hình ảnh này trong Giáo hội [ROOT.GetCountry.GetName] chưa bao giờ hoàn toàn yên ổn.\n\nPhẫn nộ trước điều họ xem là thờ ngẫu tượng, dân [target_province.GetName] đã xông vào nhiều nhà thờ trong tỉnh, đập vỡ cửa kính vẽ và phá hủy thánh tượng, bàn thờ."
  lutheranism_events.34.a: "Hãy trừng phạt thủ phạm."
  lutheranism_events.34.b: "Sửa chữa và khôi phục các nhà thờ bị hư hại."
  

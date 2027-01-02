@@ -56,14 +56,14 @@
  patriarchate_will_relocate_to_rome_tt: "Thượng phụ của [ShowLocationName('rome')] giờ đây sẽ là người đứng đầu [GetInternationalOrganizationType('autocephalous_patriarchate').GetName] của chúng ta."
 
  d008_orthodox_events.12.title: "Người ta cho rằng sự chia rẽ đã được hàn gắn."
- d008_orthodox_events.12.desc: "[scope:actor.GetName] tuyên bố đã hàn gắn Đại Ly giáo, thống nhất Kitô giáo dưới quyền Constantinople."
+ d008_orthodox_events.12.desc: "[actor.GetName] tuyên bố đã hàn gắn Đại Ly giáo, thống nhất Kitô giới dưới Constantinople."
  d008_orthodox_events.12.a: "Hãy gia nhập giáo phái Chính thống giáo."
  d008_orthodox_events.12.b: "Rome là người chăn dắt chúng ta."
 
  d008_orthodox_events.13.title: "Người ta cho rằng sự chia rẽ đã được hàn gắn."
- d008_orthodox_events.13.desc: "[scope:actor.GetName] tự cho mình quyền tuyên bố rằng cuộc ly giáo đã được hàn gắn theo cách riêng của họ."
+ d008_orthodox_events.13.desc: "[actor.GetName] tự cho mình quyền tuyên bố Ly giáo đã được hàn gắn theo điều kiện của riêng họ."
  d008_orthodox_events.13.a: "Thật là một sự xúc phạm."
 
  d008_orthodox_events.14.title: "Thượng phụ chuyển đến Rome"
- d008_orthodox_events.14.desc: "[scope:actor.GetName] đã chuyển Thượng phụ Đại kết đến Rome, đưa ra yêu sách trực tiếp đối với Thành phố của Chúng ta."
+ d008_orthodox_events.14.desc: "[actor.GetName] đã chuyển Thượng phụ Đại kết đến Rome, trực tiếp đòi chủ quyền với thành phố của Ta."
  d008_orthodox_events.14.a: "Chúng ta sẽ không bao giờ từ bỏ Rome."

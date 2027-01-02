@@ -778,7 +778,7 @@
  flavor_chi.117.a: "Chúng ta sẽ tiêu diệt tên quỷ hèn hạ này!"
  flavor_chi.117.b: "Anh ấy có vẻ khá cuốn hút."
 
- chi_we_will_continue_playing_as_target_country: "Chúng tôi sẽ tiếp tục thi đấu với tư cách là [target_rebels.GetName]."
+ chi_we_will_continue_playing_as_target_country: "Chúng ta sẽ tiếp tục chơi với tư cách phe nổi dậy, phe này sẽ trở thành [ShowFormableCountryName('CSH_f')]"
 
  flavor_chi.118.title: "$CSH_ADJ$ Cuộc nổi loạn"
  flavor_chi.118.entry: "$flavor_chi.118.title$"
@@ -935,8 +935,8 @@
  expedition_leader_name_herhim: "[character_expedition_leader_target.GetHerHim]"
  expedition_leader_name_herhis: "[character_expedition_leader_target.GetHerHis]"
  expedition_leader_name_herselfhimself: "[character_expedition_leader_target.GetHerselfHimself]"
- expedition_location_name: "[expedition_initiator.MakeScope.GetVariable('chinese_treasure_fleet_location').GetLocation.GetName]"
- expedition_location_name_tooltipless: "[expedition_initiator.MakeScope.GetVariable('chinese_treasure_fleet_location').GetLocation.GetNameWithNoTooltip]"
+ expedition_location_name: "[expedition_initiator.GetExpeditionOfType('treasure_fleet_expedition').GetCurrentLocation.GetName]"
+ expedition_location_name_tooltipless: "[expedition_initiator.GetExpeditionOfType('treasure_fleet_expedition').GetCurrentLocation.GetNameWithNoTooltip]"
 
  chi_neighboring_nations_might_get_cb_on_us: "Các khu vực lân cận [nations|e] được $expedition_name_treasure_voyage$ ghé thăm sẽ có cơ hội tuyên bố [war|e] về [ROOT.GetCountry.GetName] với sự ủng hộ của họ."
  not_is_treasure_voyage_active: "Hiện không có $expedition_name_treasure_voyage$ nào đang hoạt động."

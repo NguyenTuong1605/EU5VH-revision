@@ -384,7 +384,7 @@
  flavor_dlh.59.desc: "Trở lại năm 1333, [target_character.GetName] đã dẫn đầu một cuộc viễn chinh chống lại các quốc gia [ShowReligionAdjective('hindu')] của [target_area.GetName]. Tuy nhiên, bất chấp tài năng quân sự của [ROOT.GetCountry.GetGovernment.GetRulerTitle] chúng ta, lực lượng của chúng ta đã chịu một tổn thất thảm khốc, làm hoen ố danh tiếng của [ROOT.GetCountry.GetName] trên khắp $india$. Giờ đây, với [ShowSituationName('fall_of_delhi')] đang đến gần, chúng ta có thể thấy cần thiết phải trả thù cho thất bại của mình."
  flavor_dlh.59.a: "Chúng ta vẫn chưa xong."
  flavor_dlh.59.b: "Thất bại lần thứ hai sẽ đặt dấu chấm hết cho chúng ta."
- dlh_benefits_of_subjugating: "Nếu chúng ta [conquer|e] và [own|e] ít nhất [FixedPointToInt(Add_CFixedPoint(Multiply_CFixedPoint(IntToFixedPoint(target_area.GetNumLocations), '(CFixedPoint)0.3'), '(CFixedPoint)1'))] trong số [locations|e] ở [target_area.GetName] trong 10 năm, chúng ta sẽ nhận được kết quả sau:"
+ dlh_benefits_of_subjugating: "Nếu trong 10 năm chúng ta [conquer|e] và [own|e] ít nhất #W 18#! [locations|e] tại [target_area.GetName], ta sẽ nhận được:"
 
  flavor_dlh.60.title: "Sự thành công của Qarachil"
  flavor_dlh.60.entry: "$flavor_dlh.60.title$"
