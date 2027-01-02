@@ -580,9 +580,9 @@
  game_concept_unit_type_short: "Kiểu"
  game_concept_unit_types_short: "Loại"
  game_concept_unit_type_desc: "Mỗi [unit_category|e] chứa rất nhiều biến thể về loại. Các loại khác nhau đến từ [advances|e], [culture|E] hoặc từ các nguồn khác. Loại là thứ làm cho một đơn vị trở nên độc đáo, và là thứ mang lại cho nó khả năng và thuộc tính. Một số ví dụ cho [ships|e] bao gồm [ShowUnitDefinitionName('n_cog')], [ShowUnitDefinitionName('n_twodecker')] và [ShowUnitDefinitionName('n_xebec')], trong khi [regiments|e] bao gồm [ShowUnitDefinitionName('a_arquebusiers')] và [ShowUnitDefinitionName('a_cavaliers')] cùng nhiều loại khác nữa."
- game_concept_unit_family: "Unit Family"
- game_concept_unit_families: "Unit Families"
- game_concept_unit_family_desc: "Some [unit_types|e] belong to a family, and every member of a family shares a single recruitment limit. Upgrading a unit into a newer member of its own family never costs an extra slot, so the limit caps how many you may field in total rather than how many of each [age|e]."
+ game_concept_unit_family: "Họ đơn vị"
+ game_concept_unit_families: "Các họ đơn vị"
+ game_concept_unit_family_desc: "Một số [unit_types|e] thuộc cùng một họ, và mọi thành viên trong họ dùng chung một giới hạn tuyển quân. Nâng cấp một đơn vị lên thành viên mới của chính họ đó không tốn thêm ô giới hạn, nên giới hạn chỉ giới hạn tổng số đơn vị có thể triển khai chứ không giới hạn số lượng theo từng [age|e]."
  game_concept_unit_category: "Danh mục đơn vị"
  game_concept_unit_categories: "Danh mục đơn vị"
  game_concept_unit_category_short: "Loại"
@@ -2241,7 +2241,7 @@
  game_concept_supply_limit: "Giới hạn cung"
  game_concept_supply_limit_desc: "Đây là mức tối đa [unit_weight|e] mà một [location|e] có thể cung cấp mà không gây thêm [food_consumption|e] cho [army|e]."
  
- game_concept_supply_weight: "Unit Weight"
+ game_concept_supply_weight: "Trọng lượng đơn vị"
  game_concept_supply_weight_desc: "$game_concept_unit_weight_desc$"
 
  game_concept_unit_weight: "Trọng lượng đơn vị"
@@ -2696,8 +2696,8 @@
  game_concept_entrenched: "Đã ăn sâu"
  game_concept_entrenchment_desc: "Đây là mức độ ăn sâu vào [government|e] một [bureaucracy|e]. Mức độ ăn sâu càng cao, tác động càng lớn, chi phí càng cao và càng khó loại bỏ.\n\nNó cũng ảnh hưởng đến [estate_satisfaction] những người [estates|e] thích hoặc không thích $game_concept_bureaucracy$ được đề cập."
 
- game_concept_bureaucracy_type: "Bureaucracy Type"
- game_concept_bureaucracy_type_desc: "A $game_concept_bureaucracy_type$ is the blueprint of a [bureaucracy|e], and defines its characteristics."
+ game_concept_bureaucracy_type: "Loại bộ máy hành chính"
+ game_concept_bureaucracy_type_desc: "Một $game_concept_bureaucracy_type$ là bản thiết kế của một [bureaucracy|e] và quyết định đặc tính của bộ máy đó."
 
  game_concept_movement_definition: "Loại chuyển động"
  game_concept_movement_definitions: "Loại chuyển động"
