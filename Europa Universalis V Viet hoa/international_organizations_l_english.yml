@@ -1238,7 +1238,7 @@
  SUBTAB_IO_IMPERIAL_CIRCLES: "Imperial Circles"
  SUBTAB_IO_IMPERIAL_CIRCLES_TT_TEXT: "View the Imperial Circles that subdivide the Holy Roman Empire."
  SUBTAB_IO_IMPERIAL_CIRCLES_DISABLED_TT_TEXT: "This tab is not available. Imperial Circles must first be established by passing the [ShowPolicyName('imperial_circles_established')] policy in the Imperial Diet, which requires the [ShowPolicyName('golden_bull_policy')] to have been enacted."
- italian_league_sponsor: "League Sponsor"
+ italian_league_sponsor: "Bảo trợ Liên đoàn"
  italian_league_sponsor_plural: "League Sponsors"
  italian_league_sponsor_desc: "A [country|e] that sponsors an Italian League by providing monthly gold and manpower to the [international_organization_leader_short|e]. In return, the sponsor gains [ShowModifierTypeName('research_speed_modifier')] and [ShowModifierTypeName('monthly_army_tradition')] based on the size of their contributions."
  italian_league_sponsor_gold_contribution: "League Gold Patronage"
