@@ -1,0 +1,23 @@
+{
+  "status": "BLOCKED — TRANSLATION QA",
+  "audit": "git-snapshot-audit.json",
+  "report_commit_sha": "dae5577b42dcbe02442133fc3ff2e2cdf8149a41",
+  "source_commit_sha": "f00d85d3c54c3f138d0034020319c7b53dc58815",
+  "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
+  "changed_files": [],
+  "counts": {
+    "changed_file_missing": 1,
+    "key_missing_in_changed_files": 0,
+    "target_empty_unreviewed": 0,
+    "protected_token_unreviewed": 0,
+    "blocked_findings": 1
+  },
+  "findings": [
+    {
+      "section": "file_extra",
+      "file": "events/diplomacy/grand_embassy_l_english.yml",
+      "key": "",
+      "status": "BLOCKED"
+    }
+  ]
+}
