@@ -156,7 +156,7 @@
  AI_CONQUER_DESIRE_NO_SELECTION: "Chọn một quốc gia để xem các mục tiêu chiến lược của họ."
  AI_CONQUER_DESIRE_LOCATION_OWNED: "[COUNTRY.GetLongName] đã sở hữu địa điểm này."
  AI_CONQUER_DESIRE_LOCATION_NONE: "[COUNTRY.GetLongName] không có hứng thú chinh phục địa điểm này."
- AI_CONQUER_DESIRE_LOCATION_SCORE: "[COUNTRY.GetLongName] có $ ĐIỂM|2/%G$ mong muốn đối với địa điểm này!"
+ AI_CONQUER_DESIRE_LOCATION_SCORE: "[COUNTRY.GetLongName] khao khát địa điểm này ở mức $SCORE|2/%G$!"
  AI_CONQUER_DESIRE_LOCATION_PLAYER: "[COUNTRY.GetLongName] is player-controlled and has no AI conquer desire."
 
  # Conquer desire score breakdown — per-term labels with embedded $VAL$ placeholder shown on hover

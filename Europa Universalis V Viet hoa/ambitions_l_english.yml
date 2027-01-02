@@ -1,7 +1,7 @@
 ﻿l_english:
  AMBITION_TOOLTIP: "<Add a description of the ambition here>"
  AMBITION_POTENTIAL_TOOLTIP_HEADING: "In order to declare this as your ambition:"
- END_OF_TIME_AMBITION: "the ambition is either achieved or prevented"
+ END_OF_TIME_AMBITION: "tham vọng đạt được hoặc bị ngăn chặn"
  game_concept_ambition_modifier: "Ambition Modifier"
  game_concept_ambition_modifiers: "Ambition Modifiers"
  game_concept_ambition_modifier_desc: "A [modifier|e] that applies to the [ambition|e]. This will be active while the ambition is being pursued."

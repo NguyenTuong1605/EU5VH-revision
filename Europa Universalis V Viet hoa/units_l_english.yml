@@ -1430,7 +1430,7 @@
  COMBATSIDE_MORALE_DEFENDER: "#T [COUNTRY.GetAdjectiveWithNoTooltip] Tinh thần#!\n[COUNTRY.GetLongName] là [defender|e] trong [battle|e] này."
  MORALE_LAND_FLAVOR: "#F Chỉ những [regiments|e] người hiện đang ở tiền tuyến mới được xem xét. Những người trong lực lượng dự bị hoặc những người đã bỏ trốn không được tính đến.#!"
  MORALE_NAVAL_FLAVOR: "#F Chỉ những [ships|e] người hiện đang ở tiền tuyến mới được xem xét. Những người trong lực lượng dự bị hoặc những người đã bỏ trốn không được tính đến.#!"
- COMBATSIDE_MORALE_DATA: "Số lượng [COUNTRY.GetAdjective] [morale|e] của: \n• #G [engaged] đơn vị là: $CURR|2$#! \nVới số lượng tối đa là: $MAX|V2$"
+ COMBATSIDE_MORALE_DATA: "[morale|e] [COUNTRY.GetAdjective] của các đơn vị [engaged] là: #TOOLTIP:$CURR_BREAKDOWN_TAG$ $CURR|L2$#!\nTối đa: #TOOLTIP:$MAX_BREAKDOWN_TAG$ $MAX|L2$#!"
  COMBATSIDE_MORALE_CURRENT_BREAKDOWN_FLANK: "$FLANK$: $RATIO|2%$"
  COMBATSIDE_MORALE_CURRENT_BREAKDOWN_RATIO: "Average Engaged Morale Ratio: $RATIO|2%$"
  COMBATSIDE_MORALE_CURRENT_BREAKDOWN_MAX: "Maximum Morale ($MAX|2$) * Ratio: $CUR|2$"
@@ -1484,7 +1484,7 @@
  
  EXP_FROM_OBJ: "$NAME$: $VAL|+=2/%$"
  
- EXPERIENCE_TOOLTIP_STACK: "#T Kinh nghiệm#!\nTrung bình [experience|e] là $GIÁ TRỊ|V/%$ làm giảm [damage_taken|e] trong chiến đấu bằng #G -$FACTOR|2%$#!"
+ EXPERIENCE_TOOLTIP_STACK: "#T Kinh nghiệm#!\n[experience|e] trung bình là $VALUE|V/%$, giúp giảm [damage_taken|e] trong giao chiến #G -$FACTOR|2%$#!"
  XP_DECAY_HEAD: "#T Sự suy giảm kinh nghiệm#!\nSự suy giảm của $PERC|-=2%$ kinh nghiệm hiện tại [experience|e] của $CURR|Y%V2$ là do"
  XP_DECAY_NUM: "Kinh nghiệm suy giảm: #TOOLTIP:$BREAKDOWN_TAG$ $CHANGE|L/%+=$#!"
  XP_DECAY_GOODS_ACCESS: "Lối vào hàng hóa: $NUM|Y2%$"
@@ -2213,7 +2213,7 @@
  TRANSFER_SUBUNIT_TYPE_TT: "Chuyển tất cả [SubUnit.GetDefinition.GetName]"
  TRANSFER_SUBUNIT_CATEGORY_TT: "Chuyển tất cả [SubUnit.GetDefinition.GetCategory.GetName]"
  TR_SUBUNIT_COMBAT: "@trigger_no!$NAME$ đang trong trận chiến."
- TR_SUBUNIT_ALL_OK: "$NAME$ sẽ được chuyển từ $TỪ|$ sang $TO|Y$."
+ TR_SUBUNIT_ALL_OK: "$NAME$ sẽ được chuyển từ $FROM|$ sang $TO|Y$."
  CLICK_TO_TRANSFER_ALL: "Chuyển tất cả $NAME$ sang đơn vị đã chọn khác"
  CLICK_TO_TRANSFER_ALL_LEVIES: "Chuyển tất cả [levies|e] sang đơn vị đã chọn khác"
  CLICK_TO_TRANSFER_ALL_MERCENARIES: "Chuyển tất cả [mercenaries|e] sang đơn vị đã chọn khác"

@@ -173,14 +173,14 @@
 
  
  INTEGRATION_TEXT_OUTLINER: "$CURR|2Y$/$NEED$"
- INTEGRATE_OUTLINER_TT: "[integration|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do:\n$WHY$\nViệc tích hợp dự kiến sẽ hoàn thành vào khoảng $WHEN|Y$."
+ INTEGRATE_OUTLINER_TT: "[integration|e] tiến thêm $SPEED|+=/$ mỗi tháng do:\n$WHY$\nViệc Hợp nhất dự kiến hoàn tất vào khoảng $WHEN|Y$."
  INTEGRATE_OUTLINER_NEVER_TT: "Quá trình tích hợp diễn ra với tốc độ $SPEED|+=/$ mỗi tháng do:\n$WHY$"
  OUTLINER_IMPROVE_OPINION: "$CURRENT_OPINION|2+$ + $DELTA|2+$ ($TOTAL_IMPROVED|0+$/$MAX|0+$)"
  ANNEXATION_TEXT_OUTLINER: "$TIME$ ($CURR|0Y$/$NEED|0Y$)"
  ANNEXATION_OUTLINER_STALLED: "Bị kẹt"
- ANNEX_OUTLINER_TT: "[annexation|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do:\n$WHY$\nViệc sáp nhập dự kiến sẽ hoàn thành vào khoảng $WHEN|Y$."
- ANNEX_OUTLINER_NEVER_TT: "[annexation|e] tiến triển với $TỐC ĐỘ|+=/$ mỗi tháng do:\n$WHY$"
- CREATE_CB_OUTLINER: "$VAL|2%/$ (~$THÁNG|Năm$tháng)"
+ ANNEX_OUTLINER_TT: "[annexation|e] tiến thêm $SPEED|+=/$ mỗi tháng do:\n$WHY$\nViệc Sáp nhập dự kiến hoàn tất vào khoảng $WHEN|Y$."
+ ANNEX_OUTLINER_NEVER_TT: "[annexation|e] tiến thêm $SPEED|+=/$ mỗi tháng do:\n$WHY$"
+ CREATE_CB_OUTLINER: "$VAL|2%/$ (~$MONTHS|Y$ tháng)"
  CREATE_CB_OUTLINER_NO_ETA: "$VAL|2%/$"
  CREATING_CASUS_BELLI_TT: "Tiến độ hàng tháng là #TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=/%L$#!"
  SPY_NETWORK_OUTLINER_VAL: "$VAL|0$"
