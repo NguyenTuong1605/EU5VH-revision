@@ -1,7 +1,7 @@
 ﻿l_english: 
  DEBUG_HEADER: "#D GỠ LỖI:#!\n"
  TOOLTIP_DEBUG_GENERIC: "#D $STRING$#!"
- TOOLTIP_DEBUG_KEY: "Chú thích: $KEY$"
+ TOOLTIP_DEBUG_KEY: "#D gỡ lỗi: Khóa = $KEY$#!"
  TOOLTIP_DEBUG_TAG: "Thẻ: $TAG$"
  TOOLTIP_DEBUG_FLAG: "Cờ: $FLAG$"
  TOOLTIP_DEBUG_SUBJECT_STANCE: "Quan điểm của chủ thể: $SUBJECT_STANCE$"
@@ -63,7 +63,7 @@
  show_event_target_societal_value_type: "Mục tiêu sự kiện: [SOCIETAL_VALUE.GetName] [societal_value|e]"
  show_event_target_production_method: "Mục tiêu sự kiện: [PRODUCTION_METHOD.GetName] [production_method|e]"
  show_event_target_holy_site_definition: "Mục tiêu sự kiện: [HOLY_SITE_DEFINITION.GetName] [holy_site|e] định nghĩa"
- show_event_target_holy_site_type: "Mục tiêu sự kiện: [HOLY_SITE_TYPE.GetName] [holy_site|e] loại"
+ show_event_target_holy_site_type: "Mục tiêu sự kiện: [HOLY_SITE_TYPE.GetName] loại [holy_site_type|e]"
  show_event_target_religion: "Mục tiêu sự kiện: [RELIGION.GetName] [religion|e]"
  show_event_target_culture: "Mục tiêu sự kiện: [CULTURE.GetName] [culture|e]"
  show_event_target_religion_group: "Mục tiêu sự kiện: [RELIGION_GROUP.GetName] [religion_group|e]"

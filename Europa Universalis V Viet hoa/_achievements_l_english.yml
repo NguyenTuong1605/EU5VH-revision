@@ -23,7 +23,7 @@
  ACHIEVEMENTS_ENABLED_NO_HEADER: "#P Còn hàng#!"
  ACHIEVEMENTS_DISABLED_NO_HEADER: "#N Không có sẵn#!"
  ACHIEVEMENTS_DISABLED_NO_HEADER_PLAY_BUTTON: "#N Không khả dụng#!\n\nHiện tại không thể mở khóa thành tích khi đang chơi game.\n$ACHIEVEMENTS_EXPLANATION$"
- ACHIEVEMENTS_EXPLANATION: "#indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\n$EFFECT_LIST_BULLET$Bạn chơi Chế độ chơi đơn\n$EFFECT_LIST_BULLET$Chế độ Ironman được bật\n$EFFECT_LIST_BULLET$Trò chơi chưa đến ngày kết thúc\n$EFFECT_LIST_BULLET$Bạn không sử dụng file lưu game của người chơi khác\n$EFFECT_LIST_BULLET$Các file game ảnh hưởng đến lối chơi không bị sửa đổi và bạn không sử dụng bất kỳ tùy chọn khởi chạy đặc biệt nào. (ví dụ: mã kiểm tra không bị sửa đổi)"
+ ACHIEVEMENTS_EXPLANATION: "#indent_newline:2 Chỉ có thể mở khóa thành tích nếu:\n$EFFECT_LIST_BULLET$Không bật quy tắc trò chơi chặn thành tích\n$EFFECT_LIST_BULLET$Bạn chơi Chế độ chơi đơn\n$EFFECT_LIST_BULLET$Bạn không ở Chế độ Quan sát\n$EFFECT_LIST_BULLET$Bạn chưa từng chơi bản lưu này ở Chế độ Nhiều người chơi\n$EFFECT_LIST_BULLET$Trò chơi chưa đến ngày kết thúc\n$EFFECT_LIST_BULLET$Bạn không dùng bản lưu của người chơi khác\n$EFFECT_LIST_BULLET$Bạn không dùng tùy chọn khởi chạy đặc biệt nào"
  ACHIEVEMENT_GROUP_TITLE_CAESAR: "[Group.GetName]"
  ACHIEVEMENT_GROUP_AMOUNT_CAESAR: "[Group.CalcNumberOfUnlockedVisibleAchievements] / [Group.GetNumberOfVisibleAchievements]"
 
@@ -137,7 +137,7 @@
 
  ACHIEVEMENT_lion_of_the_north: "Sư Tử phương Bắc"
  ACHIEVEMENT_DESC_lion_of_the_north: "Bắt đầu với tư cách là Thụy Điển"
- lion_of_the_north_tt: "Chúng tôi đã tham gia tích cực vào cuộc chiến trong suốt [ShowSituationName('war_of_religions')] [situation|e]"
+ lion_of_the_north_tt: "Chúng tôi đã tích cực tham chiến trong [ShowSituationName('war_of_religions')] [situation|e], đứng về phía [GetInternationalOrganizationType('protestant_union').GetName] và [GetInternationalOrganizationType('protestant_union').GetNameWithNoTooltip] đã chiến thắng"
 
  ACHIEVEMENT_the_navigator: "Người dẫn đường"
  ACHIEVEMENT_DESC_the_navigator: "Giống như Bồ Đào Nha"
@@ -272,7 +272,7 @@
  ACHIEVEMENT_GROUP_medium_achievements: "Trung bình"
  ACHIEVEMENT_GROUP_hard_achievements: "Cứng"
  ACHIEVEMENT_GROUP_very_hard_achievements: "Rất khó"
- PLAY_BUTTON_IRONMAN_MODE_TOOLTIP: "Chế độ Người Sắt\n[SelectLocalization(GameIsIronman, 'IRONMAN_ENABLED_NO_HEADER', 'IRONMAN_DISABLED_NO_HEADER')]"
+ PLAY_BUTTON_IRONMAN_MODE_TOOLTIP: "Chế độ Người Sắt\n[SelectLocalization(GameWouldBeIronman, 'IRONMAN_ENABLED_NO_HEADER', 'IRONMAN_DISABLED_NO_HEADER')]"
  PLAY_BUTTON_ACHIEVEMENTS_TOOLTIP: "Thành tích [SelectLocalization(CanGetAchievements, 'ACHIEVEMENTS_ENABLED_NO_HEADER', 'ACHIEVEMENTS_DISABLED_NO_HEADER_PLAY_BUTTON')]"
 
 #Tooltips
