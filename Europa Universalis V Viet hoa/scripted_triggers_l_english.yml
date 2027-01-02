@@ -318,9 +318,9 @@
  NOT_THIRD_HAS_ENABLED_SITUATION_TRIGGER: "[COUNTRY.GetName] CHƯA kích hoạt [SITUATION.GetName] [situation|e]"
 
  COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] $VALUE|Y0$ năm qua"
- NOT_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chưa tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] năm qua."
- FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng tôi đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] năm qua."
- NOT_FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng tôi KHÔNG tham gia bất kỳ [international_organization|e] nào trong số [TARGET_SITUATION.GetName] năm qua."
+ NOT_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "CHƯA gia nhập [international_organization|e] nào thuộc [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
+ FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng ta đã gia nhập một [international_organization|e] thuộc [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
+ NOT_FIRST_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "Chúng ta CHƯA gia nhập [international_organization|e] nào thuộc [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
  THIRD_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "[COUNTRY.GetName] đã tham gia bất kỳ [international_organization|e] trong số [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
  NOT_THIRD_COUNTRY_HAS_RECENTLY_JOINED_SITUATION_FACTION: "[COUNTRY.GetName] CHƯA tham gia bất kỳ [international_organization|e] nào trong số [TARGET_SITUATION.GetName] trong $VALUE|Y0$ năm qua"
 

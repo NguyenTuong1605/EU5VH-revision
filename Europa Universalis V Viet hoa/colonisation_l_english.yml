@@ -45,7 +45,7 @@
  COLONIAL_TARGET_LOCATION_TRUCE_WITH_OWNER: "$BULLET_WITH_TAB$[COUNTRY.GetName] có [truce|e] với [TARGET_COUNTRY.GetName]."
  COLONIAL_TARGET_LOCATION_NOT_ENOUGH_POWER_PROJECTION: "$BULLET_WITH_TAB$[TARGET_COUNTRY.GetName] cần phải có $VAL|0Y$ nhiều hơn [power_projection|e] chủ sở hữu hiện tại ([COUNTRY.GetName]: [COUNTRY.GetPowerProjection|0]) để có cơ hội bán lại địa điểm này cho họ [country|e]."
  COLONIAL_TARGET_LOCATION_NOT_ENOUGH_MIGRANTS: "$BULLET_WITH_TAB$Chỉ $MOVED|V$ trong số [pops|e] người của chúng tôi đã chuyển đến [LOCATION.GetName], khi chúng tôi có ít nhất #TOOLTIP:$BREAKDOWN_TAG$ $NEED|%L2$#! người thì địa điểm đó sẽ thuộc về chúng tôi."
- COLONIAL_TARGET_LOCATION_NOBODY_LIVES_THERE: "$BULLET_WITH_TAB$Hiện tại không đủ người sinh sống tại [LOCATION.GetName].\nSố dân tối thiểu cần thiết: [LOCATION.GetTotalPopulation]\n"
+ COLONIAL_TARGET_LOCATION_NOBODY_LIVES_THERE: "$BULLET_WITH_TAB$Không đủ người sinh sống tại [LOCATION.GetName].\nHiện tại: [LOCATION.GetTotalPopulation]\nDân số tối thiểu cần có: #TOOLTIP:$BREAKDOWN_TAG$ $NEED|V$#!"
  COLONIAL_TARGET_LOCATION_CAN_FLIP: "[LOCATION.GetName] có thể chuyển quyền sở hữu cho [COUNTRY.GetName]."
  COLONIAL_TARGET_LOCATION_CANNOT_FLIP: "[LOCATION.GetName] chưa thể chuyển quyền sở hữu cho [COUNTRY.GetName]:\n$REASONS$"
 

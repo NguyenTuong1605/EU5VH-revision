@@ -622,9 +622,9 @@
  ATTRITION_TOOLTIP_HEADER: "#R Sự hao hụt#!: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|RL%$#!"
  
  ATTRITION_NONE_SOURCE: "$BULLET_WITH_TAB$Hiện tại không có bất kỳ sự hao hụt nhân sự nào."
- OUTSIDE_OF_NAVAL_RANGE_ATTRITION: "Ngoài tầm hoạt động của hải quân: $GIÁ TRỊ|2/-=$"
+ OUTSIDE_OF_NAVAL_RANGE_ATTRITION: "Ngoài tầm hải quân: $VALUE|2/-=$"
  FROZEN_ATTRITION: "[frozen|e] Biển: $VALUE|2-=$"
- NAVY_FROZEN_ATTRITION: "Mắc kẹt ở biển [frozen|e]: $GIÁ TRỊ|2/-=$"
+ NAVY_FROZEN_ATTRITION: "Mắc kẹt ở Biển [frozen|e]: $VALUE|2/-=$"
  ARMY_AT_SEA_ATTRITION: "Trên biển: $VALUE|2-=$"
  NAVAL_DAYS_AT_SEA: "Số ngày trên biển: $VAL|2/-=$"
  HOSTILE_NAVAL_ATTRITION: "Các khẩu đội và pháo đài hải quân thù địch: $VALUE|2-=$"
