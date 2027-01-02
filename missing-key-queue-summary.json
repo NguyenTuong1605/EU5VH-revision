@@ -1,0 +1,30 @@
+{
+  "report_schema": "EU5VH-MISSING-KEY-QUEUE-001",
+  "source_commit_sha": "f00d85d3c54c3f138d0034020319c7b53dc58815",
+  "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
+  "audit_report_commit_sha": "688b55adcec134876803891bcac013fdec925ca9",
+  "scope_assumption": "All manifest source files are in delivery scope; target-only files remain pending disposition.",
+  "classification_note": "Categories are heuristic review aids; names and places are not prose, token-only values need structural review, and uncertain entries need triage before translation.",
+  "batch_size": 50,
+  "counts": {
+    "in_scope_source_files": 584,
+    "target_only_files_pending_disposition": 1,
+    "missing_keys": 27653,
+    "batches": 762,
+    "files_with_missing_keys": 216,
+    "file_category_groups": 277,
+    "by_priority": {
+      "P1": 2757,
+      "P2": 9604,
+      "P3": 15292
+    },
+    "by_category": {
+      "event": 1383,
+      "gameplay": 2142,
+      "names_places_dynamic": 13510,
+      "needs_triage": 6079,
+      "technical_structural": 1782,
+      "ui": 2757
+    }
+  }
+}

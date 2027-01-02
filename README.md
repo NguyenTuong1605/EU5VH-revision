@@ -26,3 +26,20 @@ Run the gate test suite with:
 ```bash
 python3 tests/test_translation_qa_gate.py
 ```
+
+Create the translation delivery scope and prioritized missing-key work queue:
+
+```bash
+python3 tests/audit_git_snapshot.py
+python3 tests/build_missing_key_queue.py
+python3 tests/test_missing_key_queue.py
+```
+
+The queue defaults to all 584 manifest source files in scope. Target-only files
+are listed as `OUT_OF_SCOPE_PENDING_DISPOSITION`; category and priority labels
+are heuristic review aids, not semantic approvals. Token-only entries are
+routed to `technical_structural`, while name/place data is routed to
+`names_places_dynamic` with a do-not-translate-as-prose policy. Each key starts
+as `TODO` with `review_status=PENDING`.
+Entries without a safe heuristic classification go to `needs_triage` and must
+be categorized before translation.
