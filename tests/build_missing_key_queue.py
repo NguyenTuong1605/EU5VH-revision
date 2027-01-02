@@ -12,7 +12,34 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES_PATH_PARTS = ("character_names", "country_names", "location_names", "government_names")
+NAMES_PATH_PARTS = (
+    "character_names",
+    "country_names",
+    "location_names",
+    "government_names",
+    "province_names",
+    "region_names",
+    "wasteland_names",
+    "ship_names",
+    "dynasty_names",
+    "name_structs",
+    "scripted_country_names",
+    "scripted_geography_names",
+)
+TECHNICAL_PATH_PARTS = (
+    "customizable_localization",
+    "localization_commands",
+    "generic_custom_loc_strings",
+    "scripted_effects",
+    "scripted_lists",
+    "scripted_relations",
+    "scripted_triggers",
+    "tooltip_structs",
+    "qa_debug/",
+    "ui_library",
+    "triggers_l_english",
+    "effects_l_english",
+)
 UI_FILES = {
     "_achievements_l_english.yml",
     "_debug_l_english.yml",
@@ -48,6 +75,13 @@ def classify_missing_key(file: str, value: str) -> tuple[str, str, str, str]:
             "P3",
             "REVIEW_ENTITY_NAME_NOT_AS_PROSE",
             "path:name_or_place_data",
+        )
+    if any(part in normalized for part in TECHNICAL_PATH_PARTS):
+        return (
+            "technical_structural",
+            "P3",
+            "REVIEW_STRUCTURE_PRESERVE_TOKENS",
+            "path:technical_or_scripted_localization",
         )
     prose = PROTECTED_TOKEN_RE.sub(" ", value)
     if not WORD_RE.search(prose) and PROTECTED_TOKEN_RE.search(value):
@@ -178,8 +212,8 @@ def build_queue(audit: dict, manifest: dict) -> tuple[list[dict], list[dict], li
         "source_commit_sha": audit.get("source_commit_sha"),
         "source_tree_sha": audit.get("source_tree_sha"),
         "audit_report_commit_sha": audit.get("report_commit_sha"),
-        "scope_assumption": "All manifest source files are in delivery scope; target-only files remain pending disposition.",
-        "classification_note": "Categories are heuristic review aids; names and places are not prose, token-only values need structural review, and uncertain entries need triage before translation.",
+        "scope_assumption": "All manifest source files are in delivery scope; any target-only file is excluded until explicitly dispositioned.",
+        "classification_note": "Categories are heuristic review aids; dynamic names/places are not prose, technical/scripted files and token-only values need structural review, and uncertain entries need triage before translation.",
         "batch_size": BATCH_SIZE,
         "counts": {
             "in_scope_source_files": len(source_files),

@@ -35,6 +35,25 @@ class MissingKeyQueueTests(unittest.TestCase):
             )[:2],
             ("names_places_dynamic", "P3"),
         )
+        for path in (
+            "province_names_l_english.yml",
+            "region_names_l_english.yml",
+            "ship_names_l_english.yml",
+            "dynasty_names_l_english.yml",
+            "scripted_geography_names_l_english.yml",
+        ):
+            with self.subTest(path=path):
+                self.assertEqual(
+                    QUEUE_MODULE.classify_missing_key(path, "A name")[:2],
+                    ("names_places_dynamic", "P3"),
+                )
+        self.assertEqual(
+            QUEUE_MODULE.classify_missing_key(
+                "localization_commands_l_english.yml",
+                "A command description",
+            )[:2],
+            ("technical_structural", "P3"),
+        )
         self.assertEqual(
             QUEUE_MODULE.classify_missing_key(
                 "effects_l_english.yml",

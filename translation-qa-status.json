@@ -1,244 +1,4287 @@
 {
   "status": "BLOCKED — TRANSLATION QA",
   "audit": "git-snapshot-audit.json",
-  "report_commit_sha": "4902648fd4a31a7a3145ccc9a681570a48870e3b",
+  "report_commit_sha": "6d3c89da57b0a1f718e7c0f3cd10a52b6685730c",
   "source_commit_sha": "f00d85d3c54c3f138d0034020319c7b53dc58815",
   "source_tree_sha": "e773aec22190b5e53a95ce136fb4d01e1f630e1b",
   "changed_files": [
-    "_achievements_l_english.yml",
-    "_debug_l_english.yml",
-    "area_l_english.yml",
-    "bureaucracies_l_english.yml",
-    "character_l_english.yml",
-    "colonisation_l_english.yml",
-    "combat_l_english.yml",
-    "country_description_category_l_english.yml",
-    "cultural_and_languages_l_english.yml",
-    "dlc/d008_fate_of_the_phoenix/D008_advances_l_english.yml",
-    "dlc/d008_fate_of_the_phoenix/D008_latinization_vs_hellenization_l_english.yml",
-    "dlc/d008_fate_of_the_phoenix/D008_opinions_l_english.yml",
-    "dlc/d008_fate_of_the_phoenix/D008_static_modifiers_l_english.yml",
-    "dynasty_names_l_english.yml",
-    "editor_l_english.yml",
-    "end_game_view_l_english.yml",
-    "events/DHE/flavor_ach_l_english.yml",
-    "events/DHE/flavor_ayd_l_english.yml",
-    "events/DHE/flavor_azt_l_english.yml",
-    "events/DHE/flavor_bav_l_english.yml",
-    "events/DHE/flavor_bri_l_english.yml",
-    "events/DHE/flavor_byz_l_english.yml",
-    "events/DHE/flavor_chi_mon_l_english.yml",
-    "events/DHE/flavor_cro_l_english.yml",
-    "events/DHE/flavor_dan_corfitz_ulfeldt_l_english.yml",
-    "events/DHE/flavor_ere_l_english.yml",
-    "events/DHE/flavor_fra_sco_l_english.yml",
-    "events/DHE/flavor_hab_tir_l_english.yml",
-    "events/DHE/flavor_hun_ser_l_english.yml",
-    "events/DHE/flavor_hun_ven_l_english.yml",
-    "events/DHE/flavor_ice_l_english.yml",
-    "events/DHE/flavor_kie_l_english.yml",
-    "events/DHE/flavor_lat_restored_l_english.yml",
-    "events/DHE/flavor_mai_l_english.yml",
-    "events/DHE/flavor_mal_l_english.yml",
-    "events/DHE/flavor_mch_l_english.yml",
-    "events/DHE/flavor_mei_l_english.yml",
-    "events/DHE/flavor_mlo_l_english.yml",
-    "events/DHE/flavor_mol_l_english.yml",
-    "events/DHE/flavor_nap_pap_l_english.yml",
-    "events/DHE/flavor_nor_l_english.yml",
-    "events/DHE/flavor_ori_l_english.yml",
-    "events/DHE/flavor_pap_holy_league_l_english.yml",
-    "events/DHE/flavor_rag_l_english.yml",
-    "events/DHE/flavor_sale_of_lusatia_l_english.yml",
-    "events/DHE/flavor_son_l_english.yml",
-    "events/DHE/flavor_swe_dan_l_english.yml",
-    "events/DHE/flavor_swi_l_english.yml",
+    "actions_l_english.yml",
+    "advances_l_english.yml",
+    "artists_l_english.yml",
+    "culture_groups_l_english.yml",
+    "events/DHE/flavor_bul_l_english.yml",
+    "events/DHE/flavor_eng_l_english.yml",
     "events/DHE/flavor_tim_l_english.yml",
-    "events/DHE/flavor_tre_l_english.yml",
-    "events/DHE/flavor_ven_tur_conflict_l_english.yml",
-    "events/DHE/flavor_zaz_l_english.yml",
-    "events/DHE/flavor_zmw_l_english.yml",
-    "events/character/consort_events_l_english.yml",
-    "events/character/dynastic_l_english.yml",
-    "events/character/noble_marriage_l_english.yml",
-    "events/character/personality_events_l_english.yml",
-    "events/civil_war_events_l_english.yml",
-    "events/colonization/colonial_charter_l_english.yml",
-    "events/colonization/colonial_policies_l_english.yml",
-    "events/colonization/conquest_of_paradise_l_english.yml",
-    "events/colonization/conquistador_l_english.yml",
-    "events/culture/culture_greek_events_l_english.yml",
-    "events/culture/culture_japan_l_english.yml",
-    "events/culture/culture_religion_events_l_english.yml",
-    "events/culture/haudenosaunee_l_english.yml",
-    "events/culture/language_events_l_english.yml",
-    "events/diplomacy/espionage_events_l_english.yml",
+    "events/DHE/flavor_ven_l_english.yml",
     "events/diplomacy/grand_embassy_l_english.yml",
-    "events/diplomacy/unionevents_l_english.yml",
-    "events/disasters/ambrosian_republic_l_english.yml",
-    "events/disasters/castilian_civil_war_l_english.yml",
-    "events/disasters/curse_of_stefan_uros_iii_l_english.yml",
-    "events/disasters/death_of_hayan_wuruk_l_english.yml",
-    "events/disasters/english_civil_war_l_english.yml",
-    "events/disasters/hook_and_cod_wars_l_english.yml",
-    "events/disasters/peasants_war_l_english.yml",
-    "events/disasters/reform_society_l_english.yml",
-    "events/disasters/revolution_disaster_l_english.yml",
-    "events/disasters/savonarola_l_english.yml",
-    "events/disasters/sinicization_disaster_l_english.yml",
-    "events/disasters/struggle_for_royal_power_l_english.yml",
-    "events/disasters/succession_crisis_l_english.yml",
-    "events/economy/corruption_event_l_english.yml",
-    "events/economy/mercantilism_events_l_english.yml",
-    "events/economy/nanban_trade_l_english.yml",
-    "events/economy/prices_l_english.yml",
-    "events/estates/burghers_estate_events_l_english.yml",
-    "events/estates/character_estates_l_english.yml",
-    "events/estates/cossacks_estate_events_l_english.yml",
-    "events/exploration/exploration_success_l_english.yml",
-    "events/government/parliaments_l_english.yml",
-    "events/government/regency_estate_events_l_english.yml",
-    "events/government/republic_factions_l_english.yml",
-    "events/government/republics_l_english.yml",
-    "events/government/societal_values_l_english.yml",
-    "events/government/steppe_horde_l_english.yml",
+    "events/diplomacy/subject_interaction_events_l_english.yml",
     "events/government/theocratic_flavor_l_english.yml",
-    "events/institution_events_l_english.yml",
-    "events/jurchen_confederation_events_l_english.yml",
-    "events/king_in_prussia_l_english.yml",
-    "events/primasgermaniae_l_english.yml",
-    "events/random_events_l_english.yml",
-    "events/religion/anglican_events_l_english.yml",
-    "events/religion/buddhism_events_l_english.yml",
-    "events/religion/church_aspects_l_english.yml",
-    "events/religion/hindu_events_l_english.yml",
-    "events/religion/hussite_flavor_l_english.yml",
-    "events/religion/ikko_ikki_l_english.yml",
-    "events/religion/muslim_flavor_l_english.yml",
-    "events/religion/mysticism_vs_jurisprudence_l_english.yml",
-    "events/religion/nahuatl_events_l_english.yml",
-    "events/religion/orthodox_flavor_l_english.yml",
-    "events/religion/patriarch_events_l_english.yml",
-    "events/religion/pilgrimage_events_l_english.yml",
-    "events/religion/propagate_religion_events_l_english.yml",
-    "events/religion/sikhism_l_english.yml",
-    "events/sailor_event_l_english.yml",
-    "events/situations/black_death_events_l_english.yml",
-    "events/situations/colonial_revolution_events_l_english.yml",
-    "events/situations/columbian_exchange_events_l_english.yml",
-    "events/situations/great_pestilence_events_l_english.yml",
-    "events/situations/great_pirate_era_l_english.yml",
-    "events/situations/guelphs_and_ghibellines_events_l_english.yml",
-    "events/situations/little_ice_age_events_l_english.yml",
-    "events/situations/nanbokuchou_l_english.yml",
-    "events/situations/revolution_situation_events_l_english.yml",
-    "events/situations/war_of_religions_events_l_english.yml",
-    "events/volcano_events_l_english.yml",
-    "events/wokou_events_l_english.yml",
-    "formable_countries_l_english.yml",
-    "historical_score_l_english.yml",
-    "holy_sites_l_english.yml",
-    "languages_desc_l_english.yml",
-    "location_flavor_l_english.yml",
-    "location_names/location_names_armenian_l_english.yml",
-    "location_names/location_names_brythonic_l_english.yml",
-    "location_names/location_names_central_german_l_english.yml",
-    "location_names/location_names_coptic_l_english.yml",
-    "location_names/location_names_danish_l_english.yml",
-    "location_names/location_names_east_slavic_l_english.yml",
-    "location_names/location_names_english_l_english.yml",
-    "location_names/location_names_georgian_l_english.yml",
-    "location_names/location_names_kurdish_l_english.yml",
-    "location_names/location_names_lithuanian_l_english.yml",
-    "location_names/location_names_low_german_l_english.yml",
-    "location_names/location_names_norwegian_l_english.yml",
-    "location_names/location_names_polabian_l_english.yml",
-    "location_names/location_names_rhaetian_l_english.yml",
-    "location_names/location_names_ruthenian_belarusian_l_english.yml",
-    "location_names/location_names_scots_l_english.yml",
-    "location_names/location_names_serbo_croatian_l_english.yml",
-    "location_names/location_names_turkish_l_english.yml",
-    "military_l_english.yml",
-    "missions/generic_colonize_explore_l_english.yml",
-    "missions/generic_conquest_mission_events_l_english.yml",
-    "missions/generic_missions_l_english.yml",
-    "modifiers_l_english.yml",
-    "ordinals_l_english.yml",
-    "province_names_l_english.yml",
-    "region_names_l_english.yml",
-    "scripted_country_names_l_english.yml",
-    "scripted_effects_l_english.yml",
-    "settings_l_english.yml",
-    "tooltip_structs_l_english.yml",
-    "victory_cards_l_english.yml",
-    "work_of_art_l_english.yml"
+    "interfaces_l_english.yml",
+    "international_organizations_l_english.yml",
+    "laws_and_policies_l_english.yml",
+    "pause_menu_l_english.yml",
+    "settings_l_english.yml"
   ],
   "counts": {
-    "changed_file_missing": 1,
+    "changed_file_missing": 0,
     "key_missing_in_changed_files": 0,
-    "target_empty_unreviewed": 9,
-    "protected_token_unreviewed": 0,
-    "blocked_findings": 10
+    "target_empty_unreviewed": 16,
+    "protected_token_unreviewed": 693,
+    "blocked_findings": 709
   },
   "findings": [
     {
-      "section": "file_extra",
-      "file": "events/diplomacy/grand_embassy_l_english.yml",
-      "key": "",
+      "section": "target_empty_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CHARACTER_POSS_SPECIAL",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "events/DHE/flavor_tim_l_english.yml",
-      "key": "flavor_tim.1100.entry",
+      "file": "interfaces_l_english.yml",
+      "key": "CONTINUE_AS_SUFFIX",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "events/DHE/flavor_tim_l_english.yml",
-      "key": "flavor_tim.5.entry",
+      "file": "interfaces_l_english.yml",
+      "key": "MARKET_BUILDINGS_WITH_NEEDS",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "events/government/theocratic_flavor_l_english.yml",
-      "key": "theocratic_flavor.7.a",
+      "file": "interfaces_l_english.yml",
+      "key": "MARKET_GOVERNMENT_WITH_NEEDS",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "formable_countries_l_english.yml",
-      "key": "ASK_f_desc",
+      "file": "interfaces_l_english.yml",
+      "key": "MARKET_POPS_WITH_NEEDS",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "formable_countries_l_english.yml",
-      "key": "CSH_f_desc",
+      "file": "interfaces_l_english.yml",
+      "key": "NEWS_HIDED_TT",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "formable_countries_l_english.yml",
-      "key": "JAP_f_desc",
+      "file": "interfaces_l_english.yml",
+      "key": "NEWS_SHOWN_TT",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "formable_countries_l_english.yml",
-      "key": "MTM_f_desc",
+      "file": "interfaces_l_english.yml",
+      "key": "UPGRADE_RAW_MAT_CTRL",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "formable_countries_l_english.yml",
-      "key": "PGR_f_desc",
+      "file": "interfaces_l_english.yml",
+      "key": "UPGRADE_RAW_MAT_SHIFT",
       "status": "BLOCKED"
     },
     {
       "section": "target_empty_unreviewed",
-      "file": "formable_countries_l_english.yml",
-      "key": "TUR_f_desc",
+      "file": "international_organizations_l_english.yml",
+      "key": "AUTOCEPHALOUS_PATRIARCHY_SEAT_FORMAT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "target_empty_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "HIGH_KINGSHIP_REGION_FORMAT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "target_empty_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "RELIGION_FORMAT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "target_empty_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "SECT_RELIGION_FORMAT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "target_empty_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "lordship_of_ireland_rule_ascendancy_policy_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "target_empty_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "lordship_of_ireland_rule_laudabiliter_policy_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "target_empty_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "lordship_of_ireland_rule_statutes_of_kilkenny_policy_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "POLICY_REASON_TO_VOTE_FOR_PROPOSED_POLICY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "POLICY_REASON_TO_VOTE_FOR_TARGET",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "POLICY_WANTS_TO_KEEP_CURRENT_POLICY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "break_others_alliance_no_countries",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "create_conquistador_no_areas",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "favor_god_why",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "hire_advisor_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "improve_our_cultural_view_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "move_nw_good_to_new_location_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "move_nw_good_to_new_location_no_available_good",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "move_ow_good_to_new_location_no_available_good",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "no_valid_religious_war",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "actions_l_english.yml",
+      "key": "steppe_horde_to_monarchy_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "INSTITUTION_SPREAD_DIPLOMACY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "a_land_of_banks_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "accademia_cimento_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ach_assizes_of_romania_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ach_morean_silk_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "age_3_discovery_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "age_of_condottieri_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "akt_march_of_akita_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_a_maritime_realm_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_a_mediterranean_trade_power_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_chartered_merchant_companies_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_constellation_cities_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_desperta_ferro_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_fleet_ordinances_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_mossos_esquadra_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_protection_of_the_little_folk_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_stronger_united_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ara_valencian_golden_age_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "arg_the_artillery_school_of_argos_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "armories_of_smolensk_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "atlantic_trade_routes_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "austrian_court_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "bah_madrasa_of_mahmud_gawan_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "bank_of_saint_george_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "bavarian_legitimacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "beguins_and_beghards_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "bos_cultural_customs_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_canal_de_castilla_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_castilian_navy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_cronicas_reales_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_marine_infantry_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_masters_of_the_orders_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_new_world_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_pasos_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_real_academia_espanola_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_repoblaciones_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_royal_factories_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cas_the_reconquista_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cathedral_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "centralize_the_states_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cep_the_currant_trade_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cha_go_tram_huong_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cha_religious_tolerance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "city_of_scholars_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "connections_with_the_christian_world_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "consolidate_italian_holdings",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "consolidate_italian_holdings_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cork_stoppers_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "court_of_great_refugees_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cri_slavers_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cro_the_royal_council_of_croatia_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "croatian_the_cravats_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "crt_academy_of_the_stratioti_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "crush_the_barons_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cth_breadbasket_of_rome_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cth_legacy_of_hannon_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cth_merchant_legacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cth_punic_global_trade_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "cth_sufet_rule_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "custom_union_of_the_rhine_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "dal_the_soldato_dalmantine_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "dalmatian_the_accademia_degli_oziosi_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "devotio_moderna_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "distant_trade_ventures_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "dlh_reintegrate_former_provinces_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ecclesiastical_primacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "encouragement_of_philosophers_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "enlightenment_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "entrepot_connections_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "export_monopolies_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "first_fleet_of_the_med_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "florentine_citizen_militia_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "florentine_school_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "florino_d_oro_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "foreign_politics_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "fra_code_civil_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "frankokratia_the_frankish_greek_symbiosis_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "frankokratia_union_of_the_soul_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "genoese_flexibility",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "genoese_flexibility_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "genoese_maritime_diplomacy",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "genoese_maritime_diplomacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "genoese_school_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "geo_legacy_of_tamar_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "glory_of_rome_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_a_new_golden_era_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_a_strong_rule_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_adaptative_trade_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_banu_nasr_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_expand_qanahs_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_ghazawat_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_modernized_economy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_muttavia_armies_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_nasrid_art_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_razzias_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gra_skillful_envoys_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gre_greek_viticulture_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "gre_restoration_of_power_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "hispano_moresque_style_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "hum_the_ponor_storage_system_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "hussite_traditions_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ilk_persian_arts_and_architecture_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "inc_tambo_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "incense_burning_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "inquisition_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ira_nazir_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ito_gokenin_family_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "jap_ashigaru_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "jap_codified_bushido_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "jap_daiku_construction_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "jaysh_armies_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "kbo_ribat_fortifications_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "kkc_disinguished_family_in_kyushu_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "kor_hopae_system_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "krs_kurdish_quarters_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "lieutenancy_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "lowered_power_of_barons_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "marmorina_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "merchant_princes_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "mge_multicultural_empire_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "milanese_ambition",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "milanese_ambition_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "milanese_heritage_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "milanese_tradition",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "milanese_tradition_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "mor_atlas_strongholds_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "mor_marabouts_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "muslim_caravans_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_a_renaissance_realm_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_always_ready_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_an_industrious_folk_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_basque_ferocity_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_chartered_councils_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_efficient_bureaucracy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_fearless_seamen_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_memories_reconquista_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_navarrese_defense_force_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_riflemen_march_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_royal_basque_society_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_shipyards_ironworks_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_the_national_military_academy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "nav_transatlantic_whaling_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "neo_the_consulate_of_the_sea_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "noble_society_cologne_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "noble_society_franconia_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pal_bilbiotheca_palatina_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pal_heaven_of_tolerance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pap_head_of_the_church_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pap_the_word_of_the_lord_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pat_the_church_state_of_saint_andrew_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "patron_of_music",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "patron_of_music_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "perpetual_general_captain_of_the_people_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pis_maritimes_legacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "pis_the_university_of_pisa_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_battle_ourique_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_bombardeiros_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_colonial_governors_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_establishment_portuguese_navy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_estimulate_rural_areas_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_feitorias_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_ordenancas_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_pursuing_waves_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_royal_absolutism_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_the_bandeirantes_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "por_vinho_porto_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "protect_the_new_faith_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "qalat_al_mashwar_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "rag_the_collegium_ragusinum_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "rais_of_the_navy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "raj_expanded_artillery_arm_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "reform_the_grand_secretariat_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "renaissance_prince",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "renaissance_prince_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "revolutions_agressive_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "russian_resiliance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "sao_the_parnassus_mines_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "scientific_revolution_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ser_the_transcribers_of_resava_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "serbian_seobe_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "serbian_zaduzbina_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "seren_taun_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "shn_defender_against_mongols_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "sic_sicilian_enlightenment_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "sie_artists_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "sie_council_priori_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "slave_raid_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "slave_soldiers_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "slovene_the_freising_fragments_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_naval_reforms",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_naval_reforms_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_revival_of_ecclesiastical_discipline_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_school_salamanca_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_siglo_de_oro_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_spanish_enlightenment_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_viceroyalties",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "spa_viceroyalties_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "splendor_of_anatolia_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "tamazight_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "teu_prussian_bishops_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "the_adige_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "the_age_of_the_genoese_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "the_return_of_quetzalcoatl_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "the_the_lombard_guard_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "the_yak_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ths_armatole_administration_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ths_raiders_of_the_pindus_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "tra_the_vauban_transylvanian_bastion_synthesis_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "trans_saharan_trade_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "tunisian_corsairs_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "tuscan_physiocratic_reforms_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "tuscan_uffizi_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "unique_architecture_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_gothic_architecture_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_mixed_naval_tactics_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_printing_industry_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_ship_mounted_gunpowder_weapons_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_state_inquisition_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_stato_da_mar_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_venetian_painting_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_venetian_palaces",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_venetian_palaces_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_venetian_school_of_music_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_venetian_thalassocracy",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "ven_venetian_thalassocracy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "vij_adroit_diplomacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "voivode_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "west_african_caravan_stop_advance_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "xuanzang_travels_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "zta_guerillas_of_the_scrub_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "advances_l_english.yml",
+      "key": "zta_the_code_of_the_black_mountain_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "CHAR_WORKING_ON",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "byzantine_crown_jewels_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "faust_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "gatchina_palace_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "historia_polonica_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "jinno_shotoki_chronicle_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "joys_of_young_werther_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "sankore_madrasa_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "st_pauls_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "winter_palace_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "artists_l_english.yml",
+      "key": "zafarnama_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "culture_groups_l_english.yml",
+      "key": "steppe_group_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_bul_l_english.yml",
+      "key": "flavor_bul.1000.a.tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_bul_l_english.yml",
+      "key": "flavor_bul.1000.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.1.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.1.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.102.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.102.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.103.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.103.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.103.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.104.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.104.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.105.c",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.106.a",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.106.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.106.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.106.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.106.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.110.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.110.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.114.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.114.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.116.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.116.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.121.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.122.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.122.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.122.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.126.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.126.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.126.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.126.tt6",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.131.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.131.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.131.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.132.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.133.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.133.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.136.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.136.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.136.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.137.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.137.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.137.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.139.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.139.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.139.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.140.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.140.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.140.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.140.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.140.tt6",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.140.tt7",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.141.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.141.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.141.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.141.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.143.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.143.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.143.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.144.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.147.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.149.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.149.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.149.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.149.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.15.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.151.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.151.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.152.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.153.b.custom",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.155.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.155.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.155.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.157.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.160.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.160.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.165.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.165.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.165.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.167.historical_info",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.167.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.167.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.167.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.169.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.169.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.17.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.17.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.173.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.174.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.174.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.174.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.176.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.177.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.177.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.177.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.177.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.178.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.178.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.178.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.18.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.180.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.180.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.180.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.180.tt5",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.187.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.187.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.187.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.189.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.19.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.19.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.19.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.19.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.19.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.19.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.196.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.197.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.197.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.203.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.205.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.205.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.206.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.206.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.206.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.207.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.210.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.211.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.211.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.211.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.211.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.214.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.214.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.215.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.217.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.218.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.223.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.223.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.224.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.224.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.224.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.225.historical_info",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.225.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.226.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.226.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.226.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.231.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.234.historical_info",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.234.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.240.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.241.b.custom",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.242.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.243.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.246.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.249.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.249.tt4",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.39.historical_info",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.57.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.64.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.64.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.65.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.7.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.7.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.7.tt3",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.91.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.94.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.96.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.96.tt2",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.97.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.97.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.98.entry",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.98.title",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_eng_l_english.yml",
+      "key": "flavor_eng.98.tt1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.11.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.23.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.54.a",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.61.a",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.70.historical_info",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.73.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/DHE/flavor_ven_l_english.yml",
+      "key": "flavor_ven.88.historical_info",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "events/diplomacy/subject_interaction_events_l_english.yml",
+      "key": "subject_interaction_events.15.desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AGE_ENDING",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AGE_GOODS_DEMAND_CHANGES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AGE_INST_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AGE_INST_HEADER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AGE_KNOWN_GOODS_DEMAND_THRESHOLD",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AGE_UNLOCKS_THESE_REFORMS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AREA_AVERAGE_PRIMARY_CULTURE_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATED_SYSTEM_CABINET_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATED_SYSTEM_DIPLOMACY_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_ARMYBUILDER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_BUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_CABINET",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_CLOSEBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_COLONIES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_CULTUREACCEPTANCE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_DESTROYBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_DESTROYESTATEBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_DIPLOMACY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_ESTATES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_EXPLORATION",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_FINANCES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_GOVERNMENTREFORMS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_LAWS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_NAVYBUILDER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_PARLIAMENT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_PRIVATEERS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_PRODUCTIONMETHODS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_RELIGIOUSDOCTRINES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_REPLACEADMIRALS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_REPLACEGENERALS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_RESEARCH",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_RGO",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_RIVALS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_SUBSIDIZEBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "AUTOMATE_SYSTEM_TOOLTIP_TRADE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BEST_ARMY_UNIT_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_EMPLOYMENT_STEADY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_EXPENSE_BREAKDOWN_TITLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_EXPENSE_BREAKDOWN_VAL",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_HAS_NO_EMPLOYED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_IF_IN_CAPITAL",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_IF_IN_CAPITAL_COUNTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_PM_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILDING_TAX_INCOME_ESTATE_POWER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUILD_ROAD_EFFECT_HEADER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "BUREAUCRACY_ENTRENCHMENT_CHANGE_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CCI_BIG_POP",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "COIN_MINTING_INFLATION_THRESHOLD",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CONSTRUCT_BUILDING_NO_OWNER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CONTROL_IMPACT_ON_ASS_CON_PRO",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "COUNTRY_CONTROL_LOYALTY_FACTOR",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "COURT_COST_BREAKDOWN",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CREATE_NEW_SUBJECT_TT_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CREATE_TRADE_NO_ACCESS_EMBARGO",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CULTURE_USES_CULTURAL_CAPACITY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CULTURE_WOULD_USE_CULTURAL_CAPACITY_A",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CULTURE_WOULD_USE_CULTURAL_CAPACITY_T",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "CURR_STOCKPILE_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_ARMYBUILDER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_BUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_CABINET",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_CLOSEBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_COLONIES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_CULTUREACCEPTANCE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_DESTROYBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_DESTROYESTATEBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_DIPLOMACY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_ESTATES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_EXPLORATION",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_FINANCES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_GOVERNMENTREFORMS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_LAWS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_NAVYBUILDER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_PARLIAMENT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_PRIVATEERS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_PRODUCTIONMETHODS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_RELIGIOUSDOCTRINES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_REPLACEADMIRALS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_REPLACEGENERALS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_RESEARCH",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_RGO",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_RIVALS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_SUBSIDIZEBUILDINGS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DEAUTOMATE_SYSTEM_TOOLTIP_TRADE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DIPLOMACY_EXPENSE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "DIPLOMACY_INCOME",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "ECO_BASE_TRADE_PROFIT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "EFFECTS_FROM_STORAGE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "EFF_U_ON_ALL_COU_WHEN_ACTIVE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "EMBARKING_TO_DIFFERENT_SEA_ZONE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "ESTATE_MOST_LIKED_COUNTRIES_LABEL",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "ESTATE_TAXABLE_INCOME_ENTRY_ENRICHMENT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "ESTATE_TAXABLE_INCOME_ENTRY_TAX_INCOME_EFFICIENCY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "EXPENSE_STABILITY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "EXTEND_REGENCY_COST",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FOOD_INCOME",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_COUNTRY_CAPITAL_REQUIRED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_COUNTRY_HAS_LOCATIONS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_COUNTRY_LACK_LOCATIONS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_COUNTRY_NO",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_COUNTRY_NOT_AS_DISASTER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_COUNTRY_NOT_AS_REVOLT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_FULL_AREA",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_FULL_LOCATION",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_FULL_PROVINCEDEFINITION",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_FULL_REGION",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_MANY_AREAS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_MANY_PROVINCEDEFINITIONS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "FORMABLE_MANY_REGIONS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GATHER_MERCENARY_ARMY_ACTION_WHERE_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GATHER_MERCENARY_NAVY_ACTION_WHERE_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GOODS_DEMAND_ENTRY_IN_MARKET_FROM_TRADE_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GOODS_MARKET_ENTRY_SORT_BY_MARKET_PRICE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GOODS_ON_MARKET_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GOODS_WEALTH_REACH_HEADER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "GREATPOWER_SCORE_HEADER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "HIRE_MERCENARY_LEADER_SIMPLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "INCOME_MINTING",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "INTEREST_EXPENSE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "INTEREST_INCOME",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "IO_PAYMENTS_ECONOMY_ITEM_NAME",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "LANDING_TO_DIFFERENT_SEA_ZONE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "LEGEND_KEY_ANTAGONISM_RISK",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "LEGEND_KEY_PROXIMITY_BUILDING",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "LEVY_RECOVERY_ITEM_HEADER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "LOC_POP_COUNTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "LOC_POP_PROVINCE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MAPMODE_MARKET_FOOD_STOCKPILE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MAPMODE_MARKET_GOOD_PRICES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARKET_BUILDINGS_NEED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARKET_HUB_POP_NEEDS_TEXT_YELLOW",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARRIAGE_FIND_BLOCKED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARRIAGE_FIND_NOT_CLOSE_ENOUGH",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARRIAGE_FIND_NOT_IN_COUNTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARRIAGE_FIND_SELECT_CHARACTER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MARRIAGE_FIND_SELECT_COUNTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MAX_TOWARDS_DUE_TO_INERTIA",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MERCENARY_EXPENSE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MERCENARY_INCOME",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MERCHANT_CAPACITY_TT_ALERT_YELLOW",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MERCHANT_ENTRY_SORT_BY_EMBARGO",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MILITARY_OBJECTIVE_TYPE_DESC_patrol_the_seas",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MODIFIER_SCALE_REASON",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MODS_GUI_CONFIRM_CONTINUE_PLAYSET_ISSUES_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MOVE_CAPITAL_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MOVE_CAPITAL_NOT_ALLOWED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MOVE_CAPITAL_TO_LOCATION_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MOVE_CAPITAL_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "MOVING_GOODS_AMOUNT_SIMPLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "NO_COMBINED_ARMS_BONUS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "NO_POSSIBLE_HOLY_SITE_TYPE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "NO_PROXIMITY_TT_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "OPEN_TRADES_SUBTAB",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PM_OUTPUT_LEVEL",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POLITICAL_POWER_MODIFIER_LOCATION",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_ASSIMILATING",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_CURRENT_LITERACY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_DEBUG_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_DEMAND_FROM_COUNTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_LEVY_CALC_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_IN",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_IN_NO_TYPE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_IN_TYPE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_IN_WT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_OUT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_OUT_NO_TYPE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_OUT_TYPE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "POP_MIGRATING_OUT_WT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PRICE_RANGE_IN_AGE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PRICE_TOOLTIP_DEMAND_BREAKDOWN",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PRICE_TOOLTIP_SUPPLY_BREAKDOWN",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PRIVATEER_EXPENSE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PROVINCE_FOOD_TT_RED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PROXIMITY_CAPITAL_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "PROXIMITY_LIST_TITLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "RAW_MATERIAL_LOCATION_TABLE_MAX_LEVEL_POP_DISPLAY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "RECRUIT_ARMY_MAN_SIMPLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "RECRUIT_NAVY_SAILORS_SIMPLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "ROAD_DISTANCE_IMP",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SELECT_COMMANDER_ARMY_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SELECT_COMMANDER_NAVY_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SUBNUNIT_MAINTENANCE_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SUBSIDIZE_EXPENSE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SUBTAB_MARKETS_TT_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SUBTAB_TRADING_TT_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "SUBUNIT_REINFORCE_AND_REPAIR_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TAX_BASE_ENTRY_B",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TAX_BASE_SOURCES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TECH_TREE_STATUS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TOWN_RIGHTS_KEPT_AT_CONQUEST",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TOWN_RIGHTS_LOST_AT_CONQUEST",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TOWN_RIGHTS_TT_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_EXPENSE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_INCOME",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_INEFFICIENT_TT_TEXT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_MAINTENANCE_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_PATH_EMBARGOED",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_PROFIT_GROUPED_BY_GOOD_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRADE_TT_SOUND_TOLL",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "TRANSPORT_CAPACITY_SIMPLE",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "UNIT_MAINTENANCE_ENTRY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "interfaces_l_english.yml",
+      "key": "UNIT_SELL_PRICE_TT",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "INTERNATIONAL_ORGANIZATION_ACTIVE_PARLIAMENT_SUPPORT_POWER",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "INTERNATIONAL_ORGANIZATION_POWER_STRUGGLE_1",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "INTERNATIONAL_ORGANIZATION_TT_GIVES_FOOD_ACCESS",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "IO_LEADER_CHANGE_METHOD_SCORE_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "OVER_HALF_OF_VOTES",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "RELIGIOUS_ZEAL_DISPLAY",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "TATAR_YOKE_TAX_COLLECTOR_DESC",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "high_kingship_leader_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "imperial_contribution_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "union_annexation_rule_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "international_organizations_l_english.yml",
+      "key": "will_ask_members_to_submit_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "all_cultures_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "arti_maggiori_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "cabinet_noir_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "calpixque_system_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "canton_system_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "controversial_policy_opinion_impact_all_members",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "controversial_policy_opinion_impact_electors",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "controversial_policy_opinion_impact_free_cities",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "curtail_burghers_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "dynastic_holdings_conslidated_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "dynastic_rule_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "guru_panth_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "heir_religion_law_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "law_of_the_pious_emperor_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "merindad_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "mild_prince_friendly_policy_opinion_impact_all_members",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "mild_prince_friendly_policy_opinion_impact_electors",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "mild_prince_friendly_policy_opinion_impact_free_cities",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "namestnik_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "nichiren_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "no_landfriede_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "novo_brdo_mining_law_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "opposed_policy_opinion_impact_all_members",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "opposed_policy_opinion_impact_electors",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "opposed_policy_opinion_impact_free_cities",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "order_of_saint_george_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "order_of_the_black_eagle_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "order_of_the_white_eagle_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "palaeologan_hereditary_transition_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "papal_control_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "poligar_system_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "prince_friendly_policy_opinion_impact_all_members",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "prince_friendly_policy_opinion_impact_electors",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "prince_friendly_policy_opinion_impact_free_cities",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "prince_very_friendly_policy_opinion_impact_all_members",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "prince_very_friendly_policy_opinion_impact_free_cities",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "rebellious_policy_opinion_impact_all_members",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "rebellious_policy_opinion_impact_electors",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "rebellious_policy_opinion_impact_free_cities",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "sc_unification_movement_event_happened_tt",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "strengthen_peasants_rights_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "the_papacy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "two_treatises_of_government_policy_desc",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "very_prince_friendly_policy_opinion_impact_electors",
+      "status": "BLOCKED"
+    },
+    {
+      "section": "protected_token_unreviewed",
+      "file": "laws_and_policies_l_english.yml",
+      "key": "zabt_system_policy_desc",
       "status": "BLOCKED"
     }
   ]

@@ -1,9 +1,121 @@
 {
   "report_schema": "EU5VH-GIT-SNAPSHOT-AUDIT-001",
-  "report_commit_sha": "4902648fd4a31a7a3145ccc9a681570a48870e3b",
-  "target_commit_sha": "4902648fd4a31a7a3145ccc9a681570a48870e3b",
-  "target_worktree_dirty": false,
-  "target_worktree_status": [],
+  "report_commit_sha": "6d3c89da57b0a1f718e7c0f3cd10a52b6685730c",
+  "target_commit_sha": "6d3c89da57b0a1f718e7c0f3cd10a52b6685730c",
+  "target_worktree_dirty": true,
+  "target_worktree_status": [
+    "M .vscode/settings.json",
+    " M \"Europa Universalis V Viet hoa/actions_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/advances_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/artists_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/culture_groups_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/events/DHE/flavor_bul_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/events/DHE/flavor_eng_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/events/DHE/flavor_tim_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/events/DHE/flavor_ven_l_english.yml\"",
+    " D \"Europa Universalis V Viet hoa/events/diplomacy/grand_embassy_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/events/diplomacy/subject_interaction_events_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/events/government/theocratic_flavor_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/interfaces_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/international_organizations_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/laws_and_policies_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/pause_menu_l_english.yml\"",
+    " M \"Europa Universalis V Viet hoa/settings_l_english.yml\"",
+    " M git-snapshot-audit.csv",
+    " M git-snapshot-audit.json",
+    " M missing-key-batches.csv",
+    " M missing-key-file-summary.csv",
+    " M missing-key-queue-summary.json",
+    " M missing-key-queue.csv",
+    " M tests/build_missing_key_queue.py",
+    " M tests/test_missing_key_queue.py",
+    " M translation-delivery-scope.csv",
+    " M translation-qa-status.csv",
+    " M translation-qa-status.json",
+    "?? documentation/localization/BATCH_11_REPORT.md",
+    "?? documentation/localization/BATCH_12_REPORT.md",
+    "?? documentation/localization/BATCH_13_REPORT.md",
+    "?? documentation/localization/BATCH_14_REPORT.md",
+    "?? documentation/localization/BATCH_15_REPORT.md",
+    "?? documentation/localization/BATCH_16_REPORT.md",
+    "?? documentation/localization/BATCH_17_REPORT.md",
+    "?? documentation/localization/BATCH_18_REPORT.md",
+    "?? documentation/localization/BATCH_19_REPORT.md",
+    "?? documentation/localization/BATCH_20_REPORT.md",
+    "?? documentation/localization/BATCH_21_REPORT.md",
+    "?? documentation/localization/BATCH_22_REPORT.md",
+    "?? documentation/localization/BATCH_23_REPORT.md",
+    "?? documentation/localization/BATCH_24_REPORT.md",
+    "?? documentation/localization/BATCH_25_REPORT.md",
+    "?? documentation/localization/BATCH_26_REPORT.md",
+    "?? documentation/localization/BATCH_27_REPORT.md",
+    "?? documentation/localization/BATCH_28_REPORT.md",
+    "?? documentation/localization/BATCH_29_REPORT.md",
+    "?? documentation/localization/BATCH_30_REPORT.md",
+    "?? documentation/localization/BATCH_31_REPORT.md",
+    "?? documentation/localization/BATCH_32_REPORT.md",
+    "?? documentation/localization/BATCH_33_REPORT.md",
+    "?? documentation/localization/BATCH_34_REPORT.md",
+    "?? documentation/localization/BATCH_35_REPORT.md",
+    "?? documentation/localization/BATCH_36_REPORT.md",
+    "?? documentation/localization/BATCH_37_REPORT.md",
+    "?? documentation/localization/BATCH_38_REPORT.md",
+    "?? documentation/localization/BATCH_39_REPORT.md",
+    "?? documentation/localization/BATCH_40_REPORT.md",
+    "?? documentation/localization/BATCH_41_REPORT.md",
+    "?? documentation/localization/BATCH_42_REPORT.md",
+    "?? documentation/localization/BATCH_43_REPORT.md",
+    "?? documentation/localization/BATCH_44_REPORT.md",
+    "?? documentation/localization/BATCH_45_REPORT.md",
+    "?? documentation/localization/BATCH_46_REPORT.md",
+    "?? documentation/localization/BATCH_47_REPORT.md",
+    "?? documentation/localization/BATCH_48_REPORT.md",
+    "?? documentation/localization/BATCH_49_REPORT.md",
+    "?? documentation/localization/BATCH_50_REPORT.md",
+    "?? documentation/localization/BATCH_51_REPORT.md",
+    "?? documentation/localization/BATCH_52_REPORT.md",
+    "?? documentation/localization/BATCH_53_REPORT.md",
+    "?? documentation/localization/BATCH_54_REPORT.md",
+    "?? documentation/localization/BATCH_55_REPORT.md",
+    "?? documentation/localization/BATCH_56_REPORT.md",
+    "?? documentation/localization/BATCH_57_REPORT.md",
+    "?? documentation/localization/BATCH_58_REPORT.md",
+    "?? documentation/localization/BATCH_59_REPORT.md",
+    "?? documentation/localization/BATCH_60_REPORT.md",
+    "?? documentation/localization/BATCH_61_REPORT.md",
+    "?? documentation/localization/BATCH_62_REPORT.md",
+    "?? documentation/localization/BATCH_63_REPORT.md",
+    "?? documentation/localization/BATCH_64_REPORT.md",
+    "?? documentation/localization/BATCH_65_REPORT.md",
+    "?? documentation/localization/BATCH_66_REPORT.md",
+    "?? documentation/localization/BATCH_67_REPORT.md",
+    "?? documentation/localization/BATCH_68_REPORT.md",
+    "?? documentation/localization/BATCH_69_REPORT.md",
+    "?? documentation/localization/BATCH_70_REPORT.md",
+    "?? documentation/localization/BATCH_71_REPORT.md",
+    "?? documentation/localization/BATCH_72_REPORT.md",
+    "?? documentation/localization/BATCH_73_REPORT.md",
+    "?? documentation/localization/BATCH_74_REPORT.md",
+    "?? documentation/localization/BATCH_75_REPORT.md",
+    "?? documentation/localization/BATCH_76_REPORT.md",
+    "?? documentation/localization/BATCH_77_REPORT.md",
+    "?? documentation/localization/BATCH_78_REPORT.md",
+    "?? documentation/localization/BATCH_79_REPORT.md",
+    "?? documentation/localization/BATCH_80_REPORT.md",
+    "?? documentation/localization/BATCH_81_REPORT.md",
+    "?? documentation/localization/BATCH_82_REPORT.md",
+    "?? documentation/localization/BATCH_83_REPORT.md",
+    "?? documentation/localization/BATCH_84_REPORT.md",
+    "?? documentation/localization/BATCH_85_REPORT.md",
+    "?? documentation/localization/BATCH_86_REPORT.md",
+    "?? documentation/localization/BATCH_87_REPORT.md",
+    "?? documentation/localization/EMPTY_VALUE_DISPOSITION.md",
+    "?? documentation/localization/RELEASE_SCOPE_DECISION.md",
+    "?? documentation/localization/SURPLUS_KEY_DISPOSITION.md",
+    "?? documentation/localization/surplus-key-disposition.csv",
+    "?? documentation/localization/translation-empty-triage-6d3c89d.csv",
+    "?? tests/__pycache__/"
+  ],
   "manifest_path": "documentation/technical-integrity/EU5_V1.4.10_SOURCE_MANIFEST.json",
   "manifest_sha256": "e1c9061ea07c4229eb64510a550c56f237896b23066933c9ad9312e033710603",
   "source_commit_sha": "f00d85d3c54c3f138d0034020319c7b53dc58815",
@@ -11,45 +123,19 @@
   "source_commit_tree_matches_manifest": true,
   "counts": {
     "source_files": 584,
-    "target_files": 585,
+    "target_files": 584,
     "file_missing": 0,
-    "file_extra": 1,
+    "file_extra": 0,
     "key_missing": 0,
     "key_extra": 0,
-    "target_empty_values": 1362,
+    "target_empty_values": 1346,
     "protected_token_mismatches": 3424
   },
   "file_missing": [],
-  "file_extra": [
-    "events/diplomacy/grand_embassy_l_english.yml"
-  ],
+  "file_extra": [],
   "key_missing": [],
   "key_extra": [],
   "target_empty_values": [
-    {
-      "file": "advances_l_english.yml",
-      "key": "preobrazhensky_semyonovsky_imperial_guard_desc",
-      "target_line": 7871,
-      "source_value": "The 'Toy Army' is organized into elite companies, forming the Imperial Guard which protects the interests of the monarchy. They are frequently involved in court ceremonies, parades, and other significant events, showcasing their importance beyond their military duties."
-    },
-    {
-      "file": "advances_l_english.yml",
-      "key": "tkd_fuurinkazan_desc",
-      "target_line": 7279,
-      "source_value": "'Swift like the wind, gentle like the forest, aggressive like fire, immovable like a mountain.' The words of the great war master Sun Tzu shall be permanently etched into our family's history, and shall serve as our motto."
-    },
-    {
-      "file": "advances_l_english.yml",
-      "key": "wojsko_komputoe_desc",
-      "target_line": 5607,
-      "source_value": "The 'Compute Army' was based around an annual budget calculated and approved by the Sejm. The idea behind this was to provide the Commonwealth with a stable standing army for defense."
-    },
-    {
-      "file": "artists_l_english.yml",
-      "key": "abduction_from_the_seraglio_desc",
-      "target_line": 1282,
-      "source_value": "The Abduction from the Seraglio, an opera about two men of different social classes trying to rescue their beloved from captivity in a Turkish harem."
-    },
     {
       "file": "character_names_l_english.yml",
       "key": "CHARACTER_NAME_DEFAULT_CONJOINER",
@@ -115,12 +201,6 @@
       "key": "TAB",
       "target_line": 152,
       "source_value": "    "
-    },
-    {
-      "file": "culture_groups_l_english.yml",
-      "key": "indian_group_desc",
-      "target_line": 52,
-      "source_value": "'Indian' is an umbrella term referring to the vast and diverse cultures that reside on the subcontinent of India. Although each culture is unique and languages are plentiful, the shared geography and distinct separation through natural borders in every direction creates a shared history for these cultures."
     },
     {
       "file": "customizable_localization_l_english.yml",
@@ -309,42 +389,6 @@
       "source_value": ""
     },
     {
-      "file": "events/DHE/flavor_bul_l_english.yml",
-      "key": "flavor_bul.4.historical_info",
-      "target_line": 32,
-      "source_value": "'The Gospels of Tsar Ivan Alexander' is likely the most important surviving work from the Second Bulgarian Empire, and is one of the finest works produced during the so-called 'Second Golden Age'. The manuscript contains the full text of the Gospels, accompanied by 366 richly detailed miniatures."
-    },
-    {
-      "file": "events/DHE/flavor_eng_l_english.yml",
-      "key": "flavor_eng.193.historical_info",
-      "target_line": 1644,
-      "source_value": "The 'Philosophiæ Naturalis Principia Mathematica', commonly known as the Principia, is considered Isaac Newton's greatest work. It was originally published in Latin and is one of the most influential scientific books ever written."
-    },
-    {
-      "file": "events/DHE/flavor_eng_l_english.yml",
-      "key": "flavor_eng.31.a",
-      "target_line": 271,
-      "source_value": "An ear for an ear..."
-    },
-    {
-      "file": "events/DHE/flavor_tim_l_english.yml",
-      "key": "flavor_tim.1100.entry",
-      "target_line": 188,
-      "source_value": "Rise of Fazlallah"
-    },
-    {
-      "file": "events/DHE/flavor_tim_l_english.yml",
-      "key": "flavor_tim.5.entry",
-      "target_line": 31,
-      "source_value": "Embassy to China"
-    },
-    {
-      "file": "events/DHE/flavor_ven_l_english.yml",
-      "key": "flavor_ven.35.desc",
-      "target_line": 226,
-      "source_value": "The 'Relazioni' are the reports our ambassadors send to the government, detailing the political, financial, and social state of the countries they serve in. These documents are essential for both our own diplomatic efforts and for maintaining the competitive advantage of our merchants abroad, but it is an increasingly common practice for copies of relazioni to be published and made available to anybody willing to pay a high price for them. This is a threat to our own diplomacy and security. We must crack down on these publications, and establish a common, secure system for the writing and dissemination of relazioni."
-    },
-    {
       "file": "events/culture/maghrebi_cultural_change_events_l_english.yml",
       "key": "maghrebi_cultural_change_events.1000.a",
       "target_line": 4,
@@ -397,18 +441,6 @@
       "key": "maghrebi_cultural_change_events.1002.title",
       "target_line": 10,
       "source_value": ""
-    },
-    {
-      "file": "events/diplomacy/subject_interaction_events_l_english.yml",
-      "key": "subject_interaction_events.24.desc",
-      "target_line": 94,
-      "source_value": "'Many small streams creates a large flood' - a proverb that unfortunately proved true in our protectorate. Small events, barely noticeable to us but great slights to those who witnessed or were exposed to them, together with older complains and bitter memories from when the country became our protectorate became the final straw. The deplorable, no, cruel behavior of the officers we sent, has led to a rift and a bad relationship between us and the protectorate."
-    },
-    {
-      "file": "events/government/theocratic_flavor_l_english.yml",
-      "key": "theocratic_flavor.7.a",
-      "target_line": 31,
-      "source_value": "A tooth for a tooth."
     },
     {
       "file": "formable_countries_l_english.yml",
@@ -556,12 +588,6 @@
     },
     {
       "file": "interfaces_l_english.yml",
-      "key": "MARITIME_SUBTAB_PRIVATEERS_TT_FLAVOR_TEXT",
-      "target_line": 2018,
-      "source_value": "'There go the ships, and that Leviathan, whom Thou hast made to play therein.'"
-    },
-    {
-      "file": "interfaces_l_english.yml",
       "key": "MARKET_BUILDINGS_WITH_NEEDS",
       "target_line": 647,
       "source_value": ""
@@ -627,12 +653,6 @@
       "source_value": ""
     },
     {
-      "file": "international_organizations_l_english.yml",
-      "key": "SUBTAB_IO_OVERVIEW_TT_FLAVOR_TEXT",
-      "target_line": 247,
-      "source_value": "'In unity, there is strength.'"
-    },
-    {
       "file": "laws_and_policies_l_english.yml",
       "key": "lordship_of_ireland_rule_ascendancy_policy_tt",
       "target_line": 2257,
@@ -649,12 +669,6 @@
       "key": "lordship_of_ireland_rule_statutes_of_kilkenny_policy_tt",
       "target_line": 2254,
       "source_value": ""
-    },
-    {
-      "file": "laws_and_policies_l_english.yml",
-      "key": "valide_sultan_court_policy_desc",
-      "target_line": 52,
-      "source_value": "'Paradise lies at the feet of your mother', and as such, the queen mother should hold the highest position at court, have the right to oversee council meetings, and through her wisdom and benevolence, play an important role in most affairs of the state."
     },
     {
       "file": "map_markers_l_english.yml",

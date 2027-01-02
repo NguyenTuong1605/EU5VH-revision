@@ -178,7 +178,6 @@ protected_token_mismatch,advances_l_english.yml,por_pursuing_waves_desc,3740,for
 protected_token_mismatch,advances_l_english.yml,por_royal_absolutism_desc,3761,format
 protected_token_mismatch,advances_l_english.yml,por_the_bandeirantes_desc,3721,format
 protected_token_mismatch,advances_l_english.yml,por_vinho_porto_desc,3725,placeholder;format
-empty_target,advances_l_english.yml,preobrazhensky_semyonovsky_imperial_guard_desc,7871,target_value_empty
 protected_token_mismatch,advances_l_english.yml,protect_the_new_faith_desc,2441,placeholder
 protected_token_mismatch,advances_l_english.yml,qalat_al_mashwar_advance_desc,4605,placeholder;format
 protected_token_mismatch,advances_l_english.yml,rag_the_collegium_ragusinum_desc,2806,format
@@ -220,7 +219,6 @@ protected_token_mismatch,advances_l_english.yml,the_the_lombard_guard_advance_de
 protected_token_mismatch,advances_l_english.yml,the_yak_desc,8258,placeholder
 protected_token_mismatch,advances_l_english.yml,ths_armatole_administration_advance_desc,3063,format
 protected_token_mismatch,advances_l_english.yml,ths_raiders_of_the_pindus_advance_desc,3052,format
-empty_target,advances_l_english.yml,tkd_fuurinkazan_desc,7279,target_value_empty
 protected_token_mismatch,advances_l_english.yml,tra_the_vauban_transylvanian_bastion_synthesis_desc,3293,format
 protected_token_mismatch,advances_l_english.yml,trans_saharan_trade_desc,5025,placeholder;format
 protected_token_mismatch,advances_l_english.yml,tunisian_corsairs_desc,4947,placeholder;format
@@ -242,7 +240,6 @@ protected_token_mismatch,advances_l_english.yml,ven_venetian_thalassocracy_desc,
 protected_token_mismatch,advances_l_english.yml,vij_adroit_diplomacy_desc,6319,placeholder
 protected_token_mismatch,advances_l_english.yml,voivode_advance_desc,5706,format
 protected_token_mismatch,advances_l_english.yml,west_african_caravan_stop_advance_desc,5271,placeholder
-empty_target,advances_l_english.yml,wojsko_komputoe_desc,5607,target_value_empty
 protected_token_mismatch,advances_l_english.yml,xuanzang_travels_desc,1959,placeholder;format
 protected_token_mismatch,advances_l_english.yml,zta_guerillas_of_the_scrub_desc,3144,format
 protected_token_mismatch,advances_l_english.yml,zta_the_code_of_the_black_mountain_desc,3155,format
@@ -266,7 +263,6 @@ protected_token_mismatch,alerts_l_english.yml,ALERT_THEY_CAN_WHITE_PEACE_STALLED
 protected_token_mismatch,alerts_l_english.yml,ALERT_WE_CAN_WHITE_PEACE_STALLED,83,scope
 protected_token_mismatch,alerts_l_english.yml,WAR_ENTRY_ALERT,90,placeholder;newline
 protected_token_mismatch,artists_l_english.yml,CHAR_WORKING_ON,198,scope
-empty_target,artists_l_english.yml,abduction_from_the_seraglio_desc,1282,target_value_empty
 protected_token_mismatch,artists_l_english.yml,byzantine_crown_jewels_desc,608,scope
 protected_token_mismatch,artists_l_english.yml,faust_desc,785,placeholder
 protected_token_mismatch,artists_l_english.yml,gatchina_palace_desc,805,placeholder
@@ -393,7 +389,6 @@ protected_token_mismatch,country_interactions_l_english.yml,subject_embargo_sele
 protected_token_mismatch,country_names_l_english.yml,DUMMY,2,scope
 protected_token_mismatch,country_names_l_english.yml,DUMMY_ADJ,3,scope
 protected_token_mismatch,credits_l_english.yml,STUDIO_DECCAN_MUSIC,213,format
-empty_target,culture_groups_l_english.yml,indian_group_desc,52,target_value_empty
 protected_token_mismatch,culture_groups_l_english.yml,steppe_group_desc,381,placeholder
 empty_target,customizable_localization_l_english.yml,empty_text,2,target_value_empty
 protected_token_mismatch,decisions/flavor_decisions_various_l_english.yml,has_unlocked_novo_brdo_tt,7,scope
@@ -1102,7 +1097,6 @@ protected_token_mismatch,events/DHE/flavor_brapru_l_english.yml,flavor_brapru_te
 protected_token_mismatch,events/DHE/flavor_brapru_l_english.yml,flavor_brapru_teu.4.desc,410,scope
 protected_token_mismatch,events/DHE/flavor_bul_l_english.yml,flavor_bul.1000.a.tt,73,scope
 protected_token_mismatch,events/DHE/flavor_bul_l_english.yml,flavor_bul.1000.title,69,scope
-empty_target,events/DHE/flavor_bul_l_english.yml,flavor_bul.4.historical_info,32,target_value_empty
 protected_token_mismatch,events/DHE/flavor_cas_l_english.yml,flavor_cas.1000.a,1061,scope
 protected_token_mismatch,events/DHE/flavor_cas_l_english.yml,flavor_cas.13.title,88,scope
 protected_token_mismatch,events/DHE/flavor_cas_l_english.yml,flavor_cas.134.historical_info,935,format
@@ -1245,7 +1239,6 @@ protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.19.tt1,1
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.19.tt2,169,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.19.tt3,171,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.19.tt4,173,scope
-empty_target,events/DHE/flavor_eng_l_english.yml,flavor_eng.193.historical_info,1644,target_value_empty
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.196.tt2,1661,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.197.tt1,1669,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.197.tt3,1672,scope
@@ -1286,7 +1279,6 @@ protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.243.tt1,
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.246.tt1,2114,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.249.tt1,2138,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.249.tt4,2144,scope
-empty_target,events/DHE/flavor_eng_l_english.yml,flavor_eng.31.a,271,target_value_empty
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.39.historical_info,329,format
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.57.tt2,456,scope
 protected_token_mismatch,events/DHE/flavor_eng_l_english.yml,flavor_eng.64.tt1,488,scope
@@ -1598,8 +1590,6 @@ protected_token_mismatch,events/DHE/flavor_swe_nov_l_english.yml,can_choose_theo
 protected_token_mismatch,events/DHE/flavor_swe_nov_l_english.yml,flavor_swe_nov.2.entry,6,placeholder
 protected_token_mismatch,events/DHE/flavor_teu_l_english.yml,flavor_swe_teu.1.historical_info,201,format
 protected_token_mismatch,events/DHE/flavor_teu_l_english.yml,flavor_teu.6.title,41,scope
-empty_target,events/DHE/flavor_tim_l_english.yml,flavor_tim.1100.entry,188,target_value_empty
-empty_target,events/DHE/flavor_tim_l_english.yml,flavor_tim.5.entry,31,target_value_empty
 protected_token_mismatch,events/DHE/flavor_tur_l_english.yml,flavor_tur.102.desc,777,scope
 protected_token_mismatch,events/DHE/flavor_tur_l_english.yml,flavor_tur.150.c,1175,scope
 protected_token_mismatch,events/DHE/flavor_tur_l_english.yml,flavor_tur.151.a,1184,scope
@@ -1623,7 +1613,6 @@ protected_token_mismatch,events/DHE/flavor_tur_l_english.yml,tur_all_of_thessaly
 protected_token_mismatch,events/DHE/flavor_tur_l_english.yml,tur_all_of_vidin_will_join_revolt,1595,scope
 protected_token_mismatch,events/DHE/flavor_ven_l_english.yml,flavor_ven.11.desc,70,scope
 protected_token_mismatch,events/DHE/flavor_ven_l_english.yml,flavor_ven.23.desc,147,scope
-empty_target,events/DHE/flavor_ven_l_english.yml,flavor_ven.35.desc,226,target_value_empty
 protected_token_mismatch,events/DHE/flavor_ven_l_english.yml,flavor_ven.54.a,334,scope
 protected_token_mismatch,events/DHE/flavor_ven_l_english.yml,flavor_ven.61.a,376,scope
 protected_token_mismatch,events/DHE/flavor_ven_l_english.yml,flavor_ven.70.historical_info,440,format
@@ -1664,7 +1653,6 @@ empty_target,events/culture/maghrebi_cultural_change_events_l_english.yml,maghre
 empty_target,events/culture/maghrebi_cultural_change_events_l_english.yml,maghrebi_cultural_change_events.1002.desc,11,target_value_empty
 empty_target,events/culture/maghrebi_cultural_change_events_l_english.yml,maghrebi_cultural_change_events.1002.title,10,target_value_empty
 protected_token_mismatch,events/diplomacy/subject_interaction_events_l_english.yml,subject_interaction_events.15.desc,58,newline
-empty_target,events/diplomacy/subject_interaction_events_l_english.yml,subject_interaction_events.24.desc,94,target_value_empty
 protected_token_mismatch,events/disasters/decline_of_empire_l_english.yml,purging_entrenched_cabinet_member_tt,51,scope
 protected_token_mismatch,events/disasters/decline_of_empire_l_english.yml,removal_of_head_of_cabinet_takes_stab_tt,43,scope
 protected_token_mismatch,events/disasters/french_wars_of_religion_l_english.yml,french_wars_religion.13.desc,79,scope
@@ -1685,7 +1673,6 @@ protected_token_mismatch,events/government/devotion_events_l_english.yml,devotio
 protected_token_mismatch,events/government/devotion_events_l_english.yml,devotion_events.24.desc,85,scope
 protected_token_mismatch,events/government/devotion_events_l_english.yml,devotion_events.7.desc,27,scope
 protected_token_mismatch,events/government/succession_l_english.yml,succession.2.desc,22,scope
-empty_target,events/government/theocratic_flavor_l_english.yml,theocratic_flavor.7.a,31,target_value_empty
 protected_token_mismatch,events/government/town_rights_events_l_english.yml,every_location_in_province_dev_and_prosperity_tt,8,scope
 protected_token_mismatch,events/government/town_rights_events_l_english.yml,town_rights_events.17.a,122,scope
 protected_token_mismatch,events/government/town_rights_events_l_english.yml,town_rights_events.22.desc,151,scope
@@ -2022,7 +2009,6 @@ protected_token_mismatch,interfaces_l_english.yml,LOC_POP_COUNTRY,5039,scope
 protected_token_mismatch,interfaces_l_english.yml,LOC_POP_PROVINCE,5038,scope
 protected_token_mismatch,interfaces_l_english.yml,MAPMODE_MARKET_FOOD_STOCKPILE,7102,scope
 protected_token_mismatch,interfaces_l_english.yml,MAPMODE_MARKET_GOOD_PRICES,7248,scope
-empty_target,interfaces_l_english.yml,MARITIME_SUBTAB_PRIVATEERS_TT_FLAVOR_TEXT,2018,target_value_empty
 protected_token_mismatch,interfaces_l_english.yml,MARKET_BUILDINGS_NEED,649,scope;placeholder;format
 empty_target,interfaces_l_english.yml,MARKET_BUILDINGS_WITH_NEEDS,647,target_value_empty
 empty_target,interfaces_l_english.yml,MARKET_GOVERNMENT_WITH_NEEDS,700,target_value_empty
@@ -2113,7 +2099,6 @@ protected_token_mismatch,international_organizations_l_english.yml,OVER_HALF_OF_
 empty_target,international_organizations_l_english.yml,RELIGION_FORMAT,861,target_value_empty
 protected_token_mismatch,international_organizations_l_english.yml,RELIGIOUS_ZEAL_DISPLAY,712,placeholder
 empty_target,international_organizations_l_english.yml,SECT_RELIGION_FORMAT,867,target_value_empty
-empty_target,international_organizations_l_english.yml,SUBTAB_IO_OVERVIEW_TT_FLAVOR_TEXT,247,target_value_empty
 protected_token_mismatch,international_organizations_l_english.yml,TATAR_YOKE_TAX_COLLECTOR_DESC,1050,scope
 protected_token_mismatch,international_organizations_l_english.yml,high_kingship_leader_desc,771,scope;newline
 protected_token_mismatch,international_organizations_l_english.yml,imperial_contribution_desc,564,scope
@@ -2165,7 +2150,6 @@ protected_token_mismatch,laws_and_policies_l_english.yml,sc_unification_movement
 protected_token_mismatch,laws_and_policies_l_english.yml,strengthen_peasants_rights_policy_desc,427,scope
 protected_token_mismatch,laws_and_policies_l_english.yml,the_papacy_desc,145,scope
 protected_token_mismatch,laws_and_policies_l_english.yml,two_treatises_of_government_policy_desc,754,newline
-empty_target,laws_and_policies_l_english.yml,valide_sultan_court_policy_desc,52,target_value_empty
 protected_token_mismatch,laws_and_policies_l_english.yml,very_prince_friendly_policy_opinion_impact_electors,1130,newline
 protected_token_mismatch,laws_and_policies_l_english.yml,zabt_system_policy_desc,974,format;newline
 protected_token_mismatch,lists_l_english.yml,COUNTRY_SORT_BY_GP_RANK,76,scope

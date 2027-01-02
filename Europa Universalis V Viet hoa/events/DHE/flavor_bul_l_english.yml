@@ -29,7 +29,7 @@
  flavor_bul.4.entry: "$flavor_bul.4.title$"
  flavor_bul.4.desc: "Quyết định của chúng tôi [ROOT.GetCountry.GetGovernment.GetRulerTitle] nhằm hỗ trợ sự phục hưng văn hóa của [ROOT.GetCountry.GetName] đã bắt đầu mang lại kết quả. Một cuốn sách Phúc Âm được minh họa, dành tặng cho [bul_ivan.GetName], đã được tạo ra ở [ShowLocationName('tarnovo')] bởi một tu sĩ tên là [target_artist.GetShortName] theo ủy nhiệm trực tiếp của [ROOT.GetCountry.GetGovernment.GetAdjective]. Đó là bằng chứng rõ ràng rằng bất chấp mọi thứ, chúng ta vẫn có thể tạo ra nghệ thuật xứng đáng được so sánh với chính [ShowLocationName('constantinople')]."
  flavor_bul.4.a: "Tuyệt vời!" 
- flavor_bul.4.historical_info: ""Kinh Phúc Âm của Sa hoàng Ivan Alexander" có lẽ là tác phẩm quan trọng nhất còn sót lại từ Đế chế Bulgaria thứ hai, và là một trong những tác phẩm xuất sắc nhất được sản xuất trong cái gọi là "Thời kỳ hoàng kim thứ hai". Bản thảo này chứa toàn bộ văn bản của các sách Phúc Âm, kèm theo 366 bức tranh minh họa chi tiết phong phú."
+ flavor_bul.4.historical_info: "Kinh Phúc Âm của Sa hoàng Ivan Alexander có lẽ là tác phẩm quan trọng nhất còn sót lại từ Đế quốc Bulgaria thứ hai, đồng thời là một trong những kiệt tác của cái gọi là Thời kỳ Hoàng kim thứ hai. Bản thảo chứa trọn vẹn các sách Phúc Âm, kèm theo 366 bức tiểu họa được thực hiện vô cùng công phu."
  
  flavor_bul.5.title: "Các cuộc chiến [ROOT.GetCountry.GetAdjectiveWithNoTooltip]-[GetCountry('TUR').GetAdjectiveWithNoTooltip]"
  flavor_bul.5.entry: "Chiến tranh Bulgaria-Ottoman"
