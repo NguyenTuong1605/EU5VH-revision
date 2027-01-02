@@ -232,7 +232,7 @@
  artist_events.44.b: "Hãy nắm bắt cơ hội và áp đặt văn hóa của chúng ta lên họ!"
  artist_events.44.a.tt: "Every [pop|e] supporting the [target_rebel.GetName] will gain [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
  pacify_rebel_pops_surrender_tt: "The [rebellion|e] is brought to an end and its supporters lay down their arms"
- every_supporter_pop_gains_20_satisfaction_tt: "Mỗi [pop|e] ủng hộ [target_rebel.GetName] [rebellion|e] sẽ nhận được [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
+ every_supporter_pop_gains_20_satisfaction_tt: "Mọi [pop|e] ủng hộ [rebellion|e] của [ROOT.GetRebel.GetName] sẽ nhận [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e]"
 
  artist_events.45.title: "Một sự trùng hợp pháp lý dễ chịu"
  artist_events.45.desc: "Có vẻ như [target_character.GetName] gần đây đã đại diện cho các thành viên nổi bật của [target_estate.GetName] tại tòa án, mang lại cho họ kết quả thuận lợi. Để tưởng thưởng, họ đã quyên góp một khoản tiền lớn cho quỹ của chúng ta. Mặc dù lợi ích tài chính này chắc chắn sẽ làm tăng thêm tài sản của chúng ta, nhưng các cố vấn của chúng ta rất muốn đề xuất vô số cách để đầu tư số tiền mới kiếm được một cách hợp lý."

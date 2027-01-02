@@ -131,7 +131,7 @@
  flavor_byz.17.desc: "Sự ra đi của vị [john_koukouzelis.GetName] vĩ đại đã phủ một màn u buồn lên các vương cung thánh đường của [ROOT.GetCountry.GetLongName], nhiều người thương tiếc sự mất mát giọng nói của ông và những người uyên bác nhất thương tiếc sự mất mát đôi bàn tay soạn nhạc của ông.\n\n Nhưng một tia hy vọng vẫn tỏa sáng trong triều đình chúng ta khi những câu chuyện về việc ông nhìn thấy Đức Mẹ được truyền miệng từ người này sang người khác. Sự thánh thiện trong cuộc đời ông và nhiều phép lạ được cho là do ông thực hiện đang thúc đẩy giới giáo sĩ địa phương yêu cầu phong thánh cho ông."
  flavor_byz.17.a: "Chúng ta hãy nói chuyện với Đức Thượng phụ!"
  flavor_byz.17.b: "Chúng tôi không quan tâm đến những vấn đề này."
- 
+
  flavor_byz.18.title: "Sự sụp đổ của [GetCountry('BYZ').GetNameWithNoTooltip]"
  flavor_byz.18.entry: "Sự sụp đổ của $BYZ$"
  flavor_byz.18.desc: "Với sự sụp đổ của [GetCountry('BYZ').GetName], thế giới [ShowCultureName('greek_culture')] đã bị rung chuyển. Sau nhiều tháng trời phải chịu sự chi phối của [target_country.GetName], bức tường thành [target_location.GetName] đã sụp đổ. Lực lượng [target_country.GetAdjectiveWithNoTooltip] đã tràn vào thành phố và cướp phá nó, gây thiệt hại nặng nề cho dân số [ShowCultureNameWithNoTooltip('greek_culture')] trên toàn cầu. Mặc dù phượng hoàng đã biến mất, nhưng phần lớn dân chúng của chúng ta đã bị tổn thương bởi tin tức này, chủ yếu là các cộng đồng ở [target_location2.GetName]."
@@ -139,7 +139,7 @@
  BYZ_FALL_OF_BYZANTIUM_CONVERSION: "Tất cả chúng ta [ShowCultureName('greek_culture')] [pops|e] sẽ thua [ShowNamedValue('pop_satisfaction_extreme_penalty')|+=2%] [pop_satisfaction|e]"
 
  flavor_byz.19.title: "Bảo vệ [ShowAreaNameWithNoTooltip('morea_area')]"
- flavor_byz.19.entry: "Bảo vệ khu vực Morea"
+ flavor_byz.19.entry: "Bảo vệ khu vực Morea$flavor_byz.19.title$"
  flavor_byz.19.desc: "Trong Cuộc Thập tự chinh thứ tư và sự sụp đổ của [ShowLocationName('constantinople')], vùng đất [ShowAreaName('morea_area')] đã bị người Frank chiếm giữ khi Đế chế của chúng ta tạm thời bị chia cắt. Ảnh hưởng của họ trong khu vực vẫn còn, vì vẫn còn những lính đánh thuê lang thang ở đó, trực tiếp chống lại sự cai trị của chúng ta."
  flavor_byz.19.a: "Chúng ta phải bảo vệ người dân [ShowAreaNameWithNoTooltip('morea_area')] khỏi mọi mối đe dọa từ bên ngoài."
 
@@ -150,7 +150,7 @@
  flavor_byz.20.a: "Phải loại bỏ nạn tham nhũng trong hệ thống này."
  flavor_byz.20.b: "Hệ thống hiện tại vẫn hoạt động tốt."
  able_to_add_reform_later_tt: "Chúng ta sẽ có thể áp dụng điều này [government_reform|e] sau này"
- 
+
  flavor_byz.21.title: "Bài hát phê bình"
  flavor_byz.21.entry: "$flavor_byz.21.title$"
  flavor_byz.21.desc: "Vào thời kỳ đầu [GetCountry('BYZ').GetName], nhiều người tiên phong được gọi là #italic Akritais#! đã chiến đấu để bảo vệ [ShowRegionName('anatolia_region')] khỏi những kẻ xâm lược [ShowCultureGroupName('arabian_group')]. Điều này đã dẫn đến việc sản sinh ra nhiều bài thơ hay và nhiều anh hùng vĩ đại trong văn học [ShowCultureName('greek_culture')], chẳng hạn như #italic Digenes Akritas#!."
@@ -237,7 +237,7 @@
 
  flavor_byz.32.title: "Sự trỗi dậy của [target_character2.GetNameWithNoTooltip]"
  flavor_byz.32.entry: "Cuộc chiến nội địa lớn - Rắc rối đang rình rập"
- flavor_byz.32.desc: "Mặc dù giai đoạn lịch sử hiện tại có thể được mô tả như một sự hồi sinh nhỏ của quốc gia, nhưng nó không tránh khỏi những vấn đề. Mặc dù chúng ta vừa mới thoát khỏi một cuộc Nội chiến tàn khốc, nhưng vẫn có những phe phái mới đang được hình thành. Một trong số đó tập hợp dưới ngọn cờ của [target_character2.GetName], #italic Quốc phòng vĩ đại #! của chúng ta. Chỉ có thời gian mới cho biết điều này sẽ dẫn đến đâu."
+ flavor_byz.32.desc: "Mặc dù giai đoạn lịch sử hiện tại có thể được mô tả như một sự hồi sinh nhỏ của quốc gia, nhưng nó không tránh khỏi những vấn đề. Mặc dù chúng ta vừa mới thoát khỏi một cuộc Nội chiến tàn khốc, nhưng vẫn có những phe phái mới đang được hình thành. Một trong số đó tập hợp dưới ngọn cờ của [target_character2.GetName], #italic Quốc phòng vĩ đại #! của chúng ta. Chỉ có thời gian mới cho biết điều này sẽ dẫn đến đâu.[ROOT.GetCountry.GetAdjective]"
  flavor_byz.32.a: "Âm mưu tại triều đình này đang ngày càng leo thang..."
 
  flavor_byz.33.title: "Một đế chế La Mã?"
@@ -422,7 +422,7 @@
  BYZ_ALL_ORTHODOX_BECOME_UNHAPPY: "Tất cả [ShowReligionAdjective('orthodox')] [pops|e] đều thua [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e]."
 
  flavor_byz.57.title: "Khôi phục [ShowRegionNameWithNoTooltip('anatolia_region')] Thành phố"
- flavor_byz.57.entry: "Khôi phục các thành phố vùng Anatolia"
+ flavor_byz.57.entry: "Khôi phục các thành phố vùng Anatolia$flavor_byz.57.title$"
  flavor_byz.57.desc: "Kể từ cuộc xâm lược của người Seljuk vào [ShowRegionName('anatolia_region')] và sự sụp đổ của nhiều tỉnh thành của chúng ta ở đó, nhiều thành phố [ShowCultureName('greek_culture')] cũ ở đó đã bị biến thành những căn cứ của man rợ. Tuy nhiên, với việc chúng ta tái chiếm khu vực này, có lẽ chúng ta có thể khôi phục [ROOT.GetCountry.GetAdjective] trật tự ở đó."
  flavor_byz.57.a: "Chúng ta hãy khôi phục chúng."
  flavor_byz.57.b: "Chúng chỉ là tàn tích của quá khứ. Người dân bản địa ở đó xứng đáng được tôn trọng."
@@ -493,7 +493,7 @@
  flavor_byz.65.b: "Chúng ta nên [target_character.GetHerHim] dịch các tác phẩm [ShowLanguageNameWithNoTooltip('latin_language')] sang [ROOT.GetCountry.GetCourtLanguage.GetNameWithNoTooltip]!"
  flavor_byz.65.b.entry: "Chúng ta nên nhờ anh ấy dịch các tác phẩm [ShowLanguageNameWithNoTooltip('latin_language')] sang ngôn ngữ tòa án của chúng ta!"
 
- byz_target_character_is_free_to_promote: "[target_character.GetName] sẽ không tốn bất kỳ [legitimacy_i|e][legitimacy|e] nào để thăng cấp lên [head_of_the_cabinet|e]"
+ byz_target_character_is_free_to_promote: "[target_character.GetName] sẽ không tốn bất kỳ  nào để thăng cấp lên [head_of_the_cabinet|e][political_influence_i|e][political_influence|e]"
 
  flavor_byz.66.title: "Lễ Phục Sinh của Thánh Demetrius"
  flavor_byz.66.entry: "$flavor_byz.66.title$"

@@ -42,7 +42,7 @@
  ordinal_numeral.catalan_dialect: "$NUM$è" #è
  #
  ordinal_numeral.portuguese_language: "$NUM$º"
- # 
+ #
  ordinal_numeral.greek_language: "$NUM$o"
  #
  ordinal_numeral.swedish_dialect: "$NUM$:e"
@@ -186,7 +186,7 @@
  ordinal_numeral.welsh_dialect.99: "$NUM$ᵃⁱⁿ"
 
 
- ################ REGNAL NUMBERS FOR RULERS ################ 
+ ################ REGNAL NUMBERS FOR RULERS ################
  #
  ordinal_numeral.regnal.male: "$ROMAN$"
  ordinal_numeral.regnal.female: "$ROMAN$"

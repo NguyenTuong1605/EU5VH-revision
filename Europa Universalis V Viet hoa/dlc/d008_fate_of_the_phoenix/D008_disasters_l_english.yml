@@ -17,7 +17,7 @@
  fop_parameters_b_tt: "Nếu chúng ta chấm dứt [disaster|e] bằng cách đảo ngược thành công sự suy tàn, điều này có thể tạo ra những làn sóng vang dội trong lịch sử, báo hiệu một thời kỳ hoàng kim thứ hai cho dân tộc chúng ta."
  fop_paramenters_bul_tur_ser_tt: "Trong khi [GetCountry('BYZ').GetLongName] trải qua [ShowDisasterName('fate_of_the_phoenix')] [disaster|e], chúng ta sẽ có cơ hội tận dụng điểm yếu của họ"
 
- fate_of_the_phoenix.2.title: "[target_location.GetName] Đã được khôi phục!"
+ fate_of_the_phoenix.2.title: "Đã thu hồi [target_location.GetNameWithNoTooltip]!"
  fate_of_the_phoenix.2.desc: "Những lá cờ của [ROOT.GetCountry.GetFlavorRank] một lần nữa tung bay trên [target_location.GetName]. Từ lâu bị tranh giành bởi các lãnh chúa, cướp biển và các thế lực đối địch [ShowCultureName('turkish_culture')], cảng biển Aegean quan trọng này giờ đây trở lại tay [ROOT.GetCountry.GetAdjective]. Bến cảng và chợ búa của nó bị tàn phá, nhưng vẫn đầy hứa hẹn. Cách chúng ta lựa chọn khôi phục những vùng đất mới này sẽ định hình sự hiện diện của chúng ta trên biển phía đông cho các thế hệ mai sau."
  fate_of_the_phoenix.2.a: "Xây dựng lại cảng."
  fate_of_the_phoenix.2.b: "Thay vào đó, hãy khôi phục lại các chợ và kho hàng."

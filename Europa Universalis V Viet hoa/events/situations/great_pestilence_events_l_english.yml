@@ -9,7 +9,7 @@
  great_pestilence.2.title: "Bên cửa tử"
  great_pestilence.2.desc: "[ShowSituationName('great_pestilence')] đã diễn ra không bị cản trở. Nó đã mang đến cái chết và sự tàn phá cho cả một lục địa mà không hề quan tâm đến đạo đức hay biên giới.\n\n Giờ đây, nhiều thành phố từng tươi tốt và sôi động giờ đây hoang tàn và suy tàn, các vương quốc và đế chế đang sụp đổ trong thảm họa, sẵn sàng bị kẻ thù tiêu diệt, nếu như vẫn còn kẻ thù nào đứng vững."
  great_pestilence.2.a: "Mọi chuyện sẽ không khá hơn cho chúng ta đâu..."
- 
+
  great_pestilence.3.title: "Phải có người chịu trách nhiệm!"
  great_pestilence.3.desc: "Sự tàn ác của [ShowSituationName('great_pestilence')] đang giết hại người dân của chúng ta và đẩy những người còn sống vào điên loạn vì nỗi đau buồn tột cùng.\n\n Một nhóm nông dân sống sót từ [location_scope.GetName] đã hoàn toàn mất trí và tấn công, giết chết một nhóm thành viên của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] chúng ta vì đã không ngăn chặn thảm họa này bằng cách xoa dịu [ROOT.GetCountry.GetReligion.GetGodName] kịp thời.\n\n Một nhóm khác gồm những người ngoan đạo nhất trong số những người hàng xóm của họ đã tấn công họ để trả thù, nhằm đảm bảo rằng chúng ta không gây ra sự phẫn nộ của [ROOT.GetCountry.GetReligion.GetGodName] với hành động bạo lực chống lại các sứ giả của họ và sự hỗn loạn đã xảy ra."
  great_pestilence.3.a: "Hãy cử lính canh đến trừng phạt những kẻ tấn công."

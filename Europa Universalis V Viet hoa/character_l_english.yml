@@ -68,7 +68,7 @@
  CHARACTER_FIRST_NAME_WITH_NO_TOOLTIP: "[ROOT.GetCharacter.GetFirstNameForEditbox]"
  CHARACTER_NICKNAME: "[ROOT.GetCharacter.GetNickname]"
  CHARACTER_NICKNAME_WITH_NO_TOOLTIP: "[ROOT.GetCharacter.GetNicknameWithNoTooltip]"
- 
+
  #Death Reasons
  DEATH_REASON_old_age: "[CHARACTER.GetHeSheFormal|U] qua đời vì tuổi già một cách tự nhiên."
  DEATH_REASON_country_annexed: "[CHARACTER.GetHeSheFormal|U] đã chết khi đất nước của họ sụp đổ."
@@ -151,10 +151,10 @@
 
  DEATH_REASON_starvation: "[CHARACTER.GetHeSheFormal|U] chết vì đói."
  DEATH_REASON_wild_animal: "[CHARACTER.GetHeSheFormal|U] đã chết sau khi bị [CHARACTER.GetLocation.Custom('GetDangerousWildAnimalName')] tấn công."
- 
+
 
  DEATH_REASON_cannibalism: "[CHARACTER.GetHeSheFormal|U] đã bị đám đông nông dân ăn thịt."
-  
+
  CHAR_DIED_DATE: "[CHARACTER.GetDeathAndAgeInfo] trên $DATE|Y$\n"
  DIED_ON_DATE: "$DATE|Y$"
  DIED_OF_UNKNOWN_CAUSE: "[CHARACTER.GetHeSheFormal|U] chết vì nguyên nhân không rõ."

@@ -1,0 +1,11 @@
+﻿section,file,key,status
+file_extra,events/diplomacy/grand_embassy_l_english.yml,,BLOCKED
+target_empty_unreviewed,events/DHE/flavor_tim_l_english.yml,flavor_tim.1100.entry,BLOCKED
+target_empty_unreviewed,events/DHE/flavor_tim_l_english.yml,flavor_tim.5.entry,BLOCKED
+target_empty_unreviewed,events/government/theocratic_flavor_l_english.yml,theocratic_flavor.7.a,BLOCKED
+target_empty_unreviewed,formable_countries_l_english.yml,ASK_f_desc,BLOCKED
+target_empty_unreviewed,formable_countries_l_english.yml,CSH_f_desc,BLOCKED
+target_empty_unreviewed,formable_countries_l_english.yml,JAP_f_desc,BLOCKED
+target_empty_unreviewed,formable_countries_l_english.yml,MTM_f_desc,BLOCKED
+target_empty_unreviewed,formable_countries_l_english.yml,PGR_f_desc,BLOCKED
+target_empty_unreviewed,formable_countries_l_english.yml,TUR_f_desc,BLOCKED

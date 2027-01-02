@@ -9,7 +9,7 @@
 
  war_of_religions.2.desc: "$war_of_religions.generals.generic$"
 
- war_of_religions.3.desc: "Một vị tướng tài giỏi, nổi tiếng với khả năng làm mệt mỏi đối thủ, đã tạo dựng được tên tuổi cho và hiện đã sẵn sàng nắm quyền chỉ huy toàn bộ quân đội của chúng ta và dẫn dắt chúng ta trong cuộc chiến hiện tại."
+ war_of_religions.3.desc: "Một vị tướng tài giỏi, nổi tiếng với khả năng làm mệt mỏi đối thủ, đã tạo dựng được tên tuổi cho và hiện đã sẵn sàng nắm quyền chỉ huy toàn bộ quân đội của chúng ta và dẫn dắt chúng ta trong cuộc chiến hiện tại.[target_character.GetHerHis][target_character.GetHerHis][target_character.GetName][target_character.GetHerselfHimself]"
 
  war_of_religions.4.desc: "$war_of_religions.generals.generic$"
 
@@ -98,7 +98,7 @@
  war_of_religions.1300.a: "Một chiến thắng cho ngoại giao!"
 
  war_of_religions.1400.title: "[target_artist.GetNameWithNoTooltip]"
- war_of_religions.1400.desc: "Số phận của những đứa trẻ bị chia cắt khỏi cha mẹ đã trở thành chuyện thường xuyên trong cuộc chiến hiện tại giữa [GetInternationalOrganization('protestant_union').GetName] và [GetInternationalOrganization('catholic_league').GetName]. [target_artist.GetName] là một trong những nạn nhân bất hạnh đó, vì [target_artist.GetSheHe] đã bị một đội quân cướp bóc bắt cóc và sống trong các trại quân lâu hơn ở quê nhà [ShowLocationName('hanau')] của [target_artist.GetHerHis]. [target_artist.GetSheHe|U] giờ đây đã tìm được đường vào đất nước chúng ta và bắt đầu trau dồi kỹ năng viết văn của mình. Có tin đồn rằng [target_artist.GetSheHe] đã xuất bản nhiều cuốn sách, nhưng chưa có cuốn sách nào mang tên [target_artist.GetHerHis] của chính mình."
+ war_of_religions.1400.desc: "Số phận của những đứa trẻ bị chia cắt khỏi cha mẹ đã trở thành chuyện thường xuyên trong cuộc chiến hiện tại giữa [GetInternationalOrganization('protestant_union').GetName] và [GetInternationalOrganization('catholic_league').GetName]. [target_artist.GetName] là một trong những nạn nhân bất hạnh đó, vì [target_artist.GetSheHe] đã bị một đội quân cướp bóc bắt cóc và sống trong các trại quân lâu hơn ở quê nhà [ShowLocationName('hanau')] của [target_artist.GetHerHis]. [target_artist.GetSheHe|U] giờ đây đã tìm được đường vào đất nước chúng ta và bắt đầu trau dồi kỹ năng viết văn của mình. Có tin đồn rằng [target_artist.GetSheHe] đã xuất bản nhiều cuốn sách, nhưng chưa có cuốn sách nào mang tên [target_artist.GetHerHis] của chính mình.[target_artist.GetHerHis][target_artist.GetHerHis]"
  war_of_religions.1400.a: "Hãy xem [target_artist.GetSheHe] sẽ xuất bản gì dưới tên [target_artist.GetHerHis]."
  war_of_religions.1400.b: "[target_artist.GetSheHe|U] nên quay lại [target_artist.GetHerHis] cuộc sống lang thang!"
 

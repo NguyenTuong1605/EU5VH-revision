@@ -109,12 +109,12 @@
  ADVANCE_NOT_IN_QUEUE: "Không nằm trong danh sách chờ nghiên cứu"
  ADD_TO_RESEARCH_QUEUE: "Thêm vào hàng chờ nghiên cứu"
  PRIORITIZE_RESEARCH_QUEUE: "Ưu tiên trong hàng đợi nghiên cứu"
- PRIORITIZE_RESEARCH_QUEUE_DESC: "[AdvanceNode.GetItem.GetAdvance.GetName] và bất kỳ điều kiện tiên quyết nào cần thiết sẽ được chuyển lên đầu Hàng đợi Nghiên cứu của bạn."
+ PRIORITIZE_RESEARCH_QUEUE_DESC: "[Advance.GetName] cùng mọi điều kiện tiên quyết sẽ được đưa lên đầu Hàng đợi Nghiên cứu."
  PRIORITIZE_RESEARCH_QUEUE_ALREADY_NEXT: "Bước tiến này đã được đưa vào danh sách nghiên cứu tiếp theo của bạn."
  PRIORITIZE_RESEARCH_QUEUE_NO_CURRENT: "Bạn hiện không có nghiên cứu nào đang hoạt động. Hãy sử dụng nút xếp hàng thông thường thay thế."
  RESEARCH_COST: "#TOOLTIP:$BREAKDOWN_TAG$ $NUM$#! [research_progress|e]"
  REMOVE_FROM_RESEARCH_QUEUE: "Xóa khỏi hàng đợi nghiên cứu"
- REMOVE_FROM_RESEARCH_QUEUE_DESC: "[AdvanceNode.GetItem.GetAdvance.GetName] sẽ bị xóa khỏi Hàng đợi Nghiên cứu."
+ REMOVE_FROM_RESEARCH_QUEUE_DESC: "[Advance.GetName] sẽ bị xóa khỏi Hàng đợi Nghiên cứu."
  REMOVE_FROM_RESEARCH_QUEUE_DESC_CODE: "[ADVANCE.GetName] sẽ bị xóa khỏi Hàng đợi Nghiên cứu."
  #
  # Ages
@@ -2497,7 +2497,7 @@
 
    #Age 4 - Age of Reformation
  kagura: "Kagura"
- kagura_desc: "Ban đầu là những điệu múa nghi lễ thiêng liêng được các miko#!, các nữ tu đền thờ, biểu diễn trước triều đình, $kagura$ cũng đã truyền cảm hứng cho việc biểu diễn các điệu múa nghi lễ phổ biến khắp nơi $japan_region$. Những điệu múa này đã phát triển thành vô số hình thức, nhưng tất cả đều bảo tồn truyền thống và nghi lễ mà chúng bắt nguồn từ đó."
+ kagura_desc: "Vốn là những điệu múa nghi lễ linh thiêng do các #italic miko#!, tức thiếu nữ phụng sự đền thờ, trình diễn trước triều đình, $kagura$ cũng đã khơi nguồn cho các điệu múa nghi lễ dân gian trên khắp $japan_region$. Những điệu múa này đã phát triển thành muôn hình vạn trạng, nhưng tất cả đều giữ gìn truyền thống và nghi lễ cội nguồn."
  neo_confucianism: "Neo-$SECT_CONFUCIANISM_NAME$"
  neo_confucianism_desc: "$SECT_CONFUCIANISM_NAME$ có lịch sử hàng nghìn năm, và Neo-$SECT_CONFUCIANISM_NAME$ đã tồn tại ở $japan_region$ hàng thế kỷ. Tuy nhiên, sự can thiệp và hỗ trợ tích cực của nhà nước đối với đức tin sẽ củng cố quyền lực của chúng ta."
  obon: "Obon"
@@ -2725,7 +2725,7 @@
  croatian_the_cravats: "Những chiếc cà vạt"
  croatian_the_cravats_desc: "Trong những năm tháng đầy biến động này, thế giới đã chú ý đến các trung đoàn kỵ binh nhẹ tinh nhuệ, đặc biệt của Quân đội Croatia. Bên cạnh khả năng cơ động và sự dũng mãnh huyền thoại, những kỵ binh này đã giới thiệu một sự đổi mới độc đáo về trang phục: một mảnh vải thắt nút tiện dụng được đeo quanh cổ để giữ chặt cổ áo sơ mi và bảo vệ khỏi sự cọ xát của áo giáp. Chiếc #italiccravat#! này — một cái tên bắt nguồn từ cách phát âm sai tiếng Pháp của #italic Croate#! — đã nhanh chóng vượt ra khỏi chiến trường để trở thành đỉnh cao của thời trang Paris và châu Âu. Bằng cách biến một vật dụng quân sự cần thiết thô sơ thành dấu ấn của trang phục thời trang, nền văn hóa của chúng ta đã đạt được một chiến thắng tinh tế nhưng lâu dài. Sự thống trị về trang phục này đảm bảo rằng hình ảnh của sĩ quan Croatia vừa thể hiện sự nguy hiểm về mặt chiến thuật vừa thể hiện lòng dũng cảm vô song."
  croatian_the_illyrian_movement: "Phong trào Illyria"
- croatian_the_illyrian_movement_desc: "Trong vài năm qua, đất nước chúng ta đã chứng kiến sự bùng nổ của Phong trào Illyria #italic, một cuộc cách mạng văn hóa và chính trị nhằm thống nhất tất cả người Croatia dưới một ngọn cờ duy nhất. Phong trào này thực chất nhằm mục đích thống nhất các vùng miền khác nhau của đất nước chúng ta thành một thể chế quốc gia chính trị và văn hóa thống nhất. Bằng cách chuẩn hóa ngữ pháp và chính tả, chúng ta sẽ biến quốc gia thời trung cổ của mình thành một quốc gia hiện đại, đảm bảo rằng tên gọi, ngôn ngữ và nhà nước Croatia sẽ không bao giờ bị lãng quên hoặc đàn áp nữa."
+ croatian_the_illyrian_movement_desc: "Trong vài năm qua, đất nước ta đã chứng kiến sự bùng nổ của #italic Phong trào Illyria#!, một cuộc cách mạng văn hóa và chính trị nhằm thống nhất toàn thể người Croatia dưới một ngọn cờ. Phong trào hướng tới việc hợp các miền đất rời rạc của dân tộc thành một khối chính trị và văn hóa gắn kết duy nhất. Bằng cách chuẩn hóa ngữ pháp và chính tả, chúng ta sẽ biến một dân tộc trung cổ thành một dân tộc hiện đại, bảo đảm rằng tên gọi, ngôn ngữ và quyền lập quốc của người Croatia sẽ không bao giờ bị lãng quên hay đàn áp nữa."
 
  #Croatian Unique
  cro_maritime_connections: "Hiệp ước Pacta Conventa"
@@ -2778,7 +2778,7 @@
  dalmatian_the_guild_of_the_stone_master: "Hội Thợ Đá"
  dalmatian_the_guild_of_the_stone_master_desc: "Sự phong phú của đá vôi trắng như xương ở vùng ven biển đã tạo nên một nền văn hóa của những nghệ nhân chạm khắc đá bậc thầy, những người coi địa hình karst như một bức tranh. Các nghệ nhân của chúng tôi đã phát triển một phong cách "Gothic-Phục Hưng" nổi tiếng thế giới về sự đổi mới trong cấu trúc và những đường chạm khắc tinh tế. Đây không chỉ đơn thuần là nghệ thuật; đó là một tuyên ngôn vật chất về sự trường tồn của chúng tôi. Bằng cách xây dựng mọi nhà thờ, cung điện và tường thành từ đá địa phương, người dân chúng tôi tạo ra một cảnh quan vừa đẹp vừa bất diệt, nuôi dưỡng niềm tự hào dân tộc, coi thị trấn Dalmatia như một tượng đài thiêng liêng, vĩnh cửu về kỹ năng của chúng tôi mà không một đế chế hàng hải nào có thể xóa bỏ được."
  dalmatian_the_high_chancery_style: "Phong cách Tòa án tối cao"
- dalmatian_the_high_chancery_style_desc: "Giới quý tộc Dalmatia đã áp dụng tiêu chuẩn văn học 'Dalmatia cao cấp' cho thư từ cá nhân và sổ đăng ký ngoại giao của họ, noi theo những người đồng cấp ở bán đảo Ý. Sự chuyển hướng văn hóa này từ tiếng Latinh thời trung cổ sang ngôn ngữ bản địa tinh tế đã kết nối các thành phố ven biển với trung tâm của thời kỳ Phục hưng Ý. Tính thẩm mỹ ngôn ngữ chung này tạo ra một cầu nối trí tuệ liền mạch với Studio Venice #italic, cho phép các nhà thơ và luật sư Dalmatia tham gia vào các vòng tròn nhân văn độc quyền nhất của Ý. Sự 'tinh tế về ngôn ngữ' này đảm bảo rằng các nhà ngoại giao của chúng ta được coi là những người ngang hàng về văn hóa tại bất kỳ triều đình phương Tây nào, tạo ra một lá chắn ngoại giao dựa trên nền văn minh chung hơn là sức mạnh quân sự thô bạo."
+ dalmatian_the_high_chancery_style_desc: "Giới quý tộc thành thị Dalmatia đã dùng chuẩn văn chương 'Thượng Dalmatia' cho thư từ riêng và sổ sách ngoại giao, noi theo giới đồng cấp trên bán đảo Ý. Rời bỏ tiếng Latinh trung cổ để đến với tiếng bản ngữ tao nhã đưa các thành phố ven biển hòa nhịp với trung tâm của thời Phục hưng Ý. Thị hiếu chung tạo nên nhịp cầu tri thức liền mạch với #italic Studio#! của Venice, giúp các thi sĩ và luật gia của ta bước vào những giới nhân văn danh giá nhất nước Ý. Sự 'Trau chuốt Ngôn ngữ' này bảo đảm rằng sứ thần của ta được mọi triều đình phương Tây xem là ngang hàng về văn hóa, tạo nên tấm khiên ngoại giao dựa trên nền văn minh chung thay vì sức mạnh quân sự thuần túy."
  dalmatian_the_accademia_degli_oziosi: "Học viện Oziosi"
  dalmatian_the_accademia_degli_oziosi_desc: "Theo mô hình các học viện văn học Ý, giới trí thức của các thành phố chúng ta đã thành lập các hội như #italicAccademia degli Oziosi#! để thảo luận về vật lý, thiên văn học và thơ cổ điển. Những học giả 'nhàn rỗi' này không hề nhàn rỗi chút nào — họ đóng vai trò là cố vấn khoa học cho các đô đốc hải quân, áp dụng chủ nghĩa duy lý Baroque mới vào bản đồ học và đạn đạo học. Sự thể chế hóa văn hóa về tính tò mò này đảm bảo rằng các trung tâm đô thị Dalmatia vẫn là 'Tháp canh Khoa học' của biển Adriatic, bảo tồn bờ biển như một trung tâm của Thời kỳ Khai sáng châu Âu ngay cả khi nội địa Balkan vẫn bị mắc kẹt trong các chu kỳ truyền thống."
  dalmatian_mediterranean_cosmopolitanism: "Chủ nghĩa quốc tế Địa Trung Hải"
@@ -3004,7 +3004,7 @@
  greek_group_aegean_coastal_defence_advance: "Phòng thủ bờ biển Aegean"
  greek_group_aegean_coastal_defence_advance_desc: "Những đường bờ biển lởm chởm và hàng ngàn hòn đảo của biển Aegean là những pháo đài tự nhiên của chúng ta. Chúng ta đã biến đổi nền văn hóa hàng hải của mình thành một học thuyết phòng thủ, nơi mọi tàu buôn đều được trang bị vũ khí và mọi ngư dân đều là một lính thủy đánh bộ tiềm năng. Bằng cách tuần tra các eo biển hẹp và các vịnh nhỏ khuất nẻo, chúng ta đảm bảo rằng bất kỳ hạm đội thù địch nào cố gắng di chuyển qua vùng biển của chúng ta đều phải chịu sự quấy rối liên tục. Sức mạnh hải quân phi tập trung này khiến trung tâm hàng hải của chúng ta gần như không thể bị chiếm đóng."
  greek_group_the_modern_greek_enlightenment_advance: "Thời kỳ Khai sáng Hy Lạp hiện đại"
- greek_group_the_modern_greek_enlightenment_advance_desc: "Phong trào Diafotismós #italic mang ngọn lửa của sự tìm tòi khoa học phương Tây trở lại vùng đất nơi triết học ra đời. Các trí thức Hy Lạp vận chuyển hàng ngàn cuốn sách về quê hương, khơi mào một cuộc cải cách giáo dục lớn. Phong trào này thay thế những mê tín cũ bằng lý tưởng về tự do, bình đẳng và một bản sắc Hy Lạp mới. Sự thức tỉnh dân tộc sau đó biến thần dân của chúng ta thành những công dân sẵn sàng chiến đấu cho một quốc gia hiện đại, khai sáng."
+ greek_group_the_modern_greek_enlightenment_advance_desc: "#italic Diafotismós#! mang ngọn lửa tìm tòi khoa học phương Tây trở về vùng đất nơi triết học ra đời. Trí thức Hy Lạp gửi hàng ngàn cuốn sách về quê hương, châm ngòi cho một cuộc cải cách giáo dục sâu rộng. Phong trào này thay những mê tín cũ bằng lý tưởng tự do, bình đẳng và một bản sắc Hellenic được làm mới. Sự thức tỉnh dân tộc sau đó biến thần dân thành công dân, sẵn sàng chiến đấu vì một nhà nước hiện đại và khai sáng."
 
  #Greek Unique
  epi_the_eagle_of_the_pindus_advance: "Đại bàng của Pindus"
@@ -3091,7 +3091,7 @@
  hum_a_sheep_surrounded_by_wolves: "Một con cừu bị bầy sói vây quanh"
  hum_a_sheep_surrounded_by_wolves_desc: "Về mặt địa lý, chúng tôi bị kẹp giữa tham vọng ngày càng lớn của những kẻ thù mạnh hơn. Để sống sót trong vòng vây hung hãn này, các lãnh chúa của chúng tôi đã thành thạo nghệ thuật chia rẽ các nước láng giềng, trong đó chúng tôi liên tục thần phục con sói ở xa để răn đe con sói ngay trước cửa nhà. Bằng cách đối đầu phương Tây Công giáo với phương Đông Chính thống giáo và người Bosnia Krstjani với cả hai, chúng tôi đảm bảo rằng không một thế lực bá chủ nào có thể hoàn toàn thôn tính vùng đất của chúng tôi mà không gây ra sự can thiệp quy mô lớn từ các đối thủ của họ. Nền văn hóa mưu mẹo chính trị tinh vi này biến điểm yếu mà chúng tôi cảm nhận thành một cơ chế sinh tồn, khi chúng tôi nhượng bộ thương mại và cho phép tiếp cận quân sự cho bất kỳ thế lực nào hiện đang đảm bảo quyền tự trị nội bộ của chúng tôi, từ đó giữ cho các thế lực mạnh hơn luôn đối đầu nhau trong khi chúng tôi vẫn là những người cai trị không bị quấy rầy của sông Neretva."
  serbian_mining: "Quyền khai thác $saxon$"
- serbian_mining_desc: "Việc mời những người thợ mỏ Sasi từ #italic và dãy núi Harz một cách có chủ đích đã biến đổi căn bản các mỏ lộ thiên thô sơ của chúng ta thành những cỗ máy công nghiệp tinh vi. Bằng cách trao cho những chuyên gia người Đức này các tòa án tự trị riêng, quyền tuân theo các quy tắc khai thác riêng và tự do tôn giáo, chúng ta đã thành công trong việc khai thác các mạch vàng và bạc khổng lồ, nằm sâu dưới lòng đất của $brskovo$ và $novo_brdo$. Dòng chảy chuyên môn kỹ thuật này cung cấp cho chúng ta một lượng lớn kim loại quý cần thiết để thuê những lính đánh thuê phương Tây giỏi nhất, xây dựng các công trình bằng đá đồ sộ và đúc những đồng tiền bạc Matapan chất lượng cao #italic đã thống trị thương mại Balkan và Địa Trung Hải."
+ serbian_mining_desc: "Việc chủ động mời thợ mỏ #italic Sasi#! từ $upper_saxony_area$ và dãy núi Harz đã biến đổi tận gốc những hầm lộ thiên thô sơ của ta thành các cỗ máy công nghiệp tinh vi. Bằng cách cho các chuyên gia German này tòa án tự trị, quyền theo luật khai mỏ riêng và tự do tôn giáo, chúng ta đã khai mở thành công những mạch bạc và vàng rộng lớn nằm sâu dưới lòng đất ở $brskovo$ và $novo_brdo$. Làn sóng chuyên môn kỹ thuật này mang lại lượng kim loại quý khổng lồ cần thiết để thuê lính đánh thuê phương Tây thiện chiến nhất, dựng những công trình công đức bằng đá đồ sộ, và đúc các đồng bạc phỏng theo #italic Matapan#! chất lượng cao đã thống trị mậu dịch Balkan và thương mại Địa Trung Hải."
  mimic_the_phoenix: "Mô phỏng Phượng Hoàng"
  mimic_the_phoenix_desc: "Chúng tôi nhiệt tình đón nhận những phương thức của $BYZ$, với mục tiêu phản ánh luật lệ và phong cách tổng thể của họ. Lấy cảm hứng từ kho tàng phong phú các ảnh hưởng của La Mã, chúng tôi nỗ lực đưa tinh túy của họ vào hệ thống quản trị và pháp luật của mình, với ý thức hướng đến việc mô phỏng sự duyên dáng và tinh tế của $BYZ$ trong phạm vi của chúng tôi."
  tro_zupa_administrative_reform: "Župa Administrative Reform"
@@ -3130,7 +3130,7 @@
  tro_the_aqueducts_of_popovo_polje: "The Aqueducts of Popovo Polje"
  tro_the_aqueducts_of_popovo_polje_desc: "Utilizing the unique hydrology of the Trebišnjica river (the world's longest sinking river), the state will build a series of stone aqueducts and mills. This will allow for intensive agriculture even in the dry summer months, making the state self-sufficient in grain and able to withstand long maritime blockades."
  zta_the_vladika_sovereignty: "Chủ quyền Vladika"
- zta_the_vladika_sovereignty_desc: "Khi các triều đại quý tộc thế tục suy tàn dưới áp lực của chiến tranh liên miên, các Giám mục-Hoàng tử (Vladikas) của Cetinje đã gánh vác trọng trách lãnh đạo quốc gia. Chế độ quân chủ thần quyền độc đáo này #italic kết hợp quyền lực tinh thần và quyền lực thế tục trong một chức vụ duy nhất, độc thân, ngăn chặn hiệu quả sự phân mảnh nguy hiểm của đất đai giữa các người thừa kế phong kiến đối địch. Nó biến cuộc đấu tranh giành độc lập cho vùng núi thành một cuộc thánh chiến vĩnh cửu mà mỗi thành viên trong gia tộc đều có nghĩa vụ tôn giáo phải chiến đấu. #italic Vladika#! không chỉ là một người cai trị; ông là biểu tượng sống động của sự kháng cự của chúng ta, đảm bảo rằng thánh giá và thanh gươm không bao giờ tách rời trong việc bảo vệ #italic Núi Đen#!."
+ zta_the_vladika_sovereignty_desc: "Khi các vương triều quý tộc thế tục lụi tàn dưới sức ép chiến tranh liên miên, các Giám mục Vương công (Vladika) xứ Cetinje đã gánh lấy trọng trách lãnh đạo dân tộc. Nền #italic Quân chủ Thần quyền#! độc đáo này hợp nhất uy quyền tinh thần và quyền lực thế tục vào một chức vị độc thân duy nhất, ngăn chặn hiệu quả nguy cơ đất nước bị xé nát giữa các người thừa kế phong kiến kình địch. Nó biến cuộc đấu tranh giành độc lập nơi núi rừng thành một cuộc thánh chiến trường kỳ mà mọi thành viên thị tộc đều có bổn phận tôn giáo phải tham gia. #italic Vladika#! không chỉ là người cai trị; ông là biểu tượng sống của cuộc kháng chiến, bảo đảm rằng thập giá và thanh gươm không bao giờ tách rời trong cuộc bảo vệ #italic Núi Đen#!."
 
  hum_the_ponor_storage_system: "Hệ thống lưu trữ Ponor"
  hum_the_ponor_storage_system_desc: "Chúng tôi đã nắm vững bí quyết kiểm soát khí hậu của hệ thống sông Trebišnjica, dòng sông mất nước dài nhất thế giới. Bằng cách tận dụng nhiệt độ ổn định và các tầng hầm khô ráo phía trên của các hố sụt (ponors) trong mùa hè, chúng tôi đã thiết lập một mạng lưới kho chứa ngũ cốc ngầm quốc gia. "Kho dự trữ bí mật" này đảm bảo nguồn cung cấp ngũ cốc của chúng tôi không bị ảnh hưởng bởi cái nóng như thiêu đốt của Herzegovina và quan trọng hơn, không bị các toán quân xâm lược săn bắt. Trong khi kẻ thù chết đói trong thung lũng khô cằn, lực lượng của chúng tôi vẫn được nuôi sống đầy đủ bằng cách khai thác nguồn nước mát từ lòng đất, cho phép chúng tôi duy trì một đội quân thường trực có tinh thần cao ngay cả trong các cuộc phong tỏa kéo dài nhiều năm."
@@ -3238,7 +3238,7 @@
  wallachian_tradition: "Sự giáng trần của người Vlach"
  wallachian_tradition_desc: "Theo truyền thống lịch sử, Radu Negru đã vượt qua dãy Carpathians từ Transylvania để thành lập Công quốc Wallachia, và những câu chuyện tương tự cũng được kể về sự thành lập của các Công quốc khác. Sự 'di cư sáng lập' hay #italic Descălecatul#! này đại diện cho sự di cư của giới tinh hoa Romania và sự thành lập Țara Românească (Vùng đất Romania) có chủ quyền đầu tiên, độc lập khỏi các thế lực bá chủ nước ngoài. Sự kiện này đánh dấu sự ra đời của một nhà nước Romania riêng biệt, tách biệt khỏi các đế chế xung quanh, nhưng có nguồn gốc sâu xa từ di sản Chính thống giáo và Latinh."
  romanian_the_foundation_of_the_voivodeship_tradition: "Nền tảng của truyền thống tỉnh lỵ"
- romanian_the_foundation_of_the_voivodeship_tradition_desc: "Sự chuyển đổi từ các knezes bộ lạc sang chức vụ tập trung của Voivode báo hiệu sự trưởng thành của nền văn hóa chính trị Romania thành một hệ thống thời trung cổ tinh vi. Mô hình Dux#! hay lãnh đạo quân sự này được kế thừa từ cả ảnh hưởng của người Slav và người Byzantine nhưng mang nét độc đáo của Romania trong cách thực hiện, kết hợp giữa chế độ quân chủ bầu cử với sự kế thừa triều đại. Nó sẽ cung cấp cho cộng đồng một hệ thống phân cấp quân sự rõ ràng, có khả năng đàm phán với các vương triều láng giềng với tư cách là những người có chủ quyền ngang bằng."
+ romanian_the_foundation_of_the_voivodeship_tradition_desc: "Bước chuyển từ các knez bộ lạc sang chức vị Voivode tập quyền đánh dấu sự trưởng thành của văn hóa chính trị Romania thành một hệ thống trung cổ tinh vi. Mô hình #italic Dux#!, tức thủ lĩnh quân sự, được tiếp thu từ cả ảnh hưởng Slav lẫn Byzantine nhưng vận hành theo cách riêng của người Romania, kết hợp chế độ quân chủ tuyển cử với sự nối tiếp triều đại. Nó sẽ đem lại cho cộng đồng một hệ thống chỉ huy quân sự rõ ràng, đủ sức thương lượng với các vương triều láng giềng trên tư thế bình đẳng về chủ quyền."
  romanian_the_letter_of_neacsu: "Bức thư của Neacșu"
  romanian_the_letter_of_neacsu_desc: "Bức thư của Neacșu xứ Câmpulung là tài liệu cổ nhất còn tồn tại bằng tiếng Romania. Sự chuyển đổi từ tiếng Slavơ sang tiếng bản địa trong thư từ cá nhân và hành chính báo hiệu sự gia tăng ý thức tự cường dân tộc trong giới thượng lưu và thương nhân. Nó tạo nền tảng cho một nền văn hóa văn học Romania thống nhất, cuối cùng sẽ kết nối các vùng đất của chúng ta."
  romanian_the_postelnic_bureaucracy: "Bộ máy quan liêu Postelnic"
@@ -3514,7 +3514,7 @@
  cas_armada_real: "Armada Real"
  cas_armada_real_desc: "The #italic Armada Real#! musters the galleons and galleys of Cantabria, Andalusia, and Naples into a single royal fleet that escorts the treasure convoys and contests the seas from the Channel to the Levant. Our dockyards at Santander and the arsenals of the south build and refit the great ships, while a corps of trained crews man them through every campaign. A standing royal navy carries the historical Crown's reach across the open ocean, beyond anything a breakaway successor could assemble."
  cas_reform_of_millones: "Cải cách hàng triệu"
- cas_reform_of_millones_desc: "Với việc phê duyệt Cải cách triệu người #italic, chúng ta có thể đánh thuế người dân hiệu quả hơn. Đây sẽ là hình thức thu thuế gián tiếp, được thực hiện thông qua thuế đối với các sản phẩm thực phẩm."
+ cas_reform_of_millones_desc: "#italic Servicio de Millones#!, được Nghị viện Castile phê chuẩn lần đầu sau thảm họa Hạm đội Armada, là thuế gián thu đánh vào bốn mặt hàng thiết yếu (rượu vang, dầu, giấm và thịt) bán trong vương quốc. Được gia hạn sáu năm một lần theo các điều khoản thương lượng với mười tám thành phố có quyền biểu quyết, nó vượt qua đặc quyền miễn thuế của quý tộc và giáo sĩ vì đánh vào tiêu dùng chứ không phải quyền sở hữu tài sản. Riêng cải cách này đã gần như nhân đôi nguồn thu thường kỳ của Vương miện đúng lúc tài chính căng thẳng nhất, đủ để duy trì cỗ máy chiến tranh Habsburg sang thế kỷ sau."
  crd_andalusi_libraries: "Andalusi Libraries"
  crd_andalusi_libraries_desc: "The caliphal library of al-Ḥakam II was said to hold four hundred thousand volumes when the rest of Europe counted its books in dozens, and the recovered remnants of that learning seed the schools of our restored city. Scholars gather to copy, translate, and teach the mathematics, medicine, and philosophy that Córdoba preserved through the dark centuries. This depth of inherited learning draws talent from across the peninsula and raises the literacy and standing of our clergy and jurists."
  jae_frontier_jinetes: "Frontier Jinetes"
@@ -3568,7 +3568,7 @@
  ara_constellation_cities: "Chòm sao các thành phố"
  ara_constellation_cities_desc: "Từ khi thành lập, quốc gia chúng ta bao gồm nhiều lãnh địa đa dạng được thống nhất dưới một người cai trị duy nhất. Tuy nhiên, mỗi lãnh địa vẫn giữ gìn những truyền thống và luật lệ riêng. Do đó, nhiều thành phố lớn đã nổi lên như những đô thị khu vực, đại diện và quản lý các vùng miền tương ứng."
  ara_gunpowder_souls: "Linh hồn thuốc súng"
- ara_gunpowder_souls_desc: "Lễ hội Fallas #italic đã đóng vai trò là chất xúc tác trong Vương quốc $ARA$, thúc đẩy những tiến bộ trong kỹ thuật pháo binh thông qua kinh nghiệm thực tiễn thu được từ việc xử lý thuốc súng để làm pháo và pháo hoa. Truyền thống lễ hội này đã nuôi dưỡng tinh thần đổi mới, dẫn đến sự phát triển các chiến lược và kiến thức mới về pháo binh."
+ ara_gunpowder_souls_desc: "Lễ hội #italic Fallas#! của Valencia (các lễ hội khu phố thường niên xoay quanh những công trình khổng lồ bằng gỗ và giấy bồi được đốt cùng pháo hoa trong ngày lễ Thánh Giuse) đã tạo nên cả một tầng lớp thợ thủ công thành thạo việc xử lý thuốc súng đen, pha ngòi nổ và canh thời gian pháo hoa. Chính những xưởng làm vương miện Thánh Giuse lộng lẫy ấy nay sản xuất bảng tính tầm bắn, đạn pháo có ngòi hẹn giờ và loại đạn nổ chùm được kho vũ khí hoàng gia sử dụng. Tay nghề sinh ra từ lễ hội đã trở thành một truyền thống kỹ thuật thuốc súng bản địa, thứ mà các cường quốc châu Âu cỡ trung phải mua của chuyên gia Đức hoặc Pháp."
 
  #Catalan Unique
  anr_pau_dels_dos_coprinceps: "Pau dels Dos Coprínceps"
@@ -3811,9 +3811,9 @@
  
  catalan_galley_desc: "$n_catalan_galley$ là phiên bản lớn hơn của những chiếc thuyền chiến Hy Lạp cổ đại từng thống trị Địa Trung Hải."
  catalan_galley: "$CAT_ADJ$ Nhà bếp"
- early_iberian_caravel_desc: "Ban đầu có nguồn gốc từ $iberia_region_ADJ$, những chiếc caravel đầu tiên là những con tàu nhỏ nhưng rất nhanh, được sử dụng để đánh bắt cá ngoài khơi và buôn bán ven biển. Việc sử dụng chúng ở $iberia$ phổ biến đến mức khu vực này có thể dễ dàng tự hào sở hữu những chiếc caravel tiên tiến nhất."
+ early_iberian_caravel_desc: "Có nguồn gốc từ $iberia_region_ADJ$, những chiếc caravel đầu tiên là loại tàu nhỏ nhưng rất nhanh, dùng để đánh cá ngoài khơi và buôn bán ven bờ. Chúng được dùng rộng rãi ở $iberia_region$ đến mức vùng này có thể tự hào sở hữu những chiếc caravel tiên tiến nhất."
  early_iberian_caravel: "Caravels thời kỳ đầu $iberia_region_ADJ$"
- early_iberian_galleon_desc: "Một loại tàu biển đời đầu nhưng mạnh mẽ, $n_early_iberian_galleon$ là một phát minh nguyên bản từ $iberia$ có mũi tàu thấp hơn và thân tàu dài, khiến chúng đặc biệt ổn định và chống chịu được gió ngược."
+ early_iberian_galleon_desc: "Là loại tàu viễn dương đời đầu nhưng mạnh mẽ, $n_early_iberian_galleon$ là phát minh nguyên bản của $iberia_region$, với lầu mũi thấp và thân dài, nhờ đó đặc biệt ổn định và chống chịu tốt trước gió ngược."
  early_iberian_galleon: "Tàu chiến Galleon thời kỳ đầu $iberia_region_ADJ$"
  iberian_caravel_desc: "Nhu cầu về những chiếc thuyền buồm caravel nhanh hơn và đáng tin cậy hơn đã thúc đẩy các chuyên gia đóng tàu của chúng tôi cải tiến thiết kế của chúng. Mặc dù thuyền buồm caravel đã trở nên phổ biến trên khắp $europe$, nhưng các mẫu $iberia_region_ADJ$ vẫn vượt trội về cả sự đổi mới và tốc độ."
  iberian_caravel: "$iberia_region_ADJ$ Tàu Caravel"
@@ -4381,7 +4381,7 @@
  ven_venetian_school_of_music: "$VEN_ADJ$ Trường Âm nhạc"
  ven_venetian_school_of_music_desc: "Trong khi tranh vẽ của chúng tôi thu hút những người đam mê nghệ thuật thị giác, $VEN_ADJ$ âm nhạc lại lan tỏa khắp nơi, được yêu thích bởi những người tìm kiếm sự khai sáng về giai điệu. Nhiều nhà soạn nhạc vĩ đại tốt nghiệp từ các nhạc viện của chúng tôi và tiếp tục gặt hái thành công lớn trên khắp $europe$, lan tỏa văn hóa của chúng tôi bằng mỗi nốt nhạc vàng."
  scaligers_military_ambitions: "Tham vọng quân sự của Scaligeri"
- scaligers_military_ambitions_desc: "Gia tộc Scaligeri không chỉ mơ ước cai trị $VER$, mà còn muốn biến nó thành một cường quốc $lombard$. Các chiến dịch của họ lan rộng khắp Thung lũng Po, đụng độ với $ML$, $VEN$ và Padua. Tham vọng này để lại dấu ấn dưới hình thức các thị trấn được củng cố, các đội quân tinh nhuệ và một triều đình thúc đẩy cải cách quân sự."
+ scaligers_military_ambitions_desc: "Đấu trường của Verona là một trong những di tích La Mã được bảo tồn tốt nhất ở Ý, và chúng ta đã biến nó thành sân khấu cho những #italic Spettacoli#! công cộng lớn nhất phương Bắc: đấu bò, diễu hành và các cuộc thi tài của thị dân, thu hút đám đông từ Venice và #italic Terraferma#! đổ về suốt nhiều ngày. Không thành phố nào khác có thể mang đến quy mô trình diễn như vậy giữa lòng kiến trúc đá La Mã cổ, và truyền thống ấy đã gắn liền với cách Verona hiểu về chính mình: một nền cộng hòa vẫn đang phô bày bản sắc trước hàng ngàn nhân chứng trong không gian được dựng nên từ hai ngàn năm trước. Tiếng tăm về sự huy hoàng công cộng này lan khắp miền bắc Ý, kéo đến những vị khách mà tiền họ tiêu và thư họ gửi về làm rạng danh ta hơn bất cứ sứ thần nào."
 
  pad_the_accademia: "The Accademia Patavina"
  pad_the_accademia_desc: "We establish the #italic Accademia Patavina di Scienze Lettere ed Arti#! to gather the leading scholars, physicians, and men of letters of the city into a single institution with the formal backing of the state, a structure that turns the individual brilliance of the university's faculty into a sustained collective enterprise capable of undertaking projects no single professor could manage. The Accademia provides a forum where the results of the university's research meet the practical needs of administration and commerce, making learned expertise available to the state at a fraction of the cost of maintaining separate advisory bodies. Organized scholarship gives our court an unusual depth of technical and administrative counsel and keeps in our service talented men who might otherwise seek the grander stages of larger states."
@@ -4986,7 +4986,7 @@
  cth_merchant_legacy: "Di sản thương gia"
  cth_merchant_legacy_desc: "Các hạm đội thương mại của người Phoenicia đã đi lại khắp Địa Trung Hải trong nhiều thế kỷ. Di sản kinh tế này có nghĩa là chúng ta hiệu quả hơn — và tàn nhẫn hơn — trong thương mại. Chúng ta sẽ một lần nữa nắm quyền kiểm soát dòng chảy hàng hóa!"
  cth_cothons: "Cothon"
- cth_cothons_desc: "[1#] cothon#! cổ đại của người Carthage là một kỳ tích công nghệ giúp thúc đẩy việc đóng tàu hiệu quả. Giờ đây, di sản vĩ đại này sẽ đóng vai trò là bản mẫu cho toàn bộ đất nước chúng ta. Nghiên cứu các kỹ thuật đóng tàu cổ đại cho phép chúng ta một lần nữa vượt trội trong lĩnh vực này, và hải quân $CTH_ADJ$ sẽ sớm thống trị Địa Trung Hải."
+ cth_cothons_desc: "#italic Cothon#! cổ xưa của Carthage là một quân cảng hình tròn với hai trăm hai mươi bến đậu có mái che, các ụ tàu khô và một hòn đảo trung tâm làm sở chỉ huy cho đô đốc, đủ sức trang bị cả một hạm đội chỉ trong vài ngày mà ngoài khơi không hề nhìn thấy. Thợ đóng tàu của ta đang tái dựng công trình ấy trên đáy cảng, đồng thời kéo cộng đồng Phoenicia tha hương ở Gadir, Lixus, Mogador và Tharros trở về quê nhà để làm thủy thủ cho những con tàu vừa rời đà. Các cothon được phục dựng đem lại cho $CTH$ tốc độ đóng tàu nhanh chóng và nguồn thủy thủ dồi dào mà không xưởng tàu chữ nhật nào của châu Âu sánh kịp."
  cth_legacy_of_hannon: "Di sản của Hannon"
  cth_legacy_of_hannon_desc: "Hannon Thủy Thủ là một nhà thám hiểm huyền thoại thời cổ đại, người đã mạo hiểm đi sâu vào phía nam bờ biển châu Phi. Chúng ta sẽ noi theo tấm gương của ông, và thực hiện các chuyến thám hiểm để khôi phục lại đế chế thương mại đã mất của chúng ta. Lần này, chúng ta sẽ đẩy mạnh các cuộc thám hiểm hơn nữa, tìm kiếm những cơ hội thương mại mới trên toàn thế giới."
  cth_punic_global_trade: "Thương mại toàn cầu Punic"
@@ -5647,7 +5647,7 @@
  arm_mountain_armies: "Đội quân miền núi"
  arm_mountain_armies_desc: "$ARM$ là một vùng đất nhiều núi. Người dân chúng tôi đã thích nghi với địa hình này qua nhiều thế kỷ và đã phát triển nhiều cách để tận dụng những ngọn núi đó làm lợi thế cho mình. Quân đội của chúng tôi sẽ sẵn sàng tập hợp khi được triệu tập, tự tin vào sự bảo vệ bổ sung mà môi trường độc đáo của chúng tôi mang lại."
  arm_nakharar_titles: "Danh hiệu Nakharar"
- arm_nakharar_titles_desc: "Hệ thống tước hiệu Nakharar #italic đã được sử dụng liên tục ở $ARM$ từ khi thành lập cho đến thời kỳ $MGE_ADJ$ xâm lược, khi nó sụp đổ. Mặc dù bản thân các tước hiệu không còn được sử dụng nữa, nhưng một số đặc điểm của hệ thống đó vẫn tồn tại, nâng cao khả năng của cả giới quý tộc và quân đội của chúng ta."
+ arm_nakharar_titles_desc: "Hệ thống tước hiệu #italic Nakharar#! được sử dụng liên tục tại $ARM$ từ buổi đầu cho đến khi sụp đổ vào thời các cuộc xâm lược $MGE_ADJ$. Dù bản thân các tước hiệu không còn được dùng, một số đặc trưng của hệ thống ấy vẫn tồn tại, giúp tăng cường năng lực của cả quý tộc lẫn quân đội chúng ta."
  arm_greater_armenia: "Lớn hơn $ARM$"
  arm_greater_armenia_desc: "Trong lịch sử lâu dài và huy hoàng của chúng ta, $ARM_ADJ$ các vương quốc đã trải rộng trên một lãnh thổ rộng lớn, và $armenian_culture$ người dân của chúng ta cũng vậy. Bằng cách noi theo những vương quốc xưa cũ này, chúng ta trở thành ngọn hải đăng của tất cả $armenian_culture$ người dân, những người sẽ vui vẻ đoàn kết dưới sự lãnh đạo của chúng ta."
  arm_highland_fortresses: "Pháo đài vùng cao"
@@ -6076,7 +6076,7 @@
  rade_of_toulon_desc: "Cảng tự nhiên của $toulon$ cung cấp địa điểm lý tưởng cho tham vọng hải quân của chúng ta. Trong khi $marseille$ phát triển mạnh mẽ như viên ngọc thương mại của chúng ta, $toulon$ sẽ là kho vũ khí của $PRO$ và là điểm khởi đầu cho một cường quốc hàng hải trong tương lai."
 
  piqure_de_marseilles: "Piqûre de $marseille$"
- piqure_de_marseilles_desc: "Khắp các xưởng $marseille$, các nghệ nhân khâu những tấm chăn boutis#! tinh xảo theo phong cách $PRO_ADJ$ — được trân trọng khắp $europe$ vì chất lượng và vẻ quyến rũ của chúng. Cũng giống như công quốc của chúng ta, các tác phẩm nghệ thuật được tạo ra trong vương quốc của chúng ta được cấu thành từ nhiều phần được khâu lại thành một tổng thể thống nhất: một vùng đất được chắp vá, giàu kết cấu và văn hóa."
+ piqure_de_marseilles_desc: "Trong các xưởng khắp $marseille$, nghệ nhân khâu những tấm chăn chần #italic boutis#! tinh xảo theo phong cách $PRO_ADJ$, được khắp $europe$ quý chuộng vì chất lượng và vẻ duyên dáng. Cũng như công quốc của ta, các tác phẩm nghệ thuật ra đời trong lãnh thổ được ghép từ nhiều mảnh thành một chỉnh thể thống nhất: một vùng đất chần bông, giàu chất liệu và văn hóa."
 
  #Savoy
  sav_savoyard_flexibility: "$SAV_ADJ$ Ngoại giao"
@@ -6771,7 +6771,7 @@
  swiss_clockwork: "Bậc thầy về cơ khí"
  swiss_clockwork_desc: "Một số kẻ ngốc nghĩ rằng cơ khí chỉ dùng để đo thời gian, nhưng khi chứng kiến sức mạnh của các bánh răng quay, rõ ràng là cơ khí có thể làm được hầu hết mọi thứ mà người ta muốn. Có lẽ chính Đấng Tạo Hóa của Vũ trụ đã lên dây cót cho sự tồn tại như một chiếc đồng hồ và để các bánh răng tự quay, tích tắc trôi qua hàng thế kỷ. Dù sao đi nữa, $SWI_ADJ$ những người thợ làm đồng hồ là những bậc thầy vĩ đại nhất của nghệ thuật này — tất nhiên là ngoại trừ chính Chúa."
  swiss_ambition: "$SWI_ADJ$ Khai sáng"
- swiss_ambition_desc: "Chúng ta không cần phải xây dựng một bản sắc riêng biệt cho đất nước mình, vì người dân của chúng ta sẵn sàng đoàn kết dưới lá cờ của các bang và lý tưởng của liên bang. Nhưng bằng cách tài trợ cho những học giả khai sáng nhất thời đại, chúng ta sẽ có thể định hình một kỷ nguyên mới cho người dân và củng cố những đặc điểm độc đáo của Eidgenossenschaft#! của chúng ta. Chủ nghĩa Helvetism này tạo nên nền tảng của Thời kỳ Khai sáng của chúng ta."
+ swiss_ambition_desc: "Chúng ta không cần phải dựng nên một bản sắc riêng cho đất nước, vì dân ta vốn sẵn lòng tụ họp dưới ngọn cờ của các bang và lý tưởng của liên bang. Nhưng bằng cách tài trợ cho những học giả khai sáng nhất đương thời, ta có thể định hình một thời đại mới cho người $SWI_ADJ$ và củng cố những nét độc đáo của #italic Eidgenossenschaft#!. Chủ nghĩa Helvetic này là nền móng cho phong trào Khai sáng của chúng ta."
  swiss_banking: "$SWI_ADJ$ Ngân hàng"
  swiss_banking_desc: "Chúng tôi là nơi trú ẩn, không chỉ cho những người bị bức hại từ các quốc gia khác, mà còn cho cả tài sản của họ. Trong những hầm chứa rộng lớn, được giấu kín sau những bức tường kiên cố và được bảo vệ bởi những người lính đáng tin cậy nhất của chúng tôi, chúng tôi sẽ là nơi tốt nhất để mọi công dân của các quốc gia nghèo khó, bị chiến tranh tàn phá trên thế giới cất giữ những vật có giá trị của mình."
 
@@ -6853,7 +6853,7 @@
  dai_thuan_thien_desc: "$dai_thuan_thien$, hay Thiên Ý, là tên của thanh kiếm huyền thoại do người giải phóng của chúng ta, Lê Lợi, sử dụng. Theo truyền thuyết, thanh kiếm đã ban cho ông sức mạnh của ngàn người, đủ để cuối cùng lật đổ ách thống trị $CHI_ADJ$. Nhiều người trong nước ta coi Lê Lợi là hiện thân hoàn hảo của một nhà lãnh đạo lý tưởng."
  
  dai_lang: "Làng tự trị Việt Nam"
- dai_lang_desc: "Nông thôn Việt Nam được xây dựng trên sức mạnh bền bỉ của các làng #italic, những ngôi làng tự trị thể hiện nguyên tắc: 'tập tục làng xã có trọng lượng hơn luật pháp của nhà vua'. Trên vùng đất núi non hiểm trở và sông ngòi quanh co, những cộng đồng này tự quản lý, lập dân quân địa phương, thu thuế hiệu quả và duy trì quyền lực hoàng gia ở cấp cơ sở."
+ dai_lang_desc: "Nông thôn Việt Nam được xây dựng trên sức mạnh bền bỉ của #italic làng#!, những cộng đồng tự trị thể hiện nguyên tắc 'phép vua thua lệ làng'. Trên mảnh đất núi non hiểm trở và sông ngòi uốn lượn, các làng tự quản lấy mình, lập dân binh, thu thuế hiệu quả và giữ gìn uy quyền triều đình ngay từ gốc rễ."
 
  nghia_quan: "Nghĩa Quân"
  nghia_quan_desc: "Trong suốt chiều dài lịch sử, #italic Nghĩa Quân#! — 'dân quân chính nghĩa' — đã đứng lên bảo vệ đất nước trong những thời điểm nguy hiểm. Gồm những người nông dân, học giả và những người yêu nước địa phương, họ đã chống lại cả quân xâm lược nước ngoài và bạo ngược trong nước. Mặc dù mang tính chất không chính quy, nhưng lòng dũng cảm và sự tận tâm với đất nước đã biến họ thành một lực lượng đáng gờm khi được huy động."
@@ -7096,7 +7096,7 @@
 
  #Japanese unique
  kgk_omi_genji: "Ōmi-Genji"
- kgk_omi_genji_desc: "Chúng tôi là Ōmi-Genji, hậu duệ của nhánh Uda Genji thuộc gia tộc Minamoto, những người đã cai trị Ōmi với tư cách là Shugo cha truyền con nối #italic qua nhiều thế hệ. Vị thế vững chắc của chúng tôi mang lại cho chúng tôi tính hợp pháp không thể nghi ngờ để bảo vệ và cai trị lãnh địa tổ tiên của mình."
+ kgk_omi_genji_desc: "Chúng ta là Ōmi-Genji, hậu duệ của chi Uda Genji thuộc dòng họ Minamoto, đã đời đời cai quản Ōmi với tư cách #italic Shugo#! thế tập. Vị thế vững chắc ấy cho ta quyền chính danh không thể tranh cãi để bảo vệ và cai trị lãnh địa tổ tiên."
  kgk_emerging_clan: "Gia tộc mới nổi"
  kgk_emerging_clan_desc: "Mặc dù có dòng dõi lừng lẫy, gia tộc chúng tôi còn rất non trẻ, vì việc tách khỏi gia tộc Sasaki chỉ mới diễn ra gần đây. Người dân trong gia tộc rất mong muốn chứng tỏ giá trị của mình với tư cách là hậu duệ của một dòng họ độc lập."
  akt_march_of_akita: "Tháng 3 năm $akita$"
@@ -7212,7 +7212,7 @@
  ogs_ogasawara_ryu: "Ogasawara-Ryū"
  ogs_ogasawara_ryu_desc: "Trong xã hội chúng ta, nhiều thứ được đánh giá cao theo những hình thức truyền thống. Chúng ta đã chính thức hóa hệ thống võ thuật và nghi thức dành cho samurai kể từ khi người sáng lập gia tộc, Ogasawara Nagakiyo, thành lập một trường phái đặc biệt, nơi tất cả samurai phải đến để học các kỹ thuật đúng đắn."
  ogs_shinano_shugo: "$shinano_province$ Shugo"
- ogs_shinano_shugo_desc: "Gia tộc chúng ta thuộc một nhánh nhỏ của gia tộc Minamoto và cai trị tỉnh $shinano_province$ với tư cách là Shugo#! của tỉnh này. Vùng đất của chúng ta nhiều núi non hiểm trở và không mấy thân thiện với nhiều người. Tuy nhiên, đối với người dân chúng ta, từ lâu nó đã là một phần không thể thiếu trong hệ thống phòng thủ chống lại ngoại xâm. Chúng ta hãy mang kinh nghiệm này theo mình đến bất cứ nơi nào quân đội chúng ta tiến đến, và luôn đảm bảo thu thập đầy đủ thông tin về địa hình ở bất kỳ khu vực nào chúng ta giao chiến."
+ ogs_shinano_shugo_desc: "Gia tộc ta thuộc một chi của dòng Minamoto và cai trị tỉnh $shinano_province$ với tư cách #italic Shugo#!. Đất đai của ta nhiều núi non và không mấy niềm nở với người ngoài. Nhưng với dân ta, từ lâu nó đã là một phần không thể tách rời của hệ thống phòng thủ trước ngoại địch. Hãy mang theo kinh nghiệm ấy đến bất cứ nơi nào quân ta đặt chân, và luôn nắm thật rõ địa hình của mọi vùng nơi ta giao chiến."
  ogs_kiso_uma: "Kiso-Uma"
  ogs_kiso_uma_desc: "Chúng tôi ưa chuộng giống ngựa đến từ vùng Kiso. Chúng không cao và nhanh bằng các giống ngựa khác, nhưng bù lại chúng có sức bền cao và đủ khỏe để sống sót trên núi."
  ogs_improvment_of_nakasendo: "Cải thiện Nakasendō"
@@ -7242,7 +7242,7 @@
  stk_eastern_coalitions: "Liên minh phía Đông"
  stk_eastern_coalitions_desc: "Bất chấp các bộ tộc thù địch xung quanh, chúng ta luôn tự coi mình là một bên thứ ba hợp lý để các bộ tộc khác có thể liên kết và bảo vệ chống lại quân xâm lược. Truyền thống liên minh phương Đông này sẽ phục vụ chúng ta tốt, miễn là chúng ta đảm bảo rằng các bộ tộc dựa vào chúng ta không bao giờ phải lo lắng về sự an toàn."
  sba_multiple_shugo: "Nhiều Shugo"
- sba_multiple_shugo_desc: "Chúng ta đã được phong làm Shugo#! của nhiều tỉnh. Việc quản lý tất cả vùng đất này sẽ giúp chúng ta giàu có nhờ doanh thu từ những cánh đồng lúa màu mỡ và các xưởng sản xuất của những nghệ nhân lành nghề nhất trong vùng."
+ sba_multiple_shugo_desc: "Chúng ta đã được phong làm #italic Shugo#! của nhiều tỉnh. Cai quản toàn bộ vùng đất này sẽ làm ta giàu lên nhờ nguồn thu từ những ruộng lúa phì nhiêu và xưởng của các nghệ nhân lành nghề nhất vùng."
  sba_access_to_northern_japan: "Ōshū Ties"
  sba_access_to_northern_japan_desc: "Tỉnh Ōshū là quê hương thứ hai của chúng ta và là nơi khởi nguồn của gia tộc chúng ta. Chúng ta phải tận dụng mối quan hệ với Ōshū để có được một số giống ngựa chiến mạnh mẽ đặc trưng của vùng đất đó."
  sba_shiba_retainers: "$SBA$ Người giữ trẻ"
@@ -7286,7 +7286,7 @@
  ues_strong_dynastic_ties: "Mối quan hệ gia tộc bền chặt"
  ues_strong_dynastic_ties_desc: "Gia đình chúng tôi xuất thân từ dòng dõi danh giá của $fujiwara_dynasty$, và chúng tôi cũng có mối quan hệ mật thiết với $ashikaga_dynasty$, vì mẹ của $ashikaga_dynasty$ Takauji là thành viên của gia tộc chúng tôi. Những mối quan hệ dòng dõi này sẽ vô cùng quý giá cho sự thịnh vượng của chúng tôi."
  ues_double_shugo: "Shugo kép"
- ues_double_shugo_desc: "Chúng tôi đã được bổ nhiệm làm Shugo#! của cả hai tỉnh $kouzuke_province$ và $tango_province$. Vùng đất trù phú của chúng là điểm khởi đầu hoàn hảo cho sự bành trướng của chúng tôi."
+ ues_double_shugo_desc: "Chúng ta đã được bổ nhiệm làm #italic Shugo#! của cả hai tỉnh $kouzuke_province$ và $tango_province$. Đất đai trù phú nơi đây là điểm khởi đầu hoàn hảo cho công cuộc bành trướng của ta."
  ues_eastern_power: "Sức mạnh phương Đông"
  ues_eastern_power_desc: "Mặc dù chúng ta đã được trao lãnh thổ ở cả phía đông và phía tây $japan_region$, nhưng chính ở phía đông chúng ta mới thực sự có thể phát triển mạnh. Lãnh thổ của chúng ta ở đó rất giàu có, và chúng ta có thể thu hút nhiều chiến binh địa phương tài giỏi đến chiến đấu cho sự nghiệp của chúng ta."
  ues_dragon_of_echigo: "Rồng Echigo"
@@ -7828,7 +7828,7 @@
  maori_he_whakaputanga_advance: "He Whakaputanga"
  maori_he_whakaputanga_advance_desc: "Cái gọi là 'Tuyên ngôn Độc lập của New Zealand' là một văn kiện thiết lập một cách dứt khoát một quốc gia thống nhất $maori_culture$ độc lập. Với ngôn từ được tất cả các bên hiểu rõ, các thủ lĩnh của chúng ta cuối cùng có thể đoàn kết và thoát khỏi sự can thiệp của nước ngoài."
  maori_rua_kumara_advance: "Rua Kūmara"
- maori_rua_kumara_advance_desc: "Bằng cách hoàn thiện nghệ thuật trồng và bảo quản củ khoai lang #italic trong những hầm chứa #italic rua #! được xây dựng đặc biệt, chúng ta có thể đảm bảo rằng bụng mình luôn no ngay cả trong những mùa đông khắc nghiệt nhất."
+ maori_rua_kumara_advance_desc: "Khi đã tinh thông nghệ thuật trồng và cất trữ củ #italic kūmara#! trong những #italic rua#!, tức hố chứa được xây riêng, ta có thể bảo đảm rằng dân ta no bụng ngay cả trong những mùa đông khắc nghiệt nhất."
  maori_ta_moko_advance: "Tā Moko"
  maori_ta_moko_advance_desc: "Với những đường cong và hình xoắn ốc phức tạp của #italic Tā Moko#!, chúng tôi khắc sắc tố một cách nghi lễ lên chính làn da của mình, biến cơ thể chúng tôi thành những tấm thảm sống động của danh dự và lịch sử."
  maori_te_reo_advance: "Te Reo"
@@ -7886,7 +7886,7 @@
  grand_dukes_army: "Quân đội của Đại Công tước"
  grand_dukes_army_desc: "Chỉ huy quân đội là nhiệm vụ quan trọng nhất của Đại Công tước, người được bổ nhiệm cai trị Cộng hòa Veche. Dưới sự lãnh đạo mạnh mẽ và giàu kinh nghiệm như vậy, quân đội của chúng ta sẽ trở nên thiện chiến hơn nhiều trong trận chiến."
  ushkuiniks: "Những người Ushkuynik"
- ushkuiniks_desc: "Những tên cướp biển Ushkuynik #italic giống người Viking từng là một công cụ hữu ích để trấn áp các đối thủ của chúng ta. Thật không may, chúng ta đã buộc phải ngừng sử dụng chúng do sự can thiệp của nước ngoài, chủ yếu là từ Moscow. Chúng ta nên bắt đầu tài trợ cho chúng một lần nữa, và gửi những tên cướp biển này đi cướp bóc ở những vùng biển xa hơn — điều đó sẽ cho mọi người thấy ai mới là những ông chủ thực sự của phương Bắc!"
+ ushkuiniks_desc: "Những tên cướp biển #italic Ushkuynik#! kiểu Viking từng là công cụ hữu hiệu để trấn áp các đối thủ cạnh tranh. Đáng tiếc, ta đã buộc phải ngừng dùng chúng do sự can thiệp từ bên ngoài, chủ yếu là từ Moscow. Ta nên tài trợ cho chúng trở lại và sai bọn cướp biển này đi cướp phá những bến bờ xa hơn — khi ấy ai cũng sẽ thấy đâu là chủ nhân thực sự của phương Bắc!"
  baltic_shipyard: "Xưởng đóng tàu Baltic"
  baltic_shipyard_desc: "Chúng ta sẽ xây dựng một xưởng đóng tàu hoành tráng trên bờ biển phía đông Biển Baltic và thống trị thương mại quốc tế!"
  birch_bark_manuscript: "Bản thảo vỏ cây bạch dương"

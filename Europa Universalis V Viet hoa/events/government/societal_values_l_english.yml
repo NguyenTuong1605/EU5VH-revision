@@ -243,7 +243,7 @@
  STATIC_MODIFIER_NAME_focus_on_covert_actions: "Hành động bí mật"
  STATIC_MODIFIER_DESC_focus_on_covert_actions: "Việc chúng ta tập trung vào các hoạt động bí mật đang hạn chế khả năng của đội ngũ ngoại giao."
  societal_values.508.title: "Các điệp viên của chúng ta phát hiện ra một viên chức giỏi."
- societal_values.508.desc: "Các nhà ngoại giao của chúng ta luôn tìm kiếm những người lao động giỏi và có năng lực vì lợi ích của vương quốc. Giờ đây, một trong những nhà ngoại giao của chúng ta đã tìm thấy một người xuất thân thấp kém nhưng thực sự tài năng, người có thể được tuyển dụng vào một bộ phận của chính phủ. Chúng ta nên bố trí anh ta ở đâu?"
+ societal_values.508.desc: "Các nhà ngoại giao của chúng ta luôn tìm kiếm những người lao động giỏi và có năng lực vì lợi ích của vương quốc. Giờ đây, một trong những nhà ngoại giao của chúng ta đã tìm thấy một người xuất thân thấp kém nhưng thực sự tài năng, người có thể được tuyển dụng vào một bộ phận của chính phủ. Chúng ta nên bố trí anh ta ở đâu?\n\n"
  societal_values.508.a: "...trong quản trị"
  societal_values.508.b: "...trong lĩnh vực Ngoại giao"
  societal_values.508.c: "...trong quân đội"
@@ -876,12 +876,12 @@
  societal_values.2003.c: "Hãy để các nhà sản xuất tự lo liệu."
 
  societal_values.2004.t: "Sự xói mòn của nghề thủ công"
- societal_values.2004.desc: "Khi nền kinh tế của chúng ta tìm cách phát triển hơn nữa và đáp ứng nhu cầu của dân số, các xưởng thủ công dần dần biến thành các nhà máy sản xuất. Nơi mà trước đây các nghệ sĩ dành sự chăm sóc tỉ mỉ cho từng tác phẩm, giờ đây công nhân làm việc theo lịch trình chặt chẽ để sản xuất hàng loạt các sản phẩm tiêu chuẩn hóa. Thật khó để phản bác lại kết quả này, nhưng nhiều người tự hỏi liệu năng suất cao hơn có đáng với tiêu chuẩn chất lượng thấp hơn và sự tàn phai của cái đẹp hay không."
+ societal_values.2004.desc: "Khi nền kinh tế của chúng ta tìm cách phát triển hơn nữa và đáp ứng nhu cầu của dân số, các xưởng thủ công dần dần biến thành các nhà máy sản xuất. Nơi mà trước đây các nghệ sĩ dành sự chăm sóc tỉ mỉ cho từng tác phẩm, giờ đây công nhân làm việc theo lịch trình chặt chẽ để sản xuất hàng loạt các sản phẩm tiêu chuẩn hóa. Thật khó để phản bác lại kết quả này, nhưng nhiều người tự hỏi liệu năng suất cao hơn có đáng với tiêu chuẩn chất lượng thấp hơn và sự tàn phai của cái đẹp hay không.\n\n"
  societal_values.2004.a: "Tiêu chuẩn hóa là con đường đúng đắn."
  societal_values.2004.b: "Chúng ta phải quay trở lại với nghề thủ công."
 
  societal_values.2005.t: "Cộng đồng nông nghiệp"
- societal_values.2005.desc: "Trong thời đại thay đổi nhanh chóng này, những phương thức truyền thống của chúng ta đã dẫn đến sự hồi sinh của cộng đồng nông nghiệp. Mặc dù có lẽ không năng suất bằng các trung tâm đô thị nhộn nhịp, nhưng chúng mang lại mức độ bền vững và sự gắn kết xã hội mà nếu không có rất nhiều thời gian và công sức thì không thể đạt được. Có lẽ chúng ta nên khuyến khích sự hồi sinh này để tiếp tục gặt hái những lợi ích từ nền kinh tế truyền thống của chúng ta?"
+ societal_values.2005.desc: "Trong thời đại thay đổi nhanh chóng này, những phương thức truyền thống của chúng ta đã dẫn đến sự hồi sinh của cộng đồng nông nghiệp. Mặc dù có lẽ không năng suất bằng các trung tâm đô thị nhộn nhịp, nhưng chúng mang lại mức độ bền vững và sự gắn kết xã hội mà nếu không có rất nhiều thời gian và công sức thì không thể đạt được. Có lẽ chúng ta nên khuyến khích sự hồi sinh này để tiếp tục gặt hái những lợi ích từ nền kinh tế truyền thống của chúng ta?\n\n"
  societal_values.2005.a: "Hãy khuyến khích sự phục hưng."
  societal_values.2005.b: "Thay vào đó, hãy hướng tới quá trình đô thị hóa."
 
@@ -907,14 +907,14 @@
  societal_values.2009.b: "Bắt buộc sử dụng tiền xu."
 
  societal_values.2010.t: "Sự trỗi dậy của Nhà Thương mại"
- societal_values.2010.desc: "Chính những quy định từng đảm bảo chất lượng và tính nhất quán trong các sản phẩm của phường hội giờ đây lại bị xem là hạn chế đối với hoạt động kinh doanh. Ai có thể tham gia, cái gì được sản xuất, bán ở đâu và bán cho ai đều là những điều mà các phường hội thường quản lý rất nghiêm ngặt. Thế hệ thương nhân trẻ hơn coi những quy định từng mang tính bảo vệ này không hơn gì những trở ngại đối với một nền kinh tế đang phát triển nhanh chóng và một ngành kinh doanh đang thay đổi nhanh chóng. Do đó, các nhà buôn đã bắt đầu làm lu mờ các phường hội, chúng mang lại nhiều tự do và cơ hội hơn, nhưng lại coi thường cấu trúc phường hội truyền thống từng là cốt lõi của nhiều cộng đồng."
+ societal_values.2010.desc: "Chính những quy định từng đảm bảo chất lượng và tính nhất quán trong các sản phẩm của phường hội giờ đây lại bị xem là hạn chế đối với hoạt động kinh doanh. Ai có thể tham gia, cái gì được sản xuất, bán ở đâu và bán cho ai đều là những điều mà các phường hội thường quản lý rất nghiêm ngặt. Thế hệ thương nhân trẻ hơn coi những quy định từng mang tính bảo vệ này không hơn gì những trở ngại đối với một nền kinh tế đang phát triển nhanh chóng và một ngành kinh doanh đang thay đổi nhanh chóng. Do đó, các nhà buôn đã bắt đầu làm lu mờ các phường hội, chúng mang lại nhiều tự do và cơ hội hơn, nhưng lại coi thường cấu trúc phường hội truyền thống từng là cốt lõi của nhiều cộng đồng.\n\n"
  societal_values.2010.a: "Nền kinh tế phát triển là điều tất yếu."
  societal_values.2010.b: "Các phường hội phải duy trì vị thế thống trị!"
  trade_houses_over_guilds: "Hãy tập trung vào các nhà buôn hơn là các phường hội."
  guilds_over_trade_houses: "Hãy tập trung vào các phường hội hơn là các nhà buôn."
 
  societal_values.2011.t: "Nghệ sĩ cá nhân"
- societal_values.2011.desc: "Với sự trỗi dậy của hệ thống bảo trợ, các nghệ sĩ cá nhân bắt đầu nổi lên trên thế giới. Trước đây, nghệ thuật thường được sản xuất trong các xưởng bởi các nhóm người vô danh, nhưng giờ đây, các nghệ sĩ nổi tiếng đã bắt đầu xuất hiện, định giá tác phẩm của họ ở mức cao hơn. Nhiều người coi đây là sự khởi đầu tiềm năng của một kỷ nguyên nghệ thuật mới, nhưng nhiều người lo ngại rằng mọi thứ có thể vượt khỏi tầm kiểm soát. Việc cho phép các nghệ sĩ trở nên nổi tiếng ảnh hưởng đến giá cả nghệ thuật, làm giảm quyền lực của các xưởng vẽ, và thậm chí có thể dẫn đến việc các nghệ sĩ cuối cùng trở thành một phần của giới thượng lưu."
+ societal_values.2011.desc: "Với sự trỗi dậy của hệ thống bảo trợ, các nghệ sĩ cá nhân bắt đầu nổi lên trên thế giới. Trước đây, nghệ thuật thường được sản xuất trong các xưởng bởi các nhóm người vô danh, nhưng giờ đây, các nghệ sĩ nổi tiếng đã bắt đầu xuất hiện, định giá tác phẩm của họ ở mức cao hơn. Nhiều người coi đây là sự khởi đầu tiềm năng của một kỷ nguyên nghệ thuật mới, nhưng nhiều người lo ngại rằng mọi thứ có thể vượt khỏi tầm kiểm soát. Việc cho phép các nghệ sĩ trở nên nổi tiếng ảnh hưởng đến giá cả nghệ thuật, làm giảm quyền lực của các xưởng vẽ, và thậm chí có thể dẫn đến việc các nghệ sĩ cuối cùng trở thành một phần của giới thượng lưu.\n\n"
  societal_values.2011.a: "Tất cả chúng ta đều xứng đáng được tỏa sáng."
  societal_values.2011.b: "Nghệ thuật thuộc về xưởng vẽ."
 
@@ -929,7 +929,7 @@
  societal_values.2013.b: "Cấm mua bán đất trái phép."
 
  societal_values.2014.t: "Công lý chuyên nghiệp"
- societal_values.2014.desc: "Khi xã hội của chúng ta dần xa rời các giá trị của phán quyết do cộng đồng nắm giữ, các tòa án với những người dân thường đang dần được thay thế bằng các chuyên gia pháp lý. Trong quá khứ, công lý được thực thi dựa trên phong tục và truyền thống của cộng đồng, và sự khôn ngoan của các thành viên quan trọng nhất, nhưng nhận thức ngày càng cao về quyền của cá nhân đã dẫn đến sự gia tăng số lượng thẩm phán hành động thay mặt cộng đồng để hòa giải các tranh chấp. [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] \n\n Mặc dù sự thay đổi này đảm bảo rằng công lý được chuẩn hóa tốt hơn trên toàn cộng đồng, nhưng nó đã khiến các cộng đồng trở nên xa rời quá trình này, khao khát những ngày mà công lý là trách nhiệm chung của cả thị trấn."
+ societal_values.2014.desc: "Khi xã hội của chúng ta dần xa rời các giá trị của phán quyết do cộng đồng nắm giữ, các tòa án với những người dân thường đang dần được thay thế bằng các chuyên gia pháp lý. Trong quá khứ, công lý được thực thi dựa trên phong tục và truyền thống của cộng đồng, và sự khôn ngoan của các thành viên quan trọng nhất, nhưng nhận thức ngày càng cao về quyền của cá nhân đã dẫn đến sự gia tăng số lượng thẩm phán hành động thay mặt cộng đồng để hòa giải các tranh chấp. [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] \n\n Mặc dù sự thay đổi này đảm bảo rằng công lý được chuẩn hóa tốt hơn trên toàn cộng đồng, nhưng nó đã khiến các cộng đồng trở nên xa rời quá trình này, khao khát những ngày mà công lý là trách nhiệm chung của cả thị trấn.[ROOT.GetCountry.GetFlavorRank]"
  societal_values.2014.a: "Hãy đón nhận những giám khảo chuyên nghiệp."
  societal_values.2014.b: "Khuyến khích tinh thần công bằng cộng đồng."
 
@@ -969,7 +969,7 @@
  merchant_power_key_local_trade_focus: "Tập trung vào thương mại địa phương"
 
  societal_values.2022.t: "Tình nguyện viên cựu chiến binh nước ngoài"
- societal_values.2022.desc: "Trong lúc khó khăn, chính sách đối ngoại của chúng ta đã đến giúp đỡ. Một số ít cựu chiến binh nước ngoài đã đến hỗ trợ chúng ta, mang theo những chiến thuật đã được chứng minh mà quân đội của chúng ta có thể sử dụng để nâng cao hiệu quả chiến đấu. Chấp nhận sự giúp đỡ của họ sẽ cải thiện khả năng chiến tranh của chúng ta, mặc dù việc từ chối họ có thể báo hiệu rằng chúng ta đã đủ mạnh."
+ societal_values.2022.desc: "Trong lúc khó khăn, chính sách đối ngoại của chúng ta đã đến giúp đỡ. Một số ít cựu chiến binh nước ngoài đã đến hỗ trợ chúng ta, mang theo những chiến thuật đã được chứng minh mà quân đội của chúng ta có thể sử dụng để nâng cao hiệu quả chiến đấu. Chấp nhận sự giúp đỡ của họ sẽ cải thiện khả năng chiến tranh của chúng ta, mặc dù việc từ chối họ có thể báo hiệu rằng chúng ta đã đủ mạnh.\n\n"
  societal_values.2022.a: "Chào mừng các tình nguyện viên."
  societal_values.2022.b: "Chúng tôi đang làm tốt với đội ngũ nhân viên của mình."
 
@@ -980,7 +980,7 @@
  STATIC_MODIFIER_NAME_generic_minor_research_bonus: "Những nỗ lực nghiên cứu nhỏ"
 
  societal_values.2024.t: "Niềm hứng khởi khám phá!"
- societal_values.2024.desc: "Xã hội chúng ta, như được phản ánh qua chính trị bên ngoài, rất coi trọng người khác. Thông thường, điều này chỉ có nghĩa là giao thiệp với những người hàng xóm, nhưng trong thời đại khám phá này, mọi người không khỏi hào hứng với viễn cảnh gặp gỡ và tương tác với các nền văn hóa nước ngoài từ những vùng đất xa xôi. Sự hào hứng này đã trực tiếp dẫn đến việc quyên góp vật tư và tình nguyện viên cho một trong những cuộc thám hiểm hiện tại của chúng ta. Mong rằng chúng ta sẽ tìm thấy những gì mình đang tìm kiếm."
+ societal_values.2024.desc: "Xã hội chúng ta, như được phản ánh qua chính trị bên ngoài, rất coi trọng người khác. Thông thường, điều này chỉ có nghĩa là giao thiệp với những người hàng xóm, nhưng trong thời đại khám phá này, mọi người không khỏi hào hứng với viễn cảnh gặp gỡ và tương tác với các nền văn hóa nước ngoài từ những vùng đất xa xôi. Sự hào hứng này đã trực tiếp dẫn đến việc quyên góp vật tư và tình nguyện viên cho một trong những cuộc thám hiểm hiện tại của chúng ta. Mong rằng chúng ta sẽ tìm thấy những gì mình đang tìm kiếm.\n\n"
  societal_values.2024.a: "Chúng tôi hoan nghênh mọi đóng góp của các bạn."
  societal_values.2024.b: "Những nguồn tài nguyên này tốt nhất nên được giữ trong phạm vi tiểu bang của chúng ta..."
 
@@ -998,7 +998,7 @@
  STATIC_MODIFIER_NAME_growing_families: "Gia đình đang phát triển"
 
  societal_values.2027.t: "Chủ nghĩa bảo hộ"
- societal_values.2027.desc: "Các thương nhân của chúng ta không cần phải vật lộn. Trong biên giới của chúng ta, trong thị trường của chúng ta, chúng ta thống trị tất cả mà không cần thắc mắc. Tại sao các thương nhân lại phải vật lộn trong chính thị trường của họ? Tại sao doanh nghiệp của họ lại bị thay thế bởi các doanh nghiệp nước ngoài? Vì lợi ích của quốc gia, chúng ta có cơ hội ban hành một loạt các quy tắc bảo hộ thị trường nhẹ nhàng, ngắn hạn để trao quyền cho các thương nhân của chúng ta và phát triển kinh tế mà không gặp rủi ro. Tất nhiên, nếu chúng ta không ban hành các quy tắc bảo hộ này, có lẽ sẽ có được lợi ích kinh tế tức thời hơn..."
+ societal_values.2027.desc: "Các thương nhân của chúng ta không cần phải vật lộn. Trong biên giới của chúng ta, trong thị trường của chúng ta, chúng ta thống trị tất cả mà không cần thắc mắc. Tại sao các thương nhân lại phải vật lộn trong chính thị trường của họ? Tại sao doanh nghiệp của họ lại bị thay thế bởi các doanh nghiệp nước ngoài? Vì lợi ích của quốc gia, chúng ta có cơ hội ban hành một loạt các quy tắc bảo hộ thị trường nhẹ nhàng, ngắn hạn để trao quyền cho các thương nhân của chúng ta và phát triển kinh tế mà không gặp rủi ro. Tất nhiên, nếu chúng ta không ban hành các quy tắc bảo hộ này, có lẽ sẽ có được lợi ích kinh tế tức thời hơn...[ROOT.GetCountry.GetAdjective]\n\n"
  societal_values.2027.a: "Khách hàng của chúng tôi luôn được ưu tiên hàng đầu."
  societal_values.2027.b: "Tiền vẫn là tiền..."
 
@@ -1013,7 +1013,7 @@
  societal_values.2029.a: "Làm tốt lắm."
 
  societal_values.2030.t: "Trí thức tu viện"
- societal_values.2030.desc: "Ở tiểu bang của chúng ta, các trí thức không ở lì trong nhà, hoặc lãng phí thời gian vào những khái niệm lý thuyết lạ lẫm tại các cơ sở thế tục, mà thay vào đó, họ đến các tu viện và sử dụng trí tuệ thiên phú của mình cho lợi ích của tất cả những gì thiêng liêng. Trên thực tế, điều này có nghĩa là chúng ta được ban phước lành với kiến thức thực tiễn từ các cơ sở tôn giáo của chúng ta, vì lợi ích của người dân, nhà nước và đức tin của chúng ta."
+ societal_values.2030.desc: "Ở tiểu bang của chúng ta, các trí thức không ở lì trong nhà, hoặc lãng phí thời gian vào những khái niệm lý thuyết lạ lẫm tại các cơ sở thế tục, mà thay vào đó, họ đến các tu viện và sử dụng trí tuệ thiên phú của mình cho lợi ích của tất cả những gì thiêng liêng. Trên thực tế, điều này có nghĩa là chúng ta được ban phước lành với kiến thức thực tiễn từ các cơ sở tôn giáo của chúng ta, vì lợi ích của người dân, nhà nước và đức tin của chúng ta.\n\n"
  societal_values.2030.a: "Mong [ROOT.GetCountry.GetReligion.GetGodName] khám phá ra tiên đề thứ năm!"
  societal_values.2030.b: "Đặt câu hỏi về tự nhiên tức là đặt câu hỏi về thần thánh! Hãy dừng lại!"
  STATIC_MODIFIER_NAME_research_is_unholy: "Nghiên cứu bị coi là bất chính"
@@ -1112,7 +1112,7 @@
  societal_values.2108.b: "Hãy phớt lờ những lo ngại của họ."
 
  societal_values.2109.title: "Tình Cảnh Khốn Khổ của Nông Dân"
- societal_values.2109.desc: "Người dân của chúng ta đang phải chịu đựng rất nhiều dưới mức thuế nặng nề. Nhiều người phàn nàn về việc không đủ khả năng mua đủ lương thực để nuôi sống gia đình, đặc biệt là ở những khu vực mất mùa. Với gánh nặng khắc nghiệt này, họ sẽ khó có thể gánh vác trách nhiệm chăm sóc đất đai của chúng ta."
+ societal_values.2109.desc: "Người dân của chúng ta đang phải chịu đựng rất nhiều dưới mức thuế nặng nề. Nhiều người phàn nàn về việc không đủ khả năng mua đủ lương thực để nuôi sống gia đình, đặc biệt là ở những khu vực mất mùa. Với gánh nặng khắc nghiệt này, họ sẽ khó có thể gánh vác trách nhiệm chăm sóc đất đai của chúng ta.[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]"
  societal_values.2109.a: "Quan điểm của họ về địa vị của mình là không liên quan."
  societal_values.2109.b: "Hãy cố gắng làm giảm bớt khó khăn cho họ."
 
@@ -1169,7 +1169,7 @@
  societal_values.2206.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
 
  societal_values.2207.title: "Tự do trên giấy tờ"
- societal_values.2207.desc: "Mặc dù chúng ta đảm bảo một số quyền nhất định cho người dân, kể cả tầng lớp thấp hơn, nhưng đất nước chúng ta vẫn đầy rẫy những hành vi lạm dụng quyền lực của tầng lớp thượng lưu đối với những người mà họ cho là thấp kém hơn. Thuế nặng chỉ làm tăng thêm gánh nặng và những lời phàn nàn về sự thiếu hành động của chúng ta ngày càng gia tăng."
+ societal_values.2207.desc: "Mặc dù chúng ta đảm bảo một số quyền nhất định cho người dân, kể cả tầng lớp thấp hơn, nhưng đất nước chúng ta vẫn đầy rẫy những hành vi lạm dụng quyền lực của tầng lớp thượng lưu đối với những người mà họ cho là thấp kém hơn. Thuế nặng chỉ làm tăng thêm gánh nặng và những lời phàn nàn về sự thiếu hành động của chúng ta ngày càng gia tăng.[ShowPopTypeName('peasants')]"
  societal_values.2207.a: "[ROOT.GetCountry.Custom('common_string_negative')]"
  societal_values.2207.a.tt: "Tất cả chúng ta [ShowPopTypeName('peasants')] [pops|e] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
 

@@ -45,7 +45,7 @@
  insult_against_gbr: "Đã đến lúc mặt trời lặn trên Đế quốc Anh."
  insult_from_arabs: "Mong rằng ngươi sẽ bị khâu sống vào bụng một con lạc đà chết."
  insult_against_craven: "Tôi đề nghị bạn đổi quần đồng phục sang màu nâu."
- insult_against_sinner: "[TARGET_COUNTRY.GetConsort.GetName] có biết bạn nuôi bao nhiêu thị nữ trong phòng mình không?"
+ insult_against_sinner: "[TARGET_COUNTRY.GetGovernment.GetConsort.GetName] có biết ngài giữ bao nhiêu thị nữ trong tẩm cung không?"
  insult_against_hre: "Bạn không phải là người thánh thiện, cũng không phải người La Mã, và cũng không phải một đế chế."
  insult_against_serbia: "Con đại bàng của bạn có hai đầu nhưng không có vương miện."
  insult_against_european_in_india: "Đã đến lúc bạn phải rời đi."

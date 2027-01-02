@@ -9,7 +9,7 @@
  death_of_hayan_wuruk.2.desc: "Chúng tôi đã nhận được báo cáo từ thần dân của chúng tôi ở [target_location.GetName] về các phong trào độc lập đang nổi lên chống lại chính quyền của chúng tôi. Sau khi được thông báo về việc [target_hayan.GetName] qua đời, dường như khát vọng tự trị đã được khơi dậy trở lại. Bất kể tính xác thực của những báo cáo này, và mức độ mà người dân [target_subject.GetAdjective] sẵn sàng cầm vũ khí chống lại chúng tôi, chúng tôi vẫn phải thực hiện các bước để duy trì trật tự!"
  death_of_hayan_wuruk.2.a: "Hãy yêu cầu họ tuyên thệ trung thành."
  death_of_hayan_wuruk.2.b: "Chúng ta không thể phản đối họ, cũng không thể trao cho họ một số quyền tự chủ."
- 
+
  death_of_hayan_wuruk.3.title: "[target_overlord.GetNameWithNoTooltip] Yêu cầu lòng trung thành của chúng ta"
  death_of_hayan_wuruk.3.desc: "Không lâu sau khi [target_hayan.GetName] vĩ đại qua đời, cái gọi là [target_overlord.GetLongName] đang dần chìm vào điên loạn và hỗn loạn. Giữa lúc cuộc tranh giành quyền lực đầy biến động, chúng đến đòi hỏi chúng ta phải thể hiện lòng trung thành. Đây là một động thái hung hăng, rõ ràng là một sự phô trương quyền lực đầy xúc phạm, gây tổn hại đến chúng ta, từ một gia tộc [target_overlord.GetGovernment.GetAdjective] đang tuyệt vọng bám víu vào quyền lực."
  death_of_hayan_wuruk.3.a: "Chúng tôi sẽ tuân thủ."

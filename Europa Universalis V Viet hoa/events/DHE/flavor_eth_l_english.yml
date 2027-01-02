@@ -52,7 +52,7 @@
  flavor_eth.50.a: "Đã đến lúc cần có một thủ đô vĩnh viễn."
  flavor_eth.50.b: "Chúng ta đừng nên đoạn tuyệt với truyền thống."
 
- flavor_eth.60.title: "[ShowLocationName('debra_berhan')] Bị cướp bóc"
+ flavor_eth.60.title: "[ShowLocationNameWithNoTooltip('debra_berhan')] bị Cướp phá"
  flavor_eth.60.entry: "Debre Berhan cướp bóc"
  flavor_eth.60.desc: "Những truyền thống cũ khó mà thay đổi và khi vùng nông thôn [ShowLocationName('debra_berhan')] đang bị cướp phá, kinh đô mới đang bị bỏ rơi bởi tất cả mọi người, từ các cận thần cho đến cậu bé giữ ngựa thấp kém nhất. Chúng ta không còn lựa chọn nào khác ngoài việc khôi phục lại tục lệ có một triều đình lưu động."
  flavor_eth.60.a: "Chúng ta phải chuyển đến các tỉnh."

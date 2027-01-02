@@ -76,7 +76,7 @@ encourage_latin_militarism_action_progress_tooltip: "[army_maintenance|e]: [SCOP
  magister_militum_bureaucracy_desc: "#italic Strategarchia#! thể hiện sự chỉ huy mang tính thể chế của quân đội đế quốc. Các tướng lĩnh được bổ nhiệm, luân chuyển và bị kiềm chế bởi bộ máy quan liêu, đảm bảo rằng sức mạnh quân sự phục vụ nhà nước chứ không phải tham vọng cá nhân. Do đó, chiến tranh trở thành một chức năng hành chính, được điều chỉnh bởi hệ thống cấp bậc chứ không phải lòng trung thành, đồng thời đảm bảo chỉ những người giỏi nhất mới vươn lên vị trí cao nhất."
 
 
- has_unlocked_bureaucracy_via_flavor_byz_31_tt: "Chúng tôi đã mở khóa điều này [bureaucracy|e] thông qua $flavor_byz.31.title$ [event|e] có thể xảy ra sau năm #Y 1400#!"
+ has_unlocked_bureaucracy_via_flavor_byz_31_tt: "Chúng ta đã mở khóa [bureaucracy|e] này thông qua [decision|e] [ShowDecisionName('byz_army_reform_decision')]"
 
  themata_bureaucracy: "Themata"
  themata_bureaucracy_desc: "Được hình thành để đáp ứng áp lực sinh tồn, #italic Thémata#! chia đế chế thành các khu hành chính quân sự cấp tỉnh. Mỗi khu vực này được cai trị bởi một #italic Strategós#! người kết hợp quyền lực dân sự và quân sự, cho phép phòng thủ địa phương nhanh chóng trong khi vẫn chính thức phụ thuộc vào hệ thống cấp bậc hoàng gia."

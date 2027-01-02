@@ -31,19 +31,19 @@
  orthodox_flavor.7.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào các vấn đề giáo sĩ."
  orthodox_flavor.7.a: "Ban hành luật có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]."
  orthodox_flavor.7.b: "Chúng ta phải tìm cách thu một khoản thuế công bằng từ giới tư tế."
- 
+
  orthodox_flavor.8.title: "Thượng hội đồng về quản lý địa phương"
  orthodox_flavor.8.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào công tác quản lý địa phương của chúng ta."
  orthodox_flavor.8.a: "Chúng tôi sẽ chăm sóc tất cả mọi người."
  orthodox_flavor.8.b: "Tăng cường nỗ lực chuyển đổi."
  orthodox_flavor.8.c: "Việc cho phép nghiên cứu các văn bản nước ngoài sẽ mở rộng tầm nhìn của chúng ta..."
- 
+
  orthodox_flavor.9.title: "Thượng hội đồng về các thủ tục của Nội các"
  orthodox_flavor.9.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào các thủ tục của nội các chúng ta."
  orthodox_flavor.9.a: "Đảm bảo Nội các hoạt động hiệu quả."
  orthodox_flavor.9.b: "Tăng cường các nỗ lực nghiên cứu."
  orthodox_flavor.9.c: "Mở rộng bộ máy hành chính hiện tại."
- 
+
  orthodox_flavor.10.title: "Thượng hội đồng về chính sách đối ngoại"
  orthodox_flavor.10.desc: "$orthodox_flavor_synod_prev_string$ Thượng hội đồng này sẽ tập trung vào chính sách đối ngoại của chúng ta."
  orthodox_flavor.10.a: "Việc ban hành luật thành lập đại sứ quán sẽ mang lại lợi ích cho chúng ta."

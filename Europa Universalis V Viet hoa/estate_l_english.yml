@@ -295,7 +295,7 @@
  
  #Frankokratia
  lat_compromise_with_greek_populace: "Thỏa hiệp với người dân [ShowCultureNameWithNoTooltip('greek_culture')]"
- lat_compromise_with_greek_populace_desc: "Mặc dù tầng lớp quý tộc Thập tự chinh cầm quyền vẫn có thể nắm giữ ảnh hưởng lớn, nhưng một số gia tộc [ShowCultureName('greek_culture')] còn lại vẫn sở hữu quyền lực đáng kể của riêng họ. Tìm kiếm sự thỏa hiệp giữa tầng lớp cầm quyền và tầng lớp quý tộc từng quyền lực sẽ là cách tốt nhất để xây dựng một nền cai trị ổn định ở ShowScriptedGeographyName('greece_geography')]."
+ lat_compromise_with_greek_populace_desc: "Dù giới tinh hoa Thập tự quân cầm quyền có thể vẫn nắm ảnh hưởng lớn, một số gia tộc [ShowCultureName('greek_culture')] còn lại vẫn có thế lực đáng kể của riêng mình. Tìm được sự thỏa hiệp giữa giới cầm quyền và giới tinh hoa từng hùng mạnh sẽ là cách tốt nhất để xây dựng nền cai trị ổn định tại [ShowScriptedGeographyName('greece_geography')]."
  lat_latin_crusader_elite: "Thập tự quân tinh nhuệ"
  lat_latin_crusader_elite_desc: "Mặc dù sự sụp đổ của đế chế La Mã có thể đã chia rẽ quân thập tự chinh $nobles_estate$, nhưng họ vẫn duy trì một lực lượng hùng mạnh trên khắp [ShowScriptedGeographyName('greece_geography')] mà không thể bị bỏ qua."
  
@@ -834,7 +834,7 @@
  cas_fuero_viejo_desc: "Chúng tôi đã tập hợp các luật lệ và phong tục rải rác của [ShowEstateTypeName('nobles_estate')] chúng tôi. Việc hệ thống hóa các đặc quyền của họ sẽ là nền tảng cho địa vị cao quý của họ trong vương quốc của chúng tôi."
 
  cas_caballeros_villanos: "Caballeros Villanos"
- cas_caballeros_villanos_desc: "Vùng biên giới của [ShowAreaName('castile_area')] và [ShowAreaName('leon_area')], trong vài thế kỷ qua, đã sản sinh ra một trật tự độc đáo của những người chăn cừu hiệp sĩ. Họ quen với việc dành mùa đông để canh giữ đàn cừu của mình trong các pháo đài biên giới và dành mùa hè để cướp bóc hoặc tiến hành chiến tranh chống lại kẻ thù [ShowReligionGroupAdjective('muslim')] của họ."
+ cas_caballeros_villanos_desc: "Theo #italic fueros#! riêng, các thị trấn ở [ShowAreaName('castile_area')] và [ShowAreaName('leon_area')] tự tập hợp #italic hueste concejil#! mỗi khi hội đồng thị trấn kêu gọi cầm vũ khí, thay vì chịu sự điều động của vương quyền hay các đại lãnh chúa."
 
  cas_regimiento: "Regimiento"
  cas_regimiento_desc: "Regimiento là một hệ thống được thực hiện để quản lý thị trấn và các thành phố của [GetCountry('CAS').GetName] thông qua một số ủy viên hội đồng được bổ nhiệm, những người đến từ hàng ngũ của các gia đình giàu có và quyền lực nhất."

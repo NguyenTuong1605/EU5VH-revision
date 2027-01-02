@@ -8,7 +8,7 @@
  mysticism_vs_jurisprudence.2.a: "Họ sẽ là sự bổ sung đáng hoan nghênh cho đất nước chúng ta."
  mysticism_vs_jurisprudence.2.b: "Việc kết nối với thần thánh không chỉ đơn thuần là việc nghiên cứu sách vở."
  mysticism_vs_jurisprudence.3.title: "Các tổ chức Sufi kêu gọi sự ủng hộ"
- mysticism_vs_jurisprudence.3.desc: "Các hình thức thờ cúng Sufi phổ biến đang trở nên cực kỳ rộng rãi trên khắp thế giới. Nhận thấy tình trạng suy yếu của quân đội chúng ta, các dòng Sufi lớn đã bắt đầu kêu gọi tín đồ của họ cầm vũ khí để hỗ trợ chúng ta chống lại kẻ thù."
+ mysticism_vs_jurisprudence.3.desc: "Các hình thức thờ cúng Sufi phổ biến đang trở nên cực kỳ rộng rãi trên khắp thế giới. Nhận thấy tình trạng suy yếu của quân đội chúng ta, các dòng Sufi lớn đã bắt đầu kêu gọi tín đồ của họ cầm vũ khí để hỗ trợ chúng ta chống lại kẻ thù.[ShowReligionGroupAdjective('muslim')]$rank_county_arabic_ruler_male$"
  mysticism_vs_jurisprudence.3.a: "Chúng ta không thể trông cậy vào những người có khả năng thần bí để được hỗ trợ!"
  mysticism_vs_jurisprudence.3.b: "Chúng ta hãy chào đón những chiến binh đức tin này."
  mysticism_vs_jurisprudence.4.title: "Sự hòa hợp tôn giáo"

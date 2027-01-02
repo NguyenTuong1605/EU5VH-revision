@@ -56,7 +56,7 @@
  flavor_swe_nov.9.title: "Cuộc tranh luận kết thúc!"
  flavor_swe_nov.9.desc: "Cuộc tranh luận giữa [swedish_theologian.GetName] và nhà thần học [novgorod_country.GetAdjective] đã kết thúc. Nó sẽ có những hệ quả đối với tín ngưỡng của mỗi quốc gia."
  flavor_swe_nov.9.a: "Có lẽ họ nói đúng..."
- flavor_swe_nov.9.a.tt: "Cuộc tranh luận thần học #Y sẽ kết thúc trong #Y 3 ngày#!.\n[sweden_country.GetAdjectiveWithNoTooltip] Kỹ năng của nhà thần học: [swedish_theologian.GetTotalAbility]\n[novgorod_country.GetAdjectiveWithNoTooltip] Kỹ năng của nhà thần học: [novgorodian_theologian.GetTotalAbility]"
+ flavor_swe_nov.9.a.tt: "Cuộc #Y Tranh luận Thần học#! sẽ kết thúc sau #Y 3 ngày#!.\nKỹ năng nhà thần học [sweden_country.GetAdjectiveWithNoTooltip]: [swedish_theologian.GetTotalAbility]\nKỹ năng nhà thần học [novgorod_country.GetAdjectiveWithNoTooltip]: [novgorodian_theologian.GetTotalAbility]"
  flavor_swe_nov.10.title: "Thắng cuộc đấu tay đôi!"
  flavor_swe_nov.10.desc: "Nhà thần học của chúng ta đã thắng cuộc tranh luận! Điều này khẳng định rằng lời tuyên xưng của chúng ta là lời tuyên xưng chân chính của Chúa Kitô!"
  flavor_swe_nov.10.desc.auto_win: "Những kẻ ngoại đạo đã không tham gia vào cuộc tranh luận! Điều này khẳng định rằng lời tuyên xưng của chúng ta là lời tuyên xưng chân chính của Chúa Kitô!"

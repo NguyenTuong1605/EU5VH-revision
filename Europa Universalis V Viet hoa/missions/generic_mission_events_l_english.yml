@@ -9,7 +9,7 @@
  upset_both_estates_devastate_target_location_tt: "Các cuộc biểu tình có thể vượt tầm kiểm soát, gây ra thiệt hại nghiêm trọng [target_location.GetName] trong quá trình này"
  protests_die_down_tt: "Các cuộc biểu tình nhanh chóng lắng xuống."
 
- generic_mission_events.5.title: "[target_character2.GetName] Yêu cầu quyên góp"
+ generic_mission_events.5.title: "[target_character2.GetNameWithNoTooltip] Xin Quyên góp"
  generic_mission_events.5.desc: "[target_character2.GetName] đã tiếp cận [target_character1.GetName] với một đề xuất được tính toán kỹ lưỡng. [target_character2.GetSheHe] lập luận rằng một khoản quyên góp hào phóng cho đẳng cấp [mission_target_estate.GetName] sẽ tạo ra các điều kiện cần thiết để mở rộng vai trò của [target_character2.GetHerHis] trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle].\n\nĐề xuất này không chỉ nhằm mục đích nâng cao [target_character2.GetHerHis] vị thế cá nhân mà còn nhằm thắt chặt mối quan hệ giữa [ROOT.GetCountry.GetFlavorRank] và các đẳng cấp."
  generic_mission_events.5.a: "Đưa ra [target_character2.GetHerHim] một đề nghị [target_character2.GetSheHe] không thể từ chối."
  generic_mission_events.5.b: "Chúng tôi không đủ khả năng chi trả những khoản quyên góp này."

@@ -1,10 +1,10 @@
 ﻿l_english:
  HAS_PROP_FORTS_IN_LOC: "Có $NUM|Y$ cấp độ công sự, lan truyền [zone_of_control|e] trên [locations|e] liền kề."
  HAS_FORTS_IN_LOC: "Có $NUM|Y$ cấp độ công sự đơn giản."
- HAS_CITY_WALLS_IN_LOC: "Có [city_walls|e] (tối thiểu [fort|e] Cấp độ: I). Tường không xếp chồng lên nhau với [fort|e] thật."
+ HAS_CITY_WALLS_IN_LOC: "Có  (tối thiểu [fort|e] Cấp độ: I). Tường không xếp chồng lên nhau với [fort|e] thật.[BUILDING_TYPE.GetName]$NUM|Y$"
  INFLUENCE_FORT_ENTRY: "Trong [zone_of_control|e] của [LOCATION.GetName]."
- FORT_FLIPPING: "#T Thay đổi bộ điều khiển#!\n [controller] của @location!$PROV|Y$ đang thay đổi thành $FLIPPER|Y$ do [fort|e] trong $FLIPPINGLOCATION|Y$.\n Tiến độ là $PERCENT|Y2%$."
- CAPITAL_FLIPPING: "#T Thay đổi bộ điều khiển#!\n Bộ điều khiển [controller] của @location!$PROV|Y$ đang thay đổi thành $FLIPPER|Y$ do chúng điều khiển [province_capital|e] trong @location! $FLIPPINGLOCATION|Y$.\nTiến độ là $PERCENT|Y2%$."
+ FORT_FLIPPING: "#T Thay đổi bên kiểm soát#!\n [controller] của @location!$PROV|Y$ đang thay đổi thành $FLIPPER|Y$ do [fort|e] trong $FLIPPINGLOCATION|Y$.\n Tiến độ là $PERCENT|Y2%$."
+ CAPITAL_FLIPPING: "#T Thay đổi bên kiểm soát#!\n Bên kiểm soát [controller] của @location!$PROV|Y$ đang thay đổi thành $FLIPPER|Y$ do chúng kiểm soát [province_capital|e] trong @location! $FLIPPINGLOCATION|Y$.\nTiến độ là $PERCENT|Y2%$."
  FORT_FLIPPING_SLIPPING: "@location!$PROV$ lại đang tuột khỏi $FLIPPER$. Tiến bộ là $PERCENT|Y%$."
  HAS_NO_FORTS: "Không có [forts|e] và không nằm trong [zone_of_control|e]."
 

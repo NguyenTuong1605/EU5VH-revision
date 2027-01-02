@@ -109,7 +109,7 @@
  parliaments.23.b: "Đưa ra những lời hứa cải cách mơ hồ."
 
  parliaments.24.title: "Hỗ trợ tài chính"
- parliaments.24.desc: "Dường như tình hình tài chính eo hẹp hiện tại của chính phủ và những nỗ lực tuyệt vọng của chúng ta trong việc tìm kiếm bất kỳ nguồn kinh phí nào đã trở thành chuyện công khai. Mặc dù điều này chắc chắn sẽ làm tổn hại đến danh tiếng của chúng ta cả trong và ngoài nước, nhưng nó cũng mang lại một số lợi ích, vì một số thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName], đại diện cho [target_location.GetName], đã tiếp cận chúng tôi và đề nghị giúp đỡ. Tuy nhiên, cái giá họ phải trả là sự đại diện lớn hơn trong chính phủ nói chung cũng như các kênh chính thức mà qua đó nhà nước có thể yêu cầu sự giúp đỡ của họ trong tương lai."
+ parliaments.24.desc: "Dường như tình hình tài chính eo hẹp hiện tại của chính phủ và những nỗ lực tuyệt vọng của chúng ta trong việc tìm kiếm bất kỳ nguồn kinh phí nào đã trở thành chuyện công khai. Mặc dù điều này chắc chắn sẽ làm tổn hại đến danh tiếng của chúng ta cả trong và ngoài nước, nhưng nó cũng mang lại một số lợi ích, vì một số thành viên của [ROOT.GetCountry.GetGovernment.GetParliament.GetName], đại diện cho [target_location.GetName], đã tiếp cận chúng tôi và đề nghị giúp đỡ. Tuy nhiên, cái giá họ phải trả là sự đại diện lớn hơn trong chính phủ nói chung cũng như các kênh chính thức mà qua đó nhà nước có thể yêu cầu sự giúp đỡ của họ trong tương lai.[ROOT.GetCountry.GetName]"
  parliaments.24.a: "Hãy trao cho họ quyền đại diện lớn hơn."
  parliaments.24.b: "Hãy từ chối nhận tiền của họ."
  parliaments.24.c: "Hứa sẽ xem xét ý kiến của họ."

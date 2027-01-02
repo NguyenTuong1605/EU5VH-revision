@@ -1,7 +1,7 @@
 ﻿l_english:
  #
  # Warnings
- UNSTABLE_UNION_WARNING: "#Y Điều này $game_concept_succession_law$ có thể gây ra những hậu quả không mong muốn đối với bất kỳ công đoàn nào của chúng ta hiện tại hoặc trong tương lai.#!"
+ UNSTABLE_UNION_WARNING: "#Y Điều này $game_concept_succession_law$ có thể gây ra những hậu quả không mong muốn đối với bất kỳ liên hiệp nào của chúng ta hiện tại hoặc trong tương lai.#!"
  #
  # Custom Tags
  cannot_be_transferred: "Không thể chuyển nhượng"
@@ -211,7 +211,7 @@
 
  #
  # Heir Selection custom rules
- supported_heirs_rule: "• Các nhân vật phải được hỗ trợ bởi một quốc gia nước ngoài bằng cách sử dụng [ShowRelationTypeName('support_heir')] hoặc được chúng tôi ưu tiên thông qua [ShowCharacterInteractionName('favor_heir')]"
+ supported_heirs_rule: "• Nhân vật phải được một nước ngoài ủng hộ bằng [ShowRelationTypeName('support_heir')] hoặc được ta ưu ái qua [ShowGenericActionName('favor_heir')]"
  no_female_heirs_for_poland: "• Heir can NOT be female for [GetCountry('POL').GetName]"
  own_characters_first_rule: "• Characters of the home country have a higher priority"
  #
@@ -319,12 +319,12 @@
  ESTATE_OPINION_ENTRY_FORMAT: "$KEY$: $VALUE|+=2$"
  ESTATE_OPINION_OF: "[ESTATE.GetNameWithNoTooltip] có $VAL$ ý kiến về [TARGET_COUNTRY.GetNameWithNoTooltip]"
  GRANT_PRIVILEDGE_ALREADY: "@trigger_no! Chúng tôi đã cấp [ESTATE_PRIVILEGE.GetName] cho [ESTATE.GetName]"
- GRANT_PRIVILEDGE_TT: "Việc cấp cho [ESTATE.GetName] với chi phí $COST$ sẽ mang lại \n[ESTATE_PRIVILEGE.GetEffectText]\n\n và sẽ có tác động sau đây đến [estate_satisfaction|e]\n[ESTATE.GetName]: $IMPACT$\n$OTHER$"  
+ GRANT_PRIVILEDGE_TT: "Việc ban cho [ESTATE.GetName] sẽ tác động đến [estate_satisfaction|e] như sau\n[ESTATE.GetName]: $IMPACT$\n$OTHER$"  
  ANNOY_OTHER_ESTATE: "[ESTATE.GetName]: $VAL|+=2%$ ([ESTATE.GetSatisfaction|%]@satisfaction!)"
  
  ESTATE_LOCATIONS_POWER_TITLE: "Vị trí sức mạnh của [ESTATE.GetName] trong [COUNTRY.GetName]"
  ESTATE_LOCATIONS_POWER_ENTRY: "[LOCATION.GetRank.GetIcon] [LOCATION.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $VAL|L$#!"
- ESTATE_LOCATION_POWER_BREAKDOWN: "$VAL$ do\nSố lượng [POP_TYPE.GetName] trong [Location.GetName]: $SIZE$\nCơ sở cho [ESTATE.GetName]: x$BASE$\n$MODIFIER$"
+ ESTATE_LOCATION_POWER_BREAKDOWN: "$VAL$ do\nSố lượng [POP_TYPE.GetName] tại [Location.GetName]: $SIZE$\nCơ sở cho [POP_TYPE.GetName]: x$BASE$\n$MODIFIER$"
  ESTATE_LOCATION_POWER_LOCAL_MODIFIER_HEADER: "$BULLET_WITH_TAB$ #T $MODIFIER$ từ [LOCATION.GetName]#!\n"
  ESTATE_LOCATION_POWER_GLOBAL_MODIFIER_HEADER: "$BULLET_WITH_TAB$ #T Các bổ ngữ toàn cục từ [Country.GetName]#!\n"
 
@@ -462,7 +462,7 @@
  IO_POLICY_IMPLEMENTED_ON: "Đã triển khai #V $DATE$#!"
  TIME_TO_IMPLEMENT: "Việc này mất $DAYS$ ngày để hoàn tất triển khai."
  TIME_TO_REFORM_TITLE: "Đã đến lúc triển khai [GovernmentReformItem.GetReform.GetNameWithNoTooltip]"
- TIME_TO_REFORM: "[GovernmentReformItem.GetReform.GetTimeToImplementText]"
+ TIME_TO_REFORM: "[GovernmentReformItem.GetTimeToImplementText]"
  MAJOR_REFORM_content: "Mỗi quốc gia chỉ có thể có một $game_concept_major_reform$ tại một thời điểm."
  
  ADD_BUREAUCRACY_NOT_ALLOWED: "@trigger_no! Chúng tôi không được phép [bureaucracies|e]."
@@ -545,7 +545,7 @@
  TIME_TO_LAW: "[Policy.GetImplementableTooltip]"
  CHANGE_POLICY_TOOLTIP: "#TOOLTIP:$BREAKDOWN_TAG$ $VAL|2+=$#!"
  UNIQUE_POLICY_TITLE: "Chính sách độc đáo"
- UNIQUE_POLICY_DESC: "Chính sách này chỉ áp dụng riêng cho [Country.GetNameWithNoTooltip]"
+ UNIQUE_POLICY_DESC: "Chính sách này là độc nhất của [Policy.GetUniqueSubjectName]"
  #
  # Integration
  NO_INTEGRATION_PROGRESS: "Hiện tại chưa có tiến triển nào trong việc tích hợp."
@@ -864,10 +864,10 @@
  frustrate_annexation_desc: "Bằng cách cản trở các đại biểu của họ bằng luật lập hiến lỗi thời và gây khó khăn cho họ ở mọi bước, chúng ta có thể kéo dài thời gian để [overlord|e] [annex|e] chúng ta."
  frustrate_annexation_action: "Ngăn chặn việc sáp nhập"
  frustrate_annexation_active: "Sáp nhập gây khó chịu"
- frustrate_annexation_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_cost')]"
- frustrate_annexation_action_progress_wordier: "Chi phí sáp nhập: [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_cost')]"
- frustrate_annexation_action_progress_long_wordier: "@annexation_cost! [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_cost')]"
- frustrate_annexation_action_progress_tooltip: "[SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_cost')]"
+ frustrate_annexation_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
+ frustrate_annexation_action_progress_wordier: "Hiệu quả Sáp nhập: [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
+ frustrate_annexation_action_progress_long_wordier: "@annexation_cost! [SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
+ frustrate_annexation_action_progress_tooltip: "[SCOPE.sCountry('actor').GetModifierValue('hostile_diplomatic_annexation_efficiency')]"
 
  sow_disloyalty: "Gieo rắc sự bất trung"
  sow_disloyalty_desc: "Bằng cách lan truyền những tin đồn ác ý về [overlord|e] của chúng ta và đề cao lợi ích của việc tự quản lý bản thân, chúng ta có thể làm giảm [subject_loyalty|e] của chính mình, có khả năng trở thành [disloyal_subject|e]."
@@ -923,7 +923,7 @@
  strengthen_government_action_progress: "[SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]"
  strengthen_government_action_progress_wordier: "[government_power|e]: [SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]"
  strengthen_government_action_progress_long_wordier: "@legitimacy! #W [SCOPE.sCountry('actor').GetCurrencyValue('government_power')|2%]#!"
- strengthen_government_action_progress_tooltip: "Tặng [SCOPE.sCabinet('cabinet').GetEffectiveSkillOnlyEffect] @[SCOPE.sCountry('actor').GetGovernmentPowerKey]! [SCOPE.sCountry('actor').GetGovernmentPowerConcept] mỗi tháng, dẫn đến tổng số thay đổi là [SCOPE.sCountry('actor').GetCurrencyBalance('government_power')|+=2].\nChúng ta sẽ mất #W [SCOPE.sCountry('actor').GetCurrencyMonthsToMax('government_power')]#! tháng để đạt mức tối đa."
+ strengthen_government_action_progress_tooltip: "Cung cấp [SCOPE.sCabinet('cabinet').GetGovernmentPowerMonthlyModifier|+=2] @[SCOPE.sCountry('actor').GetGovernmentPowerKey]! [SCOPE.sCountry('actor').GetGovernmentPowerConcept] mỗi tháng, tổng thay đổi là [SCOPE.sCountry('actor').GetCurrencyBalance('government_power')|+=2].\nTa sẽ mất #W [SCOPE.sCountry('actor').GetCurrencyMonthsToMax('government_power')]#! tháng để đạt mức tối đa."
 
  integrate_province: "Tích hợp tỉnh"
  integrate_province_desc: "Khi chúng ta chinh phục được một [province|e], chúng ta cần phải [integrate|e] nó trước khi nó trở thành một phần của [country|e] chúng ta. Nếu nó không được tích hợp, [pops|e] trong tỉnh có thể [rebel|e]."
@@ -1166,9 +1166,9 @@
  swe_slash_and_burn_new_farms_desc: "Chúng tôi đang hỗ trợ những người định cư [ShowCultureName('finnish')] và [ShowCultureName('swedish')] ở phía bắc để khai hoang và định cư trên những vùng đất mới."
  swe_slash_and_burn_new_farms_action: "Hỗ trợ các trang trại mới ở [SCOPE.sProvince('target').GetNameWithNoTooltip]"
  swe_slash_and_burn_new_farms_active: "Hỗ trợ các trang trại mới ở [SCOPE.sProvince('target').GetNameWithHighlightOnly]"
- swe_slash_and_burn_new_farms_action_progress: "[SCOPE.sProvince('target').GetTotalPopulation]@population!"
+ swe_slash_and_burn_new_farms_action_progress: "[SCOPE.sProvince('target').GetAveragePopulation]@population!"
  swe_slash_and_burn_new_farms_action_progress_wordier: "$swe_slash_and_burn_new_farms_action_progress$"
- swe_slash_and_burn_new_farms_action_progress_tooltip: "Tổng [population|e] trong [SCOPE.sProvince('target').GetName]\n[SCOPE.sProvince('target').GetTotalPopulation]@population!"
+ swe_slash_and_burn_new_farms_action_progress_tooltip: "#T Hỗ trợ Nông trại Mới#!\n[population|e] trung bình mỗi [location|e] tại [SCOPE.sProvince('target').GetName]: [SCOPE.sProvince('target').GetAveragePopulationWithTooltip]\n\n#T Hoàn thành Khi#!\n[SCOPE.sCabinet('cabinet').GetActionEndConditions]"
  swe_slash_and_burn_new_farms_action_progress_tooltip_1: "#T This Month#!\nPopulation Change: [SCOPE.sProvince('target').GetProvincePopulationChangeWithTooltip]\n[population_growth|e]: [SCOPE.sProvince('target').GetProvincePopGrowthWithTooltip]\n[migration_attraction|e]: [SCOPE.sProvince('target').GetProvinceMigrationAttractionWithTooltip]"
  swe_slash_and_burn_new_farms_select_province: "Chọn tỉnh/thành phố để ủng hộ"
 
@@ -1283,11 +1283,11 @@
  posolsky_action: "Quản lý $posolsky$ prikaz"
  posolsky_active: "Quản lý $posolsky$ prikaz"
  posolsky_active_action_title: "Quản lý $posolsky$ prikaz"
- posolsky_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('diplomatic_annexation_cost')]"
- posolsky_action_progress_wordier: "[diplomatic_reputation|e]: [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')] [annexation|e]: [SCOPE.sCountry('actor').GetModifierValue('diplomatic_annexation_cost')]"
- posolsky_action_progress_long_wordier: "@diplomatic_reputation! [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')]\n @annexation_cost! [SCOPE.sCountry('actor').GetModifierValue('diplomatic_annexation_cost')]"
+ posolsky_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]"
+ posolsky_action_progress_wordier: "[diplomatic_reputation|e]: [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')] [annexation|e]: [SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]"
+ posolsky_action_progress_long_wordier: "@diplomatic_reputation! [SCOPE.sCountry('actor').GetModifierValue('diplomatic_reputation')]\n@annexation_speed! [SCOPE.sCountry('actor').GetModifierValue('annexation_speed_modifier')]"
  posolsky_action_progress_tooltip: "Cải thiện $MODIFIER_TYPE_NAME_diplomatic_reputation$\n[SCOPE.sCountry('actor').GetDescriptionFor('diplomatic_reputation')]"
- posolsky_action_progress_tooltip_1: "Giảm $MODIFIER_TYPE_NAME_diplomatic_annexation_cost$\n[SCOPE.sCountry('actor').GetDescriptionFor('diplomatic_annexation_cost')]"
+ posolsky_action_progress_tooltip_1: "Cải thiện $MODIFIER_TYPE_NAME_annexation_speed_modifier$\n[SCOPE.sCountry('actor').GetDescriptionFor('annexation_speed_modifier')]"
 
  razryadny: "Razryadny"
  razryadny_desc: "Điều này sẽ cho phép nội các của chúng ta tập trung vào các vấn đề quân sự, giám sát việc phân phối vật tư và vũ khí quân sự, và giám sát việc tuyển dụng và tổ chức [army|e]."
@@ -1414,7 +1414,7 @@
  settle_the_frontier_action_progress: "[SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]"
  settle_the_frontier_action_progress_wordier: "Việc thanh toán sẽ hoàn tất trong [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationDate('settle_the_frontier')]"
  settle_the_frontier_action_progress_long_wordier: "@province_integration_speed! [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationDate('settle_the_frontier')]"
- settle_the_frontier_action_progress_tooltip: "Tiến trình giải quyết của [SCOPE.sProvinceDefinition('target').GetName]: [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]\n#Y $settler_character_truthfulness$#! của [SCOPE.sCharacter('recipient').GetName]: [SCOPE.sCharacter('recipient').MakeScope.GetVariable('settling_no_mans_land_var').GetValue|+=0]"
+ settle_the_frontier_action_progress_tooltip: "Tiến độ khai hoang của [SCOPE.sProvinceDefinition('target').GetName]: [SCOPE.sCountry('actor').GetGovernment.GetCabinetActionImplementationProgress('settle_the_frontier')|2%]\n#Y $settler_character_truthfulness$#! của [SCOPE.sCharacter('recipient').GetName]: [SCOPE.sCharacter('recipient').MakeScope.GetVariable('settler_character_truthfulness').GetValue|+=0]"
  settle_the_frontier_character_specific_tt: "[SCOPE.sCharacter('recipient').GetName] được gửi đến [SCOPE.sProvinceDefinition('target').GetName] để giải quyết vấn đề đất đai chưa được thừa kế."
  settle_the_frontier_specific_tt: "Chúng tôi cho phép [events|e] trong khoảng thời gian #Y 10 năm tiếp theo#! mô tả quá trình giải quyết [SCOPE.sProvinceDefinition('target').GetName]"
  settle_the_frontier_ct: "KHÔNG đang trong quá trình #Y được giải quyết#!"

@@ -44,7 +44,7 @@
  lalibela_church_st_george_holy_site: "Rock-Hewn Churches at Lalibela"
  zawiya_of_moulay_idris_ii: "Zāwiyah của Moulay 'Idris II"
  resting_place_of_sidi_ahmed_ou_moussa: "Nơi an nghỉ của $name_sidi$ $name_ahmad$"
- 
+
  angamaly_episcopal_see: "Tòa Giám mục Angamaly"
  baghdad_episcopal_see: "Tòa Giám mục Baghdad"
  fars_episcopal_see: "Tòa Giám mục Fars"
@@ -67,7 +67,7 @@
  meteora_monasteries: "Tu viện Meteora"
  sumela_monastery: "Tu viện Sumela"
  vazelon_monastery: "Tu viện Vazelon"
- 
+
  jerusalem_the_holy_city_catholic: "Thành phố linh thiêng của $jerusalem$"
  jerusalem_the_holy_city_catholic_desc: "Được xây dựng vào thế kỷ thứ 4 dưới thời Hoàng đế Constantine, Nhà thờ Mộ Thánh ở $jerusalem$ bao gồm cả Golgotha và mộ của Chúa Kitô. Nó trở thành địa điểm linh thiêng nhất ở [ShowReligionGroupName('christian')] và là trung tâm hành hương quan trọng nhất. Mặc dù trải qua các thời kỳ bị phá hủy và xây dựng lại, nó vẫn được $christian_ADJ$ cùng nhau quản lý."
  jerusalem_the_holy_city_islam: "Thành phố linh thiêng của $jerusalem.arabic_language$"

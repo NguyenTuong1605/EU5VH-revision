@@ -24,20 +24,20 @@
  flavor_mal.4.entry: "$burghers_estate$ và $POR_ADJ$"
  flavor_mal.4.desc: "Sau khi áp dụng phương pháp ít bạo lực hơn, [GetCountry('POR').GetAdjective] các thương nhân ngày càng trở nên phổ biến dọc theo biên giới phía tây của chúng ta. Về nhiều mặt, đây là một lợi ích cho quốc gia của chúng ta vì nó đã giúp chúng ta dễ dàng tiếp cận ngựa cho quân đội hơn và có cách để mua hàng hóa có giá trị từ nhiều cảng ngoại quốc mà các thương nhân [GetCountry('POR').GetAdjectiveWithNoTooltip] thường lui tới. Đối với vàng hoặc nô lệ, hầu như không có gì [GetCountry('POR').GetAdjectiveWithNoTooltip] mà họ không bán cho chúng ta; [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] của chúng ta đang phát triển mạnh nhờ mối quan hệ đối tác mới này.\n\nTuy nhiên, có một chút lo ngại về sự phát triển này ở một số trại, số lượng nô lệ trên mỗi con ngựa dường như ngày càng tăng và trong khi các cuộc phiêu lưu xuyên đại dương của chúng ta không diễn ra tốt đẹp, thì việc hoàn toàn dựa vào những thương nhân nước ngoài này dường như không khôn ngoan vì chắc chắn họ không thể có lợi ích tốt nhất cho chúng ta."
  flavor_mal.4.a: "Một mối quan hệ tốt đẹp cho tất cả mọi người...?"
- 
+
  flavor_mal.5.title: "[GetCountry('POR').GetAdjectiveWithNoTooltip] Can thiệp"
  flavor_mal.5.entry: "$POR_ADJ$ Can thiệp"
  flavor_mal.5.desc: "Các thương nhân [GetCountry('POR').GetAdjective] ở bờ biển phía tây của chúng ta gần đây đã trở thành một mối phiền toái khá lớn. Mặc dù những con ngựa họ mang đến cho quân đội của chúng ta và những mặt hàng kỳ lạ họ mang đến từ các quốc gia xa xôi rất hữu ích cho chúng ta, nhưng dường như họ không thể không can thiệp vào chính trị địa phương. Rõ ràng là một số thủ lĩnh có liên hệ với [GetCountry('POR').GetAdjectiveWithNoTooltip] đã được khuyến khích mở rộng quyền lực cá nhân của họ và dần dần tìm cách cắt đứt quan hệ với chính quyền trung ương của chúng ta. \n\n Để giải quyết vấn đề này, chúng ta có thể tấn công trực tiếp các thủ lĩnh hoặc cố gắng hạn chế ảnh hưởng của [GetCountry('POR').GetAdjectiveWithNoTooltip]."
  flavor_mal.5.a: "Hành động quyết đoán để hạn chế ảnh hưởng của [GetCountry('POR').GetAdjectiveWithNoTooltip]."
  flavor_mal.5.a.entry: "Hành động quyết đoán để hạn chế ảnh hưởng của $POR_ADJ$."
  flavor_mal.5.b: "Vấn đề nằm ở những thủ lĩnh bất trung."
- 
+
  flavor_mal.6.title: "Hồi giáo hóa [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')]"
  flavor_mal.6.entry: "$flavor_mal.6.title$"
  flavor_mal.6.desc: "Mặc dù [ROOT.GetCountry.GetFlavorRank] chúng ta mang tên Hồi giáo, nhưng tôn giáo cổ xưa của tổ tiên chúng ta vẫn là một thế lực đáng kể. Tuy nhiên, Hồi giáo gần đây đang ngày càng phát triển mạnh mẽ hơn trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')], và các thầy tu lang thang cũng ngày càng trở nên phổ biến ngay cả ở những vùng xa xôi nhất của đất nước chúng ta.\n\nTrong quá khứ, tổ tiên chúng ta đều tránh việc ép buộc thần dân của mình cải đạo, nhưng nếu muốn, chúng ta có thể tận dụng những diễn biến gần đây để khuyến khích sự lan rộng của đức tin chân chính."
  flavor_mal.6.a: "Hãy cải đạo dân chúng ta!"
  flavor_mal.6.b: "Chúng ta đừng gây xáo trộn mọi việc."
- 
+
  flavor_mal.7.title: "Tiếp cận vũ khí thuốc súng"
  flavor_mal.7.entry: "$flavor_mal.7.title$"
  flavor_mal.7.desc: "Trong nhiều thế kỷ, đàn ông của chúng ta đã dựa vào giáo và cung tên. Đó là cách thức của tổ tiên chúng ta, và đó cũng là cách thức của thế hệ chiến binh hiện tại. Tuy nhiên, những người lạ mặt từ [mal_arms_dealer.GetName] lại sở hữu những vũ khí chưa từng thấy trước đây ở [ROOT.GetCountry.GetName]. Mặc dù vũ khí truyền thống của chúng ta vượt trội hơn những công cụ hủy diệt ngoại lai đó, nhưng rõ ràng là 'vũ khí thuốc súng' này có tiềm năng thay thế cung tên. Các cố vấn quân sự khuyên chúng ta nên mua những khẩu súng này từ các thương nhân [mal_arms_dealer.GetAdjectiveWithNoTooltip]."

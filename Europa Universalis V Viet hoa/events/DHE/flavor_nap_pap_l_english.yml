@@ -7,7 +7,7 @@
  flavor_nap_pap.1.b: "Hãy để anh ta sở hữu trường học là cùng."
  flavor_nap_pap.1.c: "Nếu anh ta là gián điệp thì sao?"
  NAP_when_done: "Khi [lorenzo_valla_scope.GetName] hoàn thành công việc [lorenzo_valla_scope.GetHerHis], chúng ta sẽ có thể công bố [GetCountry('PAP').GetName]:"
- 
+
  flavor_nap_pap.2.title: "Phơi bày #italic Sự quyên góp của Constantine#!"
  flavor_nap_pap.2.desc: "[lorenzo_valla_scope.GetName] đã không nói dối khi [lorenzo_valla_scope.GetSheHe] lẩm bẩm [lorenzo_valla_scope.GetHerHis] nghi ngờ về #italic Hiến tặng của Constantine#!. Sau khi đào sâu hơn, [lorenzo_valla_scope.GetSheHe] đã tìm thấy đủ loại mâu thuẫn trong tác phẩm, chứng minh rằng #italic Hiến tặng#! chẳng qua chỉ là một trò lừa bịp. Việc đã rồi, và [lorenzo_valla_scope.GetShortNameWithNoTooltip] đã được tưởng thưởng cho công việc của mình. Giờ đây, việc quyết định có công bố bản vạch trần hay không là tùy thuộc vào chúng ta."
  flavor_nap_pap.2.historical_info: "#italic Sắc lệnh hiến tặng của Constantine#!, được cho là ban cho Giáo hoàng Sylvester vào thế kỷ thứ tư, là một sắc lệnh La Mã giả mạo, trao cho Giáo hoàng quyền ưu tiên hơn bốn tòa giám mục khác và quyền đối với phần phía tây của Đế chế. Tài liệu này đã được Giáo hoàng sử dụng rộng rãi từ thế kỷ 11 như một sự biện minh để bảo vệ nhiều lợi ích của Giáo hoàng."
@@ -16,7 +16,7 @@
  nap_papal_state_exposed: "Phơi bày Giáo hoàng"
  STATIC_MODIFIER_NAME_nap_exposed_papacy: "$nap_papal_state_exposed$"
  NAP_increase_reform_desire: "Quyết định công bố điều này có thể làm tăng [reform_desire|e] lên tới #g +100,0%#!, tùy thuộc vào số lượng [nations|e] người chọn lên án [GetCountry('PAP').GetName]."
- 
+
  flavor_nap_pap.3.title: "#italic Về khoản quyên góp của Constantine#!"
  flavor_nap_pap.3.desc: "[lorenzo_valla_scope.GetName] của [nap_from.GetName] đã thực hiện một nghiên cứu về nguồn gốc của #italic Hiến tặng của Constantine#!, cho rằng đó là giả mạo. Mặc dù đã cố gắng hết sức để tìm ra lỗi trong tác phẩm, chúng tôi vẫn khó tìm thấy lý do nào để phản bác bất cứ điều gì trong đó. Mặc dù tin tức này chưa lan đến mọi ngóc ngách của [ROOT.GetCountry.GetReligion.GetAdjective] thế giới, nhưng chắc chắn sẽ đến lúc nó lan rộng. Nếu chúng ta không làm gì về điều đó, uy tín của chúng ta chắc chắn sẽ bị ảnh hưởng và suy giảm."
  flavor_nap_pap.3.historical_info: "$flavor_nap_pap.2.historical_info$"

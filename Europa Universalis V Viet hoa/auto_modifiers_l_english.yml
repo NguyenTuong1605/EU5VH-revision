@@ -62,7 +62,7 @@
  AUTO_MODIFIER_NAME_byz_roman_culture: "[primary_culture|e] là [ShowCultureName('roman_culture')]"
  AUTO_MODIFIER_NAME_byz_romance_culture: "[primary_culture|e] của [language|e] là [ShowLanguageFamilyName('romance_language_family')]"
  AUTO_MODIFIER_NAME_byz_capital_constantinople: "[capital|e] là [ShowLocationName('constantinople')]"
- AUTO_MODIFIER_NAME_byz_capital_rome: "[ShowCityName('rome')] [capital|e]"
+ AUTO_MODIFIER_NAME_byz_capital_rome: "[ShowLocationName('rome')] [capital|e]"
  AUTO_MODIFIER_NAME_byz_capital_balkans_or_anatolia: "[capital|e] trong [ShowRegionName('balkan_region')] hoặc [ShowRegionName('anatolia_region')] [regions|e]"
  AUTO_MODIFIER_NAME_byz_capital_italy: "[capital|e] nằm trong [ShowRegionName('italy')] [region|e]"
  AUTO_MODIFIER_NAME_byz_capital_eastern_europe: "[capital|e] nằm trong [ShowSubContinentName('eastern_europe')]"

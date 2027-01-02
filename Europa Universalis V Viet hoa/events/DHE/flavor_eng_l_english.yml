@@ -64,7 +64,7 @@
  flavor_eng.9.tt2: "[ShowPopTypeName('peasants')] của [ShowProvinceDefinitionName('norfolk_province')] tập hợp những nông dân bất mãn trên khắp [ShowRegionName('great_britain_region')] và nổi dậy vũ trang."
  kett_rebellion: "Cuộc nổi loạn của Kett"
  flavor_eng.9.b: "Yêu cầu dỡ bỏ toàn bộ hàng rào."
- flavor_eng.9.tt3: "Các chủ đất của [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] phản đối việc xâm phạm quyền sử dụng đất của họ"
+ flavor_eng.9.tt3: "Các điền chủ quý tộc phản đối việc xâm phạm đặc quyền ruộng đất của họ"
  flavor_eng.9.historical_info: "Cuộc nổi dậy của Kett là một cuộc nổi dậy của quần chúng ở Norfolk, Anh. Cuộc nổi dậy này là kết quả của việc rào chắn các khu vực nông nghiệp trên khắp nước Anh, điều này hạn chế quyền tiếp cận đất đai và dẫn đến những bất bình về kinh tế - xã hội. Quân nổi dậy đã chiếm được Norwich thành công, nhưng cuối cùng đã bị đánh bại khi quân đội Hoàng gia phá vỡ được tường thành."
  every_location_norfolk_kett_rebellion_tt: "Mỗi [location|e] được sở hữu trong [ShowProvinceDefinitionName('norfolk_province')] sẽ nhận được [ShowModifier('kett_rebellion')] trong #W 5 năm#!"
  
@@ -244,7 +244,7 @@
  
  flavor_eng.28.title: "Sự ra đời của một ngân hàng mới"
  flavor_eng.28.entry: "$flavor_eng.28.title$"
- flavor_eng.28.desc: "Với chi phí của mỗi cuộc chiến tranh mới ngày càng tăng và tình hình tài chính của [ROOT.GetCountry.GetFlavorRank] đang rối ren, một nhóm thương gia và nhà tài chính giàu có đã đề xuất thành lập một ngân hàng quốc gia. Tổ chức này sẽ cung cấp các khoản vay rất cần thiết cho [ROOT.GetCountry.GetGovernment.GetGovernmentType.GetName], ổn định tiền tệ và tập trung nợ công. Tuy nhiên, một số người trong [ROOT.GetCountry.GetFlavorRank] phản đối động thái này, lo ngại rằng nó sẽ trao quá nhiều quyền lực cho các nhà tài chính tư nhân và làm suy yếu các nguồn tín dụng truyền thống."
+ flavor_eng.28.desc: "Khi chi phí cho mỗi cuộc chiến mới chồng chất và tài chính của [ROOT.GetCountry.GetFlavorRank] rối ren, một nhóm thương nhân và nhà tài phiệt giàu có đã đề xuất lập ngân hàng quốc gia. Định chế này không chỉ cho vay mà còn phục vụ [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] bằng cách quản lý Công trái để huy động vốn nhanh, chỉ phải trả lãi khiêm tốn hằng tháng. Trái phiếu không bao giờ phải hoàn trả trừ khi [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] muốn, biến nợ của ta thành một công cụ tài chính quốc gia lâu dài và linh hoạt. Tuy nhiên, một số người ở [ROOT.GetCountry.GetGovernment.GetCourtTitle] phản đối, e rằng nhà nước sẽ mãi vướng víu với các chủ vốn tư nhân."
  flavor_eng.28.historical_info: "Ngân hàng Anh được thành lập năm 1694 nhằm đáp ứng nhu cầu tài chính ngày càng tăng cho các cuộc chiến tranh tốn kém. Ngân hàng nhanh chóng tạo dựng được danh tiếng về sự nghiêm túc và đáng tin cậy, đặc biệt là về độ tin cậy của đồng bảng Anh, trong thời điểm mà hầu hết các loại tiền tệ khác đều phụ thuộc vào tình trạng phá sản nhà nước và giảm giá trị tiền tệ. Sự ổn định này đóng vai trò quan trọng trong quá trình Anh quốc dần dần nhưng liên tục tăng cường sự thống trị của nền kinh tế thế giới trong thế kỷ 18 và 19. Điều này cũng cho phép chính phủ Anh linh hoạt hơn trong việc huy động vốn cho chiến tranh."
  flavor_eng.28.a: "Hãy thành lập nó."
  flavor_eng.28.b: "Chúng ta đừng vội vàng."
@@ -527,7 +527,7 @@
  flavor_eng.69.b: "Hãy coi những lời dạy của ông ta là dị giáo."
  flavor_eng.69.historical_info: "Nguyên tắc dao cạo Occam là một nguyên tắc giải quyết vấn đề và lập luận. Nó được coi là một khái niệm triết học được sử dụng để đưa ra quyết định, giải thích rằng giải pháp đơn giản nhất là giải pháp có khả năng xảy ra cao nhất. Nguyên tắc này được cho là của William of Ockham, một nhà triết học và tu sĩ dòng Phanxicô sống ở Anh vào thế kỷ XIV."
 
- flavor_eng.70.title: "Sự suy giảm của [ShowBuildingTypeName('cinque_port')]"
+ flavor_eng.70.title: "Sự suy tàn của [ShowBuildingTypeNameWithNoTooltip('cinque_port')]"
  flavor_eng.70.entry: "Sự suy tàn của Cinque Port"
  flavor_eng.70.desc: "Việc bồi lắng cảng do bão cùng với việc mực nước biển liên tục rút đã khiến mọi [ShowBuildingTypeName('cinque_port')] ở [ShowProvinceDefinitionName('kent_province')] không thể hoạt động được. Cần phải chọn một địa điểm mới nếu chúng ta muốn bảo vệ đầy đủ bờ biển [ROOT.GetCountry.GetAdjective] và bảo tồn truyền thống của các cảng, với những địa điểm được đề xuất là [ShowLocationName('southampton')], [ShowLocationName('portsmouth')] hoặc [ShowLocationName('rochester')]."
  flavor_eng.70.a: "[ShowLocationNameWithNoTooltip('southampton')]."
@@ -1209,7 +1209,7 @@
  flavor_eng.149.c: "Đưa ra những nhượng bộ sâu rộng."
  flavor_eng.149.tt2: "[pretender.GetNameWithNoTooltip] và Anthony Babington được đảm bảo an toàn rời khỏi [ROOT.GetCountry.GetNameWithNoTooltip] và có thể sẽ cố gắng thực hiện một cuộc nổi loạn khác trong tương lai"
  babington_support: "Những người ủng hộ Babington"
- flavor_eng.149.historical_info: "Âm mưu Babington là một cuộc đảo chính bất thành #italic với mục đích ám sát Nữ hoàng Elizabeth I và thay thế bà bằng Mary, Nữ hoàng Scotland, một người Công giáo sùng đạo. Âm mưu này do Anthony Babington dàn dựng, và bao gồm một loạt thư từ trao đổi giữa Babington và Mary, mô tả chi tiết và phê chuẩn cuộc đảo chính và những người tham gia. Những bức thư này đã bị gián điệp trưởng vĩ đại của Elizabeth, Francis Walsingham, chặn lại, cuối cùng dẫn đến việc bắt giữ, xét xử và hành quyết Mary."
+ flavor_eng.149.historical_info: "Âm mưu Babington là một #italic cuộc đảo chính#! bất thành nhằm ám sát Nữ hoàng Elizabeth I và thay bà bằng Mary, Nữ hoàng Scots, một tín đồ Công giáo sùng đạo. Âm mưu do Anthony Babington tổ chức, gồm một loạt thư trao đổi giữa Babington và Mary, mô tả chi tiết và phê chuẩn cuộc đảo chính cùng những người tham gia. Các bức thư bị trùm mật thám lừng danh của Elizabeth, Francis Walsingham, chặn được, cuối cùng dẫn đến việc Mary bị bắt, xét xử và hành quyết."
 
  flavor_eng.150.title: "Tamburlaine Đại đế"
  flavor_eng.150.entry: "$flavor_eng.150.title$"
@@ -2146,7 +2146,7 @@
  flavor_eng.249.historical_info: "Godfrey Kneller là một họa sĩ người Đức, người sau này trở thành họa sĩ vẽ chân dung chính của triều đình Anh. Ông được đào tạo tại Amsterdam và Rome trước khi chuyển đến Anh vào năm 1676, nơi ông thành lập Học viện Hội họa và Vẽ để cung cấp chương trình đào tạo chính quy cho các nghệ sĩ. Học viện đã đóng góp vào sự phát triển của nghệ thuật, và giúp ông được phong tước hiệp sĩ sau này."
 
  flavor_eng.250.title: "Đạo luật tối cao"
- flavor_eng.250.desc: "Không tham khảo ý kiến trước với tòa án của chúng tôi, [ROOT.GetCountry.GetGovernment.GetRulerTitle] [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã hủy bỏ [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] cuộc hôn nhân trước đây và kết hôn với [ROOT.GetCountry.GetGovernment.GetRuler.GetFirstSpouse.GetName] với tư cách là [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] người phối ngẫu mới. Hơn nữa, [ROOT.GetCountry.GetGovernment.GetRuler.GetHeShe] đã đoạn tuyệt với Giáo hội La Mã, tuyên bố [ROOT.GetCountry.GetGovernment.GetRuler.GetHimHer|u] mình là người đứng đầu tối cao của Giáo hội ở [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] cõi khác."
+ flavor_eng.250.desc: "Không hề hỏi ý triều đình, [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta, [ROOT.GetCountry.GetGovernment.GetRuler.GetName], đã hủy cuộc hôn nhân trước của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer] và cưới [ROOT.GetCountry.GetGovernment.GetConsort.GetName] làm phối ngẫu mới của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer]. Hơn nữa, [ROOT.GetCountry.GetGovernment.GetRuler.GetHeShe] đã đoạn tuyệt với Giáo hội Rome, tự tuyên bố [ROOT.GetCountry.GetGovernment.GetRuler.GetHerselfHimself] là người đứng đầu tối cao của Giáo hội trong vương quốc còn lại của [ROOT.GetCountry.GetGovernment.GetRuler.GetHisHer]."
  flavor_eng.250.a: "Chúng tôi đã được thông báo về diễn biến này."
 
  # has_variable custom tooltips

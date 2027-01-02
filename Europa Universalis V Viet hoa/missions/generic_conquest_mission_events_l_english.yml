@@ -71,4 +71,3 @@
  conquest_mission_events.11.c: "Hãy hỗ trợ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] cục bộ thay vì thế."
  conquest_mission_events.11.d: "Quyền hạn của [target_character.GetShortNameWithNoTooltip] là không thể tranh cãi."
  ruler_or_regent_too_strong_tt: "Quy tắc của [target_character.GetName] quá mạnh mẽ để có thể bị thách thức bởi bất kỳ [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nhỏ nhen nào"
-  

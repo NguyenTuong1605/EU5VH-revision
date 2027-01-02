@@ -5,13 +5,13 @@
  flavor_son.1.a: "Từ bỏ rượu bia và những bữa tiệc với những người này ư? Không bao giờ!"
  flavor_son.1.b: "[target_character.GetNameWithNoTooltip] cần trở nên sùng đạo hơn."
  flavor_son.1.b.entry: "Nhân vật cần trở nên sùng đạo hơn."
- 
+
  flavor_son.2.title: "Thời đại hoàng kim trong [ShowLocationNameWithNoTooltip('timbuktu')]"
  flavor_son.2.entry: "Thời kỳ hoàng kim ở Timbuktu"
  flavor_son.2.desc: "Sự cai trị của chúng ta đối với [ShowLocationName('timbuktu')] đã cho phép nó phát triển thịnh vượng. Nhiều học giả và thành viên xuất sắc của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đang đổ xô đến, sẵn sàng học hỏi từ nhiều trường học của nó."
  flavor_son.2.historical_info: "Dưới triều đại của Askia "Đại đế", Timbuktu thịnh vượng. Ông đã cho xây dựng các trường tôn giáo và đài quan sát thiên văn. Điều đó, cùng với hoạt động thương mại và bộ máy hành chính mà ông thiết lập cho người dân nơi đây, đã khiến nhiều người trong thành phố tin rằng ông là một nhà quản lý tài ba, có khả năng duy trì sự thịnh vượng của Songhai trong nhiều năm tới."
  flavor_son.2.a: "Điều này sẽ tồn tại mãi mãi..."
- 
+
 
  flavor_son.3.title: "$tarikh_al_sudan$"
  flavor_son.3.entry: "$flavor_son.3.title$"

@@ -33,6 +33,9 @@
 | Sửa gấp | Regional Power | Cường quốc khu vực | Approved | 2027-01-01 |
 | Sửa gấp | Overseas | Hải ngoại | Approved | 2027-01-01 |
 | 2 | Coalition | Liên quân | Approved | 2027-01-02 |
+| Patch 7 | Imperial Circle | Đế khu | Approved | 2027-01-02 |
+| Patch 7 | Circle Leader | Lãnh đạo Đế khu | Approved | 2027-01-02 |
+| Crown Power | Crown Power | Quyền lực vương quyền | Approved | 2027-01-02 |
 | K1 | Pop Satisfaction | Mức hài lòng của dân cư | Approved | 2027-01-02 |
 | K1 | Building | Công trình | Approved | 2027-01-02 |
 | K1 | Market | Thị trường | Approved | 2027-01-02 |
