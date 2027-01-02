@@ -38,7 +38,7 @@
  RELIGIOUS_ORDER_STANDING_TOOLTIP_TITLE: "Standing in [Country.GetNameWithNoTooltip]"
  RELIGIOUS_ORDER_STANDING_BASE: "$COUNT$ of $TOTAL$ [holdings|E]: $VALUE|0$%"
  RELIGIOUS_ORDER_STANDING_CLERGY_SATISFACTION: "[ShowEstateTypeName('clergy_estate')] Satisfaction: $VALUE|0=+/%$"
- RELIGIOUS_ORDER_STANDING_OFFICE_RULER: "Ruler: $VALUE|0=+/%$"
+ RELIGIOUS_ORDER_STANDING_OFFICE_RULER: "Người cai trị: $VALUE|0=+/%$"
  RELIGIOUS_ORDER_STANDING_OFFICE_REGENT: "Regent: $VALUE|0=+/%$"
  RELIGIOUS_ORDER_STANDING_OFFICE_CABINET: "Cabinet Members: $VALUE|0=+/%$"
  RELIGIOUS_ORDER_STANDING_OFFICE_COMMANDERS: "Commanders: $VALUE|0=+/%$"
@@ -100,7 +100,7 @@
  zeal_thriving_grange: "Prosperous Holding"
  zeal_bountiful_realm: "Lương thực dư của Quốc gia sở tại"
  zeal_literate_realm: "Quốc gia sở tại có dân biết chữ"
- zeal_fertile_mission: "Pops of Another Faith at a Holding"
+ zeal_fertile_mission: "Nhóm dân cư theo tín ngưỡng khác tại cơ sở của dòng tu"
  zeal_charitable_realm: "[true_faith_tolerance|E] của Quốc gia sở tại"
  zeal_serene_realm: "Quốc gia sở tại ổn định"
  zeal_penitent_court: "Legitimate Host Court"
@@ -139,7 +139,7 @@
  choose_religion_for_found_order: "Choose a religion"
  choose_type_for_found_order: "Choose an order type"
  choose_calling_for_found_order: "Choose a [calling|E]"
- choose_location_for_found_order: "Choose a location to seat the order"
+ choose_location_for_found_order: "Chọn địa điểm đặt trụ sở cho dòng tu"
  found_religious_order_no_types: "@trigger_no! No religious order types are available to found."
  found_religious_order_no_callings: "@trigger_no! No [callings|E] are available."
  found_religious_order_no_locations: "@trigger_no! No eligible [locations|e] available."
@@ -153,7 +153,7 @@
  PERFORM_found_religious_order_ACTION_BTN2: "OK"
  PERFORM_found_religious_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_found_religious_order_ACTION_MAP: "Founded a new religious order"
- PERFORM_found_religious_order_ACTION_SETUP: "When a country founds a brand-new religious order, seating it in one of its locations."
+ PERFORM_found_religious_order_ACTION_SETUP: "Khi một quốc gia sáng lập một dòng tu mới và đặt trụ sở cho dòng tu ấy tại một địa điểm thuộc lãnh thổ mình."
 
  # invite_religious_order action — names, descriptions, chooser stage labels and effect summary.
  invite_religious_order: "Grant Holding to Religious Order"
@@ -163,7 +163,7 @@
  invite_religious_order_no_locations: "@trigger_no! No eligible [locations|e] available."
  choose_religion_for_religious_order: "Choose a religion"
  choose_religious_order_to_invite: "Choose a religious order"
- choose_location_for_religious_order: "Choose a location to host the holding"
+ choose_location_for_religious_order: "Chọn địa điểm để dòng tu lập cơ sở"
  invite_religious_order_price: "Grant Holding to Religious Order"
  PERFORM_invite_religious_order_ACTION: "Holding Granted to Religious Order"
  PERFORM_invite_religious_order_ACTION_HEADER: "$MESSENGER$"
@@ -175,7 +175,7 @@
  PERFORM_invite_religious_order_ACTION_BTN2: "OK"
  PERFORM_invite_religious_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_invite_religious_order_ACTION_MAP: "Invited [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_invite_religious_order_ACTION_SETUP: "When a country invites a religious order to establish a new [holding|E] in one of its locations."
+ PERFORM_invite_religious_order_ACTION_SETUP: "Khi một quốc gia mời một dòng tu lập một [holding|E] mới tại một địa điểm thuộc lãnh thổ mình."
 
  # hire_monk_from_order / hire_knight_from_order actions — pull a cabinet character out of an order the Crown has a footing with.
  hire_from_religious_order_price: "Hire from Religious Order"
@@ -195,7 +195,7 @@
  PERFORM_hire_monk_from_order_ACTION_BTN2: "OK"
  PERFORM_hire_monk_from_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_hire_monk_from_order_ACTION_MAP: "Hired a monk from [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_hire_monk_from_order_ACTION_SETUP: "When a country pulls a learned monk out of a hospitaller or monastic order it has a foothold with."
+ PERFORM_hire_monk_from_order_ACTION_SETUP: "Khi một quốc gia chiêu mộ một tu sĩ uyên bác từ một dòng tu Cứu tế hoặc dòng tu đan viện đã có cơ sở trong lãnh thổ mình."
 
  hire_knight_from_order: "Hire Knight from Order"
  hire_knight_from_order_desc: "Pull a sworn knight out of a military order that holds a presence in our lands. Joins our cabinet as a military commander."
@@ -213,7 +213,7 @@
  PERFORM_hire_knight_from_order_ACTION_BTN2: "OK"
  PERFORM_hire_knight_from_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_hire_knight_from_order_ACTION_MAP: "Hired a knight from [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_hire_knight_from_order_ACTION_SETUP: "When a country pulls a sworn knight out of a military order it has a foothold with."
+ PERFORM_hire_knight_from_order_ACTION_SETUP: "Khi một quốc gia chiêu mộ một hiệp sĩ đã tuyên thệ từ một dòng tu quân sự đã có cơ sở trong lãnh thổ mình."
 
  # hire_mercenaries_from_order action — call up a body of an order's knights as mercenaries for an active war.
  hire_mercenaries_from_order: "Hire Mercenaries from Order"
@@ -233,7 +233,7 @@
  PERFORM_hire_mercenaries_from_order_ACTION_BTN2: "OK"
  PERFORM_hire_mercenaries_from_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_hire_mercenaries_from_order_ACTION_MAP: "Hired mercenaries from [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_hire_mercenaries_from_order_ACTION_SETUP: "When a country calls up a body of a military order's knights as mercenaries for an active war."
+ PERFORM_hire_mercenaries_from_order_ACTION_SETUP: "Khi một quốc gia huy động một đội hiệp sĩ của dòng tu quân sự làm lính đánh thuê trong một cuộc chiến đang diễn ra."
 
  requisition_manpower_from_order_price: "Requisition Manpower from Order"
  requisition_manpower_from_order: "Requisition Manpower"
@@ -251,7 +251,7 @@
  PERFORM_requisition_manpower_from_order_ACTION_BTN2: "OK"
  PERFORM_requisition_manpower_from_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_requisition_manpower_from_order_ACTION_MAP: "Requisitioned manpower from [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_requisition_manpower_from_order_ACTION_SETUP: "When a country draws a body of levies from a military order it has a foothold with."
+ PERFORM_requisition_manpower_from_order_ACTION_SETUP: "Khi một quốc gia trưng tập một đội quân từ một dòng tu quân sự đã có cơ sở trong lãnh thổ mình."
 
  award_knighthood_from_order_price: "Award Knighthood from Order"
  award_knighthood_from_order: "Award Nobles with Knighthood"
@@ -269,7 +269,7 @@
  PERFORM_award_knighthood_from_order_ACTION_BTN2: "OK"
  PERFORM_award_knighthood_from_order_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_award_knighthood_from_order_ACTION_MAP: "Awarded our nobility knighthood from [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_award_knighthood_from_order_ACTION_SETUP: "When a country has a military order invest members of its nobility as sworn knights."
+ PERFORM_award_knighthood_from_order_ACTION_SETUP: "Khi một quốc gia nhờ một dòng tu quân sự phong các thành viên thuộc giới quý tộc của mình làm hiệp sĩ đã tuyên thệ."
 
  STATIC_MODIFIER_NAME_wardens_cabalgada_modifier: "Cabalgada Raids"
  target_order_religious_zeal_desc: "[target.GetName] [zeal|e]"
@@ -297,7 +297,7 @@
  PERFORM_cabalgada_raids_ACTION_BTN2: "OK"
  PERFORM_cabalgada_raids_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_cabalgada_raids_ACTION_MAP: "Launched cabalgada raids with [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_cabalgada_raids_ACTION_SETUP: "When a country looses a Wardens order's frontiersmen on raids into heathen lands."
+ PERFORM_cabalgada_raids_ACTION_SETUP: "Khi một quốc gia phái các toán biên binh của dòng tu mang sứ vụ Trấn thủ đi tập kích các vùng đất ngoại đạo."
 
  feed_the_poor_price: "Feed the Poor"
  feed_the_poor: "Feed the Poor"
@@ -315,7 +315,7 @@
  PERFORM_feed_the_poor_ACTION_BTN2: "OK"
  PERFORM_feed_the_poor_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_feed_the_poor_ACTION_MAP: "Fed the poor through [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_feed_the_poor_ACTION_SETUP: "When a country has an Almoners order open its almshouses to the destitute."
+ PERFORM_feed_the_poor_ACTION_SETUP: "Khi một quốc gia yêu cầu dòng tu chuyên trách cứu tế mở các nhà tế bần để cưu mang những người cơ cùng."
  every_holding_gains_almoners_almshouses_modifier_for_a_year: "Every [holding|e] of the selected [religious_order|e] within our realm will benefit from the [ShowModifier('almoners_almshouses_modifier')] [modifier|e] for #Y 3#! Years"
 
  expel_order_holding_price: "Expel Holding"
@@ -338,7 +338,7 @@
  PERFORM_expel_order_holding_ACTION_BTN2: "OK"
  PERFORM_expel_order_holding_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_expel_order_holding_ACTION_MAP: "Expelled [SCOPE.sReligiousOrder('target').GetName] from [SCOPE.sLocation('target_location').GetName]"
- PERFORM_expel_order_holding_ACTION_SETUP: "When a country seizes a religious order's holding and turns its brothers out."
+ PERFORM_expel_order_holding_ACTION_SETUP: "Khi một quốc gia chiếm đoạt cơ sở của một dòng tu và trục xuất các tu sĩ khỏi nơi ấy."
 
  STATIC_MODIFIER_NAME_crusaders_blessed_banners_modifier: "Blessed Banners"
  bless_the_banners_price: "Bless the Banners"
@@ -357,7 +357,7 @@
  PERFORM_bless_the_banners_ACTION_BTN2: "OK"
  PERFORM_bless_the_banners_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_bless_the_banners_ACTION_MAP: "Had our banners blessed by [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_bless_the_banners_ACTION_SETUP: "When a country has a Crusaders order bless its banners for a holy war."
+ PERFORM_bless_the_banners_ACTION_SETUP: "Khi một quốc gia nhờ dòng tu mang sứ vụ Thập tự chinh ban phép lành cho quân kỳ trước cuộc thánh chiến."
 
  STATIC_MODIFIER_NAME_mariners_escort_modifier: "Escorted Sea Lanes"
  escort_the_sea_lanes_price: "Escort the Sea Lanes"
@@ -376,7 +376,7 @@
  PERFORM_escort_the_sea_lanes_ACTION_BTN2: "OK"
  PERFORM_escort_the_sea_lanes_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_escort_the_sea_lanes_ACTION_MAP: "Had our sea lanes escorted by [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_escort_the_sea_lanes_ACTION_SETUP: "When a country has a Mariners order escort its ships on distant waters."
+ PERFORM_escort_the_sea_lanes_ACTION_SETUP: "Khi một quốc gia nhờ dòng tu mang sứ vụ Hàng hải hộ tống thuyền bè của mình trên hải trình xa."
 
  STATIC_MODIFIER_NAME_confidants_chancery_modifier: "Brothers in the Chancery"
  entrust_the_chancery_price: "Entrust the Chancery"
@@ -395,7 +395,7 @@
  PERFORM_entrust_the_chancery_ACTION_BTN2: "OK"
  PERFORM_entrust_the_chancery_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_entrust_the_chancery_ACTION_MAP: "Entrusted the chancery to [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_entrust_the_chancery_ACTION_SETUP: "When a country seconds a Confidants order's brothers into its chancery."
+ PERFORM_entrust_the_chancery_ACTION_SETUP: "Khi một quốc gia biệt phái các tu sĩ thuộc dòng tu mang sứ vụ Phụng sự triều đình vào cơ quan Chưởng ấn của mình."
 
  STATIC_MODIFIER_NAME_contemplatives_intercessions_modifier: "Perpetual Intercessions"
  pray_for_the_realm_price: "Pray for the Realm"
@@ -414,7 +414,7 @@
  PERFORM_pray_for_the_realm_ACTION_BTN2: "OK"
  PERFORM_pray_for_the_realm_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_pray_for_the_realm_ACTION_MAP: "Asked [SCOPE.sReligiousOrder('target').GetName] to pray for the realm"
- PERFORM_pray_for_the_realm_ACTION_SETUP: "When a country has a Contemplatives order chant intercessions for the realm."
+ PERFORM_pray_for_the_realm_ACTION_SETUP: "Khi một quốc gia nhờ dòng tu mang sứ vụ Chiêm niệm dâng lời cầu nguyện chuyển cầu cho quốc gia."
 
  STATIC_MODIFIER_NAME_scholars_scriptoria_modifier: "Open Scriptoria"
  open_the_scriptoria_price: "Open the Scriptoria"
@@ -433,7 +433,7 @@
  PERFORM_open_the_scriptoria_ACTION_BTN2: "OK"
  PERFORM_open_the_scriptoria_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_open_the_scriptoria_ACTION_MAP: "Had the scriptoria of [SCOPE.sReligiousOrder('target').GetName] opened to us"
- PERFORM_open_the_scriptoria_ACTION_SETUP: "When a country has a Scholars order open its scriptoria and lend out its masters."
+ PERFORM_open_the_scriptoria_ACTION_SETUP: "Khi một quốc gia nhờ dòng tu mang sứ vụ Học thuật mở các phòng sao chép thủ bản và biệt phái các bậc học giả của mình."
 
  STATIC_MODIFIER_NAME_cultivators_grange_clearing_modifier: "New Granges"
  break_new_ground_price: "Break New Ground"
@@ -454,7 +454,7 @@
  PERFORM_break_new_ground_ACTION_BTN2: "OK"
  PERFORM_break_new_ground_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_break_new_ground_ACTION_MAP: "Broke new ground with [SCOPE.sReligiousOrder('target').GetName] at [SCOPE.sLocation('target_location').GetName]"
- PERFORM_break_new_ground_ACTION_SETUP: "When a country has a Cultivators order clear and work the land around one of its granges."
+ PERFORM_break_new_ground_ACTION_SETUP: "Khi một quốc gia nhờ dòng tu mang sứ vụ Khai khẩn phát quang và canh tác vùng đất quanh một trang trại thuộc tu viện."
 
  STATIC_MODIFIER_NAME_preachers_mission_modifier: "Friars' Mission"
  preach_a_mission_price: "Preach a Mission"
@@ -475,7 +475,7 @@
  PERFORM_preach_a_mission_ACTION_BTN2: "OK"
  PERFORM_preach_a_mission_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_preach_a_mission_ACTION_MAP: "Sent [SCOPE.sReligiousOrder('target').GetName] to preach in [SCOPE.sLocation('target_location').GetName]"
- PERFORM_preach_a_mission_ACTION_SETUP: "When a country sends a Preachers order on a mission among the unconverted."
+ PERFORM_preach_a_mission_ACTION_SETUP: "Khi một quốc gia phái dòng tu mang sứ vụ Giảng đạo đi truyền giáo giữa những người chưa cải đạo."
 
  absolve_the_court_price: "Absolve the Court"
  absolve_the_court: "Absolve the Court"
@@ -493,7 +493,7 @@
  PERFORM_absolve_the_court_ACTION_BTN2: "OK"
  PERFORM_absolve_the_court_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_absolve_the_court_ACTION_MAP: "Had our court absolved by [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_absolve_the_court_ACTION_SETUP: "When a country has a Confessors order shrive its court and absolve its dynasty."
+ PERFORM_absolve_the_court_ACTION_SETUP: "Khi một quốc gia nhờ dòng tu mang sứ vụ Giải tội nghe xưng tội tại triều đình và ban phép giải tội cho vương tộc."
 
  change_order_calling_price: "Change Order's Calling"
  change_order_calling: "Change Order's Calling"
@@ -511,7 +511,7 @@
  PERFORM_change_order_calling_ACTION_BTN2: "OK"
  PERFORM_change_order_calling_ACTION_BTN3: "$common_string_go_to$"
  PERFORM_change_order_calling_ACTION_MAP: "Changed the calling of [SCOPE.sReligiousOrder('target').GetName]"
- PERFORM_change_order_calling_ACTION_SETUP: "When a country directs a religious order it dominates to a new [calling|E]."
+ PERFORM_change_order_calling_ACTION_SETUP: "Khi một quốc gia điều chuyển một dòng tu nằm dưới quyền chi phối của mình sang một [calling|E] mới."
 
  STATIC_MODIFIER_NAME_benefactor_wealth_modifier: "Benefactor's Bequest"
  STATIC_MODIFIER_NAME_religious_order_local_ties_modifier: "Bonds of the Order"
@@ -527,7 +527,7 @@
  STATIC_MODIFIER_NAME_murrain_modifier: "Murrain"
  STATIC_MODIFIER_NAME_martyrs_blood_modifier: "Blood of the Martyr"
  STATIC_MODIFIER_NAME_crowded_hospices_modifier: "Crowded Hospices"
- STATIC_MODIFIER_NAME_shriven_marches_modifier: "Shriven Marches"
+ STATIC_MODIFIER_NAME_shriven_marches_modifier: "Phiên trấn được xá giải"
  STATIC_MODIFIER_NAME_almoners_almshouses_modifier: "Endowed Almshouses"
 
  NUM_ORDER_HOLDINGS_TRIGGER: "Has $COMPARATOR$ $NUM|V0$ [religious_order|e] [holdings|e]"
@@ -553,8 +553,8 @@
  NOT_IS_HOLDING_OF_ANY_RELIGIOUS_ORDER_TRIGGER: "Is NOT a [holding|E] of a [religious_order|e]"
  THIRD_IS_HOLDING_OF_ANY_RELIGIOUS_ORDER_TRIGGER: "[LOCATION.GetName] is a [holding|E] of a [religious_order|e]"
  NOT_THIRD_IS_HOLDING_OF_ANY_RELIGIOUS_ORDER_TRIGGER: "[LOCATION.GetName] is NOT a [holding|E] of a [religious_order|e]"
- RELIGIOUS_ORDER_TYPE_FOUNDABLE_BY_TRIGGER: "Our country can found this kind of [religious_order|e]"
- NOT_RELIGIOUS_ORDER_TYPE_FOUNDABLE_BY_TRIGGER: "Our country cannot found this kind of [religious_order|e]"
+ RELIGIOUS_ORDER_TYPE_FOUNDABLE_BY_TRIGGER: "Quốc gia chúng ta có thể sáng lập loại [religious_order|e] này"
+ NOT_RELIGIOUS_ORDER_TYPE_FOUNDABLE_BY_TRIGGER: "Quốc gia chúng ta không thể sáng lập loại [religious_order|e] này"
  THIRD_RELIGIOUS_ORDER_TYPE_FOUNDABLE_BY_TRIGGER: "This kind of [religious_order|e] can be founded"
  NOT_THIRD_RELIGIOUS_ORDER_TYPE_FOUNDABLE_BY_TRIGGER: "This kind of [religious_order|e] cannot be founded"
  HAS_ANY_RELIGIOUS_ORDER_PRESENCE_TRIGGER: "Has a [religious_order|e] present"
