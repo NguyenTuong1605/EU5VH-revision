@@ -254,7 +254,7 @@
  flavor_byz.34.a.entry: "Địa điểm này sẽ hồi sinh trở lại."
  flavor_byz.34.b: "Chúng ta sẽ không chi tiền của mình chỉ cho một [target_location.GetRank.GetNameWithNoTooltip]."
  flavor_byz.34.b.entry: "Chúng ta không nên chỉ chi tiền vào một thành phố duy nhất."
- BYZ_UNLOCK_CONSTANTINOPLE_MANAGER_CABINET_ACTION: "Mở khóa Hành động Tủ [ShowCabinetActionName('aid_constantinople')]."
+ BYZ_UNLOCK_CONSTANTINOPLE_MANAGER_CABINET_ACTION: "Mở khóa Hành động Nội các [ShowCabinetActionName('aid_constantinople')]."
 
  flavor_byz.35.title: "[target_character2.GetNameWithNoTooltip]"
  flavor_byz.35.entry: "Giovanni Giustiniani"

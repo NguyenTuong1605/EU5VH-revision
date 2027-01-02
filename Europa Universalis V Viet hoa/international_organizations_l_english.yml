@@ -221,7 +221,7 @@
  LEADER_CHANGE_TRIGGER_TYPE_NONE: "Không xác định"
  LEADER_CHANGE_TRIGGER_TYPE_RULER_CHANGE: "Về sự thay đổi người cai trị"
  LEADER_CHANGE_TRIGGER_TYPE_TIMED: "Đã hẹn giờ"
- LEADER_TYPE_CHARACTER: "Tính cách"
+ LEADER_TYPE_CHARACTER: "Nhân vật"
  LEADER_TYPE_COUNTRY: "Quốc gia"
  LEADER_TYPE_NONE: "Không có người lãnh đạo"
  INTERNATIONAL_ORGANIZATION_PARLIAMENT_ISSUE_WILL_FAIL: "#T Vấn đề sẽ thất bại#!\n@trigger_no! [InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetCurrentDebateName] sẽ #R KHÔNGT#! vượt qua [InternationalOrganizationsView.GetInternationalOrganization.GetParliament.GetName]."
@@ -646,7 +646,7 @@
  parliament_bribe_no_parliament_agenda: "@trigger_no! Không có [parliament_agenda|e] nào để dùng làm tiền hối lộ."
  bribe_estate_enough_government_power_tt: "Đủ [government_power|e] để trả tiền hối lộ"
  NOT_bribe_estate_enough_government_power_tt: "Không đủ [government_power|e] để trả tiền hối lộ"
- bribe_estate_tooltip: "Chúng tôi sẽ hối lộ mục tiêu [SCOPE.sEstate('estate').GetName] của [SCOPE.sCountry('target').GetName] bằng cách hoàn thành [parliament_agenda|e] của bất động sản với một khoản phí hối lộ."
+ bribe_estate_tooltip: "Chúng tôi sẽ hối lộ mục tiêu [SCOPE.sEstate('estate').GetName] của [SCOPE.sCountry('target').GetName] bằng cách hoàn thành [parliament_agenda|e] của đẳng cấp với một khoản phí hối lộ."
 
  vote_for_policy_vote: "Hãy bỏ phiếu cho chính sách."
  vote_for_policy_vote_desc: "Chúng tôi sẽ bỏ phiếu tại [international_organization|e] ủng hộ việc thông qua đề xuất [policy|e]."

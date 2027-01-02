@@ -74,7 +74,7 @@
 
  lesson_core_loop_4: "[taxes_icon] Thuế"
  lesson_core_loop_4_desc: "Tuy nhiên, những [gold_with_icon|e] đó không trực tiếp vào [treasury_with_icon|e] của bạn. Là Chính phủ, bạn chỉ thu được một phần nhỏ [tax_base_with_icon|e] bằng cách lấy [taxes_with_icon|e] từ [estates_with_icon|e] của mình. \n\nBạn có thể đặt mức thuế bằng cách điều chỉnh thanh trượt thuế trong bảng ngân sách. Hãy để ý xem [estate_satisfaction_with_icon|e] của họ giảm xuống như thế nào khi bạn đánh thuế họ nhiều hơn. Các điền trang không thích thuế. \n\nMức [maximum_tax_with_icon|e] mà bạn có thể đặt cho mỗi điền trang phụ thuộc vào nhiều yếu tố, chẳng hạn như mức độ quyền lực của họ. Đôi khi, bạn có thể không thể đánh thuế một điền trang cụ thể nào cả. \n\nHiện tại, chúng tôi khuyên bạn nên tự động hóa thuế của mình bằng cách nhấp vào biểu tượng @automation! #W Bánh răng#!. Điều đó sẽ đánh thuế họ với số tiền vừa đủ để giữ cho sự hài lòng của họ trên #G 50%#! [estate_satisfaction_icon] ngay khi bạn tiếp tục trò chơi." 
- lesson_core_loop_automate_taxes: "Tự động hóa việc tính thuế cho tất cả các bất động sản"
+ lesson_core_loop_automate_taxes: "Tự động hóa việc tính thuế cho tất cả các đẳng cấp"
 
  lesson_core_loop_5: "[income_icon] Thu nhập hàng tháng"
  lesson_core_loop_5_desc: "Ngoài [taxes_with_icon|e], một nguồn quan trọng khác của [income_with_icon|e] là [minting_with_icon|e]. Bạn có thể tự do tạo ra tiền tùy thích để cân bằng ngân sách của mình, nhưng tạo ra quá nhiều sẽ gây ra [inflation_with_icon|e].\n\nBạn có thể tìm hiểu thêm về [inflation] trong [Link('hints', 'selected_hint = hint_inflation', '@hint! Inflation Hint')]." 
@@ -279,14 +279,14 @@
  lesson_admin_open_government: "Mở bảng điều khiển $game_concept_government$"
 
  lesson_admin_9: "[cabinet_icon] $game_concept_cabinet$"
- lesson_admin_9_desc: "Nói về những điều quan trọng [characters_with_icon|e], chúng ta hãy thảo luận về một trong những công cụ mạnh mẽ nhất mà bạn có để quản lý [country_with_icon|e]: [cabinet_with_icon|e] của mình. \n\nHãy chuyển đến tab phụ Tủ được đánh dấu."
- lesson_admin_open_cabinet: "Mở tab phụ Tủ"
+ lesson_admin_9_desc: "Nói về những [characters_with_icon|e] quan trọng, chúng ta hãy thảo luận về một trong những công cụ mạnh mẽ nhất mà bạn có để quản lý [country_with_icon|e]: [cabinet_with_icon|e] của mình. \n\nHãy chuyển đến tab phụ Nội các được đánh dấu."
+ lesson_admin_open_cabinet: "Mở tab phụ Nội các"
 
  lesson_admin_10: "[cabinet_icon] $game_concept_cabinet$"
  lesson_admin_10_desc: "Đây là [cabinet_with_icon|e] của bạn. Nó bao gồm một số [cabinet_seats_with_icon|e], có thể được điền bởi [characters_with_icon|e] người sẽ đóng vai trò là [cabinet_members_with_icon|e]. Bạn có thể giao nhiệm vụ cho $game_concept_cabinet_members$ của mình với nhiều [cabinet_actions_with_icon|e] khác nhau, chẳng hạn như [ShowCabinetActionName('increase_control_province')] hoặc [ShowCabinetActionName('develop_province')]. \n\n$game_concept_cabinet_actions$ dựa vào một trong ba [abilities_with_icon|e]. $game_concept_abilities$ của [ruler_with_icon|e] và $game_concept_cabinet_member$ được giao để thực hiện Hành động sẽ ảnh hưởng đến tác động của Hành động. \n\nVí dụ, một Hành động như [ShowCabinetActionName('change_societal_values')] sẽ tiến triển nhanh hơn nếu [dip_with_icon|e] của $game_concept_cabinet_member$ được giao cho nó cao. [cabinet_efficiency_with_icon|e] tổng thể của [country_with_icon|e] của bạn cũng sẽ ảnh hưởng đến tốc độ và hiệu quả của Hành động. \n\n@hint! Bạn có thể tìm hiểu về Nội các trong [Link('hints', 'selected_hint = hint_has_possible_cabinet_action', 'Cabinet Hint')]."
 
  lesson_admin_5: "[estates_icon] $game_concept_estates$"
- lesson_admin_5_desc: "Hãy chuyển đến #high Tab phụ Bất động sản#! Bạn có thể xem và tương tác với các $game_concept_estates$ khác nhau trong [country_with_icon|e] của mình bằng cách mở #high Tab phụ Bất động sản#! trong $game_concept_country$ Tab của bảng điều khiển [government|e]."
+ lesson_admin_5_desc: "Hãy chuyển đến #high Tab phụ Đẳng cấp#! Bạn có thể xem và tương tác với các $game_concept_estates$ khác nhau trong [country_with_icon|e] của mình bằng cách mở #high Tab phụ Đẳng cấp#! trong $game_concept_country$ Tab của bảng điều khiển [government|e]."
 
  lesson_admin_6: "[government_type_icon] Chính phủ"
  lesson_admin_6_desc: "Mỗi [country_with_icon|e] đều khác nhau trong #high Europa Universalis V#!. Bản chất chính trị của [country] bạn trước hết sẽ phụ thuộc vào [government_type_with_icon|e] của bạn. \n\nLà một [Player.GetGovernment.GetGovernmentType.GetName], hoạt động của [country] bạn đã khác biệt so với một số nước láng giềng ở những khía cạnh rất quan trọng. Hơn nữa, bản chất và cấu trúc chính trị của bất kỳ [country] nào đều phụ thuộc rất nhiều vào thiết lập của [government_reforms_with_icon|e], [privileges_with_icon|e] và [laws_with_icon|e] của nó. \n\nViệc sửa đổi bất kỳ yếu tố nào trong ba yếu tố đó thường đi kèm với chi phí [stability_with_icon|e] rất lớn. \n\nHãy xem chúng ở đâu, bắt đầu với [Link('government', 'tabcontent = estates', '@government_panel!Estates Subtab')] đã quen thuộc."
@@ -295,7 +295,7 @@
  lesson_admin_6b_desc: "[government_reforms_with_icon|e] của bạn là một trong những đặc điểm nổi bật nhất của [country_with_icon|e]. Chúng thường có tác động rất lớn, vì vậy việc thiết lập chúng nên là một trong những việc đầu tiên bạn làm khi bắt đầu một trò chơi mới.\n\n@hint! Bạn có thể tìm hiểu thêm về [government_reforms] trong [Link('hints', 'selected_hint = hint_has_possible_reform', 'Government Reforms Hint')]."
 
  lesson_admin_open_country: "Mở tab Quốc gia"
- lesson_admin_open_estates: "Mở tab phụ Bất động sản"
+ lesson_admin_open_estates: "Mở tab phụ Đẳng cấp"
 
  lesson_admin_6c: "[privileges_icon] Đặc quyền"
  lesson_admin_6c_desc: "Chúng ta đã thảo luận về [privileges_with_icon|e] khi nói về [estates_with_icon|e]. Bên cạnh tác động của chúng lên [estate_satisfaction_with_icon|e] và [estate_power_with_icon|e], [privileges] cũng có thể có những hậu quả rất cơ bản đối với cách [country_with_icon|e] của bạn được chơi, thường mở ra những khả năng mới hoặc đặt ra giới hạn cho sự tự do hành động của bạn."

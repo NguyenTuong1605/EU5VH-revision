@@ -11,15 +11,15 @@
  CABINET_CURRENT_STATS: "Thống kê hiện tại:"
  CABINET_MODIFIED_STATS: "Số liệu thống kê đã được điều chỉnh:"
  LOCK_CABINET_TOOLTIP: "#T [SelectLocalization(Not(CabinetItem.GetCabinet.IsLocked), 'LOCK_CABINET', 'UNLOCK_CABINET')]#!\n[SelectLocalization(Not(CabinetItem.GetCabinet.IsLocked), 'LOCK_CABINET_DESC', 'UNLOCK_CABINET_DESC')]"
- LOCK_CABINET: "Tủ khóa"
- UNLOCK_CABINET: "Mở khóa tủ"
+ LOCK_CABINET: "Khóa Nội các"
+ UNLOCK_CABINET: "Mở khóa Nội các"
  LOCK_CABINET_DESC: "Ngăn chặn quá trình tự động hóa thay đổi [cabinet_seat] này (hiện đang được mở khóa)."
  UNLOCK_CABINET_DESC: "Cho phép tự động hóa thay đổi [cabinet_seat] này (hiện đang bị khóa)."
  LOCK_ONGOING_RELATION: "Khóa chặt các hoạt động ngoại giao đang diễn ra"
  UNLOCK_ONGOING_RELATION: "Mở khóa các hoạt động ngoại giao đang diễn ra"
  LOCK_ONGOING_RELATION_DESC: "Ngăn chặn quá trình tự động hóa thay đổi điều này [diplomatic_action]."
  UNLOCK_ONGOING_RELATION_DESC: "Cho phép tự động hóa thay đổi điều này [diplomatic_action]."
- SELECT_THIS_CABINET: "Chọn khe tủ này"
+ SELECT_THIS_CABINET: "Chọn vị trí Nội các này"
  CABINET_ACTION_FILTER_ADM: "Administrative"
  CABINET_ACTION_FILTER_ADM_TITLE: "Filter by Administrative"
  CABINET_ACTION_FILTER_ADM_DESC: "Show only Administrative cabinet actions."
@@ -35,8 +35,8 @@
  
  POLICY_IS_PART_OF_LAW: "Đây là một [policy|e] của [LAW.GetName] [law|e]."
 
- EXPANDED_CABINET_VIEW: "Chế độ xem tủ mở rộng"
- COMPACT_CABINET_VIEW: "Chế độ xem tủ nhỏ gọn"
+ EXPANDED_CABINET_VIEW: "Chế độ xem Nội các mở rộng"
+ COMPACT_CABINET_VIEW: "Chế độ xem Nội các nhỏ gọn"
  
  
  ESTATE_TYPE_GIVE_TAX_TO_OTHER: "$BULLET_WITH_TAB$Tùy thuộc vào [ShowModifierTypeName('global_peasant_enfranchisment')] thu nhập sẽ được chuyển cho [ESTATE_TYPE.GetName]."
@@ -494,7 +494,7 @@
  SET_CABINET_BLOCKED_ESTATE: "@trigger_no!Các [ESTATE_TYPE.GetName] bị chặn khỏi [cabinet|e]."
  SET_CABINET_NOT_ALLOWED_ESTATE: "@trigger_no!Những [ESTATE_TYPE.GetName] không được phép hoạt động trong [cabinet|e]."
  SET_CABINET_CANNOT_REMOVE_CHARACTER: "@trigger_no![CHARACTER.GetName] không thể bị xóa khỏi [cabinet|e] do $WHY$."
- ASSIGN_CHARACTER_TO_CABINET: "Nhấp chuột để chọn một nhân vật để gán cho vị trí tủ này."
+ ASSIGN_CHARACTER_TO_CABINET: "Nhấp chuột để chọn một nhân vật để gán cho vị trí Nội các này."
  NO_POSSIBLE_CHARACTER_TO_CABINET: "@trigger_no! Không có ký tự nào khả dụng cho vị trí nội các này"
  NO_POSSIBLE_PROVINCE_TO_CABINET: "@trigger_no! Không có tỉnh nào khả thi cho hành động của nội các này"
  SET_CABINET_ACTION_ALREADY: "@trigger_no! Chúng tôi đang thực hiện [CABINET_ACTION.GetName], và chỉ có một cố vấn có thể xử lý việc đó cùng một lúc."
@@ -748,11 +748,11 @@
  cab_diplomatic_corps_action_progress_long_wordier: "@diplomatic_capacity! [SCOPE.sCountry('actor').GetDoubleModifierValueNoFormatNoSign('diplomatic_capacity','diplomatic_capacity_modifier')]"
  cab_diplomatic_corps_action_progress_tooltip: "[SCOPE.sCountry('actor').GetDoubleDescriptionFor('diplomatic_capacity','diplomatic_capacity_modifier')]"
  
- study_institutions: "Thúc đẩy các tổ chức"
+ study_institutions: "Thúc đẩy các thể chế"
  study_institutions_desc: "Điều này sẽ cố gắng thúc đẩy một [institution|e] trong [province|e] đã chọn. Đây là cách chính để các tổ chức lan rộng nhanh hơn trong [country|e] của chúng ta."
- study_institutions_action: "Thúc đẩy các tổ chức trong [SCOPE.sProvince('target').GetNameWithNoTooltip]"
+ study_institutions_action: "Thúc đẩy các thể chế trong [SCOPE.sProvince('target').GetNameWithNoTooltip]"
  study_institutions_select_province: "Chọn [province|e] để quảng bá [institution|e] trong:"
- study_institutions_active: "Thúc đẩy các tổ chức trong [SCOPE.sProvince('target').GetNameWithHighlightOnly]"
+ study_institutions_active: "Thúc đẩy các thể chế trong [SCOPE.sProvince('target').GetNameWithHighlightOnly]"
  study_institutions_action_progress: "[SCOPE.sProvince('target').GetInstitutionProgress]"
  study_institutions_action_progress_wordier: "[SCOPE.sProvince('target').GetInstitutionSummary]"
  study_institutions_action_progress_long_wordier: "@government! [SCOPE.sProvince('target').GetInstitutionSummary]"
@@ -1026,7 +1026,7 @@
  alleviate_concerns_action_progress_long_wordier: "@antagonism! [SCOPE.sCountry('actor').GetDiplomacy.GetNumberOfCountriesWithTimedAntagonismTowardsUs]"
  alleviate_concerns_action_progress_tooltip: "Hiện tại có [SCOPE.sCountry('actor').GetDiplomacy.GetNumberOfCountriesWithTimedAntagonismTowardsUs] [countries|e] mà chúng ta có thể giảm bớt sự đối kháng bằng [SCOPE.sCabinet('cabinet').GetEffectiveSkillOnlyEffect]\n[SCOPE.sCountry('actor').GetDiplomacy.GetAllCountriesTimedAntagonismDescription]"
 
- appease_estate: "Làm dịu bất động sản"
+ appease_estate: "Xoa dịu đẳng cấp"
  appease_estate_desc: "Điều này sẽ làm tăng [estate|e] của [estate_satisfaction|e]."
  appease_estate_action: "Appease Estates"
  appease_estate_active: "Những khu đất được xoa dịu"
@@ -1068,7 +1068,7 @@
  peasant_labor_rights_action_action_progress_tooltip: "[SCOPE.sProvince('target').GetAverageProsperityInfo]"
 
  encourage_migration: "Khuyến khích di cư"
- encourage_migration_desc: "Điều này sẽ khiến [pops|e] có nhiều khả năng [migrate|e] hơn [location|e].\n\nLưu ý: việc phân bổ tủ cũng tăng tốc [migration|e] trên tất cả các địa điểm thuộc sở hữu, không chỉ địa điểm đã chọn."
+ encourage_migration_desc: "Điều này sẽ khiến [pops|e] có nhiều khả năng [migrate|e] đến [location|e] này hơn.\n\nLưu ý: việc giao nhiệm vụ này cho Nội các cũng tăng tốc [migration|e] trên tất cả các địa điểm thuộc sở hữu, không chỉ địa điểm đã chọn."
  encourage_migration_action: "Khuyến khích di cư tới [SCOPE.sLocation('target').GetName]"
  encourage_migration_select_province: "Chọn [location|e] để khuyến khích [migration|e]:"
  encourage_migration_active: "Khuyến khích di cư tới [SCOPE.sLocation('target').GetName]"
@@ -1330,8 +1330,8 @@
  kazenny_action_progress: "[SCOPE.sCountry('actor').GetModifierValue('tax_income_efficiency')]"
  kazenny_action_progress_wordier: "@tax_efficiency!: [SCOPE.sCountry('actor').GetModifierValue('tax_income_efficiency')] @proximity_cost!: [SCOPE.sCountry('actor').GetModifierValue('global_distance_from_capital_speed_propagation')]"
  kazenny_action_progress_long_wordier: "@tax_efficiency! [SCOPE.sCountry('actor').GetModifierValue('tax_income_efficiency')]\n @proximity_cost! [SCOPE.sCountry('actor').GetModifierValue('global_distance_from_capital_speed_propagation')]"
- kazenny_action_progress_tooltip: "Hành động của tủ này làm tăng [ShowModifierTypeName('tax_income_efficiency')]:\n[SCOPE.sCountry('actor').GetDescriptionFor('tax_income_efficiency')]"
- kazenny_action_progress_tooltip_1: "Hành động của tủ này làm tăng [ShowModifierTypeName('global_distance_from_capital_speed_propagation')]:\n[SCOPE.sCountry('actor').GetDescriptionFor('global_distance_from_capital_speed_propagation')]"
+ kazenny_action_progress_tooltip: "Hành động Nội các này làm tăng [ShowModifierTypeName('tax_income_efficiency')]:\n[SCOPE.sCountry('actor').GetDescriptionFor('tax_income_efficiency')]"
+ kazenny_action_progress_tooltip_1: "Hành động Nội các này làm tăng [ShowModifierTypeName('global_distance_from_capital_speed_propagation')]:\n[SCOPE.sCountry('actor').GetDescriptionFor('global_distance_from_capital_speed_propagation')]"
 
  aptekarsky: "Aptekarsky"
  aptekarsky_desc: "Điều này sẽ cho phép nội các của chúng ta tập trung vào các vấn đề ưu tiên liên quan đến sức khỏe và dược phẩm, giúp phân phối thuốc tốt hơn và phổ biến nhanh chóng mọi kiến thức liên quan đến các phương pháp điều trị tiềm năng."
@@ -1502,7 +1502,7 @@
  promote_religious_reformation_active: "$promote_religious_reformation_action$"
  promote_religious_reformation_action_progress: ""
  promote_religious_reformation_action_progress_wordier: "Nỗ lực thúc đẩy cải cách tôn giáo"
- promote_religious_reformation_action_progress_tooltip: "Hành động của tủ này làm tăng [ShowModifierTypeName('monthly_nahualt_reform_progress')]:\n[SCOPE.sCountry('actor').GetDescriptionFor('monthly_nahualt_reform_progress')]"
+ promote_religious_reformation_action_progress_tooltip: "Hành động Nội các này làm tăng [ShowModifierTypeName('monthly_nahualt_reform_progress')]:\n[SCOPE.sCountry('actor').GetDescriptionFor('monthly_nahualt_reform_progress')]"
 
  # Latin Empire Reintegrate Decision
  lat_reintegrate_province: "Tích hợp lại [GetCountry('LAT').GetLongNameWithNoTooltip]"

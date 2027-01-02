@@ -36,5 +36,18 @@
 | Patch 7 | Imperial Circle | Đế khu | Approved | 2027-01-02 |
 | Patch 7 | Circle Leader | Lãnh đạo Đế khu | Approved | 2027-01-02 |
 | Crown Power | Crown Power | Quyền lực vương quyền | Approved | 2027-01-02 |
+| K1 | Pop Satisfaction | Mức hài lòng của dân cư | Approved | 2027-01-02 |
+| K1 | Building | Công trình | Approved | 2027-01-02 |
+| K1 | Market | Thị trường | Approved | 2027-01-02 |
+| K1 | Character | Nhân vật | Approved | 2027-01-02 |
+| K1 | Estate | Đẳng cấp | Approved | 2027-01-02 |
+| K1 | Cabinet | Nội các | Approved | 2027-01-02 |
+| K1 | Primary Culture | Văn hóa chính | Approved | 2027-01-02 |
+| K1 | Raw Good | Nguyên liệu thô | Approved | 2027-01-02 |
+| K1 | Levy | Quân trưng tập | Approved | 2027-01-02 |
+| K1 | Army / Naval Levies | Lục quân / Hải quân trưng tập | Approved | 2027-01-02 |
+| K1 | General | Tướng lĩnh | Approved | 2027-01-02 |
+| K1 | Interest | Lãi suất | Approved | 2027-01-02 |
+| K1 | Institution | Thể chế | Approved | 2027-01-02 |
 
 Phạm vi: tên khái niệm game. Lời văn kể chuyện được dùng "đất nước", "nước", "khu vực" theo nghĩa thông thường (Project Owner xác nhận ngày 2027-01-01, gồm cả "khu vực").

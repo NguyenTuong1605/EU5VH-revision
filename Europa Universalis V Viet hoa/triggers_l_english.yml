@@ -4367,8 +4367,8 @@
  NOT_THIRD_NUM_COLONIAL_CHARTERS_TRIGGER: "[COUNTRY.GetName] KHÔNG có $COMPARATOR$ $NUM|V0$ [colonial_charter|e]"
 
 
- ESTATE_LOAN_SIZE_TRIGGER: "Quy mô khoản vay từ các bất động sản là $COMPARATOR$ $NUM|V2$@gold!"
- NOT_ESTATE_LOAN_SIZE_TRIGGER: "Quy mô khoản vay từ các bất động sản KHÔNG phải là $COMPARATOR$ $NUM|V2$@gold!"
+ ESTATE_LOAN_SIZE_TRIGGER: "Quy mô khoản vay từ các đẳng cấp là $COMPARATOR$ $NUM|V2$@gold!"
+ NOT_ESTATE_LOAN_SIZE_TRIGGER: "Quy mô khoản vay từ các đẳng cấp KHÔNG phải là $COMPARATOR$ $NUM|V2$@gold!"
  FIRST_ESTATE_LOAN_SIZE_TRIGGER: "Quy mô khoản vay từ tài sản của chúng tôi là $COMPARATOR$ $NUM|V2$@gold!"
  NOT_FIRST_ESTATE_LOAN_SIZE_TRIGGER: "Quy mô khoản vay từ tài sản của chúng tôi KHÔNG phải là $COMPARATOR$ $NUM|V2$@gold!"
  THIRD_ESTATE_LOAN_SIZE_TRIGGER: "Số tiền vay từ tài sản của [COUNTRY.GetName] là $COMPARATOR$ $NUM|V2$@gold!"

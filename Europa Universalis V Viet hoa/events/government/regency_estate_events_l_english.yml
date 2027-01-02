@@ -1,5 +1,5 @@
 ﻿l_english:
- regency_estate_events.1.title: "Ban lãnh đạo của khu bất động sản gặp thách thức."
+ regency_estate_events.1.title: "Quyền lãnh đạo của đẳng cấp bị thách thức"
  regency_estate_events.1.desc: "Trong vài tháng qua, một phe phái trong vương quốc của chúng ta đang ngày càng lớn mạnh, và họ tin rằng họ nên nắm quyền cai trị trong thời kỳ nhiếp chính.\n\n Những yêu sách của họ bắt đầu từ những lời đồn đại; người này thì thầm rằng người kia không hài lòng với hướng đi của đất nước, người khác lại nói rằng phe phái lãnh đạo không mạnh bằng phe phái khác, hoặc họ không được đại diện đầy đủ trong thời kỳ nhiếp chính như lẽ ra phải vậy, vân vân.\n\n[target_regent.GetName] lo lắng, vì những lý do hiển nhiên, và thấy rằng [target_regent.GetHerHis] quyền lực của phe mình đã suy yếu đến mức nghi ngờ liệu mình có thể phản kháng hay không. Đây là thời điểm để đưa ra một quyết định sẽ thay đổi đất nước chúng ta."
  regency_estate_events.1.a: "Chấp nhận sự thay đổi lãnh đạo."
  regency_estate_events.1.b: "Hãy ủng hộ người nhiếp chính."

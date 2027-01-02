@@ -516,7 +516,7 @@
  sco_broke_auld_alliance_great_wooing: "Phá vỡ liên minh lâu đời theo yêu cầu của Anh."
  fra_impressed_russian_tsar: "Vị vua của chúng ta đã gây ấn tượng với ngài."
  fra_impressed_russian_tsar_quicker_decay: "Vị vua của chúng ta đã gây ấn tượng với ngài."
- opinion_levies_requested_by_overlord: "Thuế do lãnh chúa yêu cầu"
+ opinion_levies_requested_by_overlord: "Tông chủ yêu cầu quân trưng tập"
  opinion_joined_our_order_of_chivalry: "Gia nhập Hội Hiệp sĩ của chúng tôi"
  opinion_opinion_influenced: "Ý kiến bị ảnh hưởng"
  opinion_increased_loan_interest: "Tăng lãi suất khoản vay của chúng tôi"
@@ -772,7 +772,7 @@
 
  #Columbian Exchange
  trust_learn_from_foreigners: "Học cách sống của họ"
- trust_absorb_institutions: "Chấp nhận các tổ chức nước ngoài"
+ trust_absorb_institutions: "Chấp nhận các thể chế nước ngoài"
 
  #Orissa
  ori_friendly_portuguese_ties: "Mối quan hệ thân thiện"

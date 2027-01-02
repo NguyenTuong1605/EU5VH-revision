@@ -19,7 +19,7 @@
  all_cultures_desc: "Người dân của chúng ta sẽ cùng gánh vác gánh nặng khi có lời kêu gọi nhập ngũ, bất kể họ xuất thân từ đâu."
  noble_levies: "Quân đội quý tộc"
  noble_levies_desc: "[ShowEstateTypeName('nobles_estate')] của đất nước chúng ta sẽ dẫn đầu lời kêu gọi vũ trang, vì họ là những người sẵn sàng và chuẩn bị tốt nhất cho chiến tranh."
- peasant_levies: "Thuế nông dân"
+ peasant_levies: "Quân trưng tập nông dân"
  peasant_levies_desc: "[ShowEstateTypeName('peasants_estate')] chiếm phần lớn số lượng người đóng thuế của chúng ta, vì vậy chúng ta phải chú ý tuyển dụng càng nhiều người càng tốt khi cần thiết."
  longbow_competitions: "Các cuộc thi bắn cung dài"
  longbow_competitions_desc: "Vào những ngày lễ, mọi người đàn ông trong cả nước sẽ cầm cung tên và luyện tập bắn cung. Điều này sẽ mang lại cho chúng ta vinh dự lớn trong trận chiến và đảm bảo lợi nhuận từ các hoạt động quân sự."
@@ -442,7 +442,7 @@
  oprichnik_policy_desc: "#italic Oprichniki#!, hay 'Những người đàn ông ở bên cạnh', là một lực lượng cảnh sát mật thề sẽ truy bắt bất kỳ thực thể nguy hiểm nào trong lãnh thổ quốc gia. Họ tuyệt đối trung thành với người cai trị, và hành động của họ khiến họ khét tiếng trong dân chúng - một biện pháp răn đe tuyệt vời đối với hành vi lệch lạc."
  spy_office_policy: "Văn phòng gián điệp"
  spy_office_policy_desc: "Thông tin tự nó đã là một vũ khí. Để luôn đi trước kẻ thù một bước, việc thiết lập một mạng lưới gián điệp và người cung cấp thông tin phục vụ chúng ta là vô cùng quan trọng."
- cabinet_noir_policy: "Tủ đen"
+ cabinet_noir_policy: "Phòng Đen (Cabinet Noir)"
  cabinet_noir_policy_desc: "#italicCabinet Noir#!, hay 'Phòng Đen', chịu trách nhiệm trinh sát, tiến hành hoạt động gián điệp ở nước ngoài và bảo vệ người cai trị khỏi các mối đe dọa từ bên trong và bên ngoài."
  secretnoye_byuro_policy: "Secretnoye Byuro"
  secretnoye_byuro_policy_desc: "$secretnoye_byuro_policy$ Mục tiêu là trừng phạt [ShowPopTypeName('nobles')] những người bị kết tội phạm tội chính trị, mặc dù đôi khi họ cũng thụ lý các vụ án phi chính trị. Hình phạt dành cho những người bị kết tội thường rất đau đớn và khủng khiếp, nhằm ngăn chặn sự chỉ trích đối với chế độ cầm quyền."
@@ -455,7 +455,7 @@
  #
  recruitment_law: "Luật tuyển dụng"
  recruitment_law_desc: "Không thể giành chiến thắng nếu không có binh lính trên chiến trường! Tuyển mộ chiến binh là điều vô cùng cần thiết. Theo thời gian, cách thức tuyển mộ binh lính có thể thay đổi, và lực lượng của chúng ta sẽ thích nghi khi cần thiết."
- expanded_levies_policy: "Thuế suất mở rộng"
+ expanded_levies_policy: "Mở rộng trưng tập"
  expanded_levies_policy_desc: "Lực lượng quân đội hiện tại của chúng ta không đủ để đối phó với mức độ xung đột hiện nay. Việc tăng quy mô lực lượng quân đội và số lượng binh lính trên chiến trường chắc chắn sẽ dẫn chúng ta đến chiến thắng, mặc dù có thể gây bất lợi cho người dân nói chung."
  noble_levies_policy: "Một đội quân cao quý"
  noble_levies_policy_desc: "Dân số của chúng ta rất quý giá, và [ShowPopTypeName('nobles')] người dân của đất nước chúng ta sẵn sàng hy sinh mạng sống để bảo vệ đất nước. Mặc dù máu của họ quý hơn cả những người mà họ bảo vệ, nhưng với di sản đó, họ có kỹ năng vượt trội hơn trên chiến trường."
@@ -983,7 +983,7 @@
  #
  education_elites_law: "Giáo dục giới tinh hoa"
  education_elites_law_desc: "Việc giáo dục tầng lớp tinh hoa của chúng ta vô cùng quan trọng. Bằng cách cung cấp cho công dân thượng lưu của chúng ta cơ hội tiếp cận rộng rãi với các tác phẩm nghệ thuật phù hợp, chúng ta sẽ thúc đẩy các mục tiêu văn hóa của mình, cả trong nước và quốc tế, thông qua việc tạo ra những tác phẩm huyền thoại và khuếch đại sự huy hoàng của chúng ta!"
- forums_of_thought: "Các tổ chức mở"
+ forums_of_thought: "Thiết chế mở"
  forums_of_thought_desc: "Giáo dục phải được tiếp cận tự do cho tất cả những ai có nhu cầu. Chúng ta sẽ cho phép tiếp cận không hạn chế với tri thức được lưu giữ trong các cơ sở giáo dục của mình, và mở rộng cửa đón nhận người dân, để họ có thể dễ dàng phát triển sự đổi mới và trình độ trí tuệ sẽ giúp chúng ta nổi bật so với các quốc gia khác."
  clerical_institutions: "Các Học viện Thần học"
  clerical_institutions_desc: "Bản sắc dân tộc của chúng ta gắn bó mật thiết với đức tin và sự lãnh đạo của các nhà lãnh đạo tôn giáo. Để củng cố hơn nữa vai trò của tôn giáo trong đất nước, chúng ta cần liên kết các cơ sở giáo dục với các cơ sở tôn giáo và hướng dẫn người dân theo hướng đó."
@@ -1039,7 +1039,7 @@
  dop_law_navarrese_courts_desc: "[ShowEstateTypeName('nobles_estate')], [ShowEstateTypeName('clergy_estate')] và [ShowEstateTypeName('burghers_estate')] đã thành lập một hội đồng thảo luận gọi là #italic $dop_law_navarrese_courts$#!, có nhiệm vụ phê duyệt luật và thuế, và điều tra các hành vi vi phạm pháp luật. Trong khi tất cả các đẳng cấp cùng nhau thảo luận, mỗi đẳng cấp lại bỏ phiếu với tư cách là một hội đồng riêng biệt. Lập trường của mỗi đẳng cấp đã được quyết định nội bộ trước đó bởi đa số. Để đạt được một giải pháp cho bất kỳ vấn đề nào mà họ thảo luận, cả ba đẳng cấp phải đồng ý về hành động đó. Quyền lực của họ cho phép họ phế truất và bầu chọn người cai trị khi cần thiết, và nhìn chung là để kiềm chế quyền lực của nhà vua."
  dop_law_governing_senate: "Thượng viện cầm quyền"
  dop_law_governing_senate_desc: "$dop_law_governing_senate$ là cơ quan chính phủ cao nhất của Nhà nước $RUS_ADJ$, và được thành lập để thay thế cho Boyar Duma. Kết hợp vai trò của quyền lập pháp, tư pháp và hành pháp, Thượng viện là một thể chế quyền lực không chịu sự chi phối của bất kỳ ai ngoài chính những người cai trị."
- dop_law_estates_general: "Tổng quản lý bất động sản"
+ dop_law_estates_general: "Hội nghị Đẳng cấp"
  dop_law_estates_general_desc: "$dop_law_estates_general$ là hội đồng của chính quyền phong kiến của [GetCountry('FRA').GetAdjective]. Nó có vai trò lập pháp và tư vấn, và đại diện cho ba đẳng cấp của đất nước: [ShowEstateTypeName('nobles_estate')], [ShowEstateTypeName('clergy_estate')] và [ShowEstateTypeName('peasants_estate')], bản thân nó bao gồm [ShowEstateTypeName('burghers_estate')]. Không giống như các Nghị viện và Hội đồng khác, sự chấp thuận của $dop_law_estates_general$ khi điều chỉnh luật, chẳng hạn như tăng thuế, là tùy chọn."
  dop_law_assemblee_nationale: "Assemblée Nationale"
  dop_law_assemblee_nationale_desc: "Sinh ra từ đống tro tàn của Chế độ cũ, $dop_law_assemblee_nationale$ là sự chuyển đổi từ $dop_law_estates_general$ cũ thành một nghị viện hiện đại. [ShowEstateTypeName('nobles_estate')] và [ShowEstateTypeName('clergy_estate')] không còn là những thế lực thống trị trong nghị viện nữa, trong khi [ShowEstateTypeName('burghers_estate')] và [ShowEstateTypeName('peasants_estate')] đóng vai trò tích cực hơn trong các sự kiện của Nhà nước."
@@ -1454,7 +1454,7 @@
  
  fra_5_percent_tax: "Thuế năm phần trăm của Machault"
  fra_5_percent_tax_desc: "Một loại thuế mới do Bộ trưởng Tài chính đề xuất, chiếm một phần hai mươi thu nhập hàng năm."
- five_percent_tax: "Dành cho tất cả các khu bất động sản"
+ five_percent_tax: "Cho mọi đẳng cấp"
  five_percent_tax_desc: "Thuế năm phần trăm được thu từ tất cả mọi người, bất kể địa vị xã hội của họ."
  no_five_percent_tax: "Chỉ dành cho nông dân"
  no_five_percent_tax_desc: "Thuế năm phần trăm chỉ được thu từ [ShowEstateTypeName('peasants_estate')]."
@@ -1755,7 +1755,7 @@
 
 #Sinicization and DOP
 
- sinicized_cabinet_policy: "Tủ kiểu Hán hóa"
+ sinicized_cabinet_policy: "Nội các kiểu Hán hóa"
  sinicized_cabinet_policy_desc: "Nội các của chúng tôi tuân theo mô hình được áp dụng và thúc đẩy đầu tiên bởi một số triều đại quyền lực nhất của $china$, chia sẻ những ảnh hưởng tương tự và hướng tới sự thành thạo và năng lực."
  limit_chinese_influence_policy: "Hạn chế ảnh hưởng của triều đình Trung Quốc"
  limit_chinese_influence_policy_desc: "Lợi ích của điền trang chúng ta phải được ưu tiên hàng đầu trước áp lực và ảnh hưởng bên ngoài do [GetCountry('CHI').GetName] gây ra."

@@ -951,7 +951,7 @@
  societal_values.2018.t: "Giáo dục cộng đồng"
  societal_values.2018.desc: "Những người biết chữ đã bắt đầu tổ chức các trường học nhỏ và không chính thức, nơi trẻ em và những người kém năng khiếu hơn học đọc và viết.\n\nNhững trường học cộng đồng này hoạt động bên ngoài hệ thống của chúng ta, nhưng cung cấp một dịch vụ vô giá và vị tha cho cộng đồng của chúng ta."
  societal_values.2018.a: "Cộng đồng cùng nhau dạy và học!"
- societal_values.2018.b: "Việc này tốt nhất nên để cho các tổ chức hiện có của chúng ta đảm nhiệm."
+ societal_values.2018.b: "Việc này tốt nhất nên để cho các thiết chế hiện có của chúng ta đảm nhiệm."
 
  societal_values.2019.t: "Mở rộng gia đình gắn kết"
  societal_values.2019.desc: "Tương tự như sự thay đổi trong các giá trị xã hội của chúng ta, từ chủ nghĩa cá nhân sang chủ nghĩa cộng đồng, chính cấu trúc gắn kết xã hội chúng ta, gia đình, cũng bắt đầu thay đổi và biến đổi theo thời gian. \n\nÝ tưởng về gia đình gắn bó chặt chẽ đã bắt đầu bị loại bỏ để ủng hộ cấu trúc gia đình mở rộng. Ông bà, chú bác và anh chị em họ giờ đây đều duy trì liên lạc chặt chẽ và chia sẻ nguồn lực cũng như trách nhiệm với các thành viên còn lại trong gia đình. Những mối liên kết này rất bền chặt và giúp tạo ra một mạng lưới an toàn, nơi cả gia đình cùng nhau chăm sóc lẫn nhau."
@@ -1075,7 +1075,7 @@
  societal_values.2100.a: "Sự thịnh vượng của quốc gia phải luôn là ưu tiên hàng đầu của chúng ta."
 
  societal_values.2101.title: "Một khoản chi phí cần thiết"
- societal_values.2101.desc: "Do mối đe dọa tiềm tàng từ [target_rebel.GetName], hầu hết các đại diện bất động sản của chúng ta dường như dễ chấp nhận hơn bình thường việc trao cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] nhiều quyền hơn trong việc giải quyết vấn đề với họ. Nhưng tại sao chúng ta lại phải thu hồi những quyền đó một khi mối đe dọa đã được giải quyết?"
+ societal_values.2101.desc: "Do mối đe dọa tiềm tàng từ [target_rebel.GetName], hầu hết các đại diện đẳng cấp của chúng ta dường như dễ chấp nhận hơn bình thường việc trao cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] nhiều quyền hơn trong việc giải quyết vấn đề với họ. Nhưng tại sao chúng ta lại phải thu hồi những quyền đó một khi mối đe dọa đã được giải quyết?"
  societal_values.2101.a: "Dĩ nhiên điều này chỉ nhằm mục đích bảo vệ họ!"
 
  societal_values.2102.title: "Hỗ trợ triết học"

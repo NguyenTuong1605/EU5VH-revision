@@ -277,7 +277,7 @@
 
  flavor_dan_teu.6.title: "$flavor_dan_teu.2.title$"
  flavor_dan_teu.6.desc: "Một cuộc nổi dậy vũ trang [ShowCultureName('estonian')] tập trung tại [TEU_denmark_from.GetAdjective] [ShowProvinceDefinitionName('estonia_province')] đã tiến hành tấn công các đồng minh của chúng ta. $flavor_dan_teu.2.attack$"
- flavor_dan_teu.6.a: "Hãy tăng thuế!"
+ flavor_dan_teu.6.a: "Hãy trưng tập quân!"
  
  flavor_dan_teu.7.title: "Gây ra rắc rối"
  flavor_dan_teu.7.desc: "Những vùng đất chúng ta nắm giữ ở [ShowProvinceDefinitionName('estonia_province')] đã trở thành một cái gai trong mắt chúng ta. Bị ngăn cách với kinh đô bởi những vùng biển rộng lớn, quyền kiểm soát của chúng ta ở đây rất bấp bênh. Giờ đây, với một cuộc tấn công bất ngờ do người dân bản địa [ShowCultureName('estonian')] phát động, và đã lan sang các nước láng giềng ở [teu_receives_estonia.GetName], có lẽ tốt hơn hết là chúng ta nên cố gắng hàn gắn mối quan hệ với nước láng giềng và bán đi tỉnh nghèo nàn này, vốn đã nằm trong phạm vi ảnh hưởng của [teu_receives_estonia.GetNameWithNoTooltip]."
