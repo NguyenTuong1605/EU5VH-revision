@@ -3,11 +3,11 @@
  maintain_bureaucracy_price: "Duy trì giá cả bộ máy quan liêu"
  MODIFIER_TYPE_NAME_maintain_bureaucracy_price_cost_modifier: "$maintain_bureaucracy_price$ Bộ điều chỉnh"
  MODIFIER_TYPE_DESC_maintain_bureaucracy_price_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để duy trì một [bureaucracy|e]."
- 
+
  remove_bureaucracy_price: "Loại bỏ thủ tục hành chính rườm rà Giá cả"
  MODIFIER_TYPE_NAME_remove_bureaucracy_price_cost_modifier: "$remove_bureaucracy_price$ Bộ điều chỉnh"
  MODIFIER_TYPE_DESC_remove_bureaucracy_price_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần phải loại bỏ một [bureaucracy|e]."
- 
+
  implement_bureaucracy_price: "Áp dụng giá cả quan liêu"
  MODIFIER_TYPE_NAME_implement_bureaucracy_price_cost_modifier: "$implement_bureaucracy_price$ Bộ điều chỉnh"
  MODIFIER_TYPE_DESC_implement_bureaucracy_price_cost_modifier: "Điều này ảnh hưởng đến mức độ [costs|e] cần thiết để triển khai một [bureaucracy|e]."

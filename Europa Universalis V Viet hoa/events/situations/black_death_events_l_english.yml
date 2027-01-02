@@ -24,7 +24,7 @@
  plague_lessen_spread_piss_off_peasants_tt: "Mỗi [location|e] mà chúng ta sở hữu ở [target_province.GetName] sẽ có mức độ lan rộng của [GetDisease('bubonic_plague').GetName] giảm đi #G -5%#! với chi phí của [ShowNamedValue('pop_satisfaction_severe_penalty')|+=2%] [pop_satisfaction|e] cho nông dân của nó"
 
  black_death.102.t: "Nạn gian lận tiền lương"
- black_death.102.desc: "Đương nhiên, các phường hội nắm giữ quyền lực rất lớn đối với nền kinh tế. Nhìn chung, chúng là một lực lượng tích cực cho xã hội, mang lại cho công chúng niềm tin vào sản phẩm, đảm bảo thị trường ổn định và kiểm soát sự phát triển của cạnh tranh, cùng nhiều thứ khác. Giờ đây, khi dịch bệnh đã lan rộng khắp đất nước, điều quan trọng hơn bao giờ hết là các phường hội phải đảm bảo giá cả ổn định và công việc tiếp tục được cung cấp. Tuy nhiên, để đảm bảo điều này, các phường hội đã kiểm soát tiền lương, giữ nguyên mức lương như trước đây bất chấp tình trạng thiếu lao động do dịch bệnh gây ra. Nhiều thành viên phường hội trở nên rất bất mãn, biết rằng họ có thể kiếm được nhiều tiền hơn, nhưng sẽ bị phường hội chèn ép nếu họ hoạt động độc lập. Chúng ta hiện đang ở một bước ngoặt và phải quyết định giữa một thị trường ổn định hoặc xoa dịu người lao động."
+ black_death.102.desc: "Đương nhiên, các phường hội nắm giữ quyền lực rất lớn đối với nền kinh tế. Nhìn chung, chúng là một lực lượng tích cực cho xã hội, mang lại cho công chúng niềm tin vào sản phẩm, đảm bảo thị trường ổn định và kiểm soát sự phát triển của cạnh tranh, cùng nhiều thứ khác. Giờ đây, khi dịch bệnh đã lan rộng khắp đất nước, điều quan trọng hơn bao giờ hết là các phường hội phải đảm bảo giá cả ổn định và công việc tiếp tục được cung cấp. Tuy nhiên, để đảm bảo điều này, các phường hội đã kiểm soát tiền lương, giữ nguyên mức lương như trước đây bất chấp tình trạng thiếu lao động do dịch bệnh gây ra. Nhiều thành viên phường hội trở nên rất bất mãn, biết rằng họ có thể kiếm được nhiều tiền hơn, nhưng sẽ bị phường hội chèn ép nếu họ hoạt động độc lập. Chúng ta hiện đang ở một bước ngoặt và phải quyết định giữa một thị trường ổn định hoặc xoa dịu người lao động.\n\n"
  black_death.102.a: "Những người lao động vô ơn phải được dạy cho biết vị trí của họ."
  black_death.102.b: "Việc trao đổi thị trường để đổi lấy sự ổn định xã hội là điều có thể chấp nhận được."
  plague_every_pop_in_province_30_satisfaction_tt: "[target_location.GetName] và mọi người hàng xóm thuộc sở hữu [location|e] sẽ mất [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e]"
@@ -49,8 +49,8 @@
  plague_satisfaction_and_spread_tt: "Mỗi [location|e] mà chúng ta sở hữu ở [target_province.GetName] mà chưa vượt qua được dịch bệnh, sẽ khiến sự lây lan của [GetDisease('bubonic_plague').GetName] tăng lên #R 10%#! đồng thời làm tăng [pop_satisfaction|e] số lượng nông dân của nó lên #G 10%#!"
 
  black_death.1003.t: "Cái chết đen cướp đi ngai vàng"
- black_death.1003.desc: "[target_portrait_character.GetName] đã che giấu các triệu chứng trong một thời gian. Nhưng than ôi, trên giường bệnh, rõ ràng là họ cũng đã mắc phải căn bệnh khủng khiếp này, căn bệnh đang ám ảnh [ROOT.GetCountry.GetFlavorRank].\n\n Giờ đây không thể làm gì nhiều cho [target_portrait_character.GetHerHim] nữa, chỉ có bóng tối đang chờ đợi, cho [target_portrait_character.GetHerHim] và cho chúng ta."
- black_death.1003.a: "Hãy yên nghỉ..."
+ black_death.1003.desc: "[target_portrait_character.GetName] đã che giấu các triệu chứng trong một thời gian. Nhưng than ôi, trên giường bệnh, rõ ràng là họ cũng đã mắc phải căn bệnh khủng khiếp này, căn bệnh đang ám ảnh [ROOT.GetCountry.GetFlavorRank].\n\n Giờ đây không thể làm gì nhiều cho  nữa, chỉ có bóng tối đang chờ đợi, cho [target_portrait_character.GetHerHim] và cho chúng ta.[target_portrait_character.GetSheHe]"
+ black_death.1003.a: "Hãy yên nghỉ...[target_portrait_character.GetHerHim]"
  black_death.1003.b: "Hãy tập hợp tất cả các bác sĩ trong thủ đô lại!"
  black_death.1003.c: "There is nothing we can do..."
 
@@ -61,7 +61,7 @@
  STATIC_MODIFIER_NAME_damaged_soil: "Đất bị hư hại"
 
  black_death.1005.t: "Trong cuộc săn tìm lý do"
- black_death.1005.desc: "Sự giận dữ và sợ hãi trong dân chúng đã lên đến đỉnh điểm, không thể kìm nén được nữa và phải được trút ra ngoài, lên người khác. Ai đó cần phải trở thành nguyên nhân gây ra tai họa này, và người đó phải trả giá. Cho dù đó là người nghèo, người xấu xí, hay bất kỳ nhóm thiểu số nào, quần chúng đều yêu cầu phải truy lùng và truy tố một nhóm người vì đã mang cơn thịnh nộ của thần thánh xuống chúng ta. Chúng ta có thể giúp tổ chức và kiểm soát sự kiện này, hoặc cố gắng ngăn chặn bạo lực giữa các tầng lớp xã hội chỉ để rồi bạo lực đó lại nhắm vào chúng ta."
+ black_death.1005.desc: "Sự giận dữ và sợ hãi trong dân chúng đã lên đến đỉnh điểm, không thể kìm nén được nữa và phải được trút ra ngoài, lên người khác. Ai đó cần phải trở thành nguyên nhân gây ra tai họa này, và người đó phải trả giá. Cho dù đó là người nghèo, người xấu xí, hay bất kỳ nhóm thiểu số nào, quần chúng đều yêu cầu phải truy lùng và truy tố một nhóm người vì đã mang cơn thịnh nộ của thần thánh xuống chúng ta. Chúng ta có thể giúp tổ chức và kiểm soát sự kiện này, hoặc cố gắng ngăn chặn bạo lực giữa các tầng lớp xã hội chỉ để rồi bạo lực đó lại nhắm vào chúng ta.\n\n"
  black_death.1005.a: "Hãy tổ chức một cuộc săn bắn!"
  black_death.1005.b: "Đừng đổ lỗi cho người khác về sự trừng phạt của thần thánh!"
  plague_masses_appeased_tt: "Tạm thời, dư luận sẽ được xoa dịu..."
@@ -154,7 +154,7 @@
  black_death.1020.b: "Lan truyền tin đồn và cáo buộc chống lại các nhóm thiểu số."
  STATIC_MODIFIER_NAME_minorities_used_as_scapegoats: "Các nhóm thiểu số bị lợi dụng làm vật tế thần"
  every_location_with_target_culture_receives_changes_tt: "[pops|e] Những người theo [target_culture.GetName] [culture|e] sẽ được lợi [ShowNamedValue('pop_satisfaction_extreme_bonus')|+=2%] [pop_satisfaction|e] trong khi những người theo văn hóa [ROOT.GetCountry.GetCulture.GetName] sẽ bị thiệt [ShowNamedValue('pop_satisfaction_mild_penalty')|+=2%] [pop_satisfaction|e] ở [locations|e] nơi dung chứa cả hai nền văn hóa"
- every_location_with_target_culture_receives_changes2_tt: "Chúng ta sẽ cho phép đàn áp các nhóm thiểu số [target_culture.GetName]. Những người [pops|e] theo [ROOT.GetCountry.GetCulture.GetName] [culture|e] sẽ được lợi [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e] trong khi những người [target_culture.GetNameWithNoTooltip] theo văn hóa [target_culture.GetNameWithNoTooltip] sẽ bị thiệt [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] ở [locations|e] nơi dung chứa cả hai nền văn hóa"
+ every_location_with_target_culture_receives_changes2_tt: "Chúng ta sẽ cho phép đàn áp các nhóm thiểu số [target_culture.GetName]. Những người [pops|e] theo [ROOT.GetCountry.GetCulture.GetName] [culture|e] sẽ được lợi [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%] [pop_satisfaction|e] trong khi những người  theo văn hóa [target_culture.GetNameWithNoTooltip] sẽ bị thiệt [ShowNamedValue('pop_satisfaction_ultimate_penalty')|+=2%] [pop_satisfaction|e] ở [locations|e] nơi dung chứa cả hai nền văn hóa"
 
  black_death.1021.t: "Những kẻ trục lợi từ dịch bệnh"
  black_death.1021.desc: "Gần đây, một nhóm [ROOT.GetCountry.GetGovernment.GetEstateName('burghers_estate')] đã mua hết tất cả các mặt hàng thiết yếu như thuốc men, gia vị và thực phẩm đóng hộp.\n\nKhông có luật nào cấm hành vi này một cách rõ ràng, nhưng việc cho phép họ tống tiền và bỏ đói [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] có thể dẫn đến dịch bệnh lây lan rộng hơn..."
@@ -175,7 +175,7 @@
  STATIC_MODIFIER_NAME_state_textiles_modifier: "Sản xuất được ưa chuộng"
 
  black_death.1025.t: "Bất ổn do dịch bệnh"
- black_death.1025.desc: "Việc xử lý dịch bệnh quá thiếu năng lực. Dịch bệnh đang lan tràn, giết chết bạn bè và người thân của những người may mắn còn sống sót. Nếu chúng ta không có biện pháp khắc phục ngay lập tức, người dân ở những khu vực bị ảnh hưởng nặng nề nhất sẽ nổi dậy và thiêu rụi chúng ta. Chúng ta phải dập tắt cơn giận của họ hoặc ít nhất là chuyển hướng nó sang một việc khác!"
+ black_death.1025.desc: "Việc xử lý dịch bệnh quá thiếu năng lực. Dịch bệnh đang lan tràn, giết chết bạn bè và người thân của những người may mắn còn sống sót. Nếu chúng ta không có biện pháp khắc phục ngay lập tức, người dân ở những khu vực bị ảnh hưởng nặng nề nhất sẽ nổi dậy và thiêu rụi chúng ta. Chúng ta phải dập tắt cơn giận của họ hoặc ít nhất là chuyển hướng nó sang một việc khác![ROOT.GetCountry.GetFlavorRank]\n\n"
  black_death.1025.a: "Chúng ta sẽ trực tiếp đối phó với quân nổi dậy."
  black_death.1025.b: "Mau in ấn tài liệu tuyên truyền của chúng ta!"
  black_death.1025.c: "Hãy đổ lỗi cho những người [blame_target.GetAdjectiveWithNoTooltip]."

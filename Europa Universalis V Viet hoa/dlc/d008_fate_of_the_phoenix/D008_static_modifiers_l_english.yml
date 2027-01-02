@@ -33,8 +33,8 @@
  STATIC_MODIFIER_NAME_expensive_greek_studies_modifier: "Nghiên cứu Byzantine đắt đỏ"
  STATIC_MODIFIER_NAME_orthodox_latin_studies_modifier: "Nghiên cứu Latinh Chính thống"
  STATIC_MODIFIER_NAME_orthodox_greek_studies_modifier: "Nghiên cứu Chính thống giáo Byzantine"
- 
- 
+
+
  STATIC_MODIFIER_NAME_blessed_talisman_modifier: "Bùa hộ mệnh may mắn"
  STATIC_MODIFIER_NAME_administrative_golden_era_modifier: "Thời kỳ hoàng kim của hành chính"
  STATIC_MODIFIER_NAME_diplomatic_golden_era_modifier: "Kỷ nguyên vàng của ngoại giao"
@@ -63,7 +63,7 @@
  STATIC_MODIFIER_NAME_legacy_of_alexis_modifier: "Di sản của một người vĩ đại $rank_empire_byzantine_ruler_male$"
  honored_trade_agreements: "Các Hiệp định Thương mại được tôn trọng"
  STATIC_MODIFIER_NAME_mines_of_tzantzakon_modifier: "Mỏ Tzantzakon"
- 
+
  #Pentarchy
  STATIC_MODIFIER_NAME_pentarch_constantinople: "Thượng phụ của $constantinople$"
  STATIC_MODIFIER_NAME_pentarch_rome: "Thượng phụ của $rome$"

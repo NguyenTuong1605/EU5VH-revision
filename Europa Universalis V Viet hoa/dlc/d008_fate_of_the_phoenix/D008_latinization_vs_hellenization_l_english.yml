@@ -48,7 +48,7 @@
  latinization_vs_hellenization.8.desc: "Các quan chức ở [ROOT.GetCountry.GetCapital.GetName] đã đứng ra đề xuất một cuộc cải tổ toàn diện các tỉnh như [target_province.GetName], nhằm điều chỉnh thẩm quyền và quản lý chặt chẽ hơn với trung tâm văn hóa và chính trị của chúng ta. Kế hoạch này hứa hẹn sẽ mang lại sự kiểm soát lớn hơn, nhưng có nguy cơ làm xáo trộn sự cân bằng địa phương đã được thiết lập từ lâu."
  latinization_vs_hellenization.8.a: "Hãy thiết lập trật tự mới, bất kể giá nào."
  latinization_vs_hellenization.8.b: "Hãy tôn trọng các thỏa thuận địa phương và xoa dịu những lo ngại của họ."
- pops_in_selected_provinces_will_gain_mild_bonus_satisfaction_tt: "[pops|e] của chúng ta trong [provinces|e] bị ảnh hưởng sẽ đạt được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%]"
+ pops_in_selected_provinces_will_gain_mild_bonus_satisfaction_tt: "[pops|e] của chúng ta trong [provinces|e] bị ảnh hưởng sẽ đạt được [ShowNamedValue('pop_satisfaction_mild_bonus')|+=2%][pop_satisfaction|e]"
 
  latinization_vs_hellenization.9.title: "Giáo dục của [target_character.GetShortNameWithNoTooltip]"
  latinization_vs_hellenization.9.desc: "Khi [target_character.GetName] đến tuổi trưởng thành, các gia sư và cận thần xung đột về hướng đi đúng đắn cho việc học tập của [target_character.GetHerHis]. Mỗi lựa chọn về ngôn ngữ, văn bản và người hướng dẫn đều đe dọa trở thành một cuộc chiến gián tiếp tranh giành tương lai của [ROOT.GetCountry.GetName]."
@@ -131,7 +131,7 @@
  inflation_causes_instability: "Sự lan tràn [inflation|e] ảnh hưởng tiêu cực đến [stability|e] của chúng ta"
 
  latinization_vs_hellenization.22.title: "Gia sư-Bạn của [target_character_1.GetShortNameWithNoTooltip]"
- latinization_vs_hellenization.22.desc: "[target_character_1.GetName] đã trở nên đặc biệt thân thiết với [target_character_2.GetName], những bài học của [target_character_2.GetName] giờ đây không chỉ dừng lại ở những chữ cái và phép tính đơn giản. Có người nói rằng tình bạn này mở rộng tầm nhìn của [target_character_1.GetHerHis], trong khi những người khác lại lo ngại về ảnh hưởng quá mức đến tương lai của [ROOT.GetCountry.GetFlavorRank] chúng ta."
+ latinization_vs_hellenization.22.desc: "[target_character_1.GetName] đã trở nên đặc biệt thân thiết với , những bài học của [target_character_2.GetName] giờ đây không chỉ dừng lại ở những chữ cái và phép tính đơn giản. Có người nói rằng tình bạn này mở rộng tầm nhìn của [target_character_1.GetHerHis], trong khi những người khác lại lo ngại về ảnh hưởng quá mức đến tương lai của [ROOT.GetCountry.GetFlavorRank] chúng ta."
  latinization_vs_hellenization.22.a: "Chỉ những điều tốt nhất dành cho bé yêu của chúng ta [target_character_1.GetShortNameWithNoTooltip]!"
  latinization_vs_hellenization.22.b: "[target_character_1.GetSheHe|U] sinh ra để lãnh đạo, chứ không phải để đọc!"
  heir_will_receive_more_tutoring_tt: "[target_character_1.GetShortName] thân yêu của chúng ta sẽ nhận được sự hướng dẫn bổ sung, có khả năng nâng cao [target_character_1.GetHerHis] [abilities|e]. Điều này có thể ảnh hưởng đến [target_character_1.GetHerHis] việc hoạch định chính sách nếu [target_character_1.GetSheHe] lên ngôi."

@@ -44,5 +44,5 @@
   reform_society.8.a: "Phải chăng chúng ta đã đánh mất quyền lực?"
   reform_society.8.b: "Đây chắc chắn là một điềm báo..."
   reform_society.8.c: "Hãy chuẩn bị tinh thần!"
-  all_subjects_20_ld_tt: "Tất cả các đối tượng [ShowGovernmentReformName('altepetl')] của chúng tôi sẽ đạt được [ShowNamedValue('liberty_desire_severe_plus')|+=2%] [liberty_desire|e]"
+  all_subjects_20_ld_tt: "Tất cả các đối tượng [ShowGovernmentReformName('altepetl')] của chúng tôi sẽ đạt được  [liberty_desire|e][ShowNamedValue('liberty_desire_severe_plus')|-=2]"
   every_location_10_control_reduction_tt: "Mỗi [location|e] sở hữu sẽ mất [ShowNamedValue('control_mild_penalty')|+=2%] [control|e]"

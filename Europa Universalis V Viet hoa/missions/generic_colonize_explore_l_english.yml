@@ -31,8 +31,8 @@
   no_sea_explo_bonus_tt: "@trigger_yes! $sea_explo_key$"
   mission_colonial_ambitions_tt: "Một trong những người dân thuộc địa của chúng tôi [subjects|e] sẽ nhận được khoản giảm giá #G #! cho [liberty_desire|e] của họ"
   mission_settle_horizon_tt: "Hàng tháng [events|e] về các khu định cư thuộc địa của chúng ta có thể diễn ra trong khi [mission_task|e] này đang hoạt động"
-  
- 
+
+
 
 #Events
 

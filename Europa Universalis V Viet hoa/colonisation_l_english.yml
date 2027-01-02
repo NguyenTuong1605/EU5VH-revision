@@ -5,19 +5,19 @@
  START_COLONY_TT_NO_COST: "Việc tạo ra Hiến chương Thuộc địa sẽ thu hút [pops|e] đến [locations|E] ở [PROVINCE_DEFINITION.GetName] theo thời gian, và cuối cùng sẽ cho chúng ta quyền sở hữu toàn bộ lãnh thổ."
  ABANDON_COLONY_TT_NO_COST: "Bỏ Hiến chương Thuộc địa sẽ ngăn chặn sự di cư của dân cư. Những người [pops|e] đã di cư vào [locations|E] mà chúng ta không sở hữu sẽ bị chúng ta bỏ rơi."
  ABANDON_BUTTON: "Từ bỏ Hiến chương thuộc địa"
- 
- NO_COLONIAL_CHARTER_EXCLUSIVE: "Điều này được [COUNTRY.GetName] khẳng định là do $NAME$."
- NO_COLONIAL_CHARTER_RELIGION: "Do $NAME|Y$ nên chỉ [COUNTRY.GetName] mới được phép xâm chiếm nó, và tất cả các quốc gia [COUNTRY.GetReligion.GetAdjective] khác đều bị ngăn cản."
- 
+
+ NO_COLONIAL_CHARTER_EXCLUSIVE: "Điều này được [COUNTRY.GetName] khẳng định là do $NAME$.@trigger_no!"
+ NO_COLONIAL_CHARTER_RELIGION: "Do $NAME|Y$ nên chỉ [COUNTRY.GetName] mới được phép xâm chiếm nó, và tất cả các quốc gia [COUNTRY.GetReligion.GetAdjective] khác đều bị ngăn cản.@trigger_no!"
+
  treaty_of_noteborg: "Hiệp ước '#Y $oreshek$#!' trong đó Novgorod và Thụy Điển giải quyết các tranh chấp của họ đối với Phần Lan và Karelia"
- 
+
  COLONIAL_PROGRESS_POT_HEADER: "Tiến trình thuộc địa"
  COLONIAL_MIGRATION_HEADER_TT: "Di chuyển hàng tháng tới [ColonialCharter.GetNameWithNoTooltip]"
  COLONIAL_CHARTER_TOTAL_MIGRATION: "Tổng cộng [migration|e] $VAL|y$ [pops|e] mỗi tháng."
  COLONIAL_CHARTER_FROM_CHARTER: "Từ [colonial_charter|e]:"
  COLONIAL_CHARTER_FROM_CABINET: "Từ [cabinet_actions|e]: của chúng tôi"
  COLONIAL_CHARTER_FROM_CABINET_SPECIFIC_ENTRY: "Từ [PROVINCE.GetName]:"
- COLONIAL_CHARTER_NO_SOURCE: "Không thể thực hiện di cư vì không có vị trí nào để di cư với [culture|e] và [religion|e] của chúng tôi lớn hơn 1000 [pops|e]."
+ COLONIAL_CHARTER_NO_SOURCE: "Không thể thực hiện di cư vì không có vị trí nào để di cư với  và  của chúng tôi lớn hơn 1000 .[location|e][region|e][ShowPopTypeName('peasants')]"
  COLONIAL_CHARTER_CURRENT: "$VAL|Y$ [pops|e] sẽ di chuyển từ [LOCATION.GetName] để xâm chiếm [TARGET_LOCATION.GetName] mỗi tháng."
  COLONIAL_CHARTER_CURRENT_WITH_CABINET: "Do hành động của [cabinet|e] chúng tôi, các pop bổ sung có thể di chuyển:"
  COLONIAL_CHARTER_CURRENT_WITH_CABINET_ENTRY: "$BULLET_WITH_TAB$$VAL|Y$ [pops|e] sẽ di chuyển từ [LOCATION.GetName] để xâm chiếm [TARGET_LOCATION.GetName]."
@@ -45,7 +45,7 @@
  COLONIAL_TARGET_LOCATION_TRUCE_WITH_OWNER: "$BULLET_WITH_TAB$[COUNTRY.GetName] có [truce|e] với [TARGET_COUNTRY.GetName]."
  COLONIAL_TARGET_LOCATION_NOT_ENOUGH_POWER_PROJECTION: "$BULLET_WITH_TAB$[TARGET_COUNTRY.GetName] cần phải có $VAL|0Y$ nhiều hơn [power_projection|e] chủ sở hữu hiện tại ([COUNTRY.GetName]: [COUNTRY.GetPowerProjection|0]) để có cơ hội bán lại địa điểm này cho họ [country|e]."
  COLONIAL_TARGET_LOCATION_NOT_ENOUGH_MIGRANTS: "$BULLET_WITH_TAB$Chỉ $MOVED|V$ trong số [pops|e] người của chúng tôi đã chuyển đến [LOCATION.GetName], khi chúng tôi có ít nhất #TOOLTIP:$BREAKDOWN_TAG$ $NEED|%L2$#! người thì địa điểm đó sẽ thuộc về chúng tôi."
- COLONIAL_TARGET_LOCATION_NOBODY_LIVES_THERE: "$BULLET_WITH_TAB$Không đủ người sinh sống tại [LOCATION.GetName].\nHiện tại: [LOCATION.GetTotalPopulation]\nDân số tối thiểu cần có: #TOOLTIP:$BREAKDOWN_TAG$ $NEED|V$#!"
+ COLONIAL_TARGET_LOCATION_NOBODY_LIVES_THERE: "$BULLET_WITH_TAB$Hiện tại không đủ người sinh sống tại [LOCATION.GetName].\nSố dân tối thiểu cần thiết: [LOCATION.GetTotalPopulation]\nDân số tối thiểu cần thiết: #TOOLTIP:$BREAKDOWN_TAG$ $NEED|V$#!"
  COLONIAL_TARGET_LOCATION_CAN_FLIP: "[LOCATION.GetName] có thể chuyển quyền sở hữu cho [COUNTRY.GetName]."
  COLONIAL_TARGET_LOCATION_CANNOT_FLIP: "[LOCATION.GetName] chưa thể chuyển quyền sở hữu cho [COUNTRY.GetName]:\n$REASONS$"
 

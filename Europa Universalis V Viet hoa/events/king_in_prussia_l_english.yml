@@ -4,7 +4,7 @@
  king_in_prussia.1.desc.emperor: "Quốc gia chúng ta đang vươn lên những tầm cao mới. Trong khi ân sủng của Đế quốc đang ngự trị trên [target_character.GetName], [target_character.GetHerHis] quốc gia tư nhân [target_country.GetName] đã đạt đến một đỉnh cao quyền lực mới. Đã đến lúc rũ bỏ danh hiệu cũ kỹ, tầm thường [target_character.Custom('GetPrincessPrince')] và giành lấy vị trí xứng đáng của một [target_character.Custom('GetQueenKing')]!"
  king_in_prussia.1.a: "Chúng ta sẽ trở thành vua!"
  king_in_prussia_request_tt: "Quyết định sẽ được đưa ra bởi [emperor_country.GetLongName]"
- 
+
  king_in_prussia.2.title: "[target_character.Custom('GetQueenKing')] trong [target_country.GetNameWithNoTooltip]"
  king_in_prussia.2.desc: "[target_country.GetName] là một thế lực đang trỗi dậy ở [GetUniqueInternationalOrganization('hre').GetName], ngày càng trở nên thống trị trong chính trị Đế quốc và củng cố vị thế của mình như một ứng cử viên trên trường quốc tế. [target_character.GetName] đã tuyên bố [target_character.GetHerHis] ý định thành lập một [ShowCountryRankName('rank_kingdom')] của Phổ, nâng tầm quốc gia này từ vị thế chỉ là một [target_country.GetFlavorRank] nhỏ bé. Điều này gần như chưa từng có tiền lệ trong [GetUniqueInternationalOrganization('hre').GetNameWithNoTooltip], và [emperor_character.GetName] phải cân nhắc cách xử lý vấn đề này."
  king_in_prussia.2.a: "Hãy để [target_character.GetHerHim] gọi [target_character.GetHerselfHimself] là [target_character.Custom('GetQueenKing')] trong [target_country.GetNameWithNoTooltip]."
@@ -16,7 +16,7 @@
  king_in_prussia.2.c: "Chúng tôi sẽ không công nhận vị vua tự phong này."
  king_in_prussia_rejection_tt: "[target_country.GetName] phải lựa chọn giữa vương miện giả và thân phận Hoàng tử của mình"
  opinion_prussia_not_recognized: "Phủ nhận tính hợp pháp của Phổ"
-  
+
  king_in_prussia.3.title: "Vua trong [target_country.GetNameWithNoTooltip]"
  king_in_prussia.3.desc: "Người bạn thân thiết và đồng minh của chúng ta, [emperor_character.GetName], đã hào phóng quyết định phong [target_country.GetName] lên bậc Hoàng đế [ShowCountryRankName('rank_kingdom')]! Đặc ân như vậy chưa từng được ban kể từ khi các vị vua của [GetCountry('BOH').GetName] lên ngôi. Các vị vua của [target_country.GetNameWithNoTooltip] sẽ đội vương miện với niềm tự hào, luôn ghi nhớ ân huệ mà [emperor_character.Custom('GetEmpressEmperor')] đã ban cho họ."
  king_in_prussia.3.a: "Cảm ơn Chúa và [emperor_character.Custom('GetEmpressEmperor')]!"

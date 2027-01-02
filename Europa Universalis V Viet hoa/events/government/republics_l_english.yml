@@ -67,7 +67,7 @@
  republics.18.a: "Mọi việc đều diễn ra theo kế hoạch."
  republics.18.b: "Có lẽ sự tập trung của chúng ta đã hơi sai hướng."
  republics.19.title: "Các vấn đề nghị viện"
- republics.19.desc: "Một trong những cố vấn của chúng tôi gần đây khá bận rộn, liên tục đề xuất những thay đổi mới. Mặc dù người ta có thể lập luận rằng [minister.GetSheHe] chỉ đang làm công việc của [minister.GetHerHis], nhưng sự can thiệp liên tục và thái độ "biết tuốt" của [minister.GetHerHis] vào bất kỳ vấn đề nào dù chỉ liên quan một chút đến chính trị đang gây ra một sự rạn nứt khá lớn trong [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của chúng tôi, thậm chí có người còn nghĩ rằng chúng ta sẽ làm tốt hơn nếu không có [minister.GetName]."
+ republics.19.desc: "Một trong những cố vấn của chúng tôi gần đây khá bận rộn, liên tục đề xuất những thay đổi mới. Mặc dù người ta có thể lập luận rằng [minister.GetSheHe] chỉ đang làm công việc của [minister.GetHerHis], nhưng sự can thiệp liên tục và thái độ [minister.GetHerHis][ROOT.GetCountry.GetGovernment.GetParliament.GetName][minister.GetName]"
  republics.19.a: "Hãy tìm người thay thế anh ta."
  republics.19.b: "Hãy cho người cố vấn thêm một cơ hội nữa"
  republics.20.title: "Những cuộc tranh luận gay gắt"

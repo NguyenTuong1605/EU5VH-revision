@@ -477,9 +477,9 @@
  DISEASE_PRESENCE_UNIT_TOOLTIP: "[UNIT.GetName]: [DISEASE.GetName]: $NUM|Y$ các đơn vị phụ bị ảnh hưởng với mức trung bình là $PRESENCE|%$ Sự hiện diện và $RESISTANCE|%$ Khả năng kháng cự"
  CLOSEST_PORT_LOCATION_TOOLTIP: "[port|e] Gần nhất với [COUNTRY.GetLongName] là [LOCATION.GetName]" 
  AI_CONQUER_DESIRE_TOOLTIP: "Mong muốn được tính toán để chinh phục [LOCATION.GetName] là $SCORE|2Y$, giá trị được lưu trữ là $CACHE|Y$.\n"
- AI_CONTROLLER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực điều khiển với $NUMBER$ vị trí khác.\n Bộ điều khiển là [COUNTRY.GetName].\n Số lượng khu vực điều khiển lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
- AI_OWNER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực sở hữu cùng với $NUMBER$ vị trí khác.\n Chủ sở hữu là [COUNTRY.GetName].\n Số lượng khu vực điều khiển lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
- AI_MAP_OWNER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực chủ sở hữu bản đồ với $NUMBER$ vị trí khác.\n Chủ sở hữu bản đồ là [COUNTRY.GetName].\n Số lượng khu vực điều khiển lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
+ AI_CONTROLLER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực kiểm soát với $NUMBER$ vị trí khác.\n Bên kiểm soát là [COUNTRY.GetName].\n Số lượng khu vực kiểm soát lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
+ AI_OWNER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực sở hữu cùng với $NUMBER$ vị trí khác.\n Chủ sở hữu là [COUNTRY.GetName].\n Số lượng khu vực kiểm soát lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
+ AI_MAP_OWNER_AREA_TOOLTIP: "[LOCATION.GetName] nằm trong khu vực chủ sở hữu bản đồ với $NUMBER$ vị trí khác.\n Chủ sở hữu bản đồ là [COUNTRY.GetName].\n Số lượng khu vực kiểm soát lân cận: $AI_MAP_OWNER_AREA_TOOLTIP$."
 
  MOVEMENT_PRESENCE_LOCATION_TOOLTIP: "#col [LOCATION.GetName]#! #col_m [MOVEMENT.GetName]#! #col $AFFECTED$ [pops|e] trong số $TOTAL$#!"
  MOVEMENT_PRESENCE_SUB_UNIT_TOOLTIP: "[SUBUNIT.GetName]: [MOVEMENT.GetName]: $AFFECTED$ quân đội là những người theo dõi từ $TOTAL$"

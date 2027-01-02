@@ -24,4 +24,3 @@
  regency_estate_events.9.title: "Nhiếp chính là một người có ảnh hưởng tốt."
  regency_estate_events.9.desc: "Khi những người đàn ông và phụ nữ tốt tận tâm với lợi ích quốc gia hơn là lợi ích cá nhân, những điều tuyệt vời sẽ xảy ra. Trong nhiều tháng, [target_regent.GetName] đã dành nhiều thời gian để chia sẻ [target_regent.GetHerHis] sự khôn ngoan với [target_heir.GetName], và cả hai đều rất thích khoảng thời gian này. \n\n Việc chuẩn bị để trở thành người cai trị không bao giờ dễ dàng, nhưng [target_regent.GetShortNameWithNoTooltip] đã làm rất tốt. Những bài học về khoa học, nghi thức, lịch sử và chiến thuật quân sự đã được truyền đạt khắp cung điện, theo chân nhiếp chính và người thừa kế đến bất cứ nơi nào họ đến."
  regency_estate_events.9.a: "[target_heir.GetShortNameWithNoTooltip] đã học được rất nhiều điều!"
- 

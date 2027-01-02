@@ -7,7 +7,7 @@
 
  mon_pushing_advantage: "[ShowModifier('chi_tumu_crisis_benefit')] sẽ tồn tại miễn là [captured_emperor.GetName] vẫn bị giam cầm ở [ROOT.GetCountry.GetName] và còn sống.\n Nếu chúng ta bắt được [location_for_capture.GetName], chúng ta sẽ nhận được những lợi ích sau:"
  mon_offer_ransom: "Đề nghị [target_country.GetName] tiền chuộc cho [captured_emperor.GetName] với chi phí là [SCOPE.GetLocalVariable('ransom_value')|=+]"
- 
+
  flavor_chi_mon.2.title: "[ROOT.GetCountry.GetGovernment.GetRulerTitle] đã bị bắt!"
  flavor_chi_mon.2.desc: "Trận chiến ở [target_location.GetName] đã trở thành một thất bại thảm hại cho quân ta. Tệ hơn nữa, [captured_emperor.GetName], [ROOT.GetCountry.GetGovernment.GetRulerTitle] thân yêu của chúng ta, đã bị bắt giữ giữa lúc [capturing_country.GetAdjective] tan rã, khiến [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng ta rơi vào hoảng loạn. Không chắc ai sẽ lãnh đạo [GetInternationalOrganizationType('middle_kingdom').GetName] từ bây giờ."
  flavor_chi_mon.2.a: "Duy trì hiện trạng."
@@ -27,7 +27,7 @@
  flavor_chi_mon.4.desc: "[ROOT.GetCountry.GetName|U] vừa gặp phải một tai họa. Vị vua kính yêu của chúng ta, [target.GetSonDaughter] của thiên đường, [target.GetName], được cho là đã chết trong cảnh bị giam cầm bởi [target.GetOwner.GetAdjective] quỷ dữ. Thật bi thảm khi [target.GetShortNameWithNoTooltip] không bao giờ sống để được giải cứu và trở về đất nước quý giá của mình."
  flavor_chi_mon.4.a: "[target.GetShortNameWithNoTooltip] không đáng phải chết như vậy."
  flavor_chi_mon.4.a.entry: "Nhân vật đó không đáng phải chết như vậy."
- 
+
  flavor_chi_mon.5.title: "Đề nghị chuộc lại"
  flavor_chi_mon.5.desc: "Thật bất ngờ, lũ quỷ ở [capturing_country.GetName] đã đưa ra cho chúng ta một lời đề nghị chuộc mạng. Một khoản tiền vàng lớn để đổi lấy sự trở về an toàn của người thân yêu bị bắt giữ [captured_emperor.GetName]. Chúng ta cũng phải thừa nhận rằng, mặc dù chúng ta coi mạng sống [captured_emperor.GetHerHis] là vô giá, nhưng chúng ta rất vui khi biết rằng kẻ thù của chúng ta lại đánh giá thấp nó đến vậy."
  flavor_chi_mon.5.a: "Chấp nhận đề xuất."

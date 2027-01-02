@@ -178,12 +178,12 @@
  PROPOSE_break_others_alliance: "Chúng tôi có muốn yêu cầu $RECIPIENT$ chấm dứt quan hệ với [SCOPE.sCountry('target').GetName] không?\n\n$INFO$"
  break_others_alliance_SELECT_TITLE: "Chọn Đồng minh để cô lập chúng khỏi"
  #
- break_subject_union: "Tách khỏi công đoàn"
+ break_subject_union: "Tách khỏi Liên hiệp"
  break_subject_union_act: "Buộc [SCOPE.sCountry('recipient').GetName] phải tách khỏi [SCOPE.sCountry('recipient').GetDiplomacy.GetUnion.GetName]"
  break_subject_union_desc: "Chúng ta sẽ đưa một người cai trị mới lên ngai vàng của họ và buộc họ phải rời khỏi [union|e]"
  break_subject_union_effect_text: "[SCOPE.sCountry('actor').GetName] buộc [SCOPE.sCountry('recipient').GetName] phải rời xa [SCOPE.sCountry('recipient').GetDiplomacy.GetUnion.GetName]"
  break_subject_union_effect_text_past: "[SCOPE.sCountry('actor').GetName] buộc [SCOPE.sCountry('recipient').GetName] phải rời bỏ [SCOPE.sCountry('recipient').GetDiplomacy.GetUnion.GetName]"
- PROPOSE_break_subject_union: "Buộc tách khỏi Liên minh vì $RECIPIENT$?\n$INFO$."
+ PROPOSE_break_subject_union: "Buộc tách khỏi Liên hiệp vì $RECIPIENT$?\n$INFO$."
  break_subject_union_SELECT_TITLE: "Chọn [character|e] để cài đặt:"
  break_subject_union_no_characters: "$no_valid_characters$"
  break_subject_union_tt: "Mỗi thành viên của [recipient.GetDiplomacy.GetUnion.GetName] mất [ShowBiasValue('opinion_removed_member_from_union')|+=0] của [actor.GetName]"
@@ -1246,7 +1246,7 @@
  request_crown_character_no_characters: "@trigger_no! Không có [ShowEstateTypeName('crown_estate')] ký tự nào khả dụng"
  #
  negotiate_succession_law: "Đàm phán luật thừa kế"
- negotiate_succession_law_desc: "Luật kế vị của họ không ổn định và sẽ dẫn đến sự tan rã của liên minh. Cần phải thuyết phục tầng lớp cầm quyền áp dụng luật riêng của chúng ta để đảm bảo sự kế vị an toàn."
+ negotiate_succession_law_desc: "Luật kế vị của họ không ổn định và sẽ dẫn đến sự tan rã của liên hiệp. Cần phải thuyết phục tầng lớp cầm quyền áp dụng luật riêng của chúng ta để đảm bảo sự kế vị an toàn."
  negotiate_succession_law_at: "[SCOPE.sCountry('recipient').GetName] có [succession_law|e] khác với [SCOPE.sCountry('actor').GetGovernment.GetHeirSelection.GetName] và có thể thay đổi thành [succession_law|e]"
  negotiate_succession_law_ct: "[SCOPE.sCountry('recipient').GetName] KHÔNG có [policy|e] tương thích với [ShowLawName('heir_religion_law')], điều này sẽ cho phép [SCOPE.sCountry('actor').GetReligion.GetName] [heir|e] đủ điều kiện và có thể thay đổi luật của họ."
  recently_negotiated_succession_law_cooldown_tt: "We have not recently negotiated the [succession_law|e] of [SCOPE.sCountry('recipient').GetName]"

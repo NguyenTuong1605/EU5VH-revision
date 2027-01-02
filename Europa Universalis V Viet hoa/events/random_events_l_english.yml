@@ -263,7 +263,7 @@
  random_event.63.a: "[ROOT.GetCountry.GetNameWithNoTooltip] cần tất cả chúng!"
  random_event.63.b: "Hạn chế những thứ không phải [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')]."
  random_event.64.title: "Truyền thống hải quân"
- random_event.64.desc: "Điều duy nhất thực sự có thể tạo nên một vị chỉ huy giỏi trên biển là kinh nghiệm thực tế trên biển. Khi những người có năng lực được thăng chức, bất kể xuất thân của họ, hải quân của chúng ta sẽ mạnh mẽ hơn. Tuy nhiên, một số người trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta không thích sự bình đẳng như vậy."
+ random_event.64.desc: "Điều duy nhất thực sự có thể tạo nên một vị chỉ huy giỏi trên biển là kinh nghiệm thực tế trên biển. Khi những người có năng lực được thăng chức, bất kể xuất thân của họ, hải quân của chúng ta sẽ mạnh mẽ hơn. Tuy nhiên, một số người trong [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của chúng ta không thích sự bình đẳng như vậy.[ROOT.GetCountry.GetFlavorRank]"
  random_event.64.a: "Một cậu bé phục vụ trên tàu cũng có thể trở thành thuyền trưởng!"
  random_event.64.b: "Không bao giờ!"
  random_event.65.title: "Bệnh của [ROOT.GetCountry.GetGovernment.GetRulerTitle|U]"
@@ -341,7 +341,7 @@
  random_event.83.desc: "Thật khó tin là [target_ruler.GetName] lại bất tài đến thế trong việc xử lý các vấn đề ngoại giao. Chúng ta không biết [target_ruler.GetSheHe] đã làm thế nào, nhưng [target_ruler.GetSheHe] đã làm tổn hại đến uy tín ngoại giao của chúng ta trên thế giới chỉ bằng một lá thư xin lỗi gửi cho một vị đại sứ."
  random_event.83.a: "Làm sao điều đó có thể xảy ra?"
  random_event.84.title: "Dân số mệt mỏi vì chiến tranh"
- random_event.84.desc: "Người dân của chúng ta đã mệt mỏi vì chiến tranh và binh lính của chúng ta cũng kiệt sức. Việc buộc họ chiến đấu cho chúng ta ngày càng khó khăn hơn, vì họ ngày càng tìm ra những phương pháp sáng tạo hơn để trốn nghĩa vụ quân sự. Ngay cả những người trong quân đội cũng nghĩ về nhà nhiều hơn là vinh quang khi đánh bại kẻ thù. Chúng ta nên kết thúc chiến tranh nhanh chóng, nếu không tình hình có thể sớm trở nên tồi tệ hơn."
+ random_event.84.desc: "Người dân của chúng ta đã mệt mỏi vì chiến tranh và binh lính của chúng ta cũng kiệt sức. Việc buộc họ chiến đấu cho chúng ta ngày càng khó khăn hơn, vì họ ngày càng tìm ra những phương pháp sáng tạo hơn để trốn nghĩa vụ quân sự. Ngay cả những người trong quân đội cũng nghĩ về nhà nhiều hơn là vinh quang khi đánh bại kẻ thù. Chúng ta nên kết thúc chiến tranh nhanh chóng, nếu không tình hình có thể sớm trở nên tồi tệ hơn.[ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')]"
  random_event.84.a: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] sẽ bị bỏ qua."
  random_event.84.b: "Lính chỉ là [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('peasants_estate')] mặc đồng phục."
  random_event.85.title: "Vẫn còn hy vọng"
@@ -423,25 +423,25 @@
  random_event.104.a: "Cải thiện lực lượng hải quân hiện có."
  random_event.104.b: "Hãy tập trung nhiều hơn vào lực lượng hải quân."
 
- 
- 
+
+
  random_event.105.title: "Cần phải có một chính phủ ổn định."
  random_event.105.desc: "Một số thành viên chủ chốt trong chính phủ của chúng ta vô cùng lo lắng về một số thay đổi được đề xuất gần đây đối với cách thức điều hành đất nước [ROOT.GetCountry.GetFlavorRank]. Họ yêu cầu chấm dứt những cải cách thái quá này và quay trở lại với những truyền thống đã được kiểm chứng và tin cậy. Tất nhiên, họ tránh đề cập đến việc những thay đổi này sẽ ảnh hưởng như thế nào đến cơ sở quyền lực của chính họ..."
  random_event.105.a: "Hãy chấp nhận yêu cầu của họ."
  random_event.105.b: "Hãy phớt lờ chúng."
- 
- 
+
+
  random_event.106.title: "Chính phủ xuất sắc"
  random_event.106.desc: "[ROOT.GetCountry.GetFlavorRank] của chúng ta đã được quản lý cực kỳ hiệu quả trong năm qua. Giờ đây, chúng ta có khả năng được hưởng lợi từ điều này."
  random_event.106.a: "Tiền bạc lúc nào cũng tốt!"
  random_event.106.b: "Nhưng danh tiếng thì tốt hơn!"
- 
- 
+
+
  random_event.107.title: "Bầu cử bị thao túng"
  random_event.107.desc: "Hối lộ và các hình thức khuyến khích khác chưa bao giờ là chuyện hiếm gặp trước mỗi cuộc bầu cử. Ai cũng biết rằng những người có thế lực, ngay cả ở nước ta [ROOT.GetCountry.GetGovernment.GetCourtTitle], cũng đã từng dùng đến những thủ đoạn như vậy với hy vọng thay đổi kết quả bầu cử theo hướng có lợi cho mình."
  random_event.107.a: "Đây chỉ là lẽ thường tình!"
  random_event.107.b: "Hối lộ không có chỗ trong [ROOT.GetCountry.GetFlavorRank] của chúng ta!"
- 
+
  random_event.108.title: "Các tổ chức quốc gia"
  random_event.108.desc: "Gần đây, ngày càng nhiều người yêu cầu các thể chế quốc gia đại diện. [ROOT.GetCountry.GetGovernment.GetParliament.GetName] của chúng ta từ lâu đã dẫn dắt [ROOT.GetCountry.GetFlavorRank] chúng ta vượt qua những biến động như vậy, nhưng người dân dường như ngày càng ít tin tưởng vào nó, cho rằng họ không có đủ quyền kiểm soát đối với người đại diện cho họ."
  random_event.108.a: "Hãy triệu tập [ROOT.GetCountry.GetGovernment.GetParliament.GetName] để tranh luận thêm."

@@ -87,7 +87,7 @@
 
  SETTING_Music_Intensity: "Cường độ Nhạc nền"
  SETTING_Music_Intensity_TOOLTIP: "#T Cường độ Nhạc nền\n#!Kiểm soát cường độ tổng thể của các danh sách nhạc tĩnh. Chỉ khả dụng cho các chế độ nhạc điện ảnh tĩnh hoặc nhạc văn hóa tĩnh."
- 
+
  SETTING_MUSIC_SYSTEM_TYPE: "Loại Hệ thống Nhạc"
  SETTING_MUSIC_SYSTEM_TYPE_TOOLTIP: "#T $SETTING_MUSIC_SYSTEM_TYPE$\n#!Chọn cách hệ thống nhạc nền vận hành: danh sách phát hoàn toàn động, các lựa chọn mang tính điện ảnh hoặc văn hóa được tuyển chọn kỹ hơn, danh sách phát tĩnh, hoặc không bật nhạc."
  SETTING_MUSIC_SYSTEM_TYPE_DYNAMIC_ALL: "Động - Tất cả"

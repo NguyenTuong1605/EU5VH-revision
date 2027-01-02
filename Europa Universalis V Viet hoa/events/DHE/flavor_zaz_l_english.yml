@@ -23,7 +23,7 @@
  flavor_zaz.1000.b.entry: "Chống lại họ là điều mạo hiểm, ngay cả khi có sự hậu thuẫn của nhân vật đó."
  zaz_russia_will_declare_war_if_they_accept_tt: "Nếu [target_country2.GetName] chấp nhận lời đề nghị của chúng tôi, chúng tôi sẽ trở thành [ShowSubjectTypeName('vassal')] của họ và tuyên chiến với [target_country.GetName]"
  zaz_no_rebellion_tt: "Chúng ta sẽ chọn không nổi dậy chống lại [target_country.GetName]"
- 
+
  flavor_zaz.1001.title: "$flavor_zaz.1000.title$"
  flavor_zaz.1001.entry: "$flavor_zaz.1001.title$"
  flavor_zaz.1001.desc: "Mặc dù đã có nhiều xung đột giữa chúng ta và [target_country.GetName], nhưng họ luôn nắm quyền kiểm soát chặt chẽ đối với thần dân [ROOT.GetCountry.GetGovernment.GetEstateName('cossacks_estate')] của họ ở [target_country3.GetName]. Tuy nhiên, những diễn biến gần đây trong chính trị của họ đã khiến [target_character3.GetName] muốn thay đổi lòng trung thành, và ông ấy đã đề nghị [target_character2.GetName] gia nhập cùng chúng ta, đổi lại việc giúp họ thoát khỏi ách cai trị [target_country.GetAdjectiveWithFlagWithNoTooltip] mà họ đã phải chịu đựng quá lâu."

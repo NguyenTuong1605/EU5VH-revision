@@ -45,21 +45,21 @@
  wokou_events.102.desc: "Sau khi chúng tôi siết chặt việc thực thi luật Hǎijìn, một trong những gia đình từng tham gia buôn lậu giờ đã chuyển sang nghề cướp biển suốt đời, không còn thấy triển vọng nào để sống theo luật lệ. Họ đã đưa tàu thuyền và đồng bọn của mình ra khơi, thiết lập một [ShowBuildingTypeName('pirate_stronghold')] ở [target_location.GetName] dưới ngọn cờ của [target_country.GetLongName]."
  wokou_events.102.a: "Chúng tôi sẽ trừng phạt chúng thật nghiêm khắc."
  wokou_events.102.b: "$wokou_events.100.b$"
- 
+
  wokou_events.200.title: "Cuộc đột kích không ngừng nghỉ [ROOT.GetCountry.Custom('GetWokouName')|U]"
  wokou_events.200.desc: "Bọn cướp biển tàn bạo của [pirate_country.GetName] đã liên tục tấn công bờ biển của chúng ta trong vài năm qua. Mặc dù hoạt động của [ROOT.GetCountry.Custom('GetWokouName')|l] không còn xa lạ với chúng ta, nhưng lần này thì khác, vì bọn khốn đó đã xoay sở để có được sự hậu thuẫn của một người bảo trợ, [target_country.GetName]. Chúng ta phải hành động và gây áp lực lên [target_country.GetAdjectiveWithNoTooltip] [target_country.GetGovernment.GetRulerTitle] để nạn cướp biển sẽ không bao giờ hoành hành vùng biển [ROOT.GetCountry.GetNameWithNoTooltip] nữa."
  wokou_events.200.a: "Đe dọa [target_country.GetLongNameWithNoTooltip] bằng sự trả thù."
  wokou_events.200.b: "Chúng tôi không có thẩm quyền đưa ra những yêu cầu như vậy."
- 
+
  wokou_events.201.title: "Yêu cầu từ [prev_country.GetNameWithNoTooltip]"
  wokou_events.201.desc: "Tức giận vì sự chấp thuận ngầm của chúng ta đối với các cuộc đột kích [pirate_country.GetAdjective], [prev_country.GetLongName] đang yêu cầu chúng ta ngừng tài trợ cho [ROOT.GetCountry.Custom('GetWokouName')|l]. Theo yêu cầu đó, chúng ta phải dẫn độ các thành viên lãnh đạo của [pirate_country.GetAdjectiveWithNoTooltip] đến [prev_country.GetNameWithNoTooltip], chấm dứt hoạt động của họ. Nếu chúng ta không làm vậy, [prev_country.GetNameWithNoTooltip] sẽ coi đây là cái cớ để gây chiến và không chỉ [pirate_country.GetNameWithNoTooltip] mà cả [ROOT.GetCountry.GetName] cũng có thể bị nhắm mục tiêu."
  wokou_events.201.a: "Hãy tuân thủ, ít nhất là tạm thời."
  wokou_events.201.b: "[ROOT.GetCountry.Custom('GetWokouName')|l] không phải là vấn đề của chúng ta."
- 
+
  wokou_events.202.title: "Những tên cướp biển bị trừng phạt"
  wokou_events.202.desc: "[target_country.GetName] đã đáp ứng tích cực các yêu cầu của chúng tôi, không chỉ ngừng tài trợ cho [pirate_country.GetName] mà còn gửi một trong những thủ lĩnh hải tặc đến [ROOT.GetCountry.GetName] để xét xử. Hiện tại, tên hải tặc tàn bạo [target_character.GetName] đã bị kết án tử hình và bị luộc sống ở [target_location.GetName] như lẽ ra phải thế."
  wokou_events.202.a: "Hi vọng điều này sẽ ngăn chặn những người khác."
- 
+
  wokou_events.203.title: "[target_country.GetNameWithNoTooltip] Bất khuất"
  wokou_events.203.desc: "[target_country.GetName] đã từ chối tuân thủ yêu cầu dẫn độ các nhà lãnh đạo [ROOT.GetCountry.Custom('GetWokouName')|l] của chúng tôi. Họ không nhận ra rằng điều này có nghĩa là chiến tranh với [pirate_country.GetName] và thậm chí có thể cả [target_country.GetFlavorRank] của họ nữa sao?"
  wokou_events.203.a: "Chúng ta sẽ phải tự mình làm sạch biển."

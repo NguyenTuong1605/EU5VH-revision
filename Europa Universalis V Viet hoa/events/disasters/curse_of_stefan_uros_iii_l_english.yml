@@ -1,4 +1,4 @@
-﻿l_english: 
+﻿l_english:
   curse_of_stefan_uros_iii.1.title: "Lời nguyền của [GetCountry('SER').GetNameWithNoTooltip]"
   curse_of_stefan_uros_iii.1.desc: "Thời khắc nghiệt đang ập đến! Lời nguyền của [GetCharacter('ser_stefan_decanski').GetName] đã bao trùm quốc gia chúng ta, các cận thần và cố vấn của chúng ta nói về sự kết thúc của một kỷ nguyên, và sự lao dốc của đất nước vĩ đại của chúng ta vào một thời kỳ đen tối..."
   curse_of_stefan_uros_iii.1.a: "Không thể nào kết thúc như thế này được, không thể nào lại kết thúc như thế này..."
