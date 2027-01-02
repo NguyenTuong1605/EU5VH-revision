@@ -24,7 +24,7 @@
  ACHIEVEMENTS_ENABLED_NO_HEADER: "#P Còn hàng#!"
  ACHIEVEMENTS_DISABLED_NO_HEADER: "#N Không có sẵn#!"
  ACHIEVEMENTS_DISABLED_NO_HEADER_PLAY_BUTTON: "#N Không khả dụng#!\n\nHiện tại không thể mở khóa thành tích khi đang chơi game.\n$ACHIEVEMENTS_EXPLANATION$"
- ACHIEVEMENTS_EXPLANATION: "#indent_newline:2 Thành tích chỉ có thể mở khóa nếu:\n$EFFECT_LIST_BULLET$Bạn chơi Chế độ chơi đơn\n$EFFECT_LIST_BULLET$Chế độ Ironman được bật\n$EFFECT_LIST_BULLET$Trò chơi chưa đến ngày kết thúc\n$EFFECT_LIST_BULLET$Bạn không sử dụng file lưu game của người chơi khác\n$EFFECT_LIST_BULLET$Các file game ảnh hưởng đến lối chơi không bị sửa đổi và bạn không sử dụng bất kỳ tùy chọn khởi chạy đặc biệt nào. (ví dụ: mã kiểm tra không bị sửa đổi)"
+ ACHIEVEMENTS_EXPLANATION: "#indent_newline:2 Chỉ có thể mở khóa thành tích nếu:\n$EFFECT_LIST_BULLET$Không bật quy tắc trò chơi chặn thành tích\n$EFFECT_LIST_BULLET$Bạn chơi Chế độ chơi đơn\n$EFFECT_LIST_BULLET$Bạn không ở Chế độ Quan sát\n$EFFECT_LIST_BULLET$Bạn chưa từng chơi bản lưu này ở Chế độ Nhiều người chơi\n$EFFECT_LIST_BULLET$Trò chơi chưa đến ngày kết thúc\n$EFFECT_LIST_BULLET$Bạn không dùng bản lưu của người chơi khác\n$EFFECT_LIST_BULLET$Bạn không dùng tùy chọn khởi chạy đặc biệt nào"
  ACHIEVEMENT_GROUP_TITLE_CAESAR: "[Group.GetName]"
  ACHIEVEMENT_GROUP_AMOUNT_CAESAR: "[Group.CalcNumberOfUnlockedVisibleAchievements] / [Group.GetNumberOfVisibleAchievements]"
 
@@ -59,7 +59,7 @@
  ACHIEVEMENT_rule_of_law: "Nguyên tắc pháp quyền"
  ACHIEVEMENT_DESC_rule_of_law: "Thay đổi chính sách."
  rule_of_law_tt: "Chúng tôi đã thay đổi một [policy|e] trong một [law|e]"
-  
+
  ACHIEVEMENT_brothers_in_arms: "Anh em đồng đội"
  ACHIEVEMENT_DESC_brothers_in_arms: "Trở thành người tham gia thứ cấp trong một cuộc chiến mà bất kỳ người tham gia đồng minh nào có 90% điểm chiến tranh."
 
@@ -138,7 +138,7 @@
 
  ACHIEVEMENT_lion_of_the_north: "Sư Tử phương Bắc"
  ACHIEVEMENT_DESC_lion_of_the_north: "Bắt đầu với tư cách là Thụy Điển"
- lion_of_the_north_tt: "Chúng tôi đã tham gia tích cực vào cuộc chiến trong suốt [ShowSituationName('war_of_religions')] [situation|e]"
+ lion_of_the_north_tt: "Chúng tôi đã tích cực tham chiến trong [ShowSituationName('war_of_religions')] [situation|e], đứng về phía [GetInternationalOrganizationType('protestant_union').GetName] và [GetInternationalOrganizationType('protestant_union').GetNameWithNoTooltip] đã chiến thắng"
 
  ACHIEVEMENT_the_navigator: "Người dẫn đường"
  ACHIEVEMENT_DESC_the_navigator: "Giống như Bồ Đào Nha"
@@ -158,10 +158,10 @@
 
  ACHIEVEMENT_break_the_yoke: "Phá vỡ ách nô lệ"
  ACHIEVEMENT_DESC_break_the_yoke: "Phá vỡ ách thống trị của người Tatar với tư cách là một quốc gia Nga."
- 
+
  ACHIEVEMENT_lingua_franca: "Ngôn ngữ chung"
  ACHIEVEMENT_DESC_lingua_franca: "Với tư cách là nước Pháp"
- 
+
  ACHIEVEMENT_crusader_kings: "Các vị vua Thập tự chinh"
  ACHIEVEMENT_DESC_crusader_kings: "Giành chiến thắng trong một cuộc Thập tự chinh hoặc một cuộc Thánh chiến."
  crusader_kings_tt: "Chúng tôi đã thắng một [war|e] với [ShowCasusBelliName('cb_crusade')] hoặc một [ShowCasusBelliName('cb_jihad')] [casus_belli|e]"

@@ -3,7 +3,7 @@
  nanbokuchou.1.desc.common: "Thời điểm bất ổn đang đến gần khi dòng dõi Hoàng gia bị chia rẽ. Cả [target_koumyou.GetName] của dòng [GetCountry('NTC').GetAdjective] ở [GetCountry('NTC').GetCapital.GetName] và [target_go_daigo.GetName] của dòng [GetCountry('STC').GetAdjective] ở [GetCountry('STC').GetCapital.GetName] đều tuyên bố mình là người cai trị hợp pháp của Ngai vàng Hoa cúc."
  nanbokuchou.1.desc.north: "$nanbokuchou.1.desc.common$\n\nKể từ khi [target_go_daigo.GetNameWithNoTooltip] bỏ trốn khỏi [target_ashikaga.GetName] và ẩn náu [target_go_daigo.GetHerselfHimself] ở [ShowLocationNameWithNoTooltip('yoshino')], [target_go_daigo.GetSheHe] đã trở thành cái gai trong mắt chính quyền [GetUniqueInternationalOrganization('japanese_shogunate').GetName]."
  nanbokuchou.1.desc.south: "$nanbokuchou.1.desc.common$\n\nHoàng đế, [target_go_daigo.GetNameWithNoTooltip], buộc phải chạy trốn khỏi [target_ashikaga.GetName] và [target_koumyou.GetNameWithNoTooltip] lên ngôi thay thế [target_go_daigo.GetHerHis]."
- nanbokuchou.1.desc.neutral: "Cả hai Hoàng đế đều có những người ủng hộ riêng, và cuộc xung đột giữa hai bên là không thể tránh khỏi. Một vài thay đổi nhỏ trong lòng trung thành cũng đủ để nghiêng cán cân về phía này hoặc phía kia. Chúng ta đã duy trì lập trường trung lập, không thề trung thành với bất kỳ bên nào, nhưng chúng ta hoàn toàn có thể thay đổi điều đó."
+ nanbokuchou.1.desc.neutral: "Cả hai Hoàng đế đều có những người ủng hộ riêng, và cuộc xung đột giữa hai bên là không thể tránh khỏi. Một vài thay đổi nhỏ trong lòng trung thành cũng đủ để nghiêng cán cân về phía này hoặc phía kia. Chúng ta đã duy trì lập trường trung lập, không thề trung thành với bất kỳ bên nào, nhưng chúng ta hoàn toàn có thể thay đổi điều đó.$nanbokuchou.1.desc.common$\n\n"
  nanbokuchou.1.a: "Chúng tôi giữ vững lập trường của mình."
  nanbokuchou.1.b: "Thực tế, chúng có vẻ hứa hẹn hơn."
  nanbokuchou.1.c: "Tốt hơn hết là không nên đứng về phe nào."
@@ -53,4 +53,4 @@
  nanbokuchou.9.a: "Chúng ta phải hy sinh tối cao vì sự đoàn kết."
  nanbokuchou.9.b: "Trước hết, đường lối của chúng ta phải được chấp nhận là đường lối đúng đắn."
  destroy_all_clan_buildings_tt: "Tất cả các công trình của gia tộc chúng ta sẽ bị phá hủy và chúng ta sẽ không còn tồn tại nữa."
- 
+

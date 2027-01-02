@@ -47,7 +47,7 @@
  hussite_flavor.8.desc: "Các cuộc tranh luận xung quanh các vấn đề liên quan đến đức tin không hề xa lạ với những khoảnh khắc gay gắt và giận dữ. Một cuộc thảo luận gần đây giữa các nhóm thiểu số ở [target_location.GetName] và các đại diện của [ROOT.GetCountry.GetGovernment.GetEstateName('clergy_estate')] đã dẫn đến việc những người sau phải bỏ vị trí của mình vì sợ mất mạng. Kết quả là, chúng tôi đã nhận được những yêu cầu giận dữ thay mặt họ để can thiệp vào [target_location.GetNameWithNoTooltip] và chấm dứt một cuộc nổi loạn nguy hiểm có thể đang nảy sinh..."
  hussite_flavor.8.a: "Chúng ta phải can thiệp."
  hussite_flavor.8.b: "[ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] những vấn đề đó không quan trọng với chúng ta."
- 
+
  hussite_flavor.9.title: "Giáo lý của Jan Hus lan rộng"
  hussite_flavor.9.desc: "Một làn gió thay đổi quét qua các vùng đất, mang theo những lời dạy mang tính cách mạng của Jan Hus và đức tin Hussite. Những người bị áp bức và mất niềm tin tìm thấy sự an ủi và nguồn cảm hứng trong những niềm tin chuyển đổi này, khi họ tập hợp lại để thách thức trật tự đã được thiết lập. \n\nSự nhiệt huyết của phong trào Hussite lan rộng như cháy rừng, nhấn chìm trái tim và khối óc của người dân thường. Sự giản dị và trực tiếp trong những lời dạy của Hus gây được tiếng vang sâu sắc, mang đến một lựa chọn thay thế cho sự xa hoa và tham nhũng của Giáo hội Công giáo. Đây là thời kỳ biến động, khi các cá nhân gạt bỏ xiềng xích của truyền thống và đón nhận một tầm nhìn mới về tâm linh."
  hussite_flavor.9.a: "Bên trong biên giới của chúng ta."

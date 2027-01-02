@@ -106,7 +106,7 @@
 
  flavor_swi.1101.title: "[target_character.GetNameWithNoTooltip] Bị buộc tội dị giáo"
  flavor_swi.1101.entry: "Zwingli bị buộc tội là kẻ dị giáo."
- flavor_swi.1101.desc: "Các bài giảng của [target_character.GetName] đã thay đổi trong vài năm qua. Ban đầu ông ấy giảng theo giáo lý của chúng ta, nhưng giờ đây ông ấy có xu hướng đi ngược lại giáo lý đó. Ngày càng nhiều bài phát biểu của ông ấy bao gồm những lời chỉ trích đối với các nghi lễ của chúng ta như ăn chay và độc thân của giáo sĩ. Một cuộc đối chất về hành động của ông ấy có thể gây ra sự phẫn nộ trong số những người theo ông ấy, nhưng có thể cần thiết nếu chúng ta muốn bảo toàn sự toàn vẹn của đức tin mình."
+ flavor_swi.1101.desc: "Các bài giảng của [target_character.GetName] đã thay đổi trong vài năm qua. Ban đầu ông ấy giảng theo giáo lý của chúng ta, nhưng giờ đây ông ấy có xu hướng đi ngược lại giáo lý đó. Ngày càng nhiều bài phát biểu của ông ấy bao gồm những lời chỉ trích đối với các nghi lễ của chúng ta như ăn chay và độc thân của giáo sĩ. Một cuộc đối chất về hành động của ông ấy có thể gây ra sự phẫn nộ trong số những người theo ông ấy, nhưng có thể cần thiết nếu chúng ta muốn bảo toàn sự toàn vẹn của đức tin mình.[ShowReligionAdjective('catholic')][ShowReligionAdjectiveWithNoTooltip('catholic')][ShowReligionAdjectiveWithNoTooltip('catholic')]"
  flavor_swi.1101.a: "Chúng ta nên tổ chức một cuộc tranh luận công bằng."
  flavor_swi.1101.b: "Hãy sa thải ông ta ngay lập tức!"
  flavor_swi.conversion.tt: "Một số [pops|e] của chúng tôi trong [ROOT.GetCountry.GetName] sẽ chuyển đổi thành [ShowReligionName('lutheran')]."

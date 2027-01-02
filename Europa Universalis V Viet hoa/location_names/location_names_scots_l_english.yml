@@ -48,7 +48,7 @@
  buckingham.scots_dialect: "Buckinham"
  aylesbury.scots_dialect: "Ailsburrae"
  wycombe.scots_dialect: "Wycom"
- 
+
  ## Area 'midlands_area' (Mercia) ##
  # Province 'leicestershire_province' (Leicestershire) #
  leicester.scots_dialect: "Lecester"
@@ -93,7 +93,7 @@
  stafford.scots_dialect: "Stafart"
  stoke.scots_dialect: "Stoak"
  tamworth.scots_dialect: "Lichfeild"  # Lichfield
- 
+
  ## Area 'northumbria_area' (Northumbria) ##
  # Province 'lancashire_province' (Lancashire) #
  lancaster.scots_dialect: "Langcester"
@@ -141,7 +141,7 @@
  chester.scots_dialect: "Chester"
  macclesfield.scots_dialect: "Macklesfeild"
  nantwich.scots_dialect: "Nantwutch"
- 
+
  ## Area 'east_anglia_area' (East Anglia) ##
  # Province 'norfolk_province' (Norfolk) #
  norwich.scots_dialect: "Norrich"
@@ -169,7 +169,7 @@
  # Province 'hertfordshire_province' (Hertfordshire) #
  hertford.scots_dialect: "Hairtford"
  st_albans.scots_dialect: "Saunt Awbans"  # St Albans
- 
+
  ## Area 'west_country_area' (West Country) ##
  # Province 'cornwall_province' (Cornwall) #
  launceston.scots_dialect: "Lannstoun"
@@ -203,7 +203,7 @@
  gloucester.scots_dialect: "Gloagster"
  cheltenham.scots_dialect: "Cheltinham"
  cirencester.scots_dialect: "Cirincesster"
- 
+
  ## Area 'scottish_highlands_area' (Highlands) ##
  # Province 'moray_province' (Moray) #
  inverness.scots_dialect: "Inverness"
@@ -226,7 +226,7 @@
  lochaber.scots_dialect: "Lochaber"
  ardtornish.scots_dialect: "Ardtornish"
  kintyre.scots_dialect: "Kintyre"
- 
+
  ## Area 'hebrides_area' (Hebrides) ##
  # Province 'outer_hebrides_province' (Outer Hebrides) #
  lewis.scots_dialect: "Lewis"
@@ -238,7 +238,7 @@
  mull.scots_dialect: "Mull"
  islay.scots_dialect: "Islay"
  mann.scots_dialect: "Mann"
- 
+
  ## Area 'scottish_lowlands_area' (Lowlands) ##
  # Province 'lothian_province' (Lothian) #
  edinburgh.scots_dialect: "Edinburgh"
@@ -283,8 +283,8 @@
  banff.scots_dialect: "Banff"
  mar.scots_dialect: "Braemair"  # Braemar
  inverurie.scots_dialect: "Inverurie"
- 
- 
+
+
  ## Area 'wales_area' (Wales) ##
  # Province 'deheubarth_province' (Deheubarth) #
  carmarthen.scots_dialect: "Carmairthen"

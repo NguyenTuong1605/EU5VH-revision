@@ -34,7 +34,7 @@
  flavor_kie.4.title: "[target_character.GetNameWithNoTooltip]"
  flavor_kie.4.entry: "John Rutkovych, người vẽ tranh thánh"
  flavor_kie.4.desc: "Với việc [target_location.GetName] trở thành một trung tâm văn hóa để mọi người [ROOT.GetCountry.GetAdjective] cùng chiêm ngưỡng, nó cũng đã tạo điều kiện cho nhiều nghệ sĩ nổi lên. Một trong số đó là [target_character.GetName], một [ShowArtistTypeName('iconographer')] nổi tiếng trong cộng đồng [ShowReligionName('orthodox')] của [target_location.GetRank.GetName]. Mong muốn thoát khỏi những quy tắc biểu tượng truyền thống và phát triển phong cách mới của mình, giờ đây anh ấy muốn được làm việc tại [ROOT.GetCountry.GetGovernment.GetCourtTitle] của chúng tôi, có thể để lấy lòng chúng tôi nhằm tạo dựng một học viện nghệ thuật riêng tại [ROOT.GetCountry.GetNameWithNoTooltip], cũng như giúp lan tỏa văn hóa [ROOT.GetCountry.GetCulture.GetName] khắp [ShowContinentName('europe')]."
- flavor_kie.4.a: "Chúng tôi chấp nhận mọi loại hình nghệ thuật, kể cả những loại không hoàn toàn phù hợp."
+ flavor_kie.4.a: "Chúng tôi chấp nhận mọi loại hình nghệ thuật, kể cả những loại không hoàn toàn phù hợp.[ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_kie.4.a.entry: "Chúng tôi chấp nhận mọi loại hình nghệ thuật, kể cả những tác phẩm không hoàn toàn phù hợp với chúng tôi."
  flavor_kie.4.b: "Ông ấy sẽ có cơ sở của riêng mình."
  flavor_kie.4.c: "Anh ta không được phép vào [ROOT.GetCountry.GetNameWithNoTooltip]."
@@ -67,7 +67,7 @@
  flavor_kie.8.a: "Nếu họ yêu cầu, chúng tôi sẽ đáp ứng."
  flavor_kie.8.b: "Chúng tôi sẽ không cho phép họ kiểm soát [target_location.GetRank.GetNameWithNoTooltip]."
  flavor_kie.8.b.entry: "Chúng ta sẽ không cho phép chúng kiểm soát thành phố."
- 
+
  flavor_kie.9.title: "Sự trỗi dậy của hội họa tân cổ điển trong [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_kie.9.entry: "$flavor_kie.9.title$"
  flavor_kie.9.desc: "Trong [ROOT.GetCountry.GetName], một số nghệ sĩ ít được biết đến đã nỗ lực phát triển một phong cách nghệ thuật mới lấy cảm hứng từ thẩm mỹ của thời cổ đại. Trong số đó có [target_character.GetName], một người câm đến từ [ShowLocationName('hlukhiv')], người đã học tập và tạo ra một số tác phẩm đáng chú ý. Mong muốn giúp lan tỏa phong trào tân cổ điển đang phát triển, giờ đây anh ta đang tìm việc làm dưới trướng [target_character2.GetName] ở [ROOT.GetCountry.GetGovernment.GetCourtTitle]."

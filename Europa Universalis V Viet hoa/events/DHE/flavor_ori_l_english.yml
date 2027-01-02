@@ -13,13 +13,13 @@
  flavor_ori.2.b: "Chúng ta không thể khuất phục trước áp lực dư luận."
 
  flavor_ori.3.title: "Sự ra đời của [ShowLanguageNameWithNoTooltip('oriya_language')] Văn học"
- flavor_ori.3.entry: "Sự ra đời của văn học ngôn ngữ Oriya"
+ flavor_ori.3.entry: "Sự ra đời của văn học ngôn ngữ Oriya$flavor_ori.3.title$"
  flavor_ori.3.desc: "Cho đến nay, [ShowLanguageName('sanskrit_language')] là ngôn ngữ văn học duy nhất ở [ROOT.GetCountry.GetName], còn ngôn ngữ giao tiếp [ShowLanguageName('oriya_language')] chỉ dành cho [ROOT.GetCountry.GetGovernment.GetEstateName('peasants_estate')] và các tầng lớp thấp hơn. Tuy nhiên, [sarala_dasa.GetName], một cựu chiến binh với trình độ học vấn thấp, đã bắt đầu thay đổi điều này bằng cách dịch [ShowAdvanceName('mahabarata')] sang [ShowLanguageNameWithNoTooltip('oriya_language')]. Tác phẩm gốc của [sarala_dasa.GetNameWithNoTooltip] cũng chỉ được viết bằng [ShowLanguageNameWithNoTooltip('oriya_language')] và các nhà thơ khác hiện cũng đã bắt đầu áp dụng cách làm này."
  flavor_ori.3.a: "[ROOT.GetCountry.Custom('common_string_ok')]"
  flavor_ori.3.a.entry: "$common_string_alright$"
  flavor_ori.3.b: "Hãy để nó là ngôn ngữ của [ROOT.GetCountry.GetGovernment.GetCourtTitle]."
  flavor_ori.3.b.entry: "Hãy để đó là ngôn ngữ được sử dụng tại tòa án."
- 
+
  flavor_ori.4.title: "[achyutananda.GetNameWithNoTooltip]"
  flavor_ori.4.entry: "Achyutananda"
  flavor_ori.4.desc: "Một nhà thơ, nhà tiên tri và tác giả sung mãn đang ngày càng nổi tiếng như một vị thánh của [ShowPolicyName('vaishnavism')] ở [ROOT.GetCountry.GetFlavorRank] của chúng ta. [achyutananda.GetName] được cho là có khả năng tiên đoán tương lai và sách của ông được viết bằng [ShowLanguageName('oriya_language')], ngôn ngữ của người dân."
@@ -63,7 +63,7 @@
 
  flavor_ori.10.title: "Cải cách quân sự của [target_character.GetNameWithNoTooltip]"
  flavor_ori.10.entry: "Cải cách quân sự của Gajapati"
- flavor_ori.10.desc: "Với sự lên nắm quyền của [target_character.GetName], [target_character.GetSheHe] đã vạch ra kế hoạch cải cách quân đội để hỗ trợ tốt hơn cho các cuộc chinh phạt của [target_character.GetHerHis]. Bằng cách đảm bảo chủ nghĩa quân phiệt thấm nhuần mọi khía cạnh của xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một đội quân thường trực sẽ được thành lập để bảo vệ biên giới và có khả năng phát động các cuộc xâm lược chống lại các nước láng giềng yếu hơn."
+ flavor_ori.10.desc: "Với sự lên nắm quyền của [target_character.GetName], [target_character.GetSheHe] đã vạch ra kế hoạch cải cách quân đội để hỗ trợ tốt hơn cho các cuộc chinh phạt của [target_character.GetHerHis]. Bằng cách đảm bảo chủ nghĩa quân phiệt thấm nhuần mọi khía cạnh của xã hội [ROOT.GetCountry.GetAdjectiveWithNoTooltip], một đội quân thường trực sẽ được thành lập để bảo vệ biên giới và có khả năng phát động các cuộc xâm lược chống lại các nước láng giềng yếu hơn.[ROOT.GetCountry.GetName]"
  flavor_ori.10.a: "Chúng ta hãy cùng nhau thực hiện những cải cách này."
  flavor_ori.10.b: "Không cần thiết phải gia tăng chủ nghĩa quân phiệt."
  variable_kapilendra_ambitions_var_tt: "Kapilendra Harbors Grand Ambitions"

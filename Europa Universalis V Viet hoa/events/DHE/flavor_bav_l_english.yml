@@ -77,7 +77,7 @@
 
  flavor_bav.20.title: "[ShowPolicyNameWithNoTooltip('bav_codex_bavarica')]"
  flavor_bav.20.entry: "$bav_codex_bavarica$"
- flavor_bav.20.desc: "Lấy cảm hứng từ truyền thống pháp luật của các vùng lân cận, [target_ruler.GetName] đã đề xuất việc tạo ra một bộ luật thống nhất, lặp lại những nỗ lực trước đây của [previous_ruler.GetName] nhằm tăng cường quyền lực của [target_country.GetGovernment.GetAdjective]. Việc mã hóa các luật [target_country.GetAdjective] thành [ShowPolicyName('bav_codex_bavarica')] sẽ tăng cường quản trị của [target_country.GetAdjective] [target_country.GetFlavorRank]. Chúng ta có nên tiến hành nhiệm vụ to lớn này không?"
+ flavor_bav.20.desc: "Lấy cảm hứng từ truyền thống pháp luật của các vùng lân cận, [target_ruler.GetName] đã đề xuất việc tạo ra một bộ luật thống nhất, lặp lại những nỗ lực trước đây của [previous_ruler.GetName] nhằm tăng cường quyền lực của [target_country.GetGovernment.GetAdjective]. Việc mã hóa các luật [target_country.GetAdjective] thành [ShowPolicyName('bav_codex_bavarica')] sẽ tăng cường quản trị của [target_country.GetAdjective] [target_country.GetFlavorRank]. Chúng ta có nên tiến hành nhiệm vụ to lớn này không?[ShowSocietyDirectionName('centralization')]"
  flavor_bav.20.a: "Hãy cùng nhau tạo ra [ShowPolicyNameWithNoTooltip('bav_codex_bavarica')]!"
  flavor_bav.20.b: "Thời điểm hiện tại chưa thích hợp để thực hiện những cải cách như vậy."
 
@@ -109,7 +109,7 @@
  flavor_bav.1302.b: "Chống lại sự chia rẽ của $BAV$."
  flavor_bav.1302.c: "Cố gắng duy trì sự đoàn kết thông qua nhượng bộ."
  flavor_bav.1302.historical_info: "Sự phân mảnh lãnh thổ Bavaria là một chủ đề lặp đi lặp lại trong suốt thời kỳ cuối Trung cổ và đầu thời kỳ hiện đại. Các tranh chấp triều đại, đặc biệt là giữa gia tộc Wittelsbach, thường dẫn đến việc chia cắt công quốc thành các lãnh địa nhỏ hơn, đối địch nhau. Những sự chia cắt này làm suy yếu quyền lực trung ương và khiến Bavaria dễ bị ảnh hưởng bởi nước ngoài và xung đột nội bộ. Thế kỷ 14 và 15 chứng kiến nhiều cuộc chia cắt như vậy, bao gồm cả sự chia cắt khét tiếng năm 1392, dẫn đến sự hình thành các công quốc riêng biệt Bavaria-Munich, Bavaria-Ingolstadt và Bavaria-Landshut. Những nỗ lực nhằm duy trì sự thống nhất thường bị phá hoại bởi lợi ích của giới quý tộc và truyền thống thừa kế, vốn ưu tiên sự chia cắt giữa các người thừa kế hơn là quyền thừa kế con trưởng."
- 
+
  flavor_bav.27.title: "Quỹ của Đại học [target_location.GetNameWithNoTooltip]"
  flavor_bav.27.entry: "Quỹ Đại học Ingolstadt"
  flavor_bav.27.desc: "Trong [GetCurrentYear], [target_ruler.GetName] được yêu cầu tài trợ cho việc thành lập [ShowBuildingTypeName('university')] của [target_location.GetName], mang lại uy tín và tri thức cho khu vực. [ShowBuildingTypeNameWithNoTooltip('university')] hứa hẹn sẽ thúc đẩy sự đổi mới và phát triển trí tuệ, nhưng việc hỗ trợ nó sẽ đòi hỏi phải chuyển hướng nguồn lực từ các tham vọng quân sự."
@@ -211,7 +211,7 @@
  flavor_bav.1300.entry: "$flavor_bav.1300.title$"
  flavor_bav.1300.desc: "Với cái chết của [old_ruler.GetName], giờ đây chúng ta phải đối mặt với việc thừa kế [old_ruler.GetHerHis] đất đai giữa [old_ruler.GetHerHis] những người thừa kế nam theo luật của [ShowCultureGroupName('german_group')]. Cái chết của [old_ruler.GetNameWithNoTooltip] đến vào thời điểm không may cho đất nước chúng ta, khi [target_ruler.GetHerHis] dự án thống nhất $BAV$ đang thất bại ở giai đoạn cuối cùng. \n\n[target_ruler.GetName] giờ đây sẽ phải làm việc chống lại [target_ruler.GetHerHis] anh chị em ruột để khắc phục thiệt hại do sự chia cắt gây ra và tuyên bố [target_ruler.GetHerHis] chủ quyền đối với Bavaria."
  flavor_bav.1300.a: "Một nhiệm vụ khó khăn!"
- 
+
  flavor_bav.1301.title: "Sự thống nhất của [ROOT.GetCountry.GetNameWithNoTooltip]"
  flavor_bav.1301.entry: "$flavor_bav.1301.title$"
  flavor_bav.1301.desc: "[target_ruler.GetName] cuối cùng đã chiến thắng gia tộc [target_ruler.GetHerHis] và tập trung đủ quyền lực vào tay [target_ruler.GetHerHis] để tuyên bố [target_ruler.GetHerselfHimself] là người cai trị duy nhất của [ROOT.GetCountry.GetName]. Những sai lầm nghiêm trọng trong việc chia đất đai [ROOT.GetCountry.GetCulture.GetName] giữa các con trai của [target_ancestor.GetName] đã được khắc phục và đất nước sẽ có thể tiến lên thống nhất dưới sự dẫn dắt của [target_ruler.GetNameWithNoTooltip]."

@@ -4,12 +4,12 @@
  flavor_mch.1.desc: "[target_character.GetShortName] đã đưa ra một đề xuất cải cách [ROOT.GetCountry.GetLongName]. [target_character.GetSheHe|U] nhằm mục đích cải cách chính phủ, hành chính và hệ thống tư pháp với $china$ làm hình mẫu."
  flavor_mch.1.a: "Chúng tôi lựa chọn những cải cách mang tính đột phá."
  flavor_mch.1.b: "Các cải cách theo hướng bảo thủ được ưu tiên hơn."
- 
+
  flavor_mch.2.title: "Bảy điều bất bình"
  flavor_mch.2.entry: "$flavor_mch.2.title$"
  flavor_mch.2.desc: "Trong nhiều thế kỷ, người dân chúng ta đã sống dưới ách thống trị của triều đại [target_country.GetName]. Trong nhiều thế kỷ, chúng ta đã bị lệ thuộc vào quyền lực của họ và bị sỉ nhục bởi những mệnh lệnh từ các triều đình xa xôi đi ngược lại với bản chất của chúng ta.\n\n Giờ đây, người dân chúng ta đã đoàn kết và sẵn sàng lật ngược tình thế. Một bản tuyên ngôn chứa đựng bảy bất bình mà người dân chúng ta đã phải chịu đựng đã được [ROOT.GetCountry.GetGovernment.GetRulerTitle] đọc to trước [ROOT.GetCountry.GetGovernment.GetCourtTitle], tuyên bố rằng chúng ta sẽ sớm gây chiến với [target_country.GetNameWithNoTooltip].\n\n Hoặc là chúng ta, hoặc là họ."
  flavor_mch.2.a: "Chúng tôi đã sẵn sàng tấn công."
- 
+
  flavor_mch.3.title: "Cải cách quân đội [ROOT.GetCountry.GetAdjectiveWithNoTooltip]"
  flavor_mch.3.entry: "$flavor_mch.3.title$"
  flavor_mch.3.desc: "Giờ đây chúng ta đã nắm chắc quyền kiểm soát [ShowRegionName('north_china_region')], có lẽ đã đến lúc sử dụng chuyên môn quân sự của mình để cải tổ quân đội cũ [ShowCultureGroupName('chinese_group')].\n\nTuy nhiên, điều này có thể sẽ tốn kém và nhiều người trong quân đội sẽ phản đối nỗ lực như vậy."
@@ -48,7 +48,7 @@
  variable_mch_num_of_battles_won_tt: "Our Ruler has Won Many Battles"
 
  flavor_mch.8.title: "Tám lá cờ của [ShowRegionNameWithNoTooltip('mongolia_region')]"
- flavor_mch.8.entry: "Tám lá cờ của vùng Mông Cổ"
+ flavor_mch.8.entry: "Tám lá cờ của vùng Mông Cổ$flavor_mch.8.title$"
  flavor_mch.8.desc: "Khi [ROOT.GetCountry.GetName] mở rộng ra ngoài [ShowRegionName('manchuria_region')], hướng tới các triều đình giàu có của $china$, nhiều quốc tịch phục vụ trong quân đội [ShowCultureGroupName('chinese_group')] đang đào ngũ sang quân đội của chúng ta. Mặc dù ban đầu chúng ta có thể tích hợp họ vào cấu trúc quân sự hiện tại, nhưng rõ ràng là chúng ta sẽ phải mở rộng khái niệm về các đơn vị để bao gồm cả các quân nhân [target_location.GetDominantCulture.GetName]. Do đó, chúng ta đã thành lập $flavor_mch.8.title$ ở [target_location.GetName] dưới sự lãnh đạo của [target_character.GetName]."
  flavor_mch.8.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_mch.8.a.entry: "$common_string_brilliant$"
@@ -60,7 +60,7 @@
  flavor_mch.9.a.entry: "$common_string_brilliant$"
 
  flavor_mch.10.title: "Số phận của [ShowRegionNameWithNoTooltip('korea_region')]"
- flavor_mch.10.entry: "Số phận của khu vực Triều Tiên"
+ flavor_mch.10.entry: "Số phận của khu vực Triều Tiên$flavor_mch.10.title$"
  flavor_mch.10.desc: "[target_country.GetLongName] đã là một thần dân trung thành của [GetInternationalOrganization('middle_kingdom').GetName] trong nhiều thế kỷ. Tuy nhiên, dường như đối với quốc gia [target_country.GetAdjectiveWithNoTooltip], tuyên bố của chúng ta về Thiên mệnh không có nhiều cơ sở, vì họ từ chối trở thành một [ShowSubjectTypeName('tributary')] trung thành của [ROOT.GetCountry.GetName]. Nếu chúng ta không thể kiềm chế họ, tuyên bố của chúng ta có thể bị nghi ngờ."
  flavor_mch.10.a: "Chúng tôi yêu cầu sự quỳ lạy!"
  flavor_mch.10.b: "Rồi đến lúc chúng sẽ bị khuất phục."

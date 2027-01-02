@@ -13,7 +13,7 @@
  pilgrimage_events.2.b: "Các cố vấn hiện tại của chúng tôi [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('clergy_estate')] đã có được sự tin tưởng của chúng tôi."
 
  pilgrimage_events.3.title: "Tự do tại [ROOT.GetCountry.GetGovernment.GetCourtTitle]"
- pilgrimage_events.3.desc: "Trong khi [target_ruler.GetName] đi hành hương đến [target_holy_site.GetName] ở [target_location.GetName], nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] hầu như không làm gì cả. Lợi dụng khoảng trống mà sự vắng mặt của [ROOT.GetCountry.GetGovernment.GetRulerTitle] tạo ra, họ bắt đầu âm mưu và toan tính để giành được nhiều ảnh hưởng và quyền lực hơn cho bản thân. Khi tin tức này đến tai [target_ruler.GetShortNameWithNoTooltip], [target_ruler.GetSheHe] đã chết lặng, kinh ngạc rằng giọng nói của [target_ruler.GetHerHis] không còn uy quyền như trước nữa."
+ pilgrimage_events.3.desc: "Trong khi [target_ruler.GetName] đi hành hương đến [target_holy_site.GetName] ở [target_location.GetName], nhiều thành viên của [ROOT.GetCountry.GetGovernment.GetCourtTitle] hầu như không làm gì cả. Lợi dụng khoảng trống mà sự vắng mặt của [ROOT.GetCountry.GetGovernment.GetRulerTitle] tạo ra, họ bắt đầu âm mưu và toan tính để giành được nhiều ảnh hưởng và quyền lực hơn cho bản thân. Khi tin tức này đến tai [target_ruler.GetShortNameWithNoTooltip], [target_ruler.GetSheHe] đã chết lặng, kinh ngạc rằng giọng nói của [target_ruler.GetHerHis] không còn uy quyền như trước nữa.[target_ruler.GetHerHis]"
  pilgrimage_events.3.a: "Tất cả bọn chúng đều là kẻ phản bội!"
  pilgrimage_events.3.b: "Đã đến lúc đưa chúng vào vị trí."
  pilgrimage_events.3.c: "Họ sẽ phải hối hận vì những hành động này."

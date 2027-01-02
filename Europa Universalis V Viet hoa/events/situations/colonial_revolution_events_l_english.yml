@@ -30,16 +30,16 @@
  colonial_revolution.6.c: "Lên kế hoạch cho một vụ ám sát kín đáo."
  assassination_of_target_character_tt: "Chúng tôi sẽ cố gắng ám sát [target_character.GetName]"
 
- 
+
  colonial_revolution.7.title: "[target_overlord.GetNameWithNoTooltip] Yêu cầu dẫn độ [target_character.GetLastNameWithNoTooltip]"
  colonial_revolution.7.desc: "Một yêu cầu chính thức đã được gửi đến từ [target_overlord.GetName]. Họ yêu cầu dẫn độ ngay lập tức [target_character.GetName], viện dẫn tội phản loạn và kích động chống lại [target_overlord.GetFlavorRank]. Tin đồn cho rằng mục đích thực sự là để xử tử [target_character.GetHerHim] một cách nhanh chóng và công khai. Các cố vấn của chúng tôi đang chia rẽ, một số coi [target_character.GetHerHim] là một kẻ kích động nguy hiểm, số khác lại coi đó là tiếng nói của tự do."
  colonial_revolution.7.a: "Hiện tại, chúng ta phải đồng ý."
  colonial_revolution.7.b: "Không bao giờ!"
- 
+
  colonial_revolution.8.title: "[target_overlord.GetNameWithNoTooltip] Các hành vi chống lại chủ quyền của chúng ta"
  colonial_revolution.8.desc: "[target_character.GetName] đã chết, bị hạ gục trong một vụ bạo lực thoạt đầu có vẻ ngẫu nhiên. Nhưng bằng chứng đã xuất hiện cho thấy âm mưu này có liên quan đến các đặc vụ theo lệnh của [target_overlord.GetName]. Sự tiết lộ này đã gây chấn động khắp [target_country.GetFlavorRank] của chúng ta, nơi [target_character.GetSheHe] đã trở thành biểu tượng nổi bật trong [ROOT.GetCountry.GetGovernment.GetCabinetTitle|U]. Sự tử đạo giờ đây lại tiếp thêm sức mạnh cho chính phong trào mà họ muốn dập tắt."
  colonial_revolution.8.a: "Những tên ngốc chết tiệt ở [target_overlord.GetNameWithNoTooltip]!"
- 
+
  colonial_revolution.9.title: "Vụ ám sát bất thành của [target_character.GetLastNameWithNoTooltip]"
  colonial_revolution.9.desc: "Một âm mưu ám sát đã được thực hiện nhằm vào [target_character.GetName], nhưng [target_character.GetSheHe] đã thoát chết trong gang tấc. Kẻ ám sát bất thành đã bị bắt và trong quá trình thẩm vấn, hắn đã thú nhận có quan hệ với các đặc vụ của [target_overlord.GetName], lãnh chúa của chúng ta! Âm mưu này chỉ càng củng cố thêm ảnh hưởng của [target_character.GetShortNameWithNoTooltip], biến [target_character.GetHerHim] thành một huyền thoại sống trong khi biến [target_overlord.GetNameWithNoTooltip] thành kẻ phản diện trong mắt nhiều người trong [target_country.GetFlavorRank]."
 

@@ -17,15 +17,15 @@
  VC_CARD_ENTRY: "$NAME$: $VAL|+=2$"
  VICTORY_CARD_DESC_F: "[COUNTRY.GetAdjectiveWithFlag] kiểm soát [AREA.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $SCORE|G$#!"
  VICTORY_CARD_DESC: "[COUNTRY.GetAdjectiveWithFlag] kiểm soát [AREA.GetName]: #TOOLTIP:$BREAKDOWN_TAG$ $SCORE|V$#!"
- VICTORY_CARD_DETAIL_F: "[COUNTRY.GetLongNameWithFlagWithNoTooltip] phải [own|e], [control|e] và có [cored|e] tất cả $NUM$ tỉnh của [AREA.GetNameWithNoTooltip] để đạt được và giữ điểm. Hiện đang có $CURRENT|G$."
- VICTORY_CARD_DETAIL: "[COUNTRY.GetLongNameWithFlagWithNoTooltip] phải [own|e], [control|e] và có [cored|e] tất cả $NUM$ tỉnh của [AREA.GetNameWithNoTooltip] để đạt được và giữ điểm. Hiện đang có $CURRENT|R$."
+ VICTORY_CARD_DETAIL_F: "[COUNTRY.GetLongNameWithFlagWithNoTooltip] phải [own|e], [control|e] và có [cored|e] tất cả $NUM$ tỉnh của [AREA.GetNameWithNoTooltip] để đạt được và giữ điểm. Hiện đang có $CURRENT|G$.[locations|e]"
+ VICTORY_CARD_DETAIL: "[COUNTRY.GetLongNameWithFlagWithNoTooltip] phải [own|e], [control|e] và có [cored|e] tất cả $NUM$ tỉnh của [AREA.GetNameWithNoTooltip] để đạt được và giữ điểm. Hiện đang có $CURRENT|R$.[locations|e]"
  HOSTILE_VICTORY_CARD_DESC: "[COUNTRY.GetAdjectiveWithFlag] kiểm soát của [AREA.GetName]: $SCORE|+=0$$MAX$"
  HOSTILE_VICTORY_CARD_DESC_FAIL: "[COUNTRY.GetAdjectiveWithFlag] kiểm soát của [AREA.GetName]: $SCORE|-=0$$MAX$"
  VICTORY_CARDS_IN_LOC: "Thẻ Chiến Thắng cho [Location.GetArea.GetNameWithNoTooltip]"
  SCORE_PEACE_OFFER: "$NAME$: $VAL|+=2$"
- 
+
  NO_VC_HERE: "Không có [victory_cards|e] nào trong [area|e] này."
- 
+
  #
  SCORE_GREATPOWER: "[great_power|e]: $VAL|+=2$"
  ADM_SCORE_TAX_BASE: "[tax_base|e]: $VAL|+=2$"
@@ -49,10 +49,10 @@
  MIL_SCORE_DISCIPLINE: "[discipline|e]: $VAL|+=2$"
  MIL_SCORE_MIL_TACTICS: "[military_tactics|e]: $VAL|+=2$"
  MIL_SCORE_EXHAUSTION: "[war_exhaustion|e]: $VAL|+=2$"
- 
+
  ENDGAME_SCORE: "Kết quả cuối cùng của chúng tôi [score|e] là [Player.GetScore.GetScore|0]"
  #
- 
+
  SORT_BY_RANK_TT: "Sắp xếp theo thứ hạng [score|e]"
  SORT_SCORE_RANK: "Thứ hạng"
  SORT_SCORE_NAME: "Quốc gia"

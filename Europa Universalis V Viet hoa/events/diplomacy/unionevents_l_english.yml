@@ -16,7 +16,7 @@
  unionevents.3.a: "Phải chăng đó chỉ là sự liên minh trên danh nghĩa?"
  opinion_union_in_name: "Một liên minh chỉ trên danh nghĩa."
  unionevents.4.title: "Sự khác biệt văn hóa"
- unionevents.4.desc: "Thật đáng buồn, cách hành xử của vị vua mới của chúng ta không văn minh bằng cách hành xử của chúng ta. Tuy nhiên, những người lạc hậu dường như cảm thấy bị xúc phạm bởi điều này."
+ unionevents.4.desc: "Thật đáng buồn, cách hành xử của vị vua mới của chúng ta không văn minh bằng cách hành xử của chúng ta. Tuy nhiên, những người lạc hậu dường như cảm thấy bị xúc phạm bởi điều này.[ROOT.GetCountry.GetGovernment.GetRuler.GetHerHis]"
  unionevents.4.a: "Họ nên học cách cư xử cho đúng mực!"
  opinion_backward_monarch: "Vua lạc hậu"
  unionevents.5.title: "Liên hiệp của chúng ta có tiếng xấu."
