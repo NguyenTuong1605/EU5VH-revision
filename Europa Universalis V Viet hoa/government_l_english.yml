@@ -1,7 +1,7 @@
 ﻿l_english:
  #
  # Warnings
- UNSTABLE_UNION_WARNING: "#Y Điều này $game_concept_succession_law$ có thể gây ra những hậu quả không mong muốn đối với bất kỳ công đoàn nào của chúng ta hiện tại hoặc trong tương lai.#!"
+ UNSTABLE_UNION_WARNING: "#Y Điều này $game_concept_succession_law$ có thể gây ra những hậu quả không mong muốn đối với bất kỳ liên hiệp nào của chúng ta hiện tại hoặc trong tương lai.#!"
  #
  # Custom Tags
  cannot_be_transferred: "Không thể chuyển nhượng"

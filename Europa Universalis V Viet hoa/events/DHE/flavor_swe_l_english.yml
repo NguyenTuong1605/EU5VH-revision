@@ -13,8 +13,8 @@
  flavor_swe.2.desc: "Người dân [ShowProvinceDefinitionName('dalarna_province')] đang tập hợp ủng hộ một quý tộc nhỏ, người đã đoàn kết người dân [ShowCultureName('swedish')] thuộc mọi tầng lớp chống lại thuế nặng và những hạn chế kinh tế từ chính phủ [ShowCultureName('danish')] tham nhũng. Giờ đây chúng ta đang đứng trên bờ vực: Nếu chúng ta cho phép sự thống trị của [ShowCultureNameWithNoTooltip('danish')] tiếp tục, những người ủng hộ kẻ mới nổi này sẽ tấn công chúng ta. Nhưng nếu chúng ta ủng hộ phe nổi dậy, chúng ta sẽ phải đối mặt với sự giận dữ của tầng lớp cầm quyền. Bước tiếp theo cần được cân nhắc kỹ lưỡng..."
  flavor_swe.2.historical_info: "Engelbrekt Engelbrektsson là một nhân vật huyền thoại và bí ẩn trong lịch sử thời trung cổ Thụy Điển. Năm 1434, nông dân vùng Dalarna (Dales) ở Thụy Điển đã chịu đựng đủ những khoản thuế nặng nề và phương pháp thi hành pháp luật tàn bạo của Vua Erik. Nông dân và thợ mỏ, dưới sự lãnh đạo của Engelbrekt và được một số phe phái trong Giáo hội và giới quý tộc ủng hộ, đã nổi dậy công khai. Họ chiếm được hết lâu đài này đến lâu đài khác và nhanh chóng kiểm soát phần lớn Thụy Điển. Trong khi đó, Erik Puke đã gia nhập cùng Engelbrekt trong cuộc nổi dậy ở Phần Lan. Trong hai năm, Engelbrekt là người cai trị thực tế của Thụy Điển, nhưng những âm mưu giữa các quý tộc và sự tranh giành quyền lực giữa Engelbrekt, Erik Puke và Karl Knutsson cuối cùng đã dẫn đến việc Engelbrekt bị Måns Bengtsson Natt och Dag ám sát."
  flavor_swe.2.a: "Liệu Engelbrekt có bị sát hại không...?"
- flavor_swe.2.b: "Hãy ủng hộ công đoàn."
- swe_supports_the_union: "Ủng hộ công đoàn"
+ flavor_swe.2.b: "Hãy ủng hộ liên hiệp."
+ swe_supports_the_union: "Ủng hộ liên hiệp"
  flavor_swe.2.c: "Hãy tiếp nhận ngọn đuốc tự do!"
  swe_renounced_the_union: "Từ bỏ Liên hiệp"
  

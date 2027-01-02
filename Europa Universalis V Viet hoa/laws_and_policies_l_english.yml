@@ -2264,7 +2264,7 @@
  union_establish_seniority_policy: "Xác định thâm niên"
  union_establish_seniority_policy_desc: "[GetInternationalOrganizationType('union').GetName] chỉ có thể được duy trì từ một ngai vàng duy nhất. Việc chỉ định đối tác cấp cao của $union$ cũng sẽ xác định ngai vàng nào sẽ đại diện cho $union$ nói chung."
  union_maintain_federal_status_policy: "Duy trì vị thế liên bang"
- union_maintain_federal_status_policy_desc: "Chủ quyền của mỗi thành viên của [GetInternationalOrganizationType('union').GetName] là bất khả xâm phạm và không thể nghi ngờ. Ngay cả khi mỗi ngai vàng được cai trị bởi một người cai trị duy nhất, thì nhà vua cũng không có quyền can thiệp vào công việc nội bộ của các thành viên liên minh."
+ union_maintain_federal_status_policy_desc: "Chủ quyền của mỗi thành viên của [GetInternationalOrganizationType('union').GetName] là bất khả xâm phạm và không thể nghi ngờ. Ngay cả khi mỗi ngai vàng được cai trị bởi một người cai trị duy nhất, thì nhà vua cũng không có quyền can thiệp vào công việc nội bộ của các thành viên liên hiệp."
  union_senior_partner_policy_at: "Cho phép các trạng thái đặc biệt [ShowSpecialStatusName('senior_partner')] và [ShowSpecialStatusName('junior_partner')]"
  union_senior_partner_policy_tt: "[ROOT.GetInternationalOrganization.GetCountryWithHighestEconomicalBase.GetName] trở thành [ShowSpecialStatusName('senior_partner')] (quốc gia này được chọn vì có [great_power_score|e] cao nhất trong [union|e])"
  union_senior_partner_policy_specific_tt: "[ROOT.GetInternationalOrganization.MakeScope.GetVariable('pre_selected_senior_partner').GetCountry.GetName] trở thành [ShowSpecialStatusName('senior_partner')]"
@@ -2291,7 +2291,7 @@
  union_cooperative_investment_policy_desc: "Kho bạc của các thành viên [GetInternationalOrganizationType('union').GetName] không phục vụ riêng cho ai cả. Chúng là một phần của cộng đồng hoàng gia và sẽ được sử dụng để cải thiện cơ sở hạ tầng cho mọi thành viên."
 
  union_diplomatic_law: "Quyền tự do ngoại giao"
- union_diplomatic_law_desc: "Vì [GetInternationalOrganizationType('union').GetName] được lãnh đạo từ một ngai vàng duy nhất, nên nảy sinh câu hỏi về cách thức xử lý ngoại giao của $union$.\n\n#Y Tuy nhiên, các vấn đề chiến tranh vẫn nằm trong tay các Lãnh địa của các đối tác liên minh của chúng ta.#!"
+ union_diplomatic_law_desc: "Vì [GetInternationalOrganizationType('union').GetName] được lãnh đạo từ một ngai vàng duy nhất, nên nảy sinh câu hỏi về cách thức xử lý ngoại giao của $union$.\n\n#Y Tuy nhiên, các vấn đề chiến tranh vẫn nằm trong tay các Lãnh địa của các đối tác liên hiệp của chúng ta.#!"
  union_unified_external_diplomacy_policy: "Ngoại giao thống nhất"
  union_unified_external_diplomacy_policy_desc: "Các vấn đề ngoại giao của [GetInternationalOrganizationType('union').GetName] được tập trung tại [ShowSpecialStatusName('senior_partner')], trong khi các thành viên khác bị hạn chế trong ngoại giao. Tuy nhiên, các vấn đề chiến tranh vẫn nằm trong tay các Lãnh địa, mặc dù hiện nay họ có động lực lớn hơn để giảm thiểu rủi ro trong các nỗ lực của mình."
  union_unified_external_diplomacy_policy_limited_diplomacy_tt: "their union has an active [ShowSpecialStatusName('senior_partner')] and they are not it"

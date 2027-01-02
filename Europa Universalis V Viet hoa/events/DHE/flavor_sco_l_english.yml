@@ -253,7 +253,7 @@
  flavor_sco.1301.tt2: "Liên minh sẽ biến [GetCountry('SCO').GetNameWithNoTooltip] thành đối tác nhỏ hơn"
  flavor_sco.1301.tt3: "Liên minh sẽ biến [GetCountry('ENG').GetNameWithNoTooltip] thành đối tác nhỏ hơn"
  flavor_sco.1301.b: "Đây là hành động hoàn toàn điên rồ."
- flavor_sco.1301.tt4: "Sẽ không có công đoàn nào cả."
+ flavor_sco.1301.tt4: "Sẽ không có liên hiệp nào cả."
 
  flavor_sco.1400.title: "[target_location.GetNameWithNoTooltip] Lâu đài"
  flavor_sco.1400.entry: "Lâu đài Dunbar"
