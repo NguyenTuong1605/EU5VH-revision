@@ -4019,7 +4019,7 @@
  LOCATION_CROWN_POWER_BREAKDOWN_ENTRY: "[POP_TYPE.GetIcon][POP_TYPE.GetName] trong [LOCATION.GetName] ($POWER|V2$ trên 1k): $VAL|2V$"
  LOCATION_CROWN_POWER_AND_MORE: "Và $VAL$ nhiều địa điểm hơn nữa."
  
- CROWN_POWER_PER_LOCATION_TITLE: "Nguồn điện của Quyền lực vương quyền đến từ nhiều địa điểm khác nhau."
+ CROWN_POWER_PER_LOCATION_TITLE: "Nguồn Quyền lực vương quyền từ các địa điểm"
  ESTATE_DECAY_BY: "Giảm đi $DIFF|+=2%$ mỗi tháng\nHiện tại [estate_satisfaction|e]: $CURR|2%$\n[estate_satisfaction_equilibrium|e]: $TARGET|2%$\nSự giảm hàng tháng của $PERC|V2%$ là do"
  ESTATE_RECOVERS_BY: "Phục hồi bằng $DIFF|+=2%$ mỗi tháng do"
  
