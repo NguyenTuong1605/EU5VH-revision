@@ -306,10 +306,10 @@
 
  leader_change_selection: "Lựa chọn lãnh đạo bởi"
 
- coalition: "Liên minh"
- coalition_desc: "Liên minh là một nhóm [countries|e] liên kết với nhau do [antagonism|e] của họ đối với một [country|e] khác, với mục tiêu ngăn chặn bất kỳ hành động gây hấn tiềm tàng nào. Các thành viên của liên minh sẽ bảo vệ lẫn nhau nếu mục tiêu tấn công một trong số họ và có thể tuyên bố [war|e] chống lại mục tiêu."
- coalition_leader: "Lãnh đạo Liên minh"
- coalition_hint_1: "Một liên minh không thể tồn tại nếu thiếu người lãnh đạo. Nếu quốc gia lãnh đạo quyết định rời đi, liên minh sẽ tan rã ngay lập tức."
+ coalition: "Liên quân"
+ coalition_desc: "Liên quân là một nhóm [countries|e] liên kết với nhau do [antagonism|e] của họ đối với một [country|e] khác, với mục tiêu ngăn chặn bất kỳ hành động gây hấn tiềm tàng nào. Các thành viên của liên quân sẽ bảo vệ lẫn nhau nếu mục tiêu tấn công một trong số họ và có thể tuyên bố [war|e] chống lại mục tiêu."
+ coalition_leader: "Lãnh đạo Liên quân"
+ coalition_hint_1: "Một liên quân không thể tồn tại nếu thiếu người lãnh đạo. Nếu quốc gia lãnh đạo quyết định rời đi, liên quân sẽ tan rã ngay lập tức."
  
  defensive_league: "Giải đấu phòng thủ"
  defensive_league_desc: "Liên minh phòng thủ là một nhóm [countries|e] đồng ý cùng nhau bảo vệ lẫn nhau nếu [war|e] được tuyên bố chống lại một trong số họ."
@@ -928,9 +928,9 @@
 
  COALITION_DECLARE_WAR: "Tuyên chiến với [InternationalOrganizationsView.GetInternationalOrganization.GetTarget.GetName]"
  COALITION_DECLARE_WAR_NO_MEMBER: "Chúng tôi không phải là thành viên của tổ chức này."
- COALITION_ARMY_SIZE: "Quy mô quân đội liên minh"
+ COALITION_ARMY_SIZE: "Quy mô quân đội liên quân"
  TARGET_ARMY_SIZE: "Quy mô quân đội mục tiêu"
- COALITION_NAVY_SIZE: "Quy mô hải quân liên minh"
+ COALITION_NAVY_SIZE: "Quy mô hải quân liên quân"
  TARGET_NAVY_SIZE: "Kích cỡ hải quân của Target"
 
  japanese_shogunate: "Chế độ Mạc phủ Nhật Bản"

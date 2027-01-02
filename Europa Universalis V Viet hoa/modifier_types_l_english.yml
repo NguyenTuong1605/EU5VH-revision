@@ -3280,8 +3280,8 @@
  MODIFIER_TYPE_DESC_allowed_to_become_shogun: "Điều này cho phép nhân vật này trở thành người lãnh đạo của $JAPANESE_SHOGUNATE_LEADER_MALE$."
  MODIFIER_TYPE_NAME_favoring_buddhism: "Cho phép $game_concept_sects$"
  MODIFIER_TYPE_DESC_favoring_buddhism: "Cho phép tương tác với [ShowReligionAdjective('mahayana')] [sects|e]."
- MODIFIER_TYPE_NAME_coalition_strength_tolerance: "Khả năng chịu đựng sức mạnh liên minh"
- MODIFIER_TYPE_DESC_coalition_strength_tolerance: "Một nhà lãnh đạo sẵn sàng chấp nhận mức độ sức mạnh bổ sung bao nhiêu trong một liên minh tiềm năng so với sức mạnh của chính họ khi chiếm đất trong [war|e]."
+ MODIFIER_TYPE_NAME_coalition_strength_tolerance: "Khả năng chịu đựng sức mạnh liên quân"
+ MODIFIER_TYPE_DESC_coalition_strength_tolerance: "Một nhà lãnh đạo sẵn sàng chấp nhận mức độ sức mạnh bổ sung bao nhiêu trong một liên quân tiềm năng so với sức mạnh của chính họ khi chiếm đất trong [war|e]."
 
  MODIFIER_TYPE_NAME_korean_gunnery_modification_cost_modifier: "Chi phí sửa đổi pháo binh Hàn Quốc"
  MODIFIER_TYPE_DESC_korean_gunnery_modification_cost_modifier: "Điều này ảnh hưởng đến số tiền [costs|e] cần để xây dựng một [ShowBuildingTypeName('korean_gunnery_land_defense')] và một [ShowBuildingTypeName('korean_gunnery_coastal_defense')] tương ứng."

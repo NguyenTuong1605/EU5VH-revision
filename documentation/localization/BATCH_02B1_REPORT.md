@@ -12,10 +12,11 @@
 - Source và bản Việt: cùng 253.403 key, không thêm, không mất.
 - Internal cross-check bằng một phiên AI phụ, một lượt; các lỗi nêu ra đã sửa. Theo ORG-002/003: **Independent Review Unavailable**. Các sửa sau lượt này chỉ được kiểm tự động.
 
-## Pending (chờ Owner duyệt, chưa áp dụng)
-| Thuật ngữ | Hiện tại | Đề xuất |
-|---|---|---|
-| Coalition | Liên minh (trùng Alliance) | Liên quân |
+## Coalition = Liên quân (Owner duyệt 2027-01-02)
+- Áp cho cơ chế Coalition trong game: khái niệm, giao diện ngoại giao, hiệp ước chống liên quân, trigger, thành tựu; 55 key đổi.
+- Lời văn lịch sử và sự kiện nói về một liên minh nói chung vẫn giữ "liên minh".
+- Các sửa này chỉ được kiểm tự động, chưa qua internal cross-check.
+- Chưa xử lý: `DEFENDERS_CATHOLICISM` / `DEFENDERS_HUSSITISM` dịch sai nghĩa từ trước.
 
 ## Còn lại
 - `diplomacy_l_english.yml` (lô 2b-2).
