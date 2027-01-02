@@ -42,9 +42,9 @@
  flavor_teu.6.desc: "Không thể tin tưởng vào tà giáo [ShowReligionAdjective('romuva')] đáng khinh. Những kẻ ngoại đạo đáng khinh này, bất chấp tất cả lòng tốt và sự khoan dung mà chúng ta đã dành cho chúng bất chấp niềm tin của chúng, đã dàn dựng một cuộc nổi dậy mới ở [target_location.GetName]. Mặc dù không lớn và không cần phải huy động lực lượng của chúng ta ngay lập tức, nhưng điều này vẫn gây bất tiện cho sứ mệnh thiêng liêng của chúng ta và do đó phải bị dập tắt. Nếu những đám đông vô tổ chức như vậy tập hợp lại thành một lực lượng lớn hơn, [ROOT.GetCountry.GetAdjective] quyền kiểm soát các tỉnh ngoại đạo đó có thể bị đe dọa."
  flavor_teu.6.a: "Xây dựng một [ShowBuildingTypeNameWithNoTooltip('castle')] để giám sát [target_location.GetProvince.GetNameWithNoTooltip]."
  flavor_teu.6.a.entry: "Xây dựng một [ShowBuildingTypeNameWithNoTooltip('castle')] để giám sát tỉnh."
- flavor_teu.6.b: "Buộc Komtur cục bộ #italic xử lý việc này."
+ flavor_teu.6.b: "Buộc #italic Komtur#! địa phương giải quyết chuyện này."
 
- teuton_6_event_trigger_information: "[event|e] Điều này có thể xảy ra do những lý do sau:\n[ShowTriggerConditionsForScope('teu_event_6_trigger', SCOPE.sLocation('target_location').GetLocation.MakeScope.Self))]"
+ teuton_6_event_trigger_information: "[event|e] này có thể xảy ra do những điều sau:\n[ShowTriggerConditionsForScope('teu_event_6_trigger', SCOPE.sLocation('target_location').GetLocation.MakeScope.Self)]"
 
  flavor_teu.7.title: "Luật Thành phố của [target_location.GetNameWithNoTooltip]"
  flavor_teu.7.entry: "Luật Thành phố Gdańsk"
@@ -220,7 +220,7 @@
  flavor_swe_teu.4.title: "Hội Anh Em Thực Phẩm"
  flavor_swe_teu.4.entry: "$flavor_swe_teu.4.title$"
  flavor_swe_teu.4.desc: "Bị các đối tác [GetCountry('HSA').GetAdjective] phản bội, liên minh của chúng ta buộc phải dùng đến một phương thức sinh tồn tồi tệ hơn - cướp biển. Để làm căn cứ hoạt động, chúng ta đã chọn đảo [ShowProvinceDefinitionName('gotland_province')]. Nếu thế giới chống lại chúng ta, thì chúng ta sẽ đối mặt với toàn thế giới. Hãy để những thương nhân kiêu ngạo run sợ khi những con chó săn biển của chúng ta giẫm đạp lên những con tàu buôn nhỏ bé của chúng."
- flavor_swe_teu.4.a: "$pirate_events.1.a$"
+ flavor_swe_teu.4.a: "$pirate_events.2.a$"
 
  flavor_swe_teu.5.title: "Đảo tranh chấp"
  flavor_swe_teu.5.entry: "$flavor_swe_teu.5.title$"

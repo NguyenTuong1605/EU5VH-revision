@@ -127,7 +127,7 @@
 
  flavor_pol.19.title: "Chấm dứt tình trạng trì trệ"
  flavor_pol.19.entry: "$flavor_pol.19.title$"
- flavor_pol.19.desc: "Việc chúng ta hiện đang chia sẻ quyền lực với [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] của [ROOT.GetCountry.GetName] là một truyền thống lâu đời trong chính quyền của chúng ta. Một số cố vấn của chúng ta khuyên chúng ta nên nỗ lực đảo ngược tình trạng này để có lợi cho [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] của chúng ta, trong khi những người khác lại muốn duy trì hiện trạng."
+ flavor_pol.19.desc: "[target_character.GetName] được khắp [ROOT.GetCountry.GetCapital.GetName] ca tụng là vị cứu tinh của châu Âu [ROOT.GetCountry.GetReligion.GetAdjective]. [ROOT.GetCountry.GetGovernment.GetEstateName('nobles_estate')] cúi đầu trước công chúng nhưng sau lưng lại dõi theo ta sát sao.\n\nLần đầu tiên sau cả một thế hệ, [ROOT.GetCountry.GetGovernment.GetEstateName('crown_estate')] được trung thành nhiều hơn là bị e sợ. Một số cố vấn thúc giục ta tận dụng lợi thế này để phá thế bóp nghẹt của đặc quyền quý tộc trước khi thời cơ trôi qua. Số khác khuyên nên kiên nhẫn — [ROOT.GetCountry.GetGovernment.GetEstateNameWithNoTooltip('nobles_estate')] nhớ rất dai, và lòng biết ơn hôm nay có thể thành âm mưu ngày mai."
  flavor_pol.19.a: "Không, việc thay đổi tình hình sẽ rất khó khăn."
  pol_stag_maybe_more_tt: "There might be more chances later on"
  flavor_pol.19.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
@@ -156,7 +156,7 @@
  flavor_pol.22.b: "Chúng ta hãy thay đổi tình trạng đáng buồn này."
  flavor_pol.22.historical_info: "Năm 1787, Stanislaus Poniatowski thực hiện nỗ lực thứ hai nhằm cải cách nhà nước Ba Lan, tiếp cận Nga để tìm kiếm liên minh đổi lấy sự hỗ trợ thành lập quân đội Ba Lan. Lời đề nghị này đã bị Catherine Đại đế từ chối và dẫn đến việc Ba Lan bị chia cắt sau đó."
 
- flavor_pol.23.title: "[ROOT.GetCountry.GetGovernment.GetParliament.GetNameWithNoTooltip] tuân thủ các chính sách của chúng tôi"
+ flavor_pol.23.title: "[ROOT.GetCountry.GetGovernment.GetParliament.GetName] tuân theo chính sách của chúng ta"
  flavor_pol.23.desc: "Rất may, các chính sách của tiểu bang chúng ta đã được lắng nghe một cách cởi mở tại [ROOT.GetCountry.GetGovernment.GetParliament.GetName], nơi đã quyết định ủng hộ những nỗ lực của chúng ta trong phiên họp hiện tại."
  flavor_pol.23.a: "[ROOT.GetCountry.Custom('common_string_positive')]"
  flavor_pol.23.a.entry: "$common_string_brilliant$"
@@ -425,7 +425,7 @@
  flavor_pol.1200.b.entry: "Sự hiện diện của ông ấy là một viên ngọc quý cho thủ đô."
  flavor_pol.1201.title: "$revolution_spheres$"
  flavor_pol.1201.desc: "[nicholas_copernicus_scope.GetName] đã miễn cưỡng xuất bản một luận văn thiên văn gây ngạc nhiên và mang tính tranh luận. Trong đó, [nicholas_copernicus_scope.GetShortNameWithNoTooltip] bảo vệ quan điểm rằng Trái đất không phải là trung tâm của Sự Sáng Tạo mà thay vào đó nó quay quanh Mặt Trời cùng với các hành tinh khác. Ngay cả khi bản chất kỹ thuật của văn bản vẫn được truyền bá đến những nhà thiên văn học và học giả am hiểu nhất, nó đã bắt đầu gây ra những lời chỉ trích là dị giáo, vì các lý thuyết của nó đi ngược lại với các ý tưởng của Ptolemaic phù hợp với Kinh Thánh."
- flavor_pol.1201.historical_info: "Năm 1543, năm ông qua đời, Nicolaus Copernicus đã xuất bản cuốn Về sự quay của các thiên thể. Tác phẩm này #italic lập luận ủng hộ mô hình nhật tâm của vũ trụ trái ngược với quan điểm phổ biến của Ptolemaic về vũ trụ lấy Trái đất làm trung tâm. Tác phẩm này #italic đe dọa tính chân thực theo nghĩa đen của Kinh Thánh cũng như quan điểm địa tâm đã được thiết lập từ lâu về vũ trụ. Copernicus không có cơ sở toán học nào cho lập luận của mình nhưng điều này sẽ được cung cấp bởi các thế hệ nhà thiên văn học và toán học sau này."
+ flavor_pol.1201.historical_info: "Năm 1543, cũng là năm qua đời, Nicolaus Copernicus công bố cuốn Về sự chuyển động quay của các thiên cầu. #italic Công trình#! này lập luận cho mô hình vũ trụ nhật tâm, trái với quan niệm Ptolemy phổ biến rằng Trái Đất là trung tâm. #italic Công trình#! ấy đe dọa tính chân thực theo nghĩa đen của Kinh Thánh cũng như quan niệm địa tâm đã tồn tại từ lâu. Copernicus không có cơ sở toán học cho lập luận của mình, nhưng các thế hệ thiên văn học và toán học sau này sẽ bổ sung điều đó."
  flavor_pol.1201.a: "Hãy loại bỏ nó khỏi lưu thông."
  flavor_pol.1201.b: "Hãy tiêu hủy cuốn sách dị giáo đó."
  flavor_pol.1201.c: "Hãy để nó tiếp tục in."

@@ -1,5 +1,5 @@
 ﻿l_english:
- noble_marriage.1.title: "Một [ROOT.GetCountry.GetGovernment.GetConsortTitle] cho [ROOT.GetCountry.GetGovernment.GetRuler.GetName]"
+ noble_marriage.1.title: "Một [ROOT.GetCountry.GetGovernment.GetConsortTitle] cho [ROOT.GetCountry.GetGovernment.GetRuler.GetNameWithNoTooltip]"
  noble_marriage.1.desc: "Vì [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta chưa kết hôn, giới quý tộc đã bày tỏ lo ngại về sự tiếp tục của chế độ quân chủ. Một trong những quý tộc quan trọng nhất của chúng ta, [target.GetDynasty.GetDynastyHead.GetName], đã đề xuất rằng [ROOT.GetCountry.GetGovernment.GetRulerTitle] của chúng ta nên kết hôn với [target.GetName]"
  noble_marriage.1.a: "Đây là một giải pháp tốt!"
  noble_marriage.1.b: "Một quý tộc bình thường không bao giờ có thể [ROOT.GetCountry.GetGovernment.GetConsortTitle]"

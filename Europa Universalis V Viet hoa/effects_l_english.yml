@@ -270,7 +270,7 @@
  FIRST_SET_PARLIAMENT_TYPE_EFFECT: "Chúng tôi đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  THIRD_SET_PARLIAMENT_TYPE_EFFECT: "$WHO$ đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  PAST_SET_PARLIAMENT_TYPE_EFFECT: "Đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
- PAST_FIRST_SET_PARLIAMENT_TYPE_EFFECT: "Chúng tôi đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName\n$ESTATES_EFFECT$"
+ PAST_FIRST_SET_PARLIAMENT_TYPE_EFFECT: "Chúng ta đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  PAST_THIRD_SET_PARLIAMENT_TYPE_EFFECT: "$WHO$ đã đặt [parliament_type|e] thành [TARGET_PARLIAMENT_TYPE.GetName]\n$ESTATES_EFFECT$"
  
  SET_PARLIAMENT_ISSUE_SUPPORT_EFFECT: "Đặt mức hỗ trợ trong $PARLIAMENT$ thành $VALUE|2%Y$"
@@ -1249,7 +1249,7 @@
  CHANGE_SOCIETAL_VALUE_EFFECT_GLOBAL_PAST: "Đã thay đổi [societal_values|e] bởi $VAL|+=2$ thành $NAME$"
  CHANGE_SOCIETAL_VALUE_EFFECT_FIRST_PAST: "Chúng tôi đã thay đổi [societal_values|e] của mình bằng $VAL|+=2$ hướng tới $NAME$ \n ($CURRENT$)$REFORMS_LOST$"
  CHANGE_SOCIETAL_VALUE_EFFECT_THIRD_PAST: "[COUNTRY.GetName] đã thay đổi [societal_values|e] của họ bằng $VAL|+=2$ hướng tới $NAME$"
- CURRENT_SOCIETAL_VALUE: "Hiện tại $NUM|Y$ hướng tới $NAME$ và đang thay đổi $CHANGE|+=2$/month hướng tới $DRIFT$"
+ CURRENT_SOCIETAL_VALUE: "Hiện có $NUM|Y$ $NAME_ICON$, thay đổi $CHANGE|+=2$/tháng $DRIFT_ICON$"
  CHANGE_SOCIETAL_VALUE_AFFECTS_REFORM: "[GOVERNMENT_REFORM.GetName] sẽ bị mất vì nó yêu cầu ít nhất $VAL|G$ hướng tới $NAME$"
  CHANGE_SOCIETAL_VALUE_AFFECTS_REFORM_EVENTUALLY: "[GOVERNMENT_REFORM.GetName] sẽ bị mất đi vào một thời điểm nào đó trong tương lai vì nó yêu cầu ít nhất $VAL|G$ hướng tới $NAME$ và sự thay đổi này khiến tiến trình đi theo hướng ngược lại."
 
@@ -2206,8 +2206,8 @@
  NEG_THIRD_CHANGE_SIEGE_PROGRESS_EFFECT: "[LOCATION.GetName] mất $VALUE|0$ [siege|e] Tích lũy"
  NEG_PAST_THIRD_CHANGE_SIEGE_PROGRESS_EFFECT: "[LOCATION.GetName] bị mất $VALUE|0$ [siege|e] Tích lũy"
 
- DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING.GetName] sẽ bị phá hủy"
- THIRD_DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING.GetName] sẽ bị phá hủy trong [LOCATION.GetName]"
+ DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING_TYPE.GetName] sẽ bị phá hủy"
+ THIRD_DESTROY_BUILDING_EFFECT: "[TARGET_BUILDING_TYPE.GetName] sẽ bị phá hủy tại [LOCATION.GetName]"
  PAST_DESTROY_BUILDING_EFFECT: "Một [building|e] đã bị phá hủy"
  PAST_THIRD_DESTROY_BUILDING_EFFECT: "Một [building|e] đã bị phá hủy ở [LOCATION.GetName]"
 

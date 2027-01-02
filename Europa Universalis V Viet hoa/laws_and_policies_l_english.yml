@@ -197,7 +197,7 @@
  efficient_tax_farming_desc: "Việc thu thuế bất động sản hiệu quả là xương sống của nền kinh tế quốc gia. Bất chấp những gì [ShowEstateTypeName('peasants_estate')] có thể ủng hộ, nguồn thu này rất quan trọng để tài trợ cho các dự án, nỗ lực và chiến dịch khác nhau. Do đó, việc tích lũy nguồn thu và quản lý chung nên được giao cho những người nắm giữ $iqta_law$ có phương pháp."
  reduces_diwan_al_jund_negative_tt: "Reduces [ShowBureaucracyTypeName('diwan_al_jund_bureaucracy')] [bureaucracy|e] negative effect by #G 20%#!"
  jagir_taxation: "Thuế Jāgir"
- jagir_taxation_desc: "Hệ thống Jāgir #italic cấp đất và quyền thu thuế cho những người được nhà nước bổ nhiệm, được gọi là Jagirdar #italic. Trải qua nhiều thập kỷ kể từ khi ra đời, hệ thống này đã phát triển sao cho cơ quan cầm quyền vẫn giữ quyền lực hành chính và quân sự, trong khi các Jagirdar thu thuế và chuyển một phần doanh thu đó cho ngân khố."
+ jagir_taxation_desc: "Hệ thống #italic Jāgir#! cấp đất và quyền thu thuế cho những người được nhà nước bổ nhiệm, gọi là #italic Jagirdar#!. Qua nhiều thập kỷ kể từ khi ra đời, hệ thống đã phát triển theo hướng giới cầm quyền giữ quyền hành chính và quân sự, còn các Jagirdar thu thuế và nộp một phần nguồn thu đó vào ngân khố."
  land_acquisition: "Thu mua đất"
  land_acquisition_desc: "Quản lý những vùng đất rộng lớn thuộc quyền tài phán của chúng ta không phải là vấn đề đơn giản. Chúng ta hãy nỗ lực đưa các vùng lãnh thổ này gần hơn với chính quyền trung ương bằng cách khẳng định lại quyền sở hữu của chúng ta đối với những vùng đất này, bất chấp sự phản đối từ [ShowEstateTypeName('peasants_estate')]."
  lenient_taxation: "Chính sách thuế khoan dung"
@@ -372,7 +372,7 @@
  barter_exchange: "Trao đổi hàng hóa"
  barter_exchange_desc: "Nhiều loại hàng hóa và nguyên liệu khác nhau, chẳng hạn như gia súc, vải vóc, vỏ sò, ca cao, v.v., có thể được sử dụng làm đơn vị tiền tệ chung trong thương mại."
  stavraton_coin_policy: "Tiền xu Stavraton"
- stavraton_coin_policy_desc: "Được tạo ra từ hỗn hợp bạc nguyên chất và một ít đồng, Stavraton được thiết kế để thay thế hyperpyron đã lỗi thời#italic nhằm mục đích hồi sinh nền kinh tế và hiện đại hóa tỷ giá hối đoái."
+ stavraton_coin_policy_desc: "Được làm từ hỗn hợp bạc nguyên chất và một ít đồng, đồng Stavraton nhằm thay thế đồng #italic hyperpyron#! đã lỗi thời, trong nỗ lực vực dậy kinh tế và hiện đại hóa tỷ giá."
 
  #
  # Estates specific
@@ -446,7 +446,7 @@
  cabinet_noir_policy_desc: "#italicCabinet Noir#!, hay 'Phòng Đen', chịu trách nhiệm trinh sát, tiến hành hoạt động gián điệp ở nước ngoài và bảo vệ người cai trị khỏi các mối đe dọa từ bên trong và bên ngoài."
  secretnoye_byuro_policy: "Secretnoye Byuro"
  secretnoye_byuro_policy_desc: "$secretnoye_byuro_policy$ Mục tiêu là trừng phạt [ShowPopTypeName('nobles')] những người bị kết tội phạm tội chính trị, mặc dù đôi khi họ cũng thụ lý các vụ án phi chính trị. Hình phạt dành cho những người bị kết tội thường rất đau đớn và khủng khiếp, nhằm ngăn chặn sự chỉ trích đối với chế độ cầm quyền."
- secretnoye_byuro_policy_tt: "Đã chọn thành lập văn phòng trong #Y $flavor_rus.66.title$#! [event|e]"
+ secretnoye_byuro_policy_tt: "Đã chọn thành lập cơ quan này trong [decision|e] #Y $rus_secretnoye_byuro_decision.title$#!"
 
  #
 
@@ -466,7 +466,7 @@
  mercenary_army_policy: "Đội quân đánh thuê"
  mercenary_army_policy_desc: "Mặc dù chúng ta có thể huy động quân đội khi cần thiết, nhưng tốt hơn hết là để lính đánh thuê dẫn đầu cuộc tấn công. Trong trường hợp tốt nhất, chuyên môn của họ sẽ mang lại chiến thắng cho chúng ta, và trong trường hợp xấu nhất, thân thể của họ sẽ bảo vệ các chiến binh của chúng ta trong trận chiến."
  condottieri_contracts_policy: "Hợp đồng Condottieri"
- condottieri_contracts_policy_desc: "Quân đội thường trực là ngoại lệ chứ không phải là quy chuẩn. Do đó, nhà nước chúng ta phải dựa vào lính đánh thuê để làm lực lượng chiến đấu, điều này có nghĩa là những lời đề nghị hấp dẫn hơn từ các cường quốc khác có thể khiến họ bỏ rơi chúng ta. Nhờ các hợp đồng Condottieri#! được mở rộng, chúng ta có thể đảm bảo những người lính chuyên nghiệp này luôn trung thành với nhà nước."
+ condottieri_contracts_policy_desc: "Quân thường trực là ngoại lệ chứ không phải thông lệ. Vì vậy, nhà nước ta phải dựa vào lính đánh thuê làm lực lượng chiến đấu, nghĩa là lời mời hậu hĩnh hơn từ thế lực khác có thể khiến họ bỏ ta. Nhờ các hợp đồng #italic Condottieri#! mở rộng, ta có thể bảo đảm những người lính chuyên nghiệp này trung thành với nhà nước."
  military_slavery_policy: "Nô lệ quân sự"
  military_slavery_policy_desc: "Chiến tranh rất tốn kém, không chỉ về nguồn lực mà còn cả về sinh mạng con người — sinh mạng của chính người dân chúng ta. Việc giao nhiệm vụ chiến đấu cho nô lệ giúp giảm thiểu vấn đề này. Hơn nữa, sau khi được hưởng mức lương và đặc quyền dành cho một chiến binh của chúng ta, những người lính nô lệ này sẽ có nhiều khả năng thề trung thành với chủ nhân của họ hơn."
  devshirme_system_policy: "Hệ thống Devşirme"
@@ -955,7 +955,7 @@
  unitary_administration: "Chính quyền đơn nhất"
  unitary_administration_desc: "Nhà nước được quản lý như một thể thống nhất, trong đó chính phủ trung ương là cơ quan quyền lực tối cao của quốc gia. Các tỉnh có rất ít tiếng nói trong chính trị nội bộ của đất nước."
  pyatina_policy: "Phân khu Pyatina"
- pyatina_policy_desc: "Pyatina #italic là đơn vị hành chính cao nhất trong chính quyền Novgorod. Cộng hòa này được chia thành năm Pyatina, bốn trong số đó giáp trực tiếp với thành phố Novgorod, trong khi Pyatina thứ năm bao gồm các vùng lãnh thổ xa hơn."
+ pyatina_policy_desc: "#italic Pyatina#! là đơn vị hành chính cao nhất trong bộ máy cai trị của Novgorod. Nền cộng hòa được chia thành năm Pyatina, bốn trong số đó giáp trực tiếp thành Novgorod, còn Pyatina thứ năm gồm các lãnh thổ xa hơn."
  eyalet_division: "Phân khu Eyalet"
  eyalet_division_desc: "#italic Chính quyền Eyalet#! là đơn vị hành chính chính của [GetCountry('TUR').GetLongName]. Mỗi #italic eyalet#! được cai trị bởi một pasha, người này chịu trách nhiệm trước Đại Vizier của chính phủ trung ương. Luật pháp trung ương của nhà nước không nhất thiết phải áp dụng cho mọi eyalet, và mỗi pasha được tự do kết hợp các phong tục và tập quán địa phương để cai trị người dân của mình tốt hơn."
  merindad_policy: "Phân khu Merindad"
@@ -1577,13 +1577,13 @@
  order_of_saint_george_policy: "Huân chương Thánh George"
  order_of_saint_george_policy_desc: "Cuộc cải cách của chính phủ này, được gọi là 'Hội Hiệp sĩ Thánh George', thể hiện cam kết đối với lý tưởng hiệp sĩ và danh dự, thúc đẩy những giá trị này thông qua các giải đấu và lễ hội hiệp sĩ."
  order_of_the_ermine_policy: "Huân chương Ermine"
- order_of_the_ermine_policy_desc: "Huân chương Ermine lấy cảm hứng từ Huân chương Garter. Với biểu tượng là con chồn ermine, đại diện cho danh dự cá nhân không lay chuyển, huân chương này vinh danh cả nam và nữ, bất kể địa vị xã hội, vì những cống hiến xuất sắc cho Công quốc [ShowAreaName('brittany_area')]."
+ order_of_the_ermine_policy_desc: "$order_of_the_ermine_desc$"
  order_of_the_dragon_policy: "Hội Rồng"
- order_of_the_dragon_policy_desc: "Còn được gọi là '#italic Societas Draconica#!', Dòng này được dành riêng để bảo vệ [GetCountry('HUN').GetAdjective] chế độ quân chủ, [ShowReligionAdjective('catholic')] Giáo hội và [ShowReligionGroupName('christian')] chống lại mối đe dọa của [GetCountry('TUR').GetLongName], những kẻ dị giáo và ngoại đạo. Được mô phỏng theo Dòng Thánh George và lấy cảm hứng từ tinh thần thập tự chinh của thời đại, nó đoàn kết [ShowEstateTypeName('nobles_estate')] và [ShowEstateTypeName('crown_estate')] dưới biểu tượng ouroboros và chữ thập đỏ, thúc đẩy sự phòng thủ tập thể chống lại các mối đe dọa từ nước ngoài và trong nước, đồng thời mang lại cho $nobles_estate$ sự bảo vệ và vinh dự của hoàng gia để đổi lấy lòng trung thành của họ."
+ order_of_the_dragon_policy_desc: "$order_of_the_dragon_desc$"
  order_of_the_band_policy: "Thứ tự của ban nhạc"
- order_of_the_band_policy_desc: "Hiệp sĩ đoàn bao gồm những hiệp sĩ xuất sắc nhất, những người thề trung thành và phục tùng người cai trị của [GetCountry('CAS').GetName]. Các thành viên của hiệp sĩ đoàn phải tuân thủ các tiêu chuẩn cao về hành vi lịch thiệp và chuẩn mực, thường xuyên tham gia các cuộc đấu thương, và trên hết phải ủng hộ và trung thành với người cai trị của họ."
+ order_of_the_band_policy_desc: "$order_of_the_band_desc$"
  order_of_the_swan_policy: "Huân chương Thiên Nga"
- order_of_the_swan_policy_desc: "Dòng Thiên Nga chuyên tâm thúc đẩy lòng mộ đạo và truyền bá tín ngưỡng Đức Mẹ Đồng Trinh. Các thành viên của Dòng này bao gồm nhiều hoàng tử từ triều đại cầm quyền cũng như [ShowEstateTypeName('nobles_estate')], tất cả đều đoàn kết trong sự kiên trì."
+ order_of_the_swan_policy_desc: "$order_of_the_swan_desc$"
  order_of_the_black_eagle_policy: "Huân chương Đại bàng đen"
  order_of_the_black_eagle_policy_desc: "Huân chương Đại bàng Đen, một tổ chức thế tục, thiên về quân sự hơn là tâm linh. Thành viên của huân chương này thường bao gồm các thành viên hoàng gia, các thành viên hoàng gia nước ngoài đến thăm, và các vị tướng tài ba được khen thưởng vì công lao của họ."
  order_of_the_white_eagle_policy: "Huân chương Đại bàng trắng"
@@ -1909,7 +1909,7 @@
  cas_mita_system_desc: "$cas_mita_system$ là một sự điều chỉnh của chế độ lao động cưỡng bức của người Inca, buộc các cộng đồng bản địa phải cung cấp lao động luân phiên cho các doanh nghiệp của chúng tôi, đặc biệt là trong các mỏ bạc như ở Potosí."
  nueva_recopilacion_policy: "Nueva Recopilación"
  nueva_recopilacion_policy_desc: "Một bộ luật mới tập hợp nhiều điều luật trong lãnh thổ của chúng ta sẽ cho phép chúng ta tập trung hóa và đảm bảo kiểm soát chặt chẽ hơn đối với các vùng lãnh thổ của mình."
- spa_reformed_nueva_recopilacion_policy_tt: "Đã định hình Nueva Recopilación trong $flavor_cas.50.title$ [event|e]."
+ spa_reformed_nueva_recopilacion_policy_tt: "Đã định hình Nueva Recopilación trong [event|e] $cas_altered_nueva_recopilacion_decision.title$."
  leyes_de_toro_policy: "Leyes de Toro"
  leyes_de_toro_policy_desc: "Đây là bản tổng hợp các điều luật của vương quốc, được soạn thảo để làm hài lòng các tầng lớp khác nhau trong vương quốc, đặc biệt là giới quý tộc, vì nó quy định "mayorazgo", tức là chế độ thừa kế theo nhóm gia tộc, là hệ thống thừa kế chính."
  ordenamiento_de_alcala_policy: "Ordenamiento de Alcalá"
@@ -2266,7 +2266,7 @@
  union_maintain_federal_status_policy: "Duy trì vị thế liên bang"
  union_maintain_federal_status_policy_desc: "Chủ quyền của mỗi thành viên của [GetInternationalOrganizationType('union').GetName] là bất khả xâm phạm và không thể nghi ngờ. Ngay cả khi mỗi ngai vàng được cai trị bởi một người cai trị duy nhất, thì nhà vua cũng không có quyền can thiệp vào công việc nội bộ của các thành viên liên hiệp."
  union_senior_partner_policy_at: "Cho phép các trạng thái đặc biệt [ShowSpecialStatusName('senior_partner')] và [ShowSpecialStatusName('junior_partner')]"
- union_senior_partner_policy_tt: "[ROOT.GetInternationalOrganization.GetCountryWithHighestGreatPower.GetName] trở thành [ShowSpecialStatusName('senior_partner')] (quốc gia được chọn vì họ có [great_power_score|e] cao nhất trong [union|e])"
+ union_senior_partner_policy_tt: "[ROOT.GetInternationalOrganization.GetCountryWithHighestEconomicalBase.GetName] trở thành [ShowSpecialStatusName('senior_partner')] (quốc gia này được chọn vì có [great_power_score|e] cao nhất trong [union|e])"
  union_senior_partner_policy_specific_tt: "[ROOT.GetInternationalOrganization.MakeScope.GetVariable('pre_selected_senior_partner').GetCountry.GetName] trở thành [ShowSpecialStatusName('senior_partner')]"
  union_unlocks_independence_casus_belli_tt: "Mở khóa [ShowCasusBelliName('cb_union_independence')] [casus_belli|e] cho mọi $game_concept_junior_partner$ người #Y yếu hơn #! [ShowSpecialStatusName('senior_partner')]"
  union_unlocks_war_for_seniority_casus_belli_tt: "Mở khóa [ShowCasusBelliName('cb_union_war_for_seniority')] [casus_belli|e] cho mọi $game_concept_junior_partner$ người #Y ngang bằng hoặc mạnh hơn #! [ShowSpecialStatusName('senior_partner')]"
@@ -2477,8 +2477,8 @@
 
  tur_kanum_i_osmani: "kanun‐i Osmani"
  tur_kanum_i_osmani_desc: "Một tập hợp các đạo luật tạo nên luật pháp của [GetCountry('TUR').GetName], tập trung vào việc cung cấp sự ổn định nội bộ cho nhiều dân tộc hơn là chinh phục những vùng đất mới."
- tur_has_not_first_option_in_flavor_tur_208_event: "Chưa chọn tùy chọn đầu tiên trong #Y $flavor_tur.208.title$#! [event|e]"
- tur_has_picked_first_option_in_flavor_tur_208_event: "Đã chọn tùy chọn đầu tiên trong #Y $flavor_tur.208.title$#! [event|e]"
+ tur_has_not_first_option_in_flavor_tur_208_event: "CHƯA chọn phương án đầu tiên trong [decision|e] #Y $tur_kanum_i_osmani_decision.title$#!"
+ tur_has_picked_first_option_in_flavor_tur_208_event: "Đã chọn phương án đầu tiên trong [decision|e] #Y $tur_kanum_i_osmani_decision.title$#!"
 
 #Hussite Military Reform
  reformed_hussite_armies_policy: "Chiến thuật cải cách $hussite_ADJ$"

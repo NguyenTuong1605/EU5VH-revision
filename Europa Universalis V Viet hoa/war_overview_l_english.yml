@@ -32,11 +32,11 @@
  WAR_LATERALVIEW_DATE_TOOLTIP: "Chiến tranh bắt đầu vào ngày [WarLateralView.GetWar.GetStartDate]"
  WAR_LATERALVIEW_WAR_GOAL_TOOLTIP: "Cuộc chiến này bắt đầu bởi [WarLateralView.GetWar.GetOriginalAttacker.GetName] chống lại [WarLateralView.GetWar.GetOriginalDefendersList].\n[WarLateralView.GetWar.GetWarGoal.GetDescription]"
  
- WAR_OVERVIEW_WINLOSE_VS: "@[COUNTRY.GetFlag]! $NUM$ đấu với @[TARGET_COUNTRY.GetFlag]! $TARGET_NUM$"
+ WAR_OVERVIEW_WINLOSE_VS: "[COUNTRY.GetFlagIconWithNoTooltip] $NUM$ đấu [TARGET_COUNTRY.GetFlagIconWithNoTooltip] $TARGET_NUM$"
  WAR_OVERVIEW_RESULT_WIN: "#G Thắng#!"
  WAR_OVERVIEW_RESULT_LOSS: "#R Tổn thất#!"
 
- WAR_OVERVIEW_BLOCKADED_PERCENT_TOOLTIP: "$NUM$ trong số $MAX$ cổng là [blockaded|e] trong @[COUNTRY.GetFlag]! [COUNTRY.GetName]"
+ WAR_OVERVIEW_BLOCKADED_PERCENT_TOOLTIP: "$NUM$ trên $MAX$ cảng đang bị [blockaded|e] tại [COUNTRY.GetFlagIconWithNoTooltip] [COUNTRY.GetName]"
 
  WAR_OVERVIEW_BATTLES_WON: "Các trận chiến đã thắng"
  WAR_OVERVIEW_LAND_BATTLES_WON: "Các trận chiến trên bộ đã thắng"
@@ -73,7 +73,7 @@
  WAR_ENTHUSIASM_WAR_DIRECTION: "[COUNTRY.GetName] đang đạt được tiến bộ: $VAL|+=2%$"
  WAR_ENTHUSIASM_MILITARY_STRENGTH: "[COUNTRY.GetAdjective] Sức mạnh quân sự: $VAL|+=2%$"
  WAR_ENTHUSIASM_ALLY_IN_WAR: "[ally|e] trong chiến tranh: $VAL|+=2%$"
- WAR_ENTHUSIASM_COALITION_WAR: "Chiến tranh Liên minh: $VAL|+=2%$"
+ WAR_ENTHUSIASM_COALITION_WAR: "Chiến tranh Liên quân: $VAL|+=2%$"
  WAR_ENTHUSIASM_ALLIANCE_WINNING_WAR: "Liên minh [war_score|e]: $VAL|+=2%$"
  WAR_ENTHUSIASM_DESPERATION: "[occupied|e] và [besieged|e] [locations|e]: $VAL|+=2%$"
  WAR_ENTHUSIASM_OCCUPIED_LOCATIONS: "[occupied|e] và [besieged|e] [locations|e]: $VAL|+=2%$"

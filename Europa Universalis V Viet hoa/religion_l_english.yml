@@ -13,7 +13,7 @@
  RELIGIOUS_UNITY_EFFECT: "Giá trị trung bình $game_concept_religious_unity$ trong [COUNTRY.GetName] là $VAL|%2Y$, điều này có tác dụng sau:\n\n$EFFECT$"
  PROPOSE: "Đề xuất"
  RELIGIONS_CARDINAL: "Các Hồng y hiện tại"
- CARDINAL_DESC: "Ghế: [CARDINAL.GetLocation.GetName]\nQuốc gia: [CARDINAL.GetOwner.GetLongNameWithFlag]\nTín ngưỡng: [CARDINAL.GetReligion.GetName]"
+ CARDINAL_DESC: "[character|e]: [CHARACTER.GetNameToFit('(int32)30', '(bool)no')]\n[location|e]: [CHARACTER.GetLocation.GetName]\n[country|e]: [CHARACTER.GetCourtCountry.GetLongNameWithFlag]\n[religion|e]: [CHARACTER.GetReligion.GetName]"
  RELIGIOUS_SCHOOL_OPINION: "$OUR_NAME$ tầm nhìn của $NAME$: $OPINION|Y$"
  RELIGIOUS_SCHOOL_OTHER_OPINION: "$NAME$ tầm nhìn của $OUR_NAME$: $OPINION|Y$"
  INVITED_RELIGIOUS_FIGURES: "[religious_figures|e] từ các trường khác"
@@ -70,7 +70,7 @@
  RESOLUTION_EFFECT_INFO: "Nếu đề xuất được thông qua:\n$PASS$\n\nNếu đề xuất không được thông qua:\n$REJECT$\n\n"
  CURIA_EFFECT_INFO: "Nếu đề xuất được Tòa án thông qua:\n$PASS$\n\nNếu không được thông qua:\n$REJECT$\n\n"
  CARDINALS_OF_COUNTRY: "[cardinals] của [Country.GetNameWithNoTooltip]"
- CARDINAL_ENTRY: "$EFFECT_LIST_BULLET$ Hồng y của [LOCATION.GetName|Y] @[LOCATION.GetOwner.GetFlag]!"
+ CARDINAL_ENTRY: "$EFFECT_LIST_BULLET$Hồng y xứ [LOCATION.GetName|Y] [LOCATION.GetOwner.GetFlagIconWithNoTooltip]"
  CARDINALS_BREAKDOWN_TOOLTIP: "#T [Localize('game_concept_cardinals')]#!\nChúng tôi có $NUMBER$ [cardinal|e] chỗ ngồi tại:"
  CARDINALS_BREAKDOWN_TOOLTIP_GENERIC: "#T [Localize('game_concept_cardinals')]#!\nThere are $NUMBER$ [cardinal|e] seats:"
  NO_CARDINALS: "Không có Hồng y!"
@@ -933,7 +933,7 @@
 
  invite_foreign_cleric: "Mời giáo sĩ nước ngoài"
  invite_foreign_cleric_desc: "Chúng tôi sẽ được cử một giáo sĩ giàu kinh nghiệm từ nước ngoài đến. Điều này sẽ khiến người dân địa phương của chúng tôi [actor.GetGovernment.GetEstateName('clergy_estate')] tức giận, nhưng chuyên môn của vị giáo sĩ nước ngoài này có thể vô cùng quý giá."
- invite_foreign_cleric_tt: "Một người nước ngoài [actor.GetReligion.GetAdjective] [character|e] thuộc [ShowEstateTypeName('clergy_estate')] với [adm|e] cao, trung bình [dip|e] và thấp [mil|e] sẽ đến [country|e] của chúng ta."
+ invite_foreign_cleric_tt: "Một [character|e] thuộc [ShowEstateTypeName('clergy_estate')] từ [country|e] đã chọn sẽ gia nhập [court|e] của ta, cải thiện [opinion|e] giữa đôi bên"
  invite_foreign_cleric_no_countries_tt: "Một [recipient.GetAdjective] [country|e] khác trong [diplomatic_range|e]"
 #Catholic Church Laws and Policies
  anti_reformation: "Từ bỏ cuộc Cải cách"

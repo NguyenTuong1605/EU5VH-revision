@@ -106,7 +106,7 @@
 
  dismantle_fortifications: "Phá dỡ pháo đài"
  dismantle_fortifications_entry: "[target.GetOwner.GetFlagIcon] Phá hủy pháo đài trong [target.GetName]"
- dismantle_fortifications_entry_short: "@[target.GetOwner.GetFlag]! Phá hủy pháo đài trong [target.GetNameWithNoTooltip]"
+ dismantle_fortifications_entry_short: "[target.GetOwner.GetFlagIconWithNoTooltip] Phá dỡ Pháo đài tại [target.GetNameWithNoTooltip]"
  
  block_foreign_building_treaty: "Chặn các tòa nhà nước ngoài"
  block_foreign_building_treaty_entry: "Chặn [TARGET_COUNTRY.GetNameWithFlag] khỏi việc xây dựng trong lãnh thổ của chúng tôi"
@@ -221,7 +221,7 @@
  peace_take_over_market_center_group: "Take Over [target_market.GetName] from [TARGET_COUNTRY.GetNameWithFlag]"
  peace_take_over_market_center_group_short: "Take Over [target_market.GetName] from [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
  peace_take_over_market_center_entry: "Chiếm lấy Trung tâm Thương mại từ [TARGET_COUNTRY.GetNameWithFlag]"
- peace_take_over_market_center_entry_short: "Chiếm lấy Trung tâm Thương mại từ [TARGET_COUNTRY.GetNameWithFlagWithNoTooltip]"
+ peace_take_over_market_center_entry_short: "Chuyển [target_market.GetName] đến [target_location.GetNameWithNoTooltip]"
  peace_take_over_market_center_select_location: "Select [location|e] to move the [market|e] to:"
  peace_take_over_market_center_no_locations: "$no_valid_locations$"
  
@@ -358,7 +358,7 @@
  rtr_demand_all_chinese_territories_entry: "$rtr_demand_all_chinese_territories$"
  rtr_demand_all_chinese_territories_entry_short: "$rtr_demand_all_chinese_territories$"
  rtr_demand_all_chinese_territories_desc: "Yêu cầu mọi [location|e] thuộc sở hữu của [country|e] mục tiêu và [subjects|e] của họ, bao gồm cả các vùng lãnh thổ chưa bị chiếm đóng."
- rtr_demand_all_chinese_territories_tt: "Mọi [loser.GetAdjective] [location|e] và mọi [location|e] thuộc sở hữu của [loser.GetName] [subjects|e], đều bị [winner.GetNameWithNoTooltip] tịch thu"
+ rtr_demand_all_chinese_territories_tt: "Mọi [location|e] thuộc [GetInternationalOrganizationType('middle_kingdom').GetName], dù do [loser.GetName], các [subjects|e] của họ hay các nước Chiến Quốc trung thành với [loser.GetName] sở hữu, đều bị [winner.GetNameWithNoTooltip] chiếm lấy"
  rtr_demand_complete_annexation: "Yêu cầu sáp nhập hoàn toàn"
  rtr_demand_complete_annexation_entry: "$rtr_demand_complete_annexation$"
  rtr_demand_complete_annexation_entry_short: "$rtr_demand_complete_annexation$"
@@ -454,8 +454,8 @@
  dissolve_tatar_yoke_entry_short: "$dissolve_tatar_yoke$"
  dissolve_tatar_yoke_desc: "$dissolve_the_yoke_desc$"
 
- dissolve_coalition: "Giải tán liên minh"
- dissolve_coalition_entry: "Cấm các thành viên của liên minh thành lập một liên minh khác trong vòng 15 năm tới."
+ dissolve_coalition: "Giải tán liên quân"
+ dissolve_coalition_entry: "Cấm các thành viên của liên quân thành lập một liên quân khác trong vòng 15 năm tới."
  dissolve_coalition_entry_short: "$dissolve_coalition$"
   
  
@@ -502,7 +502,7 @@
  dismantle_fortifications_desc: "Tường thành và các cứ điểm của họ sẽ bị phá hủy từng viên đá một, khiến họ dễ bị tổn thương trước sự phán xét trong tương lai."
  peace_dismantle_hre_desc: "[GetUniqueInternationalOrganization('hre').GetName] Bản thân [GetUniqueInternationalOrganization('hre').GetName] sẽ bị phá vỡ, vương miện của nó bị vứt bỏ và các hoàng tử của nó sẽ được tự do cai trị, thoát khỏi xiềng xích của đế chế."
  peace_destroy_autocephalous_patriarchate_desc: "Their patriarchate shall be dissolved by treaty, its hierarchy cast down and its members left to find a new spiritual lord."
- dissolve_coalition_desc: "Liên minh những kẻ cơ hội này sẽ bị tan rã, các thành viên của chúng sẽ bị khuất phục và chia rẽ, không còn đoàn kết chống lại chúng ta nữa."
+ dissolve_coalition_desc: "Liên quân những kẻ cơ hội này sẽ bị tan rã, các thành viên của chúng sẽ bị khuất phục và chia rẽ, không còn đoàn kết chống lại chúng ta nữa."
  dissolve_league_peace_deal_desc: "Liên minh của họ sẽ không còn tồn tại nữa, lý tưởng của nó tan vỡ và các thành viên buộc phải đứng riêng lẻ trong hòa bình. Điều này sẽ mang lại một sự thay đổi lớn trong cán cân quyền lực trong [GetSituationByKey('italian_wars').GetName]."
  challenge_league_leadership_peace_treaty_desc: "Through force of arms we have proven ourselves the dominant power in Italy. The leadership of their League now passes to us while their former leader is stripped of command by right of conquest."
  dissolve_hanseatic_league_peace_deal_desc: "Liên minh Hanseatic đã lỗi thời và đang gây hại nhiều hơn lợi với ảnh hưởng của nó ở nhiều thành phố châu Âu. Tất cả các thần dân thuộc Liên minh sẽ được giải phóng."

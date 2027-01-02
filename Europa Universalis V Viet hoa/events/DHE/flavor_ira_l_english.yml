@@ -378,7 +378,7 @@
  flavor_ira.1011.a.tt: "Mọi [ShowReligionName('shia')] [pop|e] trong [THIS.GetProvince.GetName] sẽ bị ép buộc chuyển đổi thành [ShowReligionName('sunni')]. #Y 10%#! dân số sẽ bị #R mất#! trong quá trình này"
  flavor_ira.1011.b: "Chúng ta có thể chờ đợi họ."
  flavor_ira.1011.c: "Hãy nhượng bộ trước yêu cầu của họ."
- flavor_ira.1011.c.tt: "Mỗi [location|e] được sở hữu trong [target_province.GetArea.GetName] thay đổi [control|e] bằng #R -100.0%#!"
+ flavor_ira.1011.c.tt: "Mọi [location|e] thuộc sở hữu tại [ROOT.GetVariable('var_target_area').GetName] thay đổi [control|e] #R -100.0%#!"
 
  flavor_ira.1020.title: "Chiến dịch [root_country.GetAdjectiveWithNoTooltip] chống lại [target_country.GetNameWithNoTooltip]"
  flavor_ira.1020.entry: "Chiến dịch của Đế quốc Ottoman chống lại Ba Tư"

@@ -10,7 +10,7 @@
  landgraviate_desc: "Một [ShowGovernmentReformName('landgraviate')], được đặt tên theo một #italic Landgrave#!, đóng vai trò là cơ quan tài phán trực tiếp của [GetInternationalOrganization('hre').GetName] trong các quận bị chia cắt. Landgrave là người đại diện trực tiếp cho luật pháp của [GetInternationalOrganization('hre').GetLeaderTitle] trên vùng đất của [ShowGovernmentReformNameWithNoTooltip('landgraviate')], và tước hiệu này có quyền lực và trách nhiệm tương đương với một Công tước."
  french_feudal_nobility: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Quý tộc phong kiến"
  french_feudal_nobility_desc: "Chế độ phong kiến nắm chặt [GetCountry('FRA').GetAdjective] các vấn đề triều đình. Các quý tộc quyền lực và thần dân tự trị, phi tập trung có quyền tự do và tiếng nói chưa từng có trong việc quản lý nội bộ của chúng ta."
- fra_removed_when_no_appanages_tt: "[government_reform|e] này chỉ có thể được loại bỏ thông qua $flavor_fra.1103.title$ [dynamic_historical_event|e], điều này có thể xảy ra khi không còn [ShowSubjectTypeName('appanage')] [subjects|e] nào nữa."
+ fra_removed_when_no_appanages_tt: "[government_reform|e] này chỉ có thể gỡ bỏ thông qua [decision|e] $fra_centralize_monarchy_decision.title$, thực hiện được khi không còn [subjects|e] [ShowSubjectTypeName('appanage')] nào."
  french_appanage_reform: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Phụ lục"
  french_appanage_reform_desc: "Với tư cách là Hoàng tử dòng máu hoàng tộc, những người nắm giữ thái ấp được hưởng địa vị cao hơn trong số thần dân của [GetCountry('FRA').GetName], cũng như nhiều đặc quyền hơn. Hơn nữa, quốc vương [GetCountry('FRA').GetAdjective] được kỳ vọng sẽ dành cho họ sự tôn trọng thích đáng để đổi lấy sự hỗ trợ của họ trong các vấn đề ngoại giao."
  french_ducal_vassal_reform: "[GetCountry('FRA').GetAdjectiveWithNoTooltip] Công tước"
@@ -23,7 +23,7 @@
  of_noble_bearing_desc: "Dòng dõi cao quý đầy tự hào của chúng ta, với dáng vẻ oai phong hơn hẳn những người cai trị của bất kỳ quốc gia nào khác trên Trái đất, hẳn là điều hiển nhiên đối với tất cả mọi người!"
  national_assemblies: "Quốc hội"
  national_assemblies_desc: "Một hội đồng gồm các đại diện của toàn thể quốc gia. Tùy thuộc vào loại hình chính phủ, nó có thể có tất cả các quyền lực của chính phủ, hoặc chỉ có quyền lập pháp."
- prussian_monarchy: "[GetCountry('PRU').GetAdjectiveWithNoTooltip] Chế độ quân chủ"
+ prussian_monarchy: "Chế độ Quân chủ $prussian$"
  prussian_monarchy_desc: "Một hình thức chính phủ dưới chế độ quân chủ, tập trung cao độ vào hiệu quả hành chính — đặc biệt là trong các vấn đề quân sự, nếu tình hình đòi hỏi."
  unlock_militarize_country_cabinet_action_tt: "Grants Access to the [ShowCabinetActionName('militarize_country')] [cabinet_action|e]"
  the_court_of_wards_and_liveries: "Tòa án Giám hộ và Người được ủy quyền"
@@ -427,7 +427,7 @@
 
  ancient_french_taxation: "Thuế cổ đại [GetCountry('FRA').GetAdjectiveWithNoTooltip]"
  ancient_french_taxation_desc: "Trong lịch sử, thuế chỉ được áp đặt và thu khi cần thiết, chứ không phải theo một hệ thống định kỳ."
- fra_ancient_french_taxation_removal_conditions: "Có thể xóa thủ công bằng cách liên hệ #G +50.00#! [ShowSocietyDirectionName('centralization')|l] hoặc thông qua $flavor_fra.1.title$ [dynamic_historical_event|e]."
+ fra_ancient_french_taxation_removal_conditions: "Có thể gỡ bỏ thủ công khi [ShowSocietyDirectionName('centralization')|l] đạt #G +50.00#! hoặc thông qua [decision|e] $fra_taille_tax_decision.title$."
 
  basic_timariot_system: "Hệ thống Timar"
  basic_timariot_system_desc: "Một hệ thống sở hữu đất đai phong kiến tập trung vào việc xây dựng một lực lượng kỵ binh hùng mạnh. Các kỵ binh Sipâhi của chúng ta sẽ được cấp đất và có nghĩa vụ cung cấp lực lượng kỵ binh tương xứng với quy mô đất đai mà họ sở hữu."

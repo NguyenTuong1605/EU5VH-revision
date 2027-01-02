@@ -19,3 +19,5 @@
 
 ## Giả định
 - Bản dịch kế thừa ở key tên riêng được giữ như cũ; "giữ nguyên" áp dụng cho tên mới.
+
+> Được thay thế bởi EU5VH-COMMISSION-TRN-001 (2027-01-01).

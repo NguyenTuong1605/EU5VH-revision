@@ -124,7 +124,7 @@
  AI_DISPOSITION_FACTOR_ALLIANCE_THIRD_PARTY: "[COUNTRY.GetName] and [TARGET_COUNTRY.GetName] are bound together by a defensive alliance."
  AI_DISPOSITION_FACTOR_OPINION: "Their [opinion|e] of you stands at $VAL|0$"
  AI_DISPOSITION_FACTOR_TRUST: "They place high [trust|e] in you at $VAL|0$"
- AI_DISPOSITION_EXPECT_ALARMED: "Expect defensive pacts, coalition-building, and reluctance to ally with you."
+ AI_DISPOSITION_EXPECT_ALARMED: "Dự kiến sẽ có hiệp ước phòng thủ, việc lập liên quân, và họ ngại liên minh với bạn."
  AI_DISPOSITION_EXPECT_WARY: "Expect caution, few concessions, and slow trust-building."
  AI_DISPOSITION_EXPECT_PLANNING_WAR: "Expect a military buildup, alliance-seeking, and a declaration of war once they are ready."
  AI_DISPOSITION_EXPECT_COVETS: "Expect opportunistic claims, fabrications, and aggression once they hold the advantage."

@@ -412,10 +412,10 @@
  flavor_mam.62.historical_info: "Việc giải mã phiến đá Rosetta là một thành tựu vĩ đại, cung cấp chìa khóa để hiểu được chữ tượng hình Ai Cập cổ đại, một loại chữ viết mà người ta đã không thể giải mã trong gần 1500 năm. Phiến đá này khắc cùng một sắc lệnh bằng ba loại chữ viết: chữ tượng hình, chữ Demotic và chữ Hy Lạp cổ đại. Vì các học giả vẫn có thể đọc được tiếng Hy Lạp cổ đại, họ đã sử dụng nó như một điểm khởi đầu để giải mã hai loại chữ viết còn lại."
 
  flavor_mam.63.title: "[target_character.GetNameWithNoTooltip] Di chuyển đến [target_country_2.GetNameWithNoTooltip]"
- flavor_mam.63.desc: "Từ những bãi cát [target_country.GetName] đến ánh sáng [target_country_2.GetAdjective],\n[target_character.GetName] theo đuổi [target_character.GetHerHis] giấc mơ của học giả.\n Qua cung đình và ân sủng của [ShowLocationName('granada')] chúng ta,\n[target_character.GetSheHe|U] tìm kiếm trí tuệ mới, một nơi chân thực hơn.\n Tiếng gọi của sông Nile, một sức hút của học giả,\n Trong [target_country_2.GetAdjectiveWithNoTooltip] các sảnh đường, [target_character.GetHerHis] con đường được đảm bảo.\n Nhưng vẫn [target_character.GetSheHe] suy ngẫm về dòng chảy bao la của thời gian,\n Lịch sử được khắc ghi nơi những dòng sông chảy qua."
+ flavor_mam.63.desc: "Từ triều đình [target_country.GetName] đến ánh sáng xứ [target_country_2.GetAdjective],\n[target_character.GetName] theo đuổi giấc mộng học giả của [target_character.GetHerHis].\nMạnh thường quân ta cho [target_character.GetHerHim] nơi nương náu, thư viện ta ban ân,\nThế mà [target_character.GetSheHe] vẫn tìm trí tuệ mới, chốn chân thật hơn.\nMột lời mời xa xôi, một sức hút của học thuật,\nTrong sảnh đường [target_country_2.GetAdjectiveWithNoTooltip], đường [target_character.GetHerHis] đã định.\nVà [target_character.GetSheHe] vẫn ngẫm dòng thời gian mênh mang,\nSử sách khắc ghi nơi những con sông trôi."
  flavor_mam.63.a: "[target_character.GetSheHe|U] theo đuổi một cuộc sống phiêu lưu!"
  flavor_mam.63.a.entry: "Anh ấy theo đuổi một cuộc sống phiêu lưu!"
- ibn_khaldun_hit_the_road_tt: "[target_character.GetNameWithNoTooltip] đã chuyển đến [target_country.GetLongNameWithNoTooltip]"
+ ibn_khaldun_hit_the_road_tt: "[target_character.GetNameWithNoTooltip] đã chuyển đến [target_country_2.GetLongNameWithNoTooltip]"
  
  flavor_mam.64.title: "[ROOT.GetCountry.GetAdjectiveWithNoTooltip] Kế vị"
  flavor_mam.64.desc: "Cái chết của [ROOT.GetCountry.GetGovernment.GetRuler.GetName] đã khiến [ROOT.GetCountry.GetNameWithNoTooltip] mất đi [ROOT.GetCountry.GetGovernment.GetRulerTitle]. Tất cả các gia tộc [ROOT.GetCountry.GetAdjective] quan trọng của [ROOT.GetCountry.GetFlavorRank] đều đang kêu gọi ảnh hưởng của mình để có tiếng nói trong việc lựa chọn người kế vị. Tùy thuộc vào người chiến thắng, người cai trị mới của chúng ta sẽ nhận được sự ủng hộ từ các gia tộc khác nhau và các khu vực khác nhau của [ROOT.GetCountry.GetFlavorRank]. Chỉ có một điều chắc chắn, những người muốn thấy lợi ích của nhóm mình chiếm ưu thế sẽ không chào đón [ROOT.GetCountry.GetGovernment.GetRulerTitle] mới của chúng ta với niềm vui. Một số người thậm chí có thể dành cả đời để cố gắng hạn chế ảnh hưởng của họ."
@@ -441,7 +441,7 @@
  tarh: "Tarh"
  lack_of_demand_for_fine_goods: "Thiếu nhu cầu đối với hàng hóa cao cấp"
 
- flavor_mam.67.title: "Cuộc nổi dậy của Thống đốc [target_location.GetName] $mamluk$"
+ flavor_mam.67.title: "Thống đốc $mamluk$ tại [target_location.GetNameWithNoTooltip] Nổi loạn"
  flavor_mam.67.desc: "Một vị thống đốc $mamluk$ quyền lực đã xây dựng được cơ sở quyền lực ở [target_area.GetName] và hiện đang tiến quân về [ROOT.GetCountry.GetCapital.GetName]. Có tin đồn rằng cuộc nổi dậy $mamluk_pretender$ này nhận được sự ủng hộ rộng rãi từ các gia tộc $mamluk$ ở kinh đô và thậm chí cả bên trong thành trì."
  flavor_mam.67.a: "Hình phạt cho tội phản quốc là tử hình!"
  mamluk_pretender: "$mamluk$ Kẻ giả mạo"

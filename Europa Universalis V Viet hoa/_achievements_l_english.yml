@@ -80,8 +80,8 @@
  ACHIEVEMENT_at_every_continent: "Trên mọi lục địa"
  ACHIEVEMENT_DESC_at_every_continent: "Sở hữu một địa điểm kinh doanh tại mỗi châu lục."
 
- ACHIEVEMENT_grand_coalition: "Liên minh lớn"
- ACHIEVEMENT_DESC_grand_coalition: "Tham gia liên minh gồm hơn 5 quốc gia."
+ ACHIEVEMENT_grand_coalition: "Liên quân lớn"
+ ACHIEVEMENT_DESC_grand_coalition: "Tham gia liên quân gồm hơn 5 quốc gia."
 
  ACHIEVEMENT_it_belongs_in_a_museum: "Nó xứng đáng được trưng bày trong bảo tàng!"
  ACHIEVEMENT_DESC_it_belongs_in_a_museum: "Sở hữu ngay một tác phẩm nghệ thuật mới."
@@ -330,7 +330,7 @@
  ACHIEVEMENT_GROUP_medium_achievements: "Trung bình"
  ACHIEVEMENT_GROUP_hard_achievements: "Cứng"
  ACHIEVEMENT_GROUP_very_hard_achievements: "Rất khó"
- PLAY_BUTTON_IRONMAN_MODE_TOOLTIP: "Chế độ Người Sắt\n[SelectLocalization(GameIsIronman, 'IRONMAN_ENABLED_NO_HEADER', 'IRONMAN_DISABLED_NO_HEADER')]"
+ PLAY_BUTTON_IRONMAN_MODE_TOOLTIP: "Chế độ Người Sắt\n[SelectLocalization(GameWouldBeIronman, 'IRONMAN_ENABLED_NO_HEADER', 'IRONMAN_DISABLED_NO_HEADER')]"
  PLAY_BUTTON_ACHIEVEMENTS_TOOLTIP: "Thành tích [SelectLocalization(CanGetAchievements, 'ACHIEVEMENTS_ENABLED_NO_HEADER', 'ACHIEVEMENTS_DISABLED_NO_HEADER_PLAY_BUTTON')]"
 
 #Tooltips

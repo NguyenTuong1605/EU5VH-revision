@@ -2446,7 +2446,7 @@
  STATIC_MODIFIER_NAME_reduced_payment_obligations: "Giảm nghĩa vụ thanh toán"
  STATIC_MODIFIER_NAME_victory_in_the_hyw_modifier: "Chiến thắng trong $hundred_years_war$"
  STATIC_MODIFIER_NAME_diplomatic_betrayal_modifier: "Sự phản bội ngoại giao"
- STATIC_MODIFIER_DESC_diplomatic_betrayal_modifier: "$STATIC_MODIFIER_DESC_appanage_diplomatic_betrayal_modifier$"
+ STATIC_MODIFIER_DESC_diplomatic_betrayal_modifier: "Chúng ta đã quyết định đổi việc đứng ngoài tình hình chính trị giữa tông chủ của mình và [GetCountry('ENG').GetLongName] lấy một khoản vàng hậu hĩnh."
 #Western Schism
  STATIC_MODIFIER_NAME_ws_show_unity_of_faith: "Thể hiện sự thống nhất niềm tin"
 
